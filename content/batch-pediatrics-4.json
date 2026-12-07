@@ -1,0 +1,769 @@
+[
+ {
+  "specialty": "Pediatrics",
+  "topic": "Ewing Sarcoma",
+  "q": "A 12-year-old boy has 6 weeks of progressive thigh pain and swelling with low-grade fever and an elevated ESR. Radiograph shows a lytic lesion in the femoral diaphysis with lamellated (onion-skin) periosteal reaction. Biopsy shows small round blue cells. Which translocation is characteristic of this tumor?",
+  "options": {
+   "A": "t(11;22) EWSR1-FLI1",
+   "B": "t(X;18) SS18-SSX",
+   "C": "t(2;13) PAX3-FOXO1",
+   "D": "t(9;22) BCR-ABL"
+  },
+  "correct": "A",
+  "explanation": "Ewing sarcoma harbors t(11;22) producing the EWSR1-FLI1 fusion. t(2;13) occurs in alveolar rhabdomyosarcoma and t(X;18) in synovial sarcoma."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Ewing Sarcoma",
+  "q": "A 14-year-old girl is diagnosed with localized Ewing sarcoma of the pelvis after biopsy showing small round blue cells that are strongly CD99-positive. Which is the most appropriate overall treatment approach?",
+  "options": {
+   "A": "Surgical resection alone",
+   "B": "Radiation therapy alone without chemotherapy",
+   "C": "High-dose methotrexate with leucovorin rescue as sole therapy",
+   "D": "Multiagent systemic chemotherapy plus local control with surgery and/or radiation"
+  },
+  "correct": "D",
+  "explanation": "Ewing sarcoma is considered a systemic disease, so multiagent chemotherapy is combined with local control (surgery and/or radiation). Local therapy alone leads to frequent relapse from micrometastases."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Ewing Sarcoma",
+  "q": "A 10-year-old boy with biopsy-proven Ewing sarcoma of the tibia undergoes staging. Which site is the most common location of hematogenous metastasis in this disease?",
+  "options": {
+   "A": "Liver",
+   "B": "Brain",
+   "C": "Lungs",
+   "D": "Kidneys"
+  },
+  "correct": "C",
+  "explanation": "Ewing sarcoma most commonly metastasizes hematogenously to the lungs, followed by bone and bone marrow. Chest CT, bone imaging, and marrow evaluation are part of staging."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Type 1 Diabetes Mellitus in Children: Diagnosis & Insulin Therapy",
+  "q": "A 9-year-old girl has 3 weeks of polyuria, polydipsia, and weight loss. Random glucose is 412 mg/dL, venous pH is 7.38, bicarbonate is 22 mEq/L, and urine ketones are positive. She is alert and tolerating oral intake. Which is the most appropriate next step?",
+  "options": {
+   "A": "Order an oral glucose tolerance test",
+   "B": "Start subcutaneous insulin and begin diabetes education",
+   "C": "Start oral metformin and discharge",
+   "D": "Give IV sodium bicarbonate"
+  },
+  "correct": "B",
+  "explanation": "Symptoms plus random glucose of 200 mg/dL or more establish diabetes, and no OGTT is needed. Without acidosis she can start subcutaneous insulin with education. Metformin is not appropriate initial therapy for presumed type 1 diabetes."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Type 1 Diabetes Mellitus in Children: Diagnosis & Insulin Therapy",
+  "q": "A 12-year-old boy with newly diagnosed type 1 diabetes is started on insulin. Which regimen best mimics physiologic insulin secretion?",
+  "options": {
+   "A": "Basal long-acting insulin glargine plus rapid-acting insulin lispro with meals",
+   "B": "NPH insulin once daily alone",
+   "C": "Regular insulin once daily at bedtime",
+   "D": "Oral metformin plus once-daily glargine"
+  },
+  "correct": "A",
+  "explanation": "Basal-bolus therapy (or a pump) supplies background insulin plus mealtime boluses, mimicking physiologic secretion. A single daily dose of intermediate or short-acting insulin cannot cover meals and overnight needs."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Type 1 Diabetes Mellitus in Children: Diagnosis & Insulin Therapy",
+  "q": "A 10-year-old with diabetic ketoacidosis is being treated with IV fluids and insulin. Six hours later he develops severe headache, vomiting, bradycardia, hypertension, and declining consciousness. Which is the most appropriate immediate treatment?",
+  "options": {
+   "A": "Insulin bolus with fluid increase",
+   "B": "Lumbar puncture",
+   "C": "IV sodium bicarbonate",
+   "D": "IV mannitol (or hypertonic saline)"
+  },
+  "correct": "D",
+  "explanation": "This presentation indicates cerebral edema, the most serious complication of pediatric DKA. Treatment is immediate hyperosmolar therapy with mannitol or hypertonic saline and fluid reduction; LP risks herniation."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Hypothyroidism: Newborn Screening",
+  "q": "A 3-week-old term infant has prolonged jaundice, constipation, poor feeding, hypotonia, a large tongue, and an umbilical hernia. Newborn screening TSH was markedly elevated. In iodine-sufficient regions, what is the most common cause of this condition?",
+  "options": {
+   "A": "Dyshormonogenesis",
+   "B": "Transplacental maternal TSH-receptor blocking antibodies",
+   "C": "Thyroid dysgenesis (agenesis or ectopic gland)",
+   "D": "Dietary iodine deficiency"
+  },
+  "correct": "C",
+  "explanation": "Thyroid dysgenesis accounts for most permanent congenital hypothyroidism in iodine-sufficient areas. Dyshormonogenesis is less common, and maternal antibodies cause a transient form."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Hypothyroidism: Newborn Screening",
+  "q": "A 10-day-old infant has an elevated newborn screening TSH. Confirmatory serum testing shows TSH 60 mIU/L and low free T4. Which is the most appropriate next step?",
+  "options": {
+   "A": "Repeat thyroid testing in 6 months",
+   "B": "Start levothyroxine immediately",
+   "C": "Start liothyronine alone",
+   "D": "Delay treatment until radioiodine uptake scan is complete"
+  },
+  "correct": "B",
+  "explanation": "Confirmed congenital hypothyroidism needs levothyroxine as soon as possible, ideally within the first 2 weeks, to protect neurodevelopment. Imaging should not delay treatment."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Hypothyroidism: Newborn Screening",
+  "q": "A 4-month-old born at home was never screened. She has a hoarse cry, lethargy, constipation, and a delay in motor milestones, and is diagnosed with congenital hypothyroidism. What is the most serious consequence of the delayed treatment?",
+  "options": {
+   "A": "Irreversible intellectual disability",
+   "B": "Precocious puberty",
+   "C": "Pituitary adenoma",
+   "D": "Growth acceleration"
+  },
+  "correct": "A",
+  "explanation": "Thyroid hormone is essential for early brain development, and untreated or late-treated congenital hypothyroidism causes permanent neurocognitive impairment. This is why newborn screening exists."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Growth Hormone Deficiency",
+  "q": "A 5-year-old boy has height below the 3rd percentile, growth velocity of 3 cm/year, mild truncal adiposity, midface hypoplasia, and delayed bone age. Thyroid function is normal. Which is the best initial screening test?",
+  "options": {
+   "A": "Random serum growth hormone level",
+   "B": "Karyotype",
+   "C": "Serum cortisol at midnight",
+   "D": "Serum IGF-1 and IGFBP-3"
+  },
+  "correct": "D",
+  "explanation": "IGF-1 and IGFBP-3 reflect integrated GH secretion and are used for screening. Random GH is unreliable because secretion is pulsatile."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Growth Hormone Deficiency",
+  "q": "A 7-year-old girl with poor growth has low IGF-1, and two GH stimulation tests (arginine and clonidine) both show peak GH levels well below the cutoff, confirming GH deficiency. What is the most appropriate next step?",
+  "options": {
+   "A": "Karyotype analysis",
+   "B": "Skeletal survey",
+   "C": "MRI of the hypothalamic-pituitary region",
+   "D": "Thyroid ultrasound"
+  },
+  "correct": "C",
+  "explanation": "After confirming GH deficiency, MRI of the hypothalamus and pituitary evaluates for structural causes such as tumors (e.g., craniopharyngioma) or pituitary hypoplasia."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Growth Hormone Deficiency",
+  "q": "An 8-year-old girl on recombinant GH for 2 months presents with headaches, vomiting, and bilateral papilledema. MRI is normal. Which is the most likely cause?",
+  "options": {
+   "A": "Craniopharyngioma recurrence",
+   "B": "Idiopathic intracranial hypertension due to GH therapy",
+   "C": "Bacterial meningitis",
+   "D": "Hydrocephalus from aqueductal stenosis"
+  },
+  "correct": "B",
+  "explanation": "GH therapy is associated with benign intracranial hypertension. Normal imaging argues against a mass or hydrocephalus, and management includes holding or reducing GH."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Precocious Puberty & Delayed Puberty",
+  "q": "A 6-year-old girl has breast development and pubic hair, accelerated growth, and advanced bone age. A GnRH stimulation test shows a pubertal LH response; brain MRI is normal. Which is the most appropriate treatment?",
+  "options": {
+   "A": "GnRH agonist (e.g., leuprolide)",
+   "B": "Medroxyprogesterone",
+   "C": "Ketoconazole",
+   "D": "Dexamethasone"
+  },
+  "correct": "A",
+  "explanation": "This is idiopathic central precocious puberty, treated with a GnRH agonist, which downregulates pituitary receptors and suppresses the axis. Medroxyprogesterone and ketoconazole are used for peripheral causes."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Precocious Puberty & Delayed Puberty",
+  "q": "A 5-year-old boy has pubic hair, penile enlargement, and rapid growth. Testes are small and prepubertal. 17-hydroxyprogesterone is markedly elevated. What is the most likely diagnosis?",
+  "options": {
+   "A": "Central precocious puberty",
+   "B": "Leydig cell tumor",
+   "C": "hCG-secreting germ cell tumor",
+   "D": "Nonclassic or classic 21-hydroxylase deficiency (peripheral precocious puberty)"
+  },
+  "correct": "D",
+  "explanation": "Virilization with small prepubertal testes indicates adrenal androgen excess rather than gonadotropin-driven puberty; elevated 17-OHP points to 21-hydroxylase deficiency. Central puberty and hCG tumors enlarge the testes."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Precocious Puberty & Delayed Puberty",
+  "q": "A 14-year-old boy has no testicular enlargement, short stature, and delayed bone age. His father started puberty at 16. He has a normal sense of smell and normal examination otherwise. What is the most likely diagnosis?",
+  "options": {
+   "A": "Kallmann syndrome",
+   "B": "Klinefelter syndrome",
+   "C": "Constitutional delay of growth and puberty",
+   "D": "Primary hypothyroidism"
+  },
+  "correct": "C",
+  "explanation": "Familial late puberty with delayed bone age and normal smell is typical of constitutional delay. Kallmann syndrome features anosmia, and Klinefelter syndrome features small firm testes."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Rickets: Vitamin D Deficiency",
+  "q": "A 14-month-old exclusively breastfed, dark-skinned infant who received no vitamin D supplements has bowed legs, widened wrists, and a rachitic rosary. Which laboratory pattern is most expected?",
+  "options": {
+   "A": "Normal phosphate, low alkaline phosphatase, low PTH",
+   "B": "Low phosphate, high alkaline phosphatase, high PTH, low 25-OH vitamin D",
+   "C": "Low phosphate, high alkaline phosphatase, normal PTH, normal 25-OH vitamin D",
+   "D": "High phosphate, high alkaline phosphatase, high PTH, normal 25-OH vitamin D"
+  },
+  "correct": "B",
+  "explanation": "Vitamin D deficiency causes secondary hyperparathyroidism with phosphaturia, producing low phosphate and elevated ALP and PTH. Normal PTH and vitamin D suggest X-linked hypophosphatemia, and high phosphate suggests CKD."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Rickets: Vitamin D Deficiency",
+  "q": "A 2-year-old with nutritional rickets has low 25-OH vitamin D, elevated ALP and PTH, and metaphyseal cupping and fraying on wrist radiographs. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Oral vitamin D3 with calcium supplementation",
+   "B": "Phosphate supplements with calcitriol only",
+   "C": "Sunlight exposure alone",
+   "D": "Parathyroid hormone injections"
+  },
+  "correct": "A",
+  "explanation": "Nutritional rickets is treated with vitamin D (cholecalciferol) and adequate calcium. Phosphate plus calcitriol is used for X-linked hypophosphatemia."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Rickets: Vitamin D Deficiency",
+  "q": "A healthy term infant is exclusively breastfed. Which daily vitamin D supplementation is recommended to prevent rickets?",
+  "options": {
+   "A": "100 IU only if mother is vitamin D deficient",
+   "B": "1,000 IU starting at 6 months",
+   "C": "No supplementation is needed",
+   "D": "400 IU starting soon after birth"
+  },
+  "correct": "D",
+  "explanation": "Breast milk is low in vitamin D, so exclusively or partially breastfed infants should receive 400 IU daily beginning in the first days of life."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Developmental Dysplasia of the Hip (DDH)",
+  "q": "A newborn girl born breech has her hips examined. With the infant supine, the examiner adducts the hip while applying posterior pressure, and the femoral head dislocates from the acetabulum. Which maneuver was performed?",
+  "options": {
+   "A": "Ortolani",
+   "B": "Galeazzi",
+   "C": "Barlow",
+   "D": "Trendelenburg"
+  },
+  "correct": "C",
+  "explanation": "Barlow provokes dislocation of a dislocatable hip by adduction and posterior force. Ortolani reduces a dislocated hip by abduction with anterior lift."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Developmental Dysplasia of the Hip (DDH)",
+  "q": "A 2-month-old girl has DDH confirmed on hip ultrasound, with a dislocated but reducible left hip. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Closed reduction with spica casting",
+   "B": "Pavlik harness",
+   "C": "Open surgical reduction",
+   "D": "Observation until 6 months"
+  },
+  "correct": "B",
+  "explanation": "The Pavlik harness maintains hip flexion and abduction and is first-line for infants under about 6 months. Casting or surgery is reserved for older children or harness failure."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Developmental Dysplasia of the Hip (DDH)",
+  "q": "A 6-week-old breech girl has a hip click and a family history of DDH. Which is the best imaging study?",
+  "options": {
+   "A": "Hip ultrasound",
+   "B": "AP pelvis radiograph",
+   "C": "CT of the pelvis",
+   "D": "MRI of the hips"
+  },
+  "correct": "A",
+  "explanation": "Ultrasound is preferred before about 4 months because the femoral head is mostly cartilage and the ossific nucleus is absent. Radiographs become useful afterward."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Legg-Calvé-Perthes Disease",
+  "q": "A 6-year-old boy has a 3-month painless limp, occasional knee pain, and limited hip abduction and internal rotation. He is afebrile and labs are normal. Radiograph shows a flattened, sclerotic femoral head. What is the most likely diagnosis?",
+  "options": {
+   "A": "Slipped capital femoral epiphysis",
+   "B": "Transient synovitis",
+   "C": "Septic arthritis",
+   "D": "Legg-Calvé-Perthes disease"
+  },
+  "correct": "D",
+  "explanation": "A young child with insidious limp, restricted motion, and a sclerotic flattened femoral epiphysis has idiopathic avascular necrosis of the femoral head. SCFE occurs in obese adolescents, and septic arthritis causes fever."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Legg-Calvé-Perthes Disease",
+  "q": "A 6-year-old with early Legg-Calvé-Perthes disease has good hip range of motion and the femoral head remains well contained. Which is the most appropriate management?",
+  "options": {
+   "A": "Pavlik harness",
+   "B": "Immediate total hip arthroplasty",
+   "C": "Activity limitation, pain control, and range-of-motion physiotherapy with serial radiographs",
+   "D": "In situ screw fixation of the epiphysis"
+  },
+  "correct": "C",
+  "explanation": "Younger children with preserved motion and containment usually do well with symptomatic care, maintaining range of motion, and monitoring. Surgery is considered for older children or poor containment."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Legg-Calvé-Perthes Disease",
+  "q": "A 9-year-old boy with Legg-Calvé-Perthes disease has a flattened, enlarged femoral head. Which long-term complication is he most at risk for?",
+  "options": {
+   "A": "Malignant transformation of the femoral head",
+   "B": "Premature degenerative arthritis of the hip",
+   "C": "Chronic osteomyelitis",
+   "D": "Genu varum of the contralateral knee"
+  },
+  "correct": "B",
+  "explanation": "Residual deformity (coxa magna, incongruent head) leads to early osteoarthritis, particularly with older onset and greater head involvement."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Slipped Capital Femoral Epiphysis (SCFE)",
+  "q": "A 13-year-old obese boy has 3 weeks of knee pain and a limp. The right leg is externally rotated, and hip flexion causes obligatory external rotation with limited internal rotation. What is the most likely diagnosis?",
+  "options": {
+   "A": "Slipped capital femoral epiphysis",
+   "B": "Legg-Calvé-Perthes disease",
+   "C": "Transient synovitis",
+   "D": "Meniscal tear"
+  },
+  "correct": "A",
+  "explanation": "Obese adolescents with hip pathology can present with referred knee pain. Obligatory external rotation on flexion and limited internal rotation are classic SCFE findings."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Slipped Capital Femoral Epiphysis (SCFE)",
+  "q": "A 12-year-old obese boy has SCFE. Which radiographic finding is expected on the frog-leg lateral view?",
+  "options": {
+   "A": "Sclerosis and fragmentation of the femoral epiphysis",
+   "B": "Lamellated periosteal reaction of the femoral neck",
+   "C": "Shallow acetabulum with lateral head migration",
+   "D": "Posteroinferior displacement of the epiphysis relative to the femoral neck"
+  },
+  "correct": "D",
+  "explanation": "The femoral epiphysis slips posteriorly and inferiorly off the neck (ice cream falling off the cone). Sclerosis and fragmentation suggest Perthes disease."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Slipped Capital Femoral Epiphysis (SCFE)",
+  "q": "A 14-year-old boy with confirmed SCFE of the left hip is seen in clinic. Which is the most appropriate management?",
+  "options": {
+   "A": "Pavlik harness",
+   "B": "Spica casting and observation",
+   "C": "Non-weight bearing with urgent in situ screw fixation",
+   "D": "NSAIDs with weight bearing as tolerated"
+  },
+  "correct": "C",
+  "explanation": "SCFE needs immediate protection from further slip with non-weight bearing and surgical stabilization, usually in situ pinning with a single screw. Casting and observation risk progression and avascular necrosis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Osteomyelitis in Children",
+  "q": "A 7-year-old boy has fever, pain over the distal femur metaphysis, refusal to bear weight, and elevated ESR and CRP. Which is the most likely causative organism?",
+  "options": {
+   "A": "Pseudomonas aeruginosa",
+   "B": "Staphylococcus aureus",
+   "C": "Salmonella species",
+   "D": "Group B Streptococcus"
+  },
+  "correct": "B",
+  "explanation": "S. aureus is the most common cause of pediatric hematogenous osteomyelitis. Group B Streptococcus is a neonatal pathogen, and Pseudomonas follows puncture wounds through footwear."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Osteomyelitis in Children",
+  "q": "A 6-year-old has 3 days of fever and tibial pain with focal tenderness. Plain radiographs are normal. Which is the most appropriate next imaging study?",
+  "options": {
+   "A": "MRI with contrast",
+   "B": "CT scan",
+   "C": "Repeat plain radiograph in 24 hours",
+   "D": "Ultrasound of the knee"
+  },
+  "correct": "A",
+  "explanation": "Radiographs are often normal for 7-14 days. MRI is the most sensitive and specific study for early osteomyelitis and shows marrow edema and abscess."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Osteomyelitis in Children",
+  "q": "A 5-year-old with suspected osteomyelitis is hemodynamically stable. The local community has a high prevalence of MRSA. After blood cultures are drawn, which is the most appropriate empiric therapy?",
+  "options": {
+   "A": "Oral amoxicillin",
+   "B": "IV ceftriaxone alone",
+   "C": "Delay antibiotics until bone biopsy",
+   "D": "IV vancomycin"
+  },
+  "correct": "D",
+  "explanation": "Empiric therapy should cover MRSA when prevalence is high, with IV vancomycin (or clindamycin when appropriate). Ceftriaxone lacks MRSA coverage, and treatment should not wait for biopsy in a stable child after cultures."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Septic Arthritis in Children",
+  "q": "A 3-year-old has fever of 39.0 C, refuses to walk, and keeps the right hip flexed, abducted, and externally rotated. ESR is 60 mm/hr and WBC is 17,000/mm3. Which is the most appropriate next step?",
+  "options": {
+   "A": "NSAIDs and outpatient observation",
+   "B": "Oral antibiotics for 7 days",
+   "C": "Ultrasound-guided hip arthrocentesis",
+   "D": "Bone scan before further workup"
+  },
+  "correct": "C",
+  "explanation": "She meets multiple Kocher criteria for septic arthritis (fever, non-weight bearing, high ESR and WBC). Joint aspiration for cell count, Gram stain, and culture is needed urgently."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Septic Arthritis in Children",
+  "q": "A 4-year-old has hip arthrocentesis showing synovial WBC 80,000/mm3 with 90% neutrophils, and Gram stain shows gram-positive cocci in clusters. Which is the most appropriate management?",
+  "options": {
+   "A": "Intra-articular corticosteroid injection",
+   "B": "Urgent surgical irrigation and drainage plus IV antibiotics",
+   "C": "IV antibiotics alone without drainage",
+   "D": "Repeat daily needle aspiration with oral antibiotics"
+  },
+  "correct": "B",
+  "explanation": "Septic arthritis of the hip is an orthopedic emergency; prompt joint drainage with IV antibiotics preserves the femoral head blood supply and prevents cartilage destruction."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Septic Arthritis in Children",
+  "q": "A 5-year-old has 3 days of mild limp after an upper respiratory infection. He is afebrile, walks with minor pain, ESR is 15 mm/hr, and WBC is 9,000/mm3. Hip motion is mildly limited. What is the most appropriate management?",
+  "options": {
+   "A": "NSAIDs with close follow-up",
+   "B": "Immediate hip arthrotomy",
+   "C": "Empiric IV vancomycin",
+   "D": "MRI under sedation"
+  },
+  "correct": "A",
+  "explanation": "This is transient synovitis, with no fever, normal inflammatory markers, and weight bearing. It is managed with NSAIDs and follow-up, and rechecking if fever or inability to bear weight develops."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Scoliosis: Adolescent Idiopathic",
+  "q": "A 13-year-old girl has uneven shoulders and a rib prominence on the forward bend test. She has no pain, and neurologic examination is normal. Which is the most appropriate next step?",
+  "options": {
+   "A": "MRI of the spine",
+   "B": "Technetium bone scan",
+   "C": "Referral for physical therapy alone",
+   "D": "Standing PA and lateral spine radiographs with Cobb angle measurement"
+  },
+  "correct": "D",
+  "explanation": "A positive Adams test requires radiographs to measure the Cobb angle (10 degrees or more defines scoliosis). MRI is reserved for atypical features."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Scoliosis: Adolescent Idiopathic",
+  "q": "A 12-year-old skeletally immature girl (Risser 1) has an idiopathic thoracic curve with a Cobb angle of 32 degrees. Which is the most appropriate management?",
+  "options": {
+   "A": "Observation only",
+   "B": "Posterior spinal fusion",
+   "C": "Bracing",
+   "D": "Chiropractic manipulation"
+  },
+  "correct": "C",
+  "explanation": "Curves of roughly 25-45 degrees in patients with significant growth remaining are braced to prevent progression. Fusion is reserved for curves above about 45-50 degrees."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Scoliosis: Adolescent Idiopathic",
+  "q": "A 12-year-old boy has a painful left thoracic curve, asymmetric abdominal reflexes, and mild lower-extremity weakness. Which is the most appropriate next step?",
+  "options": {
+   "A": "Observation with repeat radiograph in 6 months",
+   "B": "MRI of the spine",
+   "C": "Bracing",
+   "D": "Spinal fusion"
+  },
+  "correct": "B",
+  "explanation": "Pain, a left thoracic curve, male sex, and neurologic findings suggest an underlying lesion such as syringomyelia or Chiari malformation, so MRI is required before treating as idiopathic scoliosis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Attention Deficit Hyperactivity Disorder (ADHD): Diagnosis & Treatment",
+  "q": "An 8-year-old boy has more than 6 months of inattention, hyperactivity, and impulsivity at school and home, with falling grades. Symptoms started before age 12. Which is the first-line pharmacotherapy?",
+  "options": {
+   "A": "Methylphenidate",
+   "B": "Fluoxetine",
+   "C": "Risperidone",
+   "D": "Buspirone"
+  },
+  "correct": "A",
+  "explanation": "CNS stimulants such as methylphenidate are first-line, usually with behavioral therapy. SSRIs and antipsychotics are not treatments for core ADHD symptoms."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Attention Deficit Hyperactivity Disorder (ADHD): Diagnosis & Treatment",
+  "q": "Which of the following is required for the diagnosis of ADHD in a child?",
+  "options": {
+   "A": "Abnormal EEG findings",
+   "B": "IQ score below 70",
+   "C": "Symptom onset after age 12 years",
+   "D": "Symptoms present in at least two settings with impairment in functioning"
+  },
+  "correct": "D",
+  "explanation": "Diagnosis is clinical: persistent symptoms for at least 6 months, onset before age 12, in two or more settings, with functional impairment. No EEG, imaging, or test confirms ADHD."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Attention Deficit Hyperactivity Disorder (ADHD): Diagnosis & Treatment",
+  "q": "A 7-year-old boy on methylphenidate has been losing weight over the past month. Which pair of adverse effects is most characteristic of stimulant therapy?",
+  "options": {
+   "A": "Hypersomnolence and weight gain",
+   "B": "Gynecomastia and galactorrhea",
+   "C": "Decreased appetite and insomnia",
+   "D": "Hepatic failure and alopecia"
+  },
+  "correct": "C",
+  "explanation": "Stimulants commonly cause appetite suppression, weight loss, insomnia, and may worsen tics. Gynecomastia and galactorrhea occur with antipsychotics such as risperidone."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Autism Spectrum Disorder: Screening & Early Intervention",
+  "q": "At an 18-month well visit, parents report that their son does not point, has no words, and rarely responds to his name. Which screening tool is recommended for universal screening at this age?",
+  "options": {
+   "A": "Vanderbilt ADHD rating scale",
+   "B": "Modified Checklist for Autism in Toddlers, Revised with Follow-Up (M-CHAT-R/F)",
+   "C": "Edinburgh Postnatal Depression Scale",
+   "D": "Conners rating scale"
+  },
+  "correct": "B",
+  "explanation": "The AAP recommends autism-specific screening with M-CHAT-R/F at 18 and 24 months. Vanderbilt and Conners screen for ADHD."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Autism Spectrum Disorder: Screening & Early Intervention",
+  "q": "A 3-year-old is diagnosed with autism spectrum disorder. Which intervention has the best evidence for improving outcomes?",
+  "options": {
+   "A": "Early intensive behavioral and developmental intervention",
+   "B": "Gluten-free, casein-free diet",
+   "C": "Risperidone for core social deficits",
+   "D": "Secretin infusions"
+  },
+  "correct": "A",
+  "explanation": "Early, intensive, individualized behavioral therapy (e.g., ABA-based programs) improves language, cognition, and adaptive skills. Dietary changes and secretin lack efficacy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Autism Spectrum Disorder: Screening & Early Intervention",
+  "q": "An 8-year-old with autism spectrum disorder has severe aggression and self-injury unresponsive to behavioral therapy. Which medication is the most appropriate?",
+  "options": {
+   "A": "Methylphenidate",
+   "B": "Sertraline",
+   "C": "Lorazepam",
+   "D": "Risperidone"
+  },
+  "correct": "D",
+  "explanation": "Risperidone (and aripiprazole) is FDA-approved for irritability, aggression, and self-injury in ASD. No drug treats the core social-communication deficits."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intellectual Disability: Etiology & Support",
+  "q": "A 5-year-old girl with developmental delay, microcephaly, short palpebral fissures, smooth philtrum, and thin upper lip has a mother who drank heavily during pregnancy. What is the most likely cause of her intellectual disability?",
+  "options": {
+   "A": "Fragile X syndrome",
+   "B": "Congenital cytomegalovirus infection",
+   "C": "Fetal alcohol syndrome",
+   "D": "Down syndrome"
+  },
+  "correct": "C",
+  "explanation": "The facial features and prenatal alcohol exposure indicate fetal alcohol syndrome, the leading preventable cause of intellectual disability."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intellectual Disability: Etiology & Support",
+  "q": "Which statement best defines intellectual disability?",
+  "options": {
+   "A": "IQ below 85 alone",
+   "B": "IQ of about 70 or below with deficits in adaptive functioning, onset during the developmental period",
+   "C": "Low IQ with normal adaptive functioning",
+   "D": "Adaptive deficits starting after age 25 years"
+  },
+  "correct": "B",
+  "explanation": "Diagnosis requires intellectual deficits (IQ roughly 2 SD below the mean) plus adaptive functioning deficits with onset during development."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intellectual Disability: Etiology & Support",
+  "q": "A 6-year-old with mild intellectual disability enters school. Which is the most appropriate educational support?",
+  "options": {
+   "A": "Individualized education program in the least restrictive environment",
+   "B": "Institutional placement",
+   "C": "Delaying school entry until age 10",
+   "D": "Standard classroom without accommodations"
+  },
+  "correct": "A",
+  "explanation": "Children with ID are entitled to an individualized education program with special education services in the least restrictive appropriate setting."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Down Syndrome (Trisomy 21): Associated Conditions",
+  "q": "A newborn with upslanting palpebral fissures, single palmar crease, and hypotonia has a murmur. Which congenital heart defect is the most common in Down syndrome?",
+  "options": {
+   "A": "Tetralogy of Fallot",
+   "B": "Coarctation of the aorta",
+   "C": "Pulmonary stenosis",
+   "D": "Atrioventricular septal defect"
+  },
+  "correct": "D",
+  "explanation": "Endocardial cushion defect (AV septal defect) is the most common cardiac lesion in Down syndrome; all affected newborns should have echocardiography."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Down Syndrome (Trisomy 21): Associated Conditions",
+  "q": "A newborn with Down syndrome has bilious vomiting within hours of birth. Abdominal radiograph shows a double bubble sign with no distal gas. What is the most likely diagnosis?",
+  "options": {
+   "A": "Hypertrophic pyloric stenosis",
+   "B": "Hirschsprung disease",
+   "C": "Duodenal atresia",
+   "D": "Meconium ileus"
+  },
+  "correct": "C",
+  "explanation": "Duodenal atresia is strongly associated with Down syndrome and presents with a double bubble and absent distal gas. Pyloric stenosis causes nonbilious vomiting at 2-6 weeks."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Down Syndrome (Trisomy 21): Associated Conditions",
+  "q": "A 7-year-old with Down syndrome has fatigue, dry skin, cold intolerance, and a decrease in growth velocity. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Growth hormone excess",
+   "B": "Acquired hypothyroidism",
+   "C": "Cushing syndrome",
+   "D": "Hyperthyroidism"
+  },
+  "correct": "B",
+  "explanation": "Autoimmune hypothyroidism is more common in Down syndrome, and TSH should be screened regularly. The symptoms are typical of hypothyroidism rather than excess hormone states."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Turner Syndrome: 45,X & Complications",
+  "q": "A newborn girl has lymphedema of the hands and feet, a webbed neck, and a broad chest. Karyotype is 45,X. Which cardiac anomaly is most common in this condition?",
+  "options": {
+   "A": "Bicuspid aortic valve",
+   "B": "Pulmonary valve stenosis",
+   "C": "Atrial septal defect",
+   "D": "Tetralogy of Fallot"
+  },
+  "correct": "A",
+  "explanation": "Bicuspid aortic valve is the most common cardiac anomaly in Turner syndrome, with coarctation also frequent. Pulmonary stenosis is characteristic of Noonan syndrome."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Turner Syndrome: 45,X & Complications",
+  "q": "A 7-year-old girl with 45,X Turner syndrome has height below the 3rd percentile. Which therapy is most appropriate to improve adult height?",
+  "options": {
+   "A": "Early estrogen replacement",
+   "B": "Testosterone",
+   "C": "Levothyroxine in all patients",
+   "D": "Recombinant growth hormone"
+  },
+  "correct": "D",
+  "explanation": "Growth hormone improves final height in Turner syndrome even without GH deficiency. Estrogen is delayed until pubertal age because early estrogen closes the epiphyses."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Klinefelter Syndrome: 47,XXY",
+  "q": "A 16-year-old tall boy has gynecomastia, small firm testes, and learning difficulties. Which hormonal pattern is most expected?",
+  "options": {
+   "A": "Low testosterone with low FSH and LH",
+   "B": "Elevated testosterone with elevated LH",
+   "C": "Low testosterone with elevated FSH and LH",
+   "D": "Normal testosterone and normal LH"
+  },
+  "correct": "C",
+  "explanation": "Klinefelter syndrome causes primary testicular failure, so low testosterone with high gonadotropins from loss of negative feedback. Low LH and FSH would suggest Kallmann syndrome."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Klinefelter Syndrome: 47,XXY",
+  "q": "Compared with the general male population, patients with Klinefelter syndrome have an increased risk of which condition?",
+  "options": {
+   "A": "Prostate cancer",
+   "B": "Male breast cancer",
+   "C": "Hepatocellular carcinoma",
+   "D": "Testicular seminoma"
+  },
+  "correct": "B",
+  "explanation": "Klinefelter syndrome carries a substantially higher risk of male breast cancer, as well as osteoporosis, autoimmune disease, and extragonadal germ cell tumors."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Klinefelter Syndrome: 47,XXY",
+  "q": "A 13-year-old boy with 47,XXY has low testosterone and delayed pubertal progression. Which is the most appropriate management?",
+  "options": {
+   "A": "Testosterone replacement",
+   "B": "Growth hormone",
+   "C": "Clomiphene citrate",
+   "D": "Observation until adulthood"
+  },
+  "correct": "A",
+  "explanation": "Testosterone replacement is given when hypogonadism is evident, to support puberty, bone density, and virilization. It does not restore fertility."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Fragile X Syndrome",
+  "q": "A 14-year-old boy has intellectual disability, a long face, large ears, macroorchidism, and autistic features. Which test confirms the diagnosis?",
+  "options": {
+   "A": "Standard karyotype",
+   "B": "FISH for 22q11 deletion",
+   "C": "Plasma amino acid analysis",
+   "D": "DNA testing for CGG repeat expansion in FMR1"
+  },
+  "correct": "D",
+  "explanation": "Fragile X is diagnosed by molecular analysis of CGG trinucleotide repeats in FMR1 (more than 200 repeats is a full mutation)."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Fragile X Syndrome",
+  "q": "What is the molecular mechanism of Fragile X syndrome?",
+  "options": {
+   "A": "Loss of the paternal 15q11-13 allele",
+   "B": "CAG repeat expansion in the huntingtin gene",
+   "C": "CGG repeat expansion with hypermethylation silencing the FMR1 gene",
+   "D": "Deletion of 7q11.23"
+  },
+  "correct": "C",
+  "explanation": "A CGG expansion beyond 200 repeats causes hypermethylation and silencing of FMR1, with loss of FMRP. Loss of paternal 15q11-13 is Prader-Willi syndrome."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Fragile X Syndrome",
+  "q": "A woman is a premutation carrier of the FMR1 gene after her son was diagnosed with Fragile X syndrome. She has an increased risk of which condition?",
+  "options": {
+   "A": "Endometrial cancer",
+   "B": "Primary ovarian insufficiency",
+   "C": "Polycystic ovary syndrome",
+   "D": "Preeclampsia"
+  },
+  "correct": "B",
+  "explanation": "Premutation (55-200 repeats) carriers have increased risk of fragile X-associated primary ovarian insufficiency; older male carriers may develop FXTAS."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Phenylketonuria (PKU): Newborn Screening & Diet",
+  "q": "An untreated 6-month-old has a musty odor, eczema, light skin and hair, developmental delay, and seizures. Which enzyme is deficient?",
+  "options": {
+   "A": "Phenylalanine hydroxylase",
+   "B": "Tyrosinase",
+   "C": "Homogentisate oxidase",
+   "D": "Cystathionine beta-synthase"
+  },
+  "correct": "A",
+  "explanation": "PKU results from phenylalanine hydroxylase deficiency, causing phenylalanine accumulation and decreased tyrosine (and melanin). Tyrosinase deficiency causes albinism."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Phenylketonuria (PKU): Newborn Screening & Diet",
+  "q": "A newborn is confirmed to have classic PKU after an abnormal screen. Which is the most appropriate management?",
+  "options": {
+   "A": "Galactose-free diet",
+   "B": "Ketogenic diet",
+   "C": "High-protein diet",
+   "D": "Lifelong phenylalanine-restricted diet with phenylalanine-free medical formula"
+  },
+  "correct": "D",
+  "explanation": "Dietary phenylalanine restriction starting in the first weeks prevents neurologic damage, and tyrosine becomes an essential amino acid. A galactose-free diet is for galactosemia."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Phenylketonuria (PKU): Newborn Screening & Diet",
+  "q": "A woman with PKU who stopped her diet becomes pregnant. Which finding is most likely in her newborn?",
+  "options": {
+   "A": "Neural tube defect only",
+   "B": "Macrosomia with hypoglycemia",
+   "C": "Microcephaly with congenital heart defects and intellectual disability",
+   "D": "Phocomelia"
+  },
+  "correct": "C",
+  "explanation": "Maternal PKU syndrome occurs when high maternal phenylalanine is teratogenic, causing microcephaly, cardiac defects, and intellectual disability. Strict dietary control before conception prevents it."
+ }
+]

@@ -1,0 +1,652 @@
+[
+ {
+  "specialty": "Pharmacology",
+  "topic": "Digoxin: Mechanism, Toxicity & Monitoring",
+  "q": "A 72-year-old man with heart failure and atrial fibrillation takes digoxin and furosemide. He develops nausea, anorexia, and yellow-tinged vision. Which laboratory abnormality most increases his risk of digoxin toxicity?",
+  "options": {
+   "A": "Hypophosphatemia",
+   "B": "Hyperkalemia",
+   "C": "Hypokalemia",
+   "D": "Hypernatremia"
+  },
+  "correct": "C",
+  "explanation": "Potassium competes with digoxin for the K+-binding site on Na+/K+-ATPase, so hypokalemia (e.g., from loop diuretics) enhances digoxin binding and toxicity. Hyperkalemia reduces binding, although it is a marker of severe acute toxicity."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Digoxin: Mechanism, Toxicity & Monitoring",
+  "q": "A 78-year-old woman with CKD on digoxin presents with vomiting, confusion, and ventricular bigeminy with a serum potassium of 6.2 mEq/L and a markedly elevated digoxin level. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Hemodialysis",
+   "B": "Quinidine",
+   "C": "Flumazenil",
+   "D": "Digoxin-specific antibody (Fab) fragments"
+  },
+  "correct": "D",
+  "explanation": "Digoxin immune Fab binds free digoxin and is indicated for life-threatening arrhythmias or hyperkalemia in toxicity. Digoxin has a large volume of distribution and is protein-bound, so dialysis is ineffective."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Nitrates: Mechanism of Action & Tolerance",
+  "q": "A 58-year-old man has exertional chest pain relieved by sublingual nitroglycerin. Which is the primary mechanism by which nitrates reduce myocardial oxygen demand?",
+  "options": {
+   "A": "Blockade of beta-1 receptors reducing heart rate",
+   "B": "Venodilation causing decreased preload and ventricular wall tension",
+   "C": "Increased myocardial contractility via phosphodiesterase inhibition",
+   "D": "Inhibition of L-type calcium channels in the AV node"
+  },
+  "correct": "B",
+  "explanation": "Nitrates release NO, raising cGMP and relaxing vascular smooth muscle, predominantly venous, which lowers preload and wall stress. Beta-blockers and nondihydropyridine CCBs act by different mechanisms."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Nitrates: Mechanism of Action & Tolerance",
+  "q": "A 60-year-old man with chest pain is given sublingual nitroglycerin in the emergency department and becomes severely hypotensive. He took a medication for erectile dysfunction earlier that day. Which drug did he most likely take?",
+  "options": {
+   "A": "Testosterone",
+   "B": "Finasteride",
+   "C": "Sildenafil",
+   "D": "Tamsulosin"
+  },
+  "correct": "C",
+  "explanation": "PDE-5 inhibitors prevent cGMP breakdown; combined with nitrate-induced cGMP production this causes profound vasodilation and hypotension. Nitrates are contraindicated within 24-48 hours of PDE-5 inhibitor use."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Nitrates: Mechanism of Action & Tolerance",
+  "q": "A 65-year-old woman with stable angina on around-the-clock isosorbide mononitrate reports that her angina episodes have returned despite adherence. Which strategy best restores nitrate efficacy?",
+  "options": {
+   "A": "Add a second long-acting nitrate",
+   "B": "Provide a daily nitrate-free interval of about 10-14 hours",
+   "C": "Double the dose and keep continuous dosing",
+   "D": "Switch from oral to continuous transdermal nitrate"
+  },
+  "correct": "B",
+  "explanation": "Continuous nitrate exposure causes tolerance (depletion of sulfhydryl groups/neurohormonal activation). An eccentric dosing schedule with a nitrate-free interval, often overnight, prevents it."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Statins: HMG-CoA Reductase Inhibition & Side Effects",
+  "q": "A 52-year-old man with LDL of 190 mg/dL is started on atorvastatin. Which mechanism explains the major reduction in serum LDL?",
+  "options": {
+   "A": "Binding of bile acids in the intestinal lumen",
+   "B": "Increased lipoprotein lipase activity",
+   "C": "Upregulation of hepatic LDL receptors after decreased intracellular cholesterol synthesis",
+   "D": "Inhibition of intestinal cholesterol absorption at NPC1L1"
+  },
+  "correct": "C",
+  "explanation": "Statins inhibit HMG-CoA reductase, lowering hepatocyte cholesterol and increasing LDL receptor expression, which enhances LDL clearance. Ezetimibe blocks NPC1L1 and fibrates increase lipoprotein lipase activity."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Statins: HMG-CoA Reductase Inhibition & Side Effects",
+  "q": "A 64-year-old man on simvastatin 80 mg is given clarithromycin for pneumonia. One week later he has diffuse myalgias, dark urine, and a markedly elevated creatine kinase. What is the most likely mechanism of this complication?",
+  "options": {
+   "A": "Induction of CYP2C9 reducing simvastatin clearance",
+   "B": "Direct hepatotoxicity of clarithromycin",
+   "C": "Competition for renal tubular secretion by clarithromycin",
+   "D": "Inhibition of CYP3A4 raising simvastatin levels"
+  },
+  "correct": "D",
+  "explanation": "Macrolides such as clarithromycin inhibit CYP3A4, increasing simvastatin exposure and the risk of myopathy and rhabdomyolysis. Induction would lower, not raise, statin levels."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Statins: HMG-CoA Reductase Inhibition & Side Effects",
+  "q": "A 56-year-old man is hospitalized with an acute myocardial infarction and has no statin allergy. Which lipid-lowering therapy is most appropriate before discharge?",
+  "options": {
+   "A": "Low-intensity statin",
+   "B": "High-intensity statin such as atorvastatin 40-80 mg",
+   "C": "Fenofibrate",
+   "D": "Niacin alone"
+  },
+  "correct": "B",
+  "explanation": "After an acute coronary syndrome, high-intensity statin therapy is recommended irrespective of baseline LDL since it reduces recurrent cardiovascular events. Niacin and fibrates lack comparable outcome benefit."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiplatelets: Aspirin, Clopidogrel, Ticagrelor & Mechanism",
+  "q": "A 60-year-old man takes daily low-dose aspirin for secondary prevention. Why does the antiplatelet effect persist for 7-10 days after the last dose?",
+  "options": {
+   "A": "Aspirin has a half-life of several days",
+   "B": "Aspirin is stored in the dense granules of platelets",
+   "C": "Aspirin irreversibly acetylates COX-1 and platelets cannot synthesize new enzyme",
+   "D": "Aspirin reversibly blocks the P2Y12 receptor"
+  },
+  "correct": "C",
+  "explanation": "Aspirin irreversibly inhibits COX-1, reducing thromboxane A2; anucleate platelets cannot regenerate COX, so function recovers only as new platelets are produced (about 10%/day)."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiplatelets: Aspirin, Clopidogrel, Ticagrelor & Mechanism",
+  "q": "A 66-year-old man receives a drug-eluting stent and clopidogrel. Genotyping reveals CYP2C19 loss-of-function alleles. Why is he at risk for stent thrombosis?",
+  "options": {
+   "A": "Clopidogrel is directly inactivated by CYP2C19",
+   "B": "Clopidogrel requires CYP2C19 for renal elimination",
+   "C": "Clopidogrel acts by inhibiting COX-1 via CYP2C19",
+   "D": "Clopidogrel is a prodrug needing CYP2C19 activation to inhibit P2Y12"
+  },
+  "correct": "D",
+  "explanation": "Clopidogrel is a thienopyridine prodrug converted by hepatic CYP2C19 into an active metabolite that irreversibly blocks P2Y12. Poor metabolizers have reduced platelet inhibition; ticagrelor does not require activation."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiplatelets: Aspirin, Clopidogrel, Ticagrelor & Mechanism",
+  "q": "A 59-year-old man receiving dual antiplatelet therapy after NSTEMI reports dyspnea at rest without wheezing; chest x-ray and echocardiogram are normal. Which drug is most likely responsible?",
+  "options": {
+   "A": "Prasugrel",
+   "B": "Ticagrelor",
+   "C": "Clopidogrel",
+   "D": "Aspirin"
+  },
+  "correct": "B",
+  "explanation": "Ticagrelor, a reversible P2Y12 antagonist, commonly causes dyspnea, thought to be related to adenosine effects. Clopidogrel and prasugrel more typically cause bleeding or (rarely) TTP."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Anticoagulants: Heparin, LMWH, Warfarin & DOACs",
+  "q": "A 55-year-old man receiving unfractionated heparin after surgery has a platelet drop from 250,000 to 80,000/uL on day 6 and develops a new deep venous thrombosis. What is the most appropriate management?",
+  "options": {
+   "A": "Transfuse platelets",
+   "B": "Switch to enoxaparin",
+   "C": "Continue heparin and add warfarin",
+   "D": "Stop all heparin and start argatroban"
+  },
+  "correct": "D",
+  "explanation": "Findings suggest heparin-induced thrombocytopenia, a prothrombotic condition. All heparin (including LMWH) must be stopped and a non-heparin anticoagulant such as argatroban started; warfarin alone is avoided acutely."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Anticoagulants: Heparin, LMWH, Warfarin & DOACs",
+  "q": "A 50-year-old woman started on warfarin without bridging develops painful, well-demarcated skin necrosis of the breasts on day 4. What is the underlying mechanism?",
+  "options": {
+   "A": "Warfarin-induced vasculitis",
+   "B": "Deficiency of factor VII only",
+   "C": "Early depletion of protein C causing a transient hypercoagulable state",
+   "D": "Antibody against platelet factor 4"
+  },
+  "correct": "C",
+  "explanation": "Protein C has a shorter half-life than factors II, IX, and X, so warfarin initially lowers anticoagulant protein C and causes microvascular thrombosis and skin necrosis. This is especially likely in protein C deficiency."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Anticoagulants: Heparin, LMWH, Warfarin & DOACs",
+  "q": "A 74-year-old man with atrial fibrillation on dabigatran presents with life-threatening gastrointestinal bleeding. Which agent is the specific reversal drug?",
+  "options": {
+   "A": "Protamine sulfate",
+   "B": "Andexanet alfa",
+   "C": "Idarucizumab",
+   "D": "Vitamin K"
+  },
+  "correct": "C",
+  "explanation": "Idarucizumab is a monoclonal antibody fragment that binds dabigatran. Andexanet alfa reverses factor Xa inhibitors, protamine reverses heparin, and vitamin K reverses warfarin."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Thrombolytics: tPA, Streptokinase & Indications",
+  "q": "A 64-year-old man has sudden right hemiparesis and aphasia that began 2 hours ago. Noncontrast head CT shows no hemorrhage and BP is 165/95 mmHg. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Intravenous heparin infusion",
+   "B": "Intravenous labetalol to lower BP below 120/80",
+   "C": "Oral aspirin alone",
+   "D": "Intravenous alteplase"
+  },
+  "correct": "D",
+  "explanation": "IV alteplase is indicated for acute ischemic stroke within 4.5 hours of onset if there are no contraindications; BP below 185/110 is acceptable. Heparin does not lyse established clots."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Thrombolytics: tPA, Streptokinase & Indications",
+  "q": "A 58-year-old man with STEMI arrives 2 hours after onset in a hospital without PCI capability. Which history is an absolute contraindication to fibrinolysis?",
+  "options": {
+   "A": "Prior intracranial hemorrhage",
+   "B": "Well-controlled hypertension",
+   "C": "Type 2 diabetes mellitus",
+   "D": "Prior PCI 2 years ago"
+  },
+  "correct": "A",
+  "explanation": "A history of intracranial hemorrhage carries a prohibitive risk of recurrent bleeding with fibrinolytics. Controlled hypertension, diabetes, and remote PCI are not absolute contraindications."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Thrombolytics: tPA, Streptokinase & Indications",
+  "q": "A patient develops severe bleeding after alteplase administration. Which drug is most appropriate to help control the bleeding?",
+  "options": {
+   "A": "Tranexamic acid",
+   "B": "Desmopressin",
+   "C": "Protamine sulfate",
+   "D": "Vitamin K"
+  },
+  "correct": "A",
+  "explanation": "Aminocaproic acid and tranexamic acid are lysine analogs that block plasminogen binding to fibrin and inhibit fibrinolysis. Protamine and vitamin K do not reverse plasmin generation."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bronchodilators: SABA, LABA, SAMA, LAMA Mechanism",
+  "q": "A 20-year-old woman with a severe asthma exacerbation receives repeated albuterol nebulizations and develops tremor, palpitations, and a serum potassium of 2.9 mEq/L. What explains the hypokalemia?",
+  "options": {
+   "A": "Gastrointestinal loss of potassium",
+   "B": "Beta-2 stimulation driving potassium into cells via Na+/K+-ATPase",
+   "C": "Increased renal potassium excretion from aldosterone",
+   "D": "Beta-1 mediated inhibition of renin"
+  },
+  "correct": "B",
+  "explanation": "Beta-2 agonists activate Na+/K+-ATPase, shifting K+ intracellularly, causing transient hypokalemia, tremor, and tachycardia. Total body potassium is unchanged."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bronchodilators: SABA, LABA, SAMA, LAMA Mechanism",
+  "q": "A 70-year-old man with COPD is started on tiotropium. Which describes its mechanism of action?",
+  "options": {
+   "A": "Inhibition of phosphodiesterase-4",
+   "B": "Competitive antagonism of M3 muscarinic receptors in airway smooth muscle",
+   "C": "Inhibition of 5-lipoxygenase",
+   "D": "Stimulation of beta-2 receptors increasing cAMP"
+  },
+  "correct": "B",
+  "explanation": "Tiotropium is a long-acting muscarinic antagonist that blocks acetylcholine-induced bronchoconstriction and mucus secretion. Beta-2 agonists act via Gs and cAMP."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bronchodilators: SABA, LABA, SAMA, LAMA Mechanism",
+  "q": "A physician considers prescribing salmeterol alone for a 25-year-old man with persistent asthma. Which is the best counseling point?",
+  "options": {
+   "A": "Salmeterol has a faster onset than albuterol and should be used for rescue",
+   "B": "LABA should be used as the only rescue inhaler",
+   "C": "LABAs are effective only in COPD",
+   "D": "LABA monotherapy in asthma increases risk of severe exacerbations and should be combined with an ICS"
+  },
+  "correct": "D",
+  "explanation": "LABAs are bronchodilators without anti-inflammatory effect, and monotherapy in asthma is associated with increased asthma-related deaths. They should always be paired with an inhaled corticosteroid."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Inhaled Corticosteroids: Mechanism & Use in Asthma/COPD",
+  "q": "Which is the primary mechanism by which inhaled corticosteroids improve control of persistent asthma?",
+  "options": {
+   "A": "Binding intracellular glucocorticoid receptors to suppress transcription of proinflammatory cytokines",
+   "B": "Directly relaxing smooth muscle via beta-2 receptors",
+   "C": "Blocking histamine H1 receptors on bronchial smooth muscle",
+   "D": "Blocking muscarinic receptors"
+  },
+  "correct": "A",
+  "explanation": "Glucocorticoid-receptor complexes translocate to the nucleus and inhibit transcription factors such as NF-kB, reducing cytokine production and airway inflammation. They do not directly bronchodilate."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Inhaled Corticosteroids: Mechanism & Use in Asthma/COPD",
+  "q": "A 30-year-old man with asthma who uses fluticasone has white, removable plaques on his tongue and buccal mucosa. Which measure could have best prevented this?",
+  "options": {
+   "A": "Taking the dose before meals only",
+   "B": "Rinsing the mouth and using a spacer after inhalation",
+   "C": "Switching to a short-acting beta-agonist",
+   "D": "Adding an oral antihistamine"
+  },
+  "correct": "B",
+  "explanation": "Oropharyngeal candidiasis results from local steroid deposition. Spacers and mouth rinsing after use reduce deposition and risk."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Inhaled Corticosteroids: Mechanism & Use in Asthma/COPD",
+  "q": "A 28-year-old woman has daytime asthma symptoms 4 days per week and nighttime awakenings 2 times per month, controlled poorly with PRN albuterol alone. Which is the most effective long-term controller therapy?",
+  "options": {
+   "A": "Cromolyn sodium",
+   "B": "Regular scheduled albuterol",
+   "C": "Oral theophylline alone",
+   "D": "Inhaled corticosteroid"
+  },
+  "correct": "D",
+  "explanation": "Inhaled corticosteroids are the most effective controller medications for persistent asthma, reducing exacerbations and airway inflammation. Scheduled SABA alone does not treat inflammation."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Leukotriene Modifiers: Montelukast & Zafirlukast",
+  "q": "A 35-year-old woman with asthma and nasal polyps develops wheezing after taking ibuprofen. Which drug class targets the mediators responsible for her symptoms?",
+  "options": {
+   "A": "Anti-IgE antibody only",
+   "B": "Cysteinyl leukotriene receptor antagonist",
+   "C": "Muscarinic agonist",
+   "D": "Selective beta-2 antagonist"
+  },
+  "correct": "B",
+  "explanation": "Aspirin-exacerbated respiratory disease results from COX inhibition shunting arachidonic acid to the 5-lipoxygenase pathway, increasing cysteinyl leukotrienes. Montelukast blocks the CysLT1 receptor."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Leukotriene Modifiers: Montelukast & Zafirlukast",
+  "q": "Which asthma drug acts by inhibiting 5-lipoxygenase and requires monitoring of liver enzymes?",
+  "options": {
+   "A": "Zafirlukast",
+   "B": "Zileuton",
+   "C": "Montelukast",
+   "D": "Omalizumab"
+  },
+  "correct": "B",
+  "explanation": "Zileuton inhibits 5-lipoxygenase, reducing leukotriene synthesis, and can cause hepatotoxicity. Montelukast and zafirlukast antagonize the CysLT1 receptor instead."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Leukotriene Modifiers: Montelukast & Zafirlukast",
+  "q": "A 9-year-old boy with asthma and allergic rhinitis begins montelukast and over the next weeks develops nightmares, irritability, and depressed mood. What is the most appropriate action?",
+  "options": {
+   "A": "Switch to salmeterol monotherapy",
+   "B": "Increase the dose",
+   "C": "Add an SSRI",
+   "D": "Discontinue montelukast"
+  },
+  "correct": "D",
+  "explanation": "Montelukast carries a boxed warning for serious neuropsychiatric events (agitation, depression, sleep disturbance, suicidality). The drug should be stopped when such symptoms arise."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Proton Pump Inhibitors & H2 Blockers: Mechanism & Comparison",
+  "q": "A 45-year-old man with GERD is prescribed omeprazole. Which describes its mechanism?",
+  "options": {
+   "A": "Irreversible inhibition of the H+/K+-ATPase on parietal cells",
+   "B": "Competitive blockade of H2 receptors",
+   "C": "Blockade of M1 muscarinic receptors on parietal cells",
+   "D": "Neutralization of gastric acid"
+  },
+  "correct": "A",
+  "explanation": "PPIs covalently inhibit the final common pathway of acid secretion and are more potent than H2 blockers. H2 blockers competitively reduce histamine-stimulated acid secretion."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Proton Pump Inhibitors & H2 Blockers: Mechanism & Comparison",
+  "q": "A 55-year-old man treated with cimetidine for peptic ulcer disease develops breast enlargement and decreased libido. Which alternative would avoid this adverse effect?",
+  "options": {
+   "A": "Famotidine",
+   "B": "Cimetidine at a lower dose",
+   "C": "Spironolactone",
+   "D": "Ketoconazole"
+  },
+  "correct": "A",
+  "explanation": "Cimetidine has antiandrogenic effects (binds androgen receptors, increases prolactin) and inhibits CYP450. Famotidine lacks these effects."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Proton Pump Inhibitors & H2 Blockers: Mechanism & Comparison",
+  "q": "A 72-year-old woman on omeprazole for 8 years presents with muscle cramps and carpopedal spasm; serum calcium and potassium are low despite supplementation, and magnesium is 0.9 mg/dL. Which is the most likely cause?",
+  "options": {
+   "A": "Primary hyperparathyroidism",
+   "B": "Thiazide-induced hypermagnesemia",
+   "C": "H2-blocker-induced hyperkalemia",
+   "D": "Chronic PPI-induced hypomagnesemia"
+  },
+  "correct": "D",
+  "explanation": "Long-term PPI use can impair intestinal magnesium absorption, causing hypomagnesemia with secondary hypocalcemia and hypokalemia. Other PPI risks include C. difficile infection, fractures, and B12 deficiency."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiemetics: Ondansetron, Metoclopramide, Promethazine",
+  "q": "A 50-year-old woman receiving cisplatin is given high-dose IV ondansetron. Which ECG change is the most concerning adverse effect?",
+  "options": {
+   "A": "Shortened PR interval",
+   "B": "QT prolongation",
+   "C": "ST elevation",
+   "D": "Delta wave"
+  },
+  "correct": "B",
+  "explanation": "Ondansetron is a 5-HT3 antagonist that can prolong the QT interval, particularly at high IV doses or with hypokalemia and hypomagnesemia, risking torsades de pointes."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiemetics: Ondansetron, Metoclopramide, Promethazine",
+  "q": "A 52-year-old woman with diabetic gastroparesis on metoclopramide for 8 months develops lip smacking and involuntary tongue movements. Which mechanism underlies this complication?",
+  "options": {
+   "A": "Muscarinic M1 stimulation",
+   "B": "Serotonin 5-HT3 receptor blockade",
+   "C": "Histamine H1 receptor blockade",
+   "D": "Dopamine D2 receptor blockade in the nigrostriatal pathway"
+  },
+  "correct": "D",
+  "explanation": "Metoclopramide is a D2 antagonist and 5-HT4 agonist prokinetic; chronic use causes tardive dyskinesia, which may be irreversible. Use beyond 12 weeks is discouraged."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiemetics: Ondansetron, Metoclopramide, Promethazine",
+  "q": "An 18-month-old boy with gastroenteritis is vomiting. Why should promethazine be avoided?",
+  "options": {
+   "A": "Risk of fatal respiratory depression in children under 2 years",
+   "B": "Risk of severe hypoglycemia",
+   "C": "Risk of Reye syndrome",
+   "D": "Risk of aplastic anemia"
+  },
+  "correct": "A",
+  "explanation": "Promethazine (H1, D2, and muscarinic antagonist) carries a boxed warning against use in children under 2 due to fatal respiratory depression. Reye syndrome is linked to aspirin."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Laxatives & Antidiarrheals",
+  "q": "A 30-year-old man has fever, abdominal cramping, and bloody diarrhea for 2 days. Which drug should be avoided?",
+  "options": {
+   "A": "Intravenous fluids",
+   "B": "Oral rehydration solution",
+   "C": "Loperamide",
+   "D": "Ciprofloxacin if indicated"
+  },
+  "correct": "C",
+  "explanation": "Loperamide, a peripheral mu-opioid agonist, slows motility and can precipitate toxic megacolon or prolong invasive infections. It is avoided in febrile, bloody diarrhea."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Laxatives & Antidiarrheals",
+  "q": "A 58-year-old man with cirrhosis and hepatic encephalopathy is started on lactulose. How does it lower ammonia?",
+  "options": {
+   "A": "Inhibiting hepatic urea synthesis",
+   "B": "Stimulating bile acid secretion",
+   "C": "Colonic bacteria metabolize it to acids, converting NH3 to trapped NH4+",
+   "D": "Direct renal ammonia excretion"
+  },
+  "correct": "C",
+  "explanation": "Lactulose is acidified in the colon by bacterial metabolism, trapping ammonia as ammonium and promoting its fecal elimination via osmotic catharsis."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Laxatives & Antidiarrheals",
+  "q": "A 62-year-old woman on chronic morphine for cancer pain has persistent constipation despite senna and polyethylene glycol. Which is the most appropriate next agent?",
+  "options": {
+   "A": "Naloxone IV",
+   "B": "Loperamide",
+   "C": "Methylnaltrexone",
+   "D": "Psyllium alone"
+  },
+  "correct": "C",
+  "explanation": "Methylnaltrexone is a peripherally acting mu-opioid antagonist that doesn't cross the blood-brain barrier, so it relieves opioid-induced constipation without reversing analgesia. Naloxone would reverse analgesia."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Aminosalicylates, Corticosteroids & Biologics for IBD",
+  "q": "A 35-year-old man with ulcerative colitis on sulfasalazine develops infertility with a low sperm count. Which is the best management?",
+  "options": {
+   "A": "Add folic acid only",
+   "B": "Stop all therapy",
+   "C": "Switch to mesalamine",
+   "D": "Switch to azathioprine"
+  },
+  "correct": "C",
+  "explanation": "Sulfasalazine's sulfapyridine moiety causes reversible oligospermia; mesalamine (5-ASA) lacks it. Folate supplementation addresses folate deficiency rather than sperm count."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Aminosalicylates, Corticosteroids & Biologics for IBD",
+  "q": "A 28-year-old woman with Crohn disease is to start infliximab. Which test is required before initiation?",
+  "options": {
+   "A": "Screening for latent tuberculosis",
+   "B": "Echocardiogram only",
+   "C": "Serum ceruloplasmin",
+   "D": "Colonoscopic biopsy for H. pylori"
+  },
+  "correct": "A",
+  "explanation": "Anti-TNF agents increase risk of reactivation of latent TB (and hepatitis B), so screening with IGRA or TST (and hepatitis B serology) is required."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Aminosalicylates, Corticosteroids & Biologics for IBD",
+  "q": "A 24-year-old man with mild ileocecal Crohn disease is treated with budesonide instead of prednisone. Why does budesonide cause fewer systemic side effects?",
+  "options": {
+   "A": "It is not absorbed in the gut",
+   "B": "It lacks glucocorticoid receptor binding",
+   "C": "It is a mineralocorticoid agonist",
+   "D": "Extensive first-pass hepatic metabolism"
+  },
+  "correct": "D",
+  "explanation": "Budesonide has high topical potency and about 90% first-pass metabolism, limiting systemic exposure and adrenal suppression."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Insulin Types: Rapid, Short, Intermediate & Long-Acting",
+  "q": "A 22-year-old man with type 1 diabetes wants an insulin to cover meals taken at short notice, onset within 15 minutes. Which is the most appropriate?",
+  "options": {
+   "A": "Insulin lispro",
+   "B": "Insulin glargine",
+   "C": "NPH insulin",
+   "D": "Regular insulin given 60 minutes before meals"
+  },
+  "correct": "A",
+  "explanation": "Lispro, aspart, and glulisine are rapid-acting analogs with onset about 15 minutes and peak 1-2 hours. Glargine is a basal insulin and NPH is intermediate-acting."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Insulin Types: Rapid, Short, Intermediate & Long-Acting",
+  "q": "A 19-year-old with type 1 diabetes presents in diabetic ketoacidosis. Which insulin preparation is given as a continuous IV infusion?",
+  "options": {
+   "A": "Regular insulin",
+   "B": "NPH insulin",
+   "C": "Insulin detemir",
+   "D": "Insulin glargine"
+  },
+  "correct": "A",
+  "explanation": "Only regular (short-acting) insulin is given IV, allowing titration. Long- and intermediate-acting preparations are not given intravenously."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Insulin Types: Rapid, Short, Intermediate & Long-Acting",
+  "q": "A 17-year-old with type 1 diabetes on bedtime NPH insulin has recurrent hypoglycemia at 3 AM. Which change is most appropriate?",
+  "options": {
+   "A": "Replace bedtime NPH with insulin glargine",
+   "B": "Add rapid-acting insulin at bedtime",
+   "C": "Increase the bedtime NPH dose",
+   "D": "Switch to inhaled insulin"
+  },
+  "correct": "A",
+  "explanation": "NPH peaks 4-10 hours after injection, producing nocturnal hypoglycemia. Glargine is relatively peakless and gives steady basal coverage."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Oral Antidiabetics: Metformin, Sulfonylureas, GLP-1 Agonists, SGLT2 Inhibitors, DPP-4 Inhibitors",
+  "q": "Which is the main mechanism of action of metformin?",
+  "options": {
+   "A": "Activating PPAR-gamma only",
+   "B": "Inhibiting intestinal alpha-glucosidase",
+   "C": "Decreased hepatic gluconeogenesis through AMPK activation",
+   "D": "Closing beta-cell K-ATP channels"
+  },
+  "correct": "C",
+  "explanation": "Metformin reduces hepatic glucose production and improves insulin sensitivity. Sulfonylureas close K-ATP channels; acarbose inhibits alpha-glucosidase."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Oral Antidiabetics: Metformin, Sulfonylureas, GLP-1 Agonists, SGLT2 Inhibitors, DPP-4 Inhibitors",
+  "q": "A 55-year-old woman with type 2 diabetes on empagliflozin develops nausea and vomiting after prolonged fasting. Glucose is 180 mg/dL, with anion gap metabolic acidosis and positive ketones. What is the diagnosis?",
+  "options": {
+   "A": "Hypoglycemia",
+   "B": "Hyperosmolar hyperglycemic state",
+   "C": "Euglycemic diabetic ketoacidosis",
+   "D": "Lactic acidosis from metformin"
+  },
+  "correct": "C",
+  "explanation": "SGLT2 inhibitors can precipitate euglycemic DKA, particularly with fasting, illness, or surgery. Treat with insulin and dextrose and stop the drug."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Oral Antidiabetics: Metformin, Sulfonylureas, GLP-1 Agonists, SGLT2 Inhibitors, DPP-4 Inhibitors",
+  "q": "A 45-year-old woman with type 2 diabetes has a family history of medullary thyroid carcinoma and MEN2. Which drug should be avoided?",
+  "options": {
+   "A": "Sitagliptin",
+   "B": "Glipizide",
+   "C": "Liraglutide",
+   "D": "Metformin"
+  },
+  "correct": "C",
+  "explanation": "GLP-1 receptor agonists are contraindicated with a personal or family history of medullary thyroid carcinoma or MEN2 because of C-cell tumor risk in rodents."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Thyroid Drugs: Levothyroxine, Methimazole & PTU",
+  "q": "A 28-year-old woman at 8 weeks of gestation has newly diagnosed Graves disease. Which is the preferred antithyroid drug?",
+  "options": {
+   "A": "Propylthiouracil",
+   "B": "Radioactive iodine",
+   "C": "Levothyroxine",
+   "D": "Methimazole"
+  },
+  "correct": "A",
+  "explanation": "PTU is preferred in the first trimester because methimazole is associated with embryopathy (e.g., aplasia cutis). Radioiodine is contraindicated in pregnancy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Thyroid Drugs: Levothyroxine, Methimazole & PTU",
+  "q": "A 40-year-old woman taking methimazole for Graves disease presents with fever and sore throat. What is the next best step?",
+  "options": {
+   "A": "Increase methimazole",
+   "B": "Continue and prescribe antibiotics",
+   "C": "Start levothyroxine",
+   "D": "Stop the drug and obtain a CBC with differential"
+  },
+  "correct": "D",
+  "explanation": "Agranulocytosis is a rare but serious adverse effect of thionamides. Stop the drug and check the ANC."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Thyroid Drugs: Levothyroxine, Methimazole & PTU",
+  "q": "A 50-year-old woman with hypothyroidism on levothyroxine has persistently elevated TSH. She takes the drug with ferrous sulfate in the morning. What is the best counseling?",
+  "options": {
+   "A": "Separate levothyroxine from iron by about 4 hours",
+   "B": "Take both together with food",
+   "C": "Double the iron dose",
+   "D": "Stop levothyroxine"
+  },
+  "correct": "A",
+  "explanation": "Iron, calcium, and antacids bind levothyroxine and reduce absorption. It should be taken on an empty stomach, spaced from these."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Corticosteroids: Systemic Pharmacology, Steroid Equivalents & Side Effects",
+  "q": "Which has the highest glucocorticoid potency with negligible mineralocorticoid activity?",
+  "options": {
+   "A": "Fludrocortisone",
+   "B": "Dexamethasone",
+   "C": "Prednisone",
+   "D": "Hydrocortisone"
+  },
+  "correct": "B",
+  "explanation": "Dexamethasone is about 25-30 times as potent as hydrocortisone with minimal mineralocorticoid effect. Fludrocortisone has predominantly mineralocorticoid activity."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Corticosteroids: Systemic Pharmacology, Steroid Equivalents & Side Effects",
+  "q": "A 45-year-old woman stops prednisone abruptly after 6 months of therapy. She develops fatigue, vomiting, hypotension, and hypoglycemia. What is the best next step?",
+  "options": {
+   "A": "Intravenous hydrocortisone",
+   "B": "Oral fludrocortisone only",
+   "C": "Intravenous dexamethasone and ACTH",
+   "D": "Observation"
+  },
+  "correct": "A",
+  "explanation": "This is adrenal crisis from HPA suppression. Give IV hydrocortisone with fluids; fludrocortisone is unnecessary because RAAS remains intact."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Corticosteroids: Systemic Pharmacology, Steroid Equivalents & Side Effects",
+  "q": "A 40-year-old man with SLE on high-dose prednisone has groin pain with weight-bearing and limited hip motion; plain radiographs are normal. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Avascular necrosis of the femoral head",
+   "B": "Osteoarthritis",
+   "C": "Septic arthritis",
+   "D": "Paget disease"
+  },
+  "correct": "A",
+  "explanation": "High-dose glucocorticoids are a major cause of osteonecrosis. MRI is the most sensitive test when radiographs are normal."
+ }
+]

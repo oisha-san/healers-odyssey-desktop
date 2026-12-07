@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4c430">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Healer's Odyssey">
+    <meta name="description" content="A lifelong medical study RPG. Level up by studying real medicine.">
+    <title>Healer's Odyssey</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Tone.js SFX -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.min.js"></script>
+    <audio id="bgmAudio" preload="none" style="display:none"></audio>
+</head>
+<body>
+<div id="app" class="app-container">
+
+    <!-- ═══════════════════════════════════════ SIDEBAR ═══════════════════════════════ -->
+    <!-- Mobile sidebar toggle -->
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle navigation">☰</button>
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+
+        <!-- Profile Block -->
+        <div class="profile">
+            <div class="avatar-ring">
+                <img id="pfp" src="https://i.imgur.com/KaLxLtB.png" alt="Character Avatar"
+                     onerror="this.src='https://placehold.co/90x90/1d2026/f4c430?text=⚕️'; this.onerror=null;">
+            </div>
+            <p id="pfp-title" class="profile-level-title">Level 1 Healer</p>
+            <p id="earned-title" class="earned-title">⚕️ Healer in Training</p>
+            <div id="prestige-badge" class="prestige-badge" style="display:none"></div>
+
+            <!-- XP Bar (always visible at top) -->
+            <div class="sidebar-xp-wrap">
+                <div class="sidebar-xp-label">
+                    <span>XP</span>
+                    <span><span id="xp">0</span> / <span id="xpNeeded">110</span></span>
+                </div>
+                <div id="xpBarContainer"><div id="xpBar">0%</div></div>
+            </div>
+
+            <!-- Quick Stats Grid -->
+            <div class="quick-stats-grid">
+                <div class="qs-card">
+                    <span class="qs-icon">⚗️</span>
+                    <span class="qs-val" id="level">1</span>
+                    <span class="qs-label">Level</span>
+                </div>
+                <div class="qs-card">
+                    <span class="qs-icon">✨</span>
+                    <span class="qs-val" id="skill-points">0</span>
+                    <span class="qs-label">SP</span>
+                </div>
+                <div class="qs-card">
+                    <span class="qs-icon">🔥</span>
+                    <span class="qs-val" id="daily-streak">0</span>
+                    <span class="qs-label">Streak</span>
+                </div>
+                <div class="qs-card">
+                    <span class="qs-icon">⭐</span>
+                    <span class="qs-val" id="mastered-count">0</span>
+                    <span class="qs-label">Mastered</span>
+                </div>
+                <div class="qs-card">
+                    <span class="qs-icon">📖</span>
+                    <span class="qs-val" id="questions-total">0</span>
+                    <span class="qs-label">Questions</span>
+                </div>
+                <div class="qs-card">
+                    <span class="qs-icon">🔄</span>
+                    <span class="qs-val" id="reviews-total">0</span>
+                    <span class="qs-label">Reviews</span>
+                </div>
+            </div>
+
+            <!-- Hidden elements still referenced by JS -->
+            <span id="achievements" style="display:none">0</span>
+            <span id="longest-streak" style="display:none">0</span>
+            <span id="reviews-due-count" style="display:none">0</span>
+            <span id="skill-levels-total" style="display:none">0</span>
+            <span id="available-skill-points" style="display:none"></span>
+
+            <!-- Next Specialty Unlock -->
+            <div id="next-specialty-unlock" class="next-specialty-widget"></div>
+
+            <!-- Action Buttons -->
+            <div class="profile-actions">
+                <button id="showStatsBtn" class="profile-action-btn">📊 Stats</button>
+                <button id="dailyStudyBtn" class="profile-action-btn btn-checkin" title="Daily Check-in (Ctrl+D)">☀️ Check-in</button>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="sidebar-nav" id="view-nav">
+            <button class="view-link" data-view="today"><span class="nav-icon">🏠</span>Today</button>
+            <button class="view-link" data-view="study"><span class="nav-icon">🏥</span>Study <span id="reviews-nav-badge" class="nav-badge" style="display:none"></span></button>
+            <button class="view-link" data-view="progress"><span class="nav-icon">📈</span>Progress</button>
+            <button class="view-link" data-view="goals"><span class="nav-icon">🎯</span>Goals</button>
+            <button class="view-link" data-view="settings"><span class="nav-icon">⚙️</span>Settings</button>
+        </nav>
+
+        <!-- Music Player -->
+        <div class="music-player">
+            <div class="music-player-header">
+                <span class="music-player-label">🎵 Music</span>
+                <div class="music-mode-controls">
+                    <button id="shuffleBtn" class="music-mode-btn" title="Shuffle: OFF">🔀</button>
+                    <button id="repeatBtn"  class="music-mode-btn" title="Repeat: OFF">↩</button>
+                </div>
+            </div>
+            <p id="current-track-name" class="current-track-name">No track playing</p>
+            <div class="music-progress-wrap">
+                <span class="music-time" id="music-time-current">0:00</span>
+                <div class="music-progress-bar" id="music-progress-bar" title="Click to seek">
+                    <div class="music-progress-fill" id="music-progress-fill"></div>
+                </div>
+                <span class="music-time" id="music-time-total">--:--</span>
+            </div>
+            <select id="trackSelector" class="track-selector" title="Choose a track"></select>
+            <div class="music-controls">
+                <button id="prevTrackBtn" class="music-ctrl-btn" title="Previous / Restart">⏮</button>
+                <button id="musicToggle" class="music-play-btn" title="Play/Pause">▶ Play</button>
+                <button id="nextTrackBtn" class="music-ctrl-btn" title="Next track">⏭</button>
+            </div>
+            <div class="music-volume-row">
+                <span class="music-vol-icon" id="music-vol-icon">🔊</span>
+                <input type="range" id="music-volume" class="music-vol-slider" min="0" max="100" value="70" title="Volume">
+                <span class="music-vol-label" id="music-vol-label">70%</span>
+            </div>
+        </div>
+
+        <!-- Theme Toggle (bottom) -->
+        <div class="sidebar-footer">
+            <button id="helpBtn" class="theme-toggle-btn" title="Keyboard shortcuts and welcome guide (?)">❓ Help &amp; Shortcuts</button>
+            <button id="themeToggle" class="theme-toggle-btn" title="Toggle Light/Dark Theme">☀️ Light Mode</button>
+        </div>
+
+    </aside>
+
+    <!-- ══════════════════════════════════════ MAIN CONTENT ══════════════════════════ -->
+    
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="main-header" id="main-header">
+            <h1>Healer's Odyssey</h1>
+            <p id="introText">Start with the foundations. Anatomy. Physiology. Biochemistry.</p>
+            <div id="exam-countdown-display" class="exam-countdown" style="display:none"></div>
+        </header>
+
+        <!-- Today's Focus Widget -->
+        <div id="view-title" class="view-title"></div>
+        <div id="goals-summary" class="goals-summary" aria-live="polite"></div>
+        <div id="todays-focus-widget" class="todays-focus-widget">
+            <div class="tf-item"><span class="tf-icon">📚</span><strong id="tf-topics">0</strong><span class="tf-label">Topics</span></div>
+            <div class="tf-item"><span class="tf-icon">❓</span><strong id="tf-questions">0</strong><span class="tf-label">Questions</span></div>
+            <div class="tf-item"><span class="tf-icon">🔄</span><strong id="tf-reviews">0</strong><span class="tf-label">Reviews</span></div>
+            <div class="tf-item"><span class="tf-icon">⏱</span><strong id="tf-focus">0</strong><span class="tf-label">Sessions</span></div>
+            <div class="tf-item tf-xp"><span class="tf-icon">✨</span><strong id="tf-xp">0</strong><span class="tf-label">XP Today</span></div>
+        </div>
+        <div id="weekly-digest-banner" class="weekly-digest-banner" style="display:none"></div>
+        <div id="combo-display" class="combo-display" style="display:none"></div>
+
+        <!-- Case of the Day -->
+        <section id="nextup-section" class="content-section nextup">
+            <h2>🎯 Next up</h2>
+            <div id="nextup-body"></div>
+        </section>
+
+        <section id="daily-case-section" class="content-section daily-case" style="display:none">
+            <h2>📋 Clinical Case of the Day</h2>
+            <div class="daily-case-card">
+                <div class="daily-case-meta">
+                    <span id="daily-case-specialty" class="daily-case-spec"></span>
+                    <span id="daily-case-bonus" class="daily-case-bonus-label"></span>
+                </div>
+                <p id="daily-case-title" class="daily-case-title"></p>
+                <button id="daily-case-btn">📖 Study Now (3× XP)</button>
+            </div>
+        </section>
+
+        <!-- Focus Timer -->
+        <section id="focus-timer-section" class="content-section">
+            <h2>⏱ Focus Timer</h2>
+
+            <!-- Study Plan Setup -->
+            <div class="focus-plan-setup" id="focus-plan-setup">
+                <p class="section-desc">Set a study goal and the timer handles the rest — 25 min sessions with 5 min breaks.</p>
+                <div class="focus-plan-row">
+                    <label>Study goal:</label>
+                    <div class="focus-plan-inputs">
+                        <select id="focus-plan-hours">
+                            <option value="0">0 h</option>
+                            <option value="1">1 h</option>
+                            <option value="2">2 h</option>
+                            <option value="3">3 h</option>
+                            <option value="4">4 h</option>
+                            <option value="5">5 h</option>
+                            <option value="6">6 h</option>
+                        </select>
+                        <select id="focus-plan-mins">
+                            <option value="0">0 min</option>
+                            <option value="25">25 min</option>
+                            <option value="50">50 min</option>
+                        </select>
+                    </div>
+                    <button id="focus-plan-btn" class="btn-info">▶ Start Plan</button>
+                    <button id="focus-single-btn" class="btn-ghost">Single Session</button>
+                </div>
+                <div id="focus-plan-preview" class="focus-plan-preview" style="display:none"></div>
+            </div>
+
+            <!-- Active Timer -->
+            <div class="focus-timer-layout">
+                <div id="focus-timer-display" class="focus-timer-countdown">25:00</div>
+                <div class="focus-timer-info">
+                    <p id="focus-session-label">25 minutes of deep, uninterrupted study.</p>
+                    <p id="focus-plan-progress" class="focus-plan-progress" style="display:none"></p>
+                    <p class="focus-timer-total">Sessions: <strong id="focus-sessions-count">0</strong> &nbsp;·&nbsp; Total: <strong id="total-study-mins">0</strong></p>
+                </div>
+                <div class="focus-timer-btns">
+                    <button id="focus-timer-btn">▶ Start</button>
+                    <button id="focus-reset-btn" style="display:none">↺ Reset</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Heatmap -->
+        <section id="analytics-section" class="content-section">
+            <h2>📊 Analytics</h2>
+            <div id="analytics-body"></div>
+        </section>
+
+        <section id="heatmap-section" class="content-section">
+            <h2>📅 Study Calendar</h2>
+            <!-- renderHeatmap() builds the full calendar here -->
+        </section>
+
+        <!-- Add Questions (Actions) -->
+        <section id="actions-section" class="content-section">
+            <h2>⚡ Add Questions</h2>
+            <div class="action-group">
+                <label for="questions">Questions solved today:</label>
+                <input type="number" id="questions" min="1" placeholder="e.g. 20">
+                <button id="add-questions-btn">+ Add XP</button>
+            </div>
+            <div class="weak-spots-row">
+                <button id="weak-spots-btn" class="weak-spots-btn">🔴 Weak Spots Quiz</button>
+                <span id="weak-spots-count" class="weak-spots-count"></span>
+            </div>
+        </section>
+
+        <!-- Daily Tasks -->
+        <section id="daily-tasks-section" class="content-section daily-tasks">
+            <h2>✅ Daily Tasks <span id="dailyTasksDate" class="section-subtitle"></span></h2>
+            <ul id="dailyTaskList"></ul>
+        </section>
+
+        <!-- Monthly Challenges -->
+        <section id="monthly-tasks-section" class="content-section monthly-tasks">
+            <h2>🌟 Monthly Challenges <span id="monthlyTasksDate" class="section-subtitle"></span></h2>
+            <ul id="monthlyTaskList"></ul>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills-section" class="content-section">
+            <h2>✨ Skills</h2>
+            <p class="section-desc">Spend Skill Points to permanently enhance your study abilities. Skills grow stronger as you invest more. You earn 1 SP per level-up.</p>
+
+            <div class="skill-tier-label">⚗️ Tier I — The Fundamentals</div>
+            <div class="skill-tree">
+
+                <!-- Scholar's Focus (XP Boost) -->
+                <div class="skill-item" data-skill-type="xp">
+                    <div class="skill-icon-wrap skill-icon-gold">🎯</div>
+                    <div class="skill-desc">
+                        <div class="skill-name-row">
+                            <strong>Scholar's Focus</strong>
+                            <span class="skill-level-badge">Lv <span class="skill-level" id="xp-boost-level">0</span>/10</span>
+                        </div>
+                        <span class="skill-flavor">"Your mind sharpens. Each lesson burns deeper into memory."</span>
+                        <span class="skill-effect" id="xp-boost-effect">+0% XP from all sources</span>
+                    </div>
+                    <button id="buy-xp-boost-btn" data-skill="xpBoost" data-base-cost="1" data-max-level="10">
+                        ↑ Upgrade <span class="skill-cost">(1 SP)</span>
+                    </button>
+                </div>
+
+                <!-- Iron Memory (Review Mastery) -->
+                <div class="skill-item" data-skill-type="review">
+                    <div class="skill-icon-wrap skill-icon-green">🔗</div>
+                    <div class="skill-desc">
+                        <div class="skill-name-row">
+                            <strong>Iron Memory</strong>
+                            <span class="skill-level-badge">Lv <span class="skill-level" id="review-mastery-level">0</span>/10</span>
+                        </div>
+                        <span class="skill-flavor">"Repetition forges unbreakable chains of recall."</span>
+                        <span class="skill-effect" id="review-mastery-effect">+0 XP per completed review</span>
+                    </div>
+                    <button id="buy-review-mastery-btn" data-skill="reviewMastery" data-base-cost="1" data-max-level="10">
+                        ↑ Upgrade <span class="skill-cost">(1 SP)</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="skill-tier-label">⚡ Tier II — Power Abilities</div>
+            <div class="skill-tree">
+
+                <!-- Momentum (was Study Burst) -->
+                <div class="skill-item" data-skill-type="burst">
+                    <div class="skill-icon-wrap skill-icon-orange">🔥</div>
+                    <div class="skill-desc">
+                        <div class="skill-name-row">
+                            <strong>Momentum</strong>
+                            <span class="skill-level-badge">Lv <span class="skill-level" id="study-burst-level">0</span>/10</span>
+                        </div>
+                        <span class="skill-flavor">"Your streak becomes power. Every day you study, it compounds."</span>
+                        <span class="skill-effect" id="study-burst-effect">Streak XP bonus: 0% (invest SP to activate)</span>
+                    </div>
+                    <button id="buy-study-burst-btn" data-skill="studyBurst" data-base-cost="2" data-max-level="10">
+                        ↑ Upgrade <span class="skill-cost">(2 SP)</span>
+                    </button>
+                </div>
+
+                <!-- Deep Understanding (was Efficient Learner) -->
+                <div class="skill-item" data-skill-type="efficient">
+                    <div class="skill-icon-wrap skill-icon-purple">💡</div>
+                    <div class="skill-desc">
+                        <div class="skill-name-row">
+                            <strong>Deep Understanding</strong>
+                            <span class="skill-level-badge">Lv <span class="skill-level" id="efficient-learner-level">0</span>/5</span>
+                        </div>
+                        <span class="skill-flavor">"Honesty is power. When you truly know something, it rewards you more."</span>
+                        <span class="skill-effect" id="efficient-learner-effect">+0% XP bonus for 🟢 Solid ratings</span>
+                    </div>
+                    <button id="buy-efficient-learner-btn" data-skill="efficientLearner" data-base-cost="3" data-max-level="5">
+                        ↑ Upgrade <span class="skill-cost">(3 SP)</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="skill-tier-label">⏳ Tier III — Mastery of Time</div>
+            <div class="skill-tree">
+
+                <!-- Time Compression (Accelerated Recall) -->
+                <div class="skill-item" data-skill-type="recall">
+                    <div class="skill-icon-wrap skill-icon-blue">⏩</div>
+                    <div class="skill-desc">
+                        <div class="skill-name-row">
+                            <strong>Time Compression</strong>
+                            <span class="skill-level-badge">Lv <span class="skill-level" id="accelerated-recall-level">0</span>/10</span>
+                        </div>
+                        <span class="skill-flavor">"You process information faster than others. The interval between reviews shrinks."</span>
+                        <span class="skill-effect" id="accelerated-recall-effect">0% shorter review intervals</span>
+                    </div>
+                    <button id="buy-accelerated-recall-btn" data-skill="acceleratedRecall" data-base-cost="2" data-max-level="10">
+                        ↑ Upgrade <span class="skill-cost">(2 SP)</span>
+                    </button>
+                </div>
+
+                <!-- Flow State (Focus Mastery) -->
+                <div class="skill-item" data-skill-type="focus">
+                    <div class="skill-icon-wrap skill-icon-teal">⏱</div>
+                    <div class="skill-desc">
+                        <div class="skill-name-row">
+                            <strong>Flow State</strong>
+                            <span class="skill-level-badge">Lv <span class="skill-level" id="focus-mastery-level">0</span>/8</span>
+                        </div>
+                        <span class="skill-flavor">"Deep focus is not just concentration — it's entering another state of mind entirely."</span>
+                        <span class="skill-effect" id="focus-mastery-effect">+0 XP per Focus Session completed</span>
+                    </div>
+                    <button id="buy-focus-mastery-btn" data-skill="focusMastery" data-base-cost="2" data-max-level="8">
+                        ↑ Upgrade <span class="skill-cost">(2 SP)</span>
+                    </button>
+                </div>
+
+                <!-- Quiz Insight -->
+                <div class="skill-item" data-skill-type="quiz">
+                    <div class="skill-icon-wrap skill-icon-teal">🧠</div>
+                    <div class="skill-desc">
+                        <div class="skill-name-row">
+                            <strong>Quiz Insight</strong>
+                            <span class="skill-level-badge">Lv <span class="skill-level" id="quiz-insight-level">0</span>/5</span>
+                        </div>
+                        <span class="skill-flavor">"Every question answered is a lesson earned — the right ones pay you back."</span>
+                        <span class="skill-effect" id="quiz-insight-effect">+0 XP per correct quiz answer</span>
+                    </div>
+                    <button id="buy-quiz-insight-btn" data-skill="quizInsight" data-base-cost="2" data-max-level="5">
+                        ↑ Upgrade <span class="skill-cost">(2 SP)</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="skill-sp-display">
+                <span class="skill-sp-label">Available SP:</span>
+                <span class="skill-sp-value" id="skills-sp-available">0</span>
+                <span class="skill-sp-hint">Earn more by leveling up</span>
+            </div>
+        </section>
+
+        <!-- Specialties -->
+        <section id="planner-section" class="content-section">
+            <h2>🗓️ Weekly Plan</h2>
+            <div id="planner-body"></div>
+        </section>
+
+        <section id="specialties-section" class="content-section specialties">
+            <h2>🏥 Specialties</h2>
+            <div class="search-container">
+                <input type="search" id="specialtySearchInput" placeholder="🔍 Search diseases and topics...">
+                <button id="clearSearchBtn" style="display:none">✕</button>
+            </div>
+            <div id="specialties-container"><div id="specialties"></div></div>
+        </section>
+
+        <!-- Quest Log -->
+        
+
+        <!-- Achievements -->
+        <section id="achievements-section" class="content-section achievement-log">
+            <h2>🏆 Achievements</h2>
+            <ul id="achievementList"></ul>
+        </section>
+
+        <!-- Boss Battles -->
+        <section id="boss-section" class="content-section">
+            <h2>⚔️ Boss Battles</h2>
+            <p class="section-desc">Five legendary examinations unlock automatically as you level up. Each is a one-time permanent challenge — win or lose, it's recorded forever.</p>
+            <div id="boss-battles-list"></div>
+        </section>
+
+        <section id="quests-section" class="content-section quest-log">
+            <h2>📜 Journey Log <span id="questToggleIndicator">►</span></h2>
+            <p class="section-desc">A running diary of everything you do. Click to expand.</p>
+            <ul id="questList"></ul>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews-section" class="content-section review-checklist">
+            <h2>🔄 Review Checklist</h2>
+            <p class="section-desc">Topics due for spaced-repetition review — most overdue first.</p>
+            <ul id="reviewList"></ul>
+        </section>
+
+        <!-- Quiz Center -->
+        <section id="quiz-center-section" class="content-section">
+            <h2>🧪 Quiz Center</h2>
+            <p class="section-desc">Timed blocks, mistakes-only practice, and your Mistake Notebook.</p>
+            <div id="quiz-center"></div>
+        </section>
+
+        <!-- My Notes -->
+        <section id="notes-section" class="content-section">
+            <h2>📝 My Notes</h2>
+            <p class="section-desc">All your study notes in one place. Click any note to edit it.</p>
+            <div class="notes-controls">
+                <input type="text" id="notes-search" placeholder="Search notes…" style="flex:1;margin:0">
+                <span id="notes-count" class="notes-count-badge"></span>
+            </div>
+            <div id="notes-list"></div>
+        </section>
+
+        <!-- Settings -->
+        <section id="settings-section" class="content-section settings">
+            <h2>⚙️ Settings</h2>
+
+            <!-- ── Row 1: Study & Progress ───────────────── -->
+            <div class="settings-grid">
+
+                <!-- Exam Countdown -->
+                <div class="setting-card">
+                    <div class="setting-card-header">
+                        <span class="setting-card-icon">📅</span>
+                        <div>
+                            <div class="setting-card-title">Exam Countdown</div>
+                            <div class="setting-card-sub">Displays a countdown in the header</div>
+                        </div>
+                    </div>
+                    <div class="setting-card-body">
+                        <div class="setting-field-row">
+                            <input type="text"  id="examNameInput" placeholder="Exam name (e.g. USMLE Step 1)">
+                        </div>
+                        <div class="setting-field-row">
+                            <input type="date"  id="examDateInput">
+                        </div>
+                        <div class="setting-btn-row">
+                            <button id="setExamBtn"   class="btn-info">Set</button>
+                            <button id="clearExamBtn" class="btn-ghost">Clear</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Streak Freezes -->
+                <div class="setting-card">
+                    <div class="setting-card-header">
+                        <span class="setting-card-icon">❄️</span>
+                        <div>
+                            <div class="setting-card-title">Streak Freezes</div>
+                            <div class="setting-card-sub">Auto-protects your streak on missed days · Max 3</div>
+                        </div>
+                    </div>
+                    <div class="setting-card-body">
+                        <div style="font-size:1.8em;margin-bottom:10px" id="streak-freeze-display">—</div>
+                        <div class="setting-btn-row">
+                            <button id="buyStreakFreezeBtn" class="btn-info">Buy Freeze · 10 SP</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Reminders -->
+                <div class="setting-card">
+                    <div class="setting-card-header">
+                        <span class="setting-card-icon">🔔</span>
+                        <div>
+                            <div class="setting-card-title">Review Reminders</div>
+                            <div class="setting-card-sub">Browser notification when reviews are due</div>
+                        </div>
+                    </div>
+                    <div class="setting-card-body">
+                        <div class="setting-btn-row">
+                            <button id="enableNotificationsBtn" class="btn-info">Enable Reminders</button>
+                        </div>
+                        <p id="notification-status" class="setting-status" style="margin-top:8px"></p>
+                    </div>
+                </div>
+
+                <!-- Prestige -->
+                <div class="setting-card setting-card-prestige">
+                    <div class="setting-card-header">
+                        <span class="setting-card-icon">⚜</span>
+                        <div>
+                            <div class="setting-card-title">Prestige</div>
+                            <div class="setting-card-sub">Reach Level 102 · +15% XP forever · Max 5</div>
+                        </div>
+                    </div>
+                    <div class="setting-card-body">
+                        <p style="font-size:0.82em;color:var(--text-3);margin-bottom:10px;line-height:1.5">Keep topics, notes, achievements & streak. Reset level &amp; skills.</p>
+                        <span id="prestige-status" class="setting-status" style="display:block;margin-bottom:8px"></span>
+                        <div class="setting-btn-row">
+                            <button id="prestigeBtn" class="btn-purple">⚜ Prestige Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ── Anki Integration (full-width) ─────────── -->
+            <div class="setting-card setting-card-full">
+                <div class="setting-card-header">
+                    <span class="setting-card-icon">📇</span>
+                    <div>
+                        <div class="setting-card-title">Anki Integration</div>
+                        <div class="setting-card-sub">Sync Anki reviews as questions &amp; XP · Requires AnkiConnect plugin</div>
+                    </div>
+                </div>
+                <div class="setting-card-body">
+                    <details class="setting-details">
+                        <summary>Setup instructions</summary>
+                        <ol style="margin:8px 0 0 18px;line-height:2;font-size:0.85em;color:var(--text-2)">
+                            <li>Install <a href="https://ankiweb.net/shared/info/2055492159" target="_blank">AnkiConnect plugin</a> (code: <strong>2055492159</strong>)</li>
+                            <li>Anki → Tools → Add-ons → AnkiConnect → Config → add your site URL to <code>webCorsOriginList</code> → restart Anki</li>
+                            <li>Keep Anki open, then click Test Connection</li>
+                        </ol>
+                    </details>
+                    <div class="setting-btn-row" style="margin-top:12px">
+                        <button id="ankiTestBtn" class="btn-purple">🔌 Test Connection</button>
+                        <button id="ankiSyncBtn" disabled class="btn-success">📥 Sync Now</button>
+                        <select id="ankiSyncInterval" style="margin:0;width:auto;font-size:0.85em">
+                            <option value="0">No auto-sync</option>
+                            <option value="5">Every 5 min</option>
+                            <option value="15" selected>Every 15 min</option>
+                            <option value="30">Every 30 min</option>
+                        </select>
+                    </div>
+                    <p id="anki-status" class="setting-status" style="margin-top:8px"></p>
+                </div>
+            </div>
+
+            <!-- ── Cloud Sync (full-width) ────────────────── -->
+            <div class="setting-card setting-card-full">
+                <div class="setting-card-header">
+                    <span class="setting-card-icon">☁️</span>
+                    <div>
+                        <div class="setting-card-title">Cloud Sync</div>
+                        <div class="setting-card-sub">Sync save across devices via <a href="https://jsonbin.io" target="_blank">JSONBin.io</a> (free)</div>
+                    </div>
+                </div>
+                <div class="setting-card-body">
+                    <div class="setting-field-row">
+                        <input type="password" id="cloudApiKeyInput" placeholder="JSONBin Master Key…" autocomplete="off" style="flex:1">
+                    </div>
+                    <div class="cloud-sync-row" id="cloud-bin-row" style="display:none;margin-bottom:8px">
+                        <label style="font-size:0.82em;color:var(--text-3);white-space:nowrap">Bin ID:</label>
+                        <span id="cloudBinIdDisplay" class="cloud-bin-id-display">—</span>
+                        <button id="copyBinIdBtn" class="cloud-small-btn">📋</button>
+                    </div>
+                    <div class="setting-btn-row">
+                        <button id="cloudSetupBtn">🔑 Connect</button>
+                        <button id="cloudSaveBtn" disabled>☁️ Save</button>
+                        <button id="cloudLoadBtn" disabled>📥 Load</button>
+                    </div>
+                    <p id="cloud-sync-status" class="cloud-sync-status" style="margin-top:8px"></p>
+                </div>
+            </div>
+
+            <!-- ── Danger zone ───────────────────────────── -->
+            <div class="setting-card setting-card-full setting-card-danger">
+                <div class="setting-card-header">
+                    <span class="setting-card-icon">🗄️</span>
+                    <div>
+                        <div class="setting-card-title">Data &amp; Reset</div>
+                        <div class="setting-card-sub">Export your save or wipe all progress</div>
+                    </div>
+                </div>
+                <div class="setting-card-body">
+                    <div class="setting-btn-row">
+                        <button id="importExportBtn">📤 Import / Export</button>
+                        <button id="resetBtn" class="danger-button">🗑 Reset All Progress</button>
+                    </div>
+                    <p class="music-credit" style="margin-top:14px;font-size:0.75em;color:var(--text-3)">
+                        Music: <a href="https://www.scottbuckley.com.au" target="_blank">Scott Buckley</a> (CC BY 4.0) ·
+                        <a href="https://incompetech.com" target="_blank">Kevin MacLeod</a> (CC BY 3.0)
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<!-- Modals -->
+<div id="resetModal" class="modal">
+    <div class="modal-content">
+        <span id="closeResetModal" class="close">&times;</span>
+        <div style="text-align:center">
+            <div style="font-size:3em;margin-bottom:12px">⚠️</div>
+            <h2 style="color:var(--error)">Reset Everything?</h2>
+            <p style="color:var(--text-muted);margin-bottom:20px">This will permanently erase all your progress, levels, achievements, and study history. This cannot be undone.</p>
+            <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+                <button id="confirmReset" class="danger-button">Yes, Reset All Progress</button>
+                <button id="cancelReset" class="btn-ghost">Cancel</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="notificationModal" class="modal notification-modal">
+    <div class="modal-content">
+        <span id="closeNotificationModal" class="close">&times;</span>
+        <p id="notificationMessage"></p>
+        <button id="okNotificationModalBtn" style="display:none;margin-top:15px">OK</button>
+    </div>
+</div>
+
+<div id="statsModal" class="modal">
+    <div class="modal-content">
+        <span id="closeStatsModal" class="close">&times;</span>
+        <h2>📊 Your Statistics</h2>
+        <div id="stats-content"></div>
+    </div>
+</div>
+
+<div id="importExportModal" class="modal">
+    <div class="modal-content">
+        <span id="closeImportExportModal" class="close">&times;</span>
+        <h2>📤 Import / Export Progress</h2>
+        <p style="color:var(--text-muted);margin-bottom:12px">Copy this text to back up your save. Paste it here and click Import to restore on another device.</p>
+        <textarea id="importExportData" rows="8"></textarea>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+            <button id="copyExportDataBtn">📋 Copy to Clipboard</button>
+            <button id="importDataBtn" class="btn-success">📥 Import (Overwrites Current)</button>
+        </div>
+    </div>
+</div>
+
+<div class="celebration"><div id="celebration-content"></div></div>
+<div id="toast-container"></div>
+<script src="script.js"></script>
+</body>
+</html>

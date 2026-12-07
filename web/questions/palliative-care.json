@@ -1,0 +1,722 @@
+{
+ "specialty": "Palliative Care",
+ "questions": [
+  {
+   "id": "q_d22a0f57",
+   "topics": [],
+   "q": "A 72-year-old man with end-stage COPD has severe dyspnoea at rest despite maximal bronchodilator therapy. He is not on opioids. What is the most evidence-based pharmacological treatment for refractory dyspnoea?",
+   "options": {
+    "A": "High-flow oxygen",
+    "B": "Low-dose oral morphine",
+    "C": "Nebulised furosemide",
+    "D": "Midazolam"
+   },
+   "correct": "B",
+   "explanation": "Opioids for dyspnoea: low-dose oral morphine (2.5-5 mg 4-hourly in opioid-naive patients) reduces the sensation of breathlessness without significant respiratory depression in COPD. Multiple RCTs support this. Oxygen only helps if patient is hypoxic — high-flow O2 does not relieve dyspnoea in normoxic patients and may worsen hypercapnia."
+  },
+  {
+   "id": "q_b784265d",
+   "topics": [],
+   "q": "A 65-year-old woman with metastatic breast cancer reports pain 7/10 despite regular paracetamol and ibuprofen. She has no renal dysfunction. According to the WHO analgesic ladder, what is the appropriate next step?",
+   "options": {
+    "A": "Add codeine (weak opioid — step 2)",
+    "B": "Start strong opioid directly (morphine)",
+    "C": "Add gabapentin",
+    "D": "Increase paracetamol dose"
+   },
+   "correct": "A",
+   "explanation": "WHO analgesic ladder Step 2: weak opioids (codeine, tramadol, dihydrocodeine) plus non-opioids ± adjuvants. If pain is mild-moderate (3-6/10) and not controlled on step 1, move to step 2 before strong opioids. However, current guidelines increasingly support moving directly to low-dose strong opioids (step 3) if step 1 fails, particularly for cancer pain."
+  },
+  {
+   "id": "q_dde6db3b",
+   "topics": [],
+   "q": "A 55-year-old man with pancreatic cancer has continuous background pain controlled on morphine 30 mg oral twice daily. He reports 'breakthrough' pain 2-3 times per day, each lasting 20-30 minutes. What is the appropriate breakthrough dose?",
+   "options": {
+    "A": "5 mg (1/6 of total daily dose)",
+    "B": "15 mg (1/4 of total daily dose)",
+    "C": "30 mg (equal to one regular dose)",
+    "D": "2 mg (lowest available)"
+   },
+   "correct": "A",
+   "explanation": "Breakthrough (rescue) dose = 1/6 of total 24-hour opioid dose. Total 24h morphine = 60 mg. 60 ÷ 6 = 10 mg. The correct answer here is the closest — 1/6 of total daily dose. Available as immediate-release morphine. If needing >3-4 breakthrough doses/day, increase background dose."
+  },
+  {
+   "id": "q_648c1eaf",
+   "topics": [
+    "Bone Pain: NSAIDs, Radiotherapy & Bisphosphonates/Denosumab"
+   ],
+   "q": "A 68-year-old man with COPD and advanced prostate cancer has severe bone pain (8/10), already on regular paracetamol. WHO analgesic ladder next step?",
+   "options": {
+    "A": "Add ibuprofen",
+    "B": "Start strong opioid (oral morphine 5 mg four-hourly) ± adjuvants",
+    "C": "Add codeine 30 mg first",
+    "D": "Increase paracetamol to 2g QDS"
+   },
+   "correct": "B",
+   "explanation": "WHO ladder step 3: strong opioid for severe pain (6+/10). Evidence supports skipping step 2 for severe cancer pain. Morphine 5 mg 4-hourly (30 mg/24h) is the starting dose in opioid-naive patients. Adjuvants (bisphosphonates) for bone pain.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_984b5ed8",
+   "topics": [],
+   "q": "A 72-year-old on oral morphine 60 mg/day is converted to a syringe driver. Equivalent subcutaneous dose?",
+   "options": {
+    "A": "60 mg/24h SC",
+    "B": "30 mg/24h SC (oral:SC ratio 2:1)",
+    "C": "120 mg/24h SC",
+    "D": "10 mg/24h SC"
+   },
+   "correct": "B",
+   "explanation": "Oral to SC morphine = 2:1 (oral bioavailability ~33%). 60 mg oral = 30 mg SC/24h. Breakthrough SC dose = 1/6 of total 24h SC dose = 5 mg PRN. Diamorphine (UK): oral morphine to SC diamorphine = 3:1."
+  },
+  {
+   "id": "q_42380d3d",
+   "topics": [],
+   "q": "A 65-year-old with NSCLC develops confusion, agitation, and myoclonus on oral morphine 200 mg/day. eGFR has dropped to 22. Most likely cause?",
+   "options": {
+    "A": "Brain metastasis",
+    "B": "Opioid-induced neurotoxicity from M6G accumulation in renal failure",
+    "C": "Hypercalcaemia",
+    "D": "Serotonin syndrome"
+   },
+   "correct": "B",
+   "explanation": "Morphine-6-glucuronide (M6G) accumulates in renal failure → confusion, myoclonus, hyperalgesia. Management: opioid rotation to fentanyl or alfentanil (renally safer), hydration. Do NOT increase opioid dose."
+  },
+  {
+   "id": "q_a974a575",
+   "topics": [],
+   "q": "A 55-year-old woman with metastatic pancreatic cancer has nausea unresponsive to metoclopramide, with partial bowel obstruction. Most appropriate antiemetic?",
+   "options": {
+    "A": "Higher dose metoclopramide",
+    "B": "Cyclizine via syringe driver",
+    "C": "Ondansetron alone",
+    "D": "Lorazepam"
+   },
+   "correct": "B",
+   "explanation": "Prokinetics (metoclopramide) are contraindicated in obstruction — stimulate peristalsis against obstruction. Use cyclizine (H1/muscarinic) or haloperidol for mechanical obstruction nausea. Add octreotide and hyoscine to reduce secretions."
+  },
+  {
+   "id": "q_4d055448",
+   "topics": [],
+   "q": "A dying patient's family wants antibiotics for a chest infection. Patient clearly stated comfort care only. How to respond?",
+   "options": {
+    "A": "Start antibiotics to satisfy the family",
+    "B": "Explain that antibiotics may not improve comfort and that comfort-focused care aligns with the patient's wishes",
+    "C": "Call ethics committee",
+    "D": "Give a single dose as a compromise"
+   },
+   "correct": "B",
+   "explanation": "The patient's expressed wish for comfort care takes precedence (autonomy). Antibiotics rarely improve quality of life in the dying phase. Symptom management (antipyretics, secretion control) addresses infection symptoms."
+  },
+  {
+   "id": "q_60625251",
+   "topics": [],
+   "q": "A dying patient has Cheyne-Stokes breathing and noisy secretions. Most appropriate management?",
+   "options": {
+    "A": "NG tube for hydration",
+    "B": "Vigorous airway suction",
+    "C": "Repositioning + hyoscine butylbromide or glycopyrronium; reassure family",
+    "D": "IV furosemide"
+   },
+   "correct": "C",
+   "explanation": "Anti-secretory agents (hyoscine butylbromide 20 mg SC/4h or glycopyrronium) reduce secretion production. Do NOT suction (causes distress). Cheyne-Stokes breathing is normal in dying. Families need explanation and reassurance."
+  },
+  {
+   "id": "q_c1dc3258",
+   "topics": [],
+   "q": "A valid and applicable ADRT (Advance Decision to Refuse Treatment) from a now-incapacitated patient. Its legal status?",
+   "options": {
+    "A": "Advisory only — clinicians can override",
+    "B": "Legally binding if valid and applicable — clinicians must respect it",
+    "C": "Requires family consent to enact",
+    "D": "Only applies to CPR"
+   },
+   "correct": "B",
+   "explanation": "MCA 2005: a valid, applicable ADRT is legally binding. Clinicians who override a valid ADRT may face criminal liability. The patient's right to refuse any treatment is absolute when competent."
+  },
+  {
+   "id": "q_bb3a537d",
+   "topics": [],
+   "q": "A 60-year-old with terminal mesothelioma has severe refractory breathlessness (NRS 8/10) despite optimal treatment and SpO2 96%. Evidence-based pharmacological intervention?",
+   "options": {
+    "A": "High-flow oxygen 60%",
+    "B": "Nebulised morphine",
+    "C": "Low-dose systemic opioids",
+    "D": "IV midazolam alone"
+   },
+   "correct": "C",
+   "explanation": "Low-dose systemic opioids are the only pharmacologically evidence-based treatment for refractory breathlessness in advanced illness. Oxygen only helps if hypoxic (SpO2 <88-92%). Nebulised morphine has no evidence."
+  },
+  {
+   "id": "q_a5c8b6c3",
+   "topics": [],
+   "q": "A 65-year-old man with bowel cancer has massive hepatomegaly causing refractory hiccups for 3 days, severely affecting sleep and quality of life. First-line pharmacological treatment?",
+   "options": {
+    "A": "Metoclopramide",
+    "B": "Haloperidol (low dose) or chlorpromazine — dopamine antagonists reduce hiccup reflex arc",
+    "C": "Morphine dose increase",
+    "D": "Ondansetron"
+   },
+   "correct": "B",
+   "explanation": "Refractory hiccups in palliative care: caused by diaphragmatic irritation (hepatomegaly, ascites, gastric distension), CNS disease, or metabolic causes. Haloperidol 1.5-3 mg PO nocte (or chlorpromazine 25-50 mg TDS) — most evidence. Metoclopramide may help if gastroparesis. Baclofen (10-20 mg TDS) is an alternative. Non-pharmacological: carbon dioxide rebreathing, pharyngeal stimulation. Persistent hiccups severely impair QoL and should be treated proactively in palliative care."
+  },
+  {
+   "id": "q_1824e05c",
+   "topics": [
+    "Bone Pain: NSAIDs, Radiotherapy & Bisphosphonates/Denosumab"
+   ],
+   "q": "A 70-year-old woman with breast cancer metastases to bone has a corrected calcium of 3.2 mmol/L (normal <2.65). She has nausea, confusion, and constipation. Management?",
+   "options": {
+    "A": "Oral calcium supplements",
+    "B": "IV 0.9% saline rehydration followed by IV bisphosphonate (zoledronate 4 mg) once rehydrated",
+    "C": "Furosemide as first-line",
+    "D": "Oral bisphosphonate only"
+   },
+   "correct": "B",
+   "explanation": "Hypercalcaemia of malignancy (HCM): most common metabolic emergency in cancer (PTHrP mediated in most solid tumours; osteolysis from myeloma/metastases). Symptoms: 'moans, groans, bones, psychic overtones' — nausea, constipation, bone pain, confusion. Treatment: IV saline rehydration (2-4L/24h) → IV zoledronate 4 mg (most potent bisphosphonate, onset 2-4 days, lasts 3-4 weeks) or denosumab (for refractory cases). Furosemide: historical, rarely used now. Cinacalcet for PTH-mediated.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_48d97b95",
+   "topics": [
+    "Bone Pain: NSAIDs, Radiotherapy & Bisphosphonates/Denosumab"
+   ],
+   "q": "A 65-year-old man with metastatic prostate cancer has severe constant bone pain (NRS 8/10) already on regular paracetamol. Per the WHO analgesic ladder, what is the next appropriate step?",
+   "options": {
+    "A": "Add ibuprofen as the next step on the ladder",
+    "B": "Start a strong opioid (oral morphine 5 mg four-hourly in opioid-naive patients) plus adjuvant analgesics for bone pain — evidence supports moving directly to Step 3 for severe cancer pain (NRS 6 or above)",
+    "C": "Add codeine 30 mg first as Step 2 before a strong opioid",
+    "D": "Increase paracetamol to 2g four times daily"
+   },
+   "correct": "B",
+   "explanation": "WHO analgesic ladder Step 3: strong opioid for severe pain (NRS 6+). Evidence supports skipping Step 2 for severe cancer pain. Morphine 5 mg four-hourly (30 mg/24h) is the starting dose in opioid-naive patients. Adjuvants for bone pain: bisphosphonates, denosumab, corticosteroids, radiotherapy to painful bone metastases.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ce293392",
+   "topics": [],
+   "q": "A 72-year-old woman on oral morphine 60 mg per day is converted to a subcutaneous syringe driver as she can no longer swallow. What dose should the syringe driver contain?",
+   "options": {
+    "A": "60 mg SC morphine per 24 hours",
+    "B": "30 mg SC morphine per 24 hours — oral to subcutaneous conversion ratio is 2:1 (oral morphine has approximately 33% bioavailability compared to 100% for subcutaneous); breakthrough SC dose = 1/6 of total 24-hour SC dose = 5 mg PRN",
+    "C": "120 mg SC morphine per 24 hours",
+    "D": "10 mg SC morphine per 24 hours"
+   },
+   "correct": "B",
+   "explanation": "Oral to subcutaneous morphine = 2:1. 60 mg oral = 30 mg SC per 24 hours in the syringe driver. Breakthrough dose = 1/6 of total 24-hour SC dose = 5 mg SC every 4 hours as required. Diamorphine (used in some countries): oral morphine to SC diamorphine = 3:1, so 60 mg oral morphine = 20 mg SC diamorphine."
+  },
+  {
+   "id": "q_fe560f5c",
+   "topics": [],
+   "q": "A 65-year-old with NSCLC develops confusion, agitation, and myoclonus on oral morphine 200 mg per day. His eGFR has dropped to 22. Most likely cause?",
+   "options": {
+    "A": "Brain metastasis causing raised intracranial pressure",
+    "B": "Opioid-induced neurotoxicity from accumulation of morphine-6-glucuronide (M6G) in renal failure — switch to fentanyl or alfentanil which are renally safer",
+    "C": "Hypercalcaemia of malignancy",
+    "D": "Serotonin syndrome from co-prescription of an SSRI"
+   },
+   "correct": "B",
+   "explanation": "Morphine-6-glucuronide (M6G) is an active metabolite that accumulates in renal failure causing confusion, myoclonus, and hyperalgesia (opioid-induced neurotoxicity — OIN). Management: opioid rotation to fentanyl or alfentanil (renally safer), hydration, haloperidol for agitation. Do NOT increase the opioid dose — this worsens OIN."
+  },
+  {
+   "id": "q_78ff627f",
+   "topics": [],
+   "q": "A dying patient's family wants IV antibiotics for a chest infection. The patient had clearly expressed a wish for comfort care only. How should this be handled?",
+   "options": {
+    "A": "Start antibiotics to satisfy the family — the patient is dying anyway",
+    "B": "Acknowledge and validate the family's distress; explain that antibiotics at the end of life rarely improve quality of life and may cause side effects; confirm that comfort-focused treatment aligns with the patient's own clearly stated wishes",
+    "C": "Call the ethics committee before making any clinical decision",
+    "D": "Give a single antibiotic dose as a compromise"
+   },
+   "correct": "B",
+   "explanation": "Patient autonomy at end of life: a competent patient's clearly expressed wish for comfort care takes precedence. Antibiotics in the dying phase rarely improve quality of life, may cause side effects, and may prolong dying. The clinical team should provide good communication to the family, validate their distress, and explain the focus on symptom management (antipyretics, secretion management) rather than disease-modifying treatment."
+  },
+  {
+   "id": "q_e14791f5",
+   "topics": [],
+   "q": "A 60-year-old with terminal mesothelioma has refractory breathlessness (NRS 8/10) with SpO2 96% despite optimal treatment. Evidence-based pharmacological intervention?",
+   "options": {
+    "A": "High-flow oxygen at 60% FiO2",
+    "B": "Low-dose systemic opioids (oral or subcutaneous morphine 2.5-5 mg four-hourly) — the only pharmacologically evidence-based treatment for refractory breathlessness in advanced illness; supplemental oxygen only helps if SpO2 is below 88-92%",
+    "C": "Nebulised morphine — no evidence supports this route",
+    "D": "IV midazolam alone without any opioid"
+   },
+   "correct": "B",
+   "explanation": "Oxygen in dyspnoea (Abernethy trial 2010): supplemental O2 is NOT more effective than room air for mildly hypoxic or normoxic patients with cancer-related dyspnoea. O2 only benefits patients with SpO2 <88-90%. Low-dose systemic opioids are the only pharmacologically evidence-based treatment. Also effective: handheld fan (stimulates trigeminal cold receptors), breathing training, treating reversible causes."
+  },
+  {
+   "id": "q_740df1cf",
+   "topics": [],
+   "q": "A 70-year-old man with stage IV lung cancer who can no longer swallow is on oral dexamethasone 8 mg per day, oral morphine 60 mg per day, and oral metoclopramide 30 mg per day. How should these be converted for a subcutaneous syringe driver?",
+   "options": {
+    "A": "Only morphine is converted — stop the others",
+    "B": "SC morphine 30 mg per 24 hours (2:1 conversion) plus SC metoclopramide 30 mg per 24 hours (1:1) plus SC dexamethasone 8 mg per 24 hours (1:1, but often in a separate syringe as dexamethasone is incompatible with many other drugs)",
+    "C": "All medications should be discontinued at the end of life",
+    "D": "Stop metoclopramide and dexamethasone — only morphine is needed"
+   },
+   "correct": "B",
+   "explanation": "CSCI at end of life: all essential medications should be converted to subcutaneous equivalents. Morphine: oral to SC = 2:1. Dexamethasone: 1:1 (same dose SC). Metoclopramide: 1:1 (same dose SC). Key practical point: dexamethasone is incompatible with many drugs (check Dickman's Drugs in Palliative Care) — often requires a separate syringe. Prescribe PRN breakthrough medications alongside the CSCI."
+  },
+  {
+   "id": "q_9f125691",
+   "topics": [],
+   "q": "A valid advance decision to refuse treatment (ADRT) from a now-incapacitated patient refuses mechanical ventilation under any circumstances. What is its legal status in England and Wales?",
+   "options": {
+    "A": "ADRTs are advisory only and clinicians can override them if they disagree",
+    "B": "A valid and applicable ADRT for life-sustaining treatment is legally binding under the Mental Capacity Act 2005 — clinicians must respect it; overriding a valid ADRT may result in criminal liability",
+    "C": "ADRTs require family consent to be enacted",
+    "D": "ADRTs only apply to CPR decisions and not to mechanical ventilation"
+   },
+   "correct": "B",
+   "explanation": "MCA 2005 (England and Wales): a valid and applicable ADRT is legally binding. Requirements for life-sustaining treatment: in writing, signed, witnessed, explicitly states refusal applies even if life is at risk. A valid ADRT refusing mechanical ventilation must be respected. Clinicians should assess validity and applicability in each specific situation — if clearly valid and applicable, it overrides any best-interests decision."
+  },
+  {
+   "id": "q_64a859c4",
+   "topics": [],
+   "q": "A 65-year-old man with advanced COPD has a corrected calcium of 3.1 mmol/L (hypercalcaemia of malignancy from an underlying lung cancer). He is nauseated, confused, and constipated. Management?",
+   "options": {
+    "A": "Oral calcium supplements to correct the imbalance",
+    "B": "IV 0.9% sodium chloride rehydration (2-4 L over 24 hours) followed by IV zoledronate 4 mg once adequately rehydrated — rehydration is always the first step",
+    "C": "IV furosemide as the first-line treatment",
+    "D": "Oral bisphosphonate alone"
+   },
+   "correct": "B",
+   "explanation": "Hypercalcaemia of malignancy: most common metabolic emergency in cancer (PTHrP-mediated in solid tumours, osteolytic in myeloma). Symptoms (bones, groans, moans, psychic overtones). Treatment: IV rehydration first (2-4 L/24h saline) → IV zoledronate 4 mg once hydrated (onset 2-4 days, duration 3-4 weeks). Furosemide historically used but no longer recommended routinely. Denosumab for bisphosphonate-refractory cases."
+  },
+  {
+   "id": "q_99a7a653",
+   "topics": [
+    "Palliative Care Principles: Symptom Management vs Curative Intent"
+   ],
+   "q": "A 58-year-old man with metastatic pancreatic cancer is starting palliative chemotherapy and has severe pain and nausea. His oncologist asks when palliative care involvement is appropriate. Which statement is most accurate?",
+   "options": {
+    "A": "It requires a physician-certified prognosis of 6 months or less",
+    "B": "It should begin only after all chemotherapy has been stopped",
+    "C": "It can be provided alongside disease-directed therapy from the time of diagnosis of a serious illness",
+    "D": "It is limited to patients who have elected do-not-resuscitate status"
+   },
+   "correct": "C",
+   "explanation": "Palliative care focuses on symptom relief and quality of life and is appropriate concurrently with curative or life-prolonging treatment at any stage. Prognosis of 6 months or less and forgoing treatment are hospice, not palliative care, requirements."
+  },
+  {
+   "id": "q_23033f46",
+   "topics": [
+    "Advance Care Planning: Advance Directives, Living Will & POLST"
+   ],
+   "q": "An 82-year-old woman with advanced dementia and heart failure lives in a nursing home. Her daughter, her health care agent, confirms that the patient would not want CPR or intubation. The team wants an order that emergency personnel will follow across care settings. Which document is most appropriate?",
+   "options": {
+    "A": "POLST form signed by the clinician and patient or surrogate",
+    "B": "Living will",
+    "C": "HIPAA authorization form",
+    "D": "Durable power of attorney for health care"
+   },
+   "correct": "A",
+   "explanation": "POLST is a portable, actionable medical order for seriously ill patients that EMS and other settings follow. A living will and health care proxy designation are not medical orders and may not be honored by EMS."
+  },
+  {
+   "id": "q_75c3e149",
+   "topics": [
+    "Goals of Care Conversations: REMAP & SPIKES Frameworks"
+   ],
+   "q": "A physician has told a patient that her cancer has progressed and has explored what matters most to her; she says she wants to attend her granddaughter's wedding in 3 months and avoid more hospital stays. The physician now says, 'Given what is most important to you, I would recommend we focus on treatments that help you feel well enough for the wedding.' Which REMAP step is this?",
+   "options": {
+    "A": "Align with goals",
+    "B": "Reframe why the status quo is not working",
+    "C": "Map out patient goals",
+    "D": "Expect emotion and respond"
+   },
+   "correct": "A",
+   "explanation": "In REMAP (Reframe, Expect emotion, Map out goals, Align, Plan), Align links the clinician's recommendations to the goals the patient expressed. Map out is the earlier step of eliciting those goals."
+  },
+  {
+   "id": "q_7c71ad58",
+   "topics": [
+    "Prognostication: Tools for 6-Month & 12-Month Mortality Prediction"
+   ],
+   "q": "A hospital wants a quick validated screening question to identify inpatients who would benefit from advance care planning and palliative care referral based on a clinician's estimate of 12-month survival. Which is the best approach?",
+   "options": {
+    "A": "The surprise question: 'Would I be surprised if this patient died in the next 12 months?'",
+    "B": "Measure the serum albumin once on admission",
+    "C": "Ask the patient to rate pain on a 0-10 numeric scale",
+    "D": "Calculate the CHA2DS2-VASc score"
+   },
+   "correct": "A",
+   "explanation": "The surprise question is a simple prognostic screen; a 'no' answer flags patients with higher mortality risk for goals-of-care discussions. The other options do not estimate prognosis in this way."
+  },
+  {
+   "id": "q_ad8b7b54",
+   "topics": [
+    "Cancer Pain Management: WHO Three-Step Analgesic Ladder"
+   ],
+   "q": "A 64-year-old opioid-naive man with metastatic lung cancer to bone has severe pain (8/10) that is limiting sleep and mobility. Which is the best initial analgesic plan?",
+   "options": {
+    "A": "Start acetaminophen alone and reassess in 1 week",
+    "B": "Start a fentanyl patch at 100 mcg/h",
+    "C": "Start a low-dose oral immediate-release strong opioid such as morphine, with a bowel regimen",
+    "D": "Start oral codeine and escalate only if it fails"
+   },
+   "correct": "C",
+   "explanation": "Under the WHO ladder, moderate-to-severe cancer pain is treated with a strong opioid and need not progress stepwise through weak opioids. A high-dose fentanyl patch is unsafe in an opioid-naive patient."
+  },
+  {
+   "id": "q_dd9befba",
+   "topics": [
+    "Opioid Titration: Equianalgesic Conversions & Rotation"
+   ],
+   "q": "A patient has well-controlled cancer pain on oral morphine but develops intolerable myoclonus and sedation, and the team plans to rotate to oral hydromorphone. After calculating the equianalgesic dose, how should the new opioid dose be set?",
+   "options": {
+    "A": "Use the full calculated dose without adjustment",
+    "B": "Increase the calculated dose by 25-50% to prevent withdrawal",
+    "C": "Start at the lowest available dose regardless of prior opioid requirement",
+    "D": "Reduce the calculated equianalgesic dose by about 25-50% because of incomplete cross-tolerance"
+   },
+   "correct": "D",
+   "explanation": "Cross-tolerance between opioids is incomplete, so when rotating for adverse effects with controlled pain the dose is typically reduced by 25-50% and then titrated. Using the full dose risks toxicity."
+  },
+  {
+   "id": "q_08b8e760",
+   "topics": [
+    "Neuropathic Pain: Gabapentinoids, TCAs & SNRIs"
+   ],
+   "q": "A 70-year-old man has postherpetic neuralgia. He had a myocardial infarction 3 months ago and has BPH and narrow-angle glaucoma. Which is the most appropriate first-line agent?",
+   "options": {
+    "A": "Amitriptyline",
+    "B": "Nortriptyline",
+    "C": "Gabapentin",
+    "D": "Cyclobenzaprine"
+   },
+   "correct": "C",
+   "explanation": "Gabapentinoids are first-line for neuropathic pain and avoid TCA risks. TCAs are relatively contraindicated after recent MI and with glaucoma and urinary retention because of arrhythmogenic and anticholinergic effects."
+  },
+  {
+   "id": "q_c48abe91",
+   "topics": [
+    "Incident Pain & Procedural Pain Management"
+   ],
+   "q": "A man with bone metastases has well-controlled pain at rest on extended-release morphine but severe pain during transfers and dressing changes. Increasing the extended-release dose caused daytime sedation. What is the best next step?",
+   "options": {
+    "A": "Add a scheduled benzodiazepine",
+    "B": "Stop opioids and use only acetaminophen",
+    "C": "Double the extended-release morphine dose",
+    "D": "Give an immediate-release opioid dose timed 30-60 minutes before the activity"
+   },
+   "correct": "D",
+   "explanation": "Incident pain is predictable and brief, so a rapid-acting opioid dosed to peak at the time of the activity avoids oversedation from raising the baseline dose. Benzodiazepines do not treat pain."
+  },
+  {
+   "id": "q_7b0da14f",
+   "topics": [
+    "Refractory Pain: Ketamine Infusion & Interventional Approaches"
+   ],
+   "q": "A patient with refractory cancer-related neuropathic pain has had escalating opioid requirements without relief and has developed opioid tolerance. A low-dose ketamine infusion is proposed. Which mechanism underlies its analgesic effect?",
+   "options": {
+    "A": "Blockade of voltage-gated alpha-2-delta calcium channels",
+    "B": "Agonism at the mu opioid receptor",
+    "C": "Inhibition of cyclooxygenase-2",
+    "D": "Antagonism of the NMDA glutamate receptor"
+   },
+   "correct": "D",
+   "explanation": "Ketamine is an NMDA receptor antagonist that can reduce central sensitization and opioid tolerance. Alpha-2-delta blockade is the mechanism of gabapentinoids."
+  },
+  {
+   "id": "q_d03cfbd8",
+   "topics": [
+    "Dyspnea in Advanced Illness: Opioids, Anxiolytics & Fan Therapy"
+   ],
+   "q": "A 71-year-old man with end-stage COPD has dyspnea at rest despite optimized bronchodilators and is not hypoxemic. Which is the most appropriate next step for symptom relief?",
+   "options": {
+    "A": "Oral prednisone burst for chronic dyspnea",
+    "B": "Scheduled lorazepam as sole therapy",
+    "C": "Supplemental oxygen at 4 L/min",
+    "D": "Low-dose oral morphine, with a fan directed at the face"
+   },
+   "correct": "D",
+   "explanation": "Low-dose opioids are the first-line pharmacologic treatment for refractory dyspnea, and fan therapy helps. Oxygen does not help non-hypoxemic patients, and benzodiazepines are second-line."
+  },
+  {
+   "id": "q_d247f82b",
+   "topics": [
+    "Nausea & Vomiting: Haloperidol, Ondansetron & Dexamethasone"
+   ],
+   "q": "A 55-year-old woman with brain metastases has morning headaches and vomiting that is worse on waking. Which antiemetic is most appropriate?",
+   "options": {
+    "A": "Dexamethasone",
+    "B": "Metoclopramide",
+    "C": "Ondansetron",
+    "D": "Haloperidol"
+   },
+   "correct": "A",
+   "explanation": "Nausea from raised intracranial pressure from brain metastases responds to corticosteroids, which reduce peritumoral edema. Haloperidol and ondansetron act on chemoreceptor trigger zone pathways."
+  },
+  {
+   "id": "q_159332a4",
+   "topics": [
+    "Bowel Obstruction in Advanced Cancer: Medical vs Surgical Management"
+   ],
+   "q": "A 60-year-old woman with recurrent ovarian cancer, peritoneal carcinomatosis, ascites, and ECOG performance status 3 has a bowel obstruction with multiple levels on CT. Which is the best management?",
+   "options": {
+    "A": "Medical management with an antisecretory agent such as octreotide, dexamethasone, and antiemetics",
+    "B": "Metoclopramide as a prokinetic",
+    "C": "Exploratory laparotomy with bowel resection",
+    "D": "Indefinite total parenteral nutrition with aggressive chemotherapy"
+   },
+   "correct": "A",
+   "explanation": "Diffuse carcinomatosis, ascites, poor performance status, and multilevel obstruction are poor surgical candidates, so symptom control is preferred. Prokinetics are avoided in complete mechanical obstruction."
+  },
+  {
+   "id": "q_27626f8a",
+   "topics": [
+    "Malignant Ascites: Palliative Paracentesis & Peritoneal Port"
+   ],
+   "q": "A 62-year-old woman with ovarian cancer and symptomatic ascites needs paracentesis weekly. Her prognosis is estimated at a few months and she wants to stay at home. Which is the best option?",
+   "options": {
+    "A": "Spironolactone alone",
+    "B": "Tunneled indwelling peritoneal catheter",
+    "C": "Transjugular intrahepatic portosystemic shunt",
+    "D": "Serial paracentesis every 6 months"
+   },
+   "correct": "B",
+   "explanation": "A tunneled peritoneal catheter allows home drainage in recurrent malignant ascites with limited prognosis. Malignant ascites has a low SAAG and responds poorly to diuretics, and TIPS is for portal hypertension."
+  },
+  {
+   "id": "q_ed84566b",
+   "topics": [
+    "Fatigue in Cancer: Non-pharmacologic & Methylphenidate Evidence"
+   ],
+   "q": "A 52-year-old woman finished chemotherapy for breast cancer 6 months ago and has persistent fatigue. Anemia, hypothyroidism, and depression have been excluded. Which is the best-supported initial intervention?",
+   "options": {
+    "A": "Megestrol acetate",
+    "B": "A structured aerobic exercise program",
+    "C": "Epoetin alfa",
+    "D": "Methylphenidate"
+   },
+   "correct": "B",
+   "explanation": "Exercise has the strongest evidence for cancer-related fatigue. Methylphenidate has inconsistent evidence, and epoetin is reserved for chemotherapy-induced anemia."
+  },
+  {
+   "id": "q_94786dc7",
+   "topics": [
+    "Cachexia & Anorexia-Cachexia Syndrome"
+   ],
+   "q": "A 66-year-old man with metastatic cancer has anorexia and weight loss of 12% over 6 months despite oral nutritional supplements. Which best explains why increased caloric intake alone fails to reverse his wasting?",
+   "options": {
+    "A": "Cytokine-mediated (TNF-alpha, IL-6) systemic inflammation causing hypermetabolism and muscle catabolism",
+    "B": "Isolated deficiency of vitamin B12",
+    "C": "Mechanical obstruction of the stomach",
+    "D": "Excess insulin secretion causing hypoglycemia"
+   },
+   "correct": "A",
+   "explanation": "Cancer cachexia is a systemic inflammatory, catabolic syndrome with loss of muscle mass that is not fully reversed by nutrition alone. The other mechanisms do not explain the syndrome."
+  },
+  {
+   "id": "q_2a7b25aa",
+   "topics": [
+    "Depression & Anxiety in Serious Illness: Short-Course Pharmacotherapy"
+   ],
+   "q": "A 68-year-old man with advanced cancer and an estimated prognosis of about 3 weeks is depressed and fatigued. Which is the most appropriate pharmacotherapy?",
+   "options": {
+    "A": "Methylphenidate",
+    "B": "Amitriptyline",
+    "C": "Fluoxetine",
+    "D": "Sertraline"
+   },
+   "correct": "A",
+   "explanation": "Psychostimulants such as methylphenidate act within days, which suits a short prognosis. SSRIs take weeks to work, and TCAs have more adverse effects."
+  },
+  {
+   "id": "q_091d7f3f",
+   "topics": [
+    "Delirium in Dying Patients: Non-pharmacologic & Haloperidol"
+   ],
+   "q": "A dying 75-year-old man has hyperactive delirium with distressing hallucinations and pulling at lines. Non-pharmacologic measures have been tried and reversible causes were addressed. Which is the most appropriate medication?",
+   "options": {
+    "A": "Diphenhydramine",
+    "B": "Low-dose haloperidol",
+    "C": "Lorazepam as monotherapy",
+    "D": "Zolpidem"
+   },
+   "correct": "B",
+   "explanation": "Low-dose haloperidol is first-line pharmacologic treatment for distressing delirium in the dying. Benzodiazepine monotherapy and anticholinergics can worsen delirium."
+  },
+  {
+   "id": "q_ef3f1b98",
+   "topics": [
+    "Existential & Spiritual Distress: Chaplaincy & Meaning-Centered Therapy"
+   ],
+   "q": "A 59-year-old man with terminal cancer feels his life has been meaningless and that he is a burden. He does not meet criteria for major depression. Which intervention is most appropriate?",
+   "options": {
+    "A": "Exposure therapy",
+    "B": "Electroconvulsive therapy",
+    "C": "Meaning-centered psychotherapy or dignity therapy with chaplaincy support",
+    "D": "Scheduled benzodiazepine"
+   },
+   "correct": "C",
+   "explanation": "Existential distress is addressed with meaning-centered and dignity-based interventions and spiritual care. ECT and benzodiazepines are not indicated without a psychiatric diagnosis."
+  },
+  {
+   "id": "q_5ef9e640",
+   "topics": [
+    "Communication of Serious News: Breaking Bad News & Emotional Response"
+   ],
+   "q": "After a physician tells a 48-year-old woman that her biopsy shows metastatic cancer, she begins crying silently. What is the best next response?",
+   "options": {
+    "A": "Tell her everything will be fine",
+    "B": "Acknowledge the emotion with an empathic statement and allow silence",
+    "C": "Immediately present chemotherapy regimens",
+    "D": "Leave the room and return the next day"
+   },
+   "correct": "B",
+   "explanation": "In SPIKES, after the news, the clinician responds to emotion with empathy (naming and acknowledging) before moving to strategy. False reassurance and abandonment damage trust."
+  },
+  {
+   "id": "q_e93253b7",
+   "topics": [
+    "Hospice Eligibility: CMS 6-Month Prognosis Criteria & Levels of Care"
+   ],
+   "q": "A hospice patient has severe pain requiring frequent parenteral opioid titration and monitoring that cannot be provided at home. Which Medicare hospice level of care is most appropriate?",
+   "options": {
+    "A": "Continuous home care",
+    "B": "Routine home care",
+    "C": "Inpatient respite care",
+    "D": "General inpatient care"
+   },
+   "correct": "D",
+   "explanation": "General inpatient care is for pain or symptoms that cannot be managed in other settings. Respite care is for caregiver relief for up to 5 days."
+  },
+  {
+   "id": "q_42d512b1",
+   "topics": [
+    "Hospice vs Hospital: Symptom Burden & Family Bereavement"
+   ],
+   "q": "Compared with bereaved caregivers of patients who die in an ICU, caregivers of patients who die at home with hospice are most likely to show which outcome?",
+   "options": {
+    "A": "Lower satisfaction with care",
+    "B": "Lower risk of depression and prolonged grief",
+    "C": "Higher rates of post-traumatic stress",
+    "D": "More unmet symptom needs reported"
+   },
+   "correct": "B",
+   "explanation": "Studies show that family members of patients who die in the ICU have greater rates of PTSD, depression, and prolonged grief than those whose loved ones die at home with hospice."
+  },
+  {
+   "id": "q_250fc91f",
+   "topics": [
+    "Pediatric Palliative Care: Concurrent Care & Sibling Support"
+   ],
+   "q": "An 8-year-old boy with relapsed leukemia enrolled in Medicaid has a poor prognosis. His parents want to continue chemotherapy while receiving hospice services. Which is correct?",
+   "options": {
+    "A": "Sibling support cannot be provided by hospice",
+    "B": "Hospice is available only if he is older than 12",
+    "C": "Under the Affordable Care Act, children in Medicaid/CHIP may receive hospice and disease-directed therapy concurrently",
+    "D": "He must stop chemotherapy to enroll in hospice"
+   },
+   "correct": "C",
+   "explanation": "ACA section 2302 allows concurrent care for children in Medicaid/CHIP. Hospice teams also support siblings through child life and bereavement services."
+  },
+  {
+   "id": "q_e627dfcf",
+   "topics": [
+    "Palliative Sedation: Proportionate vs Continuous Deep Sedation"
+   ],
+   "q": "A dying patient has refractory agitation despite maximal therapy. The family fears sedation will hasten death. Which statement best describes proportionate palliative sedation?",
+   "options": {
+    "A": "It is intended to end the patient's life",
+    "B": "It is equivalent to euthanasia",
+    "C": "It must always be continuous and deep from the outset",
+    "D": "Sedation is titrated to relief of refractory symptoms, with the intent of relieving suffering rather than causing death"
+   },
+   "correct": "D",
+   "explanation": "Palliative sedation is ethically justified under double effect when intent is symptom relief and dosing is proportionate. It differs from euthanasia in intent and means."
+  },
+  {
+   "id": "q_b62882a4",
+   "topics": [
+    "Physician-Assisted Death: Legal Status, Ethical Framework & Criteria"
+   ],
+   "q": "A patient asks about physician-assisted death in a US state where it is legal. Which is a typical requirement?",
+   "options": {
+    "A": "The patient must self-administer the prescribed medication",
+    "B": "Prognosis of 5 years or less qualifies",
+    "C": "The physician administers an IV injection",
+    "D": "A family member can request it on behalf of an incapacitated patient"
+   },
+   "correct": "A",
+   "explanation": "US laws such as Oregon's require a capable adult with terminal illness (6 months or less), two physicians' assessments, and self-administration of an oral drug. Clinician administration is euthanasia, not allowed."
+  },
+  {
+   "id": "q_82c14743",
+   "topics": [
+    "Withdrawal of Life-Sustaining Treatment: Ethical Principles & Process"
+   ],
+   "q": "The family of a ventilator-dependent patient with severe anoxic brain injury asks to stop the ventilator, which the patient previously said he would not want. They fear they are 'killing him.' Which is the best response?",
+   "options": {
+    "A": "Ethics committee approval is always legally required",
+    "B": "A court order is required",
+    "C": "Withdrawing treatment the patient would refuse is ethically equivalent to withholding it, and the underlying disease causes death",
+    "D": "Ventilator withdrawal is euthanasia"
+   },
+   "correct": "C",
+   "explanation": "Withdrawing and withholding life-sustaining treatment are ethically equivalent and honor patient autonomy. It is not euthanasia."
+  },
+  {
+   "id": "q_915d511f",
+   "topics": [
+    "Last Hours of Life: Mottling, Cheyne-Stokes Breathing & Death Rattle"
+   ],
+   "q": "A dying patient has noisy, rattling breathing from pooled oropharyngeal secretions. He is unresponsive, and his family is distressed. What is the best intervention?",
+   "options": {
+    "A": "Deep oropharyngeal suctioning",
+    "B": "Furosemide",
+    "C": "Empiric broad-spectrum antibiotics",
+    "D": "Reposition and give an antimuscarinic such as glycopyrrolate"
+   },
+   "correct": "D",
+   "explanation": "Death rattle is treated with positioning and anticholinergics, plus family reassurance. Deep suctioning is usually ineffective and distressing."
+  },
+  {
+   "id": "q_1a81d423",
+   "topics": [
+    "Bereavement Support: Complicated Grief & Grief Therapy"
+   ],
+   "q": "A 62-year-old woman, 14 months after her husband's death, has persistent yearning, identity disruption, and inability to resume life roles. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Reassurance that this is normal grief",
+    "B": "SSRI monotherapy",
+    "C": "Prolonged grief disorder therapy",
+    "D": "Benzodiazepine as needed"
+   },
+   "correct": "C",
+   "explanation": "Prolonged grief disorder (at least 12 months in adults) responds best to targeted grief-focused psychotherapy. SSRIs alone do not address grief symptoms."
+  },
+  {
+   "id": "q_90e884e0",
+   "topics": [
+    "Palliative Care in Non-Cancer Illness: HF, COPD, Dementia & ESRD"
+   ],
+   "q": "A 79-year-old woman with advanced dementia and recurrent aspiration pneumonia has poor oral intake. Her family asks about a feeding tube. What is the best recommendation?",
+   "options": {
+    "A": "Percutaneous gastrostomy to prevent aspiration",
+    "B": "Total parenteral nutrition",
+    "C": "Careful hand feeding, because tube feeding does not improve survival or prevent aspiration in advanced dementia",
+    "D": "Nasogastric tube to improve survival"
+   },
+   "correct": "C",
+   "explanation": "Feeding tubes in advanced dementia do not improve survival, prevent aspiration pneumonia, or heal pressure ulcers. Comfort feeding is recommended."
+  },
+  {
+   "id": "q_e662cc31",
+   "topics": [
+    "Palliative Care Integration: Outpatient, Inpatient & Home-Based Models"
+   ],
+   "q": "In a randomized trial of patients with metastatic non-small cell lung cancer, early integration of outpatient palliative care with standard oncology care resulted in which outcome?",
+   "options": {
+    "A": "Improved quality of life, less depression, and longer median survival",
+    "B": "More chemotherapy in the last 2 weeks of life",
+    "C": "Shorter median survival",
+    "D": "Worse mood scores"
+   },
+   "correct": "A",
+   "explanation": "Temel et al. found early palliative care improved quality of life and mood, led to less aggressive end-of-life care, and prolonged survival."
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+[
+ {
+  "specialty": "Radiology",
+  "topic": "Testicular Ultrasound: Torsion vs Epididymoorchitis",
+  "q": "A 14-year-old boy presents with sudden severe left scrotal pain and nausea for 3 hours. The left testis is high-riding and the cremasteric reflex is absent. Color Doppler ultrasound is performed. Which finding best supports the most likely diagnosis?",
+  "options": {
+   "A": "Absent intratesticular color flow in an enlarged, heterogeneous testis",
+   "B": "Increased flow in a thickened epididymis with a reactive hydrocele",
+   "C": "Hypoechoic intratesticular mass with increased vascularity",
+   "D": "Dilated pampiniform plexus veins that enlarge with Valsalva"
+  },
+  "correct": "A",
+  "explanation": "Absent or markedly decreased intratesticular flow indicates testicular torsion, a surgical emergency. Increased epididymal flow suggests epididymo-orchitis, which presents with a gradual onset and a preserved cremasteric reflex."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Nuclear Medicine: Technetium-99m & PET Tracers",
+  "q": "Which mechanism explains why 18F-fluorodeoxyglucose (FDG) accumulates in metabolically active tumor cells on PET imaging?",
+  "options": {
+   "A": "It is incorporated into newly synthesized DNA during S phase",
+   "B": "It is phosphorylated by hexokinase and trapped intracellularly because it cannot proceed further in glycolysis",
+   "C": "It binds somatostatin receptors on the cell surface",
+   "D": "It is actively taken up by the sodium-iodide symporter"
+  },
+  "correct": "B",
+  "explanation": "FDG enters cells via glucose transporters and is phosphorylated to FDG-6-phosphate, which cannot be further metabolized and is trapped. Somatostatin receptor and sodium-iodide symporter uptake are mechanisms of other tracers, not FDG."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "PET/CT in Oncology: Staging, Response & Recurrence",
+  "q": "A 24-year-old man completes chemotherapy for Hodgkin lymphoma. Post-treatment CT shows a residual 4-cm anterior mediastinal mass. FDG PET/CT shows uptake in the mass no higher than mediastinal blood pool. What is the best interpretation?",
+  "options": {
+   "A": "Partial response requiring immediate biopsy of the mass",
+   "B": "Progressive disease requiring salvage chemotherapy",
+   "C": "Complete metabolic response; the residual mass likely represents fibrotic tissue",
+   "D": "Nondiagnostic study because the mass is larger than 3 cm"
+  },
+  "correct": "C",
+  "explanation": "PET after therapy assesses metabolic activity rather than size, and a residual mass without significant FDG avidity usually reflects fibrosis or necrosis. Continued FDG avidity above background would suggest residual viable lymphoma."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "V/Q Scan for Pulmonary Embolism: PIOPED Criteria",
+  "q": "A 34-year-old woman has acute pleuritic chest pain and dyspnea 10 days after a long flight. Chest radiograph is normal. V/Q scan shows multiple wedge-shaped peripheral perfusion defects in both lungs with normal ventilation. What is the best interpretation?",
+  "options": {
+   "A": "Very low probability for pulmonary embolism",
+   "B": "Findings consistent with COPD",
+   "C": "Findings consistent with lobar pneumonia",
+   "D": "High probability for pulmonary embolism"
+  },
+  "correct": "D",
+  "explanation": "Multiple segmental perfusion defects with preserved ventilation (mismatched defects) meet PIOPED criteria for high probability of PE. Matched ventilation and perfusion defects would instead suggest parenchymal disease such as COPD or pneumonia."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "DEXA Scan: Osteoporosis T-score & Z-score Interpretation",
+  "q": "A 32-year-old woman with secondary amenorrhea and low body weight has a lumbar spine DEXA Z-score of -2.4. What is the most appropriate interpretation and next step?",
+  "options": {
+   "A": "Bone density below the expected range for age; evaluate for secondary causes such as hypogonadism",
+   "B": "Diagnosis of osteoporosis; start a bisphosphonate immediately",
+   "C": "Normal bone density for a premenopausal woman; no further evaluation",
+   "D": "Diagnosis of osteopenia; repeat DEXA in 10 years"
+  },
+  "correct": "A",
+  "explanation": "In premenopausal women, the Z-score is used, and a value of -2.0 or lower is below the expected range for age, prompting a search for secondary causes. Osteoporosis is not diagnosed by T-score in this group, and bisphosphonates are generally avoided in women of childbearing potential."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Fluoroscopy: Upper GI Series, Barium Enema & VCUG",
+  "q": "A 5-day-old full-term infant has new bilious vomiting. An upper GI contrast series shows the duodenojejunal junction to the right of the spine with a corkscrew appearance of the proximal jejunum. What is the most appropriate next step?",
+  "options": {
+   "A": "Observation with nasogastric decompression and repeat imaging in 24 hours",
+   "B": "Urgent surgical consultation for a Ladd procedure",
+   "C": "Barium enema for reduction",
+   "D": "Trial of acid suppression and formula change"
+  },
+  "correct": "B",
+  "explanation": "These findings indicate malrotation with risk of midgut volvulus and bowel ischemia, which requires urgent surgery (Ladd procedure). Barium enema reduction is used for intussusception, not malrotation."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Interventional Radiology: CT/US-Guided Biopsy & Drainage",
+  "q": "A 62-year-old man with diverticulitis has persistent fever and left lower quadrant pain despite 48 hours of IV antibiotics. CT shows a 5-cm pericolic abscess. He is hemodynamically stable without peritonitis. What is the best management?",
+  "options": {
+   "A": "Antibiotics alone for 2 more weeks",
+   "B": "Immediate colonoscopy",
+   "C": "CT-guided percutaneous drainage with continued antibiotics",
+   "D": "Emergency Hartmann procedure"
+  },
+  "correct": "C",
+  "explanation": "Diverticular abscesses larger than about 3 cm are treated with percutaneous drainage plus antibiotics in a stable patient. Colonoscopy is contraindicated during acute diverticulitis, and emergency surgery is reserved for peritonitis or failed drainage."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Interventional Radiology: TIPS, Embolization & Ablation",
+  "q": "A 55-year-old man with alcohol-related cirrhosis undergoes TIPS for refractory ascites. Two weeks later he develops confusion and asterixis. Which mechanism best explains this complication?",
+  "options": {
+   "A": "Thrombosis of the hepatic artery",
+   "B": "Increased hepatic synthesis of urea",
+   "C": "Stent migration into the right atrium",
+   "D": "Diversion of ammonia-rich portal blood directly into the systemic circulation"
+  },
+  "correct": "D",
+  "explanation": "TIPS creates a portosystemic shunt, bypassing hepatic detoxification and precipitating hepatic encephalopathy. Reduced, not increased, hepatic urea synthesis occurs in advanced liver disease."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Interventional Radiology: Vascular Stenting & IVC Filter",
+  "q": "A 70-year-old man is diagnosed with an acute proximal femoral DVT while hospitalized with active upper GI hemorrhage requiring transfusion. Anticoagulation is contraindicated. What is the most appropriate intervention?",
+  "options": {
+   "A": "Retrievable IVC filter placement",
+   "B": "Therapeutic LMWH",
+   "C": "Systemic thrombolysis",
+   "D": "Aspirin alone"
+  },
+  "correct": "A",
+  "explanation": "An IVC filter is indicated for acute proximal DVT or PE when anticoagulation is absolutely contraindicated, and a retrievable filter should be removed once the contraindication resolves. Heparin and thrombolysis would worsen the active bleeding."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Pediatric Radiology: Developmental Considerations & Dose Reduction",
+  "q": "A 7-year-old boy has 18 hours of periumbilical pain migrating to the right lower quadrant with fever and anorexia. Following the ALARA principle, which is the most appropriate initial imaging study?",
+  "options": {
+   "A": "Contrast-enhanced abdominal CT",
+   "B": "Graded-compression abdominal ultrasound",
+   "C": "Plain abdominal radiograph",
+   "D": "Technetium-99m scintigraphy"
+  },
+  "correct": "B",
+  "explanation": "Ultrasound is the preferred first-line study for suspected appendicitis in children because it avoids ionizing radiation, to which children are more sensitive. CT is reserved for equivocal ultrasound results."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Neuroradiology: Aneurysm Coiling vs Clipping, AVM",
+  "q": "A 52-year-old woman has a subarachnoid hemorrhage from a ruptured 6-mm basilar tip aneurysm. Which is the most appropriate definitive treatment?",
+  "options": {
+   "A": "Microsurgical clipping via craniotomy",
+   "B": "Nimodipine alone with observation",
+   "C": "Endovascular coiling",
+   "D": "Stereotactic radiosurgery"
+  },
+  "correct": "C",
+  "explanation": "Posterior circulation aneurysms are difficult to reach surgically, and coiling is preferred; ISAT showed better outcomes with coiling for suitable ruptured aneurysms. Nimodipine reduces vasospasm-related ischemia but does not secure the aneurysm."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Cross-Sectional Anatomy: CT & MRI Correlation",
+  "q": "On axial contrast-enhanced CT of the upper abdomen, the portal vein is seen forming posterior to the pancreatic neck. Which two veins join to form it?",
+  "options": {
+   "A": "Superior mesenteric vein and inferior mesenteric vein",
+   "B": "Splenic vein and left renal vein",
+   "C": "Inferior mesenteric vein and left gastric vein",
+   "D": "Superior mesenteric vein and splenic vein"
+  },
+  "correct": "D",
+  "explanation": "The portal vein forms from the confluence of the SMV and splenic vein behind the pancreatic neck. The IMV usually drains into the splenic vein or SMV rather than forming the portal vein itself."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "AI & Machine Learning Applications in Radiology",
+  "q": "An AI algorithm for detecting lung nodules has 95% sensitivity and 90% specificity. It is deployed in a screening population where nodule prevalence is 1%. Which result is expected?",
+  "options": {
+   "A": "Low positive predictive value with high negative predictive value",
+   "B": "High positive predictive value with low negative predictive value",
+   "C": "Low positive and negative predictive values",
+   "D": "Positive predictive value equal to the prevalence"
+  },
+  "correct": "A",
+  "explanation": "At 1% prevalence, false positives (about 99 per 1000) greatly outnumber true positives (about 9.5), so PPV is only around 8%, while NPV remains above 99%. Predictive values depend on prevalence, unlike sensitivity and specificity."
+ }
+]

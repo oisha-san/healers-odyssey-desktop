@@ -1,0 +1,678 @@
+[
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Complete Blood Count Interpretation: Anemia, Leukocytosis & Thrombocytopenia",
+  "q": "A 68-year-old man has fatigue. Hb 9.8 g/dL, MCV 112 fL, reticulocytes 0.5%, WBC 3.1, platelets 95,000. The smear shows hypersegmented neutrophils. What is the most likely cause of his pancytopenia?",
+  "options": {
+   "A": "Megaloblastic anemia from B12 or folate deficiency",
+   "B": "Aplastic anemia",
+   "C": "Anemia of chronic disease",
+   "D": "Iron deficiency anemia"
+  },
+  "correct": "A",
+  "explanation": "Macrocytosis with hypersegmented neutrophils and a low reticulocyte count indicates impaired DNA synthesis, which can cause pancytopenia. Aplastic anemia is normocytic without hypersegmentation."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Complete Blood Count Interpretation: Anemia, Leukocytosis & Thrombocytopenia",
+  "q": "A 30-year-old woman has Hb 8.5 g/dL, MCV 68 fL, RDW 19%, platelets 480,000 and normal WBC. Which interpretation best fits?",
+  "options": {
+   "A": "Anemia of chronic disease",
+   "B": "Iron deficiency anemia with reactive thrombocytosis",
+   "C": "Beta-thalassemia trait",
+   "D": "Aplastic anemia"
+  },
+  "correct": "B",
+  "explanation": "Microcytic anemia with a high RDW and reactive thrombocytosis is typical of iron deficiency. Thalassemia trait has a normal RDW and a normal or high RBC count, and aplastic anemia lowers platelets."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Complete Blood Count Interpretation: Anemia, Leukocytosis & Thrombocytopenia",
+  "q": "A 45-year-old woman has easy bruising. Hb 12.8 g/dL, WBC 6.5, platelets 22,000. The smear shows large platelets and no schistocytes. She takes no medications. What is the most appropriate next step?",
+  "options": {
+   "A": "Platelet transfusion",
+   "B": "Plasma exchange",
+   "C": "Test for secondary causes (HIV, HCV, H. pylori) and start corticosteroids for presumed ITP",
+   "D": "Splenectomy"
+  },
+  "correct": "C",
+  "explanation": "Isolated thrombocytopenia with a normal smear suggests ITP, a diagnosis of exclusion; secondary-cause testing and steroids are standard first steps. Plasma exchange is for TTP, which requires schistocytes."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Iron Deficiency Anemia: Ferritin, TIBC & IV Iron Infusion",
+  "q": "A 34-year-old woman with heavy menses has Hb 8.9 g/dL and MCV 70 fL. Which iron studies are most consistent with iron deficiency anemia?",
+  "options": {
+   "A": "High ferritin, low TIBC, low serum iron",
+   "B": "High ferritin, high serum iron, normal TIBC",
+   "C": "Normal ferritin, low TIBC, high transferrin saturation",
+   "D": "Low ferritin, high TIBC, low serum iron"
+  },
+  "correct": "D",
+  "explanation": "Iron deficiency shows low ferritin and serum iron with high TIBC. High ferritin with low TIBC suggests anemia of chronic disease."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Iron Deficiency Anemia: Ferritin, TIBC & IV Iron Infusion",
+  "q": "A 55-year-old man on hemodialysis has iron deficiency (ferritin 40 ng/mL). Oral iron has been ineffective and poorly tolerated. What is the best next step?",
+  "options": {
+   "A": "Intravenous iron",
+   "B": "Increase the oral ferrous sulfate dose",
+   "C": "Red cell transfusion",
+   "D": "Vitamin B12 injections"
+  },
+  "correct": "A",
+  "explanation": "Dialysis patients often fail oral iron because of poor absorption and ongoing losses, so IV iron is preferred. Transfusion is reserved for symptomatic or unstable anemia."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Iron Deficiency Anemia: Ferritin, TIBC & IV Iron Infusion",
+  "q": "A 62-year-old man has newly diagnosed iron deficiency anemia (Hb 9.5 g/dL, ferritin 8 ng/mL). He has no GI symptoms and takes no NSAIDs. What is the most appropriate evaluation?",
+  "options": {
+   "A": "Bone marrow biopsy",
+   "B": "Upper endoscopy and colonoscopy",
+   "C": "Hemoglobin electrophoresis",
+   "D": "Empiric oral iron only"
+  },
+  "correct": "B",
+  "explanation": "In an adult man, iron deficiency anemia requires evaluation for occult GI blood loss, including colorectal cancer. Empiric iron treats the anemia without finding the cause."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Anemia of Chronic Disease: Hepcidin & EPO Levels",
+  "q": "A 60-year-old woman with rheumatoid arthritis has Hb 10.2 g/dL, MCV 78 fL, ferritin 280 ng/mL, low serum iron and low TIBC. Which mediator is primarily responsible?",
+  "options": {
+   "A": "Decreased hepcidin",
+   "B": "Increased transferrin synthesis",
+   "C": "Increased hepcidin",
+   "D": "Increased erythropoietin receptor activity"
+  },
+  "correct": "C",
+  "explanation": "IL-6 from chronic inflammation raises hepcidin, which blocks ferroportin and traps iron in macrophages and enterocytes. Hepcidin is low in iron deficiency."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Anemia of Chronic Disease: Hepcidin & EPO Levels",
+  "q": "Which set of findings best distinguishes anemia of chronic disease from iron deficiency anemia?",
+  "options": {
+   "A": "Low ferritin with high TIBC",
+   "B": "Low ferritin with low TIBC",
+   "C": "High serum iron with high TIBC",
+   "D": "Normal or high ferritin with low TIBC"
+  },
+  "correct": "D",
+  "explanation": "In anemia of chronic disease ferritin (an acute-phase reactant) is normal or high and TIBC is low. Iron deficiency shows low ferritin and high TIBC."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Anemia of Chronic Disease: Hepcidin & EPO Levels",
+  "q": "A 58-year-old man with chronic osteomyelitis has Hb 9.4 g/dL, normal MCV and an erythropoietin level that is inappropriately low for his degree of anemia. Which is the most appropriate management?",
+  "options": {
+   "A": "Treat the underlying infection",
+   "B": "Lifelong oral iron",
+   "C": "Splenectomy",
+   "D": "Hydroxyurea"
+  },
+  "correct": "A",
+  "explanation": "Anemia of chronic disease improves with control of the underlying inflammation or infection. Oral iron is ineffective because hepcidin blocks iron release."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Megaloblastic Anemia: B12 vs Folate, Schilling Test",
+  "q": "A 65-year-old woman has fatigue, paresthesias, loss of vibration sense and an unsteady gait. MCV is 115 fL. Which laboratory pattern is most consistent with the cause?",
+  "options": {
+   "A": "Normal methylmalonic acid and elevated homocysteine",
+   "B": "Elevated methylmalonic acid and elevated homocysteine",
+   "C": "Elevated methylmalonic acid and normal homocysteine",
+   "D": "Low ferritin and elevated TIBC"
+  },
+  "correct": "B",
+  "explanation": "Neurologic findings with macrocytic anemia suggest B12 deficiency, which raises both methylmalonic acid and homocysteine. Folate deficiency raises homocysteine only."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Megaloblastic Anemia: B12 vs Folate, Schilling Test",
+  "q": "In a Schilling test, urinary excretion of radiolabeled oral B12 is low, and remains low when B12 is given with intrinsic factor. After a course of antibiotics the test normalizes. What is the cause?",
+  "options": {
+   "A": "Pernicious anemia",
+   "B": "Chronic pancreatitis",
+   "C": "Small intestinal bacterial overgrowth",
+   "D": "Strict vegan diet"
+  },
+  "correct": "C",
+  "explanation": "Correction with intrinsic factor excludes pernicious anemia; correction after antibiotics points to bacterial consumption of B12. In pernicious anemia, intrinsic factor corrects the test."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Megaloblastic Anemia: B12 vs Folate, Schilling Test",
+  "q": "A patient has macrocytic anemia and no clear cause. Before giving folic acid alone, which condition must be excluded?",
+  "options": {
+   "A": "Iron deficiency",
+   "B": "Hemochromatosis",
+   "C": "Hypothyroidism",
+   "D": "Vitamin B12 deficiency"
+  },
+  "correct": "D",
+  "explanation": "Folate can correct the anemia of B12 deficiency while allowing the neurologic damage to progress. The other conditions are not worsened by folate."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hemolytic Anemia: Direct Coombs, LDH & Haptoglobin",
+  "q": "A 38-year-old woman with SLE has fatigue and jaundice. Hb 7.2 g/dL, reticulocytes 12%, LDH elevated, haptoglobin low, indirect bilirubin elevated, and direct Coombs positive for IgG. What is the best initial treatment?",
+  "options": {
+   "A": "Glucocorticoids",
+   "B": "Splenectomy",
+   "C": "Rituximab as sole first-line therapy",
+   "D": "Iron supplementation"
+  },
+  "correct": "A",
+  "explanation": "Warm autoimmune hemolytic anemia is treated first with glucocorticoids. Rituximab and splenectomy are second-line, and iron is not indicated."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hemolytic Anemia: Direct Coombs, LDH & Haptoglobin",
+  "q": "Which finding most strongly suggests intravascular rather than extravascular hemolysis?",
+  "options": {
+   "A": "Splenomegaly",
+   "B": "Hemoglobinuria with hemosiderinuria",
+   "C": "Spherocytes on smear",
+   "D": "Positive direct Coombs test"
+  },
+  "correct": "B",
+  "explanation": "Free hemoglobin released into plasma is filtered into urine, causing hemoglobinuria and later hemosiderinuria. Splenomegaly and spherocytes reflect splenic (extravascular) destruction."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hemolytic Anemia: Direct Coombs, LDH & Haptoglobin",
+  "q": "A 24-year-old man recovering from Mycoplasma pneumonia develops hemolytic anemia and acrocyanosis in the cold. What direct Coombs pattern is expected?",
+  "options": {
+   "A": "Positive for IgG, negative for C3",
+   "B": "Negative for both IgG and C3",
+   "C": "Positive for C3, negative for IgG",
+   "D": "Positive for IgG and C3 with a warm-reactive antibody"
+  },
+  "correct": "C",
+  "explanation": "Cold agglutinin disease is due to IgM that fixes complement on red cells in the cold. The IgM dissociates, leaving only C3 detectable on the red cells."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hereditary Spherocytosis: MCHC Elevated & Splenectomy",
+  "q": "A 9-year-old boy has jaundice, splenomegaly and pigment gallstones. Hb 10 g/dL, MCHC elevated, smear shows spherocytes without central pallor, direct Coombs is negative. Which is the underlying defect?",
+  "options": {
+   "A": "Deficiency of glucose-6-phosphate dehydrogenase",
+   "B": "Deficiency of pyruvate kinase",
+   "C": "Autoantibodies against red cell antigens",
+   "D": "Deficiency of red cell membrane cytoskeletal proteins such as ankyrin or spectrin"
+  },
+  "correct": "D",
+  "explanation": "Hereditary spherocytosis results from defective vertical membrane protein interactions, causing loss of membrane and spherocyte formation. A negative Coombs test excludes autoimmune hemolysis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hereditary Spherocytosis: MCHC Elevated & Splenectomy",
+  "q": "A 6-year-old with known hereditary spherocytosis develops fever, pallor and Hb 4.5 g/dL with reticulocytes near 0%. Which infectious agent is most likely responsible?",
+  "options": {
+   "A": "Parvovirus B19",
+   "B": "Epstein-Barr virus",
+   "C": "Mycoplasma pneumoniae",
+   "D": "Streptococcus pneumoniae"
+  },
+  "correct": "A",
+  "explanation": "Parvovirus B19 infects erythroid progenitors, causing aplastic crisis in patients with chronic hemolysis who depend on high red cell turnover. The absent reticulocytes distinguish it from a hemolytic crisis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hereditary Spherocytosis: MCHC Elevated & Splenectomy",
+  "q": "A 10-year-old with severe hereditary spherocytosis requiring transfusions is scheduled for elective splenectomy. Which preoperative step is most important?",
+  "options": {
+   "A": "Starting prophylactic hydroxyurea",
+   "B": "Vaccination against pneumococcus, meningococcus and Haemophilus influenzae type b",
+   "C": "Erythropoietin therapy",
+   "D": "Initiating iron chelation"
+  },
+  "correct": "B",
+  "explanation": "Splenectomy increases the risk of overwhelming sepsis from encapsulated organisms, so vaccines should be given at least 2 weeks beforehand. The other options are not indicated."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency: Heinz Bodies",
+  "q": "A 22-year-old man develops dark urine, jaundice and back pain 2 days after eating fava beans. Smear shows bite cells and supravital staining shows Heinz bodies. What is the diagnosis?",
+  "options": {
+   "A": "Hereditary spherocytosis",
+   "B": "Pyruvate kinase deficiency",
+   "C": "G6PD deficiency",
+   "D": "Warm autoimmune hemolytic anemia"
+  },
+  "correct": "C",
+  "explanation": "Oxidant-triggered hemolysis with Heinz bodies and bite cells is characteristic of G6PD deficiency. Hereditary spherocytosis has spherocytes without oxidative triggers."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency: Heinz Bodies",
+  "q": "Which biochemical defect explains hemolysis in G6PD deficiency?",
+  "options": {
+   "A": "Reduced ATP production from glycolysis",
+   "B": "Impaired globin chain synthesis",
+   "C": "Defective red cell membrane skeleton proteins",
+   "D": "Reduced NADPH production, leading to inadequate regeneration of reduced glutathione"
+  },
+  "correct": "D",
+  "explanation": "G6PD supplies NADPH for glutathione reductase; without reduced glutathione, oxidants denature hemoglobin into Heinz bodies. ATP depletion describes pyruvate kinase deficiency."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency: Heinz Bodies",
+  "q": "A man with G6PD deficiency and acute myeloid leukemia at high risk for tumor lysis syndrome needs uric acid control. Which agent should be avoided?",
+  "options": {
+   "A": "Rasburicase",
+   "B": "Allopurinol",
+   "C": "Intravenous hydration",
+   "D": "Febuxostat"
+  },
+  "correct": "A",
+  "explanation": "Rasburicase produces hydrogen peroxide and can cause severe hemolysis and methemoglobinemia in G6PD deficiency. Allopurinol is a xanthine oxidase inhibitor and is safe."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Sickle Cell Disease: HbSS Complications & Hydroxyurea",
+  "q": "A 7-year-old with HbSS presents with temperature 39.6 C and appears ill. What is the most appropriate management?",
+  "options": {
+   "A": "Outpatient acetaminophen and observation",
+   "B": "Blood cultures and prompt empiric IV ceftriaxone",
+   "C": "Exchange transfusion",
+   "D": "Hydroxyurea dose escalation"
+  },
+  "correct": "B",
+  "explanation": "Functional asplenia puts these patients at risk of sepsis from encapsulated bacteria, so fever is an emergency requiring cultures and immediate antibiotics."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Sickle Cell Disease: HbSS Complications & Hydroxyurea",
+  "q": "A 20-year-old with HbSS has frequent painful crises. He is started on hydroxyurea. Which mechanism accounts for its benefit?",
+  "options": {
+   "A": "Increased HbS polymerization",
+   "B": "Increased red cell sickling threshold via HbA2",
+   "C": "Increased fetal hemoglobin levels",
+   "D": "Reduced erythropoietin production"
+  },
+  "correct": "C",
+  "explanation": "Hydroxyurea raises HbF, which interferes with HbS polymerization, reducing crises and acute chest syndrome episodes. It does not raise HbS polymerization or reduce EPO."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Thalassemia: Alpha vs Beta, MCV & Hemoglobin Electrophoresis",
+  "q": "A 25-year-old woman has mild anemia: Hb 10.8 g/dL, MCV 62 fL, RBC count 5.8 million/uL, normal ferritin. Electrophoresis shows HbA2 5.6% and elevated HbF. What is the diagnosis?",
+  "options": {
+   "A": "Iron deficiency anemia",
+   "B": "Alpha-thalassemia trait",
+   "C": "Anemia of chronic disease",
+   "D": "Beta-thalassemia minor"
+  },
+  "correct": "D",
+  "explanation": "Microcytosis with a high RBC count, normal iron stores and elevated HbA2 indicates beta-thalassemia trait. Alpha-thalassemia trait has normal electrophoresis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Thalassemia: Alpha vs Beta, MCV & Hemoglobin Electrophoresis",
+  "q": "A child of Southeast Asian descent has chronic hemolytic anemia and splenomegaly. Electrophoresis shows HbH (beta tetramers). How many alpha-globin genes are deleted?",
+  "options": {
+   "A": "Three",
+   "B": "One",
+   "C": "Two",
+   "D": "Four"
+  },
+  "correct": "A",
+  "explanation": "Deletion of three alpha genes causes HbH disease. Four-gene deletion causes Hb Bart hydrops fetalis, and one or two deletions give a silent carrier or trait."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Thalassemia: Alpha vs Beta, MCV & Hemoglobin Electrophoresis",
+  "q": "A 5-year-old with beta-thalassemia major requires regular transfusions. Which intervention best prevents cardiac and hepatic complications?",
+  "options": {
+   "A": "Folic acid alone",
+   "B": "Iron chelation therapy",
+   "C": "Phlebotomy",
+   "D": "Splenectomy in all patients"
+  },
+  "correct": "B",
+  "explanation": "Transfusions cause iron overload, treated with chelators such as deferasirox. Phlebotomy is not possible in a severely anemic patient."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Aplastic Anemia: Hypocellular Marrow, Stem Cell Transplant & ATG",
+  "q": "A 24-year-old has pancytopenia with reticulocytopenia. Bone marrow biopsy shows fat replacement and very low cellularity with no abnormal cells. What is the pathophysiology?",
+  "options": {
+   "A": "Clonal proliferation of myeloblasts",
+   "B": "Marrow fibrosis from megakaryocyte growth factors",
+   "C": "T-cell mediated destruction of hematopoietic stem cells",
+   "D": "Defective vitamin B12 absorption"
+  },
+  "correct": "C",
+  "explanation": "Acquired aplastic anemia results from immune-mediated suppression of hematopoietic progenitors. Blast infiltration is leukemia, and fibrosis is myelofibrosis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Aplastic Anemia: Hypocellular Marrow, Stem Cell Transplant & ATG",
+  "q": "A 19-year-old with severe aplastic anemia has an HLA-matched sibling. What is the preferred treatment?",
+  "options": {
+   "A": "Antithymocyte globulin with cyclosporine",
+   "B": "Prednisone alone",
+   "C": "Eltrombopag alone",
+   "D": "Allogeneic hematopoietic stem cell transplantation"
+  },
+  "correct": "D",
+  "explanation": "Young patients with a matched sibling donor should receive HSCT, which can be curative. Immunosuppression is used for older patients or those without donors."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Aplastic Anemia: Hypocellular Marrow, Stem Cell Transplant & ATG",
+  "q": "A 68-year-old with severe aplastic anemia has no matched donor. Which regimen is most appropriate?",
+  "options": {
+   "A": "Antithymocyte globulin plus cyclosporine",
+   "B": "Hydroxyurea",
+   "C": "Imatinib",
+   "D": "Lenalidomide"
+  },
+  "correct": "A",
+  "explanation": "Older patients without donors receive immunosuppression with ATG and cyclosporine, often with eltrombopag. The other drugs have no role in aplastic anemia."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Polycythemia Vera: JAK2 V617F, Phlebotomy & Hydroxyurea",
+  "q": "A 58-year-old man has headaches, pruritus after hot showers and splenomegaly. Hb 19.5 g/dL, Hct 58%, WBC and platelets elevated, EPO low. Which mutation is expected?",
+  "options": {
+   "A": "BCR-ABL1",
+   "B": "JAK2 V617F",
+   "C": "Calreticulin only",
+   "D": "PML-RARA"
+  },
+  "correct": "B",
+  "explanation": "Polycythemia vera has JAK2 V617F in over 95% of cases with a low EPO. BCR-ABL is CML."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Polycythemia Vera: JAK2 V617F, Phlebotomy & Hydroxyurea",
+  "q": "A 55-year-old man with polycythemia vera (JAK2 positive) has no prior thrombosis. Which is the most appropriate initial management?",
+  "options": {
+   "A": "Hydroxyurea alone",
+   "B": "Ruxolitinib as first-line",
+   "C": "Phlebotomy to hematocrit below 45% with low-dose aspirin",
+   "D": "Stem cell transplantation"
+  },
+  "correct": "C",
+  "explanation": "Low-risk PV is managed with phlebotomy to Hct below 45% and aspirin to reduce thrombosis. Cytoreduction is reserved for high-risk patients."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Polycythemia Vera: JAK2 V617F, Phlebotomy & Hydroxyurea",
+  "q": "A 66-year-old man with polycythemia vera has had a deep vein thrombosis. His Hct is controlled on phlebotomy and aspirin. What should be added?",
+  "options": {
+   "A": "Warfarin to replace phlebotomy",
+   "B": "Imatinib",
+   "C": "Erythropoietin",
+   "D": "Hydroxyurea"
+  },
+  "correct": "D",
+  "explanation": "Age over 60 or prior thrombosis defines high-risk PV, which needs cytoreductive therapy such as hydroxyurea. Imatinib targets BCR-ABL."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Essential Thrombocythemia: JAK2, Calreticulin & Thrombotic Risk",
+  "q": "A 45-year-old woman has platelets 1.2 million/uL and erythromelalgia. BCR-ABL and JAK2 testing are negative. Which mutation is most likely?",
+  "options": {
+   "A": "CALR",
+   "B": "PML-RARA",
+   "C": "SF3B1",
+   "D": "FLT3"
+  },
+  "correct": "A",
+  "explanation": "About 25% of essential thrombocythemia patients carry CALR mutations, usually JAK2-negative cases. SF3B1 is associated with ringed sideroblasts."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Essential Thrombocythemia: JAK2, Calreticulin & Thrombotic Risk",
+  "q": "A 35-year-old asymptomatic woman has essential thrombocythemia with CALR mutation, platelets 700,000, and no history of thrombosis. What is the most appropriate management?",
+  "options": {
+   "A": "Hydroxyurea",
+   "B": "Low-dose aspirin",
+   "C": "Anagrelide",
+   "D": "Plateletpheresis"
+  },
+  "correct": "B",
+  "explanation": "Low-risk ET (young, no thrombosis) is treated with aspirin or observation. Cytoreduction is for older patients or thrombotic history."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Essential Thrombocythemia: JAK2, Calreticulin & Thrombotic Risk",
+  "q": "A 50-year-old with essential thrombocythemia and platelets of 1.6 million/uL has recurrent mucosal bleeding. What is the most likely mechanism?",
+  "options": {
+   "A": "Platelet consumption",
+   "B": "Vitamin K deficiency",
+   "C": "Acquired von Willebrand syndrome",
+   "D": "Antiplatelet antibodies"
+  },
+  "correct": "C",
+  "explanation": "Extreme thrombocytosis causes adsorption and loss of large vWF multimers, producing bleeding. ITP would show low platelets."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Primary Myelofibrosis: Teardrop Cells & Ruxolitinib",
+  "q": "A 65-year-old man has massive splenomegaly and fatigue. The smear shows teardrop cells and nucleated red cells; bone marrow aspiration yields a dry tap. BCR-ABL is negative, JAK2 positive. What is the diagnosis?",
+  "options": {
+   "A": "Polycythemia vera",
+   "B": "Chronic myeloid leukemia",
+   "C": "Hairy cell leukemia",
+   "D": "Primary myelofibrosis"
+  },
+  "correct": "D",
+  "explanation": "Teardrop cells, leukoerythroblastic picture and dry tap indicate marrow fibrosis. CML is BCR-ABL positive."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Primary Myelofibrosis: Teardrop Cells & Ruxolitinib",
+  "q": "A 70-year-old man with primary myelofibrosis has disabling splenomegaly and constitutional symptoms. Which treatment is appropriate?",
+  "options": {
+   "A": "Ruxolitinib, a JAK1/2 inhibitor",
+   "B": "Imatinib",
+   "C": "All-trans retinoic acid",
+   "D": "Rituximab"
+  },
+  "correct": "A",
+  "explanation": "Ruxolitinib reduces splenomegaly and symptoms in myelofibrosis. Imatinib targets BCR-ABL."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Primary Myelofibrosis: Teardrop Cells & Ruxolitinib",
+  "q": "Which process drives marrow fibrosis in primary myelofibrosis?",
+  "options": {
+   "A": "Clonal fibroblast proliferation",
+   "B": "Growth factors such as PDGF and TGF-beta released by clonal megakaryocytes stimulate fibroblasts",
+   "C": "Autoimmune destruction of hematopoietic cells",
+   "D": "Iron deposition in marrow stroma"
+  },
+  "correct": "B",
+  "explanation": "Neoplastic megakaryocytes release fibrogenic cytokines, and the fibroblasts themselves are reactive and not clonal."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Myelodysplastic Syndrome (MDS): Dysplasia, Ringed Sideroblasts & IPSS-R",
+  "q": "A 72-year-old man has macrocytic anemia. Marrow is hypercellular with dysplasia and iron stain shows ringed sideroblasts. Which mutation is typically associated?",
+  "options": {
+   "A": "BCR-ABL",
+   "B": "JAK2 V617F",
+   "C": "SF3B1",
+   "D": "PML-RARA"
+  },
+  "correct": "C",
+  "explanation": "Ringed sideroblasts in MDS are associated with SF3B1 splicing factor mutations."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Myelodysplastic Syndrome (MDS): Dysplasia, Ringed Sideroblasts & IPSS-R",
+  "q": "A 68-year-old woman has macrocytic anemia, normal WBC, and platelets. Karyotype shows isolated del(5q). Which treatment is indicated?",
+  "options": {
+   "A": "Imatinib",
+   "B": "Arsenic trioxide",
+   "C": "Hydroxyurea",
+   "D": "Lenalidomide"
+  },
+  "correct": "D",
+  "explanation": "MDS with isolated del(5q) responds to lenalidomide, which reduces transfusion dependence."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Myelodysplastic Syndrome (MDS): Dysplasia, Ringed Sideroblasts & IPSS-R",
+  "q": "Which is a component of the IPSS-R for MDS?",
+  "options": {
+   "A": "Bone marrow blast percentage",
+   "B": "Serum ferritin",
+   "C": "Presence of ringed sideroblasts",
+   "D": "LDH level"
+  },
+  "correct": "A",
+  "explanation": "IPSS-R uses cytogenetics, blast percentage, hemoglobin, platelets and absolute neutrophil count. Ferritin, ringed sideroblasts and LDH are not included."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Acute Myeloid Leukemia (AML): FAB Classification, Auer Rods & Induction Chemo",
+  "q": "A 55-year-old has pancytopenia and circulating myeloblasts with needle-shaped cytoplasmic inclusions. Which stain is positive?",
+  "options": {
+   "A": "Terminal deoxynucleotidyl transferase",
+   "B": "Myeloperoxidase",
+   "C": "Tartrate-resistant acid phosphatase",
+   "D": "Periodic acid-Schiff"
+  },
+  "correct": "B",
+  "explanation": "Auer rods and MPO positivity define myeloid lineage. TdT is positive in lymphoblasts."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Acute Myeloid Leukemia (AML): FAB Classification, Auer Rods & Induction Chemo",
+  "q": "A 50-year-old with newly diagnosed AML is fit for intensive therapy. Which induction regimen is standard?",
+  "options": {
+   "A": "Imatinib with prednisone",
+   "B": "ATRA alone",
+   "C": "Cytarabine with an anthracycline (7+3)",
+   "D": "Rituximab with CHOP"
+  },
+  "correct": "C",
+  "explanation": "Standard induction is continuous cytarabine for 7 days plus anthracycline for 3 days. ATRA is for APL."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Acute Myeloid Leukemia (AML): FAB Classification, Auer Rods & Induction Chemo",
+  "q": "A 40-year-old with AML has gingival hypertrophy and skin infiltration. Which FAB subtype is most associated?",
+  "options": {
+   "A": "M3",
+   "B": "M7",
+   "C": "M0",
+   "D": "M5 (acute monocytic)"
+  },
+  "correct": "D",
+  "explanation": "Monocytic subtypes (M4/M5) infiltrate gingiva and skin. M3 is APL and M7 is megakaryoblastic."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "AML with Favorable Genetics: APL (PML-RARA) & ATRA/Arsenic",
+  "q": "A 33-year-old woman has bruising and epistaxis. Labs show low fibrinogen, elevated PT and D-dimer; smear shows hypergranular promyelocytes. What is the next step?",
+  "options": {
+   "A": "Start ATRA immediately",
+   "B": "Wait for cytogenetic confirmation",
+   "C": "Begin platelet transfusion only",
+   "D": "Start cytarabine alone"
+  },
+  "correct": "A",
+  "explanation": "APL with DIC is an emergency; ATRA should be started promptly on suspicion without waiting for confirmation."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "AML with Favorable Genetics: APL (PML-RARA) & ATRA/Arsenic",
+  "q": "What is the mechanism of ATRA in APL?",
+  "options": {
+   "A": "It inhibits BCR-ABL kinase",
+   "B": "It induces differentiation of promyelocytes by overcoming the PML-RARA block",
+   "C": "It cross-links DNA",
+   "D": "It inhibits topoisomerase II"
+  },
+  "correct": "B",
+  "explanation": "PML-RARA blocks differentiation; pharmacologic ATRA releases this block and the cells mature."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "AML with Favorable Genetics: APL (PML-RARA) & ATRA/Arsenic",
+  "q": "A patient with APL on ATRA develops fever, dyspnea, weight gain, pleural effusions and pulmonary infiltrates on day 8. What is the treatment?",
+  "options": {
+   "A": "Increase ATRA",
+   "B": "Antibiotic therapy only",
+   "C": "Dexamethasone",
+   "D": "Rituximab"
+  },
+  "correct": "C",
+  "explanation": "These features indicate differentiation syndrome, treated with dexamethasone and possibly holding ATRA."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Acute Lymphoblastic Leukemia (ALL): Philadelphia Chromosome & Rituximab",
+  "q": "A 40-year-old with B-cell ALL has t(9;22) on cytogenetics. Which addition to chemotherapy improves outcome?",
+  "options": {
+   "A": "All-trans retinoic acid",
+   "B": "Rituximab alone",
+   "C": "Lenalidomide",
+   "D": "A tyrosine kinase inhibitor such as imatinib or dasatinib"
+  },
+  "correct": "D",
+  "explanation": "Ph-positive ALL is treated with chemotherapy plus a BCR-ABL tyrosine kinase inhibitor."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Acute Lymphoblastic Leukemia (ALL): Philadelphia Chromosome & Rituximab",
+  "q": "A 35-year-old with Philadelphia-negative B-cell ALL has CD20-positive blasts. Which agent is added to chemotherapy?",
+  "options": {
+   "A": "Rituximab",
+   "B": "Imatinib",
+   "C": "ATRA",
+   "D": "Arsenic trioxide"
+  },
+  "correct": "A",
+  "explanation": "Rituximab targets CD20 and improves outcomes in CD20-positive ALL."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Acute Lymphoblastic Leukemia (ALL): Philadelphia Chromosome & Rituximab",
+  "q": "A 4-year-old with B-cell ALL has blasts that are TdT and CD10 positive. Which feature indicates the best prognosis?",
+  "options": {
+   "A": "t(9;22)",
+   "B": "Hyperdiploidy or t(12;21)",
+   "C": "t(4;11)",
+   "D": "Age under 1 year"
+  },
+  "correct": "B",
+  "explanation": "Hyperdiploidy and t(12;21) are favorable. Philadelphia chromosome, t(4;11) and infancy predict worse outcomes."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Chronic Myeloid Leukemia (CML): BCR-ABL, TKIs & Treatment-Free Remission",
+  "q": "A 50-year-old has splenomegaly, WBC 150,000 with all stages of granulocyte maturation, and basophilia; t(9;22) is present. Which drug is first-line?",
+  "options": {
+   "A": "Hydroxyurea only",
+   "B": "ATRA",
+   "C": "Imatinib",
+   "D": "Rituximab"
+  },
+  "correct": "C",
+  "explanation": "Imatinib inhibits the BCR-ABL tyrosine kinase and is first-line for chronic phase CML."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Chronic Myeloid Leukemia (CML): BCR-ABL, TKIs & Treatment-Free Remission",
+  "q": "A patient with chronic phase CML has had a sustained deep molecular response on a TKI for several years. What approach is appropriate?",
+  "options": {
+   "A": "Stop all monitoring",
+   "B": "Immediate allogeneic transplant",
+   "C": "Switch to hydroxyurea",
+   "D": "Attempt TKI discontinuation with close molecular monitoring"
+  },
+  "correct": "D",
+  "explanation": "Selected patients with sustained deep molecular response can attempt treatment-free remission with frequent BCR-ABL monitoring and restart if relapse."
+ }
+]

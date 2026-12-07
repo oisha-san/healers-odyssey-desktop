@@ -1,0 +1,782 @@
+[
+ {
+  "specialty": "Pediatrics",
+  "topic": "Newborn Assessment & APGAR Scoring",
+  "q": "A term newborn at 1 minute has a heart rate of 120/min, a vigorous cry, active motion with flexed limbs, a cry in response to nasal catheter stimulation, and a pink trunk with blue hands and feet. What is the Apgar score?",
+  "options": {
+   "A": "9",
+   "B": "7",
+   "C": "8",
+   "D": "10"
+  },
+  "correct": "A",
+  "explanation": "HR >100 (2), respiration/strong cry (2), tone active (2), grimace with cry (2), and acrocyanosis only (appearance 1) gives 9."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Newborn Assessment & APGAR Scoring",
+  "q": "A 38-week newborn is being assessed for gestational age shortly after birth using neuromuscular and physical maturity criteria such as posture, square window, popliteal angle, plantar creases, and breast tissue. Which tool is being used?",
+  "options": {
+   "A": "Apgar score",
+   "B": "New Ballard score",
+   "C": "Denver II",
+   "D": "Dubowitz hypothesis of Silverman"
+  },
+  "correct": "B",
+  "explanation": "The New Ballard score estimates gestational age from neuromuscular and physical maturity; Apgar assesses transition to extrauterine life, not maturity."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Newborn Assessment & APGAR Scoring",
+  "q": "A breastfed term infant born at home without any injections presents on day 4 with melena and bleeding from the umbilical stump. PT and aPTT are prolonged with normal platelets. Which neonatal intervention would have prevented this?",
+  "options": {
+   "A": "Erythromycin eye ointment",
+   "B": "Hepatitis B vaccine",
+   "C": "Intramuscular vitamin K at birth",
+   "D": "Oral iron supplementation"
+  },
+  "correct": "C",
+  "explanation": "This is vitamin K deficiency bleeding (low stores, sterile gut, low breast milk vitamin K); prophylactic IM vitamin K at birth prevents it. Erythromycin prevents gonococcal ophthalmia."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Resuscitation",
+  "q": "A term newborn is apneic and limp after being dried, warmed, positioned, and stimulated. Heart rate is 70/min. What is the next step?",
+  "options": {
+   "A": "Chest compressions",
+   "B": "Intravenous epinephrine",
+   "C": "Umbilical venous volume expander",
+   "D": "Positive-pressure ventilation"
+  },
+  "correct": "D",
+  "explanation": "Apnea or HR <100 after initial steps requires PPV, since ventilation is the key step in neonatal resuscitation. Compressions are for HR <60 despite effective ventilation."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Resuscitation",
+  "q": "During neonatal resuscitation, a newborn has received 30 seconds of effective PPV with chest rise confirmed via an endotracheal tube, but the heart rate remains 45/min. What is the next step?",
+  "options": {
+   "A": "Begin chest compressions and increase oxygen to 100%",
+   "B": "Continue PPV alone for another 30 seconds",
+   "C": "Give atropine",
+   "D": "Start phototherapy"
+  },
+  "correct": "A",
+  "explanation": "HR <60 after 30 seconds of effective ventilation calls for compressions with 100% oxygen. Epinephrine is added if HR remains <60 after a further 60 seconds."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Resuscitation",
+  "q": "What compression-to-ventilation ratio is used for neonatal chest compressions when the arrest is presumed respiratory in origin?",
+  "options": {
+   "A": "5:1",
+   "B": "3:1",
+   "C": "15:2",
+   "D": "30:2"
+  },
+  "correct": "B",
+  "explanation": "Neonatal compressions use 3:1 (90 compressions and 30 breaths per minute), since the problem is usually asphyxial. 15:2 and 30:2 are pediatric/adult ratios."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Well-Child Visits: Schedule, Growth Charts & Developmental Milestones",
+  "q": "A child walks and runs, kicks a ball, uses two-word phrases, and follows two-step commands. Which age is most consistent with these milestones?",
+  "options": {
+   "A": "12 months",
+   "B": "15 months",
+   "C": "24 months",
+   "D": "36 months"
+  },
+  "correct": "C",
+  "explanation": "Two-word phrases, running, and kicking a ball are typical at about 24 months. At 12 months children say single words and cruise or take first steps."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Well-Child Visits: Schedule, Growth Charts & Developmental Milestones",
+  "q": "A boy weighs 3.2 kg at birth and is growing normally. What is his expected weight at 1 year of age?",
+  "options": {
+   "A": "About 6.4 kg",
+   "B": "About 8.0 kg",
+   "C": "About 12.8 kg",
+   "D": "About 9.6 kg"
+  },
+  "correct": "D",
+  "explanation": "Birth weight roughly doubles by 4 to 5 months and triples by 1 year, giving about 9.6 kg."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Well-Child Visits: Schedule, Growth Charts & Developmental Milestones",
+  "q": "A healthy 6-year-old has height at the 3rd percentile with a normal growth velocity. Both parents are short. Bone age equals chronological age and screening labs are normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Familial short stature",
+   "B": "Constitutional growth delay",
+   "C": "Growth hormone deficiency",
+   "D": "Hypothyroidism"
+  },
+  "correct": "A",
+  "explanation": "Short parents, normal velocity, and normal bone age indicate familial short stature. Constitutional delay has delayed bone age; GH deficiency and hypothyroidism show reduced velocity."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Vaccination Schedule (EPI)",
+  "q": "According to the WHO EPI schedule in a country with ongoing measles transmission, at what age is the first dose of measles-containing vaccine given?",
+  "options": {
+   "A": "6 weeks",
+   "B": "9 months",
+   "C": "4 months",
+   "D": "15 months"
+  },
+  "correct": "B",
+  "explanation": "The first measles dose is given at 9 months where measles is endemic, since maternal antibodies wane by then. Later doses (MMR) are given in the second year."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Vaccination Schedule (EPI)",
+  "q": "A healthy 2-month-old with a mild runny nose and no fever is brought for scheduled immunizations. What should be done?",
+  "options": {
+   "A": "Postpone until the cold resolves",
+   "B": "Give only live vaccines",
+   "C": "Give the scheduled vaccines",
+   "D": "Obtain a chest radiograph first"
+  },
+  "correct": "C",
+  "explanation": "Minor illness without fever is not a contraindication to vaccination. Deferral applies to moderate or severe illness."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Vaccination Schedule (EPI)",
+  "q": "A term infant is born to a mother who is HBsAg positive. What is the best management at birth?",
+  "options": {
+   "A": "Hepatitis B vaccine at 2 months only",
+   "B": "Hepatitis B immune globulin alone",
+   "C": "Maternal antiviral treatment only, no infant treatment",
+   "D": "Hepatitis B vaccine and hepatitis B immune globulin within 12 hours"
+  },
+  "correct": "D",
+  "explanation": "Infants of HBsAg-positive mothers need both vaccine and HBIG within 12 hours of birth to prevent perinatal transmission. Vaccine alone is less protective in this setting."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Jaundice: Physiologic vs Pathologic, Phototherapy",
+  "q": "A term neonate becomes jaundiced at 16 hours of life. The mother is blood group O Rh-positive, the infant is group A Rh-positive, the direct Coombs test is positive, and the reticulocyte count is elevated. What is the most likely diagnosis?",
+  "options": {
+   "A": "ABO hemolytic disease of the newborn",
+   "B": "Physiologic jaundice",
+   "C": "Breast milk jaundice",
+   "D": "Biliary atresia"
+  },
+  "correct": "A",
+  "explanation": "Jaundice in the first 24 hours is pathologic; O mother with A infant and positive Coombs indicates ABO incompatibility. Physiologic jaundice begins after 24 hours."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Jaundice: Physiologic vs Pathologic, Phototherapy",
+  "q": "How does phototherapy lower serum bilirubin in a jaundiced newborn?",
+  "options": {
+   "A": "Induces hepatic UDP-glucuronosyltransferase",
+   "B": "Converts it to water-soluble isomers excreted without conjugation",
+   "C": "Increases enterohepatic circulation",
+   "D": "Binds bilirubin to albumin"
+  },
+  "correct": "B",
+  "explanation": "Blue light converts unconjugated bilirubin to water-soluble photoisomers (lumirubin) excreted in bile and urine without conjugation. Phenobarbital, not light, induces UGT."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Jaundice: Physiologic vs Pathologic, Phototherapy",
+  "q": "A 6-day-old with untreated severe unconjugated hyperbilirubinemia develops lethargy, hypertonia, and opisthotonos. Which long-term sequela is most characteristic?",
+  "options": {
+   "A": "Spastic diplegia",
+   "B": "Hydrocephalus",
+   "C": "Choreoathetoid cerebral palsy with sensorineural hearing loss",
+   "D": "Microcephaly with intracranial calcifications"
+  },
+  "correct": "C",
+  "explanation": "Bilirubin deposits in the basal ganglia (globus pallidus) and brainstem nuclei, causing choreoathetoid CP, hearing loss, and upward gaze palsy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Sepsis: Early-Onset vs Late-Onset",
+  "q": "A 12-hour-old preterm infant has respiratory distress and temperature instability. The mother had prolonged rupture of membranes for 20 hours and unknown GBS status. Which organism is the most likely cause of this infant's illness?",
+  "options": {
+   "A": "Staphylococcus aureus",
+   "B": "Neisseria meningitidis",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Streptococcus agalactiae"
+  },
+  "correct": "D",
+  "explanation": "Group B streptococcus (S. agalactiae) and E. coli are the leading causes of early-onset neonatal sepsis, acquired from the maternal genital tract."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Sepsis: Early-Onset vs Late-Onset",
+  "q": "Blood cultures are drawn in a 1-day-old with suspected early-onset sepsis. What is the most appropriate empiric antibiotic regimen?",
+  "options": {
+   "A": "Ampicillin plus gentamicin",
+   "B": "Oral amoxicillin",
+   "C": "Vancomycin alone",
+   "D": "Azithromycin plus doxycycline"
+  },
+  "correct": "A",
+  "explanation": "Ampicillin plus an aminoglycoside covers GBS, Listeria, and E. coli. Ceftriaxone is generally avoided in neonates."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Sepsis: Early-Onset vs Late-Onset",
+  "q": "A 3-week-old premature infant in the NICU with a central venous catheter develops apnea, lethargy, and poor perfusion. Which organism most likely causes this late-onset sepsis?",
+  "options": {
+   "A": "Group B streptococcus",
+   "B": "Coagulase-negative staphylococci",
+   "C": "Listeria monocytogenes",
+   "D": "Haemophilus influenzae type b"
+  },
+  "correct": "B",
+  "explanation": "Late-onset sepsis in NICU infants with indwelling catheters is most often caused by coagulase-negative staphylococci, which form biofilm on catheters."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Respiratory Distress Syndrome (NRDS) & Surfactant Therapy",
+  "q": "A 28-week infant develops grunting, nasal flaring, and retractions at 2 hours of age. Chest radiograph shows diffuse ground-glass opacities with air bronchograms and low lung volumes. What is the underlying defect?",
+  "options": {
+   "A": "Delayed absorption of fetal lung fluid",
+   "B": "Aspiration of meconium",
+   "C": "Surfactant deficiency from immature type II pneumocytes",
+   "D": "Congenital diaphragmatic hernia"
+  },
+  "correct": "C",
+  "explanation": "Prematurity causes inadequate surfactant, raising surface tension and causing diffuse atelectasis. Delayed fluid clearance (TTN) gives perihilar streaking."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Respiratory Distress Syndrome (NRDS) & Surfactant Therapy",
+  "q": "A woman at 30 weeks of gestation is in preterm labor. Which intervention given to her most reduces the risk of neonatal respiratory distress syndrome?",
+  "options": {
+   "A": "Magnesium sulfate",
+   "B": "Broad-spectrum antibiotics",
+   "C": "Oral progesterone",
+   "D": "Antenatal corticosteroids"
+  },
+  "correct": "D",
+  "explanation": "Antenatal betamethasone accelerates fetal lung maturation and surfactant production. Magnesium provides neuroprotection and antibiotics treat PPROM."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neonatal Respiratory Distress Syndrome (NRDS) & Surfactant Therapy",
+  "q": "A 26-week infant with RDS required prolonged mechanical ventilation and oxygen and remains oxygen-dependent at 36 weeks postmenstrual age. Which complication is this?",
+  "options": {
+   "A": "Bronchopulmonary dysplasia",
+   "B": "Retinopathy of prematurity",
+   "C": "Necrotizing enterocolitis",
+   "D": "Transient tachypnea of the newborn"
+  },
+  "correct": "A",
+  "explanation": "Oxygen dependence at 36 weeks PMA after neonatal lung injury from ventilation and oxygen defines bronchopulmonary dysplasia. ROP is an eye disease."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Transient Tachypnea of the Newborn (TTN)",
+  "q": "A term infant born by elective cesarean section without labor develops tachypnea (RR 70) and mild grunting 2 hours after birth. Chest radiograph shows prominent perihilar streaking with fluid in the fissures. Symptoms resolve in 48 hours. What is the diagnosis?",
+  "options": {
+   "A": "Neonatal respiratory distress syndrome",
+   "B": "Transient tachypnea of the newborn",
+   "C": "Meconium aspiration syndrome",
+   "D": "Congenital pneumonia"
+  },
+  "correct": "B",
+  "explanation": "Perihilar streaking, fluid in fissures, term cesarean without labor, and rapid resolution are typical of TTN."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Transient Tachypnea of the Newborn (TTN)",
+  "q": "What is the underlying mechanism of transient tachypnea of the newborn?",
+  "options": {
+   "A": "Deficiency of surfactant",
+   "B": "Pulmonary hypoplasia",
+   "C": "Delayed clearance of fetal lung fluid",
+   "D": "Airway obstruction by meconium"
+  },
+  "correct": "C",
+  "explanation": "Without labor, the catecholamine surge and epithelial sodium channel activation that clear lung fluid are reduced, so fluid persists in the alveoli and interstitium."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Transient Tachypnea of the Newborn (TTN)",
+  "q": "A term infant delivered by cesarean has tachypnea with SpO2 91% on room air and a typical TTN radiograph but is otherwise well-appearing. What is the most appropriate management?",
+  "options": {
+   "A": "Surfactant",
+   "B": "Prolonged intubation",
+   "C": "Furosemide",
+   "D": "Supplemental oxygen and supportive care"
+  },
+  "correct": "D",
+  "explanation": "TTN is self-limited and managed with oxygen and observation; surfactant is for RDS and diuretics are not beneficial."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Meconium Aspiration Syndrome",
+  "q": "A post-term newborn delivered through meconium-stained amniotic fluid has tachypnea, grunting, and a barrel-shaped chest. Chest radiograph shows patchy asymmetric infiltrates with hyperinflation. What is the diagnosis?",
+  "options": {
+   "A": "Meconium aspiration syndrome",
+   "B": "Neonatal respiratory distress syndrome",
+   "C": "Transient tachypnea of the newborn",
+   "D": "Congenital diaphragmatic hernia"
+  },
+  "correct": "A",
+  "explanation": "Post-term gestation, meconium-stained fluid, hyperinflation, and patchy infiltrates indicate meconium aspiration syndrome."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Meconium Aspiration Syndrome",
+  "q": "A newborn with meconium aspiration remains severely hypoxemic despite 100% oxygen, and preductal SpO2 is 98% while postductal SpO2 is 82%. Which complication is most likely?",
+  "options": {
+   "A": "Pneumothorax only",
+   "B": "Persistent pulmonary hypertension of the newborn",
+   "C": "Tricuspid atresia",
+   "D": "Bronchopulmonary dysplasia"
+  },
+  "correct": "B",
+  "explanation": "High pulmonary vascular resistance causes right-to-left shunting through the ductus, creating preductal-postductal saturation difference: PPHN."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Meconium Aspiration Syndrome",
+  "q": "A nonvigorous newborn is born through meconium-stained fluid. According to current neonatal resuscitation guidelines, what is the recommended approach?",
+  "options": {
+   "A": "Routine intubation and tracheal suction of all such infants",
+   "B": "Gastric lavage immediately",
+   "C": "Standard resuscitation steps and PPV if apneic or HR <100, without routine tracheal suction",
+   "D": "Amnioinfusion after delivery"
+  },
+  "correct": "C",
+  "explanation": "Routine tracheal suctioning is no longer recommended; start standard resuscitation and give PPV if apnea or HR <100/min."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Necrotizing Enterocolitis (NEC)",
+  "q": "A 10-day-old premature infant on enteral feeds develops abdominal distension, bilious gastric residuals, and bloody stools. Abdominal radiograph shows gas within the bowel wall. What is the diagnosis?",
+  "options": {
+   "A": "Hirschsprung disease",
+   "B": "Malrotation with volvulus",
+   "C": "Meconium ileus",
+   "D": "Necrotizing enterocolitis"
+  },
+  "correct": "D",
+  "explanation": "Intramural gas (pneumatosis intestinalis) with feeding intolerance and bloody stools in a premature infant is pathognomonic of NEC."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Necrotizing Enterocolitis (NEC)",
+  "q": "A premature infant with stage II necrotizing enterocolitis shows pneumatosis intestinalis but no perforation. What is the most appropriate initial management?",
+  "options": {
+   "A": "NPO, gastric decompression, and broad-spectrum antibiotics",
+   "B": "Laparotomy with bowel resection",
+   "C": "Rapid advancement of enteral feeds",
+   "D": "Oral vancomycin only"
+  },
+  "correct": "A",
+  "explanation": "Medical management of NEC includes bowel rest, orogastric decompression, and IV antibiotics with serial exams and radiographs."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Necrotizing Enterocolitis (NEC)",
+  "q": "In an infant with necrotizing enterocolitis, which finding is an absolute indication for surgery?",
+  "options": {
+   "A": "Pneumatosis intestinalis",
+   "B": "Pneumoperitoneum",
+   "C": "Thrombocytopenia",
+   "D": "Hematochezia"
+  },
+  "correct": "B",
+  "explanation": "Pneumoperitoneum indicates bowel perforation and requires surgery. Pneumatosis, bloody stools, and thrombocytopenia are managed medically."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Patent Ductus Arteriosus (PDA)",
+  "q": "A 4-day-old preterm infant has bounding pulses, a wide pulse pressure, and a continuous machinery-like murmur at the left infraclavicular area. What is the diagnosis?",
+  "options": {
+   "A": "Ventricular septal defect",
+   "B": "Tetralogy of Fallot",
+   "C": "Patent ductus arteriosus",
+   "D": "Coarctation of the aorta"
+  },
+  "correct": "C",
+  "explanation": "Continuous machinery murmur with bounding pulses and wide pulse pressure indicates a left-to-right shunt through a PDA."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Patent Ductus Arteriosus (PDA)",
+  "q": "Which drug is used to pharmacologically close a symptomatic PDA in a preterm infant?",
+  "options": {
+   "A": "Alprostadil",
+   "B": "Digoxin",
+   "C": "Propranolol",
+   "D": "Indomethacin"
+  },
+  "correct": "D",
+  "explanation": "NSAIDs such as indomethacin inhibit cyclooxygenase, reducing prostaglandin E2 that keeps the ductus open. Alprostadil (PGE1) keeps it open."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Patent Ductus Arteriosus (PDA)",
+  "q": "An untreated large PDA in childhood leads to progressive pulmonary hypertension with shunt reversal, causing cyanosis and clubbing in the toes but not the fingers. What is this complication called?",
+  "options": {
+   "A": "Eisenmenger syndrome",
+   "B": "Tetralogy of Fallot",
+   "C": "Ebstein anomaly",
+   "D": "Shone complex"
+  },
+  "correct": "A",
+  "explanation": "Long-standing left-to-right shunt causes pulmonary vascular disease and right-to-left shunt through the PDA to the descending aorta, giving differential cyanosis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Retinopathy of Prematurity (ROP)",
+  "q": "A 27-week infant weighing 900 g received prolonged oxygen therapy. Which screening is most appropriate for retinopathy of prematurity?",
+  "options": {
+   "A": "Red reflex by pediatrician only",
+   "B": "Dilated retinal examination by indirect ophthalmoscopy",
+   "C": "Visual evoked potentials",
+   "D": "Cranial ultrasound"
+  },
+  "correct": "B",
+  "explanation": "Infants born at <30 weeks or <1500 g are screened by a dilated indirect ophthalmoscopy exam by an ophthalmologist at about 4 weeks of age."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Retinopathy of Prematurity (ROP)",
+  "q": "Which mediator drives abnormal retinal neovascularization in retinopathy of prematurity?",
+  "options": {
+   "A": "Erythropoietin deficiency",
+   "B": "Surfactant protein B",
+   "C": "VEGF",
+   "D": "Thromboxane A2"
+  },
+  "correct": "C",
+  "explanation": "Relative hypoxia after hyperoxia upregulates VEGF, causing pathologic vessel proliferation at the vascular-avascular junction."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Retinopathy of Prematurity (ROP)",
+  "q": "A preterm infant has type 1 retinopathy of prematurity with extraretinal neovascularization. Which treatment is most appropriate?",
+  "options": {
+   "A": "Topical corticosteroids",
+   "B": "Oral vitamin A",
+   "C": "Observation only",
+   "D": "Laser photocoagulation of the avascular retina"
+  },
+  "correct": "D",
+  "explanation": "Type 1 ROP requires treatment, traditionally laser ablation of avascular retina (anti-VEGF is an alternative); observation risks retinal detachment."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intraventricular Hemorrhage in Premature Infants",
+  "q": "A 28-week infant on day 2 of life develops sudden apnea, seizures, bulging fontanelle, and a falling hematocrit. What is the best initial diagnostic test?",
+  "options": {
+   "A": "Cranial ultrasound",
+   "B": "Lumbar puncture",
+   "C": "Head CT",
+   "D": "EEG"
+  },
+  "correct": "A",
+  "explanation": "Intraventricular hemorrhage in preterm infants is best detected by bedside cranial ultrasound through the open anterior fontanelle."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intraventricular Hemorrhage in Premature Infants",
+  "q": "Where does bleeding originate in intraventricular hemorrhage of the premature infant?",
+  "options": {
+   "A": "Choroid plexus",
+   "B": "Subependymal germinal matrix",
+   "C": "Bridging veins",
+   "D": "Circle of Willis"
+  },
+  "correct": "B",
+  "explanation": "The fragile, richly vascularized germinal matrix has poor autoregulation and bleeds, extending into the ventricles."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intraventricular Hemorrhage in Premature Infants",
+  "q": "A premature infant with grade III intraventricular hemorrhage develops rapidly enlarging head circumference and a tense fontanelle 3 weeks later. What is the most likely complication?",
+  "options": {
+   "A": "Cerebral abscess",
+   "B": "Craniosynostosis",
+   "C": "Posthemorrhagic hydrocephalus",
+   "D": "Kernicterus"
+  },
+  "correct": "C",
+  "explanation": "Blood products obstruct CSF flow or arachnoid villi, causing posthemorrhagic hydrocephalus."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hypoxic-Ischemic Encephalopathy (HIE)",
+  "q": "A term infant born after placental abruption has Apgar scores of 2 and 4, cord pH 6.9, hypotonia, and seizures. What is the most appropriate treatment?",
+  "options": {
+   "A": "High-dose corticosteroids",
+   "B": "Prophylactic phenobarbital only",
+   "C": "Immediate hyperventilation",
+   "D": "Therapeutic hypothermia started within 6 hours"
+  },
+  "correct": "D",
+  "explanation": "Whole-body cooling within 6 hours of birth for moderate to severe HIE in infants at 36 weeks or more reduces death and disability."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hypoxic-Ischemic Encephalopathy (HIE)",
+  "q": "A term infant with perinatal asphyxia is lethargic with hypotonia, weak suck, and seizures. Which Sarnat stage is this?",
+  "options": {
+   "A": "Stage II (moderate)",
+   "B": "Stage I (mild)",
+   "C": "Stage III (severe)",
+   "D": "Stage 0"
+  },
+  "correct": "A",
+  "explanation": "Lethargy with hypotonia and seizures corresponds to stage II; stage III is stupor or coma with flaccidity."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hypoxic-Ischemic Encephalopathy (HIE)",
+  "q": "Which is the most likely long-term neurologic outcome of severe hypoxic-ischemic encephalopathy?",
+  "options": {
+   "A": "Isolated expressive language delay",
+   "B": "Spastic quadriplegic cerebral palsy",
+   "C": "Tourette syndrome",
+   "D": "Febrile seizures only"
+  },
+  "correct": "B",
+  "explanation": "Severe HIE causes diffuse cortical and subcortical injury, leading to spastic quadriplegic CP, epilepsy, and cognitive impairment."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Heart Disease: ASD, VSD, TOF, TGA, PDA",
+  "q": "A 6-month-old has cyanosis, a systolic ejection murmur at the left upper sternal border, and a boot-shaped heart with decreased pulmonary vascular markings on chest radiograph. What is the diagnosis?",
+  "options": {
+   "A": "Transposition of the great arteries",
+   "B": "Total anomalous pulmonary venous return",
+   "C": "Tetralogy of Fallot",
+   "D": "Ebstein anomaly"
+  },
+  "correct": "C",
+  "explanation": "Boot-shaped heart with decreased pulmonary markings indicates TOF (VSD, overriding aorta, RVOT obstruction, RVH). TGA shows an egg-on-a-string heart."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Heart Disease: ASD, VSD, TOF, TGA, PDA",
+  "q": "A cyanotic newborn has an egg-on-a-string cardiac silhouette and no improvement in saturation with 100% oxygen. What is the most appropriate immediate management?",
+  "options": {
+   "A": "Indomethacin",
+   "B": "Digoxin",
+   "C": "Furosemide",
+   "D": "Prostaglandin E1 infusion"
+  },
+  "correct": "D",
+  "explanation": "Transposition of the great arteries needs mixing between parallel circuits; PGE1 keeps the ductus open until balloon atrial septostomy and arterial switch."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Heart Disease: ASD, VSD, TOF, TGA, PDA",
+  "q": "A 4-year-old has a soft systolic ejection murmur at the left upper sternal border and a wide, fixed split S2. What is the most likely diagnosis?",
+  "options": {
+   "A": "Atrial septal defect",
+   "B": "Ventricular septal defect",
+   "C": "Patent ductus arteriosus",
+   "D": "Pulmonic stenosis"
+  },
+  "correct": "A",
+  "explanation": "Fixed splitting of S2 results from increased right-sided volume regardless of respiration, characteristic of ASD."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Coarctation of the Aorta",
+  "q": "A 3-day-old infant presents in shock after ductal closure, with weak femoral pulses and a blood pressure gradient between arms and legs. What is the most appropriate initial therapy?",
+  "options": {
+   "A": "Indomethacin",
+   "B": "Prostaglandin E1 infusion",
+   "C": "Beta blocker",
+   "D": "Immediate stenting without stabilization"
+  },
+  "correct": "B",
+  "explanation": "Critical coarctation depends on ductal flow to supply the descending aorta; PGE1 reopens the ductus before surgical repair."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Coarctation of the Aorta",
+  "q": "A 12-year-old with hypertension and delayed femoral pulses has notching of the inferior ribs on chest radiograph. What causes the rib notching?",
+  "options": {
+   "A": "Pulmonary artery dilation",
+   "B": "Right ventricular hypertrophy",
+   "C": "Enlarged intercostal collateral arteries",
+   "D": "Pleural effusion"
+  },
+  "correct": "C",
+  "explanation": "Collateral intercostal arteries bypass the coarctation and erode the inferior rib margins."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Coarctation of the Aorta",
+  "q": "Coarctation of the aorta is classically associated with which syndrome?",
+  "options": {
+   "A": "Down syndrome",
+   "B": "Williams syndrome",
+   "C": "DiGeorge syndrome",
+   "D": "Turner syndrome"
+  },
+  "correct": "D",
+  "explanation": "Turner syndrome is associated with coarctation and bicuspid aortic valve; Williams has supravalvular aortic stenosis and Down has AV septal defects."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hypoplastic Left Heart Syndrome",
+  "q": "A newborn with hypoplastic left heart syndrome is on a prostaglandin E1 infusion and 100% oxygen. SpO2 is 99% with metabolic acidosis and poor perfusion. What is the most appropriate adjustment?",
+  "options": {
+   "A": "Reduce supplemental oxygen",
+   "B": "Increase FiO2",
+   "C": "Stop prostaglandin E1",
+   "D": "Give indomethacin"
+  },
+  "correct": "A",
+  "explanation": "High oxygen lowers pulmonary vascular resistance, causing pulmonary overcirculation and systemic hypoperfusion. Target saturations of about 75 to 85%."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hypoplastic Left Heart Syndrome",
+  "q": "What is the first stage of surgical palliation for hypoplastic left heart syndrome?",
+  "options": {
+   "A": "Fontan procedure",
+   "B": "Norwood procedure",
+   "C": "Arterial switch operation",
+   "D": "Blalock-Taussig shunt alone after birth in all cases"
+  },
+  "correct": "B",
+  "explanation": "The Norwood procedure creates a neoaorta from the pulmonary trunk, followed later by bidirectional Glenn and Fontan."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hypoplastic Left Heart Syndrome",
+  "q": "In hypoplastic left heart syndrome, how is systemic circulation maintained in the newborn?",
+  "options": {
+   "A": "Left ventricular output through the aortic valve",
+   "B": "Flow through a patent foramen ovale only",
+   "C": "Right-to-left flow from the right ventricle through the PDA",
+   "D": "Through the coronary sinus"
+  },
+  "correct": "C",
+  "explanation": "The right ventricle supplies both circulations, with systemic output via the ductus arteriosus; ductal closure produces shock."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Bronchiolitis: RSV & Management",
+  "q": "A 5-month-old in winter has rhinorrhea, then wheezing, fine crackles, tachypnea, and nasal flaring. SpO2 is 95% on room air. What is the most appropriate management?",
+  "options": {
+   "A": "Nebulized albuterol",
+   "B": "Oral dexamethasone",
+   "C": "Empiric amoxicillin",
+   "D": "Supportive care with nasal suctioning and hydration"
+  },
+  "correct": "D",
+  "explanation": "Bronchiolitis is managed supportively; bronchodilators, steroids, and antibiotics are not routinely recommended."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Bronchiolitis: RSV & Management",
+  "q": "Palivizumab prevents RSV disease by targeting which viral component?",
+  "options": {
+   "A": "Fusion (F) protein",
+   "B": "Neuraminidase",
+   "C": "Hemagglutinin",
+   "D": "Nucleocapsid reverse transcriptase"
+  },
+  "correct": "A",
+  "explanation": "Palivizumab is a monoclonal antibody against the RSV F protein, which mediates viral fusion and syncytia formation."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Bronchiolitis: RSV & Management",
+  "q": "Which chest radiograph finding is most typical of bronchiolitis?",
+  "options": {
+   "A": "Lobar consolidation",
+   "B": "Hyperinflation with patchy atelectasis",
+   "C": "Steeple sign",
+   "D": "Thumbprint sign"
+  },
+  "correct": "B",
+  "explanation": "Bronchiolitis causes air trapping and hyperinflation with patchy atelectasis. Steeple sign is croup; thumbprint sign is epiglottitis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Croup (Laryngotracheobronchitis): Stridor & Dexamethasone",
+  "q": "An 18-month-old has a barking cough, hoarseness, and inspiratory stridor after a mild upper respiratory infection. Which pathogen most likely caused this illness?",
+  "options": {
+   "A": "Respiratory syncytial virus",
+   "B": "Streptococcus pyogenes",
+   "C": "Parainfluenza virus",
+   "D": "Haemophilus influenzae type b"
+  },
+  "correct": "C",
+  "explanation": "Parainfluenza virus types 1 and 2 are the commonest causes of croup."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Croup (Laryngotracheobronchitis): Stridor & Dexamethasone",
+  "q": "A 2-year-old with croup has inspiratory stridor at rest and suprasternal retractions. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral antibiotics",
+   "B": "Humidified air only",
+   "C": "Nebulized albuterol alone",
+   "D": "Dexamethasone and nebulized epinephrine"
+  },
+  "correct": "D",
+  "explanation": "Croup with stridor at rest is treated with corticosteroid plus nebulized epinephrine for rapid relief; antibiotics are ineffective for viral disease."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Croup (Laryngotracheobronchitis): Stridor & Dexamethasone",
+  "q": "What does an anteroposterior neck radiograph typically show in croup?",
+  "options": {
+   "A": "Subglottic narrowing (steeple sign)",
+   "B": "Thumbprint sign",
+   "C": "Retropharyngeal widening",
+   "D": "Hyperinflated lungs only"
+  },
+  "correct": "A",
+  "explanation": "Subglottic edema produces the steeple sign. Thumbprint sign is epiglottitis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Epiglottitis: H. influenzae & Airway Emergency",
+  "q": "An unvaccinated 4-year-old has high fever, drooling, muffled voice, and sits upright leaning forward. There is no cough. What is the best next step?",
+  "options": {
+   "A": "Examine the throat with a tongue depressor",
+   "B": "Secure the airway in a controlled setting by an experienced clinician",
+   "C": "Lateral neck radiograph in the radiology suite alone",
+   "D": "Oral amoxicillin"
+  },
+  "correct": "B",
+  "explanation": "Suspected epiglottitis is an airway emergency; the airway must be secured by experienced staff, and throat examination may precipitate complete obstruction."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Epiglottitis: H. influenzae & Airway Emergency",
+  "q": "A lateral neck radiograph in a child with epiglottitis typically shows which finding?",
+  "options": {
+   "A": "Steeple sign",
+   "B": "Pulmonary hyperinflation",
+   "C": "Thumbprint sign",
+   "D": "Pleural effusion"
+  },
+  "correct": "C",
+  "explanation": "A swollen epiglottis appears as the thumbprint sign on the lateral view, whereas croup gives the steeple sign."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Epiglottitis: H. influenzae & Airway Emergency",
+  "q": "After securing the airway in a child with Haemophilus influenzae type b epiglottitis, which antibiotic is most appropriate?",
+  "options": {
+   "A": "Oral amoxicillin",
+   "B": "Azithromycin",
+   "C": "Doxycycline",
+   "D": "Ceftriaxone"
+  },
+  "correct": "D",
+  "explanation": "Third-generation cephalosporins like ceftriaxone cover beta-lactamase-producing H. influenzae type b."
+ }
+]

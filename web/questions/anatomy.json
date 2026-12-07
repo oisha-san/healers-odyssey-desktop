@@ -1,0 +1,716 @@
+{
+ "specialty": "Anatomy",
+ "questions": [
+  {
+   "id": "q_4744b138",
+   "topics": [],
+   "q": "A 45-year-old man sustains a stab wound to the posterior triangle of the neck. He develops weakness in shoulder abduction and cannot shrug his right shoulder. Which nerve is most likely injured?",
+   "options": {
+    "A": "Phrenic nerve",
+    "B": "Spinal accessory nerve",
+    "C": "Long thoracic nerve",
+    "D": "Suprascapular nerve"
+   },
+   "correct": "B",
+   "explanation": "CN XI (spinal accessory) innervates trapezius and SCM. Injury causes inability to shrug (trapezius) and weakness abducting the arm above 90°. The posterior triangle is the classic injury site."
+  },
+  {
+   "id": "q_91b1f8c7",
+   "topics": [],
+   "q": "During a modified radical mastectomy, the surgeon accidentally severs a nerve running along the serratus anterior muscle. The patient now has a 'winged scapula'. Which nerve was damaged?",
+   "options": {
+    "A": "Long thoracic nerve",
+    "B": "Thoracodorsal nerve",
+    "C": "Medial pectoral nerve",
+    "D": "Suprascapular nerve"
+   },
+   "correct": "A",
+   "explanation": "The long thoracic nerve (C5-C7) innervates serratus anterior. Loss causes winging of the scapula because serratus normally holds the medial border against the thorax."
+  },
+  {
+   "id": "q_d4da566c",
+   "topics": [],
+   "q": "A patient presents with inability to extend the wrist and fingers after a humeral shaft fracture. The nerve most likely injured runs in which structure?",
+   "options": {
+    "A": "Cubital tunnel",
+    "B": "Carpal tunnel",
+    "C": "Spiral groove of the humerus",
+    "D": "Axilla"
+   },
+   "correct": "C",
+   "explanation": "The radial nerve runs in the spiral groove of the humerus and is injured in mid-shaft fractures, causing wrist drop (inability to extend wrist/fingers/thumb)."
+  },
+  {
+   "id": "q_a225e9a5",
+   "topics": [],
+   "q": "A 32-year-old woman is in labour. The obstetrician performs an episiotomy at the 6 o'clock position. Which nerve provides sensory innervation to this area?",
+   "options": {
+    "A": "Ilioinguinal nerve",
+    "B": "Pudendal nerve",
+    "C": "Genitofemoral nerve",
+    "D": "Inferior hypogastric nerve"
+   },
+   "correct": "B",
+   "explanation": "The pudendal nerve (S2-S4) provides sensory and motor innervation to the perineum, including the area of episiotomy. It's blocked with a pudendal nerve block during delivery."
+  },
+  {
+   "id": "q_7ca3afb3",
+   "topics": [],
+   "q": "A 55-year-old man with poorly controlled hypertension develops a right homonymous hemianopia without macular sparing. Where is the lesion most likely located?",
+   "options": {
+    "A": "Right optic nerve",
+    "B": "Optic chiasm",
+    "C": "Left optic tract",
+    "D": "Left primary visual cortex"
+   },
+   "correct": "D",
+   "explanation": "The left primary visual cortex processes the right visual field from both eyes. Cortical lesions often spare the macula because of its dual blood supply. Homonymous = same side loss in both eyes."
+  },
+  {
+   "id": "q_769e88a4",
+   "topics": [],
+   "q": "A 55-year-old man has a radical mastectomy. Post-operatively he cannot abduct his right arm above 90°. Which nerve was most likely injured?",
+   "options": {
+    "A": "Long thoracic nerve (serratus anterior)",
+    "B": "Thoracodorsal nerve",
+    "C": "Medial pectoral nerve",
+    "D": "Intercostobrachial nerve"
+   },
+   "correct": "A",
+   "explanation": "Winging of the scapula from serratus anterior paralysis prevents full arm abduction above 90° because the scapula cannot rotate upward to allow glenohumeral elevation beyond the horizontal. The long thoracic nerve (C5-C7) runs along the lateral chest wall and is at risk during axillary dissection."
+  },
+  {
+   "id": "q_570b9549",
+   "topics": [],
+   "q": "A 45-year-old woman has carpal tunnel syndrome. During surgical decompression, which structure forms the roof of the carpal tunnel and is divided?",
+   "options": {
+    "A": "Palmar aponeurosis",
+    "B": "Flexor retinaculum (transverse carpal ligament)",
+    "C": "Extensor retinaculum",
+    "D": "Ulnar collateral ligament"
+   },
+   "correct": "B",
+   "explanation": "The flexor retinaculum (transverse carpal ligament) forms the anterior roof of the carpal tunnel. It attaches to the pisiform, hamate, scaphoid, and trapezium. Division relieves pressure on the median nerve. Structures passing through: median nerve + 4 tendons of FDS + 4 FDP + FPL."
+  },
+  {
+   "id": "q_523d1d05",
+   "topics": [],
+   "q": "During a posterior triangle neck dissection, a structure is inadvertently divided causing the right shoulder to droop and the patient cannot shrug. Which nerve was injured?",
+   "options": {
+    "A": "Phrenic nerve (C3-C5)",
+    "B": "Accessory nerve (CN XI)",
+    "C": "Brachial plexus upper trunk",
+    "D": "Cervical sympathetic chain"
+   },
+   "correct": "B",
+   "explanation": "CN XI (accessory nerve) crosses the posterior triangle of the neck superficially, supplying the trapezius and sternocleidomastoid. Injury causes inability to shrug (trapezius) and shoulder drop. The phrenic nerve causes diaphragm paralysis; brachial plexus injury causes arm weakness."
+  },
+  {
+   "id": "q_86dbe831",
+   "topics": [],
+   "q": "A 30-year-old man fractures the surgical neck of the humerus. Which nerve and artery are most at risk?",
+   "options": {
+    "A": "Radial nerve and profunda brachii",
+    "B": "Axillary nerve and posterior circumflex humeral artery",
+    "C": "Musculocutaneous nerve and brachial artery",
+    "D": "Median nerve and anterior circumflex humeral artery"
+   },
+   "correct": "B",
+   "explanation": "The axillary nerve winds around the surgical neck of the humerus (quadrilateral space, with the posterior circumflex humeral artery). Injury causes deltoid paralysis (unable to abduct 15-90°) and loss of sensation over the regimental badge area (lateral upper arm)."
+  },
+  {
+   "id": "q_569eb5c1",
+   "topics": [],
+   "q": "A patient has a 'foot drop' after a fibula fracture at the neck. Which nerve is damaged?",
+   "options": {
+    "A": "Tibial nerve",
+    "B": "Common peroneal (fibular) nerve",
+    "C": "Femoral nerve",
+    "D": "Sural nerve"
+   },
+   "correct": "B",
+   "explanation": "The common peroneal nerve wraps around the neck of the fibula and is the most commonly injured nerve in the lower limb. It divides into the deep peroneal (foot dorsiflexion, toe extension) and superficial peroneal (eversion, dorsal foot sensation). Injury = foot drop (weak dorsiflexion) and sensory loss over dorsum of foot."
+  },
+  {
+   "id": "q_3b5f5193",
+   "topics": [],
+   "q": "During appendicectomy via a McBurney's incision, which layers are divided in order from superficial to deep?",
+   "options": {
+    "A": "Skin → Camper's fascia → Scarpa's fascia → external oblique → internal oblique → transversus abdominis → transversalis fascia → peritoneum",
+    "B": "Skin → Scarpa's → rectus sheath → rectus abdominis → peritoneum",
+    "C": "Skin → linea alba → peritoneum",
+    "D": "Skin → external oblique → peritoneum"
+   },
+   "correct": "A",
+   "explanation": "McBurney's (grid-iron) incision: skin, Camper's and Scarpa's fascia, external oblique aponeurosis, internal oblique (split along fibres), transversus abdominis (split), transversalis fascia, extraperitoneal fat, parietal peritoneum — 7 layers. The muscles are split, not cut, reducing wound weakness."
+  },
+  {
+   "id": "q_9f6568d5",
+   "topics": [],
+   "q": "A 65-year-old man has a posterior hip dislocation after a road traffic accident. Which structure is most at risk causing potential avascular necrosis of the femoral head?",
+   "options": {
+    "A": "Obturator artery",
+    "B": "Medial circumflex femoral artery (retinacular branches)",
+    "C": "Lateral circumflex femoral artery",
+    "D": "Profunda femoris artery"
+   },
+   "correct": "B",
+   "explanation": "Blood supply to the femoral head: the retinacular branches of the medial circumflex femoral artery (MCFA) are the dominant supply, running along the femoral neck within the retinaculum. Posterior dislocation disrupts these vessels → avascular necrosis (AVN) in 10-15% of posterior hip dislocations. The artery of the ligamentum teres is a minor contributor."
+  },
+  {
+   "id": "q_0b52cfc9",
+   "topics": [
+    "Cell Structure & Function"
+   ],
+   "q": "A 50-year-old man undergoing inguinal hernia repair has the ilioinguinal nerve identified. What is its primary function?",
+   "options": {
+    "A": "Motor to cremaster muscle",
+    "B": "Sensory to the scrotum/labium majus and medial thigh; motor to lower internal oblique fibres",
+    "C": "Motor to external oblique only",
+    "D": "Sensory to the femoral triangle"
+   },
+   "correct": "B",
+   "explanation": "Ilioinguinal nerve (L1): enters the inguinal canal through the internal ring, runs within it, exits the external ring. Sensory: anterior scrotum/labium majus and medial thigh (upper medial). Injury → sensory loss in this distribution. Genitofemoral nerve: motor to cremaster (cremasteric reflex).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_abf0c30c",
+   "topics": [],
+   "q": "A pelvic fracture causes inability to dorsiflex the foot and numbness over the dorsum. Which nerve was injured?",
+   "options": {
+    "A": "Tibial nerve",
+    "B": "Common peroneal nerve",
+    "C": "Femoral nerve",
+    "D": "Obturator nerve"
+   },
+   "correct": "B",
+   "explanation": "The common peroneal nerve wraps around the fibular neck — most vulnerable nerve in the lower limb. Injury causes foot drop (weak dorsiflexion and eversion) and sensory loss over the dorsal foot and lateral leg."
+  },
+  {
+   "id": "q_1e514d2b",
+   "topics": [],
+   "q": "The left testicular vein drains into the left renal vein at 90°. What is the clinical consequence?",
+   "options": {
+    "A": "No significance",
+    "B": "Higher venous pressure predisposes to left-sided varicocele (90% are left-sided); right testicular vein drains directly into IVC at an acute angle",
+    "C": "Both drain into portal vein",
+    "D": "Both drain into IVC directly"
+   },
+   "correct": "B",
+   "explanation": "Left testicular vein drains into the left renal vein at a right angle, creating higher venous pressure explaining why varicoceles occur predominantly on the left."
+  },
+  {
+   "id": "q_6deddd79",
+   "topics": [],
+   "q": "Bilateral recurrent laryngeal nerve injury during thyroidectomy causes which emergency?",
+   "options": {
+    "A": "Loss of taste",
+    "B": "Bilateral vocal cord paralysis causing stridor and airway obstruction requiring emergency tracheostomy",
+    "C": "Unilateral hoarseness only",
+    "D": "Shoulder weakness"
+   },
+   "correct": "B",
+   "explanation": "Both vocal cords assume a paramedian position causing airway obstruction and respiratory distress. Emergency tracheostomy required. Unilateral RLN injury causes hoarseness only."
+  },
+  {
+   "id": "q_9e9d444b",
+   "topics": [],
+   "q": "The thoracic duct terminates by draining into which vessel?",
+   "options": {
+    "A": "Right subclavian vein",
+    "B": "Left venous angle (left subclavian + left internal jugular junction)",
+    "C": "Superior vena cava",
+    "D": "Azygos vein"
+   },
+   "correct": "B",
+   "explanation": "The thoracic duct drains lymph from the entire body below the diaphragm plus the left thorax, head and neck, and left arm into the left venous angle. Injury causes chylothorax."
+  },
+  {
+   "id": "q_18a8012a",
+   "topics": [],
+   "q": "The carpal tunnel contains which structures?",
+   "options": {
+    "A": "Median nerve + 9 tendons (4 FDS, 4 FDP, 1 FPL) — the ulnar nerve is NOT in the carpal tunnel",
+    "B": "Ulnar nerve and artery",
+    "C": "Radial artery",
+    "D": "All forearm tendons and both ulnar and median nerves"
+   },
+   "correct": "A",
+   "explanation": "Carpal tunnel: median nerve + 4 FDS + 4 FDP + 1 FPL tendons. Ulnar nerve and artery pass through Guyon's canal. Carpal tunnel syndrome: median nerve compression causing thenar wasting and sensory loss over lateral 3.5 fingers."
+  },
+  {
+   "id": "q_e520c2d0",
+   "topics": [],
+   "q": "During anterior lumbar surgery at L4-L5, which structure causes retrograde ejaculation if injured?",
+   "options": {
+    "A": "Femoral nerve",
+    "B": "Superior hypogastric plexus (presacral nerve) anterior to L4-L5",
+    "C": "Sciatic nerve",
+    "D": "Genitofemoral nerve"
+   },
+   "correct": "B",
+   "explanation": "The superior hypogastric plexus lies anterior to L4-L5. Injury during ALIF causes retrograde ejaculation — the most common permanent complication in males."
+  },
+  {
+   "id": "q_163e4b7d",
+   "topics": [],
+   "q": "A 55-year-old man has winging of the scapula after axillary dissection. Which nerve was damaged?",
+   "options": {
+    "A": "Facial nerve",
+    "B": "Long thoracic nerve (C5-C7) — serratus anterior paralysis",
+    "C": "Radial nerve",
+    "D": "Ulnar nerve"
+   },
+   "correct": "B",
+   "explanation": "Long thoracic nerve supplies serratus anterior. Injury during axillary/chest wall surgery causes medial winging of the scapula (loss of serratus anterior pull)."
+  },
+  {
+   "id": "q_1015b121",
+   "topics": [],
+   "q": "Femoral hernia versus inguinal hernia — which statement is correct?",
+   "options": {
+    "A": "Both are above and medial to the pubic tubercle",
+    "B": "Femoral hernia: below and lateral to pubic tubercle, medial to femoral vein. Inguinal hernia: above and medial to pubic tubercle",
+    "C": "Femoral hernias never strangulate",
+    "D": "Inguinal hernias are more common in women"
+   },
+   "correct": "B",
+   "explanation": "Femoral hernia passes through the femoral ring (below and lateral to pubic tubercle, medial to femoral vein). More common in women; higher strangulation risk. Direct inguinal hernia: above inguinal ligament, medial to inferior epigastric vessels."
+  },
+  {
+   "id": "q_ae40ae5b",
+   "topics": [
+    "Anatomical Terminology, Planes & Regions"
+   ],
+   "q": "A surgeon describes an incision made in a plane that divides the body into anterior and posterior portions. Which plane is this?",
+   "options": {
+    "A": "Midsagittal plane",
+    "B": "Coronal (frontal) plane",
+    "C": "Sagittal plane",
+    "D": "Transverse (axial) plane"
+   },
+   "correct": "B",
+   "explanation": "The coronal plane runs vertically and divides the body into anterior and posterior parts. Sagittal planes divide left from right; transverse planes divide superior from inferior."
+  },
+  {
+   "id": "q_424d5a7a",
+   "topics": [
+    "Tissue Types: Epithelial, Connective, Muscle, Nervous"
+   ],
+   "q": "A biopsy of the urinary bladder lining shows multiple cell layers in which the superficial cells are dome-shaped and can flatten when the organ distends. Which epithelium is this?",
+   "options": {
+    "A": "Simple cuboidal epithelium",
+    "B": "Pseudostratified columnar ciliated epithelium",
+    "C": "Transitional epithelium (urothelium)",
+    "D": "Stratified squamous keratinized epithelium"
+   },
+   "correct": "C",
+   "explanation": "Urothelium is specialized for stretch, with dome-shaped umbrella cells that flatten on distension. Keratinized stratified squamous epithelium forms the epidermis and is not distensible."
+  },
+  {
+   "id": "q_fa94821a",
+   "topics": [
+    "Integumentary System: Skin Layers, Appendages"
+   ],
+   "q": "A skin biopsy of the sole of a 25-year-old man is examined. Which layer lies immediately beneath the stratum lucidum and is present in both thick and thin skin?",
+   "options": {
+    "A": "Stratum corneum",
+    "B": "Stratum granulosum",
+    "C": "Stratum spinosum",
+    "D": "Stratum basale"
+   },
+   "correct": "B",
+   "explanation": "From the surface the order is corneum, lucidum, granulosum, spinosum, basale; the granulosum lies directly beneath the lucidum. The corneum is superficial to the lucidum."
+  },
+  {
+   "id": "q_0e8b1832",
+   "topics": [
+    "Skeletal System: Bone Classification & Structure"
+   ],
+   "q": "A radiograph of a child shows a fracture through the growth plate of the femur. Which bone classification best describes the femur, and where does longitudinal growth occur?",
+   "options": {
+    "A": "Long bone; at the diaphyseal cortex",
+    "B": "Flat bone; at the sutures",
+    "C": "Long bone; at the epiphyseal plate",
+    "D": "Short bone; at the periosteum"
+   },
+   "correct": "C",
+   "explanation": "The femur is a long bone and lengthens at the epiphyseal (growth) plate via endochondral ossification. Appositional growth at the periosteum increases width, not length."
+  },
+  {
+   "id": "q_8c8b7608",
+   "topics": [
+    "Axial Skeleton: Skull, Vertebral Column, Thoracic Cage"
+   ],
+   "q": "A 30-year-old man has a skull fracture at the pterion after a blow to the temple and develops a lens-shaped hematoma on CT. Which vessel is most likely torn?",
+   "options": {
+    "A": "Anterior ethmoidal artery",
+    "B": "Superficial temporal artery",
+    "C": "Bridging cerebral veins",
+    "D": "Middle meningeal artery"
+   },
+   "correct": "D",
+   "explanation": "The pterion overlies the anterior branch of the middle meningeal artery, and its injury causes an epidural hematoma. Bridging veins cause subdural hematomas, which are crescent-shaped."
+  },
+  {
+   "id": "q_218e0de4",
+   "topics": [
+    "Appendicular Skeleton: Limb Bones & Girdles"
+   ],
+   "q": "A 22-year-old woman falls onto her outstretched hand and has tenderness in the anatomical snuffbox. Initial radiographs are normal. Which bone is most likely fractured?",
+   "options": {
+    "A": "Hamate",
+    "B": "Triquetrum",
+    "C": "Scaphoid",
+    "D": "Lunate"
+   },
+   "correct": "C",
+   "explanation": "Snuffbox tenderness suggests scaphoid fracture, which risks avascular necrosis of the proximal pole because of retrograde blood supply. Hamate fractures cause tenderness over the hook of the hamate on the ulnar side."
+  },
+  {
+   "id": "q_fedcb2b2",
+   "topics": [
+    "Joints: Fibrous, Cartilaginous, Synovial"
+   ],
+   "q": "A 28-year-old soccer player has a knee injury after a lateral blow with the foot planted. MRI shows tear of the medial meniscus and ACL. Which classification describes the knee joint?",
+   "options": {
+    "A": "Secondary cartilaginous joint",
+    "B": "Synovial modified hinge joint",
+    "C": "Fibrous gomphosis",
+    "D": "Synovial ball-and-socket joint"
+   },
+   "correct": "B",
+   "explanation": "The knee is a synovial, modified hinge joint with menisci of fibrocartilage. Ball-and-socket joints include the hip and shoulder."
+  },
+  {
+   "id": "q_07c4f871",
+   "topics": [
+    "Muscular System: Skeletal, Smooth, Cardiac Muscle"
+   ],
+   "q": "A histology slide shows long, cylindrical, multinucleated cells with peripheral nuclei and cross striations, without intercalated discs. Which tissue is this?",
+   "options": {
+    "A": "Dense regular connective tissue",
+    "B": "Cardiac muscle",
+    "C": "Skeletal muscle",
+    "D": "Smooth muscle"
+   },
+   "correct": "C",
+   "explanation": "Skeletal muscle fibers are multinucleated with peripheral nuclei and striations. Cardiac muscle has central nuclei and intercalated discs; smooth muscle is non-striated."
+  },
+  {
+   "id": "q_44327848",
+   "topics": [
+    "Major Muscle Groups of the Upper Limb"
+   ],
+   "q": "A 45-year-old man has difficulty initiating arm abduction (the first 15 degrees) after a rotator cuff injury. Which muscle is primarily responsible for this initiation?",
+   "options": {
+    "A": "Supraspinatus",
+    "B": "Teres minor",
+    "C": "Subscapularis",
+    "D": "Infraspinatus"
+   },
+   "correct": "A",
+   "explanation": "The supraspinatus (suprascapular nerve) initiates abduction in the first 15 degrees, after which the deltoid takes over. The infraspinatus and teres minor are lateral rotators; the subscapularis is a medial rotator."
+  },
+  {
+   "id": "q_cd860a4e",
+   "topics": [
+    "Major Muscle Groups of the Lower Limb"
+   ],
+   "q": "A 40-year-old woman has foot drop and cannot dorsiflex after a fracture of the fibular neck. Which muscle group is paralyzed and which nerve is injured?",
+   "options": {
+    "A": "Anterior compartment; common fibular (peroneal) nerve",
+    "B": "Posterior compartment; tibial nerve",
+    "C": "Medial compartment; obturator nerve",
+    "D": "Lateral compartment; superficial fibular nerve only"
+   },
+   "correct": "A",
+   "explanation": "The common fibular nerve winds around the fibular neck and supplies the anterior and lateral compartments, causing foot drop and loss of eversion. The tibial nerve supplies the plantar flexors."
+  },
+  {
+   "id": "q_0d1e9764",
+   "topics": [
+    "Muscles of the Back, Thorax & Abdomen"
+   ],
+   "q": "During an inguinal hernia repair, the surgeon identifies the muscle layers of the anterolateral abdominal wall. Which is the deepest of the three flat muscles?",
+   "options": {
+    "A": "External oblique",
+    "B": "Transversus abdominis",
+    "C": "Internal oblique",
+    "D": "Rectus abdominis"
+   },
+   "correct": "B",
+   "explanation": "The transversus abdominis is the innermost of the three flat muscles. The external oblique is the most superficial; the rectus abdominis is a vertical muscle within the rectus sheath."
+  },
+  {
+   "id": "q_d2e2107e",
+   "topics": [
+    "Cardiovascular System: Heart Chambers, Valves & Vessels"
+   ],
+   "q": "A 60-year-old man has a murmur. Auscultation at the left fifth intercostal space at the midclavicular line best reflects which valve?",
+   "options": {
+    "A": "Tricuspid valve",
+    "B": "Mitral (bicuspid) valve",
+    "C": "Aortic valve",
+    "D": "Pulmonary valve"
+   },
+   "correct": "B",
+   "explanation": "The mitral valve is best heard at the cardiac apex, in the left fifth intercostal space at the midclavicular line. The tricuspid is heard at the left lower sternal border."
+  },
+  {
+   "id": "q_40f4cf1f",
+   "topics": [
+    "Coronary Circulation"
+   ],
+   "q": "A 58-year-old man has an inferior wall MI with AV nodal block. Which vessel most commonly supplies the AV node?",
+   "options": {
+    "A": "Left anterior descending artery",
+    "B": "Left circumflex artery",
+    "C": "Left marginal artery",
+    "D": "Right coronary artery"
+   },
+   "correct": "D",
+   "explanation": "In right-dominant circulation (about 80%), the RCA gives the AV nodal artery and supplies the SA node, AV node and inferior wall. The LAD supplies the anterior wall and septum."
+  },
+  {
+   "id": "q_5ea955ea",
+   "topics": [
+    "Pulmonary & Systemic Circulation"
+   ],
+   "q": "Blood in which structure has the highest oxygen content in a healthy adult at rest?",
+   "options": {
+    "A": "Pulmonary artery",
+    "B": "Superior vena cava",
+    "C": "Pulmonary vein",
+    "D": "Coronary sinus"
+   },
+   "correct": "C",
+   "explanation": "Pulmonary veins carry freshly oxygenated blood from the lungs to the left atrium. Pulmonary arteries carry deoxygenated blood, as do systemic veins."
+  },
+  {
+   "id": "q_dfaee234",
+   "topics": [
+    "Respiratory System: Upper & Lower Airways, Lung Lobes"
+   ],
+   "q": "A 5-year-old child aspirates a peanut while sitting upright. Which is the most likely site of lodging?",
+   "options": {
+    "A": "Trachea above the carina",
+    "B": "Left main bronchus",
+    "C": "Left upper lobe lingular bronchus",
+    "D": "Right main bronchus leading to the right lower lobe"
+   },
+   "correct": "D",
+   "explanation": "The right main bronchus is shorter, wider and more vertical than the left, so aspirated objects lodge there. Upright aspiration typically enters the right lower lobe."
+  },
+  {
+   "id": "q_7c6f546a",
+   "topics": [
+    "Gastrointestinal Tract: Esophagus to Anus"
+   ],
+   "q": "A 55-year-old man has a duodenal ulcer that erodes through the posterior wall of the first part of the duodenum, causing massive bleeding. Which artery is most likely involved?",
+   "options": {
+    "A": "Left gastric artery",
+    "B": "Gastroduodenal artery",
+    "C": "Superior mesenteric artery",
+    "D": "Splenic artery"
+   },
+   "correct": "B",
+   "explanation": "Posterior duodenal ulcers erode the gastroduodenal artery. Anterior ulcers more often perforate into the peritoneal cavity."
+  },
+  {
+   "id": "q_f588c59e",
+   "topics": [
+    "Accessory Digestive Organs: Liver, Gallbladder, Pancreas"
+   ],
+   "q": "During laparoscopic cholecystectomy, the surgeon dissects the hepatocystic triangle (Calot triangle). Which structure typically lies within it and must be identified before clipping?",
+   "options": {
+    "A": "Gastroduodenal artery",
+    "B": "Right gastric artery",
+    "C": "Left hepatic artery",
+    "D": "Cystic artery"
+   },
+   "correct": "D",
+   "explanation": "The cystic artery, usually a branch of the right hepatic artery, lies in the hepatocystic triangle. The gastroduodenal artery lies behind the first part of the duodenum, outside the triangle."
+  },
+  {
+   "id": "q_f161ee83",
+   "topics": [
+    "Renal System: Kidneys, Ureters, Bladder, Urethra"
+   ],
+   "q": "A 35-year-old man has renal colic from a stone lodged where the ureter crosses the pelvic brim. Which vascular landmark does the ureter cross at this site?",
+   "options": {
+    "A": "Aortic bifurcation",
+    "B": "Bifurcation of the common iliac artery",
+    "C": "Internal pudendal artery",
+    "D": "Origin of the inferior mesenteric artery"
+   },
+   "correct": "B",
+   "explanation": "The ureter crosses the pelvic inlet anterior to the bifurcation of the common iliac artery, a site of narrowing. The aortic bifurcation lies higher, at L4."
+  },
+  {
+   "id": "q_5b57630f",
+   "topics": [
+    "Male Reproductive Anatomy"
+   ],
+   "q": "A 62-year-old man undergoes a vasectomy. Which structure is ligated and divided?",
+   "options": {
+    "A": "Epididymis",
+    "B": "Ejaculatory duct",
+    "C": "Seminal vesicle duct",
+    "D": "Ductus (vas) deferens"
+   },
+   "correct": "D",
+   "explanation": "Vasectomy divides the ductus deferens within the spermatic cord. The ejaculatory duct forms from the vas and seminal vesicle duct deep in the prostate."
+  },
+  {
+   "id": "q_7e12e905",
+   "topics": [
+    "Female Reproductive Anatomy"
+   ],
+   "q": "During a hysterectomy, the surgeon clamps a vessel at the lateral cervix and must avoid injuring the ureter lying just beneath it. Which vessel is this?",
+   "options": {
+    "A": "Ovarian artery",
+    "B": "Uterine artery",
+    "C": "Internal pudendal artery",
+    "D": "Vaginal artery"
+   },
+   "correct": "B",
+   "explanation": "The ureter passes beneath the uterine artery ('water under the bridge') near the lateral cervix, a classic site of iatrogenic injury. The ovarian artery crosses the ureter higher, at the pelvic brim."
+  },
+  {
+   "id": "q_3af2de0a",
+   "topics": [
+    "Brain Regions: Cerebrum, Cerebellum, Brainstem"
+   ],
+   "q": "A 65-year-old man has sudden right-sided weakness of the face and arm, with relative leg sparing, and expressive aphasia. Which arterial territory is involved?",
+   "options": {
+    "A": "Left middle cerebral artery",
+    "B": "Left posterior cerebral artery",
+    "C": "Left anterior cerebral artery",
+    "D": "Basilar artery"
+   },
+   "correct": "A",
+   "explanation": "The MCA supplies the lateral cerebral convexity, including face and arm motor areas and Broca area in the dominant hemisphere. ACA strokes cause contralateral leg weakness."
+  },
+  {
+   "id": "q_f2ea9ebf",
+   "topics": [
+    "Spinal Cord: Tracts & Spinal Segments"
+   ],
+   "q": "A 30-year-old man has loss of vibration and proprioception in the right leg after a spinal cord lesion at T10. Which tract carries these modalities ipsilaterally?",
+   "options": {
+    "A": "Lateral corticospinal tract",
+    "B": "Lateral spinothalamic tract",
+    "C": "Anterior spinothalamic tract",
+    "D": "Dorsal column (fasciculus gracilis)"
+   },
+   "correct": "D",
+   "explanation": "The dorsal columns carry fine touch, vibration and proprioception ipsilaterally until the medulla; leg fibers travel in the fasciculus gracilis. Spinothalamic tracts decussate within a few segments."
+  },
+  {
+   "id": "q_cc8970ed",
+   "topics": [
+    "Cranial Nerves (I–XII): Names & Functions"
+   ],
+   "q": "A 50-year-old woman has diplopia, and the affected eye is deviated down and out with ptosis and a dilated pupil. Which cranial nerve is involved?",
+   "options": {
+    "A": "Trigeminal nerve (CN V)",
+    "B": "Trochlear nerve (CN IV)",
+    "C": "Abducens nerve (CN VI)",
+    "D": "Oculomotor nerve (CN III)"
+   },
+   "correct": "D",
+   "explanation": "CN III innervates most extraocular muscles, the levator palpebrae and the pupillary constrictor, so its lesion causes a down-and-out eye, ptosis and mydriasis. CN VI palsy causes medial deviation."
+  },
+  {
+   "id": "q_df96e61c",
+   "topics": [
+    "Peripheral Nervous System: Plexuses & Major Nerves"
+   ],
+   "q": "A 27-year-old man develops a winged scapula and cannot raise his arm above the horizontal after an axillary lymph node dissection. Which nerve was injured?",
+   "options": {
+    "A": "Dorsal scapular nerve",
+    "B": "Thoracodorsal nerve",
+    "C": "Long thoracic nerve",
+    "D": "Spinal accessory nerve"
+   },
+   "correct": "C",
+   "explanation": "The long thoracic nerve supplies the serratus anterior, which holds the scapula against the thorax; injury causes winging. The thoracodorsal nerve supplies latissimus dorsi."
+  },
+  {
+   "id": "q_04ab5265",
+   "topics": [
+    "Autonomic Nervous System: Sympathetic & Parasympathetic"
+   ],
+   "q": "A patient has Horner syndrome from an apical lung tumor. Which pair of findings reflects loss of sympathetic input to the head?",
+   "options": {
+    "A": "Ptosis and miosis",
+    "B": "Ptosis and mydriasis",
+    "C": "Miosis and hyperhidrosis",
+    "D": "Mydriasis and proptosis"
+   },
+   "correct": "A",
+   "explanation": "Loss of sympathetic supply causes miosis, mild ptosis (superior tarsal muscle) and anhidrosis. Mydriasis occurs with sympathetic activation or parasympathetic loss."
+  },
+  {
+   "id": "q_e997c794",
+   "topics": [
+    "Endocrine Glands: Pituitary, Thyroid, Adrenal, Pancreas"
+   ],
+   "q": "A 45-year-old woman undergoes thyroidectomy and postoperatively has hoarseness. The surgeon is concerned about injury to a nerve that runs in the tracheoesophageal groove near the inferior thyroid artery. Which nerve is it?",
+   "options": {
+    "A": "Recurrent laryngeal nerve",
+    "B": "External branch of the superior laryngeal nerve",
+    "C": "Hypoglossal nerve",
+    "D": "Phrenic nerve"
+   },
+   "correct": "A",
+   "explanation": "The recurrent laryngeal nerve lies close to the inferior thyroid artery and supplies the intrinsic laryngeal muscles except the cricothyroid. The external branch of the superior laryngeal nerve supplies the cricothyroid."
+  },
+  {
+   "id": "q_d9def264",
+   "topics": [
+    "Lymphatic System: Nodes, Ducts & Spleen"
+   ],
+   "q": "A 40-year-old woman has cancer of the upper outer quadrant of the left breast. Which group of lymph nodes receives most of the lymph drainage from this region?",
+   "options": {
+    "A": "Supraclavicular nodes",
+    "B": "Axillary nodes",
+    "C": "Parasternal nodes",
+    "D": "Inguinal nodes"
+   },
+   "correct": "B",
+   "explanation": "About 75% of breast lymph drains to the axillary nodes. The medial breast drains partly to parasternal nodes."
+  },
+  {
+   "id": "q_e4cdbd2e",
+   "topics": [
+    "Eye Anatomy"
+   ],
+   "q": "A 60-year-old woman has acute angle-closure glaucoma with markedly raised intraocular pressure. Which structure secretes the aqueous humor whose outflow is obstructed?",
+   "options": {
+    "A": "Ciliary processes of the ciliary body",
+    "B": "Choroid",
+    "C": "Lens epithelium",
+    "D": "Canal of Schlemm"
+   },
+   "correct": "A",
+   "explanation": "Aqueous humor is secreted by the ciliary processes and drains via the trabecular meshwork into the canal of Schlemm. The canal drains aqueous rather than producing it."
+  },
+  {
+   "id": "q_b191c6d0",
+   "topics": [
+    "Ear Anatomy: External, Middle, Inner"
+   ],
+   "q": "A 6-year-old child has recurrent otitis media with a bulging tympanic membrane. Which structure connects the middle ear to the nasopharynx and equalizes pressure?",
+   "options": {
+    "A": "External acoustic meatus",
+    "B": "Eustachian (auditory) tube",
+    "C": "Endolymphatic duct",
+    "D": "Cochlear aqueduct"
+   },
+   "correct": "B",
+   "explanation": "The Eustachian tube connects the middle ear to the nasopharynx; in children it is shorter and more horizontal, favoring infection. The external meatus leads only to the tympanic membrane."
+  }
+ ]
+}

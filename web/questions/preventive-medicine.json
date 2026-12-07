@@ -1,0 +1,688 @@
+{
+ "specialty": "Preventive Medicine",
+ "questions": [
+  {
+   "id": "q_3e77c3e0",
+   "topics": [],
+   "q": "A clinical trial of a new drug for hypertension enrolls 5,000 patients. After 5 years, 8% of the treatment group and 12% of the control group had an MI. What is the number needed to treat (NNT)?",
+   "options": {
+    "A": "12.5",
+    "B": "25",
+    "C": "4",
+    "D": "8"
+   },
+   "correct": "B",
+   "explanation": "ARR = 12% - 8% = 4%. NNT = 1/ARR = 1/0.04 = 25. This means 25 patients need to be treated for 5 years to prevent 1 MI. RRR = 4%/12% = 33%. NNT is the most clinically meaningful way to express treatment benefit."
+  },
+  {
+   "id": "q_8f44b1a4",
+   "topics": [],
+   "q": "A 50-year-old woman has a 10-year cardiovascular risk of 14% calculated using Framingham. She is a non-smoker with a BP of 138/82 and total cholesterol of 5.8 mmol/L. Which intervention has the greatest absolute risk reduction?",
+   "options": {
+    "A": "Aspirin prophylaxis",
+    "B": "Moderate-intensity statin",
+    "C": "Antihypertensive therapy to target <130/80",
+    "D": "Dietary sodium restriction alone"
+   },
+   "correct": "B",
+   "explanation": "Statins in primary prevention at 10-year CVD risk ≥10% (ACC/AHA 2019, NICE 2014): moderate-intensity statin reduces major cardiovascular events by ~25% relative risk, giving ARR of ~2-4% over 5-10 years. At 14% baseline risk this is the most impactful single intervention. Aspirin is no longer recommended for primary prevention (bleeding risk outweighs benefit). Antihypertensive is reasonable but BP is only mildly elevated."
+  },
+  {
+   "id": "q_8c9f9ecf",
+   "topics": [],
+   "q": "A 50-year-old asymptomatic man has QRISK3 of 12%. According to NICE NG238, should a statin be offered?",
+   "options": {
+    "A": "No — threshold is 20%",
+    "B": "Yes — NICE NG238 threshold for primary prevention is ≥10% 10-year CVD risk",
+    "C": "Only if he stops alcohol",
+    "D": "Only if LDL-C is >4 mmol/L"
+   },
+   "correct": "B",
+   "explanation": "NICE NG238 (2023): offer atorvastatin 20 mg for primary prevention when 10-year QRISK3 ≥10%. Alongside lifestyle optimisation. Secondary prevention: atorvastatin 80 mg regardless of baseline cholesterol."
+  },
+  {
+   "id": "q_0a0d823c",
+   "topics": [],
+   "q": "UK breast screening: which statement is most accurate about benefits and harms?",
+   "options": {
+    "A": "No harms — all women should have it",
+    "B": "Reduces breast cancer mortality ~20% but associated with overdiagnosis (~19% of screen-detected cancers) and overtreatment",
+    "C": "Prevents all breast cancer deaths",
+    "D": "Only beneficial if BRCA positive"
+   },
+   "correct": "B",
+   "explanation": "Marmot review 2012/2020: 1 death prevented per 200 women screened over 10 years, 3 overdiagnosed. Overtreatment, false positives, and anxiety are harms. Informed choice requires understanding both benefit and harm."
+  },
+  {
+   "id": "q_e804304a",
+   "topics": [
+    "Cancer Screening: Breast (Mammography), Cervical (Pap/HPV), Colorectal (Colonoscopy/FIT)"
+   ],
+   "q": "A patient has a positive FIT test (>10 mcg Hb/g faeces). Next step?",
+   "options": {
+    "A": "Repeat FIT in 3 years",
+    "B": "CT colonography",
+    "C": "Urgent colonoscopy within 6 weeks",
+    "D": "Flexible sigmoidoscopy only"
+   },
+   "correct": "C",
+   "explanation": "FIT-positive: colonoscopy is the gold standard. UK programme: every 2 years (50-74), positive → colonoscopy within 6 weeks. FIT sensitivity for CRC ~80% at ≥10 mcg/g.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_811ada11",
+   "topics": [
+    "Cancer Screening: Breast (Mammography), Cervical (Pap/HPV), Colorectal (Colonoscopy/FIT)"
+   ],
+   "q": "Which vaccine prevents the greatest number of cancer-related deaths in the UK?",
+   "options": {
+    "A": "Influenza",
+    "B": "HPV vaccine (Gardasil/Gardasil-9)",
+    "C": "Hepatitis B",
+    "D": "Meningococcal"
+   },
+   "correct": "B",
+   "explanation": "HPV vaccine prevents HPV 16/18 (70% of cervical cancers) + additional types in Gardasil-9. UK data 2023 shows >90% reduction in CIN3 in vaccinated cohorts. HPV also causes oropharyngeal, anal, penile, vaginal, and vulval cancers.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_2aba6a87",
+   "topics": [
+    "Diabetes Prevention: Lifestyle Modification & Metformin (DPP Trial)"
+   ],
+   "q": "Intervention with strongest evidence for preventing type 2 diabetes in high-risk individuals?",
+   "options": {
+    "A": "Metformin alone",
+    "B": "Intensive lifestyle intervention (Mediterranean/low-calorie diet + ≥150 min/week exercise)",
+    "C": "Bariatric surgery for all BMI >30",
+    "D": "Oral hypoglycaemics prophylactically"
+   },
+   "correct": "B",
+   "explanation": "DPP (2002): intensive lifestyle modification reduces T2DM progression by 58% (vs 31% for metformin). NHS Diabetes Prevention Programme is based on this. Components: ≥5-7% weight loss, ≥150 min/week activity.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_7bb8c385",
+   "topics": [
+    "Cancer Screening: Breast (Mammography), Cervical (Pap/HPV), Colorectal (Colonoscopy/FIT)"
+   ],
+   "q": "HPV 16 positive + CIN1 on colposcopy biopsy in a 30-year-old. UK NHS cervical screening management?",
+   "options": {
+    "A": "LLETZ immediately",
+    "B": "Surveillance colposcopy at 12 months",
+    "C": "Return to routine 3-yearly screening",
+    "D": "Hysterectomy"
+   },
+   "correct": "B",
+   "explanation": "UK pathway: CIN1 with HR-HPV (16/18) → active surveillance at colposcopy at 12 months. CIN1 spontaneously regresses in ~60% over 2 years. LLETZ for CIN1 causes cervical weakness and preterm birth risk — avoid unless necessary.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_540dd3e0",
+   "topics": [],
+   "q": "Pre-conception folic acid: correct dose and timing for a woman with no NTD history?",
+   "options": {
+    "A": "5 mg daily from conception",
+    "B": "400 mcg daily for at least 1 month before conception and throughout the first 12 weeks",
+    "C": "No supplementation if diet is adequate",
+    "D": "400 mcg only after positive pregnancy test"
+   },
+   "correct": "B",
+   "explanation": "NICE/NHS: 400 mcg folic acid daily starting ≥1 month (ideally 3 months) before conception, continuing throughout T1 (neural tube closes days 21-28, before most women know they are pregnant). High dose 5 mg: previous NTD, epilepsy on valproate, diabetes, BMI >30."
+  },
+  {
+   "id": "q_2d69985b",
+   "topics": [],
+   "q": "Omran's epidemiological transition describes which sequence correctly?",
+   "options": {
+    "A": "NCDs → infectious disease dominance",
+    "B": "Infectious/famine deaths → shift to NCDs with economic development",
+    "C": "NCDs dominate throughout history",
+    "D": "Infectious diseases remain the leading cause everywhere"
+   },
+   "correct": "B",
+   "explanation": "Omran's 3 stages: pestilence/famine → receding pandemics → degenerative diseases (NCDs dominate). LMIC countries are in different stages simultaneously. This underpins global health strategy."
+  },
+  {
+   "id": "q_713e3901",
+   "topics": [],
+   "q": "The 'relative risk reduction (RRR)' and 'absolute risk reduction (ARR)' of a statin trial show: placebo group has 4% event rate, treatment group has 2%. What is the RRR, ARR, and number needed to treat (NNT)?",
+   "options": {
+    "A": "RRR 100%, ARR 4%, NNT 25",
+    "B": "RRR 50%, ARR 2%, NNT 50",
+    "C": "RRR 25%, ARR 1%, NNT 100",
+    "D": "RRR 50%, ARR 4%, NNT 25"
+   },
+   "correct": "B",
+   "explanation": "ARR = control rate − treatment rate = 4% − 2% = 2%. RRR = ARR/control rate = 2/4 = 50%. NNT = 1/ARR = 1/0.02 = 50. RRR sounds impressive but ARR and NNT contextualise clinical significance. Low baseline risk → large NNT even with impressive RRR. Communication: 'For every 50 people treated with this statin for X years, 1 heart attack is prevented.' Critical appraisal of absolute vs relative measures is a core skill."
+  },
+  {
+   "id": "q_21fdadc5",
+   "topics": [],
+   "q": "In a case-control study, the measure of association calculated is the odds ratio (OR). When is the OR a good approximation of the relative risk (RR)?",
+   "options": {
+    "A": "Always — they are always equivalent",
+    "B": "When the outcome is rare (<10% prevalence in the population)",
+    "C": "Only in randomised controlled trials",
+    "D": "When the study is large (>1,000 participants)"
+   },
+   "correct": "B",
+   "explanation": "OR approximates RR when the outcome is rare (rare disease assumption). When outcome prevalence is >10%, OR overestimates RR. Case-control studies calculate OR directly (cannot calculate RR as outcome status is fixed by design). Cohort studies and RCTs can calculate RR directly. For common outcomes, methods such as Poisson regression or log-binomial models can be used to estimate RR directly from case-control data."
+  },
+  {
+   "id": "q_a617d0fd",
+   "topics": [
+    "Cancer Screening: Breast (Mammography), Cervical (Pap/HPV), Colorectal (Colonoscopy/FIT)"
+   ],
+   "q": "Which screening test has the highest level of evidence for reducing colorectal cancer mortality in the UK population aged 50-74?",
+   "options": {
+    "A": "Digital rectal examination",
+    "B": "Faecal immunochemical test (FIT) — programme evidence from multiple RCTs (NORCCAP, Minnesota Colon Cancer Control Study), offered every 2 years in UK",
+    "C": "CT colonography as a primary screen",
+    "D": "Tumour marker CA19-9"
+   },
+   "correct": "B",
+   "explanation": "FIT (faecal immunochemical test): detects human haemoglobin in faeces (specific for human blood). UK NHS Bowel Cancer Screening Programme: FIT every 2 years (50-74), threshold ≥10 mcg Hb/g faeces → colonoscopy referral. Multiple RCTs (FOBT studies): ~20% reduction in CRC mortality. FIT replaced guaiac FOBT in 2019 — higher sensitivity, no dietary restrictions. Colonoscopy remains the gold standard diagnostic test after positive FIT.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_6cc983d9",
+   "topics": [],
+   "q": "A GP practice is setting up a systematic recall programme for patients at high risk of type 2 diabetes. Which screening test is recommended by NICE for confirming a diagnosis of diabetes?",
+   "options": {
+    "A": "Random blood glucose >11.1 mmol/L is always sufficient",
+    "B": "HbA1c ≥48 mmol/mol (6.5%) on two separate occasions in an asymptomatic patient; OR HbA1c ≥48 + symptoms on a single occasion; OR fasting plasma glucose ≥7.0 mmol/L; OR 2h OGTT ≥11.1 mmol/L",
+    "C": "Urinalysis showing glycosuria alone",
+    "D": "HbA1c >42 mmol/mol"
+   },
+   "correct": "B",
+   "explanation": "Diabetes diagnosis (WHO 2019, NICE NG28): asymptomatic: two abnormal values required (same or different tests). Symptomatic + hyperglycaemia: single test sufficient. Diagnostic thresholds: HbA1c ≥48 mmol/mol, FPG ≥7.0 mmol/L, 2h OGTT ≥11.1 mmol/L, random plasma glucose ≥11.1 mmol/L (with symptoms). Prediabetes: HbA1c 42-47 (IFG: FPG 6.1-6.9 or IGT: 2h OGTT 7.8-11.0)."
+  },
+  {
+   "id": "q_50039e8b",
+   "topics": [],
+   "q": "A public health team analyses data from a prospective cohort study of 10,000 people followed for 10 years. They find that BMI >30 is associated with a relative risk (RR) of 2.0 for heart failure. The absolute risk in normal-weight individuals is 2%. What is the number needed to harm (NNH)?",
+   "options": {
+    "A": "NNH = 50",
+    "B": "NNH = 1/absolute risk increase = 1/(4%-2%) = 1/0.02 = 50 — for every 50 obese individuals, 1 additional case of heart failure occurs compared to normal-weight individuals",
+    "C": "NNH = 2",
+    "D": "NNH = 100"
+   },
+   "correct": "B",
+   "explanation": "NNH (Number Needed to Harm): calculated from the absolute risk increase (ARI). ARI = risk in exposed − risk in unexposed = (RR × unexposed risk) − unexposed risk = (2.0 × 2%) − 2% = 4% − 2% = 2%. NNH = 1/ARI = 1/0.02 = 50. NNH is the harm equivalent of NNT. The lower the NNH, the greater the harm associated with the exposure."
+  },
+  {
+   "id": "q_8a621ce2",
+   "topics": [],
+   "q": "The UK introduced a sugar-sweetened beverage (SSB) tax in 2018. This represents which level of prevention and which type of policy instrument?",
+   "options": {
+    "A": "Tertiary prevention — rehabilitation",
+    "B": "Primordial/primary prevention — fiscal policy instrument (health tax) targeting a commercial determinant of health to reduce population-level sugar intake and associated obesity/dental disease without requiring individual behaviour change",
+    "C": "Secondary prevention — screening",
+    "D": "Tertiary prevention — disease management"
+   },
+   "correct": "B",
+   "explanation": "Soft drinks industry levy (UK Soft Drinks Industry Levy 2018): manufacturers reformulated 50% of products to avoid the tax before it was even implemented. Population-level primordial/primary prevention. Fiscal policies (taxes, subsidies) are powerful: they change price signals and can shift purchasing behaviour across the whole population. Part of the 'healthy default' policy toolkit alongside calorie labelling, advertising restrictions, and zoning of food outlets. Evidence: Mexican SSB tax (2014) reduced SSB consumption by 12%."
+  },
+  {
+   "id": "q_f1261131",
+   "topics": [],
+   "q": "A 40-year-old woman asks about genetic testing for BRCA1 after her mother and maternal aunt were diagnosed with breast cancer before age 50. She lives in England. What is the pathway for testing?",
+   "options": {
+    "A": "BRCA testing is not available on the NHS",
+    "B": "Refer to clinical genetics — NICE CG164/NG151: testing offered via clinical genetics if Manchester score ≥15 or BOADICEA score predicts ≥10% probability of BRCA1/2 mutation; pre-test genetic counselling is mandatory; population BRCA screening in Ashkenazi Jewish women is also available",
+    "C": "Order BRCA test from a direct-to-consumer laboratory",
+    "D": "Test only after the woman has developed cancer"
+   },
+   "correct": "B",
+   "explanation": "BRCA pathway UK (NICE CG164): familial breast cancer risk assessment using Manchester Scoring System (family history weighted scoring) or BOADICEA algorithm. Threshold: Manchester ≥15 points or ≥10% BRCA probability → refer to regional genetics service → genetic counselling → testing. Cascade testing: relatives of confirmed BRCA1/2 carriers offered testing. Population testing in Ashkenazi Jewish populations (prevalence ~1 in 40 vs 1 in 400 general population)."
+  },
+  {
+   "id": "q_32a75535",
+   "topics": [],
+   "q": "A systematic review pooling 15 RCTs finds that a new antihypertensive reduces stroke risk by 25% relative risk reduction. The control group rate is 4% and the treatment group is 3%. What is the absolute risk reduction, number needed to treat, and why does this matter clinically?",
+   "options": {
+    "A": "ARR 25%, NNT 4",
+    "B": "ARR = 4% − 3% = 1%, NNT = 100 — the 25% RRR sounds impressive but the absolute benefit is small; 100 patients need treatment to prevent 1 stroke; NNT puts the benefit in clinical context",
+    "C": "ARR 1%, NNT 50",
+    "D": "ARR 3%, NNT 33"
+   },
+   "correct": "B",
+   "explanation": "RRR vs ARR: RRR = (control rate − treatment rate)/control rate = (4-3)/4 = 25%. ARR = 4% − 3% = 1%. NNT = 1/ARR = 100. The RRR is constant regardless of baseline risk but the ARR varies — a 25% RRR in a high-risk population (e.g. 20% control rate) gives ARR of 5% and NNT of 20. In a low-risk population (1% control rate), the same 25% RRR gives ARR of 0.25% and NNT of 400. Clinical decisions require ARR and NNT, not just RRR."
+  },
+  {
+   "id": "q_02e4e8ef",
+   "topics": [],
+   "q": "A 60-year-old man has atrial fibrillation (CHA2DS2-VASc score 5). His GP calculates a 10-year QRISK3 score of 22%. He is already on an anticoagulant and a statin. What additional primary prevention intervention has the strongest evidence for reducing total CVD risk?",
+   "options": {
+    "A": "Adding a second statin",
+    "B": "Systematic lifestyle modification — smoking cessation (RRR 50%), structured exercise programme (150 min/week moderate intensity — reduces CVD events by 35%), Mediterranean diet adherence (PREDIMED trial — RRR 30%), weight management, limiting alcohol; these individual interventions compound in effect",
+    "C": "Adding aspirin (contraindicated with anticoagulation — excess bleeding)",
+    "D": "Routine vitamin D supplementation"
+   },
+   "correct": "B",
+   "explanation": "CVD primary prevention: comprehensive lifestyle intervention has the most evidence for primary prevention in multiple domains simultaneously. PREDIMED trial: Mediterranean diet reduced CVD events by 30%. Exercise: 150 min/week moderate-intensity exercise reduces CVD mortality by 35%. Smoking cessation: single most effective CVD risk reduction intervention (RRR ~50%). Note: do NOT add aspirin to anticoagulation without a specific indication (excess bleeding without additional antiplatelet benefit)."
+  },
+  {
+   "id": "q_75572c7c",
+   "topics": [
+    "Environmental Health: Lead, Mercury, Arsenic & Pesticide Toxicity"
+   ],
+   "q": "An outbreak of salmonellosis occurs in a hospital. 45 staff and patients develop diarrhoea within 48 hours of a staff buffet lunch. The attack rate is 72%. What type of outbreak investigation is needed and which statistical test identifies the culprit food?",
+   "options": {
+    "A": "Case-control study with logistic regression",
+    "B": "Retrospective cohort study (all exposed defined) — a food-specific attack rate table is constructed for each food item; the food with the highest attack rate among those who ate it vs those who did not eat it identifies the likely vehicle; chi-squared test or relative risk calculation; swab implicated food items and cases for microbiological confirmation",
+    "C": "Cross-sectional survey only",
+    "D": "Case report — no analysis needed"
+   },
+   "correct": "B",
+   "explanation": "Food outbreak investigation: retrospective cohort study (all persons at the event are the cohort — both ill and well). Food-specific attack rate table: for each food, calculate AR in those who ate it vs those who did not. Highest relative risk = most likely vehicle. Chi-squared test for significance. Microbiological confirmation: swab suspected food items, stool cultures from cases. Notify Environmental Health Officer and Public Health. Salmonella in cold buffet foods: high-risk when held at room temperature.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_71c0ff5b",
+   "topics": [
+    "Levels of Prevention: Primordial, Primary, Secondary & Tertiary"
+   ],
+   "q": "A city council passes zoning policies that require safe parks, sidewalks, and bike lanes in all new housing developments to prevent obesogenic environments from developing. Which level of prevention does this represent?",
+   "options": {
+    "A": "Secondary prevention",
+    "B": "Tertiary prevention",
+    "C": "Primordial prevention",
+    "D": "Primary prevention"
+   },
+   "correct": "C",
+   "explanation": "Primordial prevention targets the underlying social and environmental conditions to prevent risk factors from emerging at all. Primary prevention instead acts on individuals who already have risk exposure or susceptibility (e.g., vaccination)."
+  },
+  {
+   "id": "q_61fdf5ba",
+   "topics": [
+    "Epidemiology Basics: Incidence, Prevalence, Sensitivity & Specificity"
+   ],
+   "q": "A new drug prolongs survival in patients with chronic myeloid leukemia without curing it. Assuming no change in the rate of new diagnoses, which change in disease frequency is expected?",
+   "options": {
+    "A": "Prevalence decreases and incidence is unchanged",
+    "B": "Incidence increases and prevalence is unchanged",
+    "C": "Both incidence and prevalence decrease",
+    "D": "Prevalence increases and incidence is unchanged"
+   },
+   "correct": "D",
+   "explanation": "Prevalence is approximately incidence multiplied by average disease duration, so longer survival raises prevalence. Incidence counts only new cases and is unchanged."
+  },
+  {
+   "id": "q_1897d942",
+   "topics": [
+    "Screening Test Evaluation: PPV, NPV, ROC Curves & Likelihood Ratios"
+   ],
+   "q": "A troponin assay validated in an emergency department with a high prevalence of myocardial infarction is now used in a primary care clinic where prevalence is far lower. Which test characteristic is most likely to decrease?",
+   "options": {
+    "A": "Sensitivity",
+    "B": "Specificity",
+    "C": "Positive predictive value",
+    "D": "Likelihood ratio positive"
+   },
+   "correct": "C",
+   "explanation": "PPV and NPV depend on disease prevalence; lowering prevalence lowers PPV and raises NPV. Sensitivity, specificity, and likelihood ratios are intrinsic test properties and do not change with prevalence."
+  },
+  {
+   "id": "q_ad8ac4a2",
+   "topics": [
+    "Lung Cancer Screening: LDCT Eligibility (USPSTF Criteria)"
+   ],
+   "q": "A 62-year-old man has smoked 1 pack per day for 25 years and quit 8 years ago. He is asymptomatic. According to USPSTF criteria, which is the most appropriate screening step?",
+   "options": {
+    "A": "Annual chest radiograph",
+    "B": "No screening because he quit smoking",
+    "C": "Sputum cytology every year",
+    "D": "Annual low-dose CT of the chest"
+   },
+   "correct": "D",
+   "explanation": "USPSTF recommends annual LDCT for adults aged 50-80 with a 20 pack-year history who currently smoke or quit within the past 15 years. He has 25 pack-years and quit 8 years ago. Chest radiography is not effective for screening."
+  },
+  {
+   "id": "q_6afeb623",
+   "topics": [
+    "Prostate Cancer Screening: PSA Shared Decision Making"
+   ],
+   "q": "A healthy 60-year-old man with no urinary symptoms asks about prostate cancer screening. His father had no prostate cancer. According to USPSTF, which is the best approach?",
+   "options": {
+    "A": "Order PSA and digital rectal exam annually without discussion",
+    "B": "Recommend against any discussion of PSA",
+    "C": "Order prostate MRI as first screening test",
+    "D": "Discuss benefits and harms and let him decide about PSA testing"
+   },
+   "correct": "D",
+   "explanation": "For men aged 55-69, USPSTF gives a grade C recommendation for individualized, shared decision making about PSA screening, weighing a small mortality benefit against overdiagnosis and treatment harms. Routine screening without discussion is not endorsed."
+  },
+  {
+   "id": "q_153c431a",
+   "topics": [
+    "Cardiovascular Risk Reduction: Statin Therapy, Aspirin & Blood Pressure Control"
+   ],
+   "q": "A 52-year-old man with type 2 diabetes has LDL 110 mg/dL, no history of ASCVD, and BP 128/78 mm Hg. He is not on any medications other than metformin. Which intervention is most appropriate for primary cardiovascular prevention?",
+   "options": {
+    "A": "Daily low-dose aspirin as the sole intervention",
+    "B": "Omega-3 supplements only",
+    "C": "Moderate-intensity statin",
+    "D": "Fibrate monotherapy"
+   },
+   "correct": "C",
+   "explanation": "ACC/AHA recommends at least a moderate-intensity statin for diabetic adults aged 40-75. Aspirin for primary prevention has modest benefit offset by bleeding risk, and fibrates and omega-3 supplements lack outcome benefit as primary prevention in this setting."
+  },
+  {
+   "id": "q_1795fe34",
+   "topics": [
+    "Tobacco Control: Cessation Strategies, NRT & Policy"
+   ],
+   "q": "A 45-year-old man smokes 15 cigarettes daily and says he enjoys smoking and has no plans to quit. Which is the most appropriate counseling approach?",
+   "options": {
+    "A": "Prescribe varenicline immediately",
+    "B": "Use the 5 R's (relevance, risks, rewards, roadblocks, repetition) at each visit",
+    "C": "Document and avoid raising the subject again",
+    "D": "Refuse further care until he quits"
+   },
+   "correct": "B",
+   "explanation": "For patients unwilling to quit, a motivational intervention using the 5 R's is recommended, while the 5 A's are used for those ready to quit. Starting pharmacotherapy requires a patient who is willing to make a quit attempt."
+  },
+  {
+   "id": "q_76ce7294",
+   "topics": [
+    "Alcohol Screening: AUDIT-C & Brief Intervention (5 A's)"
+   ],
+   "q": "A 38-year-old man scores 5 on the AUDIT-C. He has no withdrawal history or alcohol-related organ damage. Which is the most appropriate next step?",
+   "options": {
+    "A": "Reassure and rescreen in 5 years",
+    "B": "Brief intervention with advice and follow-up",
+    "C": "Start disulfiram without counseling",
+    "D": "Inpatient detoxification"
+   },
+   "correct": "B",
+   "explanation": "An AUDIT-C of 4 or more in men indicates unhealthy use and warrants brief counseling (5 A's: ask, advise, assess, assist, arrange). Inpatient detoxification is for dependence with withdrawal risk, which is not described."
+  },
+  {
+   "id": "q_c3c0fad7",
+   "topics": [
+    "Obesity Prevention: Diet, Physical Activity & Bariatric Surgical Criteria"
+   ],
+   "q": "Which patient who has failed supervised lifestyle modification is a candidate for bariatric surgery under traditional NIH criteria?",
+   "options": {
+    "A": "Man with BMI 27 kg/m2 and hypertension",
+    "B": "Woman with BMI 36 kg/m2, type 2 diabetes, and obstructive sleep apnea",
+    "C": "Man with BMI 32 kg/m2 and no comorbidities",
+    "D": "Woman with BMI 29 kg/m2 and type 2 diabetes"
+   },
+   "correct": "B",
+   "explanation": "Bariatric surgery is indicated for BMI of at least 40, or at least 35 with serious obesity-related comorbidities such as diabetes or OSA. The other options have lower BMIs without qualifying features."
+  },
+  {
+   "id": "q_81d672ae",
+   "topics": [
+    "Childhood Vaccination Programs: EPI Schedule & Cold Chain"
+   ],
+   "q": "A district health officer is reviewing vaccine storage in a rural clinic refrigerator that occasionally drops below 0 C. Which vaccine is most likely to lose potency due to freezing?",
+   "options": {
+    "A": "BCG vaccine (lyophilized)",
+    "B": "Oral polio vaccine",
+    "C": "Hepatitis B vaccine",
+    "D": "Measles vaccine (lyophilized)"
+   },
+   "correct": "C",
+   "explanation": "Adsorbed vaccines containing aluminum adjuvant (hepatitis B, DTP, tetanus toxoid) are freeze-sensitive, as freezing causes irreversible loss of potency. OPV and lyophilized measles and BCG vaccines tolerate freezing and are damaged more by heat and light."
+  },
+  {
+   "id": "q_c6124a14",
+   "topics": [
+    "Adult Immunization Schedule: Influenza, Pneumococcal, Tdap, Zoster, HPV"
+   ],
+   "q": "A healthy 55-year-old woman had chickenpox as a child and has never had herpes zoster. She is unsure which vaccine to receive. Which is the most appropriate recommendation?",
+   "options": {
+    "A": "Single-dose varicella vaccine only",
+    "B": "Zoster immune globulin",
+    "C": "Two-dose recombinant zoster vaccine",
+    "D": "No vaccine because she has no history of zoster"
+   },
+   "correct": "C",
+   "explanation": "The recombinant zoster vaccine (2 doses, 2-6 months apart) is recommended for adults aged 50 and older, including those with prior varicella or zoster. Zoster immune globulin is for post-exposure prophylaxis of susceptible high-risk patients."
+  },
+  {
+   "id": "q_02a12cbe",
+   "topics": [
+    "Travel Medicine: Pre-travel Consultation, Vaccines & Malaria Prophylaxis"
+   ],
+   "q": "A 34-year-old man with HIV (CD4 count 120/mm3) plans to travel to an area of Brazil with yellow fever transmission. Which statement about vaccination is correct?",
+   "options": {
+    "A": "Hepatitis A vaccine is contraindicated",
+    "B": "Yellow fever vaccine is safe because it is inactivated",
+    "C": "Yellow fever vaccine is contraindicated because it is a live vaccine",
+    "D": "Inactivated typhoid Vi vaccine is contraindicated"
+   },
+   "correct": "C",
+   "explanation": "Yellow fever vaccine is live attenuated and contraindicated in severe immunosuppression such as CD4 below 200/mm3; a waiver letter and mosquito precautions are advised. Hepatitis A and Vi typhoid vaccines are non-live and safe."
+  },
+  {
+   "id": "q_c775149a",
+   "topics": [
+    "Occupational Health: Workplace Hazards, OSHA Standards & Workers' Comp"
+   ],
+   "q": "A sandblasting company uses silica sand to clean metal surfaces, and workers have developed silicosis. According to the hierarchy of controls, which intervention is the most effective?",
+   "options": {
+    "A": "Posting warning signs",
+    "B": "Providing N95 respirators",
+    "C": "Substituting a non-silica abrasive",
+    "D": "Rotating workers to shorten exposure"
+   },
+   "correct": "C",
+   "explanation": "The hierarchy of controls ranks elimination and substitution above engineering controls, administrative controls, and PPE. Replacing silica with a safer abrasive removes the hazard, whereas respirators and signage depend on worker compliance."
+  },
+  {
+   "id": "q_0be4829b",
+   "topics": [
+    "Reproductive Health: Contraceptive Counseling & Preconception Care"
+   ],
+   "q": "A 28-year-old woman plans to conceive. Her first child was born with a neural tube defect (spina bifida). Which is the most appropriate preconception recommendation?",
+   "options": {
+    "A": "Folic acid 400 mcg daily only after confirming pregnancy",
+    "B": "Folic acid 4 mg daily starting at least 1 month before conception",
+    "C": "No supplementation is needed",
+    "D": "Vitamin A 10,000 IU daily"
+   },
+   "correct": "B",
+   "explanation": "Women with a prior pregnancy affected by a neural tube defect should take high-dose folic acid (4 mg daily), starting at least 1 month before conception. Routine low-risk women need 400 mcg daily, and excess vitamin A is teratogenic."
+  },
+  {
+   "id": "q_9c32c240",
+   "topics": [
+    "Sexual Health Screening: HIV, STI Testing Frequency & PrEP"
+   ],
+   "q": "A 27-year-old HIV-negative man who has sex with men reports multiple partners and inconsistent condom use. He asks about PrEP. Which evaluation is required before starting tenofovir/emtricitabine?",
+   "options": {
+    "A": "Liver biopsy",
+    "B": "CD4 count and viral load",
+    "C": "HIV antigen/antibody test and renal function",
+    "D": "HLA-B*5701 testing"
+   },
+   "correct": "C",
+   "explanation": "Before PrEP, HIV infection must be excluded (to avoid resistance from partial therapy) and renal function checked, as tenofovir is nephrotoxic. HLA-B*5701 testing relates to abacavir hypersensitivity."
+  },
+  {
+   "id": "q_67576016",
+   "topics": [
+    "Mental Health Prevention: Depression Screening (PHQ-9) & Suicide Prevention"
+   ],
+   "q": "A 35-year-old woman scores 16 on the PHQ-9, with a positive response on item 9 (thoughts of being better off dead). Which is the most appropriate next step?",
+   "options": {
+    "A": "Perform a direct suicide risk assessment",
+    "B": "Reassure her that this is normal stress",
+    "C": "Repeat the PHQ-9 in 1 year",
+    "D": "Start an SSRI and see her in 3 months"
+   },
+   "correct": "A",
+   "explanation": "A positive item 9 mandates immediate direct assessment of suicidal ideation, plan, intent, and means before deciding on disposition and treatment. A PHQ-9 of 15-19 indicates moderately severe depression."
+  },
+  {
+   "id": "q_6b4ff4d7",
+   "topics": [
+    "Injury Prevention: Seat Belts, Helmets, Fall Prevention in Elderly"
+   ],
+   "q": "A 78-year-old woman reports one non-injurious fall and has mild gait unsteadiness. Which is the most appropriate intervention to prevent further falls?",
+   "options": {
+    "A": "Routine benzodiazepine at night",
+    "B": "Daily vitamin D supplementation alone",
+    "C": "Bed rest at home",
+    "D": "Exercise program including balance and strength training"
+   },
+   "correct": "D",
+   "explanation": "USPSTF recommends exercise interventions to prevent falls in community-dwelling older adults at increased risk. Vitamin D supplementation alone is not recommended, and sedatives raise fall risk."
+  },
+  {
+   "id": "q_0414a47b",
+   "topics": [
+    "Infectious Disease Surveillance: Reportable Diseases & Outbreak Investigation"
+   ],
+   "q": "Several patients present within 3 days to a hospital with acute diarrhea after attending the same wedding. What is the first step in the outbreak investigation?",
+   "options": {
+    "A": "Verify the diagnosis and confirm that an outbreak exists",
+    "B": "Conduct a case-control study of food items",
+    "C": "Issue a public press release",
+    "D": "Implement control measures such as closing the venue"
+   },
+   "correct": "A",
+   "explanation": "Outbreak investigation starts by verifying the diagnosis and confirming that case numbers exceed the expected baseline, followed by case definition, case finding, descriptive epidemiology, hypothesis testing, and control. Control measures should not wait if risk is imminent, but confirmation comes first."
+  },
+  {
+   "id": "q_c97eb35a",
+   "topics": [
+    "Global Burden of Disease: DALYs & Leading Causes of Mortality"
+   ],
+   "q": "In a population, 10 people die of a disease at an average of 20 years before life expectancy. In addition, 50 people live with a disability (weight 0.2) for 10 years. What is the total DALY burden?",
+   "options": {
+    "A": "100",
+    "B": "300",
+    "C": "200",
+    "D": "400"
+   },
+   "correct": "B",
+   "explanation": "DALY equals YLL plus YLD. YLL = 10 x 20 = 200 and YLD = 50 x 0.2 x 10 = 100, for a total of 300."
+  },
+  {
+   "id": "q_ceeb0f84",
+   "topics": [
+    "Social Determinants of Health: Income, Education, Environment & Health Outcomes"
+   ],
+   "q": "A policy maker wants to reduce chronic disease by addressing an upstream social determinant of health. Which intervention best fits this goal?",
+   "options": {
+    "A": "Prescribing statins to all adults over 40",
+    "B": "Distributing free glucometers",
+    "C": "Opening additional cardiology clinics",
+    "D": "Expanding the earned income tax credit for low-income families"
+   },
+   "correct": "D",
+   "explanation": "Income support targets the socioeconomic conditions that shape health outcomes, making it an upstream intervention. The other options address downstream disease detection or treatment."
+  },
+  {
+   "id": "q_c6022c1a",
+   "topics": [
+    "Health Disparities: Race, Ethnicity, Gender & Socioeconomic Status"
+   ],
+   "q": "In the United States, which group has the highest maternal mortality ratio?",
+   "options": {
+    "A": "Hispanic women",
+    "B": "Non-Hispanic Asian women",
+    "C": "Non-Hispanic White women",
+    "D": "Non-Hispanic Black women"
+   },
+   "correct": "D",
+   "explanation": "Non-Hispanic Black women have maternal mortality about 2-3 times that of White women, a disparity linked to structural and healthcare access factors rather than to socioeconomic status alone."
+  },
+  {
+   "id": "q_f3141768",
+   "topics": [
+    "Biostatistics: Study Designs — RCT, Cohort, Case-Control & Cross-Sectional"
+   ],
+   "q": "Researchers want to examine whether past exposure to a specific herbicide is associated with a rare cancer, using existing patient records. Which design is most appropriate?",
+   "options": {
+    "A": "Prospective cohort study",
+    "B": "Case-control study",
+    "C": "Cross-sectional survey",
+    "D": "Randomized controlled trial"
+   },
+   "correct": "B",
+   "explanation": "Case-control studies start with outcome status, are efficient for rare diseases, and yield odds ratios for exposures. Cohort studies and RCTs would need very large samples for a rare outcome."
+  },
+  {
+   "id": "q_6b81e7bc",
+   "topics": [
+    "Bias & Confounding: Types & Controlling in Study Design"
+   ],
+   "q": "A cohort study finds that coffee drinkers have higher pancreatic cancer rates. Smokers are overrepresented among coffee drinkers. Which technique can adjust for this after data collection?",
+   "options": {
+    "A": "Randomization of exposure",
+    "B": "Multivariable regression adjusting for smoking",
+    "C": "Increasing the sample size",
+    "D": "Blinding of outcome assessors"
+   },
+   "correct": "B",
+   "explanation": "Smoking is a confounder, and in the analysis stage it can be controlled by stratification or multivariable regression. Randomization and matching act at the design stage, and larger samples do not remove confounding."
+  },
+  {
+   "id": "q_aedd7d29",
+   "topics": [
+    "Evidence-Based Medicine: Systematic Review, Meta-analysis & NNT"
+   ],
+   "q": "In a trial, the event rate is 10% in the control group and 6% in the treatment group. What is the number needed to treat?",
+   "options": {
+    "A": "25",
+    "B": "10",
+    "C": "4",
+    "D": "40"
+   },
+   "correct": "A",
+   "explanation": "ARR = 10% - 6% = 4%, and NNT = 1/ARR = 1/0.04 = 25."
+  },
+  {
+   "id": "q_bf65ecd4",
+   "topics": [
+    "Health Literacy & Communicating Risk to Patients"
+   ],
+   "q": "A 70-year-old man is started on warfarin. He nods when the physician explains dosing but seems unsure. Which technique best confirms his understanding?",
+   "options": {
+    "A": "Ask whether he has any questions",
+    "B": "Give him a long written pamphlet",
+    "C": "Speak more loudly and quickly",
+    "D": "Ask him to explain the instructions back in his own words"
+   },
+   "correct": "D",
+   "explanation": "The teach-back method asks patients to restate information, confirming comprehension and addressing low health literacy. Yes/no questions and written materials alone often miss misunderstanding."
+  },
+  {
+   "id": "q_9248b6af",
+   "topics": [
+    "Climate Change & Health: Heat-Related Illness, Respiratory & Mental Health Impacts"
+   ],
+   "q": "During a heat wave, a 76-year-old man is found confused with a core temperature of 41.5 C and hot, dry skin. Which is the most appropriate immediate treatment?",
+   "options": {
+    "A": "Rapid cooling with cold-water immersion",
+    "B": "IV dantrolene",
+    "C": "Observation with oral fluids only",
+    "D": "Oral acetaminophen"
+   },
+   "correct": "A",
+   "explanation": "This is classic heat stroke, a medical emergency requiring immediate aggressive cooling. Antipyretics are ineffective because the cause is failed thermoregulation, not a hypothalamic set-point change."
+  },
+  {
+   "id": "q_913b70d9",
+   "topics": [
+    "One Health Approach: Human, Animal & Environmental Health Interface"
+   ],
+   "q": "Which public health strategy best illustrates a One Health approach to reducing human rabies?",
+   "options": {
+    "A": "Isolating all patients with rabies",
+    "B": "Post-exposure prophylaxis for all human bites alone",
+    "C": "Mass vaccination of domestic dogs",
+    "D": "Vaccinating only humans in urban areas"
+   },
+   "correct": "C",
+   "explanation": "One Health integrates human, animal, and environmental health, and vaccinating dogs, the main reservoir, interrupts transmission to humans. Human prophylaxis alone does not address the source."
+  }
+ ]
+}

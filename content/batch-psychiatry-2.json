@@ -1,0 +1,678 @@
+[
+ {
+  "specialty": "Psychiatry",
+  "topic": "Generalized Anxiety Disorder: GAD-7 & CBT",
+  "q": "A 34-year-old woman reports 8 months of excessive worry about work, finances, and her children's health, with muscle tension, poor sleep, and irritability. Worry occurs on most days and she cannot control it. Physical examination and TSH are normal. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Generalized anxiety disorder",
+   "B": "Panic disorder",
+   "C": "Social anxiety disorder",
+   "D": "Adjustment disorder with anxiety"
+  },
+  "correct": "A",
+  "explanation": "GAD requires at least 6 months of excessive, hard-to-control worry about multiple domains plus 3 or more somatic symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance). Panic disorder involves discrete attacks and fear of recurrence."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Generalized Anxiety Disorder: GAD-7 & CBT",
+  "q": "A 29-year-old man with generalized anxiety disorder asks about first-line treatment options for long-term use. He has no history of substance use. Which is the most appropriate pharmacotherapy?",
+  "options": {
+   "A": "Alprazolam daily",
+   "B": "Sertraline or escitalopram (SSRI)",
+   "C": "Propranolol daily",
+   "D": "Haloperidol"
+  },
+  "correct": "B",
+  "explanation": "SSRIs and SNRIs are first-line pharmacotherapy for GAD. Benzodiazepines work quickly but carry dependence risk and are not recommended for long-term first-line use."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Generalized Anxiety Disorder: GAD-7 & CBT",
+  "q": "A patient with generalized anxiety disorder is started on cognitive behavioral therapy. Which component is a core technique of CBT for this condition?",
+  "options": {
+   "A": "Exploring unconscious childhood conflicts through free association",
+   "B": "Repeated imaginal flooding to traumatic memories",
+   "C": "Identifying and restructuring catastrophic thoughts about future events",
+   "D": "Bilateral eye movements while recalling distressing images"
+  },
+  "correct": "C",
+  "explanation": "CBT for GAD targets worry through cognitive restructuring, relaxation, and worry-exposure techniques. Free association is psychodynamic, and eye movements are used in EMDR."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "PTSD: DSM-5 Criteria, EMDR & Prazosin for Nightmares",
+  "q": "A 31-year-old veteran has had nightmares, hypervigilance, avoidance of crowds, and flashbacks for 8 months after a roadside bombing. He wakes frequently from combat-related nightmares. Which medication is most useful for the nightmares?",
+  "options": {
+   "A": "Zolpidem",
+   "B": "Buspirone",
+   "C": "Lithium",
+   "D": "Prazosin"
+  },
+  "correct": "D",
+  "explanation": "Prazosin, an alpha-1 antagonist, reduces trauma-related nightmares by dampening noradrenergic activity. Zolpidem treats insomnia but does not target nightmares."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "PTSD: DSM-5 Criteria, EMDR & Prazosin for Nightmares",
+  "q": "Which finding is required for the diagnosis of PTSD according to DSM-5?",
+  "options": {
+   "A": "Symptoms persisting for more than 1 month after exposure to actual or threatened death, serious injury, or sexual violence",
+   "B": "Symptoms lasting 3 days to 1 month after the event",
+   "C": "Onset of symptoms within 3 months of any stressor, regardless of severity",
+   "D": "Exposure limited to events experienced directly by the patient"
+  },
+  "correct": "A",
+  "explanation": "PTSD requires a qualifying traumatic exposure (direct, witnessed, learned about a close one, or repeated occupational exposure) and symptoms lasting more than 1 month. Symptoms for 3 days to 1 month indicate acute stress disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "PTSD: DSM-5 Criteria, EMDR & Prazosin for Nightmares",
+  "q": "A 27-year-old woman with PTSD after a sexual assault prefers a non-pharmacologic therapy in which she recalls the trauma while following the therapist's finger with her eyes. Which therapy is this?",
+  "options": {
+   "A": "Dialectical behavior therapy",
+   "B": "Eye movement desensitization and reprocessing (EMDR)",
+   "C": "Interpersonal psychotherapy",
+   "D": "Systematic desensitization for phobia"
+  },
+  "correct": "B",
+  "explanation": "EMDR pairs trauma recall with bilateral stimulation such as eye movements and is an accepted PTSD therapy. DBT is used mainly for borderline personality disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Acute Stress Disorder",
+  "q": "A 40-year-old man was in a serious car crash 10 days ago. Since then he has intrusive memories, nightmares, avoidance of driving, and feels detached. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Posttraumatic stress disorder",
+   "B": "Adjustment disorder",
+   "C": "Acute stress disorder",
+   "D": "Generalized anxiety disorder"
+  },
+  "correct": "C",
+  "explanation": "Acute stress disorder features PTSD-like symptoms lasting from 3 days to 1 month after trauma. PTSD requires more than 1 month."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Acute Stress Disorder",
+  "q": "A woman develops dissociative symptoms and intrusive memories 2 weeks after witnessing a violent robbery. Symptoms are impairing but have lasted under 1 month. What is the most appropriate initial management?",
+  "options": {
+   "A": "Long-term benzodiazepines",
+   "B": "Antipsychotic medication",
+   "C": "Immediate psychological debriefing as a single session",
+   "D": "Supportive care and trauma-focused cognitive behavioral therapy"
+  },
+  "correct": "D",
+  "explanation": "Trauma-focused CBT is the preferred early intervention for acute stress disorder. Benzodiazepines may impair recovery and single-session debriefing has not been shown to prevent PTSD."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Acute Stress Disorder",
+  "q": "What is the main factor that distinguishes acute stress disorder from PTSD?",
+  "options": {
+   "A": "Duration of symptoms: 3 days to 1 month versus more than 1 month",
+   "B": "Presence of a qualifying traumatic exposure",
+   "C": "Presence of intrusive memories",
+   "D": "Occurrence of avoidance behavior"
+  },
+  "correct": "A",
+  "explanation": "Both disorders require a traumatic exposure and similar symptom clusters. Acute stress disorder lasts 3 days to 1 month, after which persistent symptoms are diagnosed as PTSD."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Adjustment Disorder",
+  "q": "A 36-year-old man becomes tearful, anxious, and unable to concentrate at work 6 weeks after being laid off. He does not meet criteria for major depression. His symptoms are out of proportion to the stressor and impair function. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Major depressive disorder",
+   "B": "Adjustment disorder",
+   "C": "Persistent depressive disorder",
+   "D": "Normal grief"
+  },
+  "correct": "B",
+  "explanation": "Adjustment disorder is emotional or behavioral symptoms developing within 3 months of an identifiable stressor that do not meet criteria for another disorder. Symptoms are marked or impairing."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Adjustment Disorder",
+  "q": "A 45-year-old woman develops adjustment disorder after her divorce. What is the treatment of choice?",
+  "options": {
+   "A": "Long-term SSRI as monotherapy",
+   "B": "Antipsychotic medication",
+   "C": "Supportive psychotherapy",
+   "D": "Electroconvulsive therapy"
+  },
+  "correct": "C",
+  "explanation": "Psychotherapy is the mainstay for adjustment disorder. Medication is reserved for severe symptoms or specific targets."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Adjustment Disorder",
+  "q": "According to DSM-5, adjustment disorder symptoms should resolve within what time after the stressor or its consequences have ended?",
+  "options": {
+   "A": "1 week",
+   "B": "1 month",
+   "C": "2 years",
+   "D": "6 months"
+  },
+  "correct": "D",
+  "explanation": "Symptoms of adjustment disorder do not persist beyond 6 months after the stressor or its consequences end. Persistence beyond this suggests another diagnosis."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Somatic Symptom Disorder",
+  "q": "A 42-year-old woman has had multiple distressing abdominal and back pains for 2 years. Workups are negative, but she spends hours daily worrying about the pain and visits doctors weekly. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Somatic symptom disorder",
+   "B": "Illness anxiety disorder",
+   "C": "Malingering",
+   "D": "Factitious disorder"
+  },
+  "correct": "A",
+  "explanation": "Somatic symptom disorder involves distressing somatic symptoms with excessive thoughts, feelings, or behaviors about them lasting more than 6 months. Symptoms are real, not feigned."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Somatic Symptom Disorder",
+  "q": "Which management strategy is most effective for a patient with somatic symptom disorder?",
+  "options": {
+   "A": "Repeated referrals to specialists for new tests",
+   "B": "Regularly scheduled visits with a single primary care physician",
+   "C": "Confronting the patient about psychological causes",
+   "D": "Long-term opioid analgesics"
+  },
+  "correct": "B",
+  "explanation": "Regular scheduled visits with one trusted physician reduce unnecessary testing and doctor shopping. CBT can also help."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Somatic Symptom Disorder",
+  "q": "How does somatic symptom disorder differ from illness anxiety disorder?",
+  "options": {
+   "A": "Symptoms are intentionally produced in somatic symptom disorder",
+   "B": "Illness anxiety disorder requires a neurologic deficit",
+   "C": "Somatic symptoms are prominent in somatic symptom disorder, while they are mild or absent in illness anxiety disorder",
+   "D": "Somatic symptom disorder requires absence of distress"
+  },
+  "correct": "C",
+  "explanation": "Illness anxiety disorder centers on fear of having a serious illness with minimal symptoms. Somatic symptom disorder involves significant somatic symptoms."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Illness Anxiety Disorder (Hypochondriasis)",
+  "q": "A 50-year-old man is convinced he has colon cancer despite normal colonoscopy and CT. He has no significant symptoms but repeatedly checks his stool and seeks reassurance. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Somatic symptom disorder",
+   "B": "Delusional disorder, somatic type",
+   "C": "Conversion disorder",
+   "D": "Illness anxiety disorder"
+  },
+  "correct": "D",
+  "explanation": "Illness anxiety disorder is preoccupation with having a serious illness with minimal somatic symptoms and high anxiety. Insight is retained, unlike somatic delusional disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Illness Anxiety Disorder (Hypochondriasis)",
+  "q": "Which treatment is best supported for illness anxiety disorder?",
+  "options": {
+   "A": "Cognitive behavioral therapy and SSRIs",
+   "B": "Antipsychotics",
+   "C": "Benzodiazepines as monotherapy",
+   "D": "Repeated diagnostic testing to reassure the patient"
+  },
+  "correct": "A",
+  "explanation": "CBT and SSRIs are effective. Repeated testing reinforces health anxiety."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Illness Anxiety Disorder (Hypochondriasis)",
+  "q": "A patient with illness anxiety disorder avoids doctors and hospitals because of fear of discovering a disease. Which subtype is this?",
+  "options": {
+   "A": "Care-seeking type",
+   "B": "Care-avoidant type",
+   "C": "Somatic type",
+   "D": "Factitious type"
+  },
+  "correct": "B",
+  "explanation": "DSM-5 specifies care-seeking and care-avoidant types of illness anxiety disorder. Avoidance of medical care defines the care-avoidant type."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Functional Neurological Symptom Disorder (Conversion Disorder)",
+  "q": "A 24-year-old woman suddenly develops paralysis of her right arm after an argument with her partner. Examination shows normal reflexes and tone, and Hoover sign is positive for leg weakness. She seems unconcerned. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Stroke",
+   "B": "Malingering",
+   "C": "Functional neurological symptom disorder",
+   "D": "Multiple sclerosis"
+  },
+  "correct": "C",
+  "explanation": "Functional neurological symptom disorder presents with neurologic deficits incompatible with known disease, and positive signs such as Hoover sign support it. Symptoms are not feigned."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Functional Neurological Symptom Disorder (Conversion Disorder)",
+  "q": "Which is the most appropriate initial management of functional neurological symptom disorder?",
+  "options": {
+   "A": "Immediate confrontation about faking symptoms",
+   "B": "Prolonged inpatient neurologic testing",
+   "C": "Antipsychotic medication",
+   "D": "Explaining the diagnosis positively and starting physical therapy and psychotherapy"
+  },
+  "correct": "D",
+  "explanation": "Management involves clear explanation, reassurance, physiotherapy, and CBT. Symptoms often resolve spontaneously with removal of stress."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Functional Neurological Symptom Disorder (Conversion Disorder)",
+  "q": "A patient with functional blindness avoids walls and furniture while walking. Which phenomenon best explains the patient's lack of concern?",
+  "options": {
+   "A": "La belle indifference",
+   "B": "Primary gain only",
+   "C": "Secondary gain only",
+   "D": "Alexithymia"
+  },
+  "correct": "A",
+  "explanation": "La belle indifference is inappropriate lack of concern about a symptom and may be seen in conversion disorder, although it is not specific. Intact avoidance of obstacles also argues against neurologic blindness."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Factitious Disorder & Malingering",
+  "q": "A 28-year-old nurse repeatedly presents with hypoglycemia. Labs show high insulin and low C-peptide. She denies insulin use but a syringe is found in her bag. She receives no external benefit. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Malingering",
+   "B": "Factitious disorder",
+   "C": "Insulinoma",
+   "D": "Somatic symptom disorder"
+  },
+  "correct": "B",
+  "explanation": "Low C-peptide with high insulin indicates exogenous insulin. Intentional falsification to assume the sick role without external incentive is factitious disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Factitious Disorder & Malingering",
+  "q": "A man involved in a lawsuit claims severe back pain preventing work, but is seen carrying heavy boxes. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Factitious disorder",
+   "B": "Conversion disorder",
+   "C": "Malingering",
+   "D": "Somatic symptom disorder"
+  },
+  "correct": "C",
+  "explanation": "Malingering is intentional symptom production for external gain, such as compensation. It is not a psychiatric disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Factitious Disorder & Malingering",
+  "q": "A mother repeatedly brings her child to hospital with fabricated symptoms she induces herself. Which is the most appropriate first step?",
+  "options": {
+   "A": "Confront the mother alone and discharge",
+   "B": "Prescribe antidepressants to the mother",
+   "C": "Order additional tests for the child",
+   "D": "Protect the child and involve child protective services"
+  },
+  "correct": "D",
+  "explanation": "Factitious disorder imposed on another is a form of child abuse. The child's safety takes priority and requires reporting."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Dissociative Identity Disorder",
+  "q": "A 30-year-old woman finds unfamiliar clothes in her closet and is told by friends that she sometimes acts like a different person with a different name. She has gaps in memory for everyday events. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Dissociative identity disorder",
+   "B": "Schizophrenia",
+   "C": "Borderline personality disorder",
+   "D": "Bipolar disorder"
+  },
+  "correct": "A",
+  "explanation": "Dissociative identity disorder features two or more distinct identity states with recurrent amnesia. It is strongly linked to severe childhood trauma."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Dissociative Identity Disorder",
+  "q": "Which childhood experience is most strongly associated with dissociative identity disorder?",
+  "options": {
+   "A": "Parental divorce",
+   "B": "Severe repeated physical or sexual abuse",
+   "C": "Early separation anxiety",
+   "D": "Febrile seizures"
+  },
+  "correct": "B",
+  "explanation": "DID is strongly associated with severe, repeated childhood trauma. It is a coping mechanism for overwhelming experiences."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Dissociative Identity Disorder",
+  "q": "What is the mainstay of treatment for dissociative identity disorder?",
+  "options": {
+   "A": "Antipsychotics",
+   "B": "Lithium",
+   "C": "Long-term psychotherapy",
+   "D": "Electroconvulsive therapy"
+  },
+  "correct": "C",
+  "explanation": "Psychotherapy aimed at integrating identities is the primary treatment. Medications only address comorbid symptoms."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Dissociative Amnesia & Fugue",
+  "q": "A 35-year-old man is found wandering in another city. He cannot recall his name, family, or job and has adopted a new identity. There is no head injury and labs and imaging are normal. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Transient global amnesia",
+   "B": "Korsakoff syndrome",
+   "C": "Dissociative identity disorder",
+   "D": "Dissociative amnesia with dissociative fugue"
+  },
+  "correct": "D",
+  "explanation": "Dissociative fugue is sudden travel with amnesia for identity, a specifier of dissociative amnesia. Normal workup rules out organic causes."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Dissociative Amnesia & Fugue",
+  "q": "A woman cannot remember a car accident in which her friend died but is otherwise cognitively normal. Which type of memory is typically preserved in dissociative amnesia?",
+  "options": {
+   "A": "Procedural memory",
+   "B": "Autobiographical memory about the trauma",
+   "C": "Episodic memory of the event",
+   "D": "Memory of personal identity during fugue"
+  },
+  "correct": "A",
+  "explanation": "Dissociative amnesia affects autobiographical information, usually about trauma, while procedural memory and general knowledge are preserved."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Dissociative Amnesia & Fugue",
+  "q": "Which is the most appropriate step in evaluating a patient with sudden amnesia before diagnosing dissociative amnesia?",
+  "options": {
+   "A": "Start long-term antipsychotics",
+   "B": "Rule out neurologic and substance-related causes",
+   "C": "Perform hypnosis immediately",
+   "D": "Begin electroconvulsive therapy"
+  },
+  "correct": "B",
+  "explanation": "Dissociative amnesia is diagnosed only after excluding organic causes such as seizures, head trauma, and intoxication."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Depersonalization-Derealization Disorder",
+  "q": "A 22-year-old student feels as if she is watching herself from outside her body and that the world looks unreal, like a dream. Reality testing is intact. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Schizophrenia",
+   "B": "Panic disorder",
+   "C": "Depersonalization-derealization disorder",
+   "D": "Dissociative identity disorder"
+  },
+  "correct": "C",
+  "explanation": "Depersonalization-derealization disorder features persistent detachment from self or surroundings with intact reality testing, unlike psychosis."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Depersonalization-Derealization Disorder",
+  "q": "Which feature distinguishes depersonalization from a psychotic disorder?",
+  "options": {
+   "A": "Presence of hallucinations",
+   "B": "Presence of delusions",
+   "C": "Disorganized speech",
+   "D": "Intact reality testing"
+  },
+  "correct": "D",
+  "explanation": "Patients with depersonalization recognize their experiences as feelings and not real, so reality testing remains intact."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Depersonalization-Derealization Disorder",
+  "q": "Which substance is classically associated with transient depersonalization symptoms?",
+  "options": {
+   "A": "Cannabis",
+   "B": "Caffeine",
+   "C": "Nicotine",
+   "D": "Alcohol withdrawal"
+  },
+  "correct": "A",
+  "explanation": "Cannabis and hallucinogens such as ketamine may cause depersonalization. Symptoms due to substances do not qualify for the primary disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Anorexia Nervosa: Restricting vs Binge-Purge Subtypes",
+  "q": "A 19-year-old woman with anorexia nervosa has a BMI of 15 and regularly induces vomiting after meals. Which subtype does she have?",
+  "options": {
+   "A": "Restricting type",
+   "B": "Binge-eating/purging type",
+   "C": "Atypical anorexia",
+   "D": "Bulimia nervosa"
+  },
+  "correct": "B",
+  "explanation": "Regular purging in the last 3 months defines the binge-eating/purging subtype. Her low body weight excludes bulimia nervosa."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Bulimia Nervosa: DSM-5 Criteria & CBT",
+  "q": "A 22-year-old woman with normal weight eats large amounts of food in 2 hours with loss of control, then induces vomiting. This occurs twice weekly for 4 months. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Anorexia nervosa, binge-purge type",
+   "B": "Binge eating disorder",
+   "C": "Bulimia nervosa",
+   "D": "Avoidant/restrictive food intake disorder"
+  },
+  "correct": "C",
+  "explanation": "Bulimia nervosa requires recurrent binge eating and compensatory behaviors at least once weekly for 3 months, with self-evaluation influenced by body shape."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Bulimia Nervosa: DSM-5 Criteria & CBT",
+  "q": "Which examination finding is characteristic of chronic self-induced vomiting?",
+  "options": {
+   "A": "Lanugo",
+   "B": "Bradycardia",
+   "C": "Cold intolerance",
+   "D": "Russell sign (calluses on the knuckles)"
+  },
+  "correct": "D",
+  "explanation": "Russell sign is from repeated contact with teeth. Lanugo and bradycardia are more typical of anorexia nervosa."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Bulimia Nervosa: DSM-5 Criteria & CBT",
+  "q": "Which is the first-line treatment of bulimia nervosa?",
+  "options": {
+   "A": "CBT with or without fluoxetine",
+   "B": "Bupropion",
+   "C": "Lithium",
+   "D": "Olanzapine"
+  },
+  "correct": "A",
+  "explanation": "CBT is first-line, and fluoxetine is the FDA-approved drug. Bupropion is contraindicated because of seizure risk."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Binge Eating Disorder",
+  "q": "A 35-year-old obese woman has episodes of eating large amounts of food rapidly with distress and loss of control, 2 times weekly for 6 months. She does not purge. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Bulimia nervosa",
+   "B": "Binge eating disorder",
+   "C": "Night eating syndrome",
+   "D": "Major depressive disorder with atypical features"
+  },
+  "correct": "B",
+  "explanation": "Binge eating disorder has binge episodes without regular compensatory behaviors and is the most common eating disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Binge Eating Disorder",
+  "q": "Which medication is FDA approved for moderate to severe binge eating disorder?",
+  "options": {
+   "A": "Fluoxetine",
+   "B": "Bupropion",
+   "C": "Lisdexamfetamine",
+   "D": "Naltrexone"
+  },
+  "correct": "C",
+  "explanation": "Lisdexamfetamine is the only FDA-approved drug for binge eating disorder. Fluoxetine is approved for bulimia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Binge Eating Disorder",
+  "q": "Which is considered first-line treatment for binge eating disorder?",
+  "options": {
+   "A": "Gastric bypass surgery",
+   "B": "Antipsychotic medication",
+   "C": "Strict caloric restriction diets",
+   "D": "Cognitive behavioral therapy"
+  },
+  "correct": "D",
+  "explanation": "CBT is first-line therapy and reduces binge frequency. Strict dieting can trigger binge episodes."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Avoidant/Restrictive Food Intake Disorder (ARFID)",
+  "q": "An 8-year-old boy eats only a few foods because of texture aversion and has lost weight and become nutritionally deficient. He has no body-image concerns. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Avoidant/restrictive food intake disorder",
+   "B": "Anorexia nervosa",
+   "C": "Bulimia nervosa",
+   "D": "Pica"
+  },
+  "correct": "A",
+  "explanation": "ARFID involves restriction of intake from sensory aversion, lack of interest, or fear of aversive consequences, without body-image disturbance."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Avoidant/Restrictive Food Intake Disorder (ARFID)",
+  "q": "What distinguishes ARFID from anorexia nervosa?",
+  "options": {
+   "A": "Presence of low body weight",
+   "B": "Absence of fear of weight gain or body image disturbance",
+   "C": "Restriction of food intake",
+   "D": "Onset in childhood only"
+  },
+  "correct": "B",
+  "explanation": "ARFID lacks the weight and shape concerns of anorexia nervosa, although both can cause malnutrition."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Avoidant/Restrictive Food Intake Disorder (ARFID)",
+  "q": "A child with ARFID develops fear of choking after a choking episode and refuses solid food. Which treatment is most appropriate?",
+  "options": {
+   "A": "Antipsychotic monotherapy",
+   "B": "Immediate gastrostomy for all patients",
+   "C": "CBT with graded exposure to foods",
+   "D": "Strict punishment-based feeding"
+  },
+  "correct": "C",
+  "explanation": "CBT with exposure is effective for fear-based ARFID. Nutritional rehabilitation is added as needed."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Insomnia Disorder: CBT-I & Sleep Hygiene",
+  "q": "A 45-year-old man has difficulty falling asleep 4 nights weekly for 5 months with daytime fatigue. Which is the first-line treatment?",
+  "options": {
+   "A": "Zolpidem",
+   "B": "Diphenhydramine",
+   "C": "Temazepam",
+   "D": "CBT for insomnia (CBT-I)"
+  },
+  "correct": "D",
+  "explanation": "CBT-I is first-line for chronic insomnia, with benefits that outlast medication. Hypnotics are second-line and short-term."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Insomnia Disorder: CBT-I & Sleep Hygiene",
+  "q": "Which component is part of CBT-I?",
+  "options": {
+   "A": "Stimulus control and sleep restriction",
+   "B": "Napping during the day to compensate",
+   "C": "Exercising right before bed",
+   "D": "Watching TV in bed"
+  },
+  "correct": "A",
+  "explanation": "CBT-I includes stimulus control, sleep restriction, relaxation, and cognitive restructuring. Using bed only for sleep is core."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Insomnia Disorder: CBT-I & Sleep Hygiene",
+  "q": "Which recommendation is part of sleep hygiene?",
+  "options": {
+   "A": "Drink alcohol before bed",
+   "B": "Avoid caffeine in the afternoon and evening",
+   "C": "Take long daytime naps",
+   "D": "Use the bedroom for work"
+  },
+  "correct": "B",
+  "explanation": "Caffeine disrupts sleep. Alcohol fragments sleep and naps reduce sleep drive."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Obstructive Sleep Apnea: Psychiatric Implications",
+  "q": "A 55-year-old obese man has loud snoring, daytime sleepiness, and treatment-resistant depression. Which is the next best diagnostic step?",
+  "options": {
+   "A": "Increase antidepressant dose",
+   "B": "Start modafinil",
+   "C": "Polysomnography",
+   "D": "Start zolpidem"
+  },
+  "correct": "C",
+  "explanation": "Untreated OSA can cause or worsen depression. Polysomnography confirms the diagnosis."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Obstructive Sleep Apnea: Psychiatric Implications",
+  "q": "Which psychiatric medication class should be used with caution in patients with untreated obstructive sleep apnea?",
+  "options": {
+   "A": "SSRIs",
+   "B": "Lithium",
+   "C": "Stimulants",
+   "D": "Benzodiazepines"
+  },
+  "correct": "D",
+  "explanation": "Benzodiazepines and other sedatives depress respiratory drive and relax upper airway muscles, worsening OSA."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Obstructive Sleep Apnea: Psychiatric Implications",
+  "q": "What is the first-line treatment for moderate to severe obstructive sleep apnea?",
+  "options": {
+   "A": "Continuous positive airway pressure (CPAP)",
+   "B": "Zolpidem",
+   "C": "Modafinil alone",
+   "D": "Mirtazapine"
+  },
+  "correct": "A",
+  "explanation": "CPAP improves sleepiness, mood, and cognition. Modafinil treats residual sleepiness but not the cause."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Narcolepsy: Cataplexy & Orexin Deficiency",
+  "q": "A 19-year-old college student has sudden uncontrollable sleep attacks, and episodes of muscle weakness when laughing. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Obstructive sleep apnea",
+   "B": "Narcolepsy type 1",
+   "C": "Syncope",
+   "D": "Seizure disorder"
+  },
+  "correct": "B",
+  "explanation": "Cataplexy, brief emotionally triggered loss of muscle tone with preserved consciousness, is characteristic of narcolepsy type 1."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Narcolepsy: Cataplexy & Orexin Deficiency",
+  "q": "Narcolepsy type 1 is caused by loss of which neurotransmitter-producing neurons?",
+  "options": {
+   "A": "Dopaminergic neurons in the substantia nigra",
+   "B": "Serotonergic neurons in the raphe",
+   "C": "Hypothalamic orexin (hypocretin) neurons",
+   "D": "Cholinergic neurons in the basal forebrain"
+  },
+  "correct": "C",
+  "explanation": "Narcolepsy type 1 involves loss of orexin-producing neurons in the lateral hypothalamus, with low CSF orexin."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Narcolepsy: Cataplexy & Orexin Deficiency",
+  "q": "Which medication is used to treat cataplexy in narcolepsy?",
+  "options": {
+   "A": "Zolpidem",
+   "B": "Lorazepam",
+   "C": "Haloperidol",
+   "D": "Sodium oxybate"
+  },
+  "correct": "D",
+  "explanation": "Sodium oxybate treats cataplexy and excessive daytime sleepiness. Antidepressants such as venlafaxine may also be used."
+ }
+]

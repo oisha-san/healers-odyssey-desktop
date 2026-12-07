@@ -1,0 +1,2537 @@
+{
+ "specialty": "Radiology",
+ "questions": [
+  {
+   "id": "q_0be783d5",
+   "topics": [],
+   "q": "A 55-year-old woman presents with acute chest pain. CT pulmonary angiography shows a filling defect in the right main pulmonary artery. What CT finding confirms the diagnosis of pulmonary embolism?",
+   "options": {
+    "A": "Ground-glass opacity",
+    "B": "Intraluminal filling defect in the pulmonary artery",
+    "C": "Pleural effusion",
+    "D": "Mediastinal widening"
+   },
+   "correct": "B",
+   "explanation": "PE on CTPA: intraluminal hypodense filling defect within the opacified pulmonary artery, classically a 'polo mint' sign on axial views or a 'railway track' sign on longitudinal views. Ground-glass is a non-specific finding; pleural effusion may accompany PE but does not confirm it."
+  },
+  {
+   "id": "q_01c17a5a",
+   "topics": [],
+   "q": "A 40-year-old man has sudden severe back pain. CT shows a hyperdense crescent along the aortic wall at the level of L2. The aorta measures 6.2 cm. What is the most likely diagnosis?",
+   "options": {
+    "A": "Aortic dissection",
+    "B": "Ruptured abdominal aortic aneurysm with contained haematoma",
+    "C": "Renal colic",
+    "D": "Mesenteric ischaemia"
+   },
+   "correct": "B",
+   "explanation": "Hyperdense crescent sign: fresh blood/haematoma within or adjacent to an AAA wall — indicates impending or contained rupture. Surgical emergency. The aortic diameter >5.5 cm in men already meets repair criteria. Aortic dissection shows intimal flap."
+  },
+  {
+   "id": "q_a3ddaf7b",
+   "topics": [
+    "Chest X-Ray: Pulmonary Nodules, Masses & Cavities",
+    "Chest X-Ray: Pneumonia Patterns — Lobar, Interstitial & Airspace"
+   ],
+   "q": "A 30-year-old woman has bilateral hilar lymphadenopathy on chest X-ray. She is asymptomatic. CT shows non-calcified, bilateral symmetric hilar and mediastinal nodes. The most likely diagnosis is:",
+   "options": {
+    "A": "Lymphoma",
+    "B": "Primary tuberculosis",
+    "C": "Sarcoidosis",
+    "D": "Metastatic carcinoma"
+   },
+   "correct": "C",
+   "explanation": "Bilateral symmetric hilar lymphadenopathy in a young adult without systemic symptoms = classic sarcoidosis presentation ('Pawnbroker's sign' on CXR). Lymphoma tends to be asymmetric and massive. TB causes unilateral hilar adenopathy with constitutional symptoms.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_d08f54f4",
+   "topics": [
+    "Abdominal X-Ray: Bowel Gas Patterns, Obstruction & Free Air"
+   ],
+   "q": "On plain abdominal X-ray, a 72-year-old woman has dilated small bowel loops with a central position, valvulae conniventes crossing the full bowel diameter, and an absence of gas in the rectum. This pattern is most consistent with:",
+   "options": {
+    "A": "Large bowel obstruction",
+    "B": "Small bowel obstruction",
+    "C": "Paralytic ileus",
+    "D": "Sigmoid volvulus"
+   },
+   "correct": "B",
+   "explanation": "SBO features on AXR: centrally placed dilated loops, valvulae conniventes (plicae circulares) crossing full width, step-ladder pattern, and absent distal gas. Large bowel has peripheral haustrae that don't cross full width. Paralytic ileus shows gas throughout including rectum.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_bb58ac1a",
+   "topics": [],
+   "q": "A 60-year-old man has thunderclap headache. CT head is normal. Next investigation?",
+   "options": {
+    "A": "MRI brain with gadolinium",
+    "B": "LP for xanthochromia ≥12 hours after headache onset",
+    "C": "CT angiography immediately",
+    "D": "Repeat CT in 24 hours"
+   },
+   "correct": "B",
+   "explanation": "CT is 98% sensitive for SAH in first 6h, falling to 85-90% after 24h. If CT negative, LP must be performed ≥12h after onset to detect xanthochromia. CTA identifies aneurysm once SAH is confirmed by LP."
+  },
+  {
+   "id": "q_2beb83f3",
+   "topics": [],
+   "q": "A 2-year-old has intermittent abdominal pain and a sausage-shaped right upper quadrant mass. Ultrasound shows a target sign. Diagnosis and treatment?",
+   "options": {
+    "A": "Pyloric stenosis — pyloromyotomy",
+    "B": "Intussusception — pneumatic or hydrostatic enema reduction",
+    "C": "Volvulus — Ladd's procedure",
+    "D": "Appendicitis — appendicectomy"
+   },
+   "correct": "B",
+   "explanation": "Intussusception: most common age 3 months-6 years. Ultrasound target/donut sign. Treatment: pneumatic or hydrostatic enema under fluoroscopic/US guidance — 80-90% success. Surgery if enema fails or peritonitis."
+  },
+  {
+   "id": "q_32c4c241",
+   "topics": [],
+   "q": "An incidental 2.5 cm adrenal mass with HU ≤10 on unenhanced CT, no malignancy history. Management?",
+   "options": {
+    "A": "Immediate adrenalectomy",
+    "B": "Biochemical workup; no follow-up imaging needed (likely adenoma)",
+    "C": "FDG-PET to assess for malignancy",
+    "D": "Biopsy immediately"
+   },
+   "correct": "B",
+   "explanation": "HU ≤10 = lipid-rich adenoma (>90% probability benign). Required: biochemical screening (dexamethasone suppression test, plasma metanephrines, aldosterone:renin if hypertensive). Non-functioning adenoma <4 cm with benign imaging: no follow-up imaging needed (ESE/ENSAT 2023 guidelines)."
+  },
+  {
+   "id": "q_1391ae72",
+   "topics": [],
+   "q": "CXR shows right hemithorax opacification with trachea deviated TO THE RIGHT. Most likely cause?",
+   "options": {
+    "A": "Right tension pneumothorax",
+    "B": "Right massive pleural effusion",
+    "C": "Right lung collapse",
+    "D": "Right consolidation"
+   },
+   "correct": "C",
+   "explanation": "Tracheal deviation toward the opacity = volume loss = collapse. Trachea deviates AWAY from large effusion or tension pneumothorax. Consolidation causes no volume loss."
+  },
+  {
+   "id": "q_38a197db",
+   "topics": [],
+   "q": "A 65-year-old man has dysphagia and weight loss. Barium swallow shows an irregular shouldered stricture of the mid-oesophagus. Classic description?",
+   "options": {
+    "A": "Rat-tail appearance",
+    "B": "Bird-beak appearance",
+    "C": "Apple-core/shouldered appearance — malignant oesophageal carcinoma",
+    "D": "Corkscrew appearance"
+   },
+   "correct": "C",
+   "explanation": "Oesophageal carcinoma: shouldered/apple-core appearance — irregular mucosal destruction, abrupt overhanging margins. Bird-beak = achalasia. Rat-tail = benign peptic stricture. Corkscrew = diffuse oesophageal spasm."
+  },
+  {
+   "id": "q_a551f17e",
+   "topics": [],
+   "q": "A 55-year-old woman has a breast lump. US shows a hypoechoic mass with irregular margins and posterior acoustic shadowing. What does posterior acoustic shadowing in this context suggest?",
+   "options": {
+    "A": "Benign cyst",
+    "B": "Dense fibrous tissue or malignancy (hard lesion attenuating sound)",
+    "C": "Galactocele",
+    "D": "Lipoma"
+   },
+   "correct": "B",
+   "explanation": "Posterior acoustic shadowing in a breast mass: hard fibrous or scirrhous carcinoma attenuates the US beam. Posterior acoustic enhancement = cyst or fluid-filled lesion. BIRADS 4-5 features: irregular margins, shadowing, taller-than-wide shape, calcifications."
+  },
+  {
+   "id": "q_b5eeffb8",
+   "topics": [
+    "MRI Brain: Tumor Characterization — Primary vs Metastatic",
+    "MRI Brain: Stroke DWI/ADC, T2 Hyperintensities & Enhancement"
+   ],
+   "q": "A 45-year-old woman from Brazil has a ring-enhancing lesion on MRI brain with perilesional oedema. India ink is negative. Low CSF glucose, elevated lymphocytes. Most likely diagnosis?",
+   "options": {
+    "A": "Glioblastoma",
+    "B": "Neurocysticercosis",
+    "C": "Cerebral metastasis",
+    "D": "Bacterial brain abscess"
+   },
+   "correct": "B",
+   "explanation": "Neurocysticercosis: most common parasitic CNS infection worldwide (Taenia solium). Ring-enhancing lesions ± calcified lesions elsewhere. Diagnosed by MRI morphology + serology. Treatment: albendazole + praziquantel + steroids. India ink tests for Cryptococcus.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_482c0cab",
+   "topics": [
+    "Mammography: Screening vs Diagnostic, BIRADS 0–6",
+    "Mammography: Calcification Types — Benign vs Suspicious"
+   ],
+   "q": "A dense breast tissue patient on screening mammography — which supplemental imaging has highest sensitivity for cancer?",
+   "options": {
+    "A": "Repeat mammography in 1 year",
+    "B": "Breast MRI",
+    "C": "Ultrasound",
+    "D": "DEXA scan"
+   },
+   "correct": "B",
+   "explanation": "In extremely dense breasts (ACR category D), mammography sensitivity drops to ~30-48%. Breast MRI has the highest sensitivity (>90%) and is recommended annually alongside mammography for BRCA carriers from age 25.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_c96b23d3",
+   "topics": [],
+   "q": "A 50-year-old woman has a sudden onset severe headache (thunderclap) at work. CT head at 3 hours is reported as normal. Lumbar puncture is performed at 14 hours and shows xanthochromia on spectrophotometry. CTA shows a 7 mm posterior communicating artery aneurysm. Treatment?",
+   "options": {
+    "A": "Nimodipine alone — surgery not needed",
+    "B": "Endovascular coiling (preferred for most PComm aneurysms) or surgical clipping within 24-48 hours; IV nimodipine 60 mg 4-hourly for 21 days (prevents vasospasm); manage in neurosurgical ICU",
+    "C": "Conservative management and discharge",
+    "D": "Repeat LP in 2 weeks"
+   },
+   "correct": "B",
+   "explanation": "SAH from PComm aneurysm: coiling (endovascular) is preferred for most intracranial aneurysms (ISAT trial: coiling vs clipping — better 1-year survival and independence). Surgical clipping preferred: middle cerebral artery aneurysms, young patients, haematoma requiring evacuation. IV nimodipine (calcium channel blocker): significantly reduces cerebral vasospasm and delayed ischaemic deficit — given for 21 days."
+  },
+  {
+   "id": "q_8e529b22",
+   "topics": [
+    "MRI Brain: Tumor Characterization — Primary vs Metastatic",
+    "MRI Brain: Stroke DWI/ADC, T2 Hyperintensities & Enhancement"
+   ],
+   "q": "A 45-year-old man has bilateral renal masses. CT shows multiple bilateral enhancing masses plus pancreatic cysts and a cerebellar haemangioblastoma. Diagnosis and imaging protocol?",
+   "options": {
+    "A": "Sporadic bilateral RCC — annual surveillance",
+    "B": "Von Hippel-Lindau (VHL) disease — annual MRI brain/spine (haemangioblastomas), annual abdominal MRI (bilateral RCC, pancreatic cysts/NETs, phaeochromocytomas), annual ophthalmology (retinal haemangioblastomas), annual 24h urinary metanephrines",
+    "C": "Tuberous sclerosis — angiomyolipomas",
+    "D": "ADPKD"
+   },
+   "correct": "B",
+   "explanation": "VHL disease: AD, VHL gene mutation. Surveillance protocol: annual MRI brain/spine (cerebellopontine angle and spinal haemangioblastomas), annual abdominal MRI (bilateral clear cell RCC, phaeochromocytoma, pancreatic cysts/NETs), annual ophthalmology. Manage renal tumours conservatively until >3 cm (ablation or partial nephrectomy). Belzutifan (HIF-2α inhibitor): approved for VHL-related RCC not requiring immediate surgery.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_9199d202",
+   "topics": [
+    "Bone Scan: Metastases, Stress Fractures & Osteomyelitis"
+   ],
+   "q": "A 70-year-old man has haematuria and a right renal mass on ultrasound. CT triphasic shows a 6 cm solid mass with arterial enhancement and washout. No lymph nodes, no distant metastases. Diagnosis and appropriate imaging for staging?",
+   "options": {
+    "A": "Ultrasound is sufficient",
+    "B": "CT chest/abdomen/pelvis — the standard staging workup for renal cell carcinoma; MRI is used if CT contrast is contraindicated or for inferior vena cava thrombus assessment; bone scan if symptomatic or elevated ALP; brain MRI if neurological symptoms",
+    "C": "PET-CT for all RCC",
+    "D": "Bone scan is mandatory for all RCC"
+   },
+   "correct": "B",
+   "explanation": "RCC staging: CT chest, abdomen, and pelvis (with contrast) is the standard. Identifies lung metastases (most common), lymph node involvement, IVC thrombus (assess extent with MRI). Bone scan: only if symptomatic or elevated alkaline phosphatase. Brain MRI: only if neurological symptoms. PET-CT: not standard (RCC is variable FDG avidity). IVC thrombus on CT: assess with MRI for cranial extent (important for surgical planning).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ac1b732c",
+   "topics": [],
+   "q": "A 70-year-old man has haematuria and urge incontinence. CT urogram shows a filling defect in the left renal pelvis. Flexible ureteroscopy shows a 1.5 cm papillary tumour confirmed as high-grade urothelial carcinoma on biopsy. CT chest/abdomen/pelvis shows no metastases. What is the appropriate surgery?",
+   "options": {
+    "A": "Partial ureterectomy only",
+    "B": "Radical nephroureterectomy with bladder cuff (RNU) — the standard surgical treatment for upper tract urothelial carcinoma (UTUC); removes entire kidney, ureter, and bladder cuff to prevent field change recurrence; adjuvant cisplatin-based chemotherapy for pT2+ disease",
+    "C": "Nephron-sparing ureteroscopic ablation (only for low-grade small tumours or bilateral/solitary kidney)",
+    "D": "Surveillance with repeat ureteroscopy"
+   },
+   "correct": "B",
+   "explanation": "UTUC surgical management (EAU guidelines): RNU is the gold standard for high-grade UTUC. Nephron-sparing (ureteroscopic laser ablation): only for low-grade, small tumours, bilateral UTUC, or solitary kidney where preservation is essential. POUT trial: adjuvant gemcitabine + cisplatin after RNU for pT2-T4 or pN+ UTUC reduced risk of progression by 50%. Bladder recurrence after RNU: 30-40% — mandatory cystoscopy surveillance."
+  },
+  {
+   "id": "q_c79ab55b",
+   "topics": [],
+   "q": "A 45-year-old woman has low back pain for 4 months with no red flag features. She has seen a physiotherapist and taken NSAIDs. She asks for an MRI. What does NICE guidance say about imaging for non-specific low back pain?",
+   "options": {
+    "A": "MRI should always be performed for back pain lasting >3 months",
+    "B": "Routine imaging (X-ray or MRI) is NOT recommended for non-specific LBP without red flags — imaging rarely changes management and is associated with over-medicalisation, increased surgical rates, and worse outcomes; management: active rehabilitation, exercise, psychosocial assessment, structured physiotherapy",
+    "C": "X-ray should be performed as the first investigation",
+    "D": "CT scan is more appropriate than MRI for back pain"
+   },
+   "correct": "B",
+   "explanation": "NICE NG59 (Low Back Pain): do not routinely offer imaging for non-specific LBP. Red flags requiring urgent MRI: cauda equina syndrome (bilateral sciatica, bladder/bowel dysfunction, saddle anaesthesia), suspected spinal malignancy (age >50, unexplained weight loss, constant progressive pain, thoracic pain), vertebral fracture risk (osteoporosis, trauma, steroid use), suspected inflammatory spinal disease (morning stiffness, young patient, systemic features). Imaging in absence of red flags: does not improve outcomes and increases anxiety and surgical intervention rates."
+  },
+  {
+   "id": "q_b4ff04f7",
+   "topics": [],
+   "q": "A 55-year-old man has chest pain and an anterior STEMI on ECG. He is taken for primary PCI. Post-procedure the stent is deployed and TIMI 3 flow is restored. What does TIMI 3 flow mean and why is it important?",
+   "options": {
+    "A": "Complete vessel occlusion",
+    "B": "TIMI 3 flow = complete (normal) antegrade coronary perfusion after stent deployment — the primary goal of PCI; TIMI 0/1/2 indicates impaired flow; achieving TIMI 3 flow correlates directly with reduced infarct size, LV function preservation, and mortality reduction",
+    "C": "Partial flow (50% opacification)",
+    "D": "Retrograde collateral flow"
+   },
+   "correct": "B",
+   "explanation": "TIMI flow grade (Thrombolysis In Myocardial Infarction): 0 = no flow; 1 = penetration without perfusion; 2 = partial flow (sluggish, incomplete); 3 = normal flow (complete, brisk opacification). TIMI 3 is the target of primary PCI. Achieving TIMI 3 is the strongest angiographic predictor of survival. No-reflow phenomenon (TIMI 0-2 after stent) occurs in ~20% — treated with intracoronary vasodilators (adenosine, verapamil) and GPIIb/IIIa inhibitors."
+  },
+  {
+   "id": "q_e7399fe1",
+   "topics": [],
+   "q": "A 65-year-old man has a 4 cm hepatocellular carcinoma in a cirrhotic liver. MRI confirms the lesion is in segment 7, >2 cm from major vessels. His liver function is Child-Pugh A, MELD score 8, and he is not a transplant candidate. What is the preferred locoregional ablative treatment?",
+   "options": {
+    "A": "Surgical resection (preferred if technically feasible and liver function preserved)",
+    "B": "Radiofrequency ablation (RFA) or microwave ablation (MWA) — for solitary HCC ≤3 cm (ideal) or ≤5 cm in patients not suitable for surgery; local tumour destruction using heat energy; achieves complete necrosis in 90%+ of <3 cm lesions; MWA may be superior to RFA for larger lesions",
+    "C": "TACE (transarterial chemoembolisation) — for solitary <3 cm",
+    "D": "Sorafenib — systemic therapy for local disease"
+   },
+   "correct": "B",
+   "explanation": "Ablative therapies for HCC (BCLC Stage 0/A): surgical resection is preferred if feasible. For surgical candidates who refuse or have technical contraindications: RFA or MWA provides equivalent outcomes to resection for HCC ≤3 cm (CLOCC and other trials). RFA: uses radiofrequency current to create heat and coagulative necrosis. MWA: uses microwave energy — faster, less susceptible to heat-sink effect (better for perivascular tumours). TACE: reserved for intermediate stage (BCLC B), not curative."
+  },
+  {
+   "id": "q_db6a9f9f",
+   "topics": [],
+   "q": "A 55-year-old woman has had 3 episodes of haematuria. CT urogram shows no renal or ureteric lesion. Cystoscopy shows a 2 cm posterior wall tumour. Biopsy confirms high-grade T1 transitional cell carcinoma (TCC). Post-TURBT management?",
+   "options": {
+    "A": "Watch and wait — T1 is superficial",
+    "B": "Re-TURBT at 6 weeks (residual tumour or understaging in 30-50% of T1 tumours on first TURBT), followed by intravesical BCG immunotherapy (6-week induction course + 3-year maintenance) for high-grade T1 to reduce recurrence and progression risk",
+    "C": "Immediate radical cystectomy for all T1",
+    "D": "Intravesical mitomycin C alone — equivalent to BCG for high-grade"
+   },
+   "correct": "B",
+   "explanation": "High-grade T1 bladder cancer: EAU guidelines mandate re-TURBT at 4-6 weeks (30-50% of high-grade T1 have residual tumour or upstaging to T2 on re-TURBT, changing management). BCG immunotherapy: reduces recurrence (by 30-40%) and progression to muscle-invasive disease. Induction: 6 weekly instillations. Maintenance: 3 years (Lamm regimen). High-risk T1 (multiple, large, CIS concomitant, LVI): early cystectomy discussion. Non-responders to BCG at 6 months: offer cystectomy."
+  },
+  {
+   "id": "q_8c3cbd62",
+   "topics": [
+    "Radiographic Physics: X-ray Production & Image Formation"
+   ],
+   "q": "Which interaction between x-ray photons and tissue is mainly responsible for the differences in radiographic contrast between bone and soft tissue at diagnostic energies?",
+   "options": {
+    "A": "Photoelectric absorption",
+    "B": "Coherent (Rayleigh) scattering",
+    "C": "Pair production",
+    "D": "Compton scattering"
+   },
+   "correct": "A",
+   "explanation": "Photoelectric absorption varies roughly with Z cubed, so calcium-rich bone absorbs far more than soft tissue. Compton scatter is largely independent of atomic number and degrades image quality rather than creating contrast. Pair production requires photon energies far above diagnostic range."
+  },
+  {
+   "id": "q_42166457",
+   "topics": [
+    "Radiographic Physics: X-ray Production & Image Formation"
+   ],
+   "q": "In a conventional x-ray tube, approximately what happens to most of the electron kinetic energy striking the anode?",
+   "options": {
+    "A": "It is converted to heat",
+    "B": "It is emitted as visible light",
+    "C": "It is converted to characteristic x-rays",
+    "D": "It is converted to bremsstrahlung x-rays"
+   },
+   "correct": "A",
+   "explanation": "Only about 1% of the energy becomes x-rays (mostly bremsstrahlung); roughly 99% is dissipated as heat, which is why anodes use tungsten and rotate. Characteristic x-rays form a small fraction of the output."
+  },
+  {
+   "id": "q_737342f1",
+   "topics": [
+    "Radiographic Physics: X-ray Production & Image Formation"
+   ],
+   "q": "A technologist increases the tube potential (kVp) for a chest radiograph while keeping other factors constant. Which change in the image is expected?",
+   "options": {
+    "A": "Increased geometric blur",
+    "B": "Greater beam penetration with lower subject contrast",
+    "C": "Increased image noise due to fewer photons reaching the detector",
+    "D": "Greater subject contrast with less penetration"
+   },
+   "correct": "B",
+   "explanation": "Higher kVp produces higher-energy photons that penetrate more and are attenuated less differentially, lowering subject contrast (a longer gray scale). It does not change geometric blur, which depends on focal spot size and distances."
+  },
+  {
+   "id": "q_673ce1b9",
+   "topics": [
+    "Radiation Safety, Dose Units & ALARA Principle"
+   ],
+   "q": "Which unit is used to express effective dose, accounting for tissue radiosensitivity, to estimate stochastic risk from a CT examination?",
+   "options": {
+    "A": "Gray (Gy)",
+    "B": "Sievert (Sv)",
+    "C": "Becquerel (Bq)",
+    "D": "Coulomb per kilogram (C/kg)"
+   },
+   "correct": "B",
+   "explanation": "Effective dose is expressed in sieverts because it applies radiation and tissue weighting factors. Gray measures absorbed energy per kilogram, becquerel measures radioactive decay rate, and C/kg measures exposure in air."
+  },
+  {
+   "id": "q_d2fdd726",
+   "topics": [
+    "Radiation Safety, Dose Units & ALARA Principle"
+   ],
+   "q": "A nurse stands 1 meter from a mobile radiograph source during exposures. She moves to 2 meters from the source. By what factor does her exposure change, according to the inverse square law?",
+   "options": {
+    "A": "It decreases to one half",
+    "B": "It decreases to one quarter",
+    "C": "It remains unchanged because scatter dominates",
+    "D": "It decreases to one eighth"
+   },
+   "correct": "B",
+   "explanation": "Intensity is inversely proportional to the square of distance, so doubling distance reduces exposure to one quarter. Distance is one of the core ALARA principles along with time and shielding."
+  },
+  {
+   "id": "q_9bb1cb7c",
+   "topics": [
+    "Radiation Safety, Dose Units & ALARA Principle"
+   ],
+   "q": "Which of the following radiation effects is classified as stochastic?",
+   "options": {
+    "A": "Radiation-induced carcinogenesis",
+    "B": "Cataract formation",
+    "C": "Acute radiation syndrome",
+    "D": "Skin erythema"
+   },
+   "correct": "A",
+   "explanation": "Stochastic effects, such as cancer and heritable changes, have probability that rises with dose and no threshold. Cataracts, erythema, and acute radiation syndrome are deterministic effects with a threshold dose and severity that increases with dose."
+  },
+  {
+   "id": "q_aef3a678",
+   "topics": [
+    "Contrast Agents: Types, Indications & Adverse Reactions"
+   ],
+   "q": "A 45-year-old woman had hives, wheezing, and hypotension after IV iodinated contrast two years ago. She now needs contrast-enhanced CT and no alternative study is adequate. Which is the most appropriate approach?",
+   "options": {
+    "A": "Switch to gadolinium-based contrast for the CT",
+    "B": "No precautions, since shellfish allergy is not involved",
+    "C": "Prophylactic IV epinephrine before injection",
+    "D": "Premedication with a corticosteroid and an H1 antihistamine, with a different contrast agent if possible"
+   },
+   "correct": "D",
+   "explanation": "A prior significant reaction raises the risk of recurrence, and premedication with steroid plus antihistamine (and a different agent) reduces it. Gadolinium is not a substitute for CT iodinated contrast, and prophylactic epinephrine is not standard."
+  },
+  {
+   "id": "q_9842b6c3",
+   "topics": [
+    "Contrast Agents: Types, Indications & Adverse Reactions"
+   ],
+   "q": "A 62-year-old man with eGFR of 20 mL/min/1.73 m2 undergoes MRI with an older linear gadolinium agent. Weeks later he develops thickened, tight skin of the extremities with joint contractures. What is the most likely diagnosis?",
+   "options": {
+    "A": "Contrast-induced nephropathy",
+    "B": "Nephrogenic systemic fibrosis",
+    "C": "Systemic sclerosis",
+    "D": "Scleromyxedema from iodinated contrast"
+   },
+   "correct": "B",
+   "explanation": "Nephrogenic systemic fibrosis follows gadolinium exposure in severe renal impairment, especially with linear agents. Contrast nephropathy relates to iodinated contrast and causes a rise in creatinine, not skin fibrosis."
+  },
+  {
+   "id": "q_30357d2a",
+   "topics": [
+    "Contrast Agents: Types, Indications & Adverse Reactions"
+   ],
+   "q": "A 58-year-old man has fever and chest pain 2 days after esophagectomy, and an anastomotic leak is suspected. Which contrast agent is most appropriate for a fluoroscopic esophagram?",
+   "options": {
+    "A": "Water-soluble iodinated contrast",
+    "B": "Air only",
+    "C": "Gadolinium solution",
+    "D": "Barium sulfate suspension"
+   },
+   "correct": "A",
+   "explanation": "Water-soluble agents are used first when perforation or leak is suspected because barium leaking into the mediastinum or peritoneum causes severe inflammation and fibrosis. Gadolinium is not used for fluoroscopy."
+  },
+  {
+   "id": "q_4d682c4a",
+   "topics": [
+    "Chest X-Ray Interpretation: Normal Anatomy & Systematic Approach"
+   ],
+   "q": "On a PA chest radiograph, which finding indicates adequate inspiration?",
+   "options": {
+    "A": "Visible lung markings only at the apices",
+    "B": "About 9 to 10 posterior ribs visible above the diaphragm",
+    "C": "Only 5 posterior ribs visible above the diaphragm",
+    "D": "Clavicular heads projected well above the vertebral spinous processes"
+   },
+   "correct": "B",
+   "explanation": "A good inspiratory effort shows roughly 9 to 10 posterior ribs (or 6 anterior ribs) above the diaphragm. Poor inspiration crowds vessels and falsely suggests cardiomegaly or basilar disease."
+  },
+  {
+   "id": "q_a6da974d",
+   "topics": [
+    "Chest X-Ray Interpretation: Normal Anatomy & Systematic Approach"
+   ],
+   "q": "A portable supine AP chest radiograph in an ICU patient shows a cardiothoracic ratio of 0.58, but the same patient had a ratio of 0.48 on a prior PA film. What best explains this?",
+   "options": {
+    "A": "New dilated cardiomyopathy",
+    "B": "Decreased inspiratory effort alone",
+    "C": "Magnification of the heart because it lies farther from the detector on an AP projection",
+    "D": "Pectus excavatum compressing the heart"
+   },
+   "correct": "C",
+   "explanation": "On AP films the anterior heart is farther from the detector and is magnified, so cardiac size is overestimated. Cardiothoracic ratio should be judged on PA views."
+  },
+  {
+   "id": "q_42db4789",
+   "topics": [
+    "Chest X-Ray Interpretation: Normal Anatomy & Systematic Approach"
+   ],
+   "q": "A 65-year-old has cough and fever. The PA chest radiograph shows an opacity in the right mid-zone with loss of the right heart border. Which lobe is involved?",
+   "options": {
+    "A": "Right lower lobe",
+    "B": "Right upper lobe",
+    "C": "Left lingula",
+    "D": "Right middle lobe"
+   },
+   "correct": "D",
+   "explanation": "The silhouette sign: the right heart border contacts the right middle lobe, so consolidation there obscures it. Right lower lobe disease obscures the hemidiaphragm instead, and lingular disease obscures the left heart border."
+  },
+  {
+   "id": "q_0b84b7c7",
+   "topics": [
+    "Chest X-Ray: Pneumonia Patterns — Lobar, Interstitial & Airspace"
+   ],
+   "q": "A 30-year-old man has 2 days of fever, pleuritic chest pain, and productive rusty sputum. Chest radiograph shows dense homogeneous consolidation of the right upper lobe with air bronchograms. What is the most likely causative organism?",
+   "options": {
+    "A": "Streptococcus pneumoniae",
+    "B": "Mycoplasma pneumoniae",
+    "C": "Cytomegalovirus",
+    "D": "Pneumocystis jirovecii"
+   },
+   "correct": "A",
+   "explanation": "Lobar consolidation with air bronchograms and rusty sputum is classic for pneumococcal pneumonia. Mycoplasma and viral pneumonias typically show interstitial or patchy patterns, and Pneumocystis causes diffuse bilateral disease."
+  },
+  {
+   "id": "q_487f40dc",
+   "topics": [
+    "Chest X-Ray: Pneumonia Patterns — Lobar, Interstitial & Airspace"
+   ],
+   "q": "A 35-year-old man with HIV and CD4 count of 40/uL has 3 weeks of dry cough and exertional dyspnea. Radiograph shows bilateral diffuse perihilar interstitial opacities, and LDH is elevated. What is the most appropriate treatment?",
+   "options": {
+    "A": "Fluconazole",
+    "B": "Trimethoprim-sulfamethoxazole",
+    "C": "Azithromycin",
+    "D": "Ganciclovir"
+   },
+   "correct": "B",
+   "explanation": "The presentation is consistent with Pneumocystis pneumonia, for which TMP-SMX is first-line (with adjunctive steroids if hypoxemic). Azithromycin targets atypical bacteria or MAC prophylaxis, fluconazole targets Cryptococcus, and ganciclovir targets CMV."
+  },
+  {
+   "id": "q_bb4e503f",
+   "topics": [
+    "Chest X-Ray: Pleural Effusion, Pneumothorax & Mediastinal Shifts"
+   ],
+   "q": "An upright PA chest radiograph shows blunting of the right costophrenic angle in a patient with heart failure. Which additional study best confirms free-flowing pleural fluid in a simple, rapid manner?",
+   "options": {
+    "A": "Expiratory chest radiograph",
+    "B": "Apical lordotic view",
+    "C": "Repeat PA radiograph in full inspiration",
+    "D": "Lateral decubitus radiograph"
+   },
+   "correct": "D",
+   "explanation": "Fluid layers along the dependent pleura on a decubitus view if it is free-flowing (as little as ~50 mL). An expiratory film is used for pneumothorax, and a lordotic view for apical lesions."
+  },
+  {
+   "id": "q_bf89e091",
+   "topics": [
+    "Chest X-Ray: Pleural Effusion, Pneumothorax & Mediastinal Shifts"
+   ],
+   "q": "A 25-year-old man in a motor vehicle collision has severe dyspnea, BP 70/40 mm Hg, distended neck veins, absent breath sounds on the left, and tracheal deviation to the right. What is the next best step?",
+   "options": {
+    "A": "Pericardiocentesis",
+    "B": "CT chest with contrast",
+    "C": "Immediate needle decompression of the left chest",
+    "D": "Chest radiograph to confirm the diagnosis"
+   },
+   "correct": "C",
+   "explanation": "This is tension pneumothorax, a clinical diagnosis requiring immediate decompression followed by chest tube, without waiting for imaging. Radiographic findings would show mediastinal shift away from the affected side."
+  },
+  {
+   "id": "q_bd0a9a21",
+   "topics": [
+    "Chest X-Ray: Pleural Effusion, Pneumothorax & Mediastinal Shifts"
+   ],
+   "q": "A radiograph shows complete opacification of the left hemithorax with the trachea and mediastinum shifted toward the opacified side. What is the most likely cause?",
+   "options": {
+    "A": "Left tension pneumothorax",
+    "B": "Left diaphragmatic hernia with bowel herniation",
+    "C": "Massive left pleural effusion",
+    "D": "Left lung collapse from mainstem bronchial obstruction"
+   },
+   "correct": "D",
+   "explanation": "Volume loss (collapse) pulls the mediastinum toward the opaque hemithorax. Massive effusion, tension pneumothorax, and large space-occupying herniated bowel push the mediastinum away."
+  },
+  {
+   "id": "q_cf03173a",
+   "topics": [
+    "Chest X-Ray: Cardiomegaly, Pulmonary Vascular Congestion"
+   ],
+   "q": "A 68-year-old man with orthopnea has a PA chest radiograph showing maximal cardiac width of 17 cm and internal thoracic diameter of 30 cm. How should this be interpreted?",
+   "options": {
+    "A": "Normal heart size, with a ratio under 0.5",
+    "B": "Normal, since the ratio is below 0.6",
+    "C": "Cardiomegaly, since the cardiothoracic ratio is about 0.57",
+    "D": "Indeterminate, because the ratio cannot be used on PA films"
+   },
+   "correct": "C",
+   "explanation": "The cardiothoracic ratio (17/30, about 0.57) exceeds the 0.5 threshold on a PA film, indicating cardiomegaly. The upper limit of normal is 0.5 in adults."
+  },
+  {
+   "id": "q_08b2f73e",
+   "topics": [
+    "Chest X-Ray: Cardiomegaly, Pulmonary Vascular Congestion"
+   ],
+   "q": "A 30-year-old woman has dyspnea, hypotension, JVD, and muffled heart sounds after a viral illness. Chest radiograph shows a globular, water-bottle cardiac silhouette with clear lung fields. What is the next best step?",
+   "options": {
+    "A": "Diuretic therapy and observation",
+    "B": "Cardiac catheterization",
+    "C": "Transthoracic echocardiography",
+    "D": "CT pulmonary angiography"
+   },
+   "correct": "C",
+   "explanation": "A water-bottle silhouette with clear lungs and signs of tamponade suggests pericardial effusion, best confirmed by bedside echocardiography. Diuretics worsen preload-dependent tamponade physiology."
+  },
+  {
+   "id": "q_99a11d5c",
+   "topics": [
+    "Chest X-Ray: Cardiomegaly, Pulmonary Vascular Congestion"
+   ],
+   "q": "In a patient with early left heart failure, which is the earliest radiographic sign of pulmonary venous hypertension?",
+   "options": {
+    "A": "Bilateral perihilar alveolar 'bat-wing' opacities",
+    "B": "Kerley B lines",
+    "C": "Bilateral large pleural effusions",
+    "D": "Cephalization (upper-lobe vascular redistribution)"
+   },
+   "correct": "D",
+   "explanation": "Cephalization occurs first, when pulmonary venous pressure rises to about 12 to 18 mm Hg. Kerley B lines (interstitial edema) and alveolar bat-wing edema appear at progressively higher pressures."
+  },
+  {
+   "id": "q_b792dfd4",
+   "topics": [
+    "Chest X-Ray: Pulmonary Nodules, Masses & Cavities"
+   ],
+   "q": "A 55-year-old nonsmoker has an incidental 1.5 cm solitary pulmonary nodule. Which CT feature most strongly suggests a benign lesion?",
+   "options": {
+    "A": "Upper lobe location",
+    "B": "Growth over 6 months",
+    "C": "Spiculated margins",
+    "D": "Popcorn calcification"
+   },
+   "correct": "D",
+   "explanation": "Popcorn (or diffuse, laminated, central) calcification suggests a hamartoma or granuloma. Spiculation, upper lobe location, and interval growth are associated with malignancy."
+  },
+  {
+   "id": "q_7966ab18",
+   "topics": [
+    "Chest X-Ray: Pulmonary Nodules, Masses & Cavities"
+   ],
+   "q": "A 62-year-old smoker has hemoptysis and hypercalcemia with low PTH. Imaging shows a large centrally located mass with a thick-walled cavity. What is the most likely diagnosis?",
+   "options": {
+    "A": "Small cell carcinoma",
+    "B": "Bronchial carcinoid",
+    "C": "Squamous cell carcinoma",
+    "D": "Adenocarcinoma"
+   },
+   "correct": "C",
+   "explanation": "Squamous cell carcinoma is typically central, frequently cavitates, and produces PTHrP causing hypercalcemia. Adenocarcinoma is usually peripheral and small cell carcinoma is central but rarely cavitates."
+  },
+  {
+   "id": "q_2d5eaba3",
+   "topics": [
+    "Abdominal X-Ray: Bowel Gas Patterns, Obstruction & Free Air"
+   ],
+   "q": "A 70-year-old man with NSAID use has sudden severe epigastric pain. He is febrile, with a rigid abdomen, and upright chest radiograph shows free air under the right hemidiaphragm. What is the most appropriate next step?",
+   "options": {
+    "A": "Barium swallow",
+    "B": "Fluid resuscitation, broad-spectrum antibiotics, and urgent surgical evaluation",
+    "C": "Upper endoscopy",
+    "D": "Observation with serial abdominal examinations"
+   },
+   "correct": "B",
+   "explanation": "Pneumoperitoneum with peritonitis indicates a perforated viscus, commonly a peptic ulcer, requiring surgical management. Endoscopy insufflates air and barium leaks into the peritoneum, so both are inappropriate."
+  },
+  {
+   "id": "q_d06ac75a",
+   "topics": [
+    "Abdominal X-Ray: Bowel Gas Patterns, Obstruction & Free Air"
+   ],
+   "q": "A 60-year-old woman who had a hysterectomy years ago presents with vomiting and distension. Abdominal radiograph shows dilated small-bowel loops with multiple air-fluid levels and little colonic gas. What is the most likely cause?",
+   "options": {
+    "A": "Postoperative adhesions",
+    "B": "Sigmoid volvulus",
+    "C": "Colon carcinoma",
+    "D": "Gallstone ileus"
+   },
+   "correct": "A",
+   "explanation": "Adhesions from prior abdominal surgery are the most common cause of small-bowel obstruction in adults. Colon carcinoma and sigmoid volvulus cause large-bowel obstruction, and gallstone ileus is much less common."
+  },
+  {
+   "id": "q_f1b59ab5",
+   "topics": [
+    "Skeletal Radiography: Fracture Classification & Arthritis Patterns"
+   ],
+   "q": "A 12-year-old boy falls on his wrist. A radiograph shows a fracture through the physis that exits through the metaphysis. Which Salter-Harris type is this?",
+   "options": {
+    "A": "Type IV",
+    "B": "Type II",
+    "C": "Type I",
+    "D": "Type III"
+   },
+   "correct": "B",
+   "explanation": "Salter-Harris II (fracture through physis plus metaphysis) is the most common type and usually has a good prognosis. Type III involves the epiphysis and type IV crosses metaphysis, physis, and epiphysis."
+  },
+  {
+   "id": "q_0b149cd6",
+   "topics": [
+    "Skeletal Radiography: Fracture Classification & Arthritis Patterns"
+   ],
+   "q": "A 50-year-old woman has symmetric swelling of the MCP and PIP joints with morning stiffness. Which radiographic findings are most characteristic?",
+   "options": {
+    "A": "Periarticular osteopenia with marginal erosions and sparing of the DIP joints",
+    "B": "Osteophytes with DIP joint space narrowing",
+    "C": "Pencil-in-cup deformity with new bone formation",
+    "D": "Chondrocalcinosis of the knee menisci"
+   },
+   "correct": "A",
+   "explanation": "Rheumatoid arthritis shows periarticular osteopenia, uniform joint space loss, and marginal erosions in MCP, PIP, and wrist joints, sparing the DIPs. DIP osteophytes indicate osteoarthritis, and pencil-in-cup deformity suggests psoriatic arthritis."
+  },
+  {
+   "id": "q_681ecd01",
+   "topics": [
+    "Skeletal Radiography: Fracture Classification & Arthritis Patterns"
+   ],
+   "q": "A 52-year-old man has recurrent episodes of acute great-toe pain. A radiograph of the first MTP joint shows well-defined punched-out erosions with overhanging edges and preserved joint space. What is the most likely diagnosis?",
+   "options": {
+    "A": "Rheumatoid arthritis",
+    "B": "Gout",
+    "C": "Septic arthritis",
+    "D": "Pseudogout"
+   },
+   "correct": "B",
+   "explanation": "Gout produces punched-out erosions with overhanging edges (rat-bite) and relatively preserved joint space until late. Rheumatoid erosions are marginal with joint space loss, and pseudogout shows chondrocalcinosis."
+  },
+  {
+   "id": "q_5ed53ae3",
+   "topics": [
+    "Bone Tumors on Radiograph: Benign vs Malignant Patterns"
+   ],
+   "q": "A 15-year-old boy has knee pain and a distal femoral metaphyseal lesion with a Codman triangle and sunburst periosteal reaction on radiograph. What is the most likely diagnosis?",
+   "options": {
+    "A": "Osteosarcoma",
+    "B": "Giant cell tumor",
+    "C": "Non-ossifying fibroma",
+    "D": "Osteochondroma"
+   },
+   "correct": "A",
+   "explanation": "Osteosarcoma is the classic metaphyseal tumor around the knee in adolescents, with Codman triangle and sunburst pattern. The other options are benign or have different locations and appearances."
+  },
+  {
+   "id": "q_0b22a4fe",
+   "topics": [
+    "Bone Tumors on Radiograph: Benign vs Malignant Patterns"
+   ],
+   "q": "A 9-year-old boy has fever, thigh pain, and an elevated ESR. Radiograph shows a diaphyseal lytic lesion of the femur with lamellated (onion-skin) periosteal reaction. Which translocation is characteristic?",
+   "options": {
+    "A": "t(X;18)",
+    "B": "t(8;14)",
+    "C": "t(9;22)",
+    "D": "t(11;22)"
+   },
+   "correct": "D",
+   "explanation": "This is Ewing sarcoma, which carries t(11;22) producing the EWS-FLI1 fusion. t(9;22) is CML, t(8;14) is Burkitt lymphoma, and t(X;18) is synovial sarcoma."
+  },
+  {
+   "id": "q_5aaa38e1",
+   "topics": [
+    "Bone Tumors on Radiograph: Benign vs Malignant Patterns"
+   ],
+   "q": "A 14-year-old boy has a painless, hard bony mass near the knee. A radiograph shows a pedunculated metaphyseal outgrowth whose cortex and medullary cavity are continuous with those of the host bone. What is the diagnosis?",
+   "options": {
+    "A": "Osteochondroma",
+    "B": "Osteoid osteoma",
+    "C": "Enchondroma",
+    "D": "Chondrosarcoma"
+   },
+   "correct": "A",
+   "explanation": "Osteochondroma is the most common benign bone tumor and shows continuity of cortex and marrow with the parent bone, capped by cartilage. Chondrosarcoma and enchondroma lie within the medullary cavity."
+  },
+  {
+   "id": "q_cfe32bb7",
+   "topics": [
+    "CT Physics: Hounsfield Units & Window/Level Settings"
+   ],
+   "q": "A CT scan shows a well-defined subcutaneous lesion measuring -90 HU. Which tissue does this attenuation most closely match?",
+   "options": {
+    "A": "Acute blood",
+    "B": "Air",
+    "C": "Fat",
+    "D": "Water"
+   },
+   "correct": "C",
+   "explanation": "Fat measures about -50 to -120 HU, water is 0 HU, air is about -1000 HU, and acute blood is roughly 50 to 70 HU."
+  },
+  {
+   "id": "q_9734ec2b",
+   "topics": [
+    "CT Physics: Hounsfield Units & Window/Level Settings"
+   ],
+   "q": "Which window setting is best suited to evaluate lung parenchyma on CT?",
+   "options": {
+    "A": "Wide window width with a high level",
+    "B": "Wide window width with a low window level",
+    "C": "Narrow window width with a high level",
+    "D": "Narrow window width with a low level"
+   },
+   "correct": "B",
+   "explanation": "Lung windows use a wide width (about 1500 HU) centered at a low level (about -600 HU) to display the range from air to vessels. Narrow windows suit soft tissue such as brain."
+  },
+  {
+   "id": "q_75fdbef5",
+   "topics": [
+    "CT Physics: Hounsfield Units & Window/Level Settings"
+   ],
+   "q": "On noncontrast head CT, acute intracranial hemorrhage typically measures approximately what attenuation?",
+   "options": {
+    "A": "1000 HU",
+    "B": "50 to 70 HU",
+    "C": "0 HU",
+    "D": "-100 HU"
+   },
+   "correct": "B",
+   "explanation": "Acute clotted blood is hyperdense at about 50 to 70 HU because of high protein (hemoglobin) content. It becomes isodense and then hypodense with time, whereas 1000 HU matches cortical bone."
+  },
+  {
+   "id": "q_8a60aa9d",
+   "topics": [
+    "CT Head: Stroke — Ischemic (Hypodensity) vs Hemorrhagic (Hyperdensity)"
+   ],
+   "q": "A 68-year-old man has sudden right hemiparesis and aphasia that began 1 hour ago. Noncontrast head CT shows no hemorrhage. Blood glucose is normal and he has no contraindications. What is the next best step?",
+   "options": {
+    "A": "Aspirin only and observation",
+    "B": "MRI before any treatment decisions",
+    "C": "Intravenous thrombolysis",
+    "D": "Heparin infusion"
+   },
+   "correct": "C",
+   "explanation": "Early ischemic stroke often has a normal CT, and once hemorrhage is excluded, eligible patients in the window should receive IV thrombolysis promptly. Delaying for MRI worsens outcomes."
+  },
+  {
+   "id": "q_3dcdce56",
+   "topics": [
+    "CT Head: Stroke — Ischemic (Hypodensity) vs Hemorrhagic (Hyperdensity)"
+   ],
+   "q": "A 70-year-old hypertensive man has sudden headache, vomiting, and left hemiplegia. CT shows a hyperdense hemorrhage. Which site is the most common for this type of hypertensive hemorrhage?",
+   "options": {
+    "A": "Subarachnoid cisterns",
+    "B": "Cortical lobar white matter",
+    "C": "Putamen and adjacent basal ganglia",
+    "D": "Cerebellar vermis"
+   },
+   "correct": "C",
+   "explanation": "Chronic hypertension damages lenticulostriate arteries (Charcot-Bouchard microaneurysms), most often causing putaminal hemorrhage. Lobar hemorrhage in elderly patients suggests amyloid angiopathy."
+  },
+  {
+   "id": "q_89ab4a06",
+   "topics": [
+    "CT Head: Stroke — Ischemic (Hypodensity) vs Hemorrhagic (Hyperdensity)"
+   ],
+   "q": "A noncontrast head CT in a patient with acute stroke symptoms shows a linear hyperdensity in the right middle cerebral artery. What does this finding represent?",
+   "options": {
+    "A": "Calcified atherosclerotic plaque from chronic disease",
+    "B": "Subarachnoid hemorrhage",
+    "C": "Venous sinus normal variant",
+    "D": "Acute thrombus within the artery"
+   },
+   "correct": "D",
+   "explanation": "The hyperdense MCA sign reflects fresh thrombus within the vessel and indicates acute large-vessel occlusion. It does not represent subarachnoid blood."
+  },
+  {
+   "id": "q_780f9ba0",
+   "topics": [
+    "CT Head: Epidural & Subdural Hematoma, SAH"
+   ],
+   "q": "A 17-year-old is struck in the temple, briefly loses consciousness, wakes, then deteriorates hours later. CT shows a biconvex, lens-shaped hyperdensity. Which vessel is most likely the source?",
+   "options": {
+    "A": "Bridging veins",
+    "B": "Middle meningeal artery",
+    "C": "Dural venous sinus",
+    "D": "Anterior communicating artery"
+   },
+   "correct": "B",
+   "explanation": "Epidural hematoma follows temporal bone fracture tearing the middle meningeal artery, giving a lucid interval and a biconvex collection limited by sutures. Bridging veins cause subdural hematoma."
+  },
+  {
+   "id": "q_f0eca6d9",
+   "topics": [
+    "CT Head: Epidural & Subdural Hematoma, SAH"
+   ],
+   "q": "A 78-year-old woman on warfarin has had increasing confusion for 2 weeks after a minor fall. CT shows a crescent-shaped collection over the hemisphere that crosses suture lines with mild midline shift. What is the diagnosis?",
+   "options": {
+    "A": "Intraparenchymal hemorrhage",
+    "B": "Subdural hematoma",
+    "C": "Epidural hematoma",
+    "D": "Subarachnoid hemorrhage"
+   },
+   "correct": "B",
+   "explanation": "A crescent-shaped extra-axial collection crossing sutures due to bridging vein tear is subdural hematoma, common in elderly and anticoagulated patients. Epidural collections are lens-shaped and do not cross sutures."
+  },
+  {
+   "id": "q_68bcf4dd",
+   "topics": [
+    "CT Head: Epidural & Subdural Hematoma, SAH"
+   ],
+   "q": "A 48-year-old woman with CT-confirmed aneurysmal subarachnoid hemorrhage is admitted. Which medication reduces the risk of poor outcome from delayed cerebral ischemia?",
+   "options": {
+    "A": "Nimodipine",
+    "B": "Mannitol",
+    "C": "Prophylactic phenytoin as sole therapy",
+    "D": "Aspirin"
+   },
+   "correct": "A",
+   "explanation": "Oral nimodipine, a calcium channel blocker, improves outcomes by reducing delayed ischemia from vasospasm (days 3 to 14). Aspirin could worsen bleeding, and mannitol is used for raised ICP."
+  },
+  {
+   "id": "q_a74446b7",
+   "topics": [
+    "CT Head: Brain Tumors, Abscess & Herniation Patterns"
+   ],
+   "q": "A 34-year-old man with HIV, CD4 count of 50/uL, has headache and confusion. MRI shows multiple ring-enhancing lesions in the basal ganglia, and Toxoplasma IgG is positive. What is the next best step?",
+   "options": {
+    "A": "Immediate brain biopsy",
+    "B": "Amphotericin B",
+    "C": "Empiric pyrimethamine, sulfadiazine, and leucovorin",
+    "D": "Whole-brain radiotherapy"
+   },
+   "correct": "C",
+   "explanation": "Multiple ring-enhancing lesions with positive serology in advanced HIV suggest toxoplasmosis, treated empirically, with biopsy reserved for nonresponse after about 2 weeks. Amphotericin treats cryptococcal infection."
+  },
+  {
+   "id": "q_c79dd960",
+   "topics": [
+    "CT Head: Brain Tumors, Abscess & Herniation Patterns"
+   ],
+   "q": "A 45-year-old man has fever and headache. Contrast CT shows a solitary ring-enhancing lesion with surrounding edema. Which MRI finding best distinguishes a pyogenic abscess from a necrotic tumor?",
+   "options": {
+    "A": "Absence of surrounding edema",
+    "B": "Facilitated diffusion in the central cavity",
+    "C": "Thick irregular nodular enhancement",
+    "D": "Restricted diffusion in the central cavity"
+   },
+   "correct": "D",
+   "explanation": "Pus is viscous and shows high DWI and low ADC signal centrally, while necrotic tumors show facilitated diffusion. Abscesses typically have thin, smooth enhancing walls with edema."
+  },
+  {
+   "id": "q_af49c1cb",
+   "topics": [
+    "CT Head: Brain Tumors, Abscess & Herniation Patterns"
+   ],
+   "q": "A 45-year-old man with a large left MCA infarct and cerebral edema develops a fixed dilated left pupil and right hemiparesis. Which herniation is most likely?",
+   "options": {
+    "A": "Uncal (transtentorial) herniation",
+    "B": "Tonsillar herniation",
+    "C": "Subfalcine herniation",
+    "D": "Upward cerebellar herniation"
+   },
+   "correct": "C",
+   "explanation": "The medial temporal uncus compresses CN III, causing an ipsilateral dilated pupil, and compresses the cerebral peduncle, causing contralateral hemiparesis. Tonsillar herniation causes respiratory arrest, and subfalcine herniation compresses the ACA."
+  },
+  {
+   "id": "q_9d90b8ab",
+   "topics": [
+    "CT Head: Hydrocephalus & Midline Shift"
+   ],
+   "q": "A 3-month-old infant has rapidly enlarging head circumference and downward-deviated eyes. CT shows dilated lateral and third ventricles with a normal-sized fourth ventricle. Where is the obstruction most likely located?",
+   "options": {
+    "A": "Arachnoid granulations",
+    "B": "Cerebral aqueduct",
+    "C": "Foramen of Magendie",
+    "D": "Fourth ventricle outlets"
+   },
+   "correct": "B",
+   "explanation": "Dilation up to the third ventricle with a normal fourth ventricle localizes obstruction to the cerebral aqueduct (aqueductal stenosis). Arachnoid granulation failure causes communicating hydrocephalus with all ventricles dilated."
+  },
+  {
+   "id": "q_80f3ee38",
+   "topics": [
+    "CT Head: Hydrocephalus & Midline Shift"
+   ],
+   "q": "A 74-year-old man has gait disturbance, urinary incontinence, and cognitive decline. CT shows enlarged ventricles out of proportion to sulcal atrophy. What is the next best step to predict shunt response?",
+   "options": {
+    "A": "Repeat CT in 6 months",
+    "B": "Start donepezil",
+    "C": "High-volume lumbar puncture with gait reassessment",
+    "D": "Start acetazolamide"
+   },
+   "correct": "C",
+   "explanation": "This is normal pressure hydrocephalus; gait improvement after large-volume CSF removal predicts benefit from ventriculoperitoneal shunting. Medications do not reverse the condition."
+  },
+  {
+   "id": "q_4cae37b8",
+   "topics": [
+    "CT Head: Hydrocephalus & Midline Shift"
+   ],
+   "q": "A 60-year-old man has a large subdural hematoma with 10 mm of midline shift. Compression of which vessel under the falx may cause an infarct in the medial frontal lobe and contralateral leg weakness?",
+   "options": {
+    "A": "Basilar artery",
+    "B": "Posterior cerebral artery",
+    "C": "Anterior cerebral artery",
+    "D": "Middle cerebral artery"
+   },
+   "correct": "C",
+   "explanation": "Subfalcine herniation pushes the cingulate gyrus under the falx, compressing the ACA branches and causing medial frontal infarction with leg weakness. PCA compression occurs with uncal herniation over the tentorium."
+  },
+  {
+   "id": "q_fd03384c",
+   "topics": [
+    "CT Chest: Pulmonary Embolism Protocol & Clot Burden"
+   ],
+   "q": "A 45-year-old woman, 5 days after hip surgery, has acute dyspnea, HR 112/min and SpO2 90%. CT pulmonary angiography shows a filling defect in the right main pulmonary artery. Which additional CT finding best indicates right ventricular strain?",
+   "options": {
+    "A": "RV-to-LV diameter ratio greater than 1.0",
+    "B": "Ascending aortic dilation",
+    "C": "Enlarged pulmonary veins",
+    "D": "Left atrial enlargement"
+   },
+   "correct": "A",
+   "explanation": "An RV:LV ratio above 1.0 on axial images, often with septal bowing toward the left, reflects acute RV pressure overload and predicts worse outcome. Left-sided chamber or aortic findings do not reflect right heart strain."
+  },
+  {
+   "id": "q_369fe7f0",
+   "topics": [
+    "CT Chest: Pulmonary Embolism Protocol & Clot Burden"
+   ],
+   "q": "A 38-year-old man with a deep vein thrombosis develops pleuritic chest pain and hemoptysis. CT pulmonary angiography shows a peripheral, pleural-based, wedge-shaped opacity with a segmental filling defect in the feeding artery. What does the opacity most likely represent?",
+   "options": {
+    "A": "Lobar bacterial pneumonia",
+    "B": "Pulmonary infarction",
+    "C": "Round atelectasis",
+    "D": "Aspiration pneumonitis"
+   },
+   "correct": "B",
+   "explanation": "A peripheral wedge-shaped pleural-based opacity distal to an occluded artery is a pulmonary infarct (Hampton hump equivalent on CT). Pneumonia is not wedge-shaped with an occluded feeding vessel."
+  },
+  {
+   "id": "q_d8ea381e",
+   "topics": [
+    "CT Chest: Pulmonary Embolism Protocol & Clot Burden"
+   ],
+   "q": "A 62-year-old man with an eGFR of 18 mL/min and a normal chest radiograph has suspected pulmonary embolism with intermediate pretest probability. Which imaging study is the most appropriate?",
+   "options": {
+    "A": "Pulmonary catheter angiography",
+    "B": "CT pulmonary angiography with iodinated contrast",
+    "C": "Chest MRI with gadolinium",
+    "D": "Ventilation-perfusion scan"
+   },
+   "correct": "D",
+   "explanation": "With a normal chest radiograph and no lung disease, V/Q scanning gives a reliable result without iodinated contrast, which is undesirable with severe renal impairment. Gadolinium is also avoided at this eGFR and MR is not first-line for PE."
+  },
+  {
+   "id": "q_741b44ed",
+   "topics": [
+    "CT Chest: Lung Nodule Assessment — Fleischner Society Guidelines"
+   ],
+   "q": "A 45-year-old nonsmoking woman with no family history of lung cancer has an incidental single 4-mm solid pulmonary nodule on CT done for abdominal trauma. According to the Fleischner Society 2017 guidelines, what is the appropriate follow-up?",
+   "options": {
+    "A": "PET/CT",
+    "B": "CT at 3 months",
+    "C": "No routine follow-up",
+    "D": "CT at 6-12 months"
+   },
+   "correct": "C",
+   "explanation": "A single solid nodule under 6 mm in a low-risk patient needs no routine follow-up. More intensive work-up is reserved for larger nodules."
+  },
+  {
+   "id": "q_0e87e149",
+   "topics": [
+    "CT Chest: Lung Nodule Assessment — Fleischner Society Guidelines"
+   ],
+   "q": "A 62-year-old man with a 20 pack-year smoking history has an incidental single 7-mm solid nodule in the right upper lobe on CT. Per Fleischner guidelines, what is the next step?",
+   "options": {
+    "A": "CT at 6-12 months",
+    "B": "CT-guided biopsy",
+    "C": "Immediate PET/CT",
+    "D": "No follow-up needed"
+   },
+   "correct": "A",
+   "explanation": "A single solid nodule of 6-8 mm warrants CT at 6-12 months, with a second CT at 18-24 months depending on risk. PET and biopsy are reserved for larger (over 8 mm) or suspicious nodules."
+  },
+  {
+   "id": "q_c1bb6c2e",
+   "topics": [
+    "CT Chest: Lung Nodule Assessment — Fleischner Society Guidelines"
+   ],
+   "q": "Which patient is NOT appropriately managed by the Fleischner Society 2017 guidelines for incidental pulmonary nodules?",
+   "options": {
+    "A": "A 60-year-old male smoker with an incidental 5-mm nodule on cardiac CT",
+    "B": "A 70-year-old woman with an incidental 6-mm ground-glass nodule",
+    "C": "A 48-year-old nonsmoker with a 7-mm nodule found on CT for abdominal pain",
+    "D": "A 55-year-old woman with known breast cancer and a new lung nodule"
+   },
+   "correct": "D",
+   "explanation": "The guidelines apply to incidental nodules in adults aged 35 and older without known primary cancer or immunosuppression. A nodule in a patient with known malignancy may be a metastasis and is managed oncologically."
+  },
+  {
+   "id": "q_aea65d35",
+   "topics": [
+    "CT Chest: Interstitial Lung Disease Patterns (UIP, NSIP, HP)"
+   ],
+   "q": "A 68-year-old man has progressive exertional dyspnea, dry cough, bibasilar velcro crackles and clubbing. HRCT shows subpleural, basal-predominant reticulation with traction bronchiectasis and honeycombing. What is the most likely pattern and diagnosis?",
+   "options": {
+    "A": "Nonspecific interstitial pneumonia",
+    "B": "Usual interstitial pneumonia (idiopathic pulmonary fibrosis)",
+    "C": "Hypersensitivity pneumonitis",
+    "D": "Sarcoidosis"
+   },
+   "correct": "B",
+   "explanation": "Basal subpleural reticulation with honeycombing and traction bronchiectasis is the UIP pattern, diagnostic of IPF in the right clinical context. NSIP tends to show ground-glass opacity with subpleural sparing and little honeycombing."
+  },
+  {
+   "id": "q_5de03e1d",
+   "topics": [
+    "CT Chest: Interstitial Lung Disease Patterns (UIP, NSIP, HP)"
+   ],
+   "q": "A 45-year-old woman with systemic sclerosis has progressive dyspnea. HRCT shows bilateral basal ground-glass opacities and fine reticulation with sparing of the immediate subpleural lung and minimal honeycombing. Which pattern is most likely?",
+   "options": {
+    "A": "Cryptogenic organizing pneumonia",
+    "B": "Usual interstitial pneumonia",
+    "C": "Nonspecific interstitial pneumonia",
+    "D": "Lymphoid interstitial pneumonia"
+   },
+   "correct": "C",
+   "explanation": "Subpleural sparing with basal ground-glass and reticulation is characteristic of NSIP, the most common ILD pattern in systemic sclerosis. UIP shows prominent subpleural honeycombing."
+  },
+  {
+   "id": "q_b63ab2be",
+   "topics": [
+    "CT Chest: Interstitial Lung Disease Patterns (UIP, NSIP, HP)"
+   ],
+   "q": "A 50-year-old woman who keeps pigeons has chronic cough and dyspnea. HRCT shows upper- and mid-lung ground-glass centrilobular nodules. Which additional finding best supports hypersensitivity pneumonitis?",
+   "options": {
+    "A": "Mosaic attenuation with air trapping on expiratory images",
+    "B": "Basal subpleural honeycombing",
+    "C": "Bilateral hilar lymphadenopathy with calcification",
+    "D": "Perilymphatic nodules along fissures"
+   },
+   "correct": "A",
+   "explanation": "The three-density sign, with air trapping on expiration from small airway involvement, favors hypersensitivity pneumonitis. Perilymphatic nodules and hilar nodes suggest sarcoidosis; basal honeycombing suggests UIP."
+  },
+  {
+   "id": "q_8b15fa81",
+   "topics": [
+    "CT Chest: Aortic Dissection & Aneurysm"
+   ],
+   "q": "A 58-year-old hypertensive man has sudden tearing chest pain radiating to the back. CT angiography shows an intimal flap beginning in the ascending aorta and extending into the arch. What is the most appropriate definitive management?",
+   "options": {
+    "A": "Emergency open surgical repair",
+    "B": "Elective repair in 6 weeks",
+    "C": "Thoracic endovascular stent graft only",
+    "D": "Beta-blocker and blood pressure control alone"
+   },
+   "correct": "A",
+   "explanation": "Stanford type A dissection involves the ascending aorta and is a surgical emergency because of risk of rupture, tamponade and aortic regurgitation, with IV beta-blocker as a bridge. Medical therapy alone is for uncomplicated type B."
+  },
+  {
+   "id": "q_47821bb9",
+   "topics": [
+    "CT Chest: Aortic Dissection & Aneurysm"
+   ],
+   "q": "A 66-year-old man with hypertension has severe back pain. Noncontrast CT shows crescentic high-attenuation thickening of the descending aortic wall with inward displacement of intimal calcification. CT angiography shows no intimal flap and no enhancement of the thickened wall. What is the diagnosis?",
+   "options": {
+    "A": "Intramural hematoma",
+    "B": "Takayasu arteritis",
+    "C": "Penetrating atherosclerotic ulcer",
+    "D": "Classic aortic dissection with patent false lumen"
+   },
+   "correct": "A",
+   "explanation": "A crescentic hyperattenuating, non-enhancing aortic wall without a flap is an intramural hematoma, part of the acute aortic syndromes. A penetrating ulcer shows a contrast-filled outpouching through the intima."
+  },
+  {
+   "id": "q_a43bdd8e",
+   "topics": [
+    "CT Chest: Aortic Dissection & Aneurysm"
+   ],
+   "q": "A 72-year-old man who smokes has an asymptomatic 5.8-cm infrarenal abdominal aortic aneurysm on CT. What is the best management?",
+   "options": {
+    "A": "Elective repair",
+    "B": "Repeat CT in 3 years",
+    "C": "Beta-blocker therapy alone",
+    "D": "Repeat ultrasound in 12 months"
+   },
+   "correct": "A",
+   "explanation": "Repair is indicated for asymptomatic AAA of 5.5 cm or more in men, or for symptoms or rapid growth. Surveillance is for smaller aneurysms."
+  },
+  {
+   "id": "q_3000fa01",
+   "topics": [
+    "CT Abdomen/Pelvis: Appendicitis & Perforation"
+   ],
+   "q": "On CT for suspected appendicitis, an appendix with an outer diameter above which threshold is generally considered abnormal when accompanied by wall enhancement and periappendiceal fat stranding?",
+   "options": {
+    "A": "6 mm",
+    "B": "10 mm",
+    "C": "15 mm",
+    "D": "3 mm"
+   },
+   "correct": "A",
+   "explanation": "An appendiceal diameter over 6 mm with mural hyperenhancement and periappendiceal inflammation supports acute appendicitis. Normal appendices are generally 6 mm or less."
+  },
+  {
+   "id": "q_ea63d753",
+   "topics": [
+    "CT Abdomen/Pelvis: Appendicitis & Perforation"
+   ],
+   "q": "A 30-year-old man has 4 days of RLQ pain and fever. CT shows a 3.5-cm rim-enhancing periappendiceal collection with extraluminal gas and an appendicolith, with no free peritonitis. He is hemodynamically stable. What is the best initial management?",
+   "options": {
+    "A": "Colonoscopy the same day",
+    "B": "IV antibiotics and percutaneous drainage",
+    "C": "Outpatient oral antibiotics only",
+    "D": "Emergency colectomy"
+   },
+   "correct": "B",
+   "explanation": "A contained periappendiceal abscess from perforation in a stable patient is managed with antibiotics and percutaneous drainage, with consideration of interval appendectomy. Colonoscopy is not an acute step."
+  },
+  {
+   "id": "q_fcb9a4c1",
+   "topics": [
+    "CT Abdomen/Pelvis: Appendicitis & Perforation"
+   ],
+   "q": "A 26-week pregnant woman has RLQ pain and mild leukocytosis. Ultrasound is nondiagnostic. Which is the best next imaging study?",
+   "options": {
+    "A": "Nuclear scan with labeled leukocytes",
+    "B": "CT abdomen and pelvis with contrast",
+    "C": "Plain abdominal radiograph",
+    "D": "MRI abdomen without gadolinium"
+   },
+   "correct": "D",
+   "explanation": "MRI without gadolinium is the preferred next study in pregnancy after nondiagnostic ultrasound because it avoids ionizing radiation. Gadolinium is avoided in pregnancy."
+  },
+  {
+   "id": "q_5017f26f",
+   "topics": [
+    "CT Abdomen/Pelvis: Diverticulitis & Hinchey Classification"
+   ],
+   "q": "A 58-year-old woman with LLQ pain and fever has CT showing sigmoid diverticulitis with a 6-cm abscess in the pelvis distant from the inflamed colon. What Hinchey stage is this?",
+   "options": {
+    "A": "Stage II",
+    "B": "Stage IV",
+    "C": "Stage I",
+    "D": "Stage III"
+   },
+   "correct": "A",
+   "explanation": "Hinchey II is a pelvic, distant intra-abdominal or retroperitoneal abscess. Stage III is purulent peritonitis and IV is feculent peritonitis."
+  },
+  {
+   "id": "q_3073f723",
+   "topics": [
+    "CT Abdomen/Pelvis: Diverticulitis & Hinchey Classification"
+   ],
+   "q": "A 70-year-old man has diffuse peritonitis, hypotension and CT showing sigmoid diverticulitis with free intraperitoneal air and fecal material throughout the abdomen (Hinchey IV). What is the best management?",
+   "options": {
+    "A": "Oral antibiotics as an outpatient",
+    "B": "Percutaneous CT-guided drainage",
+    "C": "Emergency laparotomy with Hartmann procedure",
+    "D": "Elective colonoscopy"
+   },
+   "correct": "C",
+   "explanation": "Feculent peritonitis requires emergency surgery, typically sigmoid resection with end colostomy (Hartmann). Percutaneous drainage is for localized abscesses."
+  },
+  {
+   "id": "q_8cae9eb5",
+   "topics": [
+    "CT Abdomen/Pelvis: Diverticulitis & Hinchey Classification"
+   ],
+   "q": "A 62-year-old man has complicated sigmoid diverticulitis with an abscess, treated successfully with antibiotics and drainage. He has never had a colonoscopy. What is the best next step?",
+   "options": {
+    "A": "Annual CT surveillance",
+    "B": "Immediate colonoscopy during acute illness",
+    "C": "Colonoscopy 6-8 weeks after resolution",
+    "D": "No further evaluation"
+   },
+   "correct": "C",
+   "explanation": "Colonoscopy after recovery from complicated diverticulitis excludes underlying colorectal cancer, which can mimic it. It is delayed because of perforation risk during acute inflammation."
+  },
+  {
+   "id": "q_0fd5ec6e",
+   "topics": [
+    "CT Abdomen/Pelvis: Renal & Ureteral Calculi (Non-contrast)"
+   ],
+   "q": "A 55-year-old man with gout has colicky flank pain. Plain abdominal radiograph shows no stone, but noncontrast CT shows a 6-mm hyperdense stone in the right ureter. Which stone composition best explains the normal radiograph?",
+   "options": {
+    "A": "Calcium oxalate",
+    "B": "Struvite",
+    "C": "Cystine",
+    "D": "Uric acid"
+   },
+   "correct": "D",
+   "explanation": "Uric acid stones are radiolucent on plain film but dense on CT. Calcium oxalate and struvite are radiopaque; cystine is faintly opaque."
+  },
+  {
+   "id": "q_1823c55b",
+   "topics": [
+    "CT Abdomen/Pelvis: Renal & Ureteral Calculi (Non-contrast)"
+   ],
+   "q": "On noncontrast CT, a 3-mm pelvic calcification is seen near the ureter. Which finding best suggests a ureteral calculus rather than a phlebolith?",
+   "options": {
+    "A": "Soft-tissue rim of edematous ureteral wall around the calcification",
+    "B": "Central lucency within the calcification",
+    "C": "Comet-tail of a tapering soft-tissue density",
+    "D": "Location lateral to the ischial spine"
+   },
+   "correct": "A",
+   "explanation": "The soft-tissue rim sign reflects ureteral wall edema around an impacted stone. Central lucency and a comet tail are signs of phleboliths."
+  },
+  {
+   "id": "q_68fa4c5c",
+   "topics": [
+    "CT Abdomen/Pelvis: Renal & Ureteral Calculi (Non-contrast)"
+   ],
+   "q": "A 30-year-old woman has fever of 39 C, flank pain and WBC 20,000/uL. Noncontrast CT shows a 7-mm obstructing proximal ureteral stone with hydronephrosis and perinephric stranding. What is the most appropriate management?",
+   "options": {
+    "A": "Tamsulosin and outpatient observation",
+    "B": "Elective ureteroscopy next month",
+    "C": "Oral NSAIDs and hydration alone",
+    "D": "Urgent decompression with ureteral stent or nephrostomy"
+   },
+   "correct": "D",
+   "explanation": "An obstructing stone with infection is a urologic emergency requiring urgent drainage plus IV antibiotics. Definitive stone treatment is delayed until the infection resolves."
+  },
+  {
+   "id": "q_d895e856",
+   "topics": [
+    "CT Abdomen/Pelvis: Liver Masses — HCC, Metastases, Hemangioma"
+   ],
+   "q": "A 60-year-old man with hepatitis C cirrhosis has a 3-cm liver nodule showing arterial-phase hyperenhancement with washout on portal venous phase and an enhancing capsule. What is the most likely diagnosis?",
+   "options": {
+    "A": "Hepatocellular carcinoma",
+    "B": "Focal nodular hyperplasia",
+    "C": "Regenerative nodule",
+    "D": "Hemangioma"
+   },
+   "correct": "A",
+   "explanation": "Arterial hyperenhancement with washout and capsule in a cirrhotic liver is diagnostic of HCC (LI-RADS 5) without biopsy. Hemangiomas show peripheral nodular enhancement that fills in."
+  },
+  {
+   "id": "q_5fe75e07",
+   "topics": [
+    "CT Abdomen/Pelvis: Liver Masses — HCC, Metastases, Hemangioma"
+   ],
+   "q": "A 40-year-old woman has an incidental liver lesion that is very bright on T2. Dynamic contrast imaging shows peripheral discontinuous nodular enhancement that progressively fills in toward the center. What is the diagnosis?",
+   "options": {
+    "A": "Hypovascular metastasis",
+    "B": "Hemangioma",
+    "C": "Hepatocellular carcinoma",
+    "D": "Hepatic adenoma"
+   },
+   "correct": "B",
+   "explanation": "Peripheral nodular discontinuous enhancement with centripetal fill-in plus marked T2 hyperintensity is classic for hemangioma. It requires no treatment if asymptomatic."
+  },
+  {
+   "id": "q_4965b742",
+   "topics": [
+    "CT Abdomen/Pelvis: Liver Masses — HCC, Metastases, Hemangioma"
+   ],
+   "q": "Which primary tumor most commonly produces hypervascular liver metastases that enhance avidly in the arterial phase?",
+   "options": {
+    "A": "Gastric adenocarcinoma",
+    "B": "Colorectal adenocarcinoma",
+    "C": "Neuroendocrine tumor",
+    "D": "Pancreatic ductal adenocarcinoma"
+   },
+   "correct": "C",
+   "explanation": "Neuroendocrine tumors, renal cell carcinoma, melanoma and thyroid cancer give hypervascular metastases. Colorectal, pancreatic and gastric adenocarcinoma metastases are typically hypovascular."
+  },
+  {
+   "id": "q_0b739fbb",
+   "topics": [
+    "CT Abdomen/Pelvis: Pancreatic Pathology"
+   ],
+   "q": "A 48-year-old man with alcohol use disorder has severe pancreatitis for 10 days with fever. Contrast CT shows non-enhancing pancreatic parenchyma with small gas bubbles within the necrotic collection. What is the most likely diagnosis?",
+   "options": {
+    "A": "Sterile necrosis",
+    "B": "Pancreatic adenocarcinoma",
+    "C": "Pancreatic pseudocyst",
+    "D": "Infected pancreatic necrosis"
+   },
+   "correct": "D",
+   "explanation": "Gas within a necrotic collection in a febrile patient indicates infected necrosis, treated with antibiotics and delayed drainage or necrosectomy. A pseudocyst is a fluid collection with a defined wall, usually after 4 weeks."
+  },
+  {
+   "id": "q_7ecced40",
+   "topics": [
+    "CT Abdomen/Pelvis: Pancreatic Pathology"
+   ],
+   "q": "A 66-year-old man has painless jaundice. CT shows a 3-cm hypoattenuating pancreatic head mass with dilated common bile and pancreatic ducts. Which CT finding most clearly makes the tumor unresectable?",
+   "options": {
+    "A": "Biliary duct dilation",
+    "B": "Dilation of the pancreatic duct",
+    "C": "Tumor size of 3 cm",
+    "D": "Encasement of the superior mesenteric artery greater than 180 degrees"
+   },
+   "correct": "D",
+   "explanation": "Arterial encasement of more than 180 degrees of the SMA or celiac axis denotes locally advanced, unresectable disease. Duct dilation and tumor size alone do not exclude resection."
+  },
+  {
+   "id": "q_2d89eca6",
+   "topics": [
+    "CT Abdomen/Pelvis: Pancreatic Pathology"
+   ],
+   "q": "A 55-year-old woman has an incidental pancreatic head lesion on CT composed of numerous tiny cysts forming a honeycomb with a central stellate scar and sunburst calcification. What is the most likely diagnosis?",
+   "options": {
+    "A": "Pancreatic pseudocyst",
+    "B": "Serous cystadenoma",
+    "C": "Main-duct IPMN",
+    "D": "Mucinous cystic neoplasm"
+   },
+   "correct": "B",
+   "explanation": "A microcystic honeycomb lesion with a central scar is serous cystadenoma, a benign tumor needing no resection if asymptomatic. Mucinous cystic neoplasms are macrocystic with ovarian-type stroma in the body or tail."
+  },
+  {
+   "id": "q_e6591633",
+   "topics": [
+    "CT Angiography: Coronary, Pulmonary & Peripheral Vasculature"
+   ],
+   "q": "A 50-year-old woman has atypical chest pain, a normal ECG and low-to-intermediate pretest probability of coronary disease. Which noninvasive test has the highest negative predictive value for excluding obstructive coronary artery disease?",
+   "options": {
+    "A": "Coronary CT angiography",
+    "B": "Chest radiograph",
+    "C": "Exercise treadmill ECG",
+    "D": "Resting echocardiography"
+   },
+   "correct": "A",
+   "explanation": "Coronary CTA has a very high negative predictive value for obstructive CAD in this population, making it useful to rule out disease. Treadmill ECG has lower accuracy."
+  },
+  {
+   "id": "q_983fdda3",
+   "topics": [
+    "CT Angiography: Coronary, Pulmonary & Peripheral Vasculature"
+   ],
+   "q": "A patient is scheduled for coronary CT angiography with a heart rate of 82/min. Which pre-scan medication best reduces motion artifact?",
+   "options": {
+    "A": "Dobutamine",
+    "B": "Dipyridamole",
+    "C": "Atropine",
+    "D": "Beta-blocker such as metoprolol"
+   },
+   "correct": "D",
+   "explanation": "Beta-blockers slow the heart rate (target below about 60-65/min) to reduce motion artifact, often with sublingual nitroglycerin to dilate coronaries. Atropine and dobutamine increase heart rate."
+  },
+  {
+   "id": "q_4e16422a",
+   "topics": [
+    "CT Angiography: Coronary, Pulmonary & Peripheral Vasculature"
+   ],
+   "q": "A 70-year-old diabetic man with claudication undergoes CT angiography of the lower extremities. Which limitation is most relevant to his infrapopliteal arteries?",
+   "options": {
+    "A": "Inability to detect vessel occlusion",
+    "B": "Calcium blooming artifact overestimating stenosis",
+    "C": "Inability to image arteries below the knee",
+    "D": "Poor spatial resolution compared with duplex"
+   },
+   "correct": "B",
+   "explanation": "Heavy vessel wall calcification causes blooming artifact that obscures the lumen and overestimates stenosis in small calcified distal arteries. CTA can readily detect occlusions and reaches the feet."
+  },
+  {
+   "id": "q_ae6961ac",
+   "topics": [
+    "MRI Physics: T1, T2, FLAIR, DWI & ADC Maps"
+   ],
+   "q": "Which MRI sequence suppresses cerebrospinal fluid signal and is therefore most useful for detecting periventricular and cortical hyperintense lesions?",
+   "options": {
+    "A": "Diffusion-weighted imaging",
+    "B": "FLAIR",
+    "C": "T2-weighted without suppression",
+    "D": "T1-weighted"
+   },
+   "correct": "B",
+   "explanation": "FLAIR is a T2-weighted sequence with CSF nulled, so lesions near ventricles and sulci stand out. Conventional T2 shows CSF bright, obscuring them."
+  },
+  {
+   "id": "q_5cf5b366",
+   "topics": [
+    "MRI Physics: T1, T2, FLAIR, DWI & ADC Maps"
+   ],
+   "q": "On unenhanced T1-weighted brain MRI, which finding appears hyperintense?",
+   "options": {
+    "A": "Vasogenic edema",
+    "B": "Subacute hematoma with extracellular methemoglobin",
+    "C": "Acute hemorrhage with deoxyhemoglobin",
+    "D": "Cerebrospinal fluid"
+   },
+   "correct": "B",
+   "explanation": "Methemoglobin is paramagnetic and shortens T1, so subacute blood is bright on T1. CSF and edema are dark on T1."
+  },
+  {
+   "id": "q_7e3704ef",
+   "topics": [
+    "MRI Physics: T1, T2, FLAIR, DWI & ADC Maps"
+   ],
+   "q": "A brain lesion is bright on DWI and also bright on the ADC map. What does this indicate?",
+   "options": {
+    "A": "Acute hemorrhage",
+    "B": "Acute infarction with restricted diffusion",
+    "C": "Calcification",
+    "D": "T2 shine-through without restricted diffusion"
+   },
+   "correct": "D",
+   "explanation": "True restricted diffusion is bright on DWI and dark on ADC. A lesion bright on both has increased diffusion with T2 shine-through, as in vasogenic edema or chronic lesions."
+  },
+  {
+   "id": "q_8914fafc",
+   "topics": [
+    "MRI Brain: Stroke DWI/ADC, T2 Hyperintensities & Enhancement"
+   ],
+   "q": "A 70-year-old man had an ischemic stroke 10 days ago. MRI shows the lesion is still hyperintense on DWI but isointense on the ADC map. What explains this?",
+   "options": {
+    "A": "Reperfusion without infarction",
+    "B": "ADC pseudonormalization in the subacute phase",
+    "C": "Acute lacunar infarct",
+    "D": "Hemorrhagic transformation"
+   },
+   "correct": "B",
+   "explanation": "ADC falls within minutes, nadirs at a few days, then pseudonormalizes at around 1-2 weeks while DWI remains bright because of T2 shine-through. Hemorrhage would show susceptibility signal."
+  },
+  {
+   "id": "q_40c22860",
+   "topics": [
+    "MRI Brain: Tumor Characterization — Primary vs Metastatic"
+   ],
+   "q": "A 62-year-old smoker has seizure. MRI shows multiple enhancing lesions at the gray-white junction, each with extensive surrounding vasogenic edema. What is the most likely diagnosis?",
+   "options": {
+    "A": "Metastases",
+    "B": "Multiple sclerosis",
+    "C": "Glioblastoma",
+    "D": "Primary CNS lymphoma"
+   },
+   "correct": "A",
+   "explanation": "Multiple enhancing lesions at the gray-white junction with disproportionate edema suggest hematogenous metastases, here likely from lung. Glioblastoma is usually solitary and infiltrates across white matter."
+  },
+  {
+   "id": "q_a44c3c99",
+   "topics": [
+    "MRI Brain: Multiple Sclerosis — McDonald Criteria & Lesion Location"
+   ],
+   "q": "Which MRI findings satisfy dissemination in space under the 2017 McDonald criteria?",
+   "options": {
+    "A": "Two brainstem lesions only",
+    "B": "Three or more periventricular lesions only",
+    "C": "Two juxtacortical lesions only",
+    "D": "At least one T2 lesion in each of two of four areas: periventricular, cortical/juxtacortical, infratentorial, spinal cord"
+   },
+   "correct": "D",
+   "explanation": "DIS requires T2 lesions in at least two of four CNS locations. Multiple lesions in a single region do not satisfy it."
+  },
+  {
+   "id": "q_905b13e3",
+   "topics": [
+    "MRI Brain: Multiple Sclerosis — McDonald Criteria & Lesion Location"
+   ],
+   "q": "A 28-year-old woman presents with optic neuritis. Which MRI finding is most characteristic of multiple sclerosis?",
+   "options": {
+    "A": "Symmetric confluent periventricular hyperintensity sparing the juxtacortical region in an elderly patient",
+    "B": "Cortical ribboning on DWI",
+    "C": "Ovoid periventricular lesions perpendicular to the lateral ventricles",
+    "D": "Bilateral basal ganglia lacunes"
+   },
+   "correct": "C",
+   "explanation": "Dawson fingers, ovoid lesions oriented perpendicular to the ventricles along medullary veins, are characteristic of MS. Confluent periventricular change in older adults suggests small vessel disease."
+  },
+  {
+   "id": "q_09b07e99",
+   "topics": [
+    "MRI Brain: Multiple Sclerosis — McDonald Criteria & Lesion Location"
+   ],
+   "q": "A 30-year-old woman has a first demyelinating attack. MRI shows dissemination in space but no dissemination in time. Which additional finding allows MS diagnosis under 2017 McDonald criteria?",
+   "options": {
+    "A": "Positive ANA",
+    "B": "CSF-specific oligoclonal bands",
+    "C": "Elevated serum ESR",
+    "D": "Elevated CSF protein over 100 mg/dL"
+   },
+   "correct": "B",
+   "explanation": "In the 2017 revision, CSF-specific oligoclonal bands can substitute for dissemination in time. The other findings are nonspecific."
+  },
+  {
+   "id": "q_08f7ccc0",
+   "topics": [
+    "MRI Brain: Dementia Patterns — Atrophy Distribution"
+   ],
+   "q": "A 74-year-old man has progressive memory loss. Which MRI atrophy pattern is most characteristic of Alzheimer disease?",
+   "options": {
+    "A": "Hippocampal and medial temporal with parietal atrophy",
+    "B": "Disproportionate ventriculomegaly with narrow sulci",
+    "C": "Midbrain atrophy (hummingbird sign)",
+    "D": "Frontal and anterior temporal atrophy"
+   },
+   "correct": "A",
+   "explanation": "Alzheimer disease preferentially atrophies the hippocampi, entorhinal cortex and posterior parietal regions. Frontal and anterior temporal loss suggests frontotemporal dementia."
+  },
+  {
+   "id": "q_5986cfb7",
+   "topics": [
+    "MRI Brain: Dementia Patterns — Atrophy Distribution"
+   ],
+   "q": "A 58-year-old man has disinhibition, hyperorality and loss of empathy over 2 years, with relatively preserved memory. Which MRI finding is expected?",
+   "options": {
+    "A": "Isolated hippocampal atrophy",
+    "B": "Cortical ribboning on DWI",
+    "C": "Frontal and anterior temporal lobe atrophy",
+    "D": "Diffuse white matter lacunes only"
+   },
+   "correct": "C",
+   "explanation": "Behavioral variant frontotemporal dementia shows frontal and anterior temporal atrophy, sometimes knife-edge gyri. Hippocampal atrophy is characteristic of Alzheimer disease."
+  },
+  {
+   "id": "q_f200cc32",
+   "topics": [
+    "MRI Brain: Dementia Patterns — Atrophy Distribution"
+   ],
+   "q": "A 72-year-old man has fluctuating cognition, well-formed visual hallucinations and parkinsonism. Which MRI finding best supports dementia with Lewy bodies over Alzheimer disease?",
+   "options": {
+    "A": "Multiple cortical infarcts",
+    "B": "Marked frontal lobe atrophy",
+    "C": "Relative preservation of medial temporal lobe volume",
+    "D": "Severe hippocampal atrophy"
+   },
+   "correct": "C",
+   "explanation": "Dementia with Lewy bodies typically shows relative sparing of the medial temporal lobes compared with Alzheimer disease. Severe hippocampal atrophy favors Alzheimer."
+  },
+  {
+   "id": "q_6db6954e",
+   "topics": [
+    "MRI Brain: Posterior Fossa & Brainstem Lesions"
+   ],
+   "q": "A 6-year-old boy has morning vomiting and ataxia. MRI shows a midline vermian mass filling the fourth ventricle, hyperdense on CT, with restricted diffusion and obstructive hydrocephalus. What is the most likely diagnosis?",
+   "options": {
+    "A": "Hemangioblastoma",
+    "B": "Ependymoma",
+    "C": "Pilocytic astrocytoma",
+    "D": "Medulloblastoma"
+   },
+   "correct": "D",
+   "explanation": "A densely cellular midline vermian tumor with restricted diffusion in a child is medulloblastoma. Pilocytic astrocytoma is typically cystic with a mural nodule and no restricted diffusion."
+  },
+  {
+   "id": "q_7917d7a4",
+   "topics": [
+    "MRI Brain: Posterior Fossa & Brainstem Lesions"
+   ],
+   "q": "A 35-year-old man with von Hippel-Lindau disease has headache and ataxia. MRI shows a cystic cerebellar lesion with an enhancing mural nodule and flow voids. What is the most likely diagnosis?",
+   "options": {
+    "A": "Metastasis",
+    "B": "Schwannoma",
+    "C": "Hemangioblastoma",
+    "D": "Medulloblastoma"
+   },
+   "correct": "C",
+   "explanation": "Cerebellar hemangioblastoma, a cyst with enhancing nodule, is the classic CNS lesion of VHL. Medulloblastoma occurs in children and is solid."
+  },
+  {
+   "id": "q_a3114e0d",
+   "topics": [
+    "MRI Brain: Posterior Fossa & Brainstem Lesions"
+   ],
+   "q": "A 45-year-old alcoholic woman develops quadriparesis and dysarthria several days after rapid correction of severe hyponatremia. MRI shows symmetric T2/FLAIR hyperintensity in the central pons sparing the periphery. What is the diagnosis?",
+   "options": {
+    "A": "Multiple sclerosis plaque",
+    "B": "Osmotic demyelination syndrome",
+    "C": "Wernicke encephalopathy",
+    "D": "Basilar artery infarct"
+   },
+   "correct": "B",
+   "explanation": "Central pontine myelinolysis follows rapid sodium correction and produces central pontine T2 hyperintensity with peripheral sparing. Wernicke affects the mammillary bodies, thalami and periaqueductal region."
+  },
+  {
+   "id": "q_c87d725c",
+   "topics": [
+    "MRI Spine: Disc Herniation & Nerve Root Compression Levels"
+   ],
+   "q": "A 45-year-old man has low back pain radiating down the posterior thigh and lateral calf to the dorsum of the foot, with weakness of great toe dorsiflexion. MRI shows a right paracentral L4-L5 disc extrusion. Which nerve root is most likely compressed?",
+   "options": {
+    "A": "L5",
+    "B": "S1",
+    "C": "L4",
+    "D": "S2"
+   },
+   "correct": "A",
+   "explanation": "A paracentral (posterolateral) herniation at L4-L5 compresses the traversing root, which is L5; this causes weak extensor hallucis longus and dorsal foot sensory loss. L4 is the exiting root and is affected by a far lateral herniation."
+  },
+  {
+   "id": "q_3d71445c",
+   "topics": [
+    "MRI Spine: Disc Herniation & Nerve Root Compression Levels"
+   ],
+   "q": "A 38-year-old woman has sciatica with diminished Achilles reflex, weak plantarflexion, and numbness of the lateral foot. Which MRI finding best explains her presentation?",
+   "options": {
+    "A": "Far lateral disc herniation at L4-L5",
+    "B": "Central disc herniation at L2-L3",
+    "C": "Posterolateral disc herniation at L3-L4",
+    "D": "Posterolateral disc herniation at L5-S1"
+   },
+   "correct": "D",
+   "explanation": "Loss of the Achilles reflex and plantarflexion weakness indicate S1 root compression, which is the traversing root at L5-S1. L3-L4 involvement would reduce the patellar reflex (L4)."
+  },
+  {
+   "id": "q_74cdab59",
+   "topics": [
+    "MRI Spine: Disc Herniation & Nerve Root Compression Levels"
+   ],
+   "q": "A 50-year-old man has acute low back pain, bilateral leg weakness, urinary retention, and perineal numbness. What is the most appropriate next step?",
+   "options": {
+    "A": "Lumbar spine plain radiographs only",
+    "B": "Electromyography and nerve conduction studies",
+    "C": "Emergent MRI of the lumbar spine",
+    "D": "NSAIDs and physical therapy for 6 weeks"
+   },
+   "correct": "C",
+   "explanation": "This is suspected cauda equina syndrome, a surgical emergency requiring emergent MRI and decompression. Conservative therapy or electrodiagnostic testing would delay treatment."
+  },
+  {
+   "id": "q_01a27e46",
+   "topics": [
+    "MRI Spine: Spinal Stenosis, Cord Compression & Myelopathy"
+   ],
+   "q": "A 68-year-old man has bilateral buttock and leg pain when walking that is relieved by sitting or leaning forward over a shopping cart. Pedal pulses are normal. What is the most likely diagnosis?",
+   "options": {
+    "A": "Acute L5-S1 disc herniation",
+    "B": "Peripheral arterial disease",
+    "C": "Abdominal aortic aneurysm",
+    "D": "Lumbar spinal stenosis"
+   },
+   "correct": "D",
+   "explanation": "Neurogenic claudication relieved by flexion with intact pulses indicates lumbar spinal stenosis; MRI shows canal narrowing from facet and ligamentum flavum hypertrophy. Vascular claudication is relieved by standing rest, not by position change."
+  },
+  {
+   "id": "q_b6996a88",
+   "topics": [
+    "MRI Spine: Spinal Stenosis, Cord Compression & Myelopathy"
+   ],
+   "q": "A 62-year-old man has progressive clumsy hands, unsteady gait, hyperreflexia, and a positive Hoffmann sign. MRI shows C5-C6 canal narrowing with T2 hyperintensity in the cord. What is the most appropriate management?",
+   "options": {
+    "A": "Intravenous methylprednisolone",
+    "B": "Interferon beta",
+    "C": "Surgical decompression",
+    "D": "Cervical collar and observation alone"
+   },
+   "correct": "C",
+   "explanation": "Degenerative cervical myelopathy with progressive deficits and cord signal change warrants surgical decompression. Steroids and interferon are used for demyelinating disease, not compressive myelopathy."
+  },
+  {
+   "id": "q_254bb0cd",
+   "topics": [
+    "MRI Spine: Spinal Stenosis, Cord Compression & Myelopathy"
+   ],
+   "q": "A 66-year-old man with known prostate cancer has back pain, new bilateral leg weakness, and a T8 sensory level. Which imaging study is most appropriate urgently?",
+   "options": {
+    "A": "Plain radiographs of the thoracic spine",
+    "B": "Technetium bone scan",
+    "C": "Ultrasound of the paraspinal region",
+    "D": "MRI of the entire spine with contrast"
+   },
+   "correct": "D",
+   "explanation": "Suspected metastatic epidural cord compression requires emergent whole-spine MRI because noncontiguous lesions are common. Radiographs and bone scan do not show the cord or epidural disease."
+  },
+  {
+   "id": "q_3181289f",
+   "topics": [
+    "MRI Spine: Vertebral Fractures, Spondylolisthesis & Tumors"
+   ],
+   "q": "A 16-year-old gymnast has low back pain that worsens with extension. Oblique radiographs show a break in the neck of the 'Scottie dog.' Where is the defect located?",
+   "options": {
+    "A": "Pars interarticularis",
+    "B": "Pedicle",
+    "C": "Spinous process",
+    "D": "Transverse process"
+   },
+   "correct": "A",
+   "explanation": "The Scottie dog neck represents the pars interarticularis; a defect is spondylolysis and can lead to anterolisthesis, most often of L5 on S1. The pedicle forms the dog's eye."
+  },
+  {
+   "id": "q_73b6ad4b",
+   "topics": [
+    "MRI Spine: Vertebral Fractures, Spondylolisthesis & Tumors"
+   ],
+   "q": "A 72-year-old woman has a T12 vertebral fracture on MRI. Which finding most strongly suggests a pathologic (malignant) rather than osteoporotic fracture?",
+   "options": {
+    "A": "Linear T1-hypointense band parallel to the endplate",
+    "B": "Preserved fatty marrow signal elsewhere in the vertebral body",
+    "C": "Fluid signal within the fractured vertebral cleft",
+    "D": "Convex posterior vertebral cortex with pedicle involvement and epidural soft tissue mass"
+   },
+   "correct": "D",
+   "explanation": "Posterior cortex bulging, pedicle or posterior element involvement, and epidural mass suggest tumor. The other findings favor a benign osteoporotic fracture."
+  },
+  {
+   "id": "q_e438405e",
+   "topics": [
+    "MRI Spine: Vertebral Fractures, Spondylolisthesis & Tumors"
+   ],
+   "q": "A 22-year-old man has night back pain relieved by NSAIDs and a painful scoliosis. CT shows a 1 cm lucent nidus with surrounding sclerosis in the posterior elements. What is the most likely diagnosis?",
+   "options": {
+    "A": "Osteoblastoma",
+    "B": "Osteosarcoma",
+    "C": "Osteoid osteoma",
+    "D": "Ewing sarcoma"
+   },
+   "correct": "C",
+   "explanation": "A small nidus (<1.5 cm) with NSAID-responsive night pain is osteoid osteoma. Osteoblastoma is larger (>2 cm) and less responsive to NSAIDs."
+  },
+  {
+   "id": "q_a83ff4d2",
+   "topics": [
+    "MRI Spine: Spinal Cord Lesions — MS, Transverse Myelitis"
+   ],
+   "q": "A 28-year-old woman with prior optic neuritis presents with new leg numbness. Which brain MRI finding is most characteristic of her likely diagnosis?",
+   "options": {
+    "A": "Multiple ring-enhancing lesions at the gray-white junction",
+    "B": "Ovoid periventricular T2/FLAIR lesions perpendicular to the ventricles",
+    "C": "Bilateral basal ganglia lacunar infarcts",
+    "D": "Symmetric diffuse subcortical white matter hyperintensity with sparing of U-fibers"
+   },
+   "correct": "B",
+   "explanation": "Dawson fingers, ovoid periventricular lesions oriented perpendicular to the ventricles, are classic for multiple sclerosis. Ring-enhancing lesions suggest abscess or toxoplasmosis."
+  },
+  {
+   "id": "q_22661109",
+   "topics": [
+    "MRI Spine: Spinal Cord Lesions — MS, Transverse Myelitis"
+   ],
+   "q": "A 31-year-old woman has bilateral severe optic neuritis, intractable hiccups and vomiting, and spastic paraparesis. MRI shows a T2-hyperintense cord lesion spanning 5 vertebral segments. Which antibody is most likely positive?",
+   "options": {
+    "A": "Anti-acetylcholine receptor antibody",
+    "B": "Anti-NMDA receptor antibody",
+    "C": "Anti-aquaporin-4 IgG",
+    "D": "Anti-Hu antibody"
+   },
+   "correct": "C",
+   "explanation": "Longitudinally extensive transverse myelitis with optic neuritis and area postrema syndrome indicates neuromyelitis optica spectrum disorder, associated with AQP4-IgG. Anti-NMDAR causes encephalitis."
+  },
+  {
+   "id": "q_00889f8f",
+   "topics": [
+    "MRI Spine: Spinal Cord Lesions — MS, Transverse Myelitis"
+   ],
+   "q": "A 30-year-old man has acute bilateral leg weakness, a T6 sensory level, and urinary retention over 2 days. MRI shows a T2-hyperintense enhancing thoracic cord lesion with no compression. What is the most appropriate initial treatment?",
+   "options": {
+    "A": "Interferon beta-1a",
+    "B": "Intravenous alteplase",
+    "C": "Intravenous methylprednisolone",
+    "D": "Emergent surgical decompression"
+   },
+   "correct": "C",
+   "explanation": "Acute transverse myelitis is treated first with high-dose IV corticosteroids (plasma exchange if refractory). Surgery is for compressive lesions, and interferon is for long-term MS therapy."
+  },
+  {
+   "id": "q_7150863e",
+   "topics": [
+    "MRI Musculoskeletal: Ligament & Tendon Tears (ACL, Rotator Cuff)"
+   ],
+   "q": "A 22-year-old soccer player felt a pop and had immediate knee swelling after a pivoting injury; Lachman test is positive. Which MRI finding is classically associated with the injury?",
+   "options": {
+    "A": "Isolated patellar tendon thickening",
+    "B": "Bone marrow edema in the medial femoral condyle and anterior tibia",
+    "C": "Edema at the tibial tubercle only",
+    "D": "Bone marrow edema in the lateral femoral condyle and posterolateral tibial plateau"
+   },
+   "correct": "D",
+   "explanation": "Pivot-shift ACL tears produce kissing contusions of the lateral femoral condyle and posterolateral tibial plateau. Medial or anterior patterns do not fit this mechanism."
+  },
+  {
+   "id": "q_85bb7dfc",
+   "topics": [
+    "MRI Musculoskeletal: Ligament & Tendon Tears (ACL, Rotator Cuff)"
+   ],
+   "q": "A 58-year-old house painter has shoulder pain with overhead activity, a painful arc, and weakness on the empty can test. MRI shows a full-thickness tear. Which tendon is most commonly involved?",
+   "options": {
+    "A": "Teres minor",
+    "B": "Supraspinatus",
+    "C": "Infraspinatus",
+    "D": "Subscapularis"
+   },
+   "correct": "B",
+   "explanation": "The supraspinatus is the most frequently torn rotator cuff tendon because of impingement under the acromion. The subscapularis is least often torn."
+  },
+  {
+   "id": "q_a0dbc965",
+   "topics": [
+    "MRI Musculoskeletal: Ligament & Tendon Tears (ACL, Rotator Cuff)"
+   ],
+   "q": "A 24-year-old man has knee instability and posterior sag after his flexed knee struck a car dashboard. MRI is ordered. Which structure is most likely torn?",
+   "options": {
+    "A": "Anterior cruciate ligament",
+    "B": "Posterior cruciate ligament",
+    "C": "Lateral collateral ligament",
+    "D": "Medial collateral ligament"
+   },
+   "correct": "B",
+   "explanation": "A posteriorly directed force on the proximal tibia in a flexed knee (dashboard injury) tears the PCL. ACL injury results from pivoting or hyperextension; the MCL from valgus stress."
+  },
+  {
+   "id": "q_3ce76091",
+   "topics": [
+    "MRI Musculoskeletal: Cartilage Injury & Bone Marrow Edema"
+   ],
+   "q": "A 19-year-old military recruit has forefoot pain after marching. Radiographs are normal. Which is the best next imaging study?",
+   "options": {
+    "A": "MRI of the foot",
+    "B": "Repeat radiograph the same day",
+    "C": "Ultrasound of the plantar fascia",
+    "D": "Plain film with weight bearing only"
+   },
+   "correct": "A",
+   "explanation": "MRI is highly sensitive and specific for stress fractures, showing marrow edema and a linear low-signal fracture line, often when radiographs are normal. Early radiographs commonly miss them."
+  },
+  {
+   "id": "q_5ea75bff",
+   "topics": [
+    "MRI Musculoskeletal: Cartilage Injury & Bone Marrow Edema"
+   ],
+   "q": "A 38-year-old man on long-term prednisone has groin pain; radiographs are normal. Which MRI sign is characteristic of his likely condition?",
+   "options": {
+    "A": "Codman triangle",
+    "B": "Double-line sign on T2-weighted images",
+    "C": "Onion-skin periosteal reaction",
+    "D": "Soap-bubble lesion"
+   },
+   "correct": "B",
+   "explanation": "The double-line sign (hyperintense inner rim next to hypointense sclerotic outer rim) is characteristic of avascular necrosis of the femoral head. The other findings are features of bone tumors."
+  },
+  {
+   "id": "q_85189928",
+   "topics": [
+    "MRI Musculoskeletal: Cartilage Injury & Bone Marrow Edema"
+   ],
+   "q": "A 14-year-old athlete has medial knee pain. MRI shows an osteochondritis dissecans lesion of the medial femoral condyle. Which finding indicates an unstable fragment?",
+   "options": {
+    "A": "Marrow edema without a margin",
+    "B": "Small lesion in a skeletally immature patient",
+    "C": "Intact overlying articular cartilage with no underlying signal change",
+    "D": "T2 fluid-signal line beneath the fragment"
+   },
+   "correct": "D",
+   "explanation": "High T2 signal (fluid) deep to the fragment indicates synovial fluid tracking behind it, meaning instability. Intact cartilage without an underlying fluid line indicates a stable lesion."
+  },
+  {
+   "id": "q_4c5fa012",
+   "topics": [
+    "MRI Pelvis: Prostate, Endometrial & Cervical Cancer Staging"
+   ],
+   "q": "A 65-year-old man has a PSA of 9 ng/mL, and multiparametric MRI is performed. Which sequence is dominant for assigning PI-RADS scores to peripheral zone lesions?",
+   "options": {
+    "A": "Dynamic contrast enhancement",
+    "B": "T2-weighted imaging",
+    "C": "MR spectroscopy",
+    "D": "Diffusion-weighted imaging"
+   },
+   "correct": "D",
+   "explanation": "In PI-RADS v2.1, DWI/ADC is dominant for the peripheral zone and T2-weighted imaging for the transition zone. DCE only serves as a tiebreaker for equivocal peripheral zone lesions."
+  },
+  {
+   "id": "q_03e90f43",
+   "topics": [
+    "MRI Pelvis: Prostate, Endometrial & Cervical Cancer Staging"
+   ],
+   "q": "A 62-year-old woman with postmenopausal bleeding has endometrial cancer confined to the uterus invading 70% of the myometrium on MRI. What is the FIGO stage?",
+   "options": {
+    "A": "IIIA",
+    "B": "II",
+    "C": "IA",
+    "D": "IB"
+   },
+   "correct": "D",
+   "explanation": "Stage IA is invasion of less than half of the myometrium and IB is half or more. Stage II requires cervical stromal invasion; IIIA involves serosa or adnexa."
+  },
+  {
+   "id": "q_efebc0f1",
+   "topics": [
+    "MRI Pelvis: Prostate, Endometrial & Cervical Cancer Staging"
+   ],
+   "q": "A 40-year-old woman has biopsy-proven cervical cancer. Which MRI finding indicates absence of parametrial invasion?",
+   "options": {
+    "A": "Intact hypointense cervical stromal ring on T2-weighted images",
+    "B": "Ureteral obstruction with hydronephrosis",
+    "C": "Tumor extending to the lower third of the vagina",
+    "D": "Disruption of the stromal ring with irregular tumor margin"
+   },
+   "correct": "A",
+   "explanation": "An intact low-signal stromal ring has a high negative predictive value for parametrial invasion, supporting a surgical tumor stage. Ring disruption suggests stage IIB; lower vagina or hydronephrosis indicate stage III."
+  },
+  {
+   "id": "q_6507e70e",
+   "topics": [
+    "Ultrasound Physics: B-mode, Doppler & Artifacts"
+   ],
+   "q": "During color Doppler of the carotid artery, the display shows a mosaic of reversed colors in a high-velocity jet. Which adjustment best corrects this artifact?",
+   "options": {
+    "A": "Decrease the Doppler angle toward 90 degrees",
+    "B": "Increase the color gain",
+    "C": "Increase the pulse repetition frequency (velocity scale)",
+    "D": "Decrease the pulse repetition frequency"
+   },
+   "correct": "C",
+   "explanation": "Aliasing occurs when velocities exceed the Nyquist limit (half the PRF), so raising the PRF corrects it. Lowering PRF worsens aliasing, and gain does not alter the Nyquist limit."
+  },
+  {
+   "id": "q_bf034b55",
+   "topics": [
+    "Ultrasound Physics: B-mode, Doppler & Artifacts"
+   ],
+   "q": "Ultrasound of a simple renal cyst shows an anechoic lesion with increased brightness of the tissue deep to it. What is this artifact?",
+   "options": {
+    "A": "Reverberation",
+    "B": "Mirror image",
+    "C": "Posterior acoustic enhancement",
+    "D": "Posterior acoustic shadowing"
+   },
+   "correct": "C",
+   "explanation": "Fluid attenuates sound less than adjacent tissue, so tissue behind a cyst appears brighter. Shadowing occurs behind strong reflectors such as stones."
+  },
+  {
+   "id": "q_50e81a37",
+   "topics": [
+    "Ultrasound Physics: B-mode, Doppler & Artifacts"
+   ],
+   "q": "Which transducer is best for evaluating the thyroid gland, a superficial structure requiring high spatial resolution?",
+   "options": {
+    "A": "Low-frequency curvilinear transducer",
+    "B": "Endocavitary low-frequency transducer",
+    "C": "Low-frequency phased array transducer",
+    "D": "High-frequency linear array transducer"
+   },
+   "correct": "D",
+   "explanation": "Higher frequencies give better axial resolution but less penetration, so they suit superficial structures; linear arrays give a wide near field. Low frequencies are used for deep abdominal imaging."
+  },
+  {
+   "id": "q_ca9dda2c",
+   "topics": [
+    "Abdominal Ultrasound: Gallstones, Cholecystitis & CBD Dilation"
+   ],
+   "q": "A 45-year-old woman has RUQ pain, fever, and a positive Murphy sign. Ultrasound shows gallstones but is equivocal for cholecystitis. Which next test is most appropriate?",
+   "options": {
+    "A": "Repeat ultrasound in 6 weeks",
+    "B": "Oral cholecystography",
+    "C": "Abdominal plain radiograph",
+    "D": "HIDA scan"
+   },
+   "correct": "D",
+   "explanation": "A HIDA scan with nonvisualization of the gallbladder confirms cystic duct obstruction and has the highest accuracy for acute cholecystitis. Plain film and oral cholecystography are not used."
+  },
+  {
+   "id": "q_c860bee2",
+   "topics": [
+    "Abdominal Ultrasound: Gallstones, Cholecystitis & CBD Dilation"
+   ],
+   "q": "A 62-year-old man has painless jaundice, weight loss, and a palpable nontender gallbladder. Ultrasound shows dilated intra- and extrahepatic ducts and a distended gallbladder. What is the most likely diagnosis?",
+   "options": {
+    "A": "Choledocholithiasis",
+    "B": "Pancreatic head adenocarcinoma",
+    "C": "Acute cholecystitis",
+    "D": "Primary sclerosing cholangitis"
+   },
+   "correct": "B",
+   "explanation": "Courvoisier sign (painless jaundice with distended gallbladder) suggests malignant distal biliary obstruction, typically pancreatic head cancer. Stones usually cause painful obstruction and a fibrotic, non-distensible gallbladder."
+  },
+  {
+   "id": "q_04de4c2e",
+   "topics": [
+    "Abdominal Ultrasound: Gallstones, Cholecystitis & CBD Dilation"
+   ],
+   "q": "A 52-year-old woman has RUQ pain, bilirubin 4 mg/dL, and ultrasound showing gallstones and a 10 mm common bile duct containing a stone. What is the best next step?",
+   "options": {
+    "A": "HIDA scan",
+    "B": "Observation with serial liver tests",
+    "C": "Cholecystectomy without biliary evaluation",
+    "D": "ERCP with stone extraction"
+   },
+   "correct": "D",
+   "explanation": "A visualized CBD stone with jaundice is high risk for choledocholithiasis and warrants ERCP, which is both diagnostic and therapeutic. HIDA does not evaluate CBD stones."
+  },
+  {
+   "id": "q_12f1d623",
+   "topics": [
+    "Abdominal Ultrasound: Liver, Spleen & Kidney Pathology"
+   ],
+   "q": "A 45-year-old obese woman has elevated ALT and no alcohol use. Which ultrasound finding supports hepatic steatosis?",
+   "options": {
+    "A": "Diffusely increased liver echogenicity relative to the renal cortex",
+    "B": "Hypoechoic liver relative to the renal cortex",
+    "C": "Multiple anechoic thin-walled lesions",
+    "D": "Nodular liver contour with coarse echotexture"
+   },
+   "correct": "A",
+   "explanation": "Fatty liver appears diffusely bright (hyperechoic) compared with the renal cortex, with possible poor visualization of deep structures. Nodular contour with coarse texture suggests cirrhosis."
+  },
+  {
+   "id": "q_cbfb13f8",
+   "topics": [
+    "Abdominal Ultrasound: Liver, Spleen & Kidney Pathology"
+   ],
+   "q": "A 58-year-old man with cirrhosis has splenomegaly and ascites. Which Doppler finding is most specific for portal hypertension?",
+   "options": {
+    "A": "Hepatofugal (reversed) flow in the portal vein",
+    "B": "Hepatopetal flow in the portal vein",
+    "C": "Portal vein diameter of 10 mm",
+    "D": "Triphasic hepatic vein waveform"
+   },
+   "correct": "A",
+   "explanation": "Reversed portal flow reflects severe portal hypertension. Hepatopetal flow, a triphasic hepatic vein waveform, and a portal vein under 13 mm are normal."
+  },
+  {
+   "id": "q_07258db1",
+   "topics": [
+    "Abdominal Ultrasound: Liver, Spleen & Kidney Pathology"
+   ],
+   "q": "A 35-year-old woman with tuberous sclerosis has bilateral renal masses that are markedly hyperechoic on ultrasound. What is the most likely diagnosis?",
+   "options": {
+    "A": "Oncocytoma",
+    "B": "Renal cell carcinoma",
+    "C": "Angiomyolipoma",
+    "D": "Simple renal cyst"
+   },
+   "correct": "C",
+   "explanation": "Fat-containing hyperechoic renal masses in tuberous sclerosis are angiomyolipomas (fat, vessels, smooth muscle); large lesions risk hemorrhage. Simple cysts are anechoic, and RCC is usually heterogeneous."
+  },
+  {
+   "id": "q_c105ef6c",
+   "topics": [
+    "Renal Ultrasound: Hydronephrosis & Renal Cysts"
+   ],
+   "q": "A 30-year-old man has colicky flank pain and hematuria. Ultrasound shows moderate hydronephrosis without a visible stone. Which study is most sensitive for detecting the stone?",
+   "options": {
+    "A": "Plain abdominal radiograph",
+    "B": "Noncontrast CT of the abdomen and pelvis",
+    "C": "IV pyelography",
+    "D": "Doppler ultrasound of the renal arteries"
+   },
+   "correct": "B",
+   "explanation": "Noncontrast CT has the highest sensitivity and specificity for ureteral stones. Ultrasound can miss ureteral calculi, and radiographs miss radiolucent stones."
+  },
+  {
+   "id": "q_cd0778ba",
+   "topics": [
+    "Renal Ultrasound: Hydronephrosis & Renal Cysts"
+   ],
+   "q": "A 74-year-old man has weak stream, a palpable suprapubic mass, and creatinine 2.8 mg/dL. Ultrasound shows bilateral hydronephrosis and a distended bladder. What is the most likely cause?",
+   "options": {
+    "A": "Benign prostatic hyperplasia",
+    "B": "Bilateral renal stones",
+    "C": "Bilateral renal artery stenosis",
+    "D": "Retroperitoneal fibrosis"
+   },
+   "correct": "A",
+   "explanation": "Bilateral hydronephrosis with a distended bladder indicates bladder outlet obstruction, commonly from BPH. Bilateral ureteral stones are far less common."
+  },
+  {
+   "id": "q_21f8133a",
+   "topics": [
+    "Renal Ultrasound: Hydronephrosis & Renal Cysts"
+   ],
+   "q": "A 50-year-old man has an incidental 3 cm renal lesion on ultrasound that is anechoic with a thin imperceptible wall and posterior enhancement. What is the best management?",
+   "options": {
+    "A": "Partial nephrectomy",
+    "B": "Percutaneous biopsy",
+    "C": "No further imaging or intervention",
+    "D": "MRI every 6 months"
+   },
+   "correct": "C",
+   "explanation": "This is a simple cyst (Bosniak I), a benign finding that needs no follow-up. Biopsy or surgery is reserved for complex or solid lesions."
+  },
+  {
+   "id": "q_527acc09",
+   "topics": [
+    "Pelvic Ultrasound: Uterine, Ovarian & First Trimester OB"
+   ],
+   "q": "A 28-year-old woman has 6 weeks of amenorrhea, pelvic pain, and hCG of 4,000 mIU/mL. Transvaginal ultrasound shows an empty uterus and a 2 cm adnexal mass with peripheral vascularity. What is the most likely diagnosis?",
+   "options": {
+    "A": "Hemorrhagic corpus luteum",
+    "B": "Ectopic pregnancy",
+    "C": "Complete mole",
+    "D": "Early intrauterine pregnancy"
+   },
+   "correct": "B",
+   "explanation": "An hCG above the discriminatory zone with no intrauterine gestation and an adnexal ring-like mass indicates ectopic pregnancy. A normal early pregnancy would show a gestational sac."
+  },
+  {
+   "id": "q_97155df9",
+   "topics": [
+    "Pelvic Ultrasound: Uterine, Ovarian & First Trimester OB"
+   ],
+   "q": "A 22-year-old woman has sudden severe right pelvic pain with vomiting. Ultrasound shows a 6 cm enlarged right ovary with peripheral follicles and absent venous flow on Doppler. What is the next step?",
+   "options": {
+    "A": "Laparoscopy with detorsion",
+    "B": "Oral contraceptive therapy",
+    "C": "Repeat ultrasound in 6 weeks",
+    "D": "Methotrexate"
+   },
+   "correct": "A",
+   "explanation": "Suspected ovarian torsion is a surgical emergency needing laparoscopic detorsion to preserve the ovary. Doppler flow may be normal in torsion, so clinical suspicion drives action."
+  },
+  {
+   "id": "q_5e441adf",
+   "topics": [
+    "Pelvic Ultrasound: Uterine, Ovarian & First Trimester OB"
+   ],
+   "q": "A 24-year-old woman has vaginal bleeding, hyperemesis, and uterine size larger than dates; ultrasound shows a 'snowstorm' pattern with no fetus. What is the most likely karyotype?",
+   "options": {
+    "A": "46,XX of entirely paternal origin",
+    "B": "45,X",
+    "C": "69,XXY",
+    "D": "46,XX of maternal and paternal origin"
+   },
+   "correct": "A",
+   "explanation": "Complete hydatidiform mole is typically 46,XX from duplication of one sperm genome into an empty egg. Partial moles are triploid (69,XXY) and usually have fetal tissue."
+  },
+  {
+   "id": "q_51ccc139",
+   "topics": [
+    "FAST Exam (Point-of-Care): Free Fluid in Trauma"
+   ],
+   "q": "A 30-year-old man in a motor vehicle collision is hypotensive despite fluids. FAST shows free fluid in the hepatorenal space. What is the next step?",
+   "options": {
+    "A": "Observation with serial exams",
+    "B": "CT scan of the abdomen",
+    "C": "Emergent exploratory laparotomy",
+    "D": "Diagnostic peritoneal lavage"
+   },
+   "correct": "C",
+   "explanation": "A positive FAST in an unstable blunt trauma patient mandates immediate laparotomy. CT is reserved for hemodynamically stable patients."
+  },
+  {
+   "id": "q_da7a7b68",
+   "topics": [
+    "FAST Exam (Point-of-Care): Free Fluid in Trauma"
+   ],
+   "q": "In a supine trauma patient, which location is the most common site for free intraperitoneal fluid detected by FAST?",
+   "options": {
+    "A": "Retroperitoneum",
+    "B": "Splenorenal space",
+    "C": "Hepatorenal space (Morison pouch)",
+    "D": "Lesser sac"
+   },
+   "correct": "C",
+   "explanation": "Morison pouch is the most dependent RUQ space in the supine position and the most common site of detectable free fluid. The retroperitoneum is not evaluated by FAST."
+  },
+  {
+   "id": "q_061ea605",
+   "topics": [
+    "FAST Exam (Point-of-Care): Free Fluid in Trauma"
+   ],
+   "q": "On extended FAST of a trauma patient with chest pain and dyspnea, which finding is most specific for pneumothorax?",
+   "options": {
+    "A": "B-lines",
+    "B": "Lung point",
+    "C": "Absent lung sliding",
+    "D": "A-lines"
+   },
+   "correct": "B",
+   "explanation": "The lung point, where sliding lung meets non-sliding lung, is specific for pneumothorax. Absent sliding is sensitive but occurs with mainstem intubation, and B-lines argue against pneumothorax."
+  },
+  {
+   "id": "q_77f5c049",
+   "topics": [
+    "Thyroid & Neck Ultrasound: TIRADS Classification"
+   ],
+   "q": "Which thyroid nodule is most suspicious for malignancy on ultrasound?",
+   "options": {
+    "A": "Solid hypoechoic taller-than-wide nodule with punctate echogenic foci",
+    "B": "Isoechoic nodule with smooth margins and a thin halo",
+    "C": "Spongiform nodule with multiple tiny cystic spaces",
+    "D": "Purely cystic nodule with comet-tail artifacts"
+   },
+   "correct": "A",
+   "explanation": "Solid composition, marked hypoechogenicity, taller-than-wide shape, and punctate echogenic foci (microcalcifications) carry high TI-RADS points. Spongiform and cystic comet-tail nodules are benign."
+  },
+  {
+   "id": "q_7c319e95",
+   "topics": [
+    "Thyroid & Neck Ultrasound: TIRADS Classification"
+   ],
+   "q": "A 45-year-old euthyroid woman has an incidental 1.8 cm nodule classified TR4 (moderately suspicious) by ACR TI-RADS. What is the next step?",
+   "options": {
+    "A": "Follow-up ultrasound in 1 year",
+    "B": "Total thyroidectomy",
+    "C": "Fine-needle aspiration",
+    "D": "Radioactive iodine ablation"
+   },
+   "correct": "C",
+   "explanation": "Under ACR TI-RADS, TR4 nodules of 1.5 cm or more undergo FNA. Surgery or radioiodine is not indicated before cytology."
+  },
+  {
+   "id": "q_3ec8e122",
+   "topics": [
+    "Thyroid & Neck Ultrasound: TIRADS Classification"
+   ],
+   "q": "A patient with papillary thyroid carcinoma has a lateral neck node. Which ultrasound feature most suggests metastasis?",
+   "options": {
+    "A": "Short-axis diameter of 4 mm with preserved hilum",
+    "B": "Cystic change with punctate calcifications",
+    "C": "Hilar vascularity with uniform cortex",
+    "D": "Oval shape with echogenic fatty hilum"
+   },
+   "correct": "B",
+   "explanation": "Cystic change, microcalcifications, round shape, and loss of the fatty hilum suggest metastatic papillary carcinoma. An oval node with echogenic hilum is reactive."
+  },
+  {
+   "id": "q_e2a4d74f",
+   "topics": [
+    "Breast Ultrasound: ACR BI-RADS Classification"
+   ],
+   "q": "A 55-year-old woman has a solid hypoechoic breast mass that is taller than wide with spiculated margins and posterior shadowing. What is the most appropriate BI-RADS category?",
+   "options": {
+    "A": "BI-RADS 3",
+    "B": "BI-RADS 5",
+    "C": "BI-RADS 4A",
+    "D": "BI-RADS 2"
+   },
+   "correct": "B",
+   "explanation": "A mass with these features is highly suggestive of malignancy (BI-RADS 5, 95% or greater) and needs tissue diagnosis. Lower categories imply benign or low-suspicion findings."
+  },
+  {
+   "id": "q_e495dcea",
+   "topics": [
+    "Breast Ultrasound: ACR BI-RADS Classification"
+   ],
+   "q": "A 38-year-old woman has a palpable breast lump. Ultrasound shows an oval, anechoic, circumscribed lesion with posterior enhancement. What is the best management?",
+   "options": {
+    "A": "Excisional biopsy",
+    "B": "Short-interval ultrasound at 6 months",
+    "C": "Routine screening, as this is a benign simple cyst",
+    "D": "Core needle biopsy"
+   },
+   "correct": "C",
+   "explanation": "A simple cyst is BI-RADS 2 (benign) and requires no intervention. Biopsy is reserved for complex or solid suspicious lesions."
+  },
+  {
+   "id": "q_1984ebcf",
+   "topics": [
+    "Breast Ultrasound: ACR BI-RADS Classification"
+   ],
+   "q": "A 24-year-old woman has a palpable mass. Ultrasound shows a 1.5 cm oval, circumscribed, hypoechoic solid mass wider than tall, consistent with a fibroadenoma. What is the best management?",
+   "options": {
+    "A": "Immediate wide excision",
+    "B": "Mastectomy",
+    "C": "Routine follow-up in 5 years",
+    "D": "Short-interval follow-up ultrasound in 6 months"
+   },
+   "correct": "D",
+   "explanation": "BI-RADS 3 (probably benign, under 2% malignancy risk) is managed with short-interval follow-up at about 6 months. Immediate surgery is not needed."
+  },
+  {
+   "id": "q_b06d518c",
+   "topics": [
+    "Vascular Doppler: DVT, Carotid Stenosis & Renal Artery Stenosis"
+   ],
+   "q": "A 55-year-old woman has a swollen left calf after surgery. Which duplex ultrasound finding is most reliable for diagnosing DVT?",
+   "options": {
+    "A": "Visible venous valves",
+    "B": "Increased venous flow velocity",
+    "C": "Phasic variation with respiration",
+    "D": "Failure of the vein to compress with probe pressure"
+   },
+   "correct": "D",
+   "explanation": "Noncompressibility of the vein is the most sensitive and specific sign of acute DVT, often with echogenic intraluminal thrombus. Phasic flow is normal."
+  },
+  {
+   "id": "q_bcf6b6c6",
+   "topics": [
+    "Vascular Doppler: DVT, Carotid Stenosis & Renal Artery Stenosis"
+   ],
+   "q": "A 68-year-old man had amaurosis fugax of the right eye. Duplex shows a right ICA peak systolic velocity of 280 cm/s. What is the most appropriate management?",
+   "options": {
+    "A": "Carotid endarterectomy",
+    "B": "Warfarin anticoagulation",
+    "C": "Observation with repeat duplex in 1 year",
+    "D": "Medical therapy alone with no revascularization"
+   },
+   "correct": "A",
+   "explanation": "A PSV above 230 cm/s indicates stenosis of 70% or more; symptomatic stenosis of 70 to 99% is treated with endarterectomy in addition to medical therapy. Observation would be appropriate only for asymptomatic, mild disease."
+  },
+  {
+   "id": "q_d865b8b0",
+   "topics": [
+    "Vascular Doppler: DVT, Carotid Stenosis & Renal Artery Stenosis"
+   ],
+   "q": "A 28-year-old woman has refractory hypertension and a 'string of beads' renal artery on angiography. Which Doppler finding distal to a hemodynamically significant stenosis is expected?",
+   "options": {
+    "A": "Reversed diastolic flow in the renal artery",
+    "B": "Sharp systolic upstroke with high amplitude",
+    "C": "Triphasic waveform with early systolic peak",
+    "D": "Tardus-parvus waveform in intrarenal arteries"
+   },
+   "correct": "D",
+   "explanation": "Distal to a significant renal artery stenosis, waveforms show a delayed, blunted systolic upstroke (tardus-parvus). Fibromuscular dysplasia is the cause in young women."
+  },
+  {
+   "id": "q_21bae8e4",
+   "topics": [
+    "Testicular Ultrasound: Torsion vs Epididymoorchitis"
+   ],
+   "q": "A 14-year-old boy presents with sudden severe left scrotal pain and nausea for 3 hours. The left testis is high-riding and the cremasteric reflex is absent. Color Doppler ultrasound is performed. Which finding best supports the most likely diagnosis?",
+   "options": {
+    "A": "Hypoechoic intratesticular mass with increased vascularity",
+    "B": "Increased flow in a thickened epididymis with a reactive hydrocele",
+    "C": "Dilated pampiniform plexus veins that enlarge with Valsalva",
+    "D": "Absent intratesticular color flow in an enlarged, heterogeneous testis"
+   },
+   "correct": "D",
+   "explanation": "Absent or markedly decreased intratesticular flow indicates testicular torsion, a surgical emergency. Increased epididymal flow suggests epididymo-orchitis, which presents with a gradual onset and a preserved cremasteric reflex."
+  },
+  {
+   "id": "q_dd9294a8",
+   "topics": [
+    "Nuclear Medicine: Technetium-99m & PET Tracers"
+   ],
+   "q": "Which mechanism explains why 18F-fluorodeoxyglucose (FDG) accumulates in metabolically active tumor cells on PET imaging?",
+   "options": {
+    "A": "It is incorporated into newly synthesized DNA during S phase",
+    "B": "It binds somatostatin receptors on the cell surface",
+    "C": "It is actively taken up by the sodium-iodide symporter",
+    "D": "It is phosphorylated by hexokinase and trapped intracellularly because it cannot proceed further in glycolysis"
+   },
+   "correct": "D",
+   "explanation": "FDG enters cells via glucose transporters and is phosphorylated to FDG-6-phosphate, which cannot be further metabolized and is trapped. Somatostatin receptor and sodium-iodide symporter uptake are mechanisms of other tracers, not FDG."
+  },
+  {
+   "id": "q_de337e74",
+   "topics": [
+    "PET/CT in Oncology: Staging, Response & Recurrence"
+   ],
+   "q": "A 24-year-old man completes chemotherapy for Hodgkin lymphoma. Post-treatment CT shows a residual 4-cm anterior mediastinal mass. FDG PET/CT shows uptake in the mass no higher than mediastinal blood pool. What is the best interpretation?",
+   "options": {
+    "A": "Partial response requiring immediate biopsy of the mass",
+    "B": "Progressive disease requiring salvage chemotherapy",
+    "C": "Nondiagnostic study because the mass is larger than 3 cm",
+    "D": "Complete metabolic response; the residual mass likely represents fibrotic tissue"
+   },
+   "correct": "D",
+   "explanation": "PET after therapy assesses metabolic activity rather than size, and a residual mass without significant FDG avidity usually reflects fibrosis or necrosis. Continued FDG avidity above background would suggest residual viable lymphoma."
+  },
+  {
+   "id": "q_5c1052cc",
+   "topics": [
+    "V/Q Scan for Pulmonary Embolism: PIOPED Criteria"
+   ],
+   "q": "A 34-year-old woman has acute pleuritic chest pain and dyspnea 10 days after a long flight. Chest radiograph is normal. V/Q scan shows multiple wedge-shaped peripheral perfusion defects in both lungs with normal ventilation. What is the best interpretation?",
+   "options": {
+    "A": "High probability for pulmonary embolism",
+    "B": "Findings consistent with lobar pneumonia",
+    "C": "Very low probability for pulmonary embolism",
+    "D": "Findings consistent with COPD"
+   },
+   "correct": "A",
+   "explanation": "Multiple segmental perfusion defects with preserved ventilation (mismatched defects) meet PIOPED criteria for high probability of PE. Matched ventilation and perfusion defects would instead suggest parenchymal disease such as COPD or pneumonia."
+  },
+  {
+   "id": "q_c6f58dae",
+   "topics": [
+    "DEXA Scan: Osteoporosis T-score & Z-score Interpretation"
+   ],
+   "q": "A 32-year-old woman with secondary amenorrhea and low body weight has a lumbar spine DEXA Z-score of -2.4. What is the most appropriate interpretation and next step?",
+   "options": {
+    "A": "Diagnosis of osteoporosis; start a bisphosphonate immediately",
+    "B": "Diagnosis of osteopenia; repeat DEXA in 10 years",
+    "C": "Normal bone density for a premenopausal woman; no further evaluation",
+    "D": "Bone density below the expected range for age; evaluate for secondary causes such as hypogonadism"
+   },
+   "correct": "D",
+   "explanation": "In premenopausal women, the Z-score is used, and a value of -2.0 or lower is below the expected range for age, prompting a search for secondary causes. Osteoporosis is not diagnosed by T-score in this group, and bisphosphonates are generally avoided in women of childbearing potential."
+  },
+  {
+   "id": "q_da7207a3",
+   "topics": [
+    "Fluoroscopy: Upper GI Series, Barium Enema & VCUG"
+   ],
+   "q": "A 5-day-old full-term infant has new bilious vomiting. An upper GI contrast series shows the duodenojejunal junction to the right of the spine with a corkscrew appearance of the proximal jejunum. What is the most appropriate next step?",
+   "options": {
+    "A": "Trial of acid suppression and formula change",
+    "B": "Observation with nasogastric decompression and repeat imaging in 24 hours",
+    "C": "Urgent surgical consultation for a Ladd procedure",
+    "D": "Barium enema for reduction"
+   },
+   "correct": "C",
+   "explanation": "These findings indicate malrotation with risk of midgut volvulus and bowel ischemia, which requires urgent surgery (Ladd procedure). Barium enema reduction is used for intussusception, not malrotation."
+  },
+  {
+   "id": "q_4c17948d",
+   "topics": [
+    "Interventional Radiology: CT/US-Guided Biopsy & Drainage"
+   ],
+   "q": "A 62-year-old man with diverticulitis has persistent fever and left lower quadrant pain despite 48 hours of IV antibiotics. CT shows a 5-cm pericolic abscess. He is hemodynamically stable without peritonitis. What is the best management?",
+   "options": {
+    "A": "CT-guided percutaneous drainage with continued antibiotics",
+    "B": "Emergency Hartmann procedure",
+    "C": "Immediate colonoscopy",
+    "D": "Antibiotics alone for 2 more weeks"
+   },
+   "correct": "A",
+   "explanation": "Diverticular abscesses larger than about 3 cm are treated with percutaneous drainage plus antibiotics in a stable patient. Colonoscopy is contraindicated during acute diverticulitis, and emergency surgery is reserved for peritonitis or failed drainage."
+  },
+  {
+   "id": "q_8c27dfa2",
+   "topics": [
+    "Interventional Radiology: TIPS, Embolization & Ablation"
+   ],
+   "q": "A 55-year-old man with alcohol-related cirrhosis undergoes TIPS for refractory ascites. Two weeks later he develops confusion and asterixis. Which mechanism best explains this complication?",
+   "options": {
+    "A": "Diversion of ammonia-rich portal blood directly into the systemic circulation",
+    "B": "Thrombosis of the hepatic artery",
+    "C": "Stent migration into the right atrium",
+    "D": "Increased hepatic synthesis of urea"
+   },
+   "correct": "A",
+   "explanation": "TIPS creates a portosystemic shunt, bypassing hepatic detoxification and precipitating hepatic encephalopathy. Reduced, not increased, hepatic urea synthesis occurs in advanced liver disease."
+  },
+  {
+   "id": "q_e578f95e",
+   "topics": [
+    "Interventional Radiology: Vascular Stenting & IVC Filter"
+   ],
+   "q": "A 70-year-old man is diagnosed with an acute proximal femoral DVT while hospitalized with active upper GI hemorrhage requiring transfusion. Anticoagulation is contraindicated. What is the most appropriate intervention?",
+   "options": {
+    "A": "Aspirin alone",
+    "B": "Systemic thrombolysis",
+    "C": "Therapeutic LMWH",
+    "D": "Retrievable IVC filter placement"
+   },
+   "correct": "D",
+   "explanation": "An IVC filter is indicated for acute proximal DVT or PE when anticoagulation is absolutely contraindicated, and a retrievable filter should be removed once the contraindication resolves. Heparin and thrombolysis would worsen the active bleeding."
+  },
+  {
+   "id": "q_e17aa797",
+   "topics": [
+    "Pediatric Radiology: Developmental Considerations & Dose Reduction"
+   ],
+   "q": "A 7-year-old boy has 18 hours of periumbilical pain migrating to the right lower quadrant with fever and anorexia. Following the ALARA principle, which is the most appropriate initial imaging study?",
+   "options": {
+    "A": "Technetium-99m scintigraphy",
+    "B": "Graded-compression abdominal ultrasound",
+    "C": "Plain abdominal radiograph",
+    "D": "Contrast-enhanced abdominal CT"
+   },
+   "correct": "B",
+   "explanation": "Ultrasound is the preferred first-line study for suspected appendicitis in children because it avoids ionizing radiation, to which children are more sensitive. CT is reserved for equivocal ultrasound results."
+  },
+  {
+   "id": "q_21021743",
+   "topics": [
+    "Neuroradiology: Aneurysm Coiling vs Clipping, AVM"
+   ],
+   "q": "A 52-year-old woman has a subarachnoid hemorrhage from a ruptured 6-mm basilar tip aneurysm. Which is the most appropriate definitive treatment?",
+   "options": {
+    "A": "Microsurgical clipping via craniotomy",
+    "B": "Endovascular coiling",
+    "C": "Nimodipine alone with observation",
+    "D": "Stereotactic radiosurgery"
+   },
+   "correct": "B",
+   "explanation": "Posterior circulation aneurysms are difficult to reach surgically, and coiling is preferred; ISAT showed better outcomes with coiling for suitable ruptured aneurysms. Nimodipine reduces vasospasm-related ischemia but does not secure the aneurysm."
+  },
+  {
+   "id": "q_45a13ccc",
+   "topics": [
+    "Cross-Sectional Anatomy: CT & MRI Correlation"
+   ],
+   "q": "On axial contrast-enhanced CT of the upper abdomen, the portal vein is seen forming posterior to the pancreatic neck. Which two veins join to form it?",
+   "options": {
+    "A": "Inferior mesenteric vein and left gastric vein",
+    "B": "Superior mesenteric vein and splenic vein",
+    "C": "Superior mesenteric vein and inferior mesenteric vein",
+    "D": "Splenic vein and left renal vein"
+   },
+   "correct": "B",
+   "explanation": "The portal vein forms from the confluence of the SMV and splenic vein behind the pancreatic neck. The IMV usually drains into the splenic vein or SMV rather than forming the portal vein itself."
+  },
+  {
+   "id": "q_dff74ee2",
+   "topics": [
+    "AI & Machine Learning Applications in Radiology"
+   ],
+   "q": "An AI algorithm for detecting lung nodules has 95% sensitivity and 90% specificity. It is deployed in a screening population where nodule prevalence is 1%. Which result is expected?",
+   "options": {
+    "A": "High positive predictive value with low negative predictive value",
+    "B": "Positive predictive value equal to the prevalence",
+    "C": "Low positive predictive value with high negative predictive value",
+    "D": "Low positive and negative predictive values"
+   },
+   "correct": "C",
+   "explanation": "At 1% prevalence, false positives (about 99 per 1000) greatly outnumber true positives (about 9.5), so PPV is only around 8%, while NPV remains above 99%. Predictive values depend on prevalence, unlike sensitivity and specificity."
+  }
+ ]
+}

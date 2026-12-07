@@ -1,0 +1,722 @@
+{
+ "specialty": "Physiology",
+ "questions": [
+  {
+   "id": "q_8f690ec7",
+   "topics": [],
+   "q": "A patient with metabolic alkalosis is hypoventilating. PaO2 is 58 mmHg. Giving 100% O2 corrects hypoxia but does not change ventilation. What is the primary stimulus for breathing in this patient?",
+   "options": {
+    "A": "Central chemoreceptors responding to CO2",
+    "B": "Peripheral chemoreceptors responding to hypoxia",
+    "C": "Pulmonary stretch receptors",
+    "D": "J-receptors"
+   },
+   "correct": "B",
+   "explanation": "In patients with severe COPD or chronic CO2 retention, central chemoreceptors become desensitised to CO2. Hypoxia via peripheral chemoreceptors (carotid/aortic bodies) becomes the primary respiratory drive — the 'hypoxic drive'."
+  },
+  {
+   "id": "q_cf3c4868",
+   "topics": [],
+   "q": "A 28-year-old woman at 32 weeks gestation is found to have fetal growth restriction. Umbilical artery Doppler shows absent end-diastolic flow. What does this indicate about placental vascular resistance?",
+   "options": {
+    "A": "Decreased resistance",
+    "B": "Normal resistance",
+    "C": "Markedly increased resistance",
+    "D": "Reversed blood flow"
+   },
+   "correct": "C",
+   "explanation": "Absent end-diastolic flow means placental vascular resistance is so high that forward flow ceases during diastole. This indicates severe uteroplacental insufficiency and fetal compromise."
+  },
+  {
+   "id": "q_1d287a23",
+   "topics": [],
+   "q": "A patient has a serum Na of 125 mEq/L, urine Na of 40 mEq/L, and urine osmolality of 450 mOsm/kg. Volume status appears euvolaemic. What is the most likely cause?",
+   "options": {
+    "A": "Psychogenic polydipsia",
+    "B": "SIADH",
+    "C": "Hypothyroidism",
+    "D": "Adrenal insufficiency"
+   },
+   "correct": "B",
+   "explanation": "SIADH: euvolaemic hyponatraemia with concentrated urine (Uosm >100 and UNa >20) inappropriately. Psychogenic polydipsia causes dilute urine. Hypothyroidism and adrenal insufficiency are also causes but less classic for this pattern."
+  },
+  {
+   "id": "q_31b1f04f",
+   "topics": [
+    "Cardiac Output: Heart Rate & Stroke Volume Regulation"
+   ],
+   "q": "A 70-year-old man with aortic stenosis has a cardiac output of 4 L/min, heart rate of 80, and aortic valve area of 0.8 cm². During exercise his cardiac output fails to increase. Which physiological mechanism explains this?",
+   "options": {
+    "A": "Decreased preload",
+    "B": "Fixed obstruction preventing increase in stroke volume",
+    "C": "Baroreceptor reflex",
+    "D": "Negative Bowditch effect"
+   },
+   "correct": "B",
+   "explanation": "Severe aortic stenosis creates a fixed outflow obstruction. The LV cannot increase stroke volume adequately with exercise because the narrow valve limits flow regardless of contractility increase.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_700a0c50",
+   "topics": [],
+   "q": "A climbing student on Mount Everest at altitude has a PaO2 of 38 mmHg. His 2,3-DPG levels are elevated. What effect does this have on the O2-haemoglobin dissociation curve?",
+   "options": {
+    "A": "Shifts left, increases O2 affinity",
+    "B": "Shifts right, decreases O2 affinity",
+    "C": "No change in curve position",
+    "D": "Shifts left at tissues only"
+   },
+   "correct": "B",
+   "explanation": "Elevated 2,3-DPG shifts the O2-Hb dissociation curve right (decreases O2 affinity of Hb), facilitating O2 unloading to tissues — an adaptive response at altitude."
+  },
+  {
+   "id": "q_d395e7f0",
+   "topics": [],
+   "q": "A patient has a forced expiratory volume in 1 second (FEV1) of 2.0 L and a forced vital capacity (FVC) of 2.5 L. FEV1/FVC ratio is 80%. TLC is reduced. What pattern do these results represent?",
+   "options": {
+    "A": "Obstructive (e.g. COPD, asthma)",
+    "B": "Restrictive (e.g. pulmonary fibrosis, neuromuscular disease)",
+    "C": "Mixed obstructive and restrictive",
+    "D": "Normal"
+   },
+   "correct": "B",
+   "explanation": "Restrictive pattern: FEV1/FVC ≥70% (normal or high), FVC reduced, TLC reduced. Causes: pulmonary fibrosis, pleural effusion, obesity, neuromuscular weakness. Obstructive: FEV1/FVC <70%, FVC normal or mildly reduced, TLC normal or increased. DLCO: reduced in fibrosis and emphysema (alveolar surface area loss)."
+  },
+  {
+   "id": "q_36a25cda",
+   "topics": [
+    "Cardiac Output: Heart Rate & Stroke Volume Regulation"
+   ],
+   "q": "During exercise, cardiac output increases from 5 to 20 L/min. Which compensatory mechanism increases heart rate AND stroke volume?",
+   "options": {
+    "A": "Bainbridge reflex + Frank-Starling mechanism",
+    "B": "Bezold-Jarisch reflex only",
+    "C": "Cushing's reflex",
+    "D": "Chemoreceptor reflex only"
+   },
+   "correct": "A",
+   "explanation": "During exercise: increased venous return → Bainbridge reflex (atrial stretch receptors → SNS → increased HR) + Frank-Starling mechanism (increased preload → increased EDV → increased SV). Catecholamines increase HR and contractility (positive chronotropy and inotropy). Cardiac output = HR × SV.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_725ea8a7",
+   "topics": [],
+   "q": "A patient is given acetazolamide (carbonic anhydrase inhibitor). This drug blocks HCO3- reabsorption in the proximal tubule. What acid-base disorder results?",
+   "options": {
+    "A": "Metabolic alkalosis",
+    "B": "Metabolic acidosis (normal anion gap — hyperchloraemic)",
+    "C": "Respiratory acidosis",
+    "D": "Respiratory alkalosis"
+   },
+   "correct": "B",
+   "explanation": "Acetazolamide inhibits carbonic anhydrase → less HCO3- reabsorbed in PCT → urinary HCO3- loss → metabolic acidosis. Anion gap is normal (hyperchloraemic) because Cl- reabsorption compensates. Used for glaucoma (reduces aqueous humour), altitude sickness, idiopathic intracranial hypertension, and as a diuretic."
+  },
+  {
+   "id": "q_b55300ef",
+   "topics": [],
+   "q": "In a patient with severe vomiting (pyloric stenosis equivalent), which blood gas finding is expected?",
+   "options": {
+    "A": "pH 7.25, pCO2 30, HCO3 12 — metabolic acidosis",
+    "B": "pH 7.55, pCO2 48, HCO3 38 — metabolic alkalosis with respiratory compensation",
+    "C": "pH 7.35, pCO2 60, HCO3 32 — respiratory acidosis with compensation",
+    "D": "pH 7.48, pCO2 28, HCO3 20 — respiratory alkalosis"
+   },
+   "correct": "B",
+   "explanation": "Vomiting: loss of HCl → rise in HCO3- (metabolic alkalosis). Respiratory compensation: hypoventilation (↑pCO2) to retain CO2 and lower pH slightly. Hypokalaemia and hypochloraemia accompany. Paradoxical aciduria: kidney excretes H+ to conserve K+ even in alkalosis."
+  },
+  {
+   "id": "q_a038bdf7",
+   "topics": [
+    "Cardiac Output: Heart Rate & Stroke Volume Regulation"
+   ],
+   "q": "What is the Fick principle and how is it used to calculate cardiac output?",
+   "options": {
+    "A": "CO = Heart rate × Blood pressure",
+    "B": "CO = Oxygen consumption / (Arteriovenous O2 content difference)",
+    "C": "CO = Mean arterial pressure / Systemic vascular resistance",
+    "D": "CO = Stroke volume × Ejection fraction"
+   },
+   "correct": "B",
+   "explanation": "Fick principle: CO = VO2 / (CaO2 - CvO2). VO2 = oxygen consumption (mL/min); CaO2 - CvO2 = arteriovenous O2 content difference. In clinical practice, thermodilution (pulmonary artery catheter) or echocardiography is used. Fick is the gold standard reference. Normal CO = 5 L/min; cardiac index = CO/BSA (normal 2.5-4 L/min/m²).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_6bfe64b9",
+   "topics": [],
+   "q": "A sprinter runs a 100m race anaerobically. Which is the PRIMARY energy source for the first 10 seconds?",
+   "options": {
+    "A": "Glycogen via anaerobic glycolysis",
+    "B": "Phosphocreatine (PCr) hydrolysis via creatine kinase",
+    "C": "Fat oxidation (beta-oxidation)",
+    "D": "Gluconeogenesis"
+   },
+   "correct": "B",
+   "explanation": "Energy systems in order of activation: 1) PCr (immediate, 0-10s) → 2) Anaerobic glycolysis (10s-2min, lactic acid production) → 3) Aerobic oxidation (>2min, fat + glucose). PCr stores ATP rapidly via creatine kinase (PCr + ADP → Cr + ATP). PCr stores exhausted within 10-15 seconds. Sprints primarily rely on PCr, then anaerobic glycolysis."
+  },
+  {
+   "id": "q_2e5ca8b9",
+   "topics": [],
+   "q": "In the baroreceptor reflex, a sudden drop in blood pressure leads to which sequence of events?",
+   "options": {
+    "A": "Increased carotid sinus firing → decreased SNS → decreased HR",
+    "B": "Decreased carotid sinus firing → increased SNS outflow → increased HR, increased SV, vasoconstriction",
+    "C": "Increased vagal tone → bradycardia → hypertension",
+    "D": "Decreased renin release → decreased angiotensin II → vasodilation"
+   },
+   "correct": "B",
+   "explanation": "Baroreceptor reflex: drop in BP → decreased stretch of carotid sinus/aortic arch → decreased afferent firing in CN IX/X → NTS → decreased vagal tone + increased SNS → HR up, SV up, vasoconstriction → BP restored. Rapid reflex (seconds). RAAS response is slower (minutes-hours)."
+  },
+  {
+   "id": "q_08a2586e",
+   "topics": [],
+   "q": "What is the significance of the 'P50' of the oxygen-haemoglobin dissociation curve?",
+   "options": {
+    "A": "The pO2 at which haemoglobin is 100% saturated",
+    "B": "The partial pressure of O2 at which haemoglobin is 50% saturated (normally ~3.5 kPa/26 mmHg)",
+    "C": "The O2 content of fully saturated blood",
+    "D": "The pH at which haemoglobin releases O2"
+   },
+   "correct": "B",
+   "explanation": "P50: pO2 at which Hb is 50% saturated. Normal P50 = 3.5 kPa (26 mmHg). Right shift (increased P50 = decreased O2 affinity = more O2 released): acidosis, hypercapnia, fever, 2,3-DPG (Bohr effect). Left shift (decreased P50 = increased O2 affinity = less O2 released): alkalosis, hypothermia, fetal Hb, low 2,3-DPG, CO poisoning."
+  },
+  {
+   "id": "q_1f356b7e",
+   "topics": [],
+   "q": "A patient has FEV1/FVC 0.58 and reduced TLC. What ventilatory pattern is this?",
+   "options": {
+    "A": "Obstructive",
+    "B": "Restrictive — FEV1/FVC normal/high, reduced FVC and TLC. Causes: pulmonary fibrosis, obesity, neuromuscular disease",
+    "C": "Mixed",
+    "D": "Normal"
+   },
+   "correct": "B",
+   "explanation": "Restrictive pattern: FEV1/FVC ≥70%, reduced FVC, reduced TLC. Obstructive: FEV1/FVC <70%, TLC normal or increased."
+  },
+  {
+   "id": "q_bacf425c",
+   "topics": [],
+   "q": "IV calcium gluconate is given for hyperkalaemia with peaked T waves. Its primary mechanism?",
+   "options": {
+    "A": "Shifts potassium into cells",
+    "B": "Stabilises cardiac membrane (raises threshold potential) — does NOT lower serum K+; onset 1-3 minutes",
+    "C": "Excretes potassium through kidneys",
+    "D": "Inhibits aldosterone"
+   },
+   "correct": "B",
+   "explanation": "Calcium gluconate: membrane stabiliser. Raises threshold potential protecting cardiac myocytes. Does NOT lower serum K+. K+-lowering: insulin+dextrose, salbutamol, bicarbonate (if acidosis), resonium, dialysis."
+  },
+  {
+   "id": "q_29f9269f",
+   "topics": [],
+   "q": "VO2 max in trained athletes is primarily limited by which factor?",
+   "options": {
+    "A": "Mitochondrial density",
+    "B": "Maximal cardiac output — the central cardiovascular limitation (SV × HR × a-vO2 difference)",
+    "C": "Skeletal muscle mass",
+    "D": "Lung diffusing capacity"
+   },
+   "correct": "B",
+   "explanation": "VO2 max = max CO × max a-vO2 difference (Fick). In trained athletes the central cardiovascular limit is the primary determinant. Elite athletes achieve CO ~40 L/min."
+  },
+  {
+   "id": "q_081b38ab",
+   "topics": [],
+   "q": "Atropine is given for symptomatic bradycardia. Its mechanism?",
+   "options": {
+    "A": "Blocks alpha-1 adrenergic receptors",
+    "B": "Blocks muscarinic M2 receptors at the SA node — removes vagal tone, increases HR and AV conduction",
+    "C": "Stimulates beta-1 adrenergic receptors",
+    "D": "Blocks nicotinic receptors at neuromuscular junction"
+   },
+   "correct": "B",
+   "explanation": "Atropine: competitive muscarinic antagonist. M2 blockade at SA/AV nodes removes parasympathetic tone. Also: bronchodilation (M3), reduced secretions, mydriasis. Used for bradycardia, organophosphate poisoning, pre-medication."
+  },
+  {
+   "id": "q_09a33a69",
+   "topics": [],
+   "q": "What happens to 2,3-DPG levels in stored bank blood and what is the clinical consequence?",
+   "options": {
+    "A": "2,3-DPG increases, curve shifts right — better O2 delivery",
+    "B": "2,3-DPG depletes → curve shifts left → Hb holds O2 tightly → impaired O2 unloading to tissues (transfusion paradox)",
+    "C": "No change during storage",
+    "D": "Curve shifts right due to temperature increase"
+   },
+   "correct": "B",
+   "explanation": "Stored blood: 2,3-DPG depletes within 1-2 weeks at 4°C → left-shifted curve → O2 not released efficiently to tissues. 2,3-DPG regenerates within 24-48h post-transfusion in the recipient."
+  },
+  {
+   "id": "q_aa02d492",
+   "topics": [],
+   "q": "Why does cortisol cause hypertension and hypokalaemia at high concentrations in Cushing's syndrome?",
+   "options": {
+    "A": "Cortisol directly acts like renin",
+    "B": "Overwhelms 11β-HSD2 (which normally inactivates cortisol in mineralocorticoid target cells) → cortisol activates mineralocorticoid receptors → Na+ retention, K+ loss",
+    "C": "Cortisol is converted to aldosterone peripherally",
+    "D": "Cortisol blocks aldosterone receptors"
+   },
+   "correct": "B",
+   "explanation": "11β-HSD2 normally inactivates cortisol to cortisone in kidney and colon. In Cushing's, very high cortisol overwhelms this enzyme → pseudo-hyperaldosteronism. Same mechanism in liquorice excess and apparent mineralocorticoid excess (AME)."
+  },
+  {
+   "id": "q_dc3bffc2",
+   "topics": [],
+   "q": "During pregnancy, which haemodynamic change is most pronounced?",
+   "options": {
+    "A": "Blood pressure rises significantly due to placental demand",
+    "B": "Cardiac output increases 30-50% (increased SV and HR); SVR falls from progesterone-mediated vasodilation; blood volume expands 40-50%",
+    "C": "Heart rate decreases in pregnancy",
+    "D": "SVR increases substantially by the third trimester"
+   },
+   "correct": "B",
+   "explanation": "Pregnancy: CO increases 30-50% by week 32, plasma volume expands 40-50% (dilutional anaemia), SVR falls. BP falls slightly in second trimester. Pre-existing cardiac disease (mitral stenosis, pulmonary hypertension) is especially dangerous in pregnancy."
+  },
+  {
+   "id": "q_406cfb86",
+   "topics": [],
+   "q": "What does the Fick principle calculate in cardiovascular physiology?",
+   "options": {
+    "A": "Systemic vascular resistance",
+    "B": "Cardiac output = oxygen consumption divided by arteriovenous O2 content difference",
+    "C": "Stroke volume only",
+    "D": "Coronary perfusion pressure"
+   },
+   "correct": "B",
+   "explanation": "Fick principle: CO = VO2 / (CaO2 - CvO2). Gold standard for CO measurement. In clinical practice: thermodilution (PAC) or echocardiography. Normal CO = 5 L/min; CI = CO/BSA (normal 2.5-4 L/min/m²)."
+  },
+  {
+   "id": "q_c7d3bdcd",
+   "topics": [
+    "Cell Membrane: Transport Mechanisms & Ion Channels"
+   ],
+   "q": "A 6-month-old boy has watery, acidic diarrhea and failure to thrive that begins with any feeding containing glucose or galactose and resolves when fructose-based formula is used. Defective absorption of glucose and galactose across the apical enterocyte membrane is due to a defect in which transport mechanism?",
+   "options": {
+    "A": "Secondary active transport via SGLT1 coupled to Na+",
+    "B": "Simple diffusion through the lipid bilayer",
+    "C": "Facilitated diffusion via GLUT5",
+    "D": "Primary active transport via Na+/K+-ATPase"
+   },
+   "correct": "A",
+   "explanation": "Glucose and galactose enter enterocytes by SGLT1, a secondary active symporter driven by the Na+ gradient maintained by the basolateral Na+/K+-ATPase. GLUT5 transports fructose by facilitated diffusion, and the ATPase itself is not the glucose carrier."
+  },
+  {
+   "id": "q_72cf89ae",
+   "topics": [
+    "Resting Membrane Potential & Action Potentials"
+   ],
+   "q": "During the rapid upstroke (phase 0) of a nerve action potential, which change in membrane conductance is primarily responsible?",
+   "options": {
+    "A": "Increased K+ conductance through voltage-gated channels",
+    "B": "Decreased Cl- conductance",
+    "C": "Increased Na+ conductance through voltage-gated channels",
+    "D": "Increased Ca2+ conductance through L-type channels"
+   },
+   "correct": "C",
+   "explanation": "Depolarization in neuronal and skeletal muscle action potentials results from opening of voltage-gated Na+ channels, driving the membrane toward ENa. K+ conductance increases later and causes repolarization; L-type Ca2+ channels underlie the plateau in cardiac myocytes."
+  },
+  {
+   "id": "q_ea40f7e3",
+   "topics": [
+    "Homeostasis & Negative/Positive Feedback Loops"
+   ],
+   "q": "Which of the following physiologic processes is an example of positive feedback?",
+   "options": {
+    "A": "Rising oxytocin release as uterine cervical stretch increases during labor",
+    "B": "Insulin release falling as plasma glucose decreases",
+    "C": "Increased baroreceptor firing lowering heart rate after a rise in blood pressure",
+    "D": "Increased ADH secretion in response to elevated plasma osmolality"
+   },
+   "correct": "A",
+   "explanation": "Cervical stretch stimulates oxytocin release, which increases uterine contractions and further stretch, amplifying the response until delivery. The other options are negative feedback loops that restore a set point."
+  },
+  {
+   "id": "q_c87c2813",
+   "topics": [
+    "Cardiac Cycle: Systole, Diastole & Heart Sounds"
+   ],
+   "q": "A 24-year-old woman has a faint low-pitched sound heard best at the apex in early diastole, approximately 0.12-0.18 s after S2. Which event is responsible for this sound in a young healthy adult?",
+   "options": {
+    "A": "Closure of the aortic valve",
+    "B": "Atrial contraction against a stiff ventricle",
+    "C": "Rapid passive ventricular filling",
+    "D": "Closure of the mitral valve"
+   },
+   "correct": "C",
+   "explanation": "A physiologic S3 in young people reflects rapid early diastolic ventricular filling. S4 is caused by atrial contraction into a stiff ventricle, and S1 and S2 are caused by AV and semilunar valve closure respectively."
+  },
+  {
+   "id": "q_e78ab37a",
+   "topics": [
+    "Blood Pressure Regulation: Baroreceptors & RAAS"
+   ],
+   "q": "A 45-year-old man standing up quickly from a supine position feels lightheaded. Which immediate compensatory response occurs?",
+   "options": {
+    "A": "Decreased carotid sinus firing, increased sympathetic outflow and decreased vagal tone",
+    "B": "Decreased carotid sinus firing, increased vagal tone",
+    "C": "Increased carotid sinus firing, decreased vagal tone",
+    "D": "Increased carotid sinus firing, increased sympathetic outflow"
+   },
+   "correct": "A",
+   "explanation": "Standing lowers arterial pressure at the carotid sinus, reducing afferent firing via CN IX; the medullary response raises sympathetic outflow and withdraws parasympathetic tone, increasing heart rate and vascular resistance. Options with increased baroreceptor firing describe the response to hypertension."
+  },
+  {
+   "id": "q_ca26fcc9",
+   "topics": [
+    "Starling's Law of the Heart"
+   ],
+   "q": "In an isolated heart preparation, end-diastolic volume is increased while afterload and contractility remain constant. Which change would be expected?",
+   "options": {
+    "A": "Unchanged stroke volume because contractility is unchanged",
+    "B": "Decreased stroke volume due to reduced sarcomere overlap",
+    "C": "Decreased stroke volume due to increased afterload",
+    "D": "Increased stroke volume due to greater sarcomere length and Ca2+ sensitivity"
+   },
+   "correct": "D",
+   "explanation": "By the Frank-Starling mechanism, greater preload stretches sarcomeres toward optimal length, increasing Ca2+ sensitivity of troponin C and force of contraction, thus raising stroke volume. Contractility is a separate property that shifts the whole curve."
+  },
+  {
+   "id": "q_a0a2111f",
+   "topics": [
+    "Microcirculation & Capillary Exchange"
+   ],
+   "q": "A 7-year-old boy with nephrotic syndrome has periorbital and leg edema. Which change in Starling forces best explains the edema?",
+   "options": {
+    "A": "Increased capillary hydrostatic pressure",
+    "B": "Decreased capillary permeability",
+    "C": "Decreased plasma oncotic pressure",
+    "D": "Increased interstitial oncotic pressure due to lymphatic obstruction"
+   },
+   "correct": "C",
+   "explanation": "Urinary albumin loss lowers plasma oncotic pressure, reducing the force that retains fluid in capillaries, so net filtration increases and edema forms. Increased hydrostatic pressure is typical of heart failure or venous obstruction."
+  },
+  {
+   "id": "q_5adadca7",
+   "topics": [
+    "Respiratory Mechanics: Compliance, Resistance & Lung Volumes"
+   ],
+   "q": "A 68-year-old man with emphysema has increased total lung capacity and a barrel chest. Which change in lung mechanics explains the increased compliance in this disease?",
+   "options": {
+    "A": "Increased surfactant production",
+    "B": "Loss of elastic recoil from destruction of elastin",
+    "C": "Fibrosis of alveolar septa",
+    "D": "Increased surface tension in alveoli"
+   },
+   "correct": "B",
+   "explanation": "Emphysema destroys alveolar walls and elastin, reducing elastic recoil, so lung compliance rises and airways collapse on expiration. Fibrosis and increased surface tension decrease compliance."
+  },
+  {
+   "id": "q_60e118db",
+   "topics": [
+    "Pulmonary Gas Exchange: V/Q Ratio & Diffusion"
+   ],
+   "q": "A 30-year-old woman develops sudden dyspnea after a long flight. CT angiography shows a large pulmonary embolus occluding the right lower lobe artery. Which V/Q state exists in the affected region?",
+   "options": {
+    "A": "V/Q approaches zero",
+    "B": "V/Q approaches infinity",
+    "C": "V/Q approaches 1",
+    "D": "V/Q is unchanged at about 0.8"
+   },
+   "correct": "B",
+   "explanation": "Occlusion of perfusion with preserved ventilation produces dead space, with V/Q approaching infinity and alveolar gas approaching inspired air composition. Airway obstruction would cause shunt (V/Q approaching zero)."
+  },
+  {
+   "id": "q_9fd03343",
+   "topics": [
+    "Oxygen & Carbon Dioxide Transport in Blood"
+   ],
+   "q": "A patient with severe carbon monoxide poisoning has a normal PaO2. Which finding is expected?",
+   "options": {
+    "A": "Decreased O2 content and rightward shift of the oxyhemoglobin dissociation curve",
+    "B": "Normal O2 content and rightward shift of the curve",
+    "C": "Normal O2 content and leftward shift of the curve",
+    "D": "Decreased O2 content and leftward shift of the curve"
+   },
+   "correct": "D",
+   "explanation": "CO binds hemoglobin with about 200-fold the affinity of O2, lowering O2 saturation and content while PaO2 stays normal, and it shifts the curve left, impairing O2 unloading to tissues."
+  },
+  {
+   "id": "q_f98fdaf3",
+   "topics": [
+    "Acid-Base Balance: Buffer Systems & Compensation"
+   ],
+   "q": "A 22-year-old woman with type 1 diabetes has pH 7.20, HCO3- 10 mEq/L and a serum anion gap of 24. What is the expected respiratory compensation?",
+   "options": {
+    "A": "Renal excretion of bicarbonate",
+    "B": "Unchanged ventilation",
+    "C": "Hypoventilation raising PaCO2",
+    "D": "Hyperventilation lowering PaCO2"
+   },
+   "correct": "D",
+   "explanation": "In metabolic acidosis, peripheral and central chemoreceptors stimulate hyperventilation (Kussmaul breathing), lowering PaCO2 to partially restore pH. Hypoventilation would be seen in metabolic alkalosis."
+  },
+  {
+   "id": "q_c2c061aa",
+   "topics": [
+    "Renal Filtration: GFR, Tubular Reabsorption & Secretion"
+   ],
+   "q": "Constriction of the efferent arteriole by angiotensin II will have which effect on renal hemodynamics?",
+   "options": {
+    "A": "Increased GFR and decreased filtration fraction",
+    "B": "Increased GFR and increased filtration fraction",
+    "C": "Decreased GFR and decreased filtration fraction",
+    "D": "Decreased GFR and increased renal plasma flow"
+   },
+   "correct": "B",
+   "explanation": "Efferent constriction raises glomerular capillary hydrostatic pressure, increasing GFR, while reducing renal plasma flow; filtration fraction (GFR/RPF) therefore rises. Afferent constriction would lower both GFR and RPF."
+  },
+  {
+   "id": "q_6d290a50",
+   "topics": [
+    "Renal Concentration & Dilution of Urine"
+   ],
+   "q": "A 28-year-old man after head trauma has urine output of 10 L/day, urine osmolality 90 mOsm/kg and serum sodium 150 mEq/L. Urine osmolality rises after desmopressin. Which mechanism explains the response?",
+   "options": {
+    "A": "ADH increases aldosterone secretion",
+    "B": "ADH inserts aquaporin-2 channels into collecting duct principal cells",
+    "C": "ADH inhibits Na+-K+-2Cl- cotransporter in the thick ascending limb",
+    "D": "ADH increases GFR"
+   },
+   "correct": "B",
+   "explanation": "This is central diabetes insipidus; ADH acts on V2 receptors to increase cAMP and insert aquaporin-2 into the apical membrane, permitting water reabsorption. Loop diuretics, not ADH, inhibit NKCC2."
+  },
+  {
+   "id": "q_f5afde54",
+   "topics": [
+    "Fluid & Electrolyte Balance: Sodium, Potassium, Calcium"
+   ],
+   "q": "A 60-year-old woman on a thiazide diuretic has a serum calcium of 11.0 mg/dL. Which renal mechanism explains this effect?",
+   "options": {
+    "A": "Increased calcium reabsorption in the distal convoluted tubule",
+    "B": "Increased calcium secretion in the collecting duct",
+    "C": "Decreased calcium reabsorption in the proximal tubule",
+    "D": "Decreased calcium reabsorption in the thick ascending limb"
+   },
+   "correct": "A",
+   "explanation": "Thiazides block the Na+-Cl- cotransporter, lowering intracellular Na+ and enhancing Ca2+ reabsorption via the basolateral Na+/Ca2+ exchanger in the DCT. Loop diuretics reduce Ca2+ reabsorption in the thick ascending limb."
+  },
+  {
+   "id": "q_c2562433",
+   "topics": [
+    "Gastrointestinal Motility: Peristalsis & Segmentation"
+   ],
+   "q": "Between meals, a repeating cycle of strong contractions sweeps undigested material from the stomach to the colon. Which hormone initiates this activity?",
+   "options": {
+    "A": "Gastrin",
+    "B": "Cholecystokinin",
+    "C": "Motilin",
+    "D": "Secretin"
+   },
+   "correct": "C",
+   "explanation": "Motilin triggers the migrating motor complex during fasting, which clears the stomach and small intestine of residue. Gastrin, secretin and CCK function postprandially, and CCK slows gastric emptying."
+  },
+  {
+   "id": "q_0a4c4516",
+   "topics": [
+    "GI Secretion: Saliva, Gastric Acid, Bile, Pancreatic Enzymes"
+   ],
+   "q": "A patient taking an H2 receptor blocker would have decreased gastric acid secretion primarily by inhibiting which pathway?",
+   "options": {
+    "A": "Vagal ACh stimulation of M3 receptors on parietal cells",
+    "B": "Histamine stimulation of parietal cell cAMP production",
+    "C": "Somatostatin inhibition of G cells",
+    "D": "Gastrin stimulation of CCK-B receptors on parietal cells"
+   },
+   "correct": "B",
+   "explanation": "Histamine from ECL cells binds H2 receptors on parietal cells, raising cAMP and activating the H+/K+-ATPase; H2 blockers prevent this. ACh and gastrin act through separate Ca2+-dependent pathways."
+  },
+  {
+   "id": "q_cca5b17e",
+   "topics": [
+    "Digestion & Absorption: Carbohydrates, Proteins, Fats"
+   ],
+   "q": "A 35-year-old woman with chronic pancreatitis has steatorrhea and low vitamin levels. Which vitamin deficiency is expected as a result of fat malabsorption?",
+   "options": {
+    "A": "Vitamin K",
+    "B": "Vitamin C",
+    "C": "Folate",
+    "D": "Thiamine"
+   },
+   "correct": "A",
+   "explanation": "Fat malabsorption impairs absorption of fat-soluble vitamins A, D, E and K, so vitamin K deficiency may cause coagulopathy. Vitamin C, folate and thiamine are water-soluble."
+  },
+  {
+   "id": "q_2ea1c430",
+   "topics": [
+    "Synaptic Transmission & Neurotransmitters"
+   ],
+   "q": "At the neuromuscular junction, which event directly triggers vesicle fusion and acetylcholine release from the presynaptic terminal?",
+   "options": {
+    "A": "K+ efflux through voltage-gated channels",
+    "B": "Cl- influx through GABA-A receptors",
+    "C": "Na+ influx through ligand-gated channels",
+    "D": "Ca2+ influx through voltage-gated channels"
+   },
+   "correct": "D",
+   "explanation": "Depolarization opens presynaptic voltage-gated Ca2+ channels, and Ca2+ entry triggers SNARE-mediated vesicle fusion. Botulinum toxin cleaves SNARE proteins, blocking release."
+  },
+  {
+   "id": "q_0beb8b36",
+   "topics": [
+    "Somatosensory System: Mechanoreception, Pain, Temperature"
+   ],
+   "q": "A 50-year-old man has loss of pain and temperature sensation in the left arm and shoulder in a cape distribution with preserved vibration sense. Which tract carries pain and temperature, and where does it decussate?",
+   "options": {
+    "A": "Spinocerebellar tract, remaining ipsilateral",
+    "B": "Spinothalamic tract, decussating in the anterior white commissure near the level of entry",
+    "C": "Corticospinal tract, decussating in the pyramids",
+    "D": "Dorsal columns, decussating in the medulla"
+   },
+   "correct": "B",
+   "explanation": "Pain and temperature fibers synapse in the dorsal horn and cross via the anterior white commissure to ascend in the contralateral spinothalamic tract; bilateral cape loss with spared dorsal columns suggests syringomyelia. Dorsal columns carry vibration and cross in the medulla."
+  },
+  {
+   "id": "q_bfc9fb4f",
+   "topics": [
+    "Motor System: Upper & Lower Motor Neurons, Reflexes"
+   ],
+   "q": "A 65-year-old man has weakness with hyperreflexia, spasticity and an extensor plantar response after a stroke. Which finding indicates this is an upper motor neuron lesion rather than lower?",
+   "options": {
+    "A": "Hypotonia",
+    "B": "Fasciculations",
+    "C": "Marked muscle atrophy",
+    "D": "Positive Babinski sign"
+   },
+   "correct": "D",
+   "explanation": "A Babinski sign with spasticity and hyperreflexia indicates corticospinal tract damage. Fasciculations, early marked atrophy and hypotonia are lower motor neuron findings."
+  },
+  {
+   "id": "q_7bbdd39d",
+   "topics": [
+    "Skeletal Muscle Contraction: Cross-Bridge Cycle"
+   ],
+   "q": "After death, skeletal muscle becomes rigid (rigor mortis). Which cross-bridge cycle step is impaired?",
+   "options": {
+    "A": "Tropomyosin movement off the myosin-binding site",
+    "B": "Ca2+ binding to troponin C",
+    "C": "ATP binding to myosin to release it from actin",
+    "D": "Power stroke after phosphate release"
+   },
+   "correct": "C",
+   "explanation": "Without ATP, myosin heads cannot detach from actin, so cross-bridges stay locked in the rigor state. ATP is needed for detachment, whereas the power stroke occurs after Pi release."
+  },
+  {
+   "id": "q_c7ba25cb",
+   "topics": [
+    "Smooth Muscle Contraction & Regulation"
+   ],
+   "q": "Which mechanism triggers contraction in vascular smooth muscle?",
+   "options": {
+    "A": "Dephosphorylation of myosin light chain by phosphatase",
+    "B": "Ca2+ binding to tropomyosin directly",
+    "C": "Ca2+ binding to calmodulin and activation of myosin light-chain kinase",
+    "D": "Ca2+ binding to troponin C"
+   },
+   "correct": "C",
+   "explanation": "In smooth muscle, Ca2+-calmodulin activates myosin light-chain kinase, which phosphorylates myosin light chain and permits cross-bridge cycling. Smooth muscle lacks troponin."
+  },
+  {
+   "id": "q_bbc5d10c",
+   "topics": [
+    "Endocrine System: Hormone Classes & Signaling Mechanisms"
+   ],
+   "q": "Which hormone acts through an intracellular nuclear receptor rather than a cell surface receptor?",
+   "options": {
+    "A": "Cortisol",
+    "B": "Glucagon",
+    "C": "Insulin",
+    "D": "ACTH"
+   },
+   "correct": "A",
+   "explanation": "Steroid hormones like cortisol are lipophilic and bind intracellular receptors that alter gene transcription. Glucagon and ACTH signal via GPCRs, and insulin signals via a receptor tyrosine kinase."
+  },
+  {
+   "id": "q_18ca8f0e",
+   "topics": [
+    "Hypothalamic-Pituitary Axis"
+   ],
+   "q": "A 32-year-old woman has galactorrhea and amenorrhea. Which hypothalamic factor normally inhibits prolactin secretion?",
+   "options": {
+    "A": "Thyrotropin-releasing hormone",
+    "B": "GnRH",
+    "C": "Dopamine",
+    "D": "Somatostatin"
+   },
+   "correct": "C",
+   "explanation": "Prolactin is under tonic inhibition by hypothalamic dopamine, so pituitary stalk disruption or dopamine antagonists increase prolactin. TRH stimulates prolactin, and somatostatin inhibits GH and TSH."
+  },
+  {
+   "id": "q_2de5d3e5",
+   "topics": [
+    "Thyroid Hormone Synthesis & Action"
+   ],
+   "q": "Which enzyme catalyzes both iodide oxidation and coupling of iodotyrosines in thyroid hormone synthesis, and is inhibited by propylthiouracil?",
+   "options": {
+    "A": "Thyroid peroxidase",
+    "B": "Sodium-iodide symporter",
+    "C": "5'-deiodinase only",
+    "D": "Thyroglobulin protease"
+   },
+   "correct": "A",
+   "explanation": "Thyroid peroxidase oxidizes iodide, iodinates tyrosine residues on thyroglobulin and couples MIT and DIT; propylthiouracil and methimazole inhibit it. The NIS transports iodide into the cell."
+  },
+  {
+   "id": "q_9bbeac07",
+   "topics": [
+    "Adrenal Cortex & Medulla Hormones"
+   ],
+   "q": "A 40-year-old man has episodic headaches, palpitations and hypertension; a tumor of the adrenal medulla is found. Which enzyme converts norepinephrine to epinephrine in the medulla and depends on cortisol?",
+   "options": {
+    "A": "Tyrosine hydroxylase",
+    "B": "Catechol-O-methyltransferase",
+    "C": "Dopamine beta-hydroxylase",
+    "D": "Phenylethanolamine N-methyltransferase"
+   },
+   "correct": "D",
+   "explanation": "PNMT converts norepinephrine to epinephrine and is induced by high local cortisol from the adrenal cortex. Tyrosine hydroxylase is rate-limiting, and COMT degrades catecholamines."
+  },
+  {
+   "id": "q_3bf3668b",
+   "topics": [
+    "Glucose Regulation: Insulin & Glucagon"
+   ],
+   "q": "A healthy man fasts overnight. Which hormonal change maintains his plasma glucose?",
+   "options": {
+    "A": "Increased insulin stimulating hepatic glycogenolysis",
+    "B": "Decreased glucagon and increased gluconeogenesis",
+    "C": "Increased insulin and decreased glucagon",
+    "D": "Decreased insulin and increased glucagon stimulating hepatic glycogenolysis"
+   },
+   "correct": "D",
+   "explanation": "During fasting, low insulin and high glucagon promote hepatic glycogenolysis and gluconeogenesis, raising glucose output. Insulin promotes glucose uptake and storage."
+  },
+  {
+   "id": "q_f92decf1",
+   "topics": [
+    "Innate Immunity: Phagocytes, Complement, Natural Killer Cells"
+   ],
+   "q": "A 5-year-old boy has recurrent Neisseria meningitidis infections. Which complement component deficiency is most likely?",
+   "options": {
+    "A": "C1 esterase inhibitor",
+    "B": "C3",
+    "C": "C2 only",
+    "D": "C5-C9 (membrane attack complex)"
+   },
+   "correct": "D",
+   "explanation": "Deficiency of terminal components C5-C9 impairs formation of the membrane attack complex and predisposes to recurrent Neisseria infections. C3 deficiency causes severe recurrent pyogenic infections, and C1 inhibitor deficiency causes hereditary angioedema."
+  },
+  {
+   "id": "q_ec2e4936",
+   "topics": [
+    "Adaptive Immunity: B Cells, T Cells & Antibodies"
+   ],
+   "q": "Which immunoglobulin is the first produced in a primary immune response and is a potent activator of the classical complement pathway?",
+   "options": {
+    "A": "IgM",
+    "B": "IgG",
+    "C": "IgA",
+    "D": "IgE"
+   },
+   "correct": "A",
+   "explanation": "IgM is a pentamer produced first in primary responses, and it efficiently fixes complement. IgG predominates in secondary responses and crosses the placenta."
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+[
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Pulmonary Embolism Protocol & Clot Burden",
+  "q": "A 45-year-old woman, 5 days after hip surgery, has acute dyspnea, HR 112/min and SpO2 90%. CT pulmonary angiography shows a filling defect in the right main pulmonary artery. Which additional CT finding best indicates right ventricular strain?",
+  "options": {
+   "A": "Left atrial enlargement",
+   "B": "RV-to-LV diameter ratio greater than 1.0",
+   "C": "Ascending aortic dilation",
+   "D": "Enlarged pulmonary veins"
+  },
+  "correct": "B",
+  "explanation": "An RV:LV ratio above 1.0 on axial images, often with septal bowing toward the left, reflects acute RV pressure overload and predicts worse outcome. Left-sided chamber or aortic findings do not reflect right heart strain."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Pulmonary Embolism Protocol & Clot Burden",
+  "q": "A 38-year-old man with a deep vein thrombosis develops pleuritic chest pain and hemoptysis. CT pulmonary angiography shows a peripheral, pleural-based, wedge-shaped opacity with a segmental filling defect in the feeding artery. What does the opacity most likely represent?",
+  "options": {
+   "A": "Lobar bacterial pneumonia",
+   "B": "Aspiration pneumonitis",
+   "C": "Pulmonary infarction",
+   "D": "Round atelectasis"
+  },
+  "correct": "C",
+  "explanation": "A peripheral wedge-shaped pleural-based opacity distal to an occluded artery is a pulmonary infarct (Hampton hump equivalent on CT). Pneumonia is not wedge-shaped with an occluded feeding vessel."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Pulmonary Embolism Protocol & Clot Burden",
+  "q": "A 62-year-old man with an eGFR of 18 mL/min and a normal chest radiograph has suspected pulmonary embolism with intermediate pretest probability. Which imaging study is the most appropriate?",
+  "options": {
+   "A": "CT pulmonary angiography with iodinated contrast",
+   "B": "Pulmonary catheter angiography",
+   "C": "Chest MRI with gadolinium",
+   "D": "Ventilation-perfusion scan"
+  },
+  "correct": "D",
+  "explanation": "With a normal chest radiograph and no lung disease, V/Q scanning gives a reliable result without iodinated contrast, which is undesirable with severe renal impairment. Gadolinium is also avoided at this eGFR and MR is not first-line for PE."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Lung Nodule Assessment — Fleischner Society Guidelines",
+  "q": "A 45-year-old nonsmoking woman with no family history of lung cancer has an incidental single 4-mm solid pulmonary nodule on CT done for abdominal trauma. According to the Fleischner Society 2017 guidelines, what is the appropriate follow-up?",
+  "options": {
+   "A": "No routine follow-up",
+   "B": "CT at 3 months",
+   "C": "CT at 6-12 months",
+   "D": "PET/CT"
+  },
+  "correct": "A",
+  "explanation": "A single solid nodule under 6 mm in a low-risk patient needs no routine follow-up. More intensive work-up is reserved for larger nodules."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Lung Nodule Assessment — Fleischner Society Guidelines",
+  "q": "A 62-year-old man with a 20 pack-year smoking history has an incidental single 7-mm solid nodule in the right upper lobe on CT. Per Fleischner guidelines, what is the next step?",
+  "options": {
+   "A": "No follow-up needed",
+   "B": "CT at 6-12 months",
+   "C": "Immediate PET/CT",
+   "D": "CT-guided biopsy"
+  },
+  "correct": "B",
+  "explanation": "A single solid nodule of 6-8 mm warrants CT at 6-12 months, with a second CT at 18-24 months depending on risk. PET and biopsy are reserved for larger (over 8 mm) or suspicious nodules."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Lung Nodule Assessment — Fleischner Society Guidelines",
+  "q": "Which patient is NOT appropriately managed by the Fleischner Society 2017 guidelines for incidental pulmonary nodules?",
+  "options": {
+   "A": "A 60-year-old male smoker with an incidental 5-mm nodule on cardiac CT",
+   "B": "A 48-year-old nonsmoker with a 7-mm nodule found on CT for abdominal pain",
+   "C": "A 55-year-old woman with known breast cancer and a new lung nodule",
+   "D": "A 70-year-old woman with an incidental 6-mm ground-glass nodule"
+  },
+  "correct": "C",
+  "explanation": "The guidelines apply to incidental nodules in adults aged 35 and older without known primary cancer or immunosuppression. A nodule in a patient with known malignancy may be a metastasis and is managed oncologically."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Interstitial Lung Disease Patterns (UIP, NSIP, HP)",
+  "q": "A 68-year-old man has progressive exertional dyspnea, dry cough, bibasilar velcro crackles and clubbing. HRCT shows subpleural, basal-predominant reticulation with traction bronchiectasis and honeycombing. What is the most likely pattern and diagnosis?",
+  "options": {
+   "A": "Usual interstitial pneumonia (idiopathic pulmonary fibrosis)",
+   "B": "Nonspecific interstitial pneumonia",
+   "C": "Sarcoidosis",
+   "D": "Hypersensitivity pneumonitis"
+  },
+  "correct": "A",
+  "explanation": "Basal subpleural reticulation with honeycombing and traction bronchiectasis is the UIP pattern, diagnostic of IPF in the right clinical context. NSIP tends to show ground-glass opacity with subpleural sparing and little honeycombing."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Interstitial Lung Disease Patterns (UIP, NSIP, HP)",
+  "q": "A 45-year-old woman with systemic sclerosis has progressive dyspnea. HRCT shows bilateral basal ground-glass opacities and fine reticulation with sparing of the immediate subpleural lung and minimal honeycombing. Which pattern is most likely?",
+  "options": {
+   "A": "Usual interstitial pneumonia",
+   "B": "Cryptogenic organizing pneumonia",
+   "C": "Lymphoid interstitial pneumonia",
+   "D": "Nonspecific interstitial pneumonia"
+  },
+  "correct": "D",
+  "explanation": "Subpleural sparing with basal ground-glass and reticulation is characteristic of NSIP, the most common ILD pattern in systemic sclerosis. UIP shows prominent subpleural honeycombing."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Interstitial Lung Disease Patterns (UIP, NSIP, HP)",
+  "q": "A 50-year-old woman who keeps pigeons has chronic cough and dyspnea. HRCT shows upper- and mid-lung ground-glass centrilobular nodules. Which additional finding best supports hypersensitivity pneumonitis?",
+  "options": {
+   "A": "Basal subpleural honeycombing",
+   "B": "Perilymphatic nodules along fissures",
+   "C": "Mosaic attenuation with air trapping on expiratory images",
+   "D": "Bilateral hilar lymphadenopathy with calcification"
+  },
+  "correct": "C",
+  "explanation": "The three-density sign, with air trapping on expiration from small airway involvement, favors hypersensitivity pneumonitis. Perilymphatic nodules and hilar nodes suggest sarcoidosis; basal honeycombing suggests UIP."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Aortic Dissection & Aneurysm",
+  "q": "A 58-year-old hypertensive man has sudden tearing chest pain radiating to the back. CT angiography shows an intimal flap beginning in the ascending aorta and extending into the arch. What is the most appropriate definitive management?",
+  "options": {
+   "A": "Beta-blocker and blood pressure control alone",
+   "B": "Emergency open surgical repair",
+   "C": "Thoracic endovascular stent graft only",
+   "D": "Elective repair in 6 weeks"
+  },
+  "correct": "B",
+  "explanation": "Stanford type A dissection involves the ascending aorta and is a surgical emergency because of risk of rupture, tamponade and aortic regurgitation, with IV beta-blocker as a bridge. Medical therapy alone is for uncomplicated type B."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Aortic Dissection & Aneurysm",
+  "q": "A 66-year-old man with hypertension has severe back pain. Noncontrast CT shows crescentic high-attenuation thickening of the descending aortic wall with inward displacement of intimal calcification. CT angiography shows no intimal flap and no enhancement of the thickened wall. What is the diagnosis?",
+  "options": {
+   "A": "Intramural hematoma",
+   "B": "Classic aortic dissection with patent false lumen",
+   "C": "Penetrating atherosclerotic ulcer",
+   "D": "Takayasu arteritis"
+  },
+  "correct": "A",
+  "explanation": "A crescentic hyperattenuating, non-enhancing aortic wall without a flap is an intramural hematoma, part of the acute aortic syndromes. A penetrating ulcer shows a contrast-filled outpouching through the intima."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Chest: Aortic Dissection & Aneurysm",
+  "q": "A 72-year-old man who smokes has an asymptomatic 5.8-cm infrarenal abdominal aortic aneurysm on CT. What is the best management?",
+  "options": {
+   "A": "Repeat ultrasound in 12 months",
+   "B": "Beta-blocker therapy alone",
+   "C": "Elective repair",
+   "D": "Repeat CT in 3 years"
+  },
+  "correct": "C",
+  "explanation": "Repair is indicated for asymptomatic AAA of 5.5 cm or more in men, or for symptoms or rapid growth. Surveillance is for smaller aneurysms."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Appendicitis & Perforation",
+  "q": "On CT for suspected appendicitis, an appendix with an outer diameter above which threshold is generally considered abnormal when accompanied by wall enhancement and periappendiceal fat stranding?",
+  "options": {
+   "A": "3 mm",
+   "B": "6 mm",
+   "C": "10 mm",
+   "D": "15 mm"
+  },
+  "correct": "B",
+  "explanation": "An appendiceal diameter over 6 mm with mural hyperenhancement and periappendiceal inflammation supports acute appendicitis. Normal appendices are generally 6 mm or less."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Appendicitis & Perforation",
+  "q": "A 30-year-old man has 4 days of RLQ pain and fever. CT shows a 3.5-cm rim-enhancing periappendiceal collection with extraluminal gas and an appendicolith, with no free peritonitis. He is hemodynamically stable. What is the best initial management?",
+  "options": {
+   "A": "Outpatient oral antibiotics only",
+   "B": "Emergency colectomy",
+   "C": "Colonoscopy the same day",
+   "D": "IV antibiotics and percutaneous drainage"
+  },
+  "correct": "D",
+  "explanation": "A contained periappendiceal abscess from perforation in a stable patient is managed with antibiotics and percutaneous drainage, with consideration of interval appendectomy. Colonoscopy is not an acute step."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Appendicitis & Perforation",
+  "q": "A 26-week pregnant woman has RLQ pain and mild leukocytosis. Ultrasound is nondiagnostic. Which is the best next imaging study?",
+  "options": {
+   "A": "MRI abdomen without gadolinium",
+   "B": "CT abdomen and pelvis with contrast",
+   "C": "Plain abdominal radiograph",
+   "D": "Nuclear scan with labeled leukocytes"
+  },
+  "correct": "A",
+  "explanation": "MRI without gadolinium is the preferred next study in pregnancy after nondiagnostic ultrasound because it avoids ionizing radiation. Gadolinium is avoided in pregnancy."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Diverticulitis & Hinchey Classification",
+  "q": "A 58-year-old woman with LLQ pain and fever has CT showing sigmoid diverticulitis with a 6-cm abscess in the pelvis distant from the inflamed colon. What Hinchey stage is this?",
+  "options": {
+   "A": "Stage I",
+   "B": "Stage II",
+   "C": "Stage III",
+   "D": "Stage IV"
+  },
+  "correct": "B",
+  "explanation": "Hinchey II is a pelvic, distant intra-abdominal or retroperitoneal abscess. Stage III is purulent peritonitis and IV is feculent peritonitis."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Diverticulitis & Hinchey Classification",
+  "q": "A 70-year-old man has diffuse peritonitis, hypotension and CT showing sigmoid diverticulitis with free intraperitoneal air and fecal material throughout the abdomen (Hinchey IV). What is the best management?",
+  "options": {
+   "A": "Percutaneous CT-guided drainage",
+   "B": "Oral antibiotics as an outpatient",
+   "C": "Emergency laparotomy with Hartmann procedure",
+   "D": "Elective colonoscopy"
+  },
+  "correct": "C",
+  "explanation": "Feculent peritonitis requires emergency surgery, typically sigmoid resection with end colostomy (Hartmann). Percutaneous drainage is for localized abscesses."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Diverticulitis & Hinchey Classification",
+  "q": "A 62-year-old man has complicated sigmoid diverticulitis with an abscess, treated successfully with antibiotics and drainage. He has never had a colonoscopy. What is the best next step?",
+  "options": {
+   "A": "Colonoscopy 6-8 weeks after resolution",
+   "B": "No further evaluation",
+   "C": "Immediate colonoscopy during acute illness",
+   "D": "Annual CT surveillance"
+  },
+  "correct": "A",
+  "explanation": "Colonoscopy after recovery from complicated diverticulitis excludes underlying colorectal cancer, which can mimic it. It is delayed because of perforation risk during acute inflammation."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Renal & Ureteral Calculi (Non-contrast)",
+  "q": "A 55-year-old man with gout has colicky flank pain. Plain abdominal radiograph shows no stone, but noncontrast CT shows a 6-mm hyperdense stone in the right ureter. Which stone composition best explains the normal radiograph?",
+  "options": {
+   "A": "Calcium oxalate",
+   "B": "Struvite",
+   "C": "Uric acid",
+   "D": "Cystine"
+  },
+  "correct": "C",
+  "explanation": "Uric acid stones are radiolucent on plain film but dense on CT. Calcium oxalate and struvite are radiopaque; cystine is faintly opaque."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Renal & Ureteral Calculi (Non-contrast)",
+  "q": "On noncontrast CT, a 3-mm pelvic calcification is seen near the ureter. Which finding best suggests a ureteral calculus rather than a phlebolith?",
+  "options": {
+   "A": "Soft-tissue rim of edematous ureteral wall around the calcification",
+   "B": "Central lucency within the calcification",
+   "C": "Comet-tail of a tapering soft-tissue density",
+   "D": "Location lateral to the ischial spine"
+  },
+  "correct": "A",
+  "explanation": "The soft-tissue rim sign reflects ureteral wall edema around an impacted stone. Central lucency and a comet tail are signs of phleboliths."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Renal & Ureteral Calculi (Non-contrast)",
+  "q": "A 30-year-old woman has fever of 39 C, flank pain and WBC 20,000/uL. Noncontrast CT shows a 7-mm obstructing proximal ureteral stone with hydronephrosis and perinephric stranding. What is the most appropriate management?",
+  "options": {
+   "A": "Tamsulosin and outpatient observation",
+   "B": "Elective ureteroscopy next month",
+   "C": "Oral NSAIDs and hydration alone",
+   "D": "Urgent decompression with ureteral stent or nephrostomy"
+  },
+  "correct": "D",
+  "explanation": "An obstructing stone with infection is a urologic emergency requiring urgent drainage plus IV antibiotics. Definitive stone treatment is delayed until the infection resolves."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Liver Masses — HCC, Metastases, Hemangioma",
+  "q": "A 60-year-old man with hepatitis C cirrhosis has a 3-cm liver nodule showing arterial-phase hyperenhancement with washout on portal venous phase and an enhancing capsule. What is the most likely diagnosis?",
+  "options": {
+   "A": "Hemangioma",
+   "B": "Hepatocellular carcinoma",
+   "C": "Focal nodular hyperplasia",
+   "D": "Regenerative nodule"
+  },
+  "correct": "B",
+  "explanation": "Arterial hyperenhancement with washout and capsule in a cirrhotic liver is diagnostic of HCC (LI-RADS 5) without biopsy. Hemangiomas show peripheral nodular enhancement that fills in."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Liver Masses — HCC, Metastases, Hemangioma",
+  "q": "A 40-year-old woman has an incidental liver lesion that is very bright on T2. Dynamic contrast imaging shows peripheral discontinuous nodular enhancement that progressively fills in toward the center. What is the diagnosis?",
+  "options": {
+   "A": "Hemangioma",
+   "B": "Hepatocellular carcinoma",
+   "C": "Hepatic adenoma",
+   "D": "Hypovascular metastasis"
+  },
+  "correct": "A",
+  "explanation": "Peripheral nodular discontinuous enhancement with centripetal fill-in plus marked T2 hyperintensity is classic for hemangioma. It requires no treatment if asymptomatic."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Liver Masses — HCC, Metastases, Hemangioma",
+  "q": "Which primary tumor most commonly produces hypervascular liver metastases that enhance avidly in the arterial phase?",
+  "options": {
+   "A": "Colorectal adenocarcinoma",
+   "B": "Pancreatic ductal adenocarcinoma",
+   "C": "Neuroendocrine tumor",
+   "D": "Gastric adenocarcinoma"
+  },
+  "correct": "C",
+  "explanation": "Neuroendocrine tumors, renal cell carcinoma, melanoma and thyroid cancer give hypervascular metastases. Colorectal, pancreatic and gastric adenocarcinoma metastases are typically hypovascular."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Pancreatic Pathology",
+  "q": "A 48-year-old man with alcohol use disorder has severe pancreatitis for 10 days with fever. Contrast CT shows non-enhancing pancreatic parenchyma with small gas bubbles within the necrotic collection. What is the most likely diagnosis?",
+  "options": {
+   "A": "Sterile necrosis",
+   "B": "Pancreatic pseudocyst",
+   "C": "Pancreatic adenocarcinoma",
+   "D": "Infected pancreatic necrosis"
+  },
+  "correct": "D",
+  "explanation": "Gas within a necrotic collection in a febrile patient indicates infected necrosis, treated with antibiotics and delayed drainage or necrosectomy. A pseudocyst is a fluid collection with a defined wall, usually after 4 weeks."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Pancreatic Pathology",
+  "q": "A 66-year-old man has painless jaundice. CT shows a 3-cm hypoattenuating pancreatic head mass with dilated common bile and pancreatic ducts. Which CT finding most clearly makes the tumor unresectable?",
+  "options": {
+   "A": "Dilation of the pancreatic duct",
+   "B": "Encasement of the superior mesenteric artery greater than 180 degrees",
+   "C": "Biliary duct dilation",
+   "D": "Tumor size of 3 cm"
+  },
+  "correct": "B",
+  "explanation": "Arterial encasement of more than 180 degrees of the SMA or celiac axis denotes locally advanced, unresectable disease. Duct dilation and tumor size alone do not exclude resection."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Abdomen/Pelvis: Pancreatic Pathology",
+  "q": "A 55-year-old woman has an incidental pancreatic head lesion on CT composed of numerous tiny cysts forming a honeycomb with a central stellate scar and sunburst calcification. What is the most likely diagnosis?",
+  "options": {
+   "A": "Serous cystadenoma",
+   "B": "Mucinous cystic neoplasm",
+   "C": "Main-duct IPMN",
+   "D": "Pancreatic pseudocyst"
+  },
+  "correct": "A",
+  "explanation": "A microcystic honeycomb lesion with a central scar is serous cystadenoma, a benign tumor needing no resection if asymptomatic. Mucinous cystic neoplasms are macrocystic with ovarian-type stroma in the body or tail."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Angiography: Coronary, Pulmonary & Peripheral Vasculature",
+  "q": "A 50-year-old woman has atypical chest pain, a normal ECG and low-to-intermediate pretest probability of coronary disease. Which noninvasive test has the highest negative predictive value for excluding obstructive coronary artery disease?",
+  "options": {
+   "A": "Exercise treadmill ECG",
+   "B": "Resting echocardiography",
+   "C": "Coronary CT angiography",
+   "D": "Chest radiograph"
+  },
+  "correct": "C",
+  "explanation": "Coronary CTA has a very high negative predictive value for obstructive CAD in this population, making it useful to rule out disease. Treadmill ECG has lower accuracy."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Angiography: Coronary, Pulmonary & Peripheral Vasculature",
+  "q": "A patient is scheduled for coronary CT angiography with a heart rate of 82/min. Which pre-scan medication best reduces motion artifact?",
+  "options": {
+   "A": "Beta-blocker such as metoprolol",
+   "B": "Atropine",
+   "C": "Dobutamine",
+   "D": "Dipyridamole"
+  },
+  "correct": "A",
+  "explanation": "Beta-blockers slow the heart rate (target below about 60-65/min) to reduce motion artifact, often with sublingual nitroglycerin to dilate coronaries. Atropine and dobutamine increase heart rate."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Angiography: Coronary, Pulmonary & Peripheral Vasculature",
+  "q": "A 70-year-old diabetic man with claudication undergoes CT angiography of the lower extremities. Which limitation is most relevant to his infrapopliteal arteries?",
+  "options": {
+   "A": "Inability to image arteries below the knee",
+   "B": "Calcium blooming artifact overestimating stenosis",
+   "C": "Poor spatial resolution compared with duplex",
+   "D": "Inability to detect vessel occlusion"
+  },
+  "correct": "B",
+  "explanation": "Heavy vessel wall calcification causes blooming artifact that obscures the lumen and overestimates stenosis in small calcified distal arteries. CTA can readily detect occlusions and reaches the feet."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Physics: T1, T2, FLAIR, DWI & ADC Maps",
+  "q": "Which MRI sequence suppresses cerebrospinal fluid signal and is therefore most useful for detecting periventricular and cortical hyperintense lesions?",
+  "options": {
+   "A": "T1-weighted",
+   "B": "T2-weighted without suppression",
+   "C": "FLAIR",
+   "D": "Diffusion-weighted imaging"
+  },
+  "correct": "C",
+  "explanation": "FLAIR is a T2-weighted sequence with CSF nulled, so lesions near ventricles and sulci stand out. Conventional T2 shows CSF bright, obscuring them."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Physics: T1, T2, FLAIR, DWI & ADC Maps",
+  "q": "On unenhanced T1-weighted brain MRI, which finding appears hyperintense?",
+  "options": {
+   "A": "Subacute hematoma with extracellular methemoglobin",
+   "B": "Cerebrospinal fluid",
+   "C": "Vasogenic edema",
+   "D": "Acute hemorrhage with deoxyhemoglobin"
+  },
+  "correct": "A",
+  "explanation": "Methemoglobin is paramagnetic and shortens T1, so subacute blood is bright on T1. CSF and edema are dark on T1."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Physics: T1, T2, FLAIR, DWI & ADC Maps",
+  "q": "A brain lesion is bright on DWI and also bright on the ADC map. What does this indicate?",
+  "options": {
+   "A": "Acute infarction with restricted diffusion",
+   "B": "Acute hemorrhage",
+   "C": "Calcification",
+   "D": "T2 shine-through without restricted diffusion"
+  },
+  "correct": "D",
+  "explanation": "True restricted diffusion is bright on DWI and dark on ADC. A lesion bright on both has increased diffusion with T2 shine-through, as in vasogenic edema or chronic lesions."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Stroke DWI/ADC, T2 Hyperintensities & Enhancement",
+  "q": "A 70-year-old man had an ischemic stroke 10 days ago. MRI shows the lesion is still hyperintense on DWI but isointense on the ADC map. What explains this?",
+  "options": {
+   "A": "Hemorrhagic transformation",
+   "B": "ADC pseudonormalization in the subacute phase",
+   "C": "Reperfusion without infarction",
+   "D": "Acute lacunar infarct"
+  },
+  "correct": "B",
+  "explanation": "ADC falls within minutes, nadirs at a few days, then pseudonormalizes at around 1-2 weeks while DWI remains bright because of T2 shine-through. Hemorrhage would show susceptibility signal."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Tumor Characterization — Primary vs Metastatic",
+  "q": "A 62-year-old smoker has seizure. MRI shows multiple enhancing lesions at the gray-white junction, each with extensive surrounding vasogenic edema. What is the most likely diagnosis?",
+  "options": {
+   "A": "Glioblastoma",
+   "B": "Primary CNS lymphoma",
+   "C": "Metastases",
+   "D": "Multiple sclerosis"
+  },
+  "correct": "C",
+  "explanation": "Multiple enhancing lesions at the gray-white junction with disproportionate edema suggest hematogenous metastases, here likely from lung. Glioblastoma is usually solitary and infiltrates across white matter."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Multiple Sclerosis — McDonald Criteria & Lesion Location",
+  "q": "Which MRI findings satisfy dissemination in space under the 2017 McDonald criteria?",
+  "options": {
+   "A": "At least one T2 lesion in each of two of four areas: periventricular, cortical/juxtacortical, infratentorial, spinal cord",
+   "B": "Three or more periventricular lesions only",
+   "C": "Two juxtacortical lesions only",
+   "D": "Two brainstem lesions only"
+  },
+  "correct": "A",
+  "explanation": "DIS requires T2 lesions in at least two of four CNS locations. Multiple lesions in a single region do not satisfy it."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Multiple Sclerosis — McDonald Criteria & Lesion Location",
+  "q": "A 28-year-old woman presents with optic neuritis. Which MRI finding is most characteristic of multiple sclerosis?",
+  "options": {
+   "A": "Symmetric confluent periventricular hyperintensity sparing the juxtacortical region in an elderly patient",
+   "B": "Ovoid periventricular lesions perpendicular to the lateral ventricles",
+   "C": "Bilateral basal ganglia lacunes",
+   "D": "Cortical ribboning on DWI"
+  },
+  "correct": "B",
+  "explanation": "Dawson fingers, ovoid lesions oriented perpendicular to the ventricles along medullary veins, are characteristic of MS. Confluent periventricular change in older adults suggests small vessel disease."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Multiple Sclerosis — McDonald Criteria & Lesion Location",
+  "q": "A 30-year-old woman has a first demyelinating attack. MRI shows dissemination in space but no dissemination in time. Which additional finding allows MS diagnosis under 2017 McDonald criteria?",
+  "options": {
+   "A": "Elevated serum ESR",
+   "B": "Positive ANA",
+   "C": "CSF-specific oligoclonal bands",
+   "D": "Elevated CSF protein over 100 mg/dL"
+  },
+  "correct": "C",
+  "explanation": "In the 2017 revision, CSF-specific oligoclonal bands can substitute for dissemination in time. The other findings are nonspecific."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Dementia Patterns — Atrophy Distribution",
+  "q": "A 74-year-old man has progressive memory loss. Which MRI atrophy pattern is most characteristic of Alzheimer disease?",
+  "options": {
+   "A": "Hippocampal and medial temporal with parietal atrophy",
+   "B": "Frontal and anterior temporal atrophy",
+   "C": "Midbrain atrophy (hummingbird sign)",
+   "D": "Disproportionate ventriculomegaly with narrow sulci"
+  },
+  "correct": "A",
+  "explanation": "Alzheimer disease preferentially atrophies the hippocampi, entorhinal cortex and posterior parietal regions. Frontal and anterior temporal loss suggests frontotemporal dementia."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Dementia Patterns — Atrophy Distribution",
+  "q": "A 58-year-old man has disinhibition, hyperorality and loss of empathy over 2 years, with relatively preserved memory. Which MRI finding is expected?",
+  "options": {
+   "A": "Isolated hippocampal atrophy",
+   "B": "Cortical ribboning on DWI",
+   "C": "Diffuse white matter lacunes only",
+   "D": "Frontal and anterior temporal lobe atrophy"
+  },
+  "correct": "D",
+  "explanation": "Behavioral variant frontotemporal dementia shows frontal and anterior temporal atrophy, sometimes knife-edge gyri. Hippocampal atrophy is characteristic of Alzheimer disease."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Dementia Patterns — Atrophy Distribution",
+  "q": "A 72-year-old man has fluctuating cognition, well-formed visual hallucinations and parkinsonism. Which MRI finding best supports dementia with Lewy bodies over Alzheimer disease?",
+  "options": {
+   "A": "Severe hippocampal atrophy",
+   "B": "Relative preservation of medial temporal lobe volume",
+   "C": "Marked frontal lobe atrophy",
+   "D": "Multiple cortical infarcts"
+  },
+  "correct": "B",
+  "explanation": "Dementia with Lewy bodies typically shows relative sparing of the medial temporal lobes compared with Alzheimer disease. Severe hippocampal atrophy favors Alzheimer."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Posterior Fossa & Brainstem Lesions",
+  "q": "A 6-year-old boy has morning vomiting and ataxia. MRI shows a midline vermian mass filling the fourth ventricle, hyperdense on CT, with restricted diffusion and obstructive hydrocephalus. What is the most likely diagnosis?",
+  "options": {
+   "A": "Pilocytic astrocytoma",
+   "B": "Hemangioblastoma",
+   "C": "Medulloblastoma",
+   "D": "Ependymoma"
+  },
+  "correct": "C",
+  "explanation": "A densely cellular midline vermian tumor with restricted diffusion in a child is medulloblastoma. Pilocytic astrocytoma is typically cystic with a mural nodule and no restricted diffusion."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Posterior Fossa & Brainstem Lesions",
+  "q": "A 35-year-old man with von Hippel-Lindau disease has headache and ataxia. MRI shows a cystic cerebellar lesion with an enhancing mural nodule and flow voids. What is the most likely diagnosis?",
+  "options": {
+   "A": "Hemangioblastoma",
+   "B": "Medulloblastoma",
+   "C": "Metastasis",
+   "D": "Schwannoma"
+  },
+  "correct": "A",
+  "explanation": "Cerebellar hemangioblastoma, a cyst with enhancing nodule, is the classic CNS lesion of VHL. Medulloblastoma occurs in children and is solid."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Brain: Posterior Fossa & Brainstem Lesions",
+  "q": "A 45-year-old alcoholic woman develops quadriparesis and dysarthria several days after rapid correction of severe hyponatremia. MRI shows symmetric T2/FLAIR hyperintensity in the central pons sparing the periphery. What is the diagnosis?",
+  "options": {
+   "A": "Wernicke encephalopathy",
+   "B": "Osmotic demyelination syndrome",
+   "C": "Basilar artery infarct",
+   "D": "Multiple sclerosis plaque"
+  },
+  "correct": "B",
+  "explanation": "Central pontine myelinolysis follows rapid sodium correction and produces central pontine T2 hyperintensity with peripheral sparing. Wernicke affects the mammillary bodies, thalami and periaqueductal region."
+ }
+]

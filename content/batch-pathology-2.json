@@ -1,0 +1,769 @@
+[
+ {
+  "specialty": "Pathology",
+  "topic": "Pneumonia Pathology: Lobar (Stages), Bronchopneumonia & Interstitial",
+  "q": "A 58-year-old man dies of lobar pneumonia on day 6 of illness. At autopsy the affected lobe is gray and firm, and alveoli are filled with fibrin and neutrophils with few intact red cells. Which stage of lobar pneumonia is this?",
+  "options": {
+   "A": "Red hepatization",
+   "B": "Resolution",
+   "C": "Gray hepatization",
+   "D": "Congestion"
+  },
+  "correct": "C",
+  "explanation": "Gray hepatization (days 4-7) has fibrinopurulent exudate with neutrophils and degraded red cells, giving a gray, firm lung. Red hepatization has abundant intact red cells and is earlier."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pneumonia Pathology: Lobar (Stages), Bronchopneumonia & Interstitial",
+  "q": "A 72-year-old bedridden man develops fever and productive cough after an aspiration episode. Chest radiograph shows patchy, bilateral opacities in the lower lobes. Histology would most likely show which finding?",
+  "options": {
+   "A": "Noncaseating granulomas along bronchovascular bundles",
+   "B": "Alveoli uniformly filled with fibrin affecting a whole lobe",
+   "C": "Uniform alveolar septal thickening with lymphocytes and hyaline membranes",
+   "D": "Neutrophilic exudate centered on bronchioles with patchy distribution"
+  },
+  "correct": "D",
+  "explanation": "Bronchopneumonia produces patchy, multifocal suppurative consolidation centered on bronchi/bronchioles, often bilateral and basal. Lobar pneumonia is uniform fibrin-filled consolidation of a lobe."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pneumonia Pathology: Lobar (Stages), Bronchopneumonia & Interstitial",
+  "q": "A 24-year-old college student has 1 week of low-grade fever, headache, and dry nonproductive cough. Chest radiograph shows bilateral patchy interstitial infiltrates; cold agglutinins are positive. Which histologic pattern is expected?",
+  "options": {
+   "A": "Neutrophils filling alveolar spaces",
+   "B": "Lymphocytic and plasma cell infiltrate of alveolar septa with minimal alveolar exudate",
+   "C": "Fibrin-filled alveoli with red cell extravasation",
+   "D": "Caseating granulomas with Langhans giant cells"
+  },
+  "correct": "B",
+  "explanation": "Mycoplasma pneumonia is an atypical (interstitial) pneumonia with septal mononuclear inflammation and little intra-alveolar exudate. Neutrophil-filled alveoli characterize bacterial bronchopneumonia."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Lung Cancer Pathology: Adenocarcinoma, SCC, SCLC & Large Cell",
+  "q": "A 64-year-old woman who never smoked has a peripheral lung nodule. Biopsy shows glandular cells with mucin production, positive for TTF-1 and napsin A. Which genetic alteration is most commonly associated with this tumor in nonsmokers?",
+  "options": {
+   "A": "EGFR mutation",
+   "B": "Mutation in KIT",
+   "C": "Amplification of L-myc",
+   "D": "RB1 loss"
+  },
+  "correct": "A",
+  "explanation": "Lung adenocarcinoma in nonsmokers, especially Asian women, frequently harbors EGFR mutations, which predict response to EGFR tyrosine kinase inhibitors. RB1 loss is typical of small cell carcinoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Lung Cancer Pathology: Adenocarcinoma, SCC, SCLC & Large Cell",
+  "q": "A 66-year-old man with a 50-pack-year history presents with confusion. Serum sodium is 118 mEq/L with concentrated urine and low serum osmolality. Chest CT shows a central hilar mass. Biopsy would most likely show which finding?",
+  "options": {
+   "A": "Small blue cells with scant cytoplasm, nuclear molding, and chromogranin positivity",
+   "B": "Keratin pearls and intercellular bridges",
+   "C": "Large pleomorphic cells lacking differentiation",
+   "D": "Glands with mucin and napsin A positivity"
+  },
+  "correct": "A",
+  "explanation": "SIADH from ectopic ADH suggests small cell carcinoma, with neuroendocrine markers and nuclear molding. Keratin pearls indicate squamous cell carcinoma, which causes hypercalcemia via PTHrP."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Lung Cancer Pathology: Adenocarcinoma, SCC, SCLC & Large Cell",
+  "q": "A 62-year-old smoker has a central cavitating lung mass and serum calcium of 13.2 mg/dL with low PTH. Which substance is most likely responsible for the hypercalcemia?",
+  "options": {
+   "A": "Calcitriol",
+   "B": "ACTH",
+   "C": "PTH-related peptide",
+   "D": "Calcitonin"
+  },
+  "correct": "C",
+  "explanation": "Squamous cell carcinoma of the lung commonly secretes PTHrP, causing hypercalcemia with suppressed PTH. Calcitriol production occurs in granulomatous disease and lymphoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pleural & Mediastinal Pathology",
+  "q": "A 68-year-old shipyard worker has progressive dyspnea and chest pain. Imaging shows diffuse pleural thickening encasing the lung and a unilateral pleural effusion. Biopsy shows spindled and epithelioid cells positive for calretinin. This tumor is most strongly associated with which exposure?",
+  "options": {
+   "A": "Asbestos",
+   "B": "Coal dust",
+   "C": "Silica",
+   "D": "Beryllium"
+  },
+  "correct": "A",
+  "explanation": "Malignant mesothelioma is strongly linked to asbestos and is calretinin and WT-1 positive; it is unrelated to smoking. Silica raises TB and lung cancer risk, beryllium causes granulomas."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pleural & Mediastinal Pathology",
+  "q": "A 22-year-old tall, thin man develops sudden right-sided pleuritic chest pain and dyspnea. Breath sounds are decreased on the right and chest radiograph shows a visceral pleural line with absent lung markings. What is the most likely underlying cause?",
+  "options": {
+   "A": "Rupture of apical subpleural blebs",
+   "B": "Pulmonary tuberculosis",
+   "C": "Pulmonary embolism",
+   "D": "Pleural malignancy"
+  },
+  "correct": "A",
+  "explanation": "Primary spontaneous pneumothorax in tall young men results from rupture of apical subpleural blebs. Malignancy and TB are less likely in this demographic without risk factors."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pleural & Mediastinal Pathology",
+  "q": "A 27-year-old man has dyspnea and a mass in the anterior mediastinum on CT, with elevated serum beta-hCG and AFP. Which tumor is most likely?",
+  "options": {
+   "A": "Neurofibroma",
+   "B": "Bronchogenic cyst",
+   "C": "Thymoma",
+   "D": "Nonseminomatous germ cell tumor"
+  },
+  "correct": "D",
+  "explanation": "Anterior mediastinal germ cell tumors with elevated hCG and AFP are nonseminomatous (e.g., yolk sac, choriocarcinoma). Thymoma is also anterior but is associated with myasthenia gravis and normal markers."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Gastrointestinal Pathology: Peptic Ulcer, IBD vs IBS Histology",
+  "q": "A 45-year-old man has epigastric pain that improves with meals and is worse at night. Endoscopy shows a sharply demarcated, punched-out ulcer in the duodenal bulb. Which statement about this lesion is correct?",
+  "options": {
+   "A": "It is typically associated with pernicious anemia and achlorhydria",
+   "B": "It carries a high risk of adenocarcinoma and needs biopsy to exclude malignancy",
+   "C": "It is typically caused by H pylori pangastritis with hypochlorhydria",
+   "D": "It is almost never malignant, so routine biopsy is not required"
+  },
+  "correct": "D",
+  "explanation": "Duodenal ulcers are almost never malignant, unlike gastric ulcers, which are biopsied. They are linked to H pylori antral gastritis with increased acid secretion, not hypochlorhydria."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Gastrointestinal Pathology: Peptic Ulcer, IBD vs IBS Histology",
+  "q": "A 30-year-old woman has chronic bloody diarrhea. Colonoscopy shows continuous mucosal inflammation from the rectum to the splenic flexure. Biopsy shows crypt abscesses and crypt distortion limited to the mucosa and superficial submucosa. Which diagnosis is most likely?",
+  "options": {
+   "A": "Irritable bowel syndrome",
+   "B": "Ulcerative colitis",
+   "C": "Crohn disease",
+   "D": "Ischemic colitis"
+  },
+  "correct": "B",
+  "explanation": "Continuous rectum-up mucosal inflammation with crypt abscesses limited to mucosa is ulcerative colitis. Crohn disease shows skip lesions and transmural inflammation with granulomas."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Gastrointestinal Pathology: Peptic Ulcer, IBD vs IBS Histology",
+  "q": "A 28-year-old woman has 2 years of abdominal pain relieved by defecation, alternating constipation and diarrhea, and no weight loss or bleeding. Colonoscopy is normal. What would colon biopsy most likely show?",
+  "options": {
+   "A": "Noncaseating granulomas",
+   "B": "Normal mucosa without significant inflammation",
+   "C": "Subepithelial collagen band",
+   "D": "Crypt abscesses"
+  },
+  "correct": "B",
+  "explanation": "IBS is a functional disorder with normal histology. Granulomas suggest Crohn disease, crypt abscesses ulcerative colitis, and a collagen band collagenous colitis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Colorectal Adenoma-Carcinoma Sequence: FAP & HNPCC",
+  "q": "A 25-year-old man has hundreds of colonic polyps found on colonoscopy. His father died of colon cancer at age 40. Which gene is most likely mutated?",
+  "options": {
+   "A": "BRCA2",
+   "B": "APC",
+   "C": "MLH1",
+   "D": "SMAD4"
+  },
+  "correct": "B",
+  "explanation": "Familial adenomatous polyposis results from germline APC mutation, with near-100% risk of colorectal cancer without colectomy. MLH1 is a mismatch repair gene in Lynch syndrome."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Colorectal Adenoma-Carcinoma Sequence: FAP & HNPCC",
+  "q": "A 42-year-old woman has right-sided colon cancer. Her mother and maternal uncle had colon and endometrial cancers in their 40s. Tumor shows microsatellite instability. Which mechanism underlies this?",
+  "options": {
+   "A": "Defective DNA mismatch repair",
+   "B": "Loss of nucleotide excision repair",
+   "C": "Loss of base excision repair",
+   "D": "Defective homologous recombination"
+  },
+  "correct": "A",
+  "explanation": "Lynch syndrome (HNPCC) results from germline mismatch repair gene mutations, causing microsatellite instability. Nucleotide excision repair defect is xeroderma pigmentosum."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Colorectal Adenoma-Carcinoma Sequence: FAP & HNPCC",
+  "q": "In the classic adenoma-carcinoma sequence of sporadic colon cancer, which genetic event typically occurs first?",
+  "options": {
+   "A": "DCC loss",
+   "B": "APC mutation",
+   "C": "KRAS mutation",
+   "D": "p53 mutation"
+  },
+  "correct": "B",
+  "explanation": "APC inactivation (loss of beta-catenin regulation) initiates adenoma formation, followed by KRAS mutation, then 18q loss and p53 loss for carcinoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hepatic Pathology: Liver Fibrosis Stages, Cirrhosis & Portal Hypertension",
+  "q": "A 55-year-old man with chronic hepatitis C has an irregularly nodular small liver with fibrous septa surrounding nodules throughout. Which term best describes the final stage of fibrosis?",
+  "options": {
+   "A": "Cirrhosis",
+   "B": "Steatosis",
+   "C": "Portal fibrosis",
+   "D": "Bridging necrosis"
+  },
+  "correct": "A",
+  "explanation": "Cirrhosis is diffuse nodular regeneration surrounded by fibrous septa disrupting normal architecture. It is irreversible in the established stage."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hepatic Pathology: Liver Fibrosis Stages, Cirrhosis & Portal Hypertension",
+  "q": "A 60-year-old man with alcoholic cirrhosis has hematemesis. Endoscopy shows esophageal varices. Which anastomosis is responsible?",
+  "options": {
+   "A": "Superior rectal and middle rectal veins",
+   "B": "Paraumbilical and epigastric veins",
+   "C": "Retroperitoneal and renal veins",
+   "D": "Left gastric and esophageal veins"
+  },
+  "correct": "D",
+  "explanation": "Esophageal varices develop through the left gastric (portal) to esophageal (azygos, systemic) anastomosis. Paraumbilical collaterals produce caput medusae."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hepatic Pathology: Liver Fibrosis Stages, Cirrhosis & Portal Hypertension",
+  "q": "Which cell type is the principal source of collagen deposition in hepatic fibrosis?",
+  "options": {
+   "A": "Sinusoidal endothelial cells",
+   "B": "Kupffer cells",
+   "C": "Hepatic stellate cells",
+   "D": "Cholangiocytes"
+  },
+  "correct": "C",
+  "explanation": "Activated hepatic stellate (Ito) cells in the space of Disse become myofibroblasts and produce collagen. Kupffer cells are macrophages that release cytokines."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Viral Hepatitis Histology: Ballooning, Ground-Glass Hepatocytes",
+  "q": "A liver biopsy shows hepatocytes with finely granular, ground-glass cytoplasm. Immunostaining for which agent is most likely positive?",
+  "options": {
+   "A": "HCV core",
+   "B": "CMV",
+   "C": "HAV antigen",
+   "D": "HBsAg"
+  },
+  "correct": "D",
+  "explanation": "Ground-glass hepatocytes contain abundant HBsAg in smooth endoplasmic reticulum in chronic hepatitis B. HCV shows lymphoid aggregates and steatosis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Viral Hepatitis Histology: Ballooning, Ground-Glass Hepatocytes",
+  "q": "A 35-year-old with acute viral hepatitis has a biopsy showing swollen hepatocytes with rarefied cytoplasm and scattered eosinophilic, shrunken apoptotic cells. What are these eosinophilic bodies called?",
+  "options": {
+   "A": "Lewy bodies",
+   "B": "Mallory-Denk bodies",
+   "C": "Psammoma bodies",
+   "D": "Councilman bodies"
+  },
+  "correct": "D",
+  "explanation": "Acidophilic (Councilman) bodies are apoptotic hepatocytes in viral hepatitis. Mallory-Denk bodies occur in alcoholic hepatitis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Viral Hepatitis Histology: Ballooning, Ground-Glass Hepatocytes",
+  "q": "A 40-year-old man with chronic hepatitis C has a biopsy. Which feature is characteristic of this infection?",
+  "options": {
+   "A": "Hepatocytes containing orcein-positive inclusions only",
+   "B": "Massive hepatic necrosis with hyaline membranes",
+   "C": "Piecemeal necrosis with ground-glass hepatocytes",
+   "D": "Lymphoid aggregates in portal tracts with bile duct damage and steatosis"
+  },
+  "correct": "D",
+  "explanation": "HCV biopsies show portal lymphoid aggregates or follicles, mild steatosis, and sometimes bile duct injury. Ground-glass cells are typical for HBV."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "NAFLD/NASH Pathology: Steatosis vs Steatohepatitis",
+  "q": "A 48-year-old obese woman with type 2 diabetes has elevated ALT and AST (ALT > AST) and no alcohol use. Biopsy shows macrovesicular fat in hepatocytes alone. Which is the best description?",
+  "options": {
+   "A": "Cirrhosis",
+   "B": "Steatohepatitis",
+   "C": "Simple steatosis",
+   "D": "Autoimmune hepatitis"
+  },
+  "correct": "C",
+  "explanation": "Steatosis without inflammation or ballooning is simple fatty liver (NAFL). NASH additionally requires lobular inflammation and hepatocyte ballooning."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "NAFLD/NASH Pathology: Steatosis vs Steatohepatitis",
+  "q": "A liver biopsy in a patient with metabolic syndrome shows steatosis, hepatocyte ballooning, lobular inflammation, and pericellular fibrosis in zone 3. What is the diagnosis?",
+  "options": {
+   "A": "NASH",
+   "B": "Wilson disease",
+   "C": "Hemochromatosis",
+   "D": "Primary biliary cholangitis"
+  },
+  "correct": "A",
+  "explanation": "Steatosis with ballooning, lobular inflammation, and perisinusoidal zone 3 fibrosis defines NASH."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "NAFLD/NASH Pathology: Steatosis vs Steatohepatitis",
+  "q": "A 52-year-old man with NASH is evaluated for progression. Which histologic feature best predicts liver-related mortality?",
+  "options": {
+   "A": "Lobular inflammation grade",
+   "B": "Fibrosis stage",
+   "C": "Degree of steatosis",
+   "D": "Number of Mallory-Denk bodies"
+  },
+  "correct": "B",
+  "explanation": "Fibrosis stage is the strongest predictor of outcomes in NAFLD/NASH, including liver-related mortality."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hepatocellular Carcinoma Pathology",
+  "q": "A 62-year-old man with cirrhosis due to hepatitis B has a new liver mass and elevated AFP. Biopsy would most likely show which feature?",
+  "options": {
+   "A": "Spindle cells and fibrous tissue",
+   "B": "Mucin-producing glands in a desmoplastic stroma",
+   "C": "Trabecular plates of malignant hepatocytes with bile production",
+   "D": "Cavernous vascular spaces with endothelial cells"
+  },
+  "correct": "C",
+  "explanation": "HCC shows trabecular, pseudoglandular arrangements of malignant hepatocytes, often with bile. Mucin-producing glands suggest cholangiocarcinoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hepatocellular Carcinoma Pathology",
+  "q": "A 60-year-old man with cirrhosis has HCC invading the portal vein on imaging. Which feature is characteristic of HCC on CT?",
+  "options": {
+   "A": "Dilated bile ducts only",
+   "B": "Persistent peripheral nodular enhancement",
+   "C": "Calcified central scar",
+   "D": "Arterial phase enhancement with washout in the portal venous phase"
+  },
+  "correct": "D",
+  "explanation": "HCC is hypervascular with arterial enhancement and venous washout, allowing diagnosis without biopsy in cirrhosis. Peripheral nodular enhancement is hemangioma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hepatocellular Carcinoma Pathology",
+  "q": "A 55-year-old man with HCC has erythrocytosis. Which paraneoplastic substance is responsible?",
+  "options": {
+   "A": "PTHrP",
+   "B": "ADH",
+   "C": "Thrombopoietin",
+   "D": "Erythropoietin"
+  },
+  "correct": "D",
+  "explanation": "HCC can secrete erythropoietin, causing secondary polycythemia. It can also produce hypoglycemia and hypercalcemia."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pancreatic Pathology: Adenocarcinoma, Cystic Tumors & Insulinoma",
+  "q": "A 68-year-old man has weight loss, painless jaundice, and a palpable nontender gallbladder. CT shows a mass in the pancreatic head. Which genetic alteration is most frequent in this tumor?",
+  "options": {
+   "A": "APC mutation",
+   "B": "KRAS mutation",
+   "C": "BRAF V600E",
+   "D": "HER2 amplification only"
+  },
+  "correct": "B",
+  "explanation": "Pancreatic ductal adenocarcinoma has KRAS mutations in over 90%. Courvoisier sign suggests malignant biliary obstruction."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pancreatic Pathology: Adenocarcinoma, Cystic Tumors & Insulinoma",
+  "q": "A 45-year-old woman has a multiloculated cystic mass in the body of the pancreas with ovarian-type stroma and mucin-producing epithelium. What is the most likely diagnosis?",
+  "options": {
+   "A": "Mucinous cystic neoplasm",
+   "B": "Pseudocyst",
+   "C": "Serous cystadenoma",
+   "D": "Solid pseudopapillary neoplasm"
+  },
+  "correct": "A",
+  "explanation": "Mucinous cystic neoplasms occur in middle-aged women in the body/tail with ovarian-type stroma and malignant potential. Serous cystadenomas contain glycogen-rich cuboidal cells and are benign."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pancreatic Pathology: Adenocarcinoma, Cystic Tumors & Insulinoma",
+  "q": "A 50-year-old man has episodes of confusion and sweating relieved by glucose. Glucose is 38 mg/dL with elevated insulin and elevated C-peptide, and negative sulfonylurea screen. Which is the most likely cause?",
+  "options": {
+   "A": "Adrenal insufficiency",
+   "B": "Glucagonoma",
+   "C": "Surreptitious insulin injection",
+   "D": "Pancreatic beta-cell tumor"
+  },
+  "correct": "D",
+  "explanation": "Elevated insulin and C-peptide with hypoglycemia and negative sulfonylurea screen indicate insulinoma. Exogenous insulin gives low C-peptide."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Renal Pathology: Glomerular Diseases by Light, IF & EM Patterns",
+  "q": "A 6-year-old boy has periorbital edema 2 weeks after a sore throat. Urinalysis shows hematuria, and C3 is low. Electron microscopy would most likely show which finding?",
+  "options": {
+   "A": "Effacement of foot processes only",
+   "B": "Splitting of basement membrane (basket-weave)",
+   "C": "Subepithelial humps",
+   "D": "Subendothelial deposits with tram-tracks"
+  },
+  "correct": "C",
+  "explanation": "Poststreptococcal GN shows subepithelial immune complex humps on EM and granular IF (starry sky). Basket-weave splitting is Alport syndrome."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Renal Pathology: Glomerular Diseases by Light, IF & EM Patterns",
+  "q": "A 55-year-old man with hepatitis C has nephrotic-range proteinuria and low C3. Biopsy shows lobulated glomeruli with 'tram-track' basement membranes. What is the diagnosis?",
+  "options": {
+   "A": "Membranoproliferative glomerulonephritis",
+   "B": "Minimal change disease",
+   "C": "IgA nephropathy",
+   "D": "Membranous nephropathy"
+  },
+  "correct": "A",
+  "explanation": "MPGN has tram-track GBM from mesangial interposition and subendothelial deposits; it is associated with HCV and cryoglobulinemia."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Renal Pathology: Glomerular Diseases by Light, IF & EM Patterns",
+  "q": "A 23-year-old man has hemoptysis and rapidly progressive renal failure. Immunofluorescence shows linear IgG deposition along the glomerular basement membrane. Which antigen is targeted?",
+  "options": {
+   "A": "C3 convertase",
+   "B": "Alpha-3 chain of type IV collagen",
+   "C": "Phospholipase A2 receptor",
+   "D": "Nephrin"
+  },
+  "correct": "B",
+  "explanation": "Anti-GBM disease (Goodpasture) targets the alpha-3 NC1 domain of type IV collagen, producing linear IF and crescents. PLA2R is targeted in primary membranous nephropathy."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Nephrotic vs Nephritic Pattern Diseases",
+  "q": "A 5-year-old boy has edema and heavy proteinuria that responds to prednisone. Light microscopy of the biopsy is normal. What is expected on electron microscopy?",
+  "options": {
+   "A": "Basement membrane splitting",
+   "B": "Subepithelial spikes",
+   "C": "Subendothelial deposits",
+   "D": "Effacement of podocyte foot processes"
+  },
+  "correct": "D",
+  "explanation": "Minimal change disease shows effacement of podocyte foot processes with normal light microscopy and negative IF."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Nephrotic vs Nephritic Pattern Diseases",
+  "q": "A 35-year-old man has hematuria 1 day after an upper respiratory infection, with normal complement. Immunofluorescence would most likely show which finding?",
+  "options": {
+   "A": "Negative immunofluorescence",
+   "B": "Linear IgG along GBM",
+   "C": "Granular IgG along GBM",
+   "D": "Mesangial IgA deposits"
+  },
+  "correct": "D",
+  "explanation": "IgA nephropathy (Berger) causes hematuria concurrent with mucosal infection and mesangial IgA on IF. Complement is normal, unlike poststreptococcal GN."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Nephrotic vs Nephritic Pattern Diseases",
+  "q": "A 45-year-old man has nephrotic syndrome and is found to have diabetes for 12 years. Biopsy would most likely show which finding?",
+  "options": {
+   "A": "Crescent formation",
+   "B": "Apple-green birefringence",
+   "C": "Wire loop lesions",
+   "D": "Nodular mesangial sclerosis (Kimmelstiel-Wilson)"
+  },
+  "correct": "D",
+  "explanation": "Diabetic nephropathy produces nodular glomerulosclerosis and basement membrane thickening. Wire loops are lupus nephritis; apple-green birefringence indicates amyloid."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Renal Cell Carcinoma: Clear Cell, Papillary & Chromophobe Types",
+  "q": "A 62-year-old man has hematuria, flank pain, and a renal mass with a yellow cut surface. Histology shows cells with clear cytoplasm in nests with delicate vasculature. Which genetic alteration is most characteristic?",
+  "options": {
+   "A": "Loss of multiple chromosomes (monosomy)",
+   "B": "Trisomy 7 and 17",
+   "C": "VHL loss on chromosome 3p",
+   "D": "MET mutation"
+  },
+  "correct": "C",
+  "explanation": "Clear cell RCC arises from proximal tubule cells and is linked to VHL inactivation on 3p. Papillary RCC shows trisomy 7 and 17."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Renal Cell Carcinoma: Clear Cell, Papillary & Chromophobe Types",
+  "q": "A 58-year-old man has a renal mass with papillary architecture, psammoma bodies, and foamy macrophages in cores. Which finding is most associated?",
+  "options": {
+   "A": "t(11;22)",
+   "B": "Trisomy 7 and 17",
+   "C": "Loss of 3p",
+   "D": "Mutated BAP1 only"
+  },
+  "correct": "B",
+  "explanation": "Papillary RCC (type 1) is associated with MET mutation and trisomy 7/17. Clear cell RCC has 3p loss."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Renal Cell Carcinoma: Clear Cell, Papillary & Chromophobe Types",
+  "q": "A renal tumor has large polygonal cells with prominent cell borders, perinuclear halos, and a Hale colloidal iron stain positive. Which type has the best prognosis?",
+  "options": {
+   "A": "Collecting duct carcinoma",
+   "B": "Chromophobe RCC",
+   "C": "Clear cell RCC",
+   "D": "Sarcomatoid RCC"
+  },
+  "correct": "B",
+  "explanation": "Chromophobe RCC arises from intercalated cells of the collecting duct, shows perinuclear halos and Hale colloidal iron positivity, and has the best prognosis of RCC subtypes."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Urothelial (Transitional Cell) Carcinoma: Bladder & Upper Tract",
+  "q": "A 66-year-old man who smoked and worked in a dye factory has painless gross hematuria. Cystoscopy shows a papillary bladder mass. Which is the most common histologic type?",
+  "options": {
+   "A": "Urothelial carcinoma",
+   "B": "Small cell carcinoma",
+   "C": "Adenocarcinoma",
+   "D": "Squamous cell carcinoma"
+  },
+  "correct": "A",
+  "explanation": "Urothelial (transitional cell) carcinoma accounts for most bladder cancers; risk factors include smoking and aromatic amines. SCC is linked to Schistosoma haematobium."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Urothelial (Transitional Cell) Carcinoma: Bladder & Upper Tract",
+  "q": "A 60-year-old man has a bladder tumor invading the muscularis propria on biopsy. What is the standard definitive treatment for localized disease?",
+  "options": {
+   "A": "Radical cystectomy with neoadjuvant cisplatin-based chemotherapy",
+   "B": "Observation",
+   "C": "Transurethral resection with BCG alone",
+   "D": "Intravesical mitomycin alone"
+  },
+  "correct": "A",
+  "explanation": "Muscle-invasive bladder cancer is treated with neoadjuvant cisplatin-based chemotherapy then radical cystectomy. BCG is for non-muscle-invasive high-grade disease."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Endocrine Pathology: Thyroid Nodule Classification & Bethesda System",
+  "q": "A thyroid nodule FNA shows follicular cells arranged in microfollicles with scant colloid, without nuclear features of papillary carcinoma. Which Bethesda category and next step apply?",
+  "options": {
+   "A": "Follicular neoplasm (Bethesda IV); diagnostic lobectomy",
+   "B": "Nondiagnostic (Bethesda I); no follow-up",
+   "C": "Malignant (Bethesda VI); no surgery",
+   "D": "Benign (Bethesda II); repeat ultrasound only"
+  },
+  "correct": "A",
+  "explanation": "Microfollicular pattern is Bethesda IV; capsular or vascular invasion required for follicular carcinoma cannot be assessed on FNA, so lobectomy is recommended."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Endocrine Pathology: Thyroid Nodule Classification & Bethesda System",
+  "q": "Which Bethesda category is assigned to an FNA showing nuclear grooves, powdery chromatin, and intranuclear pseudoinclusions?",
+  "options": {
+   "A": "I, nondiagnostic",
+   "B": "II, benign",
+   "C": "VI, malignant",
+   "D": "III, atypia of undetermined significance"
+  },
+  "correct": "C",
+  "explanation": "Classic papillary carcinoma nuclear features are diagnostic of malignancy (Bethesda VI)."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Endocrine Pathology: Thyroid Nodule Classification & Bethesda System",
+  "q": "A 34-year-old woman has a cold thyroid nodule. Which feature of the nodule most increases suspicion for malignancy?",
+  "options": {
+   "A": "Increased uptake on iodine scan",
+   "B": "Cystic fluid alone",
+   "C": "Microcalcifications and hypoechogenicity on ultrasound",
+   "D": "Diffuse enlargement with anti-TPO antibodies"
+  },
+  "correct": "C",
+  "explanation": "Microcalcifications, hypoechogenicity, and irregular margins raise suspicion; hot nodules on scan are rarely malignant."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Thyroid Cancer: Papillary (Psamomma Bodies), Follicular, Medullary, Anaplastic",
+  "q": "A 30-year-old woman has a thyroid nodule and cervical lymphadenopathy. Histology shows papillae with Orphan Annie eye nuclei and psammoma bodies. Which mutation is commonly associated?",
+  "options": {
+   "A": "TP53 only",
+   "B": "BRAF V600E",
+   "C": "RET germline mutation",
+   "D": "PAX8-PPARG fusion"
+  },
+  "correct": "B",
+  "explanation": "Papillary thyroid carcinoma is commonly associated with BRAF mutations and RET/PTC rearrangements. PAX8-PPARG is in follicular carcinoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Thyroid Cancer: Papillary (Psamomma Bodies), Follicular, Medullary, Anaplastic",
+  "q": "A 30-year-old man has a thyroid mass with amyloid deposits in the stroma and elevated calcitonin. He also has bilateral pheochromocytomas and hypercalcemia from parathyroid hyperplasia. Which condition is likely?",
+  "options": {
+   "A": "Hashimoto thyroiditis",
+   "B": "MEN 2A",
+   "C": "MEN 2B",
+   "D": "MEN 1"
+  },
+  "correct": "B",
+  "explanation": "Medullary thyroid carcinoma with pheochromocytoma and parathyroid hyperplasia is MEN 2A (RET mutation). MEN 2B has mucosal neuromas and no hyperparathyroidism."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Thyroid Cancer: Papillary (Psamomma Bodies), Follicular, Medullary, Anaplastic",
+  "q": "A 75-year-old woman has a rapidly enlarging thyroid mass causing hoarseness and dyspnea. Biopsy shows undifferentiated pleomorphic cells. Which statement is correct?",
+  "options": {
+   "A": "It is associated with a favorable prognosis with radioiodine",
+   "B": "It originates from parafollicular cells",
+   "C": "Anaplastic carcinoma has a very poor prognosis",
+   "D": "It spreads primarily by lymphatic invasion into lymph nodes only"
+  },
+  "correct": "C",
+  "explanation": "Anaplastic thyroid carcinoma is highly aggressive with near-universal fatality and does not take up radioiodine. Parafollicular origin is medullary carcinoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Adrenal Pathology: Pheochromocytoma, Neuroblastoma, Adrenocortical Carcinoma",
+  "q": "A 40-year-old woman has episodic headaches, palpitations, and hypertension. Urine metanephrines are elevated and an adrenal mass is found. What is the best next step before surgery?",
+  "options": {
+   "A": "Beta-blockade first",
+   "B": "Immediate resection",
+   "C": "Calcium channel blocker alone",
+   "D": "Alpha-blockade with phenoxybenzamine"
+  },
+  "correct": "D",
+  "explanation": "Alpha-blockade must precede beta-blockade to avoid unopposed alpha stimulation and hypertensive crisis. Beta-blocker first can worsen hypertension."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Adrenal Pathology: Pheochromocytoma, Neuroblastoma, Adrenocortical Carcinoma",
+  "q": "A 2-year-old child has an abdominal mass crossing the midline, opsoclonus-myoclonus, and elevated urine HVA and VMA. Which genetic finding indicates worse prognosis?",
+  "options": {
+   "A": "MYCN amplification",
+   "B": "WT1 deletion",
+   "C": "Hyperdiploidy",
+   "D": "Trisomy 21"
+  },
+  "correct": "A",
+  "explanation": "MYCN amplification in neuroblastoma indicates aggressive disease. Wilms tumor is associated with WT1 and does not cross the midline."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Adrenal Pathology: Pheochromocytoma, Neuroblastoma, Adrenocortical Carcinoma",
+  "q": "A 35-year-old woman has hirsutism, virilization, Cushing features, and a large adrenal mass. Which feature suggests adrenocortical carcinoma?",
+  "options": {
+   "A": "Small mass under 1 cm with cortisol suppression",
+   "B": "Rim of calcification with low HU",
+   "C": "Large size over 6 cm with excess androgen and cortisol production",
+   "D": "Elevated catecholamines"
+  },
+  "correct": "C",
+  "explanation": "Adrenocortical carcinoma is usually large and can secrete mixed steroids, notably androgens and cortisol. Catecholamine excess indicates pheochromocytoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pituitary Adenoma Types & Hormonal Syndromes",
+  "q": "A 35-year-old woman has amenorrhea and galactorrhea. MRI shows a 7-mm pituitary lesion and prolactin is 90 ng/mL. What is the first-line treatment?",
+  "options": {
+   "A": "Radiation",
+   "B": "Transsphenoidal surgery",
+   "C": "Cabergoline",
+   "D": "Octreotide"
+  },
+  "correct": "C",
+  "explanation": "Prolactinomas respond to dopamine agonists such as cabergoline. Surgery is for resistant tumors."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pituitary Adenoma Types & Hormonal Syndromes",
+  "q": "A 45-year-old man has enlarging hands and shoes, jaw prominence, and elevated IGF-1. Which cell type produces the causative hormone?",
+  "options": {
+   "A": "Thyrotrophs",
+   "B": "Somatotrophs",
+   "C": "Corticotrophs",
+   "D": "Lactotrophs"
+  },
+  "correct": "B",
+  "explanation": "Acromegaly results from a GH-secreting adenoma of somatotrophs; IGF-1 is the screening test."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pituitary Adenoma Types & Hormonal Syndromes",
+  "q": "A 40-year-old man has bitemporal hemianopia and fatigue. MRI shows a 2-cm sellar mass with normal hormone levels. Which mechanism explains the visual defect?",
+  "options": {
+   "A": "Compression of the optic chiasm",
+   "B": "Compression of the optic nerve at the orbit",
+   "C": "Invasion of the occipital lobe",
+   "D": "Compression of the optic tract"
+  },
+  "correct": "A",
+  "explanation": "Suprasellar extension of a macroadenoma compresses the crossing nasal retinal fibers at the chiasm, causing bitemporal hemianopia."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hematopathology: Acute Leukemia (ALL vs AML) — Morphology & Flow Cytometry",
+  "q": "A 4-year-old has pallor, bone pain, and hepatosplenomegaly. Smear shows lymphoblasts. Flow cytometry would likely show which markers?",
+  "options": {
+   "A": "CD5 and CD23",
+   "B": "CD13 and CD117",
+   "C": "Myeloperoxidase and CD33",
+   "D": "TdT, CD10, CD19"
+  },
+  "correct": "D",
+  "explanation": "B-ALL is TdT+, CD10+, CD19+. Myeloperoxidase and myeloid markers CD13, CD33, CD117 indicate AML."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hematopathology: Acute Leukemia (ALL vs AML) — Morphology & Flow Cytometry",
+  "q": "A 30-year-old woman has bleeding and DIC. Bone marrow shows abnormal promyelocytes with Auer rods. Which therapy is indicated?",
+  "options": {
+   "A": "Rituximab",
+   "B": "All-trans retinoic acid",
+   "C": "Hydroxyurea",
+   "D": "Imatinib"
+  },
+  "correct": "B",
+  "explanation": "APL is t(15;17) PML-RARA, treated with ATRA (and arsenic trioxide), which induces differentiation."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hematopathology: Acute Leukemia (ALL vs AML) — Morphology & Flow Cytometry",
+  "q": "A 65-year-old man has pancytopenia and marrow showing 40% myeloblasts with Auer rods. Which stain is positive in these blasts?",
+  "options": {
+   "A": "TdT",
+   "B": "Myeloperoxidase",
+   "C": "TRAP",
+   "D": "PAS block-positive"
+  },
+  "correct": "B",
+  "explanation": "Auer rods and MPO positivity define myeloid blasts (AML). TdT is in lymphoblasts."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Chronic Leukemia: CML (Philadelphia Chromosome) & CLL",
+  "q": "A 50-year-old man has fatigue, splenomegaly, WBC 150,000/uL with all stages of granulocytes, and low leukocyte alkaline phosphatase. Which translocation is expected?",
+  "options": {
+   "A": "t(15;17)",
+   "B": "t(9;22)",
+   "C": "t(8;14)",
+   "D": "t(14;18)"
+  },
+  "correct": "B",
+  "explanation": "CML is defined by BCR-ABL t(9;22) with low LAP, basophilia and left-shifted granulocytes."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Chronic Leukemia: CML (Philadelphia Chromosome) & CLL",
+  "q": "A 70-year-old man has asymptomatic lymphocytosis with smudge cells on smear. Flow shows B cells expressing CD5, CD19, CD20 (dim), and CD23. What is the diagnosis?",
+  "options": {
+   "A": "Hairy cell leukemia",
+   "B": "Mantle cell lymphoma",
+   "C": "Follicular lymphoma",
+   "D": "CLL/SLL"
+  },
+  "correct": "D",
+  "explanation": "CLL cells co-express CD5 and CD23; mantle cell is CD5+ but CD23-. Smudge cells are characteristic."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Chronic Leukemia: CML (Philadelphia Chromosome) & CLL",
+  "q": "A patient with CML is treated with imatinib. What is its mechanism?",
+  "options": {
+   "A": "Inhibition of proteasome",
+   "B": "Anti-CD20 monoclonal antibody",
+   "C": "DNA hypomethylation",
+   "D": "Inhibition of BCR-ABL tyrosine kinase"
+  },
+  "correct": "D",
+  "explanation": "Imatinib inhibits the BCR-ABL tyrosine kinase. Rituximab is anti-CD20; bortezomib is a proteasome inhibitor."
+ }
+]

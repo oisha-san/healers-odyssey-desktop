@@ -1,0 +1,2507 @@
+{
+ "specialty": "Hematology & Oncology",
+ "questions": [
+  {
+   "id": "q_e219bed8",
+   "topics": [
+    "Sickle Cell Disease: HbSS Complications & Hydroxyurea"
+   ],
+   "q": "A 35-year-old man has a painful crisis with bone pain in his femur and spine. He has known sickle cell disease. Hb is 6.5 g/dL (baseline 8). He is febrile. What must be ruled out before attributing pain to a typical vaso-occlusive crisis?",
+   "options": {
+    "A": "Acute chest syndrome",
+    "B": "Osteomyelitis (Salmonella)",
+    "C": "Avascular necrosis",
+    "D": "Both A and B"
+   },
+   "correct": "D",
+   "explanation": "In febrile sickle cell crisis: (1) Acute chest syndrome — new infiltrate + chest pain/dyspnoea — can be rapidly fatal; treat empirically with antibiotics + transfusion. (2) Osteomyelitis — Salmonella and S. aureus most common — requires cultures and antibiotics. Both are life-threatening emergencies requiring urgent evaluation.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a695776e",
+   "topics": [],
+   "q": "A patient receiving chemotherapy for breast cancer develops confusion, thirst, polyuria, constipation, and bone pain. Calcium is 3.4 mmol/L. PTH is suppressed. PTHrP is elevated. Diagnosis and acute treatment?",
+   "options": {
+    "A": "Parathyroid adenoma — parathyroidectomy",
+    "B": "Humoral hypercalcaemia of malignancy — IV saline + bisphosphonate",
+    "C": "Granulomatous hypercalcaemia — steroids",
+    "D": "Vitamin D toxicity — furosemide"
+   },
+   "correct": "B",
+   "explanation": "HHM: PTHrP (PTH-related protein) secreted by tumour mimics PTH, causing hypercalcaemia. PTH itself is suppressed (unlike primary hyperparathyroidism). Acute: aggressive IV saline rehydration, then IV bisphosphonate (zoledronic acid). Furosemide only after adequate rehydration."
+  },
+  {
+   "id": "q_f9b97635",
+   "topics": [
+    "Thrombotic Thrombocytopenic Purpura (TTP): ADAMTS13 Deficiency & Plasmapheresis"
+   ],
+   "q": "A 42-year-old woman presents with sudden severe headache, confusion, and purpura. Labs: Hb 7.2, platelets 18,000, creatinine 2.4, LDH 1200, normal coagulation. Blood film shows schistocytes. ADAMTS13 activity is 4%. What is the diagnosis and treatment?",
+   "options": {
+    "A": "HUS — eculizumab",
+    "B": "DIC — FFP and cryoprecipitate",
+    "C": "TTP — plasma exchange (PEX)",
+    "D": "ITP — IVIG and steroids"
+   },
+   "correct": "C",
+   "explanation": "TTP: microangiopathic haemolytic anaemia (MAHA) + thrombocytopenia + neurological symptoms + renal involvement + fever (pentad). ADAMTS13 <10% is diagnostic of immune-mediated TTP (anti-ADAMTS13 antibodies). Treatment: IMMEDIATE plasma exchange (removes antibodies + replaces ADAMTS13) + steroids + caplacizumab. Mortality without PEX is >90%.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_2dbfb981",
+   "topics": [],
+   "q": "A 60-year-old man is found to have a monoclonal IgG kappa spike of 1.8 g/dL on SPEP. Bone marrow shows 7% plasma cells. Skeletal survey is normal. Haemoglobin is 13.2, calcium normal, creatinine normal. What is the diagnosis and management?",
+   "options": {
+    "A": "Multiple myeloma — start bortezomib",
+    "B": "Monoclonal gammopathy of undetermined significance (MGUS) — observation",
+    "C": "Smouldering myeloma — clinical trial",
+    "D": "Waldenström macroglobulinaemia — rituximab"
+   },
+   "correct": "B",
+   "explanation": "MGUS: M-protein <3 g/dL, <10% clonal plasma cells, no myeloma-defining events (CRAB: hyperCalcaemia, Renal, Anaemia, Bone). Risk of progression to myeloma: ~1%/year. Management: observation with repeat SPEP every 6-12 months. Smouldering myeloma: M-protein ≥3 g/dL OR plasma cells 10-60% — higher progression risk."
+  },
+  {
+   "id": "q_8c91c931",
+   "topics": [
+    "Multiple Myeloma: CRAB Criteria, MGUS vs SMM vs MM, Proteasome Inhibitors"
+   ],
+   "q": "A 65-year-old man has back pain, Hb 88, Ca 2.9, creatinine 180, large IgG kappa M-band, 45% plasma cells on marrow biopsy, and lytic lesions. Diagnosis?",
+   "options": {
+    "A": "MGUS",
+    "B": "Smouldering myeloma",
+    "C": "Multiple myeloma — CRAB criteria present",
+    "D": "Waldenstrom macroglobulinaemia"
+   },
+   "correct": "C",
+   "explanation": "Multiple myeloma: CRAB criteria — hypercalCaemia, Renal failure, Anaemia, Bone lesions. ≥1 CRAB + ≥10% clonal plasma cells = MM. Treatment: VRd → ASCT in eligible. MGUS: <3g M-protein, <10% plasma cells, no CRAB.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_9b329dd5",
+   "topics": [],
+   "q": "A 55-year-old has pancytopenia and hypocellular marrow (<10% cellularity). No blasts, no dysplasia. No prior chemotherapy. Diagnosis?",
+   "options": {
+    "A": "Aplastic anaemia",
+    "B": "MDS",
+    "C": "Hairy cell leukaemia",
+    "D": "Megaloblastic anaemia"
+   },
+   "correct": "A",
+   "explanation": "Aplastic anaemia: hypocellular marrow + peripheral pancytopenia. Idiopathic (immune-mediated), drug/chemical induced, or viral. Severe: 2 of neutrophils <0.5, platelets <20, reticulocytes <20. Treatment: HSCT if young; IST (ATG + ciclosporin) otherwise."
+  },
+  {
+   "id": "q_49855943",
+   "topics": [],
+   "q": "A 60-year-old woman has T2N1M0 sigmoid adenocarcinoma. Treatment?",
+   "options": {
+    "A": "Chemotherapy alone",
+    "B": "Endoscopic mucosal resection",
+    "C": "Anterior resection ± adjuvant chemotherapy (CAPOX or FOLFOX × 6 months)",
+    "D": "Palliative radiotherapy"
+   },
+   "correct": "C",
+   "explanation": "Stage III CRC (node-positive): curative surgery (anterior resection) + adjuvant chemotherapy (CAPOX or FOLFOX) reduces recurrence by ~25% and improves survival."
+  },
+  {
+   "id": "q_b90afe14",
+   "topics": [
+    "Chronic Myeloid Leukemia (CML): BCR-ABL, TKIs & Treatment-Free Remission"
+   ],
+   "q": "A 45-year-old woman has CML. BCR-ABL confirmed (Philadelphia chromosome). First-line treatment?",
+   "options": {
+    "A": "Hydroxyurea alone",
+    "B": "Allogeneic SCT as first-line",
+    "C": "Tyrosine kinase inhibitor (imatinib, dasatinib, or nilotinib)",
+    "D": "Interferon-alpha"
+   },
+   "correct": "C",
+   "explanation": "CML: TKI therapy is first-line. 90%+ 10-year survival. Allogeneic SCT is for blast crisis or TKI failure. Imatinib (first generation); dasatinib, nilotinib (second generation — higher molecular response rates).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a6d28dac",
+   "topics": [
+    "Diffuse Large B-Cell Lymphoma (DLBCL): R-CHOP & CNS Prophylaxis"
+   ],
+   "q": "A 35-year-old man has fever, night sweats, and a large mediastinal mass. Biopsy shows large B cells, CD20+, with MYC AND BCL2 rearrangements, Ki67 90%. Classification?",
+   "options": {
+    "A": "Hodgkin lymphoma",
+    "B": "'Double-hit' lymphoma — high-grade B-cell lymphoma",
+    "C": "Follicular lymphoma grade 3B",
+    "D": "Burkitt lymphoma"
+   },
+   "correct": "B",
+   "explanation": "Double-hit lymphoma (DHL): concurrent MYC + BCL2 (and/or BCL6) rearrangements in DLBCL. Extremely aggressive, poor prognosis with standard R-CHOP. Intensive regimens (DA-EPOCH-R) used.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_745da046",
+   "topics": [],
+   "q": "A 65-year-old man has haematuria. Muscle-invasive bladder cancer T2, no metastases, ECOG 0. Optimal curative management?",
+   "options": {
+    "A": "Radical cystectomy alone",
+    "B": "Neoadjuvant cisplatin-based chemotherapy followed by radical cystectomy",
+    "C": "BCG intravesical therapy",
+    "D": "Radical radiotherapy alone"
+   },
+   "correct": "B",
+   "explanation": "MIBC: neoadjuvant cisplatin-based chemotherapy (GC or MVAC) before cystectomy improves OS by ~5% absolute at 5 years (Level 1 evidence). BCG is for non-muscle-invasive high-grade disease."
+  },
+  {
+   "id": "q_8e4a5aca",
+   "topics": [],
+   "q": "A 50-year-old woman with ER+/HER2- breast cancer relapses on tamoxifen. Which mutation most commonly confers acquired endocrine resistance?",
+   "options": {
+    "A": "BRCA1",
+    "B": "ESR1 mutation (ligand-binding domain)",
+    "C": "KRAS",
+    "D": "TP53"
+   },
+   "correct": "B",
+   "explanation": "ESR1 mutations: acquired under aromatase inhibitor or tamoxifen pressure, conferring ligand-independent ER activation and resistance. Detected by ctDNA liquid biopsy. Treatment: elacestrant (oral SERD) in ESR1-mutated ER+ advanced breast cancer."
+  },
+  {
+   "id": "q_ddf8e33c",
+   "topics": [],
+   "q": "A 70-year-old man has fatigue, pallor, macrocytic anaemia (MCV 108), and a peripheral blood smear showing hypersegmented neutrophils. Serum B12 is 85 pmol/L (normal >180). Anti-intrinsic factor antibodies are positive. Diagnosis and treatment?",
+   "options": {
+    "A": "Folate deficiency — oral folic acid",
+    "B": "Pernicious anaemia (autoimmune gastritis, anti-IF antibodies → B12 malabsorption) — IM hydroxocobalamin 1 mg on alternate days × 6 doses, then 1 mg every 3 months (lifelong)",
+    "C": "Iron deficiency anaemia",
+    "D": "Myelodysplastic syndrome"
+   },
+   "correct": "B",
+   "explanation": "Pernicious anaemia: autoimmune destruction of gastric parietal cells → loss of intrinsic factor → B12 malabsorption. Anti-IF antibodies are highly specific (50-70% sensitive). Anti-parietal cell antibodies: more sensitive (90%) but less specific. Features: megaloblastic anaemia, hypersegmented neutrophils, subacute combined degeneration of the spinal cord (posterior columns + corticospinal tracts), glossitis. Treatment: IM hydroxocobalamin (oral B12 ineffective if no IF)."
+  },
+  {
+   "id": "q_4af604df",
+   "topics": [
+    "Thrombotic Thrombocytopenic Purpura (TTP): ADAMTS13 Deficiency & Plasmapheresis",
+    "Hemolytic Uremic Syndrome (HUS): STEC & Eculizumab for aHUS"
+   ],
+   "q": "A 40-year-old man has thrombocytopenia (platelets 25), microangiopathic haemolytic anaemia (schistocytes on film), renal failure, fever, and neurological changes (confusion). LDH is markedly elevated. ADAMTS13 activity is <5%. Diagnosis?",
+   "options": {
+    "A": "Disseminated intravascular coagulation (DIC)",
+    "B": "Thrombotic thrombocytopenic purpura (TTP) — ADAMTS13 deficiency (immune or hereditary) → vWF multimer accumulation → platelet microthrombi. Emergency: therapeutic plasma exchange (TPE) + rituximab + prednisolone. Do NOT transfuse platelets",
+    "C": "Haemolytic uraemic syndrome (HUS) — primarily renal, no neurological symptoms, STEC-associated",
+    "D": "Evans syndrome"
+   },
+   "correct": "B",
+   "explanation": "TTP: pentad — MAHA, thrombocytopenia, fever, renal failure, neurological dysfunction. ADAMTS13 <10% is diagnostic. Emergency therapeutic plasma exchange (TPE) removes autoantibodies and replenishes ADAMTS13. Rituximab: reduces relapse risk. AVOID platelet transfusion (fuels microthrombi, causes clinical deterioration). Caplacizumab (anti-vWF): reduces TTP exacerbations. HUS: predominantly renal (not neurological), ADAMTS13 normal, complement-mediated → eculizumab.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_f06006ef",
+   "topics": [],
+   "q": "A 55-year-old woman with ovarian cancer is on carboplatin + paclitaxel. She develops grade 3 peripheral neuropathy (severe pain, limiting self-care ADLs) and grade 4 neutropenia (neutrophil count 0.2 × 10⁹/L) with fever. Management of each?",
+   "options": {
+    "A": "Continue chemotherapy unchanged for both",
+    "B": "Peripheral neuropathy: reduce paclitaxel dose or discontinue if severe. Febrile neutropenia: admit, pan-culture, broad-spectrum IV antibiotics (piperacillin-tazobactam or cefepime) within 1 hour — MASCC score determines risk; G-CSF if high-risk or delayed recovery",
+    "C": "Restart chemotherapy as soon as neutrophils recover",
+    "D": "Stop all chemotherapy permanently"
+   },
+   "correct": "B",
+   "explanation": "Paclitaxel neuropathy: cumulative, sensory > motor. Grade 3/4: dose reduction or drug substitution (nab-paclitaxel may have less neuropathy). Febrile neutropenia: ONCOLOGICAL EMERGENCY. Management: immediate blood cultures, urine culture, CXR, empirical broad-spectrum IV antibiotics within 1 hour. MASCC score <21 = high-risk: hospitalise. G-CSF prophylaxis (pegfilgrastim): for regimens with >20% FN risk."
+  },
+  {
+   "id": "q_fbe43575",
+   "topics": [],
+   "q": "A 30-year-old man has massive haemoptysis (300 mL/day) with a known right upper lobe cavitary lesion. Sputum culture: Aspergillus fumigatus. His background condition is previous TB with cavitary disease. He is on voriconazole. What procedure can control the haemoptysis?",
+   "options": {
+    "A": "Systemic corticosteroids to reduce inflammation",
+    "B": "Bronchial artery embolisation (BAE) — transcatheter embolisation of hypertrophied bronchial arteries supplying the aspergilloma/cavity; provides rapid haemostasis in >80% of cases; surgery (lobectomy) for definitive management if feasible",
+    "C": "Increase voriconazole dose",
+    "D": "IV tranexamic acid alone"
+   },
+   "correct": "B",
+   "explanation": "Haemoptysis from aspergilloma/cavitary disease: chronic pulmonary aspergillosis in pre-existing TB cavity. Voriconazole or itraconazole for medical management. Life-threatening haemoptysis (>300 mL/day): emergency BAE. CT angiography identifies hypertrophied bronchial arteries. BAE: successful in 80% initially but rebleeding occurs in 20-40% over years. Surgical lobectomy provides definitive treatment but carries high risk (compromised lung function)."
+  },
+  {
+   "id": "q_59987b79",
+   "topics": [],
+   "q": "A 65-year-old man has advanced prostate cancer with bone metastases causing back pain. He is currently on androgen deprivation therapy (leuprolide). PSA is rising (castration-resistant). He has no visceral metastases. Options for non-metastatic CRPC?",
+   "options": {
+    "A": "No further treatment",
+    "B": "Next-generation antiandrogen agents (enzalutamide, apalutamide, or darolutamide) — approved for non-metastatic CRPC with rapidly rising PSA (PSA doubling time <10 months); significantly delay metastasis-free survival (PROSPER, SPARTAN, ARAMIS trials)",
+    "C": "Docetaxel chemotherapy",
+    "D": "Sipuleucel-T only"
+   },
+   "correct": "B",
+   "explanation": "Non-metastatic CRPC (M0 CRPC) with PSA doubling time <10 months: enzalutamide (PROSPER: MFS 36.6 vs 14.7 months), apalutamide (SPARTAN), darolutamide (ARAMIS) all showed significant improvement in metastasis-free survival. Continue ADT (LHRH agonist/antagonist). These agents are now standard of care for high-risk nmCRPC. Bone-protective therapy (denosumab or zoledronate) when bone metastases develop."
+  },
+  {
+   "id": "q_5cf983f5",
+   "topics": [],
+   "q": "A 65-year-old woman is started on docetaxel for metastatic breast cancer. On day 8 of cycle 1, she phones the oncology nurse helpline with temperature 38.2°C and rigors. Her NEUT count from day 7 bloods is 0.3 × 10⁹/L. MASCC score is calculated as 17 (high-risk). What should be done?",
+   "options": {
+    "A": "Oral antibiotics and reassessment in 48 hours at GP",
+    "B": "Emergency hospital admission — febrile neutropenia; MASCC score <21 = high-risk; IV broad-spectrum antibiotics (piperacillin-tazobactam 4.5g TDS) within 1 hour; blood cultures × 2 sets (peripheral + PICC/Portacath) before first antibiotics; NICE NG143",
+    "C": "Reassure — temperature 38.2 is a low-grade fever",
+    "D": "Start oral ciprofloxacin and monitor at home"
+   },
+   "correct": "B",
+   "explanation": "Febrile neutropenia (FN): oncological emergency. Definition: neutrophils <0.5 × 10⁹/L (or <1.0 and falling) + temperature ≥38°C (or single ≥38.3°C or sustained ≥38°C × 2 measurements). MASCC score <21 = high-risk → hospital admission + IV antibiotics within 1 hour (NICE NG143). Blood cultures before first antibiotic dose. G-CSF (filgrastim/pegfilgrastim) for cycle 2+ prophylaxis if FN in cycle 1 from a high-risk regimen."
+  },
+  {
+   "id": "q_eb192240",
+   "topics": [],
+   "q": "A 55-year-old man has a mediastinal mass and pleural effusion. Cytology shows small cells with hyperchromatic nuclei, crush artifact, and TTF-1 positive immunostaining. He has a 40-pack-year smoking history. Diagnosis and treatment?",
+   "options": {
+    "A": "Squamous cell carcinoma — platinum doublet",
+    "B": "Small cell lung cancer (SCLC) — chemotherapy: etoposide + carboplatin (or cisplatin) × 4-6 cycles; atezolizumab (anti-PD-L1) added for extensive-stage SCLC (IMpower133 trial — improved OS); prophylactic cranial irradiation (PCI) for limited-stage SCLC achieving complete response",
+    "C": "Mesothelioma — cisplatin + pemetrexed",
+    "D": "Thymoma — surgical resection"
+   },
+   "correct": "B",
+   "explanation": "SCLC: highly aggressive neuroendocrine tumour, almost exclusively in smokers. Neuroendocrine immunoprofile: TTF-1+, CD56+, synaptophysin+, chromogranin+. Limited-stage: thoracic radiotherapy + chemotherapy ± PCI (60% response, 15-25% cure). Extensive-stage (most common at presentation): etoposide + carboplatin + atezolizumab; PCI controversial (reduces brain metastases but no OS benefit in extensive-stage per EORTC trial). Median survival: 9-11 months (extensive), 15-20 months (limited)."
+  },
+  {
+   "id": "q_1b019b1f",
+   "topics": [
+    "Chronic Lymphocytic Leukemia (CLL): Rai Staging, BTK Inhibitors (Ibrutinib)"
+   ],
+   "q": "A 72-year-old man has FL-like CLL on immunophenotyping (CD5+, CD23+, CD20 dim, CD79b dim, FMC7 negative — Matutes score 5). He is asymptomatic with lymphocyte count 12 × 10⁹/L. No lymphadenopathy or splenomegaly. Hb and platelets are normal. He asks when to start treatment. Management?",
+   "options": {
+    "A": "Start ibrutinib immediately — all CLL requires treatment",
+    "B": "Binet stage A CLL — watch and wait; treatment is NOT indicated unless iwCLL criteria are met (doubling time <6 months, symptomatic lymphadenopathy, splenomegaly, anaemia Hb <100, thrombocytopenia <100, constitutional B symptoms, autoimmune complications); early treatment does not improve survival (CLL trialists group meta-analysis)",
+    "C": "Chlorambucil chemotherapy",
+    "D": "Bone marrow biopsy and immediate therapy"
+   },
+   "correct": "B",
+   "explanation": "CLL management: early-stage (Rai 0-I, Binet A-B) asymptomatic CLL: watch and wait is the standard of care. Multiple randomised trials (CLL80, DCLSG etc.) show no survival benefit from early treatment in asymptomatic CLL. iwCLL treatment criteria: active disease (cytopenias, symptoms, progressive lymphadenopathy, doubling time <6 months). Treatment when needed: venetoclax + obinutuzumab (MURANO, CLL14), ibrutinib, acalabrutinib based on IGHV mutational status and comorbidities.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_09bad120",
+   "topics": [],
+   "q": "A 45-year-old woman has stage IIA (T2aN0M0) non-small cell lung cancer (adenocarcinoma). After surgical lobectomy with negative margins (R0 resection), molecular testing shows an EGFR exon 19 deletion. What adjuvant treatment is recommended?",
+   "options": {
+    "A": "No adjuvant treatment needed for Stage IIA",
+    "B": "Adjuvant osimertinib (3rd generation EGFR TKI) × 3 years — ADAURA trial showed dramatic improvement in DFS (5-year DFS 88% vs 32% with placebo in Stage II-IIIA EGFR-mutant NSCLC); now standard of care globally",
+    "C": "Adjuvant cisplatin doublet chemotherapy only",
+    "D": "Adjuvant pembrolizumab (anti-PD-1) regardless of mutation status"
+   },
+   "correct": "B",
+   "explanation": "ADAURA trial (NEJM 2020): adjuvant osimertinib after complete resection of EGFR-mutant (exon 19 del or L858R) NSCLC significantly reduces recurrence and CNS progression. 5-year DFS 88% vs 32% for Stage II-IIIA. Overall survival benefit confirmed in 2023 update. Currently FDA/EMA approved and NICE recommended for Stage IB-IIIA EGFR-mutant NSCLC. Adjuvant chemotherapy: can be given before osimertinib in higher-risk stages."
+  },
+  {
+   "id": "q_71771b1f",
+   "topics": [
+    "Complete Blood Count Interpretation: Anemia, Leukocytosis & Thrombocytopenia"
+   ],
+   "q": "A 68-year-old man has fatigue. Hb 9.8 g/dL, MCV 112 fL, reticulocytes 0.5%, WBC 3.1, platelets 95,000. The smear shows hypersegmented neutrophils. What is the most likely cause of his pancytopenia?",
+   "options": {
+    "A": "Aplastic anemia",
+    "B": "Iron deficiency anemia",
+    "C": "Megaloblastic anemia from B12 or folate deficiency",
+    "D": "Anemia of chronic disease"
+   },
+   "correct": "C",
+   "explanation": "Macrocytosis with hypersegmented neutrophils and a low reticulocyte count indicates impaired DNA synthesis, which can cause pancytopenia. Aplastic anemia is normocytic without hypersegmentation."
+  },
+  {
+   "id": "q_ac58f11b",
+   "topics": [
+    "Complete Blood Count Interpretation: Anemia, Leukocytosis & Thrombocytopenia"
+   ],
+   "q": "A 30-year-old woman has Hb 8.5 g/dL, MCV 68 fL, RDW 19%, platelets 480,000 and normal WBC. Which interpretation best fits?",
+   "options": {
+    "A": "Beta-thalassemia trait",
+    "B": "Iron deficiency anemia with reactive thrombocytosis",
+    "C": "Anemia of chronic disease",
+    "D": "Aplastic anemia"
+   },
+   "correct": "B",
+   "explanation": "Microcytic anemia with a high RDW and reactive thrombocytosis is typical of iron deficiency. Thalassemia trait has a normal RDW and a normal or high RBC count, and aplastic anemia lowers platelets."
+  },
+  {
+   "id": "q_22d3f048",
+   "topics": [
+    "Complete Blood Count Interpretation: Anemia, Leukocytosis & Thrombocytopenia"
+   ],
+   "q": "A 45-year-old woman has easy bruising. Hb 12.8 g/dL, WBC 6.5, platelets 22,000. The smear shows large platelets and no schistocytes. She takes no medications. What is the most appropriate next step?",
+   "options": {
+    "A": "Plasma exchange",
+    "B": "Test for secondary causes (HIV, HCV, H. pylori) and start corticosteroids for presumed ITP",
+    "C": "Platelet transfusion",
+    "D": "Splenectomy"
+   },
+   "correct": "B",
+   "explanation": "Isolated thrombocytopenia with a normal smear suggests ITP, a diagnosis of exclusion; secondary-cause testing and steroids are standard first steps. Plasma exchange is for TTP, which requires schistocytes."
+  },
+  {
+   "id": "q_01e2df17",
+   "topics": [
+    "Iron Deficiency Anemia: Ferritin, TIBC & IV Iron Infusion"
+   ],
+   "q": "A 34-year-old woman with heavy menses has Hb 8.9 g/dL and MCV 70 fL. Which iron studies are most consistent with iron deficiency anemia?",
+   "options": {
+    "A": "Normal ferritin, low TIBC, high transferrin saturation",
+    "B": "High ferritin, high serum iron, normal TIBC",
+    "C": "High ferritin, low TIBC, low serum iron",
+    "D": "Low ferritin, high TIBC, low serum iron"
+   },
+   "correct": "D",
+   "explanation": "Iron deficiency shows low ferritin and serum iron with high TIBC. High ferritin with low TIBC suggests anemia of chronic disease."
+  },
+  {
+   "id": "q_a995f3bf",
+   "topics": [
+    "Iron Deficiency Anemia: Ferritin, TIBC & IV Iron Infusion"
+   ],
+   "q": "A 55-year-old man on hemodialysis has iron deficiency (ferritin 40 ng/mL). Oral iron has been ineffective and poorly tolerated. What is the best next step?",
+   "options": {
+    "A": "Red cell transfusion",
+    "B": "Increase the oral ferrous sulfate dose",
+    "C": "Vitamin B12 injections",
+    "D": "Intravenous iron"
+   },
+   "correct": "D",
+   "explanation": "Dialysis patients often fail oral iron because of poor absorption and ongoing losses, so IV iron is preferred. Transfusion is reserved for symptomatic or unstable anemia."
+  },
+  {
+   "id": "q_3c6baa30",
+   "topics": [
+    "Iron Deficiency Anemia: Ferritin, TIBC & IV Iron Infusion"
+   ],
+   "q": "A 62-year-old man has newly diagnosed iron deficiency anemia (Hb 9.5 g/dL, ferritin 8 ng/mL). He has no GI symptoms and takes no NSAIDs. What is the most appropriate evaluation?",
+   "options": {
+    "A": "Bone marrow biopsy",
+    "B": "Hemoglobin electrophoresis",
+    "C": "Empiric oral iron only",
+    "D": "Upper endoscopy and colonoscopy"
+   },
+   "correct": "D",
+   "explanation": "In an adult man, iron deficiency anemia requires evaluation for occult GI blood loss, including colorectal cancer. Empiric iron treats the anemia without finding the cause."
+  },
+  {
+   "id": "q_ef31ba7d",
+   "topics": [
+    "Anemia of Chronic Disease: Hepcidin & EPO Levels"
+   ],
+   "q": "A 60-year-old woman with rheumatoid arthritis has Hb 10.2 g/dL, MCV 78 fL, ferritin 280 ng/mL, low serum iron and low TIBC. Which mediator is primarily responsible?",
+   "options": {
+    "A": "Decreased hepcidin",
+    "B": "Increased erythropoietin receptor activity",
+    "C": "Increased hepcidin",
+    "D": "Increased transferrin synthesis"
+   },
+   "correct": "C",
+   "explanation": "IL-6 from chronic inflammation raises hepcidin, which blocks ferroportin and traps iron in macrophages and enterocytes. Hepcidin is low in iron deficiency."
+  },
+  {
+   "id": "q_88d6b670",
+   "topics": [
+    "Anemia of Chronic Disease: Hepcidin & EPO Levels"
+   ],
+   "q": "Which set of findings best distinguishes anemia of chronic disease from iron deficiency anemia?",
+   "options": {
+    "A": "High serum iron with high TIBC",
+    "B": "Low ferritin with low TIBC",
+    "C": "Normal or high ferritin with low TIBC",
+    "D": "Low ferritin with high TIBC"
+   },
+   "correct": "C",
+   "explanation": "In anemia of chronic disease ferritin (an acute-phase reactant) is normal or high and TIBC is low. Iron deficiency shows low ferritin and high TIBC."
+  },
+  {
+   "id": "q_a626d100",
+   "topics": [
+    "Anemia of Chronic Disease: Hepcidin & EPO Levels"
+   ],
+   "q": "A 58-year-old man with chronic osteomyelitis has Hb 9.4 g/dL, normal MCV and an erythropoietin level that is inappropriately low for his degree of anemia. Which is the most appropriate management?",
+   "options": {
+    "A": "Splenectomy",
+    "B": "Treat the underlying infection",
+    "C": "Hydroxyurea",
+    "D": "Lifelong oral iron"
+   },
+   "correct": "B",
+   "explanation": "Anemia of chronic disease improves with control of the underlying inflammation or infection. Oral iron is ineffective because hepcidin blocks iron release."
+  },
+  {
+   "id": "q_7800ab73",
+   "topics": [
+    "Megaloblastic Anemia: B12 vs Folate, Schilling Test"
+   ],
+   "q": "A 65-year-old woman has fatigue, paresthesias, loss of vibration sense and an unsteady gait. MCV is 115 fL. Which laboratory pattern is most consistent with the cause?",
+   "options": {
+    "A": "Normal methylmalonic acid and elevated homocysteine",
+    "B": "Elevated methylmalonic acid and normal homocysteine",
+    "C": "Elevated methylmalonic acid and elevated homocysteine",
+    "D": "Low ferritin and elevated TIBC"
+   },
+   "correct": "C",
+   "explanation": "Neurologic findings with macrocytic anemia suggest B12 deficiency, which raises both methylmalonic acid and homocysteine. Folate deficiency raises homocysteine only."
+  },
+  {
+   "id": "q_eb375268",
+   "topics": [
+    "Megaloblastic Anemia: B12 vs Folate, Schilling Test"
+   ],
+   "q": "In a Schilling test, urinary excretion of radiolabeled oral B12 is low, and remains low when B12 is given with intrinsic factor. After a course of antibiotics the test normalizes. What is the cause?",
+   "options": {
+    "A": "Small intestinal bacterial overgrowth",
+    "B": "Pernicious anemia",
+    "C": "Chronic pancreatitis",
+    "D": "Strict vegan diet"
+   },
+   "correct": "A",
+   "explanation": "Correction with intrinsic factor excludes pernicious anemia; correction after antibiotics points to bacterial consumption of B12. In pernicious anemia, intrinsic factor corrects the test."
+  },
+  {
+   "id": "q_8bf3e758",
+   "topics": [
+    "Megaloblastic Anemia: B12 vs Folate, Schilling Test"
+   ],
+   "q": "A patient has macrocytic anemia and no clear cause. Before giving folic acid alone, which condition must be excluded?",
+   "options": {
+    "A": "Hypothyroidism",
+    "B": "Vitamin B12 deficiency",
+    "C": "Iron deficiency",
+    "D": "Hemochromatosis"
+   },
+   "correct": "B",
+   "explanation": "Folate can correct the anemia of B12 deficiency while allowing the neurologic damage to progress. The other conditions are not worsened by folate."
+  },
+  {
+   "id": "q_57587fee",
+   "topics": [
+    "Hemolytic Anemia: Direct Coombs, LDH & Haptoglobin"
+   ],
+   "q": "A 38-year-old woman with SLE has fatigue and jaundice. Hb 7.2 g/dL, reticulocytes 12%, LDH elevated, haptoglobin low, indirect bilirubin elevated, and direct Coombs positive for IgG. What is the best initial treatment?",
+   "options": {
+    "A": "Rituximab as sole first-line therapy",
+    "B": "Iron supplementation",
+    "C": "Splenectomy",
+    "D": "Glucocorticoids"
+   },
+   "correct": "D",
+   "explanation": "Warm autoimmune hemolytic anemia is treated first with glucocorticoids. Rituximab and splenectomy are second-line, and iron is not indicated."
+  },
+  {
+   "id": "q_83dc42a6",
+   "topics": [
+    "Hemolytic Anemia: Direct Coombs, LDH & Haptoglobin"
+   ],
+   "q": "Which finding most strongly suggests intravascular rather than extravascular hemolysis?",
+   "options": {
+    "A": "Splenomegaly",
+    "B": "Positive direct Coombs test",
+    "C": "Spherocytes on smear",
+    "D": "Hemoglobinuria with hemosiderinuria"
+   },
+   "correct": "D",
+   "explanation": "Free hemoglobin released into plasma is filtered into urine, causing hemoglobinuria and later hemosiderinuria. Splenomegaly and spherocytes reflect splenic (extravascular) destruction."
+  },
+  {
+   "id": "q_60a634ce",
+   "topics": [
+    "Hemolytic Anemia: Direct Coombs, LDH & Haptoglobin"
+   ],
+   "q": "A 24-year-old man recovering from Mycoplasma pneumonia develops hemolytic anemia and acrocyanosis in the cold. What direct Coombs pattern is expected?",
+   "options": {
+    "A": "Positive for C3, negative for IgG",
+    "B": "Negative for both IgG and C3",
+    "C": "Positive for IgG, negative for C3",
+    "D": "Positive for IgG and C3 with a warm-reactive antibody"
+   },
+   "correct": "A",
+   "explanation": "Cold agglutinin disease is due to IgM that fixes complement on red cells in the cold. The IgM dissociates, leaving only C3 detectable on the red cells."
+  },
+  {
+   "id": "q_be0efa25",
+   "topics": [
+    "Hereditary Spherocytosis: MCHC Elevated & Splenectomy"
+   ],
+   "q": "A 9-year-old boy has jaundice, splenomegaly and pigment gallstones. Hb 10 g/dL, MCHC elevated, smear shows spherocytes without central pallor, direct Coombs is negative. Which is the underlying defect?",
+   "options": {
+    "A": "Autoantibodies against red cell antigens",
+    "B": "Deficiency of glucose-6-phosphate dehydrogenase",
+    "C": "Deficiency of red cell membrane cytoskeletal proteins such as ankyrin or spectrin",
+    "D": "Deficiency of pyruvate kinase"
+   },
+   "correct": "C",
+   "explanation": "Hereditary spherocytosis results from defective vertical membrane protein interactions, causing loss of membrane and spherocyte formation. A negative Coombs test excludes autoimmune hemolysis."
+  },
+  {
+   "id": "q_2874ef9e",
+   "topics": [
+    "Hereditary Spherocytosis: MCHC Elevated & Splenectomy"
+   ],
+   "q": "A 6-year-old with known hereditary spherocytosis develops fever, pallor and Hb 4.5 g/dL with reticulocytes near 0%. Which infectious agent is most likely responsible?",
+   "options": {
+    "A": "Parvovirus B19",
+    "B": "Mycoplasma pneumoniae",
+    "C": "Streptococcus pneumoniae",
+    "D": "Epstein-Barr virus"
+   },
+   "correct": "A",
+   "explanation": "Parvovirus B19 infects erythroid progenitors, causing aplastic crisis in patients with chronic hemolysis who depend on high red cell turnover. The absent reticulocytes distinguish it from a hemolytic crisis."
+  },
+  {
+   "id": "q_06a1bc46",
+   "topics": [
+    "Hereditary Spherocytosis: MCHC Elevated & Splenectomy"
+   ],
+   "q": "A 10-year-old with severe hereditary spherocytosis requiring transfusions is scheduled for elective splenectomy. Which preoperative step is most important?",
+   "options": {
+    "A": "Initiating iron chelation",
+    "B": "Vaccination against pneumococcus, meningococcus and Haemophilus influenzae type b",
+    "C": "Starting prophylactic hydroxyurea",
+    "D": "Erythropoietin therapy"
+   },
+   "correct": "B",
+   "explanation": "Splenectomy increases the risk of overwhelming sepsis from encapsulated organisms, so vaccines should be given at least 2 weeks beforehand. The other options are not indicated."
+  },
+  {
+   "id": "q_117a922e",
+   "topics": [
+    "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency: Heinz Bodies"
+   ],
+   "q": "A 22-year-old man develops dark urine, jaundice and back pain 2 days after eating fava beans. Smear shows bite cells and supravital staining shows Heinz bodies. What is the diagnosis?",
+   "options": {
+    "A": "Pyruvate kinase deficiency",
+    "B": "Warm autoimmune hemolytic anemia",
+    "C": "G6PD deficiency",
+    "D": "Hereditary spherocytosis"
+   },
+   "correct": "C",
+   "explanation": "Oxidant-triggered hemolysis with Heinz bodies and bite cells is characteristic of G6PD deficiency. Hereditary spherocytosis has spherocytes without oxidative triggers."
+  },
+  {
+   "id": "q_c5073d87",
+   "topics": [
+    "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency: Heinz Bodies"
+   ],
+   "q": "Which biochemical defect explains hemolysis in G6PD deficiency?",
+   "options": {
+    "A": "Impaired globin chain synthesis",
+    "B": "Reduced ATP production from glycolysis",
+    "C": "Reduced NADPH production, leading to inadequate regeneration of reduced glutathione",
+    "D": "Defective red cell membrane skeleton proteins"
+   },
+   "correct": "C",
+   "explanation": "G6PD supplies NADPH for glutathione reductase; without reduced glutathione, oxidants denature hemoglobin into Heinz bodies. ATP depletion describes pyruvate kinase deficiency."
+  },
+  {
+   "id": "q_fab05263",
+   "topics": [
+    "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency: Heinz Bodies"
+   ],
+   "q": "A man with G6PD deficiency and acute myeloid leukemia at high risk for tumor lysis syndrome needs uric acid control. Which agent should be avoided?",
+   "options": {
+    "A": "Allopurinol",
+    "B": "Rasburicase",
+    "C": "Febuxostat",
+    "D": "Intravenous hydration"
+   },
+   "correct": "B",
+   "explanation": "Rasburicase produces hydrogen peroxide and can cause severe hemolysis and methemoglobinemia in G6PD deficiency. Allopurinol is a xanthine oxidase inhibitor and is safe."
+  },
+  {
+   "id": "q_ec3f9b45",
+   "topics": [
+    "Sickle Cell Disease: HbSS Complications & Hydroxyurea"
+   ],
+   "q": "A 7-year-old with HbSS presents with temperature 39.6 C and appears ill. What is the most appropriate management?",
+   "options": {
+    "A": "Hydroxyurea dose escalation",
+    "B": "Exchange transfusion",
+    "C": "Outpatient acetaminophen and observation",
+    "D": "Blood cultures and prompt empiric IV ceftriaxone"
+   },
+   "correct": "D",
+   "explanation": "Functional asplenia puts these patients at risk of sepsis from encapsulated bacteria, so fever is an emergency requiring cultures and immediate antibiotics."
+  },
+  {
+   "id": "q_d583d0ac",
+   "topics": [
+    "Sickle Cell Disease: HbSS Complications & Hydroxyurea"
+   ],
+   "q": "A 20-year-old with HbSS has frequent painful crises. He is started on hydroxyurea. Which mechanism accounts for its benefit?",
+   "options": {
+    "A": "Reduced erythropoietin production",
+    "B": "Increased HbS polymerization",
+    "C": "Increased fetal hemoglobin levels",
+    "D": "Increased red cell sickling threshold via HbA2"
+   },
+   "correct": "C",
+   "explanation": "Hydroxyurea raises HbF, which interferes with HbS polymerization, reducing crises and acute chest syndrome episodes. It does not raise HbS polymerization or reduce EPO."
+  },
+  {
+   "id": "q_ad9d02b2",
+   "topics": [
+    "Thalassemia: Alpha vs Beta, MCV & Hemoglobin Electrophoresis"
+   ],
+   "q": "A 25-year-old woman has mild anemia: Hb 10.8 g/dL, MCV 62 fL, RBC count 5.8 million/uL, normal ferritin. Electrophoresis shows HbA2 5.6% and elevated HbF. What is the diagnosis?",
+   "options": {
+    "A": "Alpha-thalassemia trait",
+    "B": "Anemia of chronic disease",
+    "C": "Beta-thalassemia minor",
+    "D": "Iron deficiency anemia"
+   },
+   "correct": "C",
+   "explanation": "Microcytosis with a high RBC count, normal iron stores and elevated HbA2 indicates beta-thalassemia trait. Alpha-thalassemia trait has normal electrophoresis."
+  },
+  {
+   "id": "q_4d69c23e",
+   "topics": [
+    "Thalassemia: Alpha vs Beta, MCV & Hemoglobin Electrophoresis"
+   ],
+   "q": "A child of Southeast Asian descent has chronic hemolytic anemia and splenomegaly. Electrophoresis shows HbH (beta tetramers). How many alpha-globin genes are deleted?",
+   "options": {
+    "A": "One",
+    "B": "Four",
+    "C": "Three",
+    "D": "Two"
+   },
+   "correct": "C",
+   "explanation": "Deletion of three alpha genes causes HbH disease. Four-gene deletion causes Hb Bart hydrops fetalis, and one or two deletions give a silent carrier or trait."
+  },
+  {
+   "id": "q_833e19a0",
+   "topics": [
+    "Thalassemia: Alpha vs Beta, MCV & Hemoglobin Electrophoresis"
+   ],
+   "q": "A 5-year-old with beta-thalassemia major requires regular transfusions. Which intervention best prevents cardiac and hepatic complications?",
+   "options": {
+    "A": "Splenectomy in all patients",
+    "B": "Folic acid alone",
+    "C": "Phlebotomy",
+    "D": "Iron chelation therapy"
+   },
+   "correct": "D",
+   "explanation": "Transfusions cause iron overload, treated with chelators such as deferasirox. Phlebotomy is not possible in a severely anemic patient."
+  },
+  {
+   "id": "q_7a6c7550",
+   "topics": [
+    "Aplastic Anemia: Hypocellular Marrow, Stem Cell Transplant & ATG"
+   ],
+   "q": "A 24-year-old has pancytopenia with reticulocytopenia. Bone marrow biopsy shows fat replacement and very low cellularity with no abnormal cells. What is the pathophysiology?",
+   "options": {
+    "A": "T-cell mediated destruction of hematopoietic stem cells",
+    "B": "Clonal proliferation of myeloblasts",
+    "C": "Marrow fibrosis from megakaryocyte growth factors",
+    "D": "Defective vitamin B12 absorption"
+   },
+   "correct": "A",
+   "explanation": "Acquired aplastic anemia results from immune-mediated suppression of hematopoietic progenitors. Blast infiltration is leukemia, and fibrosis is myelofibrosis."
+  },
+  {
+   "id": "q_6906373e",
+   "topics": [
+    "Aplastic Anemia: Hypocellular Marrow, Stem Cell Transplant & ATG"
+   ],
+   "q": "A 19-year-old with severe aplastic anemia has an HLA-matched sibling. What is the preferred treatment?",
+   "options": {
+    "A": "Prednisone alone",
+    "B": "Allogeneic hematopoietic stem cell transplantation",
+    "C": "Eltrombopag alone",
+    "D": "Antithymocyte globulin with cyclosporine"
+   },
+   "correct": "B",
+   "explanation": "Young patients with a matched sibling donor should receive HSCT, which can be curative. Immunosuppression is used for older patients or those without donors."
+  },
+  {
+   "id": "q_87e209d9",
+   "topics": [
+    "Aplastic Anemia: Hypocellular Marrow, Stem Cell Transplant & ATG"
+   ],
+   "q": "A 68-year-old with severe aplastic anemia has no matched donor. Which regimen is most appropriate?",
+   "options": {
+    "A": "Antithymocyte globulin plus cyclosporine",
+    "B": "Lenalidomide",
+    "C": "Hydroxyurea",
+    "D": "Imatinib"
+   },
+   "correct": "A",
+   "explanation": "Older patients without donors receive immunosuppression with ATG and cyclosporine, often with eltrombopag. The other drugs have no role in aplastic anemia."
+  },
+  {
+   "id": "q_788820f2",
+   "topics": [
+    "Polycythemia Vera: JAK2 V617F, Phlebotomy & Hydroxyurea"
+   ],
+   "q": "A 58-year-old man has headaches, pruritus after hot showers and splenomegaly. Hb 19.5 g/dL, Hct 58%, WBC and platelets elevated, EPO low. Which mutation is expected?",
+   "options": {
+    "A": "JAK2 V617F",
+    "B": "Calreticulin only",
+    "C": "BCR-ABL1",
+    "D": "PML-RARA"
+   },
+   "correct": "A",
+   "explanation": "Polycythemia vera has JAK2 V617F in over 95% of cases with a low EPO. BCR-ABL is CML."
+  },
+  {
+   "id": "q_39138e1e",
+   "topics": [
+    "Polycythemia Vera: JAK2 V617F, Phlebotomy & Hydroxyurea"
+   ],
+   "q": "A 55-year-old man with polycythemia vera (JAK2 positive) has no prior thrombosis. Which is the most appropriate initial management?",
+   "options": {
+    "A": "Stem cell transplantation",
+    "B": "Phlebotomy to hematocrit below 45% with low-dose aspirin",
+    "C": "Ruxolitinib as first-line",
+    "D": "Hydroxyurea alone"
+   },
+   "correct": "B",
+   "explanation": "Low-risk PV is managed with phlebotomy to Hct below 45% and aspirin to reduce thrombosis. Cytoreduction is reserved for high-risk patients."
+  },
+  {
+   "id": "q_090c2500",
+   "topics": [
+    "Polycythemia Vera: JAK2 V617F, Phlebotomy & Hydroxyurea"
+   ],
+   "q": "A 66-year-old man with polycythemia vera has had a deep vein thrombosis. His Hct is controlled on phlebotomy and aspirin. What should be added?",
+   "options": {
+    "A": "Erythropoietin",
+    "B": "Warfarin to replace phlebotomy",
+    "C": "Hydroxyurea",
+    "D": "Imatinib"
+   },
+   "correct": "C",
+   "explanation": "Age over 60 or prior thrombosis defines high-risk PV, which needs cytoreductive therapy such as hydroxyurea. Imatinib targets BCR-ABL."
+  },
+  {
+   "id": "q_81b76549",
+   "topics": [
+    "Essential Thrombocythemia: JAK2, Calreticulin & Thrombotic Risk"
+   ],
+   "q": "A 45-year-old woman has platelets 1.2 million/uL and erythromelalgia. BCR-ABL and JAK2 testing are negative. Which mutation is most likely?",
+   "options": {
+    "A": "PML-RARA",
+    "B": "FLT3",
+    "C": "CALR",
+    "D": "SF3B1"
+   },
+   "correct": "C",
+   "explanation": "About 25% of essential thrombocythemia patients carry CALR mutations, usually JAK2-negative cases. SF3B1 is associated with ringed sideroblasts."
+  },
+  {
+   "id": "q_515848fa",
+   "topics": [
+    "Essential Thrombocythemia: JAK2, Calreticulin & Thrombotic Risk"
+   ],
+   "q": "A 35-year-old asymptomatic woman has essential thrombocythemia with CALR mutation, platelets 700,000, and no history of thrombosis. What is the most appropriate management?",
+   "options": {
+    "A": "Hydroxyurea",
+    "B": "Low-dose aspirin",
+    "C": "Anagrelide",
+    "D": "Plateletpheresis"
+   },
+   "correct": "B",
+   "explanation": "Low-risk ET (young, no thrombosis) is treated with aspirin or observation. Cytoreduction is for older patients or thrombotic history."
+  },
+  {
+   "id": "q_ff33fbe1",
+   "topics": [
+    "Essential Thrombocythemia: JAK2, Calreticulin & Thrombotic Risk"
+   ],
+   "q": "A 50-year-old with essential thrombocythemia and platelets of 1.6 million/uL has recurrent mucosal bleeding. What is the most likely mechanism?",
+   "options": {
+    "A": "Platelet consumption",
+    "B": "Acquired von Willebrand syndrome",
+    "C": "Vitamin K deficiency",
+    "D": "Antiplatelet antibodies"
+   },
+   "correct": "B",
+   "explanation": "Extreme thrombocytosis causes adsorption and loss of large vWF multimers, producing bleeding. ITP would show low platelets."
+  },
+  {
+   "id": "q_00975bae",
+   "topics": [
+    "Primary Myelofibrosis: Teardrop Cells & Ruxolitinib"
+   ],
+   "q": "A 65-year-old man has massive splenomegaly and fatigue. The smear shows teardrop cells and nucleated red cells; bone marrow aspiration yields a dry tap. BCR-ABL is negative, JAK2 positive. What is the diagnosis?",
+   "options": {
+    "A": "Chronic myeloid leukemia",
+    "B": "Primary myelofibrosis",
+    "C": "Hairy cell leukemia",
+    "D": "Polycythemia vera"
+   },
+   "correct": "B",
+   "explanation": "Teardrop cells, leukoerythroblastic picture and dry tap indicate marrow fibrosis. CML is BCR-ABL positive."
+  },
+  {
+   "id": "q_81a1f119",
+   "topics": [
+    "Primary Myelofibrosis: Teardrop Cells & Ruxolitinib"
+   ],
+   "q": "A 70-year-old man with primary myelofibrosis has disabling splenomegaly and constitutional symptoms. Which treatment is appropriate?",
+   "options": {
+    "A": "All-trans retinoic acid",
+    "B": "Ruxolitinib, a JAK1/2 inhibitor",
+    "C": "Imatinib",
+    "D": "Rituximab"
+   },
+   "correct": "B",
+   "explanation": "Ruxolitinib reduces splenomegaly and symptoms in myelofibrosis. Imatinib targets BCR-ABL."
+  },
+  {
+   "id": "q_22947bc4",
+   "topics": [
+    "Primary Myelofibrosis: Teardrop Cells & Ruxolitinib"
+   ],
+   "q": "Which process drives marrow fibrosis in primary myelofibrosis?",
+   "options": {
+    "A": "Clonal fibroblast proliferation",
+    "B": "Autoimmune destruction of hematopoietic cells",
+    "C": "Growth factors such as PDGF and TGF-beta released by clonal megakaryocytes stimulate fibroblasts",
+    "D": "Iron deposition in marrow stroma"
+   },
+   "correct": "C",
+   "explanation": "Neoplastic megakaryocytes release fibrogenic cytokines, and the fibroblasts themselves are reactive and not clonal."
+  },
+  {
+   "id": "q_04bb2b28",
+   "topics": [
+    "Myelodysplastic Syndrome (MDS): Dysplasia, Ringed Sideroblasts & IPSS-R"
+   ],
+   "q": "A 72-year-old man has macrocytic anemia. Marrow is hypercellular with dysplasia and iron stain shows ringed sideroblasts. Which mutation is typically associated?",
+   "options": {
+    "A": "JAK2 V617F",
+    "B": "PML-RARA",
+    "C": "SF3B1",
+    "D": "BCR-ABL"
+   },
+   "correct": "C",
+   "explanation": "Ringed sideroblasts in MDS are associated with SF3B1 splicing factor mutations."
+  },
+  {
+   "id": "q_b90c410b",
+   "topics": [
+    "Myelodysplastic Syndrome (MDS): Dysplasia, Ringed Sideroblasts & IPSS-R"
+   ],
+   "q": "A 68-year-old woman has macrocytic anemia, normal WBC, and platelets. Karyotype shows isolated del(5q). Which treatment is indicated?",
+   "options": {
+    "A": "Hydroxyurea",
+    "B": "Imatinib",
+    "C": "Arsenic trioxide",
+    "D": "Lenalidomide"
+   },
+   "correct": "D",
+   "explanation": "MDS with isolated del(5q) responds to lenalidomide, which reduces transfusion dependence."
+  },
+  {
+   "id": "q_ed914b91",
+   "topics": [
+    "Myelodysplastic Syndrome (MDS): Dysplasia, Ringed Sideroblasts & IPSS-R"
+   ],
+   "q": "Which is a component of the IPSS-R for MDS?",
+   "options": {
+    "A": "LDH level",
+    "B": "Serum ferritin",
+    "C": "Presence of ringed sideroblasts",
+    "D": "Bone marrow blast percentage"
+   },
+   "correct": "D",
+   "explanation": "IPSS-R uses cytogenetics, blast percentage, hemoglobin, platelets and absolute neutrophil count. Ferritin, ringed sideroblasts and LDH are not included."
+  },
+  {
+   "id": "q_0e5be10b",
+   "topics": [
+    "Acute Myeloid Leukemia (AML): FAB Classification, Auer Rods & Induction Chemo"
+   ],
+   "q": "A 55-year-old has pancytopenia and circulating myeloblasts with needle-shaped cytoplasmic inclusions. Which stain is positive?",
+   "options": {
+    "A": "Tartrate-resistant acid phosphatase",
+    "B": "Periodic acid-Schiff",
+    "C": "Terminal deoxynucleotidyl transferase",
+    "D": "Myeloperoxidase"
+   },
+   "correct": "D",
+   "explanation": "Auer rods and MPO positivity define myeloid lineage. TdT is positive in lymphoblasts."
+  },
+  {
+   "id": "q_3bc5c9f7",
+   "topics": [
+    "Acute Myeloid Leukemia (AML): FAB Classification, Auer Rods & Induction Chemo"
+   ],
+   "q": "A 50-year-old with newly diagnosed AML is fit for intensive therapy. Which induction regimen is standard?",
+   "options": {
+    "A": "Rituximab with CHOP",
+    "B": "Imatinib with prednisone",
+    "C": "ATRA alone",
+    "D": "Cytarabine with an anthracycline (7+3)"
+   },
+   "correct": "D",
+   "explanation": "Standard induction is continuous cytarabine for 7 days plus anthracycline for 3 days. ATRA is for APL."
+  },
+  {
+   "id": "q_d17aaa3e",
+   "topics": [
+    "Acute Myeloid Leukemia (AML): FAB Classification, Auer Rods & Induction Chemo"
+   ],
+   "q": "A 40-year-old with AML has gingival hypertrophy and skin infiltration. Which FAB subtype is most associated?",
+   "options": {
+    "A": "M3",
+    "B": "M0",
+    "C": "M5 (acute monocytic)",
+    "D": "M7"
+   },
+   "correct": "C",
+   "explanation": "Monocytic subtypes (M4/M5) infiltrate gingiva and skin. M3 is APL and M7 is megakaryoblastic."
+  },
+  {
+   "id": "q_367a3ff1",
+   "topics": [
+    "AML with Favorable Genetics: APL (PML-RARA) & ATRA/Arsenic"
+   ],
+   "q": "A 33-year-old woman has bruising and epistaxis. Labs show low fibrinogen, elevated PT and D-dimer; smear shows hypergranular promyelocytes. What is the next step?",
+   "options": {
+    "A": "Wait for cytogenetic confirmation",
+    "B": "Start ATRA immediately",
+    "C": "Start cytarabine alone",
+    "D": "Begin platelet transfusion only"
+   },
+   "correct": "B",
+   "explanation": "APL with DIC is an emergency; ATRA should be started promptly on suspicion without waiting for confirmation."
+  },
+  {
+   "id": "q_bb697525",
+   "topics": [
+    "AML with Favorable Genetics: APL (PML-RARA) & ATRA/Arsenic"
+   ],
+   "q": "What is the mechanism of ATRA in APL?",
+   "options": {
+    "A": "It cross-links DNA",
+    "B": "It induces differentiation of promyelocytes by overcoming the PML-RARA block",
+    "C": "It inhibits topoisomerase II",
+    "D": "It inhibits BCR-ABL kinase"
+   },
+   "correct": "B",
+   "explanation": "PML-RARA blocks differentiation; pharmacologic ATRA releases this block and the cells mature."
+  },
+  {
+   "id": "q_647bd3fb",
+   "topics": [
+    "AML with Favorable Genetics: APL (PML-RARA) & ATRA/Arsenic"
+   ],
+   "q": "A patient with APL on ATRA develops fever, dyspnea, weight gain, pleural effusions and pulmonary infiltrates on day 8. What is the treatment?",
+   "options": {
+    "A": "Rituximab",
+    "B": "Increase ATRA",
+    "C": "Dexamethasone",
+    "D": "Antibiotic therapy only"
+   },
+   "correct": "C",
+   "explanation": "These features indicate differentiation syndrome, treated with dexamethasone and possibly holding ATRA."
+  },
+  {
+   "id": "q_5d5653a3",
+   "topics": [
+    "Acute Lymphoblastic Leukemia (ALL): Philadelphia Chromosome & Rituximab"
+   ],
+   "q": "A 40-year-old with B-cell ALL has t(9;22) on cytogenetics. Which addition to chemotherapy improves outcome?",
+   "options": {
+    "A": "Rituximab alone",
+    "B": "A tyrosine kinase inhibitor such as imatinib or dasatinib",
+    "C": "All-trans retinoic acid",
+    "D": "Lenalidomide"
+   },
+   "correct": "B",
+   "explanation": "Ph-positive ALL is treated with chemotherapy plus a BCR-ABL tyrosine kinase inhibitor."
+  },
+  {
+   "id": "q_984b8f4b",
+   "topics": [
+    "Acute Lymphoblastic Leukemia (ALL): Philadelphia Chromosome & Rituximab"
+   ],
+   "q": "A 35-year-old with Philadelphia-negative B-cell ALL has CD20-positive blasts. Which agent is added to chemotherapy?",
+   "options": {
+    "A": "ATRA",
+    "B": "Rituximab",
+    "C": "Arsenic trioxide",
+    "D": "Imatinib"
+   },
+   "correct": "B",
+   "explanation": "Rituximab targets CD20 and improves outcomes in CD20-positive ALL."
+  },
+  {
+   "id": "q_c6e172b5",
+   "topics": [
+    "Acute Lymphoblastic Leukemia (ALL): Philadelphia Chromosome & Rituximab"
+   ],
+   "q": "A 4-year-old with B-cell ALL has blasts that are TdT and CD10 positive. Which feature indicates the best prognosis?",
+   "options": {
+    "A": "t(9;22)",
+    "B": "Age under 1 year",
+    "C": "t(4;11)",
+    "D": "Hyperdiploidy or t(12;21)"
+   },
+   "correct": "D",
+   "explanation": "Hyperdiploidy and t(12;21) are favorable. Philadelphia chromosome, t(4;11) and infancy predict worse outcomes."
+  },
+  {
+   "id": "q_b41370cb",
+   "topics": [
+    "Chronic Myeloid Leukemia (CML): BCR-ABL, TKIs & Treatment-Free Remission"
+   ],
+   "q": "A 50-year-old has splenomegaly, WBC 150,000 with all stages of granulocyte maturation, and basophilia; t(9;22) is present. Which drug is first-line?",
+   "options": {
+    "A": "Hydroxyurea only",
+    "B": "ATRA",
+    "C": "Imatinib",
+    "D": "Rituximab"
+   },
+   "correct": "C",
+   "explanation": "Imatinib inhibits the BCR-ABL tyrosine kinase and is first-line for chronic phase CML."
+  },
+  {
+   "id": "q_0b5a04ae",
+   "topics": [
+    "Chronic Myeloid Leukemia (CML): BCR-ABL, TKIs & Treatment-Free Remission"
+   ],
+   "q": "A patient with chronic phase CML has had a sustained deep molecular response on a TKI for several years. What approach is appropriate?",
+   "options": {
+    "A": "Switch to hydroxyurea",
+    "B": "Immediate allogeneic transplant",
+    "C": "Stop all monitoring",
+    "D": "Attempt TKI discontinuation with close molecular monitoring"
+   },
+   "correct": "D",
+   "explanation": "Selected patients with sustained deep molecular response can attempt treatment-free remission with frequent BCR-ABL monitoring and restart if relapse."
+  },
+  {
+   "id": "q_31e566e5",
+   "topics": [
+    "Chronic Lymphocytic Leukemia (CLL): Rai Staging, BTK Inhibitors (Ibrutinib)"
+   ],
+   "q": "A 68-year-old man has an incidental absolute lymphocyte count of 40,000/uL with smudge cells on smear. Examination shows nontender cervical lymphadenopathy but no hepatosplenomegaly. Hemoglobin is 13.5 g/dL and platelets are 190,000/uL. What is the Rai stage?",
+   "options": {
+    "A": "Stage 0",
+    "B": "Stage II",
+    "C": "Stage I",
+    "D": "Stage III"
+   },
+   "correct": "C",
+   "explanation": "Lymphocytosis alone is Rai 0; lymphocytosis plus lymphadenopathy is Rai I. Stage II adds splenomegaly/hepatomegaly, III anemia (Hgb <11), and IV thrombocytopenia (<100,000)."
+  },
+  {
+   "id": "q_11c4e92a",
+   "topics": [
+    "Chronic Lymphocytic Leukemia (CLL): Rai Staging, BTK Inhibitors (Ibrutinib)"
+   ],
+   "q": "A 70-year-old man with CLL and del(17p) is started on ibrutinib. Which adverse effect should be specifically monitored for during therapy?",
+   "options": {
+    "A": "Atrial fibrillation",
+    "B": "Pulmonary fibrosis",
+    "C": "Hand-foot syndrome",
+    "D": "Hemorrhagic cystitis"
+   },
+   "correct": "A",
+   "explanation": "Ibrutinib inhibits Bruton tyrosine kinase and is associated with atrial fibrillation and bleeding. Hemorrhagic cystitis is a cyclophosphamide toxicity and pulmonary fibrosis is typical of bleomycin."
+  },
+  {
+   "id": "q_a2bcac22",
+   "topics": [
+    "Hairy Cell Leukemia: BRAF V600E & Cladribine"
+   ],
+   "q": "A 55-year-old man has fatigue, left upper quadrant fullness, and pancytopenia. Examination shows massive splenomegaly without lymphadenopathy. Bone marrow aspiration yields a dry tap, and biopsy shows lymphocytes with cytoplasmic projections that are TRAP positive. Which mutation is most characteristic?",
+   "options": {
+    "A": "MYD88 L265P",
+    "B": "BRAF V600E",
+    "C": "JAK2 V617F",
+    "D": "BCR-ABL1 fusion"
+   },
+   "correct": "B",
+   "explanation": "BRAF V600E is present in nearly all classic hairy cell leukemia. MYD88 L265P is typical of Waldenstrom macroglobulinemia and JAK2 V617F of myeloproliferative neoplasms."
+  },
+  {
+   "id": "q_4fde1f73",
+   "topics": [
+    "Hairy Cell Leukemia: BRAF V600E & Cladribine"
+   ],
+   "q": "A 58-year-old man with hairy cell leukemia has symptomatic neutropenia and anemia. Which is the most appropriate first-line therapy?",
+   "options": {
+    "A": "All-trans retinoic acid",
+    "B": "R-CHOP",
+    "C": "Imatinib",
+    "D": "Cladribine"
+   },
+   "correct": "D",
+   "explanation": "Purine analogs such as cladribine (or pentostatin) produce durable remissions in most patients with hairy cell leukemia. R-CHOP is used for aggressive B-cell lymphomas, and imatinib targets BCR-ABL1."
+  },
+  {
+   "id": "q_739cdc83",
+   "topics": [
+    "Hairy Cell Leukemia: BRAF V600E & Cladribine"
+   ],
+   "q": "Flow cytometry of a neoplastic B-cell population shows CD19+, CD20+, CD11c+, CD25+, and CD103+. Which diagnosis is most likely?",
+   "options": {
+    "A": "Hairy cell leukemia",
+    "B": "Multiple myeloma",
+    "C": "Chronic lymphocytic leukemia",
+    "D": "Mantle cell lymphoma"
+   },
+   "correct": "A",
+   "explanation": "CD11c, CD25, and CD103 co-expression defines hairy cell leukemia. CLL is CD5+ and CD23+, and mantle cell lymphoma is CD5+ with cyclin D1."
+  },
+  {
+   "id": "q_45c6fff0",
+   "topics": [
+    "Hodgkin Lymphoma: Reed-Sternberg Cells, ABVD & PET-Guided Therapy"
+   ],
+   "q": "A 24-year-old woman has painless cervical and mediastinal lymphadenopathy, night sweats, and pruritus. Node biopsy shows binucleate cells with owl-eye nucleoli in a mixed inflammatory background. What is the characteristic immunophenotype of these cells?",
+   "options": {
+    "A": "CD3+, CD30+, ALK+",
+    "B": "CD15+, CD30+, CD20-",
+    "C": "CD5+, CD23+, CD20 dim",
+    "D": "CD20+, CD10+, CD30-"
+   },
+   "correct": "B",
+   "explanation": "Reed-Sternberg cells of classical Hodgkin lymphoma are CD15+ and CD30+ and usually lack CD20 and CD45. The other profiles correspond to other lymphoproliferative disorders."
+  },
+  {
+   "id": "q_1812b7c4",
+   "topics": [
+    "Hodgkin Lymphoma: Reed-Sternberg Cells, ABVD & PET-Guided Therapy"
+   ],
+   "q": "A 30-year-old man receiving ABVD for Hodgkin lymphoma develops dry cough, exertional dyspnea, and a reduced DLCO after the fourth cycle. Which agent is the most likely cause?",
+   "options": {
+    "A": "Dacarbazine",
+    "B": "Doxorubicin",
+    "C": "Bleomycin",
+    "D": "Vinblastine"
+   },
+   "correct": "C",
+   "explanation": "Bleomycin causes dose-related pulmonary fibrosis with reduced DLCO. Doxorubicin causes cardiomyopathy instead."
+  },
+  {
+   "id": "q_7f107656",
+   "topics": [
+    "Hodgkin Lymphoma: Reed-Sternberg Cells, ABVD & PET-Guided Therapy"
+   ],
+   "q": "A 35-year-old man with stage III classical Hodgkin lymphoma has a negative interim PET scan (Deauville 1-3) after 2 cycles of ABVD. Which is the best approach to limit pulmonary toxicity without compromising efficacy?",
+   "options": {
+    "A": "Omit bleomycin and continue with AVD",
+    "B": "Escalate to BEACOPP",
+    "C": "Add consolidative radiation to all sites",
+    "D": "Stop all chemotherapy and observe"
+   },
+   "correct": "A",
+   "explanation": "In PET-adapted trials such as RATHL, bleomycin could be omitted after a negative interim PET with similar efficacy and less lung toxicity. Escalation is reserved for PET-positive disease, and stopping early risks relapse."
+  },
+  {
+   "id": "q_f6ae32a9",
+   "topics": [
+    "Non-Hodgkin Lymphoma: B-Cell vs T-Cell, Aggressive vs Indolent"
+   ],
+   "q": "A 62-year-old woman has had painless waxing and waning lymphadenopathy for 3 years. LDH is normal. Biopsy shows a B-cell lymphoma with a nodular architecture. How is this best classified?",
+   "options": {
+    "A": "Classical Hodgkin lymphoma",
+    "B": "Aggressive T-cell non-Hodgkin lymphoma",
+    "C": "Indolent B-cell non-Hodgkin lymphoma",
+    "D": "Aggressive B-cell non-Hodgkin lymphoma"
+   },
+   "correct": "C",
+   "explanation": "A long, waxing-waning course with nodular histology fits an indolent B-cell lymphoma such as follicular lymphoma. Aggressive lymphomas present with rapidly enlarging masses and high LDH."
+  },
+  {
+   "id": "q_0ae6cd44",
+   "topics": [
+    "Non-Hodgkin Lymphoma: B-Cell vs T-Cell, Aggressive vs Indolent"
+   ],
+   "q": "Which is the most common subtype of non-Hodgkin lymphoma in adults in the United States?",
+   "options": {
+    "A": "Burkitt lymphoma",
+    "B": "Diffuse large B-cell lymphoma",
+    "C": "Mantle cell lymphoma",
+    "D": "Follicular lymphoma"
+   },
+   "correct": "B",
+   "explanation": "DLBCL accounts for roughly one third of NHL cases. Follicular lymphoma is the most common indolent subtype but is second overall."
+  },
+  {
+   "id": "q_428a77a2",
+   "topics": [
+    "Non-Hodgkin Lymphoma: B-Cell vs T-Cell, Aggressive vs Indolent"
+   ],
+   "q": "A 50-year-old man with a bulky abdominal high-grade lymphoma and LDH of 2,000 U/L is about to begin chemotherapy. Which is the most appropriate prophylaxis against tumor lysis syndrome?",
+   "options": {
+    "A": "Potassium supplementation",
+    "B": "Oral phosphate supplementation",
+    "C": "IV calcium gluconate",
+    "D": "Aggressive IV hydration with allopurinol or rasburicase"
+   },
+   "correct": "D",
+   "explanation": "High tumor burden predicts tumor lysis, which is prevented by vigorous hydration and uric acid-lowering therapy. Phosphate and potassium supplements would worsen the electrolyte derangements."
+  },
+  {
+   "id": "q_fb4c1c90",
+   "topics": [
+    "Diffuse Large B-Cell Lymphoma (DLBCL): R-CHOP & CNS Prophylaxis"
+   ],
+   "q": "A 64-year-old man has rapidly enlarging cervical nodes, fever, and weight loss. Excisional biopsy shows sheets of large CD20+ lymphoid cells. Which is the standard first-line regimen?",
+   "options": {
+    "A": "ABVD",
+    "B": "Rituximab monotherapy",
+    "C": "R-CHOP",
+    "D": "Watchful waiting"
+   },
+   "correct": "C",
+   "explanation": "R-CHOP (rituximab plus cyclophosphamide, doxorubicin, vincristine, prednisone) is standard for DLBCL. ABVD is used for Hodgkin lymphoma, and observation is for indolent lymphoma."
+  },
+  {
+   "id": "q_60373902",
+   "topics": [
+    "Diffuse Large B-Cell Lymphoma (DLBCL): R-CHOP & CNS Prophylaxis"
+   ],
+   "q": "A 60-year-old man with DLBCL involving the testis is treated with R-CHOP. Which addition best reduces the risk of CNS relapse?",
+   "options": {
+    "A": "Intrathecal rituximab",
+    "B": "Prophylactic cranial irradiation alone",
+    "C": "Intrathecal or high-dose IV methotrexate",
+    "D": "Prophylactic dexamethasone"
+   },
+   "correct": "C",
+   "explanation": "Testicular, renal/adrenal, and multiple extranodal sites are high risk for CNS relapse, and methotrexate-based prophylaxis is used. Rituximab does not reliably cross into the CSF."
+  },
+  {
+   "id": "q_32bdc39c",
+   "topics": [
+    "Follicular Lymphoma: Grade I–III, Watchful Waiting & Rituximab"
+   ],
+   "q": "A 58-year-old woman has follicular lymphoma. Tumor cells show overexpression of BCL2 due to t(14;18). What is the effect of this abnormality?",
+   "options": {
+    "A": "Inhibition of apoptosis",
+    "B": "Constitutive tyrosine kinase activity",
+    "C": "Impaired DNA mismatch repair",
+    "D": "Increased cell cycle progression through cyclin D1"
+   },
+   "correct": "A",
+   "explanation": "The IgH-BCL2 translocation places BCL2 under the heavy chain enhancer, blocking apoptosis. Cyclin D1 overexpression is seen in mantle cell lymphoma (t(11;14))."
+  },
+  {
+   "id": "q_3e4616d2",
+   "topics": [
+    "Follicular Lymphoma: Grade I–III, Watchful Waiting & Rituximab"
+   ],
+   "q": "A 60-year-old man has stage III grade 1-2 follicular lymphoma found incidentally. He has painless small nodes, normal LDH, no B symptoms, and normal blood counts. Which is the best management?",
+   "options": {
+    "A": "Involved-site radiation to all nodal areas",
+    "B": "Watchful waiting",
+    "C": "R-CHOP",
+    "D": "Autologous stem cell transplantation"
+   },
+   "correct": "B",
+   "explanation": "Asymptomatic, low tumor burden follicular lymphoma is observed because early treatment does not improve survival. Therapy (e.g., rituximab-based) begins when symptoms or high tumor burden develop."
+  },
+  {
+   "id": "q_b0c09631",
+   "topics": [
+    "Follicular Lymphoma: Grade I–III, Watchful Waiting & Rituximab"
+   ],
+   "q": "A 65-year-old man with follicular lymphoma has a rapidly enlarging inguinal node, new night sweats, and a rising LDH. What is the best next step?",
+   "options": {
+    "A": "Repeat bone marrow biopsy only",
+    "B": "Biopsy of the enlarging node",
+    "C": "Observation for 6 months",
+    "D": "Rituximab monotherapy without biopsy"
+   },
+   "correct": "B",
+   "explanation": "Rapid growth with elevated LDH suggests transformation to DLBCL, which must be confirmed histologically before changing therapy. Transformed disease requires aggressive regimens such as R-CHOP."
+  },
+  {
+   "id": "q_31743fe4",
+   "topics": [
+    "Mantle Cell Lymphoma: CD5+, Cyclin D1 & BTK Inhibitors"
+   ],
+   "q": "A 66-year-old man has lymphadenopathy and multiple polyps on colonoscopy. Biopsy shows small to medium lymphoid cells. Which translocation is most likely?",
+   "options": {
+    "A": "t(14;18)",
+    "B": "t(9;22)",
+    "C": "t(11;14)",
+    "D": "t(8;14)"
+   },
+   "correct": "C",
+   "explanation": "Mantle cell lymphoma carries t(11;14), placing cyclin D1 under the IgH promoter, and can present as lymphomatous polyposis. t(14;18) is follicular and t(8;14) is Burkitt lymphoma."
+  },
+  {
+   "id": "q_52331a30",
+   "topics": [
+    "Mantle Cell Lymphoma: CD5+, Cyclin D1 & BTK Inhibitors"
+   ],
+   "q": "Flow cytometry shows a CD5+ clonal B-cell population. Which finding best distinguishes mantle cell lymphoma from CLL?",
+   "options": {
+    "A": "CD23 negativity",
+    "B": "CD19 positivity",
+    "C": "CD5 positivity",
+    "D": "CD20 positivity"
+   },
+   "correct": "A",
+   "explanation": "Both are CD5+ B-cell neoplasms, but mantle cell lymphoma is typically CD23-negative (and cyclin D1+), whereas CLL is CD23+."
+  },
+  {
+   "id": "q_925b0889",
+   "topics": [
+    "Mantle Cell Lymphoma: CD5+, Cyclin D1 & BTK Inhibitors"
+   ],
+   "q": "A 72-year-old man with relapsed mantle cell lymphoma is not a candidate for intensive therapy. Which agent is most appropriate?",
+   "options": {
+    "A": "Imatinib",
+    "B": "All-trans retinoic acid",
+    "C": "Ibrutinib",
+    "D": "Vemurafenib"
+   },
+   "correct": "C",
+   "explanation": "BTK inhibitors (ibrutinib, acalabrutinib, zanubrutinib) are effective in relapsed mantle cell lymphoma. Imatinib, ATRA, and vemurafenib target BCR-ABL, PML-RARA, and BRAF."
+  },
+  {
+   "id": "q_e9e4e174",
+   "topics": [
+    "Burkitt Lymphoma: MYC, Starry Sky Pattern & Intensive Chemo"
+   ],
+   "q": "An 8-year-old boy from sub-Saharan Africa has a rapidly growing jaw mass. Biopsy shows a very high Ki-67 index and EBV positivity. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Mantle cell lymphoma",
+    "B": "Follicular lymphoma",
+    "C": "Hodgkin lymphoma",
+    "D": "Endemic Burkitt lymphoma"
+   },
+   "correct": "D",
+   "explanation": "Jaw masses with EBV association in African children are classic for endemic Burkitt lymphoma. Biopsy shows a starry sky pattern from macrophages ingesting apoptotic cells."
+  },
+  {
+   "id": "q_e59020a6",
+   "topics": [
+    "Burkitt Lymphoma: MYC, Starry Sky Pattern & Intensive Chemo"
+   ],
+   "q": "Which is the most appropriate treatment for newly diagnosed Burkitt lymphoma?",
+   "options": {
+    "A": "ABVD",
+    "B": "Rituximab monotherapy",
+    "C": "Watchful waiting",
+    "D": "Short-course intensive multiagent chemotherapy with CNS prophylaxis"
+   },
+   "correct": "D",
+   "explanation": "Burkitt lymphoma is highly proliferative and requires dose-intense regimens with intrathecal CNS prophylaxis, and tumor lysis must be prevented. Observation is for indolent disease and ABVD for Hodgkin lymphoma."
+  },
+  {
+   "id": "q_35a2feb7",
+   "topics": [
+    "Burkitt Lymphoma: MYC, Starry Sky Pattern & Intensive Chemo"
+   ],
+   "q": "Which mechanism best explains the pathogenesis of Burkitt lymphoma?",
+   "options": {
+    "A": "Constitutive BCR-ABL tyrosine kinase activity",
+    "B": "Cyclin D1 overexpression from the IgH promoter",
+    "C": "MYC juxtaposed to the immunoglobulin heavy chain enhancer, driving proliferation",
+    "D": "BCL2 overexpression blocking apoptosis"
+   },
+   "correct": "C",
+   "explanation": "t(8;14) places the MYC transcription factor gene next to the Ig heavy chain locus, causing dysregulated proliferation. BCL2 and cyclin D1 describe follicular and mantle cell lymphomas."
+  },
+  {
+   "id": "q_7c0b3c56",
+   "topics": [
+    "T-Cell Lymphomas: Anaplastic Large Cell, Angioimmunoblastic"
+   ],
+   "q": "A 20-year-old man has fever and lymphadenopathy. Biopsy shows large pleomorphic cells with horseshoe-shaped nuclei that are CD30+. Which translocation is most likely present?",
+   "options": {
+    "A": "t(14;18)",
+    "B": "t(11;14)",
+    "C": "t(2;5)",
+    "D": "t(8;14)"
+   },
+   "correct": "C",
+   "explanation": "Anaplastic large cell lymphoma commonly has t(2;5) NPM-ALK, and ALK positivity portends a favorable prognosis. The others correspond to follicular, mantle cell, and Burkitt lymphoma."
+  },
+  {
+   "id": "q_4a03fa18",
+   "topics": [
+    "T-Cell Lymphomas: Anaplastic Large Cell, Angioimmunoblastic"
+   ],
+   "q": "A 70-year-old man has fever, generalized lymphadenopathy, a diffuse rash, polyclonal hypergammaglobulinemia, and Coombs-positive hemolytic anemia. Node biopsy shows a polymorphous infiltrate with proliferating high endothelial venules. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Classical Hodgkin lymphoma",
+    "B": "Follicular lymphoma",
+    "C": "Mycosis fungoides",
+    "D": "Angioimmunoblastic T-cell lymphoma"
+   },
+   "correct": "D",
+   "explanation": "AIT lymphoma arises from T follicular helper cells and features systemic symptoms, rash, autoimmune phenomena, and hypergammaglobulinemia. Mycosis fungoides is a skin-limited T-cell lymphoma."
+  },
+  {
+   "id": "q_e5bc8cbd",
+   "topics": [
+    "T-Cell Lymphomas: Anaplastic Large Cell, Angioimmunoblastic"
+   ],
+   "q": "A patient with relapsed CD30+ anaplastic large cell lymphoma is treated with brentuximab vedotin. What is the target of this antibody-drug conjugate?",
+   "options": {
+    "A": "CD20",
+    "B": "CD38",
+    "C": "CD52",
+    "D": "CD30"
+   },
+   "correct": "D",
+   "explanation": "Brentuximab vedotin is an anti-CD30 antibody linked to monomethyl auristatin E. Rituximab targets CD20, alemtuzumab CD52, and daratumumab CD38."
+  },
+  {
+   "id": "q_a9e3e21b",
+   "topics": [
+    "Primary CNS Lymphoma: HIV Association, MRI & Methotrexate"
+   ],
+   "q": "A 34-year-old man with HIV and a CD4 count of 40/uL has headaches and confusion. MRI shows a single periventricular enhancing lesion. CSF EBV PCR is positive and Toxoplasma IgG is negative. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Cerebral toxoplasmosis",
+    "B": "Progressive multifocal leukoencephalopathy",
+    "C": "Primary CNS lymphoma",
+    "D": "Cryptococcoma"
+   },
+   "correct": "C",
+   "explanation": "Primary CNS lymphoma in advanced HIV is EBV-driven and presents with solitary periventricular enhancing lesions. Toxoplasmosis typically gives multiple ring-enhancing lesions in seropositive patients."
+  },
+  {
+   "id": "q_a3645b5a",
+   "topics": [
+    "Primary CNS Lymphoma: HIV Association, MRI & Methotrexate"
+   ],
+   "q": "A 66-year-old immunocompetent man is diagnosed with primary CNS lymphoma by stereotactic biopsy. Which is the backbone of initial treatment?",
+   "options": {
+    "A": "Whole-brain radiation alone",
+    "B": "High-dose methotrexate-based chemotherapy",
+    "C": "Complete surgical resection",
+    "D": "R-CHOP"
+   },
+   "correct": "B",
+   "explanation": "High-dose IV methotrexate crosses the blood-brain barrier and is the cornerstone of therapy. R-CHOP penetrates the CNS poorly, and whole-brain RT alone has poor durability."
+  },
+  {
+   "id": "q_5b0e8386",
+   "topics": [
+    "Primary CNS Lymphoma: HIV Association, MRI & Methotrexate"
+   ],
+   "q": "A patient has a solitary enhancing brain lesion suspicious for primary CNS lymphoma but is neurologically stable. Which should be withheld until tissue is obtained, if possible?",
+   "options": {
+    "A": "Ondansetron",
+    "B": "Dexamethasone",
+    "C": "Levetiracetam",
+    "D": "Pantoprazole"
+   },
+   "correct": "B",
+   "explanation": "Corticosteroids are lymphocytolytic and can shrink the tumor, rendering biopsy nondiagnostic. The other drugs do not affect histology."
+  },
+  {
+   "id": "q_fb26edc6",
+   "topics": [
+    "Multiple Myeloma: CRAB Criteria, MGUS vs SMM vs MM, Proteasome Inhibitors"
+   ],
+   "q": "A 68-year-old man has an incidental serum M-spike of 2.0 g/dL. Bone marrow biopsy shows 15% clonal plasma cells. Calcium, creatinine, hemoglobin, and skeletal survey are normal. What is the diagnosis?",
+   "options": {
+    "A": "Smoldering multiple myeloma",
+    "B": "MGUS",
+    "C": "Waldenstrom macroglobulinemia",
+    "D": "Multiple myeloma"
+   },
+   "correct": "A",
+   "explanation": "Smoldering myeloma has an M protein of at least 3 g/dL or 10-60% marrow plasma cells without CRAB features or myeloma-defining events. MGUS requires under 10% plasma cells."
+  },
+  {
+   "id": "q_4797bc44",
+   "topics": [
+    "Multiple Myeloma: CRAB Criteria, MGUS vs SMM vs MM, Proteasome Inhibitors"
+   ],
+   "q": "A 62-year-old man with newly diagnosed multiple myeloma is treated with bortezomib. Which adverse effect is most characteristic?",
+   "options": {
+    "A": "Hemorrhagic cystitis",
+    "B": "Teratogenicity",
+    "C": "Peripheral neuropathy",
+    "D": "Venous thromboembolism"
+   },
+   "correct": "C",
+   "explanation": "Bortezomib, a proteasome inhibitor, commonly causes peripheral neuropathy, and zoster prophylaxis is given. VTE and teratogenicity are characteristic of immunomodulatory drugs such as thalidomide and lenalidomide."
+  },
+  {
+   "id": "q_f5f279e7",
+   "topics": [
+    "Waldenström Macroglobulinemia: IgM Spike, Hyperviscosity & Ibrutinib"
+   ],
+   "q": "A 72-year-old man has fatigue, epistaxis, and blurred vision. Serum IgM is 4.5 g/dL, and marrow shows lymphoplasmacytic infiltration without lytic bone lesions. Which mutation is found in over 90% of cases of this disease?",
+   "options": {
+    "A": "BRAF V600E",
+    "B": "BCR-ABL1",
+    "C": "JAK2 V617F",
+    "D": "MYD88 L265P"
+   },
+   "correct": "D",
+   "explanation": "MYD88 L265P is present in most Waldenstrom macroglobulinemia. BRAF V600E marks hairy cell leukemia."
+  },
+  {
+   "id": "q_ec08ae46",
+   "topics": [
+    "Waldenström Macroglobulinemia: IgM Spike, Hyperviscosity & Ibrutinib"
+   ],
+   "q": "A patient with Waldenstrom macroglobulinemia has headache, visual blurring, and bleeding with a markedly elevated serum IgM. What is the best immediate treatment?",
+   "options": {
+    "A": "Loop diuretics",
+    "B": "Plasmapheresis",
+    "C": "Rituximab as monotherapy",
+    "D": "Red blood cell transfusion"
+   },
+   "correct": "B",
+   "explanation": "Symptomatic hyperviscosity requires urgent plasmapheresis to remove IgM. Transfusion raises viscosity, and rituximab can cause an IgM flare that worsens it."
+  },
+  {
+   "id": "q_9d6eddb9",
+   "topics": [
+    "Waldenström Macroglobulinemia: IgM Spike, Hyperviscosity & Ibrutinib"
+   ],
+   "q": "A patient with symptomatic Waldenstrom macroglobulinemia but no hyperviscosity needs systemic therapy. Which targeted agent is appropriate?",
+   "options": {
+    "A": "All-trans retinoic acid",
+    "B": "Vemurafenib",
+    "C": "Ibrutinib",
+    "D": "Imatinib"
+   },
+   "correct": "C",
+   "explanation": "BTK inhibitors such as ibrutinib are effective because MYD88 signaling depends on BTK. The other agents act on BCR-ABL, PML-RARA, and BRAF."
+  },
+  {
+   "id": "q_a1ed363a",
+   "topics": [
+    "Immune Thrombocytopenic Purpura (ITP): Antiplatelet Antibodies & Eltrombopag"
+   ],
+   "q": "A 28-year-old woman has petechiae and gum bleeding. Platelets are 15,000/uL, with large platelets on smear and normal hemoglobin and WBC. What is the underlying mechanism?",
+   "options": {
+    "A": "Consumption of platelets by microthrombi from tissue factor",
+    "B": "Antibodies against PF4-heparin complexes",
+    "C": "IgG autoantibodies against GPIIb/IIIa with splenic destruction",
+    "D": "Deficiency of ADAMTS13"
+   },
+   "correct": "C",
+   "explanation": "Primary ITP is caused by antiplatelet IgG, mainly against GPIIb/IIIa, with clearance by splenic macrophages. ADAMTS13 deficiency causes TTP and DIC arises from tissue factor release."
+  },
+  {
+   "id": "q_5b1ecb76",
+   "topics": [
+    "Immune Thrombocytopenic Purpura (ITP): Antiplatelet Antibodies & Eltrombopag"
+   ],
+   "q": "A 35-year-old woman with newly diagnosed ITP has platelets of 18,000/uL and mucosal bleeding. Which is the best initial therapy?",
+   "options": {
+    "A": "Eltrombopag",
+    "B": "Rituximab",
+    "C": "Glucocorticoids",
+    "D": "Splenectomy"
+   },
+   "correct": "C",
+   "explanation": "Glucocorticoids are first-line for newly diagnosed ITP with significant bleeding or severe thrombocytopenia, with IVIG added for urgent bleeding. Splenectomy and TPO agonists are second line."
+  },
+  {
+   "id": "q_cd0d453f",
+   "topics": [
+    "Immune Thrombocytopenic Purpura (ITP): Antiplatelet Antibodies & Eltrombopag"
+   ],
+   "q": "A patient with chronic ITP has relapsed after steroids. Eltrombopag is started. What is its mechanism?",
+   "options": {
+    "A": "Anti-CD20 monoclonal antibody",
+    "B": "Anti-CD38 monoclonal antibody",
+    "C": "Thrombopoietin receptor agonist",
+    "D": "Complement C5 inhibitor"
+   },
+   "correct": "C",
+   "explanation": "Eltrombopag and romiplostim stimulate the TPO receptor to increase platelet production. Eltrombopag requires liver enzyme monitoring."
+  },
+  {
+   "id": "q_f31f0733",
+   "topics": [
+    "Thrombotic Thrombocytopenic Purpura (TTP): ADAMTS13 Deficiency & Plasmapheresis"
+   ],
+   "q": "A 34-year-old woman with TTP is treated with plasma exchange and glucocorticoids. Which agent, a nanobody directed at von Willebrand factor, can be added to block platelet adhesion?",
+   "options": {
+    "A": "Eculizumab",
+    "B": "Emicizumab",
+    "C": "Caplacizumab",
+    "D": "Eltrombopag"
+   },
+   "correct": "C",
+   "explanation": "Caplacizumab blocks the vWF A1 domain, preventing platelet binding to ultralarge multimers. Eculizumab inhibits C5 (aHUS) and emicizumab mimics factor VIII."
+  },
+  {
+   "id": "q_d0a94131",
+   "topics": [
+    "Hemolytic Uremic Syndrome (HUS): STEC & Eculizumab for aHUS"
+   ],
+   "q": "A 4-year-old boy has bloody diarrhea after eating undercooked beef. Five days later he is pale and oliguric with schistocytes, thrombocytopenia, and elevated creatinine. Which treatment should be avoided?",
+   "options": {
+    "A": "Antibiotics",
+    "B": "Isotonic IV fluids",
+    "C": "Dialysis if indicated",
+    "D": "Red cell transfusion if needed"
+   },
+   "correct": "A",
+   "explanation": "Antibiotics in STEC infection may increase Shiga toxin release and HUS risk. Care is supportive."
+  },
+  {
+   "id": "q_85456a23",
+   "topics": [
+    "Hemolytic Uremic Syndrome (HUS): STEC & Eculizumab for aHUS"
+   ],
+   "q": "A 25-year-old woman has recurrent microangiopathic hemolytic anemia, thrombocytopenia, and renal failure without diarrhea. STEC testing is negative and ADAMTS13 activity is normal. Which treatment is most appropriate?",
+   "options": {
+    "A": "Platelet transfusion",
+    "B": "Eculizumab",
+    "C": "Ciprofloxacin",
+    "D": "Rituximab"
+   },
+   "correct": "B",
+   "explanation": "Atypical HUS results from complement dysregulation and responds to C5 inhibition with eculizumab (meningococcal vaccination needed). Platelet transfusion may worsen thrombosis."
+  },
+  {
+   "id": "q_9e47b267",
+   "topics": [
+    "Heparin-Induced Thrombocytopenia (HIT): 4T Score & Argatroban"
+   ],
+   "q": "A 66-year-old man on unfractionated heparin after cardiac surgery has a platelet drop from 250,000 to 90,000/uL on day 7, with no bleeding or thrombosis. What is the best next step?",
+   "options": {
+    "A": "Switch to enoxaparin",
+    "B": "Transfuse platelets",
+    "C": "Continue heparin and monitor platelets",
+    "D": "Stop heparin and start argatroban"
+   },
+   "correct": "D",
+   "explanation": "A high 4T score warrants stopping all heparin and starting a non-heparin anticoagulant such as argatroban. LMWH cross-reacts and platelet transfusion is avoided."
+  },
+  {
+   "id": "q_6f6f3469",
+   "topics": [
+    "Heparin-Induced Thrombocytopenia (HIT): 4T Score & Argatroban"
+   ],
+   "q": "Which complication is the greatest concern in a patient with heparin-induced thrombocytopenia?",
+   "options": {
+    "A": "Arterial and venous thrombosis",
+    "B": "Intravascular hemolysis",
+    "C": "Major hemorrhage",
+    "D": "Splenic rupture"
+   },
+   "correct": "A",
+   "explanation": "Anti-PF4/heparin antibodies activate platelets, causing a prothrombotic state despite thrombocytopenia. Bleeding is uncommon."
+  },
+  {
+   "id": "q_f7c3cdd9",
+   "topics": [
+    "Heparin-Induced Thrombocytopenia (HIT): 4T Score & Argatroban"
+   ],
+   "q": "A patient with HIT is stable on argatroban. When should warfarin be started?",
+   "options": {
+    "A": "Only after platelets normalize with no anticoagulation",
+    "B": "After platelets recover, overlapping with a non-heparin anticoagulant",
+    "C": "Immediately as monotherapy",
+    "D": "With enoxaparin bridging"
+   },
+   "correct": "B",
+   "explanation": "Early warfarin lowers protein C and can cause venous limb gangrene, so it is begun after platelet recovery with overlap. LMWH must be avoided."
+  },
+  {
+   "id": "q_1930d6b7",
+   "topics": [
+    "Disseminated Intravascular Coagulation (DIC): Consumptive Coagulopathy"
+   ],
+   "q": "A 45-year-old woman with septic shock develops oozing from IV sites and petechiae. Smear shows schistocytes. Which laboratory pattern is expected?",
+   "options": {
+    "A": "Normal platelets, prolonged PT only",
+    "B": "Normal platelets, isolated prolonged aPTT corrected by mixing",
+    "C": "Low platelets, normal PT and aPTT, low ADAMTS13",
+    "D": "Low platelets, prolonged PT and aPTT, low fibrinogen, elevated D-dimer"
+   },
+   "correct": "D",
+   "explanation": "DIC causes consumption of platelets and clotting factors with fibrinolysis. TTP has normal coagulation studies."
+  },
+  {
+   "id": "q_72f68331",
+   "topics": [
+    "Disseminated Intravascular Coagulation (DIC): Consumptive Coagulopathy"
+   ],
+   "q": "A woman with placental abruption develops DIC with active bleeding, platelets 20,000/uL and fibrinogen 80 mg/dL. Which product best replaces fibrinogen?",
+   "options": {
+    "A": "Vitamin K alone",
+    "B": "Packed red cells only",
+    "C": "Tranexamic acid alone",
+    "D": "Cryoprecipitate"
+   },
+   "correct": "D",
+   "explanation": "Cryoprecipitate is rich in fibrinogen and indicated for bleeding with fibrinogen below 100 mg/dL. Antifibrinolytics are generally avoided in DIC."
+  },
+  {
+   "id": "q_84db3135",
+   "topics": [
+    "Disseminated Intravascular Coagulation (DIC): Consumptive Coagulopathy"
+   ],
+   "q": "What initiates DIC in sepsis?",
+   "options": {
+    "A": "Tissue factor expression activating the extrinsic pathway",
+    "B": "Factor VIII deficiency",
+    "C": "Antibodies against PF4-heparin complexes",
+    "D": "ADAMTS13 deficiency"
+   },
+   "correct": "A",
+   "explanation": "Endotoxin and cytokines induce tissue factor, causing widespread thrombin generation and consumption of platelets and factors."
+  },
+  {
+   "id": "q_2f8c6277",
+   "topics": [
+    "Hemophilia A (FVIII) & B (FIX): Factor Replacement & Emicizumab"
+   ],
+   "q": "A 3-year-old boy has recurrent hemarthroses with prolonged aPTT and normal PT. His maternal uncle had a similar disorder. What is the inheritance pattern?",
+   "options": {
+    "A": "Autosomal dominant",
+    "B": "X-linked recessive",
+    "C": "Autosomal recessive",
+    "D": "Mitochondrial"
+   },
+   "correct": "B",
+   "explanation": "Hemophilia A and B are X-linked recessive, affecting males and transmitted by carrier mothers."
+  },
+  {
+   "id": "q_33a3a535",
+   "topics": [
+    "Hemophilia A (FVIII) & B (FIX): Factor Replacement & Emicizumab"
+   ],
+   "q": "An 8-year-old boy with severe hemophilia A presents with acute knee hemarthrosis. Which is the best treatment?",
+   "options": {
+    "A": "Desmopressin alone",
+    "B": "Vitamin K",
+    "C": "Factor VIII concentrate",
+    "D": "Fresh frozen plasma"
+   },
+   "correct": "C",
+   "explanation": "Severe hemophilia A requires factor VIII replacement. Desmopressin suffices only for mild disease."
+  },
+  {
+   "id": "q_e04ccefa",
+   "topics": [
+    "Hemophilia A (FVIII) & B (FIX): Factor Replacement & Emicizumab"
+   ],
+   "q": "A 6-year-old boy with severe hemophilia A has FVIII inhibitors and recurrent bleeding. Which agent is appropriate for prophylaxis?",
+   "options": {
+    "A": "Vitamin K",
+    "B": "Higher-dose factor VIII",
+    "C": "Emicizumab",
+    "D": "Desmopressin"
+   },
+   "correct": "C",
+   "explanation": "Emicizumab is a bispecific antibody mimicking factor VIII by bridging FIXa and FX, and works despite inhibitors."
+  },
+  {
+   "id": "q_94605569",
+   "topics": [
+    "von Willebrand Disease: Types I–III & DDAVP"
+   ],
+   "q": "An 8-year-old boy has recurrent epistaxis and prolonged bleeding after a tonsillectomy. His father has easy bruising. Platelet count is normal, bleeding time is prolonged, aPTT is mildly prolonged, and ristocetin cofactor activity is reduced. Which diagnosis is most likely?",
+   "options": {
+    "A": "Glanzmann thrombasthenia",
+    "B": "Type 3 von Willebrand disease",
+    "C": "Hemophilia A",
+    "D": "Type 1 von Willebrand disease"
+   },
+   "correct": "D",
+   "explanation": "Type 1 vWD is the most common form: autosomal dominant partial quantitative deficiency with mild mucocutaneous bleeding. Type 3 is a near-complete absence with severe bleeding, and hemophilia A has a normal bleeding time and no ristocetin defect."
+  },
+  {
+   "id": "q_0c233c99",
+   "topics": [
+    "von Willebrand Disease: Types I–III & DDAVP"
+   ],
+   "q": "A 20-year-old woman with type 1 von Willebrand disease needs a dental extraction. Desmopressin is given. What is the mechanism by which it corrects her bleeding tendency?",
+   "options": {
+    "A": "Increased hepatic synthesis of factor VIII only",
+    "B": "Stimulation of megakaryocyte platelet production",
+    "C": "Inhibition of plasmin-mediated fibrinolysis",
+    "D": "Release of stored von Willebrand factor from endothelial Weibel-Palade bodies"
+   },
+   "correct": "D",
+   "explanation": "DDAVP triggers release of stored vWF (and factor VIII) from endothelial cells, which works in type 1 where vWF is made but low. Inhibition of fibrinolysis describes tranexamic acid."
+  },
+  {
+   "id": "q_a7e88a56",
+   "topics": [
+    "von Willebrand Disease: Types I–III & DDAVP"
+   ],
+   "q": "A 6-year-old boy has recurrent hemarthroses and severe mucosal bleeding. vWF antigen is undetectable and factor VIII activity is 5%. He is scheduled for surgery. What is the most appropriate perioperative therapy?",
+   "options": {
+    "A": "vWF-containing plasma-derived factor VIII concentrate",
+    "B": "Platelet transfusion",
+    "C": "Vitamin K",
+    "D": "Intranasal desmopressin"
+   },
+   "correct": "A",
+   "explanation": "Type 3 vWD has no vWF to release, so desmopressin is ineffective and replacement with vWF-containing concentrate is needed. Platelet transfusion does not supply adequate vWF and vitamin K does not help."
+  },
+  {
+   "id": "q_443ce5c6",
+   "topics": [
+    "Hypercoagulable States: Factor V Leiden, Protein C/S Deficiency, Antithrombin III"
+   ],
+   "q": "A 28-year-old woman taking an oral contraceptive develops a left leg DVT. Her mother had a pulmonary embolism at age 40. The aPTT does not shorten as expected with added activated protein C. What is the underlying defect?",
+   "options": {
+    "A": "Deficiency of antithrombin",
+    "B": "Factor V mutation (R506Q) resistant to cleavage by activated protein C",
+    "C": "Prothrombin G20210A mutation",
+    "D": "Deficiency of protein S"
+   },
+   "correct": "B",
+   "explanation": "Factor V Leiden is the most common inherited thrombophilia and causes APC resistance. Prothrombin G20210A raises prothrombin levels and does not cause APC resistance."
+  },
+  {
+   "id": "q_b95cec42",
+   "topics": [
+    "Hypercoagulable States: Factor V Leiden, Protein C/S Deficiency, Antithrombin III"
+   ],
+   "q": "A 45-year-old man starts warfarin for a DVT without a heparin overlap. On day 3 he develops painful, well-demarcated skin lesions on the thighs that progress to necrosis. Which underlying condition is most likely?",
+   "options": {
+    "A": "Antithrombin deficiency",
+    "B": "Protein C deficiency",
+    "C": "Prothrombin gene mutation",
+    "D": "Hyperhomocysteinemia"
+   },
+   "correct": "B",
+   "explanation": "Protein C has a short half-life, so warfarin lowers it before factors II and X, creating a transient hypercoagulable state with dermal microvascular thrombosis. Antithrombin deficiency causes heparin resistance, not warfarin necrosis."
+  },
+  {
+   "id": "q_f4ce6d1f",
+   "topics": [
+    "Hypercoagulable States: Factor V Leiden, Protein C/S Deficiency, Antithrombin III"
+   ],
+   "q": "A 32-year-old man with recurrent DVTs has a persistently normal aPTT despite escalating doses of unfractionated heparin. Which deficiency best explains this?",
+   "options": {
+    "A": "Factor V (Leiden mutation)",
+    "B": "Antithrombin",
+    "C": "Protein C",
+    "D": "Factor VIII"
+   },
+   "correct": "B",
+   "explanation": "Heparin acts by potentiating antithrombin, so deficiency causes heparin resistance. Protein C deficiency and factor V Leiden do not alter heparin's effect."
+  },
+  {
+   "id": "q_b4fd1eff",
+   "topics": [
+    "Anticoagulation Management: Bridging, Reversal & Peri-procedural Holding"
+   ],
+   "q": "A 70-year-old man on warfarin for atrial fibrillation has an INR of 12 on routine testing. He has no bleeding. What is the most appropriate management?",
+   "options": {
+    "A": "Fresh frozen plasma infusion",
+    "B": "Continue warfarin at a reduced dose with no other action",
+    "C": "Protamine sulfate",
+    "D": "Hold warfarin and give oral vitamin K"
+   },
+   "correct": "D",
+   "explanation": "For INR above 10 without bleeding, guidelines advise holding warfarin and giving oral vitamin K. FFP is reserved for bleeding when PCC is unavailable and protamine reverses heparin."
+  },
+  {
+   "id": "q_921a0241",
+   "topics": [
+    "Anticoagulation Management: Bridging, Reversal & Peri-procedural Holding"
+   ],
+   "q": "A 78-year-old woman on warfarin has an acute intracerebral hemorrhage. INR is 4.8. Which is the best reversal strategy?",
+   "options": {
+    "A": "Fresh frozen plasma alone",
+    "B": "Oral vitamin K alone",
+    "C": "4-factor prothrombin complex concentrate plus IV vitamin K",
+    "D": "Protamine sulfate"
+   },
+   "correct": "C",
+   "explanation": "Life-threatening warfarin-related bleeding needs rapid factor replacement with 4-factor PCC plus IV vitamin K for sustained effect. FFP alone is slow and volume-heavy, and oral vitamin K alone is too slow."
+  },
+  {
+   "id": "q_7167425f",
+   "topics": [
+    "Anticoagulation Management: Bridging, Reversal & Peri-procedural Holding"
+   ],
+   "q": "A 68-year-old man with nonvalvular atrial fibrillation (CHA2DS2-VASc 3, no prior stroke) takes warfarin and is scheduled for colonoscopy with likely polypectomy. What is the best perioperative plan?",
+   "options": {
+    "A": "Continue warfarin through the procedure with INR 3.5",
+    "B": "Stop warfarin and bridge with therapeutic enoxaparin",
+    "C": "Replace warfarin with aspirin permanently",
+    "D": "Stop warfarin about 5 days before the procedure without heparin bridging"
+   },
+   "correct": "D",
+   "explanation": "The BRIDGE trial showed bridging in AF increases bleeding without reducing thromboembolism. Warfarin is held about 5 days and resumed afterward without bridging."
+  },
+  {
+   "id": "q_864886a7",
+   "topics": [
+    "Blood Transfusion: Compatibility, Reactions & Maximum Surgical Blood Order"
+   ],
+   "q": "A 25-year-old woman with blood type AB, Rh-negative needs an emergent red cell transfusion. Which unit is the most appropriate?",
+   "options": {
+    "A": "O-negative",
+    "B": "A-positive",
+    "C": "B-positive",
+    "D": "O-positive"
+   },
+   "correct": "A",
+   "explanation": "Type AB recipients have no anti-A or anti-B, so any ABO group is compatible, but an Rh-negative woman of childbearing age should receive Rh-negative cells to avoid alloimmunization. Rh-positive units risk anti-D formation."
+  },
+  {
+   "id": "q_7d21cf6d",
+   "topics": [
+    "Blood Transfusion: Compatibility, Reactions & Maximum Surgical Blood Order"
+   ],
+   "q": "A patient develops a temperature of 38.9 C and chills 90 minutes into a red cell transfusion. There is no hypotension, hemoglobinuria or dyspnea, and the direct Coombs test and repeat crossmatch are negative. What is the cause?",
+   "options": {
+    "A": "IgA deficiency in the recipient",
+    "B": "Donor anti-HLA antibodies against recipient neutrophils",
+    "C": "Recipient antibodies reacting with donor leukocytes and cytokines in the product",
+    "D": "ABO-incompatible donor red cells"
+   },
+   "correct": "C",
+   "explanation": "This is a febrile nonhemolytic reaction, caused by cytokines and recipient antibodies against donor WBCs, and is a diagnosis of exclusion. ABO incompatibility would produce hemolysis and a positive workup."
+  },
+  {
+   "id": "q_945056fa",
+   "topics": [
+    "Blood Transfusion: Compatibility, Reactions & Maximum Surgical Blood Order"
+   ],
+   "q": "A 40-year-old man with Hb 13.5 g/dL and a negative antibody screen is scheduled for an elective laparoscopic cholecystectomy. According to a maximum surgical blood order schedule, what is the appropriate preoperative blood bank order?",
+   "options": {
+    "A": "Autologous donation of 2 units",
+    "B": "Crossmatch 4 units",
+    "C": "Crossmatch 2 units",
+    "D": "Type and screen only"
+   },
+   "correct": "D",
+   "explanation": "MSBOS recommends type and screen for procedures with low likelihood of transfusion, avoiding unnecessary crossmatching. Units can be crossmatched rapidly if needed."
+  },
+  {
+   "id": "q_aa14b304",
+   "topics": [
+    "Hematopoietic Stem Cell Transplantation: Autologous vs Allogeneic, Conditioning"
+   ],
+   "q": "A 42-year-old man with high-risk AML in first remission has an HLA-matched sibling. Allogeneic rather than autologous transplantation is favored mainly because of which feature?",
+   "options": {
+    "A": "Faster neutrophil recovery from tumor cells",
+    "B": "Lower risk of graft-versus-host disease",
+    "C": "No need for conditioning",
+    "D": "Graft-versus-leukemia effect and a tumor-free graft"
+   },
+   "correct": "D",
+   "explanation": "Allogeneic grafts provide donor immune-mediated antileukemic activity and are free of contaminating tumor cells, at the cost of GVHD. Autologous transplant carries no GVHD risk but no graft-versus-tumor effect."
+  },
+  {
+   "id": "q_103574a5",
+   "topics": [
+    "Hematopoietic Stem Cell Transplantation: Autologous vs Allogeneic, Conditioning"
+   ],
+   "q": "A 58-year-old man has relapsed diffuse large B-cell lymphoma that responded to salvage chemotherapy. Which transplant approach is standard?",
+   "options": {
+    "A": "Syngeneic transplant only",
+    "B": "Donor lymphocyte infusion alone",
+    "C": "Allogeneic transplant from a matched unrelated donor with no conditioning",
+    "D": "High-dose chemotherapy with autologous stem cell rescue"
+   },
+   "correct": "D",
+   "explanation": "Chemosensitive relapsed DLBCL is treated with high-dose therapy and autologous stem cell rescue, which avoids GVHD. Allogeneic transplant is reserved for select refractory or post-autologous relapse."
+  },
+  {
+   "id": "q_2d3dc71f",
+   "topics": [
+    "Hematopoietic Stem Cell Transplantation: Autologous vs Allogeneic, Conditioning"
+   ],
+   "q": "A 68-year-old man with AML in remission and significant cardiac and renal comorbidities is to undergo allogeneic transplantation. Which conditioning is most appropriate?",
+   "options": {
+    "A": "No conditioning",
+    "B": "Single-agent rituximab",
+    "C": "Reduced-intensity conditioning, relying on graft-versus-leukemia effect",
+    "D": "Myeloablative total body irradiation with cyclophosphamide"
+   },
+   "correct": "C",
+   "explanation": "Reduced-intensity conditioning lowers regimen-related toxicity in older or comorbid patients, depending on donor immune effect for disease control. Full myeloablative regimens carry excess nonrelapse mortality in this setting."
+  },
+  {
+   "id": "q_53b98921",
+   "topics": [
+    "Graft-vs-Host Disease (GVHD): Acute vs Chronic, Prophylaxis & Treatment"
+   ],
+   "q": "A 45-year-old man is 25 days after allogeneic stem cell transplant with new maculopapular rash, watery diarrhea and a rising bilirubin. Which diagnosis is most likely?",
+   "options": {
+    "A": "Acute graft-versus-host disease",
+    "B": "Cytomegalovirus colitis",
+    "C": "Conditioning-related toxicity from busulfan",
+    "D": "Hepatic sinusoidal obstruction syndrome"
+   },
+   "correct": "A",
+   "explanation": "The skin, gut and liver triad within the first 100 days is classic for acute GVHD, caused by donor T cells attacking host tissues. Sinusoidal obstruction syndrome causes painful hepatomegaly, weight gain and jaundice without rash or diarrhea."
+  },
+  {
+   "id": "q_87a825f5",
+   "topics": [
+    "Graft-vs-Host Disease (GVHD): Acute vs Chronic, Prophylaxis & Treatment"
+   ],
+   "q": "A patient with biopsy-proven grade III acute GVHD of the skin and gut after allogeneic transplant needs treatment. What is first-line therapy?",
+   "options": {
+    "A": "Systemic corticosteroids (methylprednisolone)",
+    "B": "Imatinib",
+    "C": "Rituximab",
+    "D": "Rabbit antithymocyte globulin as first choice"
+   },
+   "correct": "A",
+   "explanation": "High-dose systemic corticosteroids are standard first-line treatment for grade II-IV acute GVHD. Rituximab and imatinib are used in steroid-refractory chronic disease."
+  },
+  {
+   "id": "q_7e148b3e",
+   "topics": [
+    "Graft-vs-Host Disease (GVHD): Acute vs Chronic, Prophylaxis & Treatment"
+   ],
+   "q": "Which regimen is standard GVHD prophylaxis after matched-sibling allogeneic transplantation?",
+   "options": {
+    "A": "Rituximab with prednisone",
+    "B": "Imatinib alone",
+    "C": "A calcineurin inhibitor (tacrolimus) with short-course methotrexate",
+    "D": "Alemtuzumab alone"
+   },
+   "correct": "C",
+   "explanation": "Calcineurin inhibitor plus short-course methotrexate suppresses donor T-cell activation and is standard prophylaxis. The other options are not standard for prevention."
+  },
+  {
+   "id": "q_02e08db8",
+   "topics": [
+    "Oncologic Emergencies: Febrile Neutropenia, SVC Syndrome, Hypercalcemia, SVCS"
+   ],
+   "q": "A 55-year-old woman receiving chemotherapy for breast cancer has temperature 38.6 C and an absolute neutrophil count of 300/uL. She is hemodynamically stable. What is the most appropriate next step?",
+   "options": {
+    "A": "Oral amoxicillin and outpatient follow-up in all cases",
+    "B": "Give G-CSF alone",
+    "C": "Wait for blood culture results before antibiotics",
+    "D": "Start empiric IV antipseudomonal beta-lactam (such as cefepime) within 1 hour"
+   },
+   "correct": "D",
+   "explanation": "Febrile neutropenia is an emergency: cultures are drawn and broad-spectrum antipseudomonal antibiotics started promptly. Delay raises mortality and G-CSF alone is inadequate."
+  },
+  {
+   "id": "q_9772406d",
+   "topics": [
+    "Oncologic Emergencies: Febrile Neutropenia, SVC Syndrome, Hypercalcemia, SVCS"
+   ],
+   "q": "A 62-year-old smoker has facial plethora, bilateral arm swelling, distended neck veins and worsening dyspnea. Facial flushing worsens when he raises his arms. What is the most likely cause of this syndrome?",
+   "options": {
+    "A": "Thoracic aortic aneurysm",
+    "B": "Thymoma",
+    "C": "Bronchogenic carcinoma",
+    "D": "Substernal goiter"
+   },
+   "correct": "C",
+   "explanation": "Lung cancer, especially small cell and squamous types, is the most common cause of SVC syndrome via mediastinal compression or invasion. Other masses are less common causes."
+  },
+  {
+   "id": "q_cbc38774",
+   "topics": [
+    "Oncologic Emergencies: Febrile Neutropenia, SVC Syndrome, Hypercalcemia, SVCS"
+   ],
+   "q": "A 60-year-old man with squamous cell lung cancer has confusion and constipation. Calcium is 14.2 mg/dL with suppressed PTH and elevated PTHrP. What is the most appropriate initial management?",
+   "options": {
+    "A": "Parathyroidectomy",
+    "B": "Aggressive IV isotonic saline hydration",
+    "C": "Immediate hemodialysis",
+    "D": "Oral glucocorticoids alone"
+   },
+   "correct": "B",
+   "explanation": "Malignancy-associated hypercalcemia causes volume depletion; saline is first, followed by a bisphosphonate or calcitonin for rapid effect. Parathyroidectomy is for PTH-driven disease."
+  },
+  {
+   "id": "q_4ac96c8c",
+   "topics": [
+    "Tumor Lysis Syndrome: Rasburicase & Allopurinol"
+   ],
+   "q": "A 10-year-old with Burkitt lymphoma begins chemotherapy. Within 48 hours he has oliguria. Which laboratory pattern is expected?",
+   "options": {
+    "A": "Hyponatremia, hyperphosphatemia, hypercalcemia, hypouricemia",
+    "B": "Hypokalemia, hypophosphatemia, hypercalcemia, hypouricemia",
+    "C": "Hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia",
+    "D": "Hyperkalemia, hypophosphatemia, hypercalcemia, hypouricemia"
+   },
+   "correct": "C",
+   "explanation": "Tumor lysis releases potassium, phosphate and nucleic acids; phosphate binds calcium, causing hypocalcemia. The uric acid load can cause acute kidney injury."
+  },
+  {
+   "id": "q_7deb3955",
+   "topics": [
+    "Tumor Lysis Syndrome: Rasburicase & Allopurinol"
+   ],
+   "q": "A patient with T-cell ALL and a very high tumor burden has uric acid 14 mg/dL on day 1 of chemotherapy with rising creatinine. How does rasburicase lower uric acid?",
+   "options": {
+    "A": "It binds phosphate in the gut",
+    "B": "It increases urinary urate excretion by blocking URAT1",
+    "C": "It converts existing uric acid to the soluble compound allantoin",
+    "D": "It inhibits xanthine oxidase"
+   },
+   "correct": "C",
+   "explanation": "Rasburicase is recombinant urate oxidase that rapidly degrades existing uric acid to allantoin. Allopurinol inhibits xanthine oxidase and prevents new formation only."
+  },
+  {
+   "id": "q_4758a6f3",
+   "topics": [
+    "Tumor Lysis Syndrome: Rasburicase & Allopurinol"
+   ],
+   "q": "A 14-year-old with Burkitt lymphoma has G6PD deficiency. Which TLS prophylaxis should be avoided?",
+   "options": {
+    "A": "Rasburicase",
+    "B": "Intravenous hydration",
+    "C": "Urinary monitoring of output",
+    "D": "Allopurinol"
+   },
+   "correct": "A",
+   "explanation": "Rasburicase produces hydrogen peroxide and can cause hemolysis and methemoglobinemia in G6PD deficiency. Allopurinol with hydration is used instead."
+  },
+  {
+   "id": "q_ef286cb0",
+   "topics": [
+    "Spinal Cord Compression: Dexamethasone & Radiation"
+   ],
+   "q": "A 65-year-old man with metastatic prostate cancer has 2 days of thoracic back pain, bilateral leg weakness and urinary retention. What is the best next step?",
+   "options": {
+    "A": "Chemotherapy initiation",
+    "B": "Plain radiographs and outpatient follow-up",
+    "C": "Lumbar puncture",
+    "D": "High-dose IV dexamethasone and urgent MRI of the entire spine"
+   },
+   "correct": "D",
+   "explanation": "Suspected malignant cord compression needs immediate steroids and whole-spine MRI. LP could worsen neurological deficit and delays treatment."
+  },
+  {
+   "id": "q_962b2c87",
+   "topics": [
+    "Spinal Cord Compression: Dexamethasone & Radiation"
+   ],
+   "q": "A 60-year-old woman with breast cancer has an MRI showing a T8 epidural metastasis with cord compression. She is still ambulatory and the spine is stable. What is the definitive treatment?",
+   "options": {
+    "A": "Intrathecal chemotherapy",
+    "B": "Urgent external beam radiation therapy",
+    "C": "Observation",
+    "D": "Vertebroplasty alone"
+   },
+   "correct": "B",
+   "explanation": "Radiotherapy is standard for most radiosensitive metastatic epidural cord compression, often with steroids. Surgery is considered for instability, radioresistant tumors or unknown primary."
+  },
+  {
+   "id": "q_68b0aa83",
+   "topics": [
+    "Spinal Cord Compression: Dexamethasone & Radiation"
+   ],
+   "q": "What is the most common initial symptom of malignant epidural spinal cord compression?",
+   "options": {
+    "A": "Motor weakness",
+    "B": "Bladder dysfunction",
+    "C": "Back pain",
+    "D": "Sensory level loss"
+   },
+   "correct": "C",
+   "explanation": "Pain, often worse when lying down, precedes weakness in most patients and presents the opportunity for early intervention. Bladder involvement is a late finding."
+  },
+  {
+   "id": "q_0e3370d9",
+   "topics": [
+    "Cancer Screening: Breast, Cervical, Colorectal, Prostate & Lung"
+   ],
+   "q": "A healthy 46-year-old woman with no family history is due for colorectal cancer screening. What is the most appropriate recommendation?",
+   "options": {
+    "A": "Begin screening now; colonoscopy every 10 years is an option",
+    "B": "Screen only if symptomatic",
+    "C": "Use serum CEA yearly",
+    "D": "Defer screening until age 60"
+   },
+   "correct": "A",
+   "explanation": "USPSTF and ACS recommend screening average-risk adults from age 45. CEA is not a screening test."
+  },
+  {
+   "id": "q_4209eea9",
+   "topics": [
+    "Cancer Screening: Breast, Cervical, Colorectal, Prostate & Lung"
+   ],
+   "q": "A 62-year-old man with a 30 pack-year history quit smoking 5 years ago. Which screening is recommended?",
+   "options": {
+    "A": "Sputum cytology every year",
+    "B": "No screening because he quit",
+    "C": "Annual chest radiograph",
+    "D": "Annual low-dose chest CT"
+   },
+   "correct": "D",
+   "explanation": "USPSTF recommends annual LDCT for ages 50-80 with at least 20 pack-years who currently smoke or quit within 15 years. Chest radiograph does not reduce mortality."
+  },
+  {
+   "id": "q_c29c79a2",
+   "topics": [
+    "Cancer Screening: Breast, Cervical, Colorectal, Prostate & Lung"
+   ],
+   "q": "A 35-year-old woman has normal cervical cytology and a negative high-risk HPV test on cotesting. When should she be screened next?",
+   "options": {
+    "A": "In 1 year",
+    "B": "Immediate colposcopy",
+    "C": "In 3 years with cytology alone",
+    "D": "In 5 years"
+   },
+   "correct": "D",
+   "explanation": "With negative cotesting, rescreening is recommended at 5 years. Colposcopy is for abnormal results."
+  },
+  {
+   "id": "q_cc2040d1",
+   "topics": [
+    "Tumor Markers: CEA, CA-19-9, CA-125, AFP, PSA, Beta-hCG"
+   ],
+   "q": "A 58-year-old postmenopausal woman has a pelvic mass and ascites. Which tumor marker is most helpful for monitoring her response if epithelial ovarian cancer is confirmed?",
+   "options": {
+    "A": "PSA",
+    "B": "CA 19-9",
+    "C": "CA-125",
+    "D": "CEA"
+   },
+   "correct": "C",
+   "explanation": "CA-125 is elevated in epithelial ovarian cancer and used to follow treatment response. It is not specific enough for screening."
+  },
+  {
+   "id": "q_c935f181",
+   "topics": [
+    "Tumor Markers: CEA, CA-19-9, CA-125, AFP, PSA, Beta-hCG"
+   ],
+   "q": "A 52-year-old man with cirrhosis has a 4-cm liver mass. Which marker is most likely markedly elevated?",
+   "options": {
+    "A": "CA-125",
+    "B": "Beta-hCG",
+    "C": "CA 19-9",
+    "D": "Alpha-fetoprotein"
+   },
+   "correct": "D",
+   "explanation": "AFP is the marker for hepatocellular carcinoma, also elevated in yolk sac tumors. CA 19-9 is for pancreatic and biliary cancers."
+  },
+  {
+   "id": "q_b826524a",
+   "topics": [
+    "Tumor Markers: CEA, CA-19-9, CA-125, AFP, PSA, Beta-hCG"
+   ],
+   "q": "A 24-year-old woman has hemoptysis and vaginal bleeding 6 months after a molar pregnancy. Chest imaging shows cannonball nodules. Which marker is expected to be markedly elevated?",
+   "options": {
+    "A": "CEA",
+    "B": "PSA",
+    "C": "Beta-hCG",
+    "D": "AFP"
+   },
+   "correct": "C",
+   "explanation": "Gestational choriocarcinoma secretes beta-hCG and metastasizes early to lung. AFP is not typical."
+  },
+  {
+   "id": "q_206cafba",
+   "topics": [
+    "Chemotherapy Toxicities: Bone Marrow Suppression, Cardiotoxicity, Neurotoxicity"
+   ],
+   "q": "A 50-year-old woman on doxorubicin for breast cancer develops dyspnea, edema and an ejection fraction of 35%. Which agent is the most likely cause?",
+   "options": {
+    "A": "Bleomycin",
+    "B": "Doxorubicin",
+    "C": "Vincristine",
+    "D": "Cisplatin"
+   },
+   "correct": "B",
+   "explanation": "Anthracyclines cause dose-dependent cardiomyopathy through free-radical injury; dexrazoxane can be cardioprotective. Vincristine is neurotoxic and bleomycin causes pulmonary fibrosis."
+  },
+  {
+   "id": "q_ce9a2914",
+   "topics": [
+    "Chemotherapy Toxicities: Bone Marrow Suppression, Cardiotoxicity, Neurotoxicity"
+   ],
+   "q": "A patient with lymphoma on a chemotherapy regimen develops foot drop, paresthesias and constipation with abdominal distension. Which drug is responsible?",
+   "options": {
+    "A": "Vincristine",
+    "B": "Cyclophosphamide",
+    "C": "Doxorubicin",
+    "D": "Bleomycin"
+   },
+   "correct": "A",
+   "explanation": "Vincristine causes dose-related peripheral and autonomic neuropathy with constipation and ileus. Bleomycin is pulmonary-toxic and cyclophosphamide causes hemorrhagic cystitis."
+  },
+  {
+   "id": "q_8618de6e",
+   "topics": [
+    "Chemotherapy Toxicities: Bone Marrow Suppression, Cardiotoxicity, Neurotoxicity"
+   ],
+   "q": "A patient on high-dose methotrexate develops pancytopenia and severe mucositis. Which agent is used as rescue?",
+   "options": {
+    "A": "Dexrazoxane",
+    "B": "Amifostine",
+    "C": "Mesna",
+    "D": "Leucovorin"
+   },
+   "correct": "D",
+   "explanation": "Leucovorin bypasses DHFR inhibition by supplying reduced folate. Mesna is for ifosfamide and cyclophosphamide cystitis."
+  },
+  {
+   "id": "q_7d4d3fb4",
+   "topics": [
+    "Immunotherapy: Checkpoint Inhibitors (PD-1, PD-L1, CTLA-4) & irAEs"
+   ],
+   "q": "A 60-year-old man with metastatic melanoma is started on pembrolizumab. What is its mechanism of action?",
+   "options": {
+    "A": "Inhibits BRAF kinase",
+    "B": "Blocks CTLA-4 during T-cell priming",
+    "C": "Binds CD20 on B cells",
+    "D": "Blocks PD-1 on T cells, preventing inhibition by PD-L1"
+   },
+   "correct": "D",
+   "explanation": "Pembrolizumab is an anti-PD-1 antibody that restores T-cell antitumor activity. Ipilimumab targets CTLA-4."
+  },
+  {
+   "id": "q_974a14e5",
+   "topics": [
+    "Immunotherapy: Checkpoint Inhibitors (PD-1, PD-L1, CTLA-4) & irAEs"
+   ],
+   "q": "A 62-year-old on pembrolizumab for 8 weeks has fatigue and cold intolerance. TSH is 28 mIU/L with low free T4. What is the best management?",
+   "options": {
+    "A": "Urgent total thyroidectomy",
+    "B": "Radioactive iodine ablation",
+    "C": "Permanently discontinue and give high-dose prednisone",
+    "D": "Start levothyroxine and continue immunotherapy"
+   },
+   "correct": "D",
+   "explanation": "Checkpoint inhibitor thyroiditis often leads to permanent hypothyroidism that is treated with replacement, and immunotherapy can usually continue. High-dose steroids are not required for endocrinopathies."
+  },
+  {
+   "id": "q_c48446a2",
+   "topics": [
+    "Immunotherapy: Checkpoint Inhibitors (PD-1, PD-L1, CTLA-4) & irAEs"
+   ],
+   "q": "A 58-year-old on ipilimumab and nivolumab has 8 watery stools daily and abdominal pain (grade 3 colitis). What is the best management?",
+   "options": {
+    "A": "Hold immunotherapy and start IV corticosteroids",
+    "B": "Immediate colectomy",
+    "C": "Oral vancomycin",
+    "D": "Continue immunotherapy with loperamide"
+   },
+   "correct": "A",
+   "explanation": "Severe immune-mediated colitis needs withholding the drug and systemic steroids, with infliximab or vedolizumab if refractory. Antimotility agents are inadequate for grade 3."
+  },
+  {
+   "id": "q_7421a7e8",
+   "topics": [
+    "Targeted Therapy: Kinase Inhibitors, Monoclonal Antibodies & Resistance"
+   ],
+   "q": "A 55-year-old man with chronic phase CML has t(9;22). Which drug is first-line and what does it inhibit?",
+   "options": {
+    "A": "Erlotinib; EGFR",
+    "B": "Rituximab; CD20",
+    "C": "Vemurafenib; BRAF kinase",
+    "D": "Imatinib; the BCR-ABL tyrosine kinase"
+   },
+   "correct": "D",
+   "explanation": "Imatinib inhibits the BCR-ABL fusion tyrosine kinase and is established first-line therapy. The others target different drivers."
+  },
+  {
+   "id": "q_f14bba3b",
+   "topics": [
+    "Targeted Therapy: Kinase Inhibitors, Monoclonal Antibodies & Resistance"
+   ],
+   "q": "A 48-year-old woman with HER2-positive breast cancer begins trastuzumab. Which toxicity should be monitored with serial echocardiography?",
+   "options": {
+    "A": "Pulmonary fibrosis",
+    "B": "Peripheral neuropathy",
+    "C": "Left ventricular systolic dysfunction",
+    "D": "Hemorrhagic cystitis"
+   },
+   "correct": "C",
+   "explanation": "Trastuzumab causes reversible cardiomyopathy, especially when combined with anthracyclines. Pulmonary fibrosis is a bleomycin effect."
+  },
+  {
+   "id": "q_73d9cc4d",
+   "topics": [
+    "Targeted Therapy: Kinase Inhibitors, Monoclonal Antibodies & Resistance"
+   ],
+   "q": "A patient with EGFR-mutant lung adenocarcinoma progresses after initial response to erlotinib. Biopsy shows the T790M mutation. Which drug is appropriate?",
+   "options": {
+    "A": "Imatinib",
+    "B": "Osimertinib",
+    "C": "Trastuzumab",
+    "D": "Crizotinib"
+   },
+   "correct": "B",
+   "explanation": "T790M is the most common acquired resistance mechanism to first-generation EGFR TKIs, and osimertinib overcomes it. Crizotinib targets ALK."
+  },
+  {
+   "id": "q_a85bd1f6",
+   "topics": [
+    "CAR-T Cell Therapy: CRS & Neurotoxicity Management"
+   ],
+   "q": "Three days after CD19 CAR-T infusion, a patient has fever of 39.5 C and hypotension responsive to fluids. Which treatment is best?",
+   "options": {
+    "A": "Platelet transfusion",
+    "B": "Methotrexate",
+    "C": "Tocilizumab",
+    "D": "Rituximab"
+   },
+   "correct": "C",
+   "explanation": "This is cytokine release syndrome driven by IL-6, which is treated with the IL-6 receptor antagonist tocilizumab. Rituximab targets CD20."
+  },
+  {
+   "id": "q_63dabc2b",
+   "topics": [
+    "CAR-T Cell Therapy: CRS & Neurotoxicity Management"
+   ],
+   "q": "A patient develops confusion, aphasia and tremor on day 6 after CAR-T therapy without significant CRS. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Dexamethasone",
+    "B": "Acyclovir",
+    "C": "Haloperidol",
+    "D": "Tocilizumab alone"
+   },
+   "correct": "A",
+   "explanation": "This is ICANS; corticosteroids are the mainstay for it, while tocilizumab is used mainly for concurrent CRS."
+  },
+  {
+   "id": "q_5f61bae0",
+   "topics": [
+    "CAR-T Cell Therapy: CRS & Neurotoxicity Management"
+   ],
+   "q": "Months after successful CD19 CAR-T therapy, which long-term complication is expected?",
+   "options": {
+    "A": "Aplastic anemia",
+    "B": "Chronic GVHD",
+    "C": "B-cell aplasia with hypogammaglobulinemia",
+    "D": "Hemolytic anemia"
+   },
+   "correct": "C",
+   "explanation": "CD19-directed cells also eliminate normal B cells, so patients may need immunoglobulin replacement. GVHD is not seen with autologous cells."
+  },
+  {
+   "id": "q_d80a0197",
+   "topics": [
+    "Palliative Care in Oncology: Symptom Management & Goals of Care"
+   ],
+   "q": "A 66-year-old with metastatic cancer is started on morphine for pain. Which concurrent therapy should be prescribed?",
+   "options": {
+    "A": "Bulk-forming fiber alone",
+    "B": "Loperamide",
+    "C": "A stimulant laxative such as senna",
+    "D": "Observation"
+   },
+   "correct": "C",
+   "explanation": "Opioid-induced constipation does not develop tolerance, so a bowel regimen with a stimulant laxative should be started with opioids."
+  },
+  {
+   "id": "q_325525bc",
+   "topics": [
+    "Palliative Care in Oncology: Symptom Management & Goals of Care"
+   ],
+   "q": "A patient with metastatic pancreatic cancer asks, 'How long do I have?' What is the best initial response?",
+   "options": {
+    "A": "Ask what he understands about his illness and how much he wants to know",
+    "B": "Give a precise prognosis in months",
+    "C": "Say it is too early to know and end the conversation",
+    "D": "Redirect to chemotherapy options"
+   },
+   "correct": "A",
+   "explanation": "Ask-tell-ask communication elicits understanding and preferences before sharing prognosis."
+  },
+  {
+   "id": "q_12a5c0c9",
+   "topics": [
+    "Palliative Care in Oncology: Symptom Management & Goals of Care"
+   ],
+   "q": "To qualify for the Medicare hospice benefit, the expected prognosis if the disease runs its normal course is at most how long?",
+   "options": {
+    "A": "12 months",
+    "B": "24 months",
+    "C": "6 months",
+    "D": "1 month"
+   },
+   "correct": "C",
+   "explanation": "Hospice eligibility requires certification of terminal illness with life expectancy of 6 months or less."
+  }
+ ]
+}

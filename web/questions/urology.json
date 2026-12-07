@@ -1,0 +1,663 @@
+{
+ "specialty": "Urology",
+ "questions": [
+  {
+   "id": "q_94d87eef",
+   "topics": [
+    "Prostate Cancer: PSA Kinetics, Gleason Score & Active Surveillance"
+   ],
+   "q": "A 65-year-old man has PSA 6.8 ng/mL and PI-RADS 5 lesion on mpMRI. Next step?",
+   "options": {
+    "A": "Empirical antibiotics and repeat PSA",
+    "B": "TRUS biopsy without MRI",
+    "C": "MRI-targeted transperineal prostate biopsy",
+    "D": "Active surveillance without biopsy"
+   },
+   "correct": "C",
+   "explanation": "PI-RADS 5 = highly suspicious for clinically significant prostate cancer. Current guidance recommends MRI-targeted transperineal biopsy (lower infection risk than TRUS). Active surveillance requires histological confirmation first.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_891245ef",
+   "topics": [
+    "Testicular Torsion: Bell-Clapper Deformity & Orchiopexy"
+   ],
+   "q": "A 25-year-old man has sudden left scrotal pain, high-riding testicle with horizontal lie, absent cremasteric reflex. Management?",
+   "options": {
+    "A": "Epididymo-orchitis — IV antibiotics",
+    "B": "Testicular torsion — emergency surgical exploration and bilateral orchidopexy",
+    "C": "Varicocele — reassurance",
+    "D": "Hydrocele — elective repair"
+   },
+   "correct": "B",
+   "explanation": "Testicular torsion is a surgical emergency. Viability decreases after 4-6 hours (>90% salvage within 6h, <10% after 24h). Do NOT delay for imaging. Bilateral orchidopexy is performed to prevent recurrence on the other side.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_532b14b2",
+   "topics": [
+    "Cystoscopy: Rigid vs Flexible, Indications & Complications",
+    "Bladder Cancer: Non-Muscle Invasive (TURBT + BCG) vs Muscle-Invasive (Radical Cystectomy)"
+   ],
+   "q": "High-grade T1G3 NMIBC found on cystoscopy. Management after initial TURBT?",
+   "options": {
+    "A": "Radical cystectomy immediately",
+    "B": "TURBT + single intravesical chemotherapy instillation alone",
+    "C": "TURBT, re-TURBT at 6 weeks, then intravesical BCG induction course",
+    "D": "Radiotherapy alone"
+   },
+   "correct": "C",
+   "explanation": "T1G3 NMIBC has high recurrence and progression risk. Re-TURBT at 6 weeks detects residual disease/upstages 30% of cases. BCG induction (6 weekly instillations) + maintenance reduces recurrence and progression. Radical cystectomy is considered if BCG fails.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_d38357e6",
+   "topics": [],
+   "q": "A 35-year-old man has a firm left testicular mass. AFP 850 ng/mL, β-hCG normal, LDH elevated. CT: retroperitoneal nodes 2.5 cm. Diagnosis?",
+   "options": {
+    "A": "Seminoma — BEP chemotherapy",
+    "B": "Non-seminomatous GCT — radical orchidectomy then BEP × 3",
+    "C": "Lymphoma — CHOP chemotherapy",
+    "D": "Epididymo-orchitis"
+   },
+   "correct": "B",
+   "explanation": "Elevated AFP = non-seminomatous GCT (seminomas never produce AFP). Stage IIB NSGCT. Treatment: radical inguinal orchidectomy first (never scrotal approach — alters lymphatic drainage), then BEP × 3 cycles."
+  },
+  {
+   "id": "q_ce27dfb2",
+   "topics": [],
+   "q": "A 60-year-old diabetic man has emphysematous cystitis on CT (gas in bladder wall). Management?",
+   "options": {
+    "A": "Oral antibiotics alone",
+    "B": "Catheter drainage, IV antibiotics, and glycaemic control",
+    "C": "Cystectomy",
+    "D": "Watchful waiting"
+   },
+   "correct": "B",
+   "explanation": "Emphysematous cystitis is a gas-forming infection, most common in diabetics. Organisms: E. coli, Klebsiella. Treatment: catheter drainage, IV antibiotics, strict glycaemic control. Mortality up to 20% in complicated cases."
+  },
+  {
+   "id": "q_817a87a8",
+   "topics": [
+    "Stress Urinary Incontinence: Pelvic Floor Exercises & Midurethral Sling"
+   ],
+   "q": "A woman with stress urinary incontinence has failed 6 months of pelvic floor exercises. Urodynamics confirm genuine stress incontinence. Best surgical option?",
+   "options": {
+    "A": "Colposuspension (Burch)",
+    "B": "Mid-urethral sling (TVT/TOT)",
+    "C": "Urethral bulking agent",
+    "D": "Anticholinergic medication"
+   },
+   "correct": "B",
+   "explanation": "Mid-urethral sling (TVT) is the gold standard — 85-90% cure rate, minimally invasive. Colposuspension is equally effective but more invasive. Anticholinergics treat urgency incontinence, not stress.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_d31eccc0",
+   "topics": [],
+   "q": "A 40-year-old woman with medullary sponge kidney has recurrent calcium oxalate stones and hypercalciuria. Best medical prophylaxis?",
+   "options": {
+    "A": "Allopurinol",
+    "B": "Thiazide diuretic (hydrochlorothiazide)",
+    "C": "Potassium citrate alone",
+    "D": "Sodium restriction only"
+   },
+   "correct": "B",
+   "explanation": "Thiazide diuretics reduce urinary calcium excretion by enhancing tubular reabsorption — first-line for hypercalciuric calcium stone formers. Also: high fluid intake, low sodium diet. Potassium citrate is for hypocitraturia or uric acid stones."
+  },
+  {
+   "id": "q_1b7779a5",
+   "topics": [
+    "Renal Cell Carcinoma: Histologic Types, VHL Mutation, Partial vs Radical Nephrectomy"
+   ],
+   "q": "A 60-year-old man has renal cell carcinoma with IVC thrombus below the hepatic veins (T3b), no metastases. Treatment?",
+   "options": {
+    "A": "Partial nephrectomy",
+    "B": "Radical nephrectomy with IVC thrombectomy",
+    "C": "Systemic therapy (sunitinib) alone",
+    "D": "Active surveillance"
+   },
+   "correct": "B",
+   "explanation": "T3b (IVC thrombus below diaphragm) = Stage III. Radical nephrectomy with IVC thrombectomy is potentially curative. Stage IV (M1) uses systemic therapy (sunitinib, pembrolizumab+axitinib).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_85ef7106",
+   "topics": [
+    "Benign Prostatic Hyperplasia: AUA Symptom Score, Alpha-Blockers & TURP"
+   ],
+   "q": "A 65-year-old man has benign prostatic hyperplasia (BPH) causing LUTS (IPSS 20, flow rate 8 mL/s) and recurrent urinary retention. Medical therapy has failed. Surgical options?",
+   "options": {
+    "A": "Transurethral resection of the prostate (TURP) is the gold standard for most BPH needing surgery",
+    "B": "Open prostatectomy for all patients",
+    "C": "Laser ablation is the only evidence-based option",
+    "D": "Urethral dilation only"
+   },
+   "correct": "A",
+   "explanation": "BPH surgical management: TURP remains the gold standard — resection of the transitional zone of the prostate. Alternative minimally invasive: HoLEP (holmium laser enucleation) — equally effective, less blood loss, preferred for large prostates (>80g). UroLift (prostatic urethral lift): preserves ejaculatory function, suitable for smaller prostates. Open simple prostatectomy: >100g prostates. REZUM (steam therapy): smaller prostates. Choice depends on prostate size, patient preference, and comorbidities.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_9105a03b",
+   "topics": [
+    "Renal Calculi: NCCT Diagnosis, Stone Types & Medical Expulsive Therapy"
+   ],
+   "q": "A 50-year-old man with bilateral renal calculi (right 1.5 cm staghorn, left 0.8 cm) presents with fever (39.5°C), tachycardia, and oliguria. CT KUB confirms obstruction. Diagnosis and immediate management?",
+   "options": {
+    "A": "Urgent shock wave lithotripsy (SWL)",
+    "B": "Obstructive pyelonephritis (sepsis from infected hydronephrosis) — emergency decompression (ureteric stent or nephrostomy), broad-spectrum IV antibiotics (piperacillin-tazobactam), fluid resuscitation",
+    "C": "Oral antibiotics and outpatient review",
+    "D": "Bilateral ureteroscopy under elective list"
+   },
+   "correct": "B",
+   "explanation": "Obstructive pyelonephritis: infected hydronephrosis + obstruction = urological emergency. Risk: septic shock, Gram-negative bacteraemia. Emergency decompression within hours: ureteric stent (JJ stent) under cystoscopy or percutaneous nephrostomy (if stenting fails or anatomy unsuitable). Concurrent IV antibiotics. Definitive stone treatment deferred until infection is fully treated (usually 4-6 weeks). SWL is absolutely contraindicated in the presence of infection.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_cbb619bb",
+   "topics": [
+    "Prostate Cancer: PSA Kinetics, Gleason Score & Active Surveillance"
+   ],
+   "q": "A 70-year-old man has a rising PSA after radical prostatectomy for Gleason 8 prostate cancer (biochemical recurrence). PSA 0.6 and rising. PSMA PET-CT shows a lymph node in the pelvis. Management?",
+   "options": {
+    "A": "Watchful waiting only",
+    "B": "Salvage radiotherapy to the prostate bed ± pelvic nodes + androgen deprivation therapy (ADT)",
+    "C": "Chemotherapy with docetaxel immediately",
+    "D": "Bilateral orchidectomy as first-line"
+   },
+   "correct": "B",
+   "explanation": "Biochemical recurrence (BCR) post-radical prostatectomy: PSA rising after undetectable nadir. PSMA PET-CT: most sensitive for detecting recurrence (detects disease at PSA as low as 0.2). Node-only recurrence: salvage radiotherapy (prostate bed + pelvic nodes) + ADT (GETUG-AFU 16 trial) offers durable PSA control and survival benefit. ADT options: LHRH agonist (leuprolide, goserelin) or LHRH antagonist (degarelix). Enzalutamide/apalutamide for high-risk BCR.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_739b3b0d",
+   "topics": [],
+   "q": "A 30-year-old woman has recurrent UTIs (>3/year). MSU cultures grow E. coli consistently. She asks about long-term antibiotic prophylaxis. What should be discussed?",
+   "options": {
+    "A": "Long-term prophylaxis is never appropriate",
+    "B": "Low-dose antibiotics (nitrofurantoin 50 mg nocte, cefalexin 125 mg nocte, or trimethoprim 100 mg nocte) can be used for 6 months for women with ≥2 UTIs in 6 months/≥3 in 12 months, after failed non-antibiotic measures",
+    "C": "Ciprofloxacin 500 mg BD for life",
+    "D": "Cranberry supplements only"
+   },
+   "correct": "B",
+   "explanation": "Recurrent UTI prophylaxis (NICE NG112): first try non-antibiotic strategies (hydration, voiding post-sex, wiping front-to-back, vaginal oestrogen in postmenopausal women). If ≥2 UTIs in 6 months or ≥3 in 12 months: low-dose antibiotic prophylaxis (nitrofurantoin, cefalexin, or trimethoprim nightly) for 6 months. Review at 6 months. Menopausal women: vaginal oestrogen reduces recurrence. Post-coital antibiotics: an alternative for women whose UTIs are coitally associated."
+  },
+  {
+   "id": "q_d644211d",
+   "topics": [],
+   "q": "A 50-year-old man has a PSA of 12 ng/mL on two occasions. Digital rectal examination shows a hard, irregular prostate. Multiparametric MRI shows a PI-RADS 4 lesion in the right peripheral zone. What is the appropriate biopsy approach?",
+   "options": {
+    "A": "TRUS biopsy without MRI guidance",
+    "B": "MRI-targeted transperineal biopsy (combining systematic 12-core biopsy + targeted cores of the PI-RADS 4 lesion) — PRECISION trial: MRI-targeted biopsy detects more clinically significant (Grade Group ≥2) and fewer insignificant cancers than systematic TRUS biopsy",
+    "C": "No biopsy needed — PSA monitoring only",
+    "D": "Fine-needle aspiration"
+   },
+   "correct": "B",
+   "explanation": "Prostate biopsy post-MRI (NICE NG131): PI-RADS 3-5 → MRI-targeted transperineal biopsy. PRECISION trial (2018): MRI-targeted biopsy detected 38% clinically significant (Grade Group ≥2) vs 26% with systematic TRUS biopsy, and 9% vs 22% clinically insignificant cancers. Transperineal approach: lower infectious complications than transrectal. Systematic cores in addition to targeted cores improves detection further."
+  },
+  {
+   "id": "q_60d48d37",
+   "topics": [],
+   "q": "A 45-year-old woman has a 2.5 cm left renal calculus (staghorn calculus filling the renal pelvis). She has had 3 episodes of urosepsis. What is the definitive treatment?",
+   "options": {
+    "A": "Extracorporeal shockwave lithotripsy (SWL)",
+    "B": "Percutaneous nephrolithotomy (PCNL) — the gold standard for large (>2 cm) and staghorn calculi; direct access into the collecting system via a percutaneous tract under fluoroscopic/USS guidance; stone fragmented and removed; SWL is contraindicated for staghorn calculi (poor fragmentation, stone clearance)",
+    "C": "Oral potassium citrate only",
+    "D": "Open nephrolithotomy"
+   },
+   "correct": "B",
+   "explanation": "Staghorn calculi: often struvite (infection stones — Proteus, Klebsiella). Associated with recurrent UTIs/urosepsis. Management: PCNL (EAU guideline Grade A for staghorn calculi) — may require multiple sessions. SWL is contraindicated for large/staghorn calculi (inadequate fragmentation + risk of Steinstrasse — stone street blocking ureter). Concurrent antibiotic treatment. Culture-directed antibiotics for associated infection."
+  },
+  {
+   "id": "q_2e908a61",
+   "topics": [
+    "Epididymo-orchitis: Chlamydia vs E. coli Depending on Age"
+   ],
+   "q": "A 30-year-old man has a gradually enlarging right scrotum with a mass that transilluminates, lies anterior to the testis, and does not reduce on lying down. The testis is palpable separately. Diagnosis and management?",
+   "options": {
+    "A": "Testicular torsion — emergency surgery",
+    "B": "Hydrocele — benign fluid collection within the tunica vaginalis; primary hydrocele: surgery (Lord's procedure or eversion) if symptomatic or large; exclude underlying testicular pathology with USS first",
+    "C": "Varicocele — embolisation",
+    "D": "Epididymal cyst — aspiration"
+   },
+   "correct": "B",
+   "explanation": "Hydrocele: transilluminates, anterior to testis, testis palpable separately, non-reducible. Primary (idiopathic) vs secondary (underlying testicular pathology: tumour, epididymo-orchitis, trauma). USS mandatory to exclude secondary cause. Management: asymptomatic — watchful waiting. Symptomatic or large: surgical repair (Lord's — plication; Jaboulay — eversion). Aspiration: high recurrence (up to 80%), reserved for unfit patients.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_e9ad1db7",
+   "topics": [
+    "Prostate Cancer: PSA Kinetics, Gleason Score & Active Surveillance",
+    "Erectile Dysfunction: PDE5 Inhibitors, Vacuum Device & Penile Implant"
+   ],
+   "q": "A 60-year-old man has an elevated PSA (8.5 ng/mL) and a Grade Group 2 (Gleason 3+4) prostate cancer on biopsy. MRI shows a T2c N0 M0 tumour. He is fit, with an expected life expectancy of >10 years. Which curative treatment options should be discussed?",
+   "options": {
+    "A": "Watchful waiting (palliative intent) only",
+    "B": "Radical prostatectomy (open or robotic) OR radical radiotherapy (external beam ± brachytherapy) ± short-term ADT — equivalent oncological outcomes in low-to-intermediate risk disease (ProtecT trial); choice based on patient preference and side-effect profile",
+    "C": "Active surveillance alone — Grade Group 2 always survives",
+    "D": "Hormone therapy alone"
+   },
+   "correct": "B",
+   "explanation": "ProtecT trial (2016): radical prostatectomy vs EBRT vs active monitoring for localised prostate cancer — no significant difference in cancer-specific survival at 10 years across all groups. Prostatectomy: immediate side effects (incontinence 17%, erectile dysfunction 67%). Radiotherapy: delayed bowel side effects, erectile dysfunction (37%). Active surveillance: suitable for Grade Group 1 and selected GG2. Shared decision-making based on patient values.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_922ff3bf",
+   "topics": [
+    "Cystoscopy: Rigid vs Flexible, Indications & Complications"
+   ],
+   "q": "A 70-year-old man has haematuria and CT shows a left ureteric stricture with proximal hydroureteronephrosis. Flexible cystoscopy is normal. Urine cytology shows atypical cells. CT urogram shows a filling defect in the left proximal ureter. Diagnosis?",
+   "options": {
+    "A": "Benign ureteric stricture — JJ stent",
+    "B": "Upper tract urothelial carcinoma (UTUC) — transitional cell carcinoma of the ureter; definitive treatment: radical nephroureterectomy with bladder cuff excision; nephron-sparing (ureteroscopic ablation) only if bilateral or solitary kidney",
+    "C": "Renal cell carcinoma",
+    "D": "Retroperitoneal fibrosis"
+   },
+   "correct": "B",
+   "explanation": "UTUC (ureteric TCC): haematuria + filling defect on CTU + atypical cytology. Lynch syndrome association (up to 10% of UTUC). Definitive treatment: radical nephroureterectomy (RNU) with bladder cuff (entire ureter + bladder cuff to prevent recurrence). Neoadjuvant cisplatin-based chemotherapy: consider for high-risk UTUC (POUT trial adjuvant). Post-RNU: cystoscopy surveillance (bladder recurrence in 30-40%).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_e931cde7",
+   "topics": [],
+   "q": "A 45-year-old man has episodic hypertension (240/130), headache, sweating, and palpitations. 24-hour urinary metanephrines are 4× upper limit of normal. CT adrenals shows a 4 cm right adrenal mass. Diagnosis and pre-operative preparation?",
+   "options": {
+    "A": "No pre-operative preparation needed — immediate surgery",
+    "B": "Phaeochromocytoma — alpha-blockade (phenoxybenzamine 10 mg BD, uptitrate over 10-14 days) BEFORE any surgery or beta-blockade; after adequate alpha-blockade, add beta-blocker (to prevent reflex tachycardia); NEVER give beta-blocker first (causes hypertensive crisis from unopposed alpha)",
+    "C": "Beta-blockade first — reduces hypertension",
+    "D": "IV labetalol alone"
+   },
+   "correct": "B",
+   "explanation": "Phaeochromocytoma pre-operative management: the critical principle is alpha-blockade FIRST. Phenoxybenzamine (irreversible non-selective alpha-blocker) × 10-14 days: allows vessel expansion and prevents hypertensive crisis during tumour manipulation. Only after adequate alpha-blockade (BP <130/80, mild orthostasis): add beta-blocker (to prevent reflex tachycardia from alpha-blockade and prevent arrhythmias). Beta-blocker alone → unopposed alpha → catastrophic hypertensive crisis."
+  },
+  {
+   "id": "q_dabf19c5",
+   "topics": [
+    "Renal Calculi: NCCT Diagnosis, Stone Types & Medical Expulsive Therapy"
+   ],
+   "q": "A 35-year-old woman has recurrent left renal colic. CT-KUB shows bilateral renal calculi. Metabolic workup reveals urinary pH consistently 5.0, urine uric acid 1,200 mg/day (elevated), and a family history of gout. Stone analysis: uric acid. Management?",
+   "options": {
+    "A": "Thiazide diuretic only",
+    "B": "Oral potassium citrate (urinary alkalinisation target pH 6.5-7.0) + high fluid intake (>2.5L/day) + allopurinol (if hyperuricosuria or hyperuricaemia); uric acid stones are radiolucent on X-ray but visible on CT; alkalinisation can dissolve existing uric acid stones",
+    "C": "Allopurinol alone",
+    "D": "Dietary calcium restriction"
+   },
+   "correct": "B",
+   "explanation": "Uric acid nephrolithiasis: radiolucent on plain X-ray/KUB (invisible), visible on CT (density 200-500 HU). Risk factors: low urine pH (most important), hyperuricosuria, low urine volume. Treatment: potassium citrate to alkalinise urine to pH 6.5-7.0 (uric acid dissolves at pH >6.5). High fluid intake. Allopurinol if hyperuricosuria. Existing uric acid stones can be dissolved with sustained alkalinisation.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a720fc8f",
+   "topics": [],
+   "q": "A 55-year-old man has a 1.5 cm right testicular mass. His right orchidectomy specimen shows a seminoma. Tumour markers: AFP normal, β-hCG mildly elevated (120 IU/L), LDH normal. CT chest/abdomen/pelvis: no metastases (Stage IA). Management after orchidectomy?",
+   "options": {
+    "A": "Adjuvant chemotherapy (BEP × 3)",
+    "B": "Active surveillance (preferred option for Stage IA seminoma): 80% cured by orchidectomy alone; surveillance with CT and markers at defined intervals; treat recurrence (rare) with radiotherapy or BEP if it occurs — avoids treating 80% of patients who are already cured",
+    "C": "Retroperitoneal lymph node dissection (RPLND)",
+    "D": "Adjuvant radiotherapy to paraaortic nodes"
+   },
+   "correct": "B",
+   "explanation": "Stage IA seminoma post-orchidectomy: 3 options — active surveillance (preferred, avoids treatment in 80% who are cured), single-agent carboplatin × 1 cycle (reduces relapse from 15% to 5%), or paraaortic radiotherapy (rarely used now — associated with late secondary malignancies). Active surveillance is now preferred by most guidelines (BTS, EAU) for Stage IA. AFP elevation = non-seminomatous GCT (seminomas never produce AFP)."
+  },
+  {
+   "id": "q_43e4726a",
+   "topics": [
+    "Urological History & Physical Exam: LUTS, Hematuria & Renal Colic"
+   ],
+   "q": "A 66-year-old man who has smoked 40 pack-years presents with a single episode of painless gross hematuria. He has no dysuria, fever, or flank pain. Urinalysis shows many RBCs and no nitrites. What is the most appropriate next step?",
+   "options": {
+    "A": "Cystoscopy and CT urography",
+    "B": "Observation and repeat urinalysis in 6 months",
+    "C": "Serum PSA and reassurance",
+    "D": "Urine culture and empiric ciprofloxacin"
+   },
+   "correct": "A",
+   "explanation": "Painless gross hematuria in an older smoker is bladder or upper tract urothelial cancer until proven otherwise, so cystoscopy plus upper tract imaging (CT urography) is required. Empiric antibiotics are inappropriate without evidence of infection."
+  },
+  {
+   "id": "q_4308cbc2",
+   "topics": [
+    "Urolithiasis: ESWL, Ureteroscopy & PCNL Indications"
+   ],
+   "q": "A 45-year-old woman has recurrent UTIs with Proteus and a large branched stone filling the renal pelvis and calyces (staghorn calculus, about 3 cm) on CT. What is the preferred treatment?",
+   "options": {
+    "A": "ESWL monotherapy",
+    "B": "Percutaneous nephrolithotomy",
+    "C": "Medical expulsive therapy with tamsulosin",
+    "D": "Ureteroscopy with laser lithotripsy alone"
+   },
+   "correct": "B",
+   "explanation": "Large stone burden (>2 cm) and staghorn calculi are treated first-line with PCNL. ESWL monotherapy has poor clearance for staghorn stones, and tamsulosin only aids passage of small distal ureteral stones."
+  },
+  {
+   "id": "q_d41ce2e3",
+   "topics": [
+    "Urinary Tract Infection: Uncomplicated, Complicated & Catheter-Associated"
+   ],
+   "q": "A 80-year-old woman in a nursing home has had an indwelling urethral catheter for 3 months. She is afebrile, alert, and has no new urinary symptoms. A routine urine culture grows more than 100,000 CFU/mL of E. coli. What is the best management?",
+   "options": {
+    "A": "Oral ciprofloxacin for 7 days",
+    "B": "Intravenous ceftriaxone for 14 days",
+    "C": "No antibiotic treatment",
+    "D": "Prophylactic nitrofurantoin daily"
+   },
+   "correct": "C",
+   "explanation": "Asymptomatic bacteriuria in catheterized patients should not be screened for or treated, as treatment promotes resistance without benefit. Treatment is reserved for symptomatic catheter-associated UTI."
+  },
+  {
+   "id": "q_ecd411cd",
+   "topics": [
+    "Pyelonephritis: Severe & Emphysematous Pyelonephritis"
+   ],
+   "q": "A 58-year-old woman with poorly controlled type 2 diabetes has fever, flank pain, and sepsis. CT shows gas within the renal parenchyma and collecting system. Which organism most commonly causes this condition?",
+   "options": {
+    "A": "Escherichia coli",
+    "B": "Candida albicans",
+    "C": "Bacteroides fragilis",
+    "D": "Staphylococcus aureus"
+   },
+   "correct": "A",
+   "explanation": "Emphysematous pyelonephritis is a necrotizing gas-forming infection seen mainly in diabetics, and E. coli (a mixed-acid fermenter producing gas from glucose) is the most common organism. Treatment is antibiotics plus drainage or nephrectomy depending on severity."
+  },
+  {
+   "id": "q_1d439d04",
+   "topics": [
+    "Radical Prostatectomy vs Radiotherapy: Oncologic Equivalence & Side Effects"
+   ],
+   "q": "A 63-year-old man with localized intermediate-risk prostate cancer is choosing between radical prostatectomy and external beam radiotherapy with ADT. Compared with radiotherapy, which outcome is more likely after radical prostatectomy?",
+   "options": {
+    "A": "Radiation proctitis with rectal bleeding",
+    "B": "Stress urinary incontinence",
+    "C": "Secondary bladder cancer",
+    "D": "Chronic diarrhea from bowel injury"
+   },
+   "correct": "B",
+   "explanation": "Prostatectomy is associated with more early urinary incontinence and erectile dysfunction, whereas radiotherapy causes more bowel toxicity (proctitis) and a small risk of secondary malignancy. Oncologic outcomes are broadly comparable in localized disease."
+  },
+  {
+   "id": "q_5ab071ce",
+   "topics": [
+    "Hormone-Sensitive vs Castration-Resistant Prostate Cancer (CRPC)"
+   ],
+   "q": "A 74-year-old man with metastatic prostate cancer on a GnRH agonist for 2 years has a rising PSA and new bone lesions. Serum testosterone is below 50 ng/dL. Which is the most appropriate next therapy?",
+   "options": {
+    "A": "Bilateral orchiectomy",
+    "B": "Switch to a different GnRH agonist",
+    "C": "Radical prostatectomy",
+    "D": "Abiraterone with prednisone"
+   },
+   "correct": "D",
+   "explanation": "Progression despite castrate testosterone defines CRPC, which is still driven by androgen receptor signaling and extragonadal androgens; abiraterone (CYP17 inhibitor) or enzalutamide is indicated. Further lowering testicular androgen by orchiectomy or another GnRH agonist adds nothing since testosterone is already castrate."
+  },
+  {
+   "id": "q_556a028f",
+   "topics": [
+    "Acute Urinary Retention: Catheterization & Surgical Management"
+   ],
+   "q": "A 72-year-old man with known BPH presents with severe suprapubic pain and inability to void for 12 hours. The bladder is palpable and tender. He has no history of urethral trauma. What is the most appropriate initial management?",
+   "options": {
+    "A": "Emergent transurethral resection of the prostate",
+    "B": "Transurethral Foley catheterization",
+    "C": "Intravenous furosemide",
+    "D": "Oral tamsulosin alone and observation"
+   },
+   "correct": "B",
+   "explanation": "Acute retention requires prompt bladder decompression with a urethral catheter; alpha-blocker therapy may be started afterward to improve the chance of a successful trial without catheter. Surgery is considered later if retention recurs or trial fails."
+  },
+  {
+   "id": "q_60fbafc0",
+   "topics": [
+    "Bladder Cancer Staging & Surveillance Protocols"
+   ],
+   "q": "A 68-year-old man has urothelial carcinoma on TURBT with tumor invading the muscularis propria (T2), and imaging shows no distant metastases. Which is the most appropriate management?",
+   "options": {
+    "A": "Repeat TURBT with surveillance cystoscopy every 3 months",
+    "B": "Intravesical BCG alone",
+    "C": "Single immediate intravesical mitomycin instillation",
+    "D": "Neoadjuvant cisplatin-based chemotherapy followed by radical cystectomy"
+   },
+   "correct": "D",
+   "explanation": "Muscle-invasive bladder cancer is treated with neoadjuvant cisplatin-based chemotherapy then radical cystectomy with pelvic lymphadenectomy. Intravesical therapy is for non-muscle-invasive disease (Ta, T1, Tis)."
+  },
+  {
+   "id": "q_8a17fd54",
+   "topics": [
+    "Transitional Cell Carcinoma of Upper Tract"
+   ],
+   "q": "A 71-year-old man has painless hematuria. Cystoscopy is normal. CT urography shows a filling defect in the left renal pelvis, and ureteroscopic biopsy confirms high-grade urothelial carcinoma. What is the most appropriate treatment?",
+   "options": {
+    "A": "Simple nephrectomy alone",
+    "B": "Radical nephroureterectomy with bladder cuff excision",
+    "C": "Partial nephrectomy",
+    "D": "Intravesical BCG"
+   },
+   "correct": "B",
+   "explanation": "High-grade upper tract urothelial carcinoma is treated with radical nephroureterectomy including a bladder cuff, because urothelial cancer is multifocal and the ureteral stump recurs if left. Simple nephrectomy leaves the ureter and bladder cuff behind."
+  },
+  {
+   "id": "q_8eada9eb",
+   "topics": [
+    "Testicular Cancer: Seminoma vs Non-seminoma, AFP/beta-hCG/LDH & RPLND"
+   ],
+   "q": "A 27-year-old man with stage III nonseminomatous germ cell tumor completes BEP chemotherapy. Tumor markers normalize, but CT shows a 3-cm residual retroperitoneal mass. What is the best next step?",
+   "options": {
+    "A": "Repeat BEP for four more cycles",
+    "B": "Retroperitoneal lymph node dissection",
+    "C": "Retroperitoneal radiotherapy",
+    "D": "Observation with repeat CT in 1 year"
+   },
+   "correct": "B",
+   "explanation": "Residual masses larger than 1 cm after chemotherapy for nonseminoma with normal markers are resected by RPLND, as they may contain teratoma or viable tumor, which are chemo- and radioresistant."
+  },
+  {
+   "id": "q_498f54e1",
+   "topics": [
+    "Undescended Testis (Cryptorchidism): Orchiopexy Timing"
+   ],
+   "q": "A 7-month-old boy has a left testis that is palpable in the inguinal canal and cannot be manipulated into the scrotum. The right testis is normal. What is the most appropriate management?",
+   "options": {
+    "A": "Orchiopexy, ideally completed by 18 months of age",
+    "B": "Observation until puberty",
+    "C": "hCG injections",
+    "D": "Testosterone therapy"
+   },
+   "correct": "A",
+   "explanation": "Testes that have not descended by 6 months will not do so spontaneously, and surgical orchiopexy is recommended between about 6 and 18 months to protect fertility and reduce malignancy risk. Hormonal therapy has poor efficacy and is not recommended."
+  },
+  {
+   "id": "q_04b84905",
+   "topics": [
+    "Hydrocele & Varicocele: Surgical Indications"
+   ],
+   "q": "A 15-year-old boy has a painless left grade 3 varicocele. Ultrasound shows the left testis is 20% smaller in volume than the right. What is the most appropriate management?",
+   "options": {
+    "A": "Oral antibiotics",
+    "B": "Varicocelectomy",
+    "C": "Left orchiectomy",
+    "D": "Reassurance and observation"
+   },
+   "correct": "B",
+   "explanation": "Adolescents with a varicocele and ipsilateral testicular size discrepancy (growth arrest) should have surgical repair to preserve testicular function. Observation is reserved for those with normal testicular size."
+  },
+  {
+   "id": "q_00347b4e",
+   "topics": [
+    "Penile Cancer: Squamous Cell, HPV Association & Sentinel Node"
+   ],
+   "q": "A 62-year-old uncircumcised man has a biopsy-proven grade 3 squamous cell carcinoma of the glans invading the corpus spongiosum. No inguinal lymph nodes are palpable. Which is the best next step?",
+   "options": {
+    "A": "Observation with serial inguinal examinations",
+    "B": "Dynamic sentinel lymph node biopsy or modified inguinal lymphadenectomy",
+    "C": "Inguinal radiotherapy",
+    "D": "Bilateral pelvic lymph node dissection alone"
+   },
+   "correct": "B",
+   "explanation": "Intermediate- and high-risk penile SCC (high grade, deep invasion) with clinically negative nodes warrants invasive inguinal nodal staging, as nodal status is the most important prognostic factor. Observation is only for low-risk lesions."
+  },
+  {
+   "id": "q_f8e40f61",
+   "topics": [
+    "Peyronie's Disease: Collagenase Injection & Surgical Correction"
+   ],
+   "q": "A 56-year-old man with stable Peyronie's disease and a 50-degree penile curvature with a palpable plaque is treated with intralesional collagenase clostridium histolyticum. Which is the most serious adverse effect of this therapy?",
+   "options": {
+    "A": "Corporal rupture (penile fracture)",
+    "B": "Fournier gangrene",
+    "C": "Priapism",
+    "D": "Urethral stricture"
+   },
+   "correct": "A",
+   "explanation": "Collagenase degrades collagen in the plaque and can cause corporal rupture (penile fracture) in a small percentage of patients, so patients are counseled to avoid intercourse for several weeks afterward. Priapism is not a recognized major effect."
+  },
+  {
+   "id": "q_98a22c10",
+   "topics": [
+    "Urge Urinary Incontinence: Overactive Bladder & Anticholinergics/Beta-3 Agonists"
+   ],
+   "q": "A 76-year-old woman with mild cognitive impairment has urgency, frequency, and urge incontinence that has not responded to behavioral therapy. Which is the most appropriate drug?",
+   "options": {
+    "A": "Mirabegron",
+    "B": "Oxybutynin",
+    "C": "Tolterodine",
+    "D": "Bethanechol"
+   },
+   "correct": "A",
+   "explanation": "Mirabegron, a beta-3 agonist that relaxes the detrusor, avoids the CNS effects of anticholinergics that can worsen cognition. Oxybutynin and tolterodine are antimuscarinics, and bethanechol is a cholinergic that would worsen urgency."
+  },
+  {
+   "id": "q_f7829364",
+   "topics": [
+    "Overflow Incontinence: Atonic Bladder & Neurogenic Bladder"
+   ],
+   "q": "A 60-year-old woman with long-standing type 2 diabetes has constant dribbling of urine and a palpable suprapubic mass. Postvoid residual is 500 mL and detrusor contractility is absent on urodynamics. What is the best management?",
+   "options": {
+    "A": "Mirabegron",
+    "B": "Midurethral sling",
+    "C": "Oxybutynin",
+    "D": "Clean intermittent self-catheterization"
+   },
+   "correct": "D",
+   "explanation": "Diabetic autonomic neuropathy causes an atonic bladder with overflow incontinence; the treatment is bladder emptying by clean intermittent catheterization. Antimuscarinics and beta-3 agonists relax the detrusor and would worsen retention."
+  },
+  {
+   "id": "q_3fd96e95",
+   "topics": [
+    "Vesicoureteral Reflux: VCUG Grade & Prophylaxis vs Surgery"
+   ],
+   "q": "A 2-year-old girl has a febrile UTI. VCUG shows contrast refluxing into the ureter, renal pelvis, and calyces without dilation of the collecting system. What is the grade of reflux?",
+   "options": {
+    "A": "Grade IV",
+    "B": "Grade I",
+    "C": "Grade III",
+    "D": "Grade II"
+   },
+   "correct": "D",
+   "explanation": "Grade I reaches only the ureter, grade II reaches the pelvis and calyces without dilation, grade III shows mild to moderate dilation with minimal calyceal blunting, and grade IV shows a tortuous ureter with moderate dilation."
+  },
+  {
+   "id": "q_817d4c7a",
+   "topics": [
+    "Hypospadias: Chordee, Repair Timing & Complications"
+   ],
+   "q": "A newborn boy has a urethral meatus on the ventral glans, a dorsal hooded foreskin, and both testes descended. What is the most appropriate management?",
+   "options": {
+    "A": "Karyotype and pelvic ultrasound",
+    "B": "Immediate urethroplasty in the first week",
+    "C": "Defer circumcision and refer for surgical repair at about 6 to 12 months",
+    "D": "Perform circumcision before discharge"
+   },
+   "correct": "C",
+   "explanation": "Foreskin tissue is needed for hypospadias repair, so neonatal circumcision is contraindicated. Distal hypospadias with descended testes needs no intersex workup, and repair is typically done at 6 to 12 months."
+  },
+  {
+   "id": "q_1f017d4a",
+   "topics": [
+    "Posterior Urethral Valves: Most Common Cause of Severe Obstructive Uropathy in Boys"
+   ],
+   "q": "A newborn boy has a weak urinary stream and a palpable bladder. Ultrasound shows bilateral hydronephrosis and a thickened bladder wall. Which study will confirm the diagnosis?",
+   "options": {
+    "A": "Nuclear diuretic renography (MAG3)",
+    "B": "Voiding cystourethrogram",
+    "C": "DMSA renal scan",
+    "D": "Noncontrast CT of the abdomen"
+   },
+   "correct": "B",
+   "explanation": "Posterior urethral valves cause bladder outlet obstruction in boys, and VCUG shows a dilated, elongated posterior urethra with an abrupt caliber change at the valves. DMSA assesses scarring and MAG3 assesses ureteropelvic obstruction."
+  },
+  {
+   "id": "q_ac672e22",
+   "topics": [
+    "Urethral Stricture: Causes, Urethrography & Repair"
+   ],
+   "q": "A 35-year-old man develops a weak urinary stream and incomplete emptying 6 months after a straddle injury. Which study best defines the location and length of the suspected stricture?",
+   "options": {
+    "A": "Intravenous pyelography",
+    "B": "Retrograde urethrography",
+    "C": "Renal ultrasound",
+    "D": "Uroflowmetry alone"
+   },
+   "correct": "B",
+   "explanation": "Straddle injury commonly causes a bulbar urethral stricture, and retrograde urethrography (often with VCUG) shows its site and length for planning urethroplasty. Uroflowmetry shows obstruction but not its location."
+  },
+  {
+   "id": "q_d8b0f980",
+   "topics": [
+    "Neurogenic Bladder: Spinal Cord Injury, Demyelinating Disease & CIC"
+   ],
+   "q": "A 30-year-old man with a T4 spinal cord injury has sudden severe headache, flushing above the lesion, BP 210/115 mmHg, and HR 50/min. His bladder is distended. What is the most appropriate first step?",
+   "options": {
+    "A": "Sit him upright and relieve bladder distension by checking or replacing the catheter",
+    "B": "Order urgent head CT",
+    "C": "Administer IV naloxone",
+    "D": "Lay him flat and give IV fluids"
+   },
+   "correct": "A",
+   "explanation": "This is autonomic dysreflexia, triggered by a noxious stimulus such as bladder or bowel distension below a T6 or higher lesion. First steps are sitting upright and removing the trigger; antihypertensives are given only if BP remains high."
+  },
+  {
+   "id": "q_e9563a50",
+   "topics": [
+    "Adrenal Lesions: Pheochromocytoma, Conn's Adenoma & Laparoscopic Adrenalectomy"
+   ],
+   "q": "A 42-year-old woman with episodic headache, palpitations, and sweating has BP 190/110 mmHg, elevated plasma metanephrines, and a 4-cm adrenal mass. Which drug should be started first before surgery?",
+   "options": {
+    "A": "Spironolactone",
+    "B": "Propranolol",
+    "C": "Phenoxybenzamine",
+    "D": "Hydrochlorothiazide"
+   },
+   "correct": "C",
+   "explanation": "Alpha-blockade (phenoxybenzamine or doxazosin) must precede beta-blockade; starting a beta-blocker first causes unopposed alpha stimulation and hypertensive crisis. Spironolactone is for primary aldosteronism."
+  },
+  {
+   "id": "q_ba7b274b",
+   "topics": [
+    "Laparoscopic & Robotic Urologic Surgery"
+   ],
+   "q": "During a laparoscopic nephrectomy using CO2 insufflation, the anesthesiologist notes rising end-tidal CO2 and a pH of 7.28 on blood gas. What is the best initial management?",
+   "options": {
+    "A": "Increase the insufflation pressure",
+    "B": "Increase minute ventilation",
+    "C": "Switch to spontaneous ventilation",
+    "D": "Administer intravenous sodium bicarbonate"
+   },
+   "correct": "B",
+   "explanation": "Absorption of peritoneal CO2 causes hypercapnia and respiratory acidosis, which is corrected by increasing minute ventilation (and lowering insufflation pressure if needed). Bicarbonate does not remove CO2, and spontaneous ventilation would worsen retention."
+  },
+  {
+   "id": "q_55ff9de1",
+   "topics": [
+    "Extracorporeal Shock Wave Lithotripsy (ESWL): Contraindications"
+   ],
+   "q": "A urologist plans ESWL for a symptomatic 1-cm renal pelvis stone. Which patient characteristic is an absolute contraindication?",
+   "options": {
+    "A": "Prior appendectomy",
+    "B": "Pregnancy",
+    "C": "Body mass index of 28",
+    "D": "Controlled hypertension"
+   },
+   "correct": "B",
+   "explanation": "Pregnancy is an absolute contraindication to ESWL because of fetal risk from shock waves; others include uncorrected coagulopathy, untreated UTI, and distal obstruction. Mild overweight, controlled hypertension, and prior abdominal surgery are not contraindications."
+  }
+ ]
+}

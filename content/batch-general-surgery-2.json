@@ -1,0 +1,691 @@
+[
+ {
+  "specialty": "General Surgery",
+  "topic": "Large Bowel Obstruction: Volvulus & Colorectal Cancer",
+  "q": "A 68-year-old man has 3 months of weight loss and narrowing stools, then 2 days of obstipation and distension. CT shows a dilated colon with a transition point at the sigmoid, an apple-core mass, and a competent ileocecal valve. What is the most likely diagnosis?",
+  "options": {
+   "A": "Sigmoid volvulus",
+   "B": "Colon adenocarcinoma causing obstruction",
+   "C": "Ogilvie syndrome",
+   "D": "Diverticular stricture from chronic diverticulitis"
+  },
+  "correct": "B",
+  "explanation": "An apple-core lesion with a transition point and prodromal weight loss and change in stool caliber indicates obstructing colon cancer. Volvulus shows a coffee-bean or bird-beak twist without a mass."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Large Bowel Obstruction: Volvulus & Colorectal Cancer",
+  "q": "A 72-year-old woman with an obstructing sigmoid cancer has a markedly distended cecum of 13 cm on CT with a competent ileocecal valve. Which complication is she most at risk for?",
+  "options": {
+   "A": "Cecal perforation from closed-loop obstruction",
+   "B": "Small bowel intussusception",
+   "C": "Pseudomembranous colitis",
+   "D": "Gastric outlet obstruction"
+  },
+  "correct": "A",
+  "explanation": "A competent ileocecal valve creates a closed loop, so the cecum (largest diameter, Laplace law) perforates first. Urgent decompression or diversion is needed."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Large Bowel Obstruction: Volvulus & Colorectal Cancer",
+  "q": "A 75-year-old man has a obstructing, unresectable-appearing but nonperforated left colon cancer, is hemodynamically stable, and has a distended colon. Which is the most appropriate strategy to allow a planned resection later?",
+  "options": {
+   "A": "Self-expanding metal stent as bridge to surgery",
+   "B": "Neostigmine infusion",
+   "C": "Colonoscopic detorsion",
+   "D": "Intravenous erythromycin"
+  },
+  "correct": "A",
+  "explanation": "A colonic stent as a bridge to elective surgery decompresses a malignant left-sided obstruction. Neostigmine treats pseudo-obstruction, and detorsion applies to volvulus."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Volvulus: Sigmoid vs Cecal & Endoscopic/Surgical Detorsion",
+  "q": "An elderly nursing-home resident has abdominal distension and obstipation. Abdominal film shows a massively dilated loop shaped like a coffee bean pointing toward the right upper quadrant. What is the diagnosis?",
+  "options": {
+   "A": "Cecal volvulus",
+   "B": "Sigmoid volvulus",
+   "C": "Toxic megacolon",
+   "D": "Small bowel obstruction"
+  },
+  "correct": "B",
+  "explanation": "A coffee-bean sign with the apex directed away from the left lower quadrant is classic for sigmoid volvulus in elderly, constipated, institutionalized patients."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Volvulus: Sigmoid vs Cecal & Endoscopic/Surgical Detorsion",
+  "q": "A hemodynamically stable patient with sigmoid volvulus and no peritonitis undergoes successful flexible sigmoidoscopic detorsion. What is the next best step?",
+  "options": {
+   "A": "Discharge with observation only",
+   "B": "Elective sigmoid resection during the same admission",
+   "C": "Cecopexy",
+   "D": "Repeat detorsion every 6 months"
+  },
+  "correct": "B",
+  "explanation": "Recurrence after endoscopic detorsion alone is high (up to 50-60%), so elective sigmoid colectomy follows. Cecopexy is for cecal volvulus."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Intussusception: Adults vs Pediatric Management",
+  "q": "A 7-month-old boy has episodic inconsolable crying with drawing up of the legs, vomiting, and currant-jelly stool. An abdominal mass is palpable and ultrasound shows a target sign. He is stable without peritonitis. What is the initial treatment?",
+  "options": {
+   "A": "Air or contrast enema reduction",
+   "B": "Immediate laparotomy with bowel resection",
+   "C": "Observation with IV fluids only",
+   "D": "Colonoscopic polypectomy"
+  },
+  "correct": "A",
+  "explanation": "Pediatric ileocolic intussusception is usually idiopathic, and a therapeutic air or contrast enema is first-line in the stable child. Surgery is for failed reduction, perforation, or peritonitis."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Intussusception: Adults vs Pediatric Management",
+  "q": "A 45-year-old woman has intermittent crampy abdominal pain and CT showing a target-shaped bowel segment with a lead-point mass in the small bowel. What is the most appropriate management?",
+  "options": {
+   "A": "Barium enema reduction",
+   "B": "Surgical resection of the involved segment without reduction",
+   "C": "Steroids",
+   "D": "Nasogastric decompression alone"
+  },
+  "correct": "B",
+  "explanation": "Adult intussusception usually has a pathologic lead point (often neoplasm), so surgical resection is standard, often without reduction because of malignancy risk. Enema reduction is for children."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Intussusception: Adults vs Pediatric Management",
+  "q": "A 14-month-old with intussusception develops peritoneal signs and free air on abdominal film. Which is the contraindication to enema reduction illustrated here?",
+  "options": {
+   "A": "Currant-jelly stool",
+   "B": "Perforation",
+   "C": "Lethargy alone",
+   "D": "Age under 1 year"
+  },
+  "correct": "B",
+  "explanation": "Peritonitis or perforation is an absolute contraindication to enema reduction and mandates surgery. Currant-jelly stool does not preclude reduction."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Diverticulitis: Hinchey Classification & Management",
+  "q": "A 58-year-old man has left lower quadrant pain and fever. CT shows sigmoid diverticulitis with a 2-cm pericolic abscess. Which Hinchey stage is this?",
+  "options": {
+   "A": "Stage Ia/I",
+   "B": "Stage II",
+   "C": "Stage III",
+   "D": "Stage IV"
+  },
+  "correct": "A",
+  "explanation": "Hinchey I is a confined pericolic abscess or phlegmon. Stage II is a distant pelvic or retroperitoneal abscess, III purulent peritonitis, IV feculent peritonitis."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Diverticulitis: Hinchey Classification & Management",
+  "q": "A 62-year-old woman with sigmoid diverticulitis has a 6-cm pelvic abscess on CT and is hemodynamically stable. What is the most appropriate next step?",
+  "options": {
+   "A": "Emergency Hartmann procedure",
+   "B": "CT-guided percutaneous drainage with antibiotics",
+   "C": "Colonoscopy now",
+   "D": "Outpatient oral antibiotics only"
+  },
+  "correct": "B",
+  "explanation": "A diverticular abscess larger than about 3-4 cm in a stable patient is treated with antibiotics and percutaneous drainage. Colonoscopy is avoided in acute inflammation."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Diverticulitis: Hinchey Classification & Management",
+  "q": "A 70-year-old man has diffuse peritonitis with free air and feculent contamination from perforated diverticulitis. He is hypotensive. What is the preferred operation?",
+  "options": {
+   "A": "Hartmann procedure",
+   "B": "Primary anastomosis without diversion",
+   "C": "Antibiotics alone",
+   "D": "Laparoscopic lavage alone"
+  },
+  "correct": "A",
+  "explanation": "Hinchey IV with instability is managed with sigmoid resection, end colostomy and rectal stump closure (Hartmann). Primary anastomosis in an unstable patient risks leak."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Colorectal Cancer: Staging, Resection & Adjuvant Therapy",
+  "q": "A 60-year-old man has a rectosigmoid adenocarcinoma invading through the muscularis propria into pericolic fat with 2 positive regional nodes and no distant disease. What stage is this?",
+  "options": {
+   "A": "Stage I",
+   "B": "Stage IIA",
+   "C": "Stage III",
+   "D": "Stage IV"
+  },
+  "correct": "C",
+  "explanation": "Any node-positive disease without distant metastasis is stage III. Stage II is node-negative disease."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Colorectal Cancer: Staging, Resection & Adjuvant Therapy",
+  "q": "A patient with stage III colon cancer after curative resection is being counseled about adjuvant therapy. What is the standard recommendation?",
+  "options": {
+   "A": "Observation only",
+   "B": "FOLFOX or CAPOX chemotherapy",
+   "C": "Pelvic radiation alone",
+   "D": "Bevacizumab alone"
+  },
+  "correct": "B",
+  "explanation": "Oxaliplatin-based chemotherapy (FOLFOX/CAPOX) is standard adjuvant therapy for stage III colon cancer. Radiation is not standard for colon (as opposed to rectal) cancer."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Colorectal Cancer: Staging, Resection & Adjuvant Therapy",
+  "q": "For curative resection of a cecal adenocarcinoma, which operation and lymph node harvest is appropriate?",
+  "options": {
+   "A": "Right hemicolectomy with at least 12 lymph nodes examined",
+   "B": "Segmental ileocecectomy with 3 nodes",
+   "C": "Total abdominal colectomy",
+   "D": "Appendectomy"
+  },
+  "correct": "A",
+  "explanation": "Oncologic resection requires en bloc removal with the vascular pedicle and at least 12 nodes for adequate staging."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Colon Polyps: Adenomatous vs Hyperplastic & Colonoscopy",
+  "q": "A 55-year-old man has a polyp found at screening colonoscopy; pathology shows a 1.2-cm tubulovillous adenoma. Which feature carries the highest malignant potential?",
+  "options": {
+   "A": "Villous architecture and larger size",
+   "B": "Pedunculated shape",
+   "C": "Left-sided location",
+   "D": "Hyperplastic histology"
+  },
+  "correct": "A",
+  "explanation": "Villous histology, size above 1 cm, and high-grade dysplasia increase cancer risk. Hyperplastic polyps have negligible risk."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Colon Polyps: Adenomatous vs Hyperplastic & Colonoscopy",
+  "q": "A 4-mm rectosigmoid polyp is removed and shows hyperplastic histology. What is the appropriate surveillance?",
+  "options": {
+   "A": "Repeat colonoscopy in 1 year",
+   "B": "Routine screening interval, no special surveillance",
+   "C": "Colectomy",
+   "D": "Repeat colonoscopy in 3 years"
+  },
+  "correct": "B",
+  "explanation": "Small distal hyperplastic polyps are benign and do not alter average-risk screening intervals."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Colon Polyps: Adenomatous vs Hyperplastic & Colonoscopy",
+  "q": "After complete removal of 3 tubular adenomas under 1 cm, which is the recommended interval for surveillance colonoscopy?",
+  "options": {
+   "A": "3 to 5 years",
+   "B": "6 months",
+   "C": "10 years",
+   "D": "Annually"
+  },
+  "correct": "A",
+  "explanation": "One to two small tubular adenomas warrant 7-10 years and 3-4 adenomas warrant 3-5 years, so this patient with 3 adenomas falls in the 3 to 5 year range."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Inflammatory Bowel Disease Surgical Management: Crohn's & UC",
+  "q": "A 28-year-old with ulcerative colitis has acute severe disease unresponsive to IV steroids and infliximab with toxic megacolon. What is the most appropriate operation?",
+  "options": {
+   "A": "Total abdominal colectomy with end ileostomy",
+   "B": "Ileocecal resection",
+   "C": "Proctocolectomy with ileal pouch-anal anastomosis in one stage",
+   "D": "Segmental colectomy"
+  },
+  "correct": "A",
+  "explanation": "In unstable fulminant UC, subtotal colectomy with end ileostomy is safest. Pouch construction is deferred."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Inflammatory Bowel Disease Surgical Management: Crohn's & UC",
+  "q": "Which of the following is an indication for surgery in ulcerative colitis?",
+  "options": {
+   "A": "Dysplasia or carcinoma",
+   "B": "Perianal fistulas",
+   "C": "Small bowel strictures",
+   "D": "Skip lesions"
+  },
+  "correct": "A",
+  "explanation": "UC is curable by proctocolectomy; indications include dysplasia, cancer, refractory disease, and complications like hemorrhage. Fistulas and strictures suggest Crohn disease."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Inflammatory Bowel Disease Surgical Management: Crohn's & UC",
+  "q": "A 30-year-old with Crohn disease has a short fibrotic ileal stricture causing recurrent obstruction. What is the preferred surgical approach?",
+  "options": {
+   "A": "Wide ileocecal resection with margins of 10 cm",
+   "B": "Strictureplasty or limited resection preserving bowel length",
+   "C": "Total proctocolectomy",
+   "D": "Gastrojejunostomy"
+  },
+  "correct": "B",
+  "explanation": "In Crohn disease, bowel-sparing strictureplasty or limited resection avoids short bowel syndrome, since surgery is not curative."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Hemorrhoids: Classification & Treatment Options",
+  "q": "A patient has painless bright red blood on toilet paper and a prolapsing hemorrhoid that requires manual reduction. What grade is this?",
+  "options": {
+   "A": "Grade I",
+   "B": "Grade II",
+   "C": "Grade III",
+   "D": "Grade IV"
+  },
+  "correct": "C",
+  "explanation": "Grade III prolapse requires manual reduction. Grade II reduces spontaneously, and grade IV is irreducible."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Hemorrhoids: Classification & Treatment Options",
+  "q": "A 40-year-old has bleeding grade II internal hemorrhoids refractory to fiber and fluids. What is the most appropriate office procedure?",
+  "options": {
+   "A": "Rubber band ligation",
+   "B": "Hemorrhoidectomy",
+   "C": "Lateral internal sphincterotomy",
+   "D": "Incision and drainage"
+  },
+  "correct": "A",
+  "explanation": "Rubber band ligation is first-line office therapy for grade I-III internal hemorrhoids. Hemorrhoidectomy is for grade III-IV or failure."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Hemorrhoids: Classification & Treatment Options",
+  "q": "A 35-year-old presents with severe anal pain and a tender, bluish perianal lump that appeared 2 days ago after straining. What is the diagnosis and best treatment if seen within 72 hours?",
+  "options": {
+   "A": "Thrombosed external hemorrhoid; excision",
+   "B": "Anal fissure; sphincterotomy",
+   "C": "Perianal abscess; antibiotics",
+   "D": "Rectal prolapse; rectopexy"
+  },
+  "correct": "A",
+  "explanation": "An acutely thrombosed external hemorrhoid causes severe pain and is best excised within 72 hours; later it is managed conservatively."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Anal Fissure: Conservative & Surgical Treatment",
+  "q": "A 32-year-old has severe pain with defecation and small streaks of blood. Examination reveals a posterior midline tear. What is first-line treatment?",
+  "options": {
+   "A": "Fiber, sitz baths and topical nifedipine or diltiazem",
+   "B": "Lateral internal sphincterotomy",
+   "C": "Fistulotomy",
+   "D": "Rubber band ligation"
+  },
+  "correct": "A",
+  "explanation": "Initial therapy for acute fissure is conservative with fiber, sitz baths and topical calcium channel blockers to relieve sphincter spasm."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Anal Fissure: Conservative & Surgical Treatment",
+  "q": "A fissure persists after 8 weeks of medical therapy. Which is the definitive surgical treatment with the highest healing rate?",
+  "options": {
+   "A": "Lateral internal sphincterotomy",
+   "B": "Anal dilation",
+   "C": "Hemorrhoidectomy",
+   "D": "Seton placement"
+  },
+  "correct": "A",
+  "explanation": "Lateral internal sphincterotomy has healing rates above 90%. Complications include minor incontinence."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Anal Fissure: Conservative & Surgical Treatment",
+  "q": "A patient has an anal fissure located laterally with a large sentinel pile. Which should be suspected?",
+  "options": {
+   "A": "Crohn disease or other secondary cause",
+   "B": "Typical idiopathic fissure",
+   "C": "Hemorrhoids",
+   "D": "Pilonidal sinus"
+  },
+  "correct": "A",
+  "explanation": "Fissures off the midline suggest Crohn disease, HIV, tuberculosis, syphilis or malignancy."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Anorectal Abscess & Fistula-in-Ano",
+  "q": "A 38-year-old has a painful, fluctuant perianal swelling with fever. What is the definitive management?",
+  "options": {
+   "A": "Incision and drainage",
+   "B": "Oral antibiotics alone",
+   "C": "Warm sitz baths alone",
+   "D": "Seton placement"
+  },
+  "correct": "A",
+  "explanation": "Anorectal abscess is a surgical emergency treated with incision and drainage; antibiotics alone are insufficient."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Anorectal Abscess & Fistula-in-Ano",
+  "q": "After drainage of a perianal abscess, a patient has persistent drainage from an external opening. Goodsall rule predicts a posterior opening tracks to where?",
+  "options": {
+   "A": "Straight radial course",
+   "B": "Curved tract to the posterior midline internal opening",
+   "C": "Anterior midline",
+   "D": "Ischial tuberosity"
+  },
+  "correct": "B",
+  "explanation": "Goodsall rule: external openings posterior to the transverse anal line track in a curved path to the posterior midline crypt; anterior ones track radially."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Anorectal Abscess & Fistula-in-Ano",
+  "q": "A patient with Crohn disease has a complex transsphincteric fistula involving more than 30% of the sphincter. What is the safest surgical approach?",
+  "options": {
+   "A": "Fistulotomy",
+   "B": "Draining seton",
+   "C": "Hemorrhoidectomy",
+   "D": "Lateral sphincterotomy"
+  },
+  "correct": "B",
+  "explanation": "Fistulotomy risks incontinence with significant sphincter involvement; a draining seton controls sepsis while preserving continence."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Pilonidal Disease",
+  "q": "A 22-year-old hirsute man has intermittent pain and discharge in the natal cleft with an abscess. What is the treatment of an acute abscess?",
+  "options": {
+   "A": "Incision and drainage off midline",
+   "B": "Wide excision with flap",
+   "C": "Antibiotics alone",
+   "D": "Colostomy"
+  },
+  "correct": "A",
+  "explanation": "Acute pilonidal abscess is treated by incision and drainage, preferably off midline. Definitive surgery is deferred."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Pilonidal Disease",
+  "q": "Which is the most likely cause of pilonidal disease?",
+  "options": {
+   "A": "Congenital sacral cyst only",
+   "B": "Acquired ingrown hair penetrating the skin",
+   "C": "Bacterial anal gland infection",
+   "D": "Crohn disease"
+  },
+  "correct": "B",
+  "explanation": "Pilonidal disease is thought to be acquired from penetration of hair into the gluteal cleft skin, causing a foreign body reaction."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Pilonidal Disease",
+  "q": "A patient has recurrent chronic pilonidal sinus after drainage. Which procedure reduces recurrence by flattening the natal cleft?",
+  "options": {
+   "A": "Limberg or Karydakis flap",
+   "B": "Observation only",
+   "C": "Repeat I&D",
+   "D": "Fistulotomy"
+  },
+  "correct": "A",
+  "explanation": "Off-midline flap closures such as the Limberg or Karydakis flap flatten the cleft and reduce recurrence."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Femoral Hernia",
+  "q": "A 70-year-old woman has a tender irreducible groin bulge below and lateral to the pubic tubercle with vomiting. What is the diagnosis?",
+  "options": {
+   "A": "Incarcerated femoral hernia",
+   "B": "Indirect inguinal hernia",
+   "C": "Direct inguinal hernia",
+   "D": "Spigelian hernia"
+  },
+  "correct": "A",
+  "explanation": "Femoral hernias occur below the inguinal ligament, more commonly in women, and have a high strangulation risk."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Femoral Hernia",
+  "q": "Which structure forms the medial border of the femoral ring?",
+  "options": {
+   "A": "Lacunar ligament",
+   "B": "Femoral vein",
+   "C": "Inguinal ligament",
+   "D": "Pectineus fascia"
+  },
+  "correct": "A",
+  "explanation": "The femoral ring is bordered medially by the lacunar (Gimbernat) ligament, anteriorly by the inguinal ligament, laterally by the femoral vein, and posteriorly by Cooper ligament."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Femoral Hernia",
+  "q": "What is the recommended management of a femoral hernia discovered in an asymptomatic woman?",
+  "options": {
+   "A": "Elective repair, because of high incarceration risk",
+   "B": "Watchful waiting",
+   "C": "Truss",
+   "D": "Antibiotics"
+  },
+  "correct": "A",
+  "explanation": "Femoral hernias should be repaired even if asymptomatic given the narrow neck and high risk of strangulation."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Umbilical & Ventral Hernia Repair",
+  "q": "A 3-year-old has a small asymptomatic umbilical hernia. What is the best management?",
+  "options": {
+   "A": "Observation until age 4-5 years",
+   "B": "Immediate repair",
+   "C": "Mesh repair",
+   "D": "Binding with a coin"
+  },
+  "correct": "A",
+  "explanation": "Pediatric umbilical hernias usually close spontaneously by age 4-5; repair is for persistent defects or incarceration."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Umbilical & Ventral Hernia Repair",
+  "q": "A 50-year-old man has a 3-cm symptomatic ventral hernia. Which repair has lower recurrence?",
+  "options": {
+   "A": "Mesh repair",
+   "B": "Primary suture repair",
+   "C": "Observation",
+   "D": "Skin closure"
+  },
+  "correct": "A",
+  "explanation": "Mesh repair lowers recurrence compared with suture repair for adult ventral hernias."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Umbilical & Ventral Hernia Repair",
+  "q": "A cirrhotic patient with ascites has an umbilical hernia with skin ulceration and leakage. What is the best step?",
+  "options": {
+   "A": "Control ascites then repair urgently",
+   "B": "Ignore it",
+   "C": "Apply binder",
+   "D": "Elective repair after transplant only"
+  },
+  "correct": "A",
+  "explanation": "Leaking or ulcerated hernias in ascites require repair after optimizing ascites control because of risk of rupture and peritonitis."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Incisional Hernia",
+  "q": "Which is the strongest risk factor for incisional hernia?",
+  "options": {
+   "A": "Surgical site infection",
+   "B": "Young age",
+   "C": "Low BMI",
+   "D": "Vertical skin crease"
+  },
+  "correct": "A",
+  "explanation": "Wound infection is a leading risk factor, along with obesity, smoking, and midline incisions."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Incisional Hernia",
+  "q": "A patient has a 6-cm midline incisional hernia, obesity and smoking. What should be advised before elective repair?",
+  "options": {
+   "A": "Weight loss and smoking cessation",
+   "B": "Immediate surgery",
+   "C": "Binder permanently",
+   "D": "No treatment"
+  },
+  "correct": "A",
+  "explanation": "Optimizing modifiable risk factors reduces wound complications and recurrence."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Incisional Hernia",
+  "q": "Which mesh position is generally preferred in open incisional hernia repair?",
+  "options": {
+   "A": "Retrorectus (sublay) position",
+   "B": "Onlay only",
+   "C": "Intraperitoneal without coating",
+   "D": "Subcutaneous"
+  },
+  "correct": "A",
+  "explanation": "Sublay retromuscular mesh placement has low recurrence and infection rates."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Hiatal Hernia & Anti-reflux Surgery (Nissen Fundoplication)",
+  "q": "A 60-year-old has postprandial chest fullness and an intrathoracic stomach in a paraesophageal hernia, with the GE junction in its normal position. What type is this?",
+  "options": {
+   "A": "Type I",
+   "B": "Type II",
+   "C": "Type III",
+   "D": "Type IV"
+  },
+  "correct": "B",
+  "explanation": "Type II (pure paraesophageal) has the fundus herniating alongside a normally located GE junction; type I is sliding."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Hiatal Hernia & Anti-reflux Surgery (Nissen Fundoplication)",
+  "q": "What is the most common type of hiatal hernia?",
+  "options": {
+   "A": "Sliding type I",
+   "B": "Paraesophageal type II",
+   "C": "Mixed type III",
+   "D": "Type IV"
+  },
+  "correct": "A",
+  "explanation": "Type I sliding hernias account for about 90-95%."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Hiatal Hernia & Anti-reflux Surgery (Nissen Fundoplication)",
+  "q": "What is the main purpose of a Nissen fundoplication?",
+  "options": {
+   "A": "Wrap the gastric fundus 360 degrees around the lower esophagus to augment the LES barrier",
+   "B": "Resect the stomach",
+   "C": "Dilate the pylorus",
+   "D": "Divide the vagus nerve"
+  },
+  "correct": "A",
+  "explanation": "A Nissen wraps the fundus circumferentially around the distal esophagus to reduce reflux; a common complication is dysphagia and gas-bloat."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Breast Cancer: Lumpectomy, Mastectomy & Sentinel Node Biopsy",
+  "q": "A 52-year-old with a 1.5-cm invasive ductal carcinoma and clinically negative axilla is planned for lumpectomy. What axillary procedure is appropriate?",
+  "options": {
+   "A": "Sentinel lymph node biopsy",
+   "B": "Full axillary dissection",
+   "C": "No axillary evaluation ever",
+   "D": "Radiation to the contralateral breast"
+  },
+  "correct": "A",
+  "explanation": "Sentinel node biopsy is standard for clinically node-negative disease."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Breast Cancer: Lumpectomy, Mastectomy & Sentinel Node Biopsy",
+  "q": "Which is an absolute contraindication to breast-conserving therapy?",
+  "options": {
+   "A": "Prior chest wall radiation",
+   "B": "Tumor under 2 cm",
+   "C": "Age over 70",
+   "D": "Positive ER status"
+  },
+  "correct": "A",
+  "explanation": "Prior therapeutic radiation to the chest wall precludes additional whole-breast radiation. Other contraindications include first/second trimester pregnancy and diffuse malignant calcifications."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Breast Cancer: Lumpectomy, Mastectomy & Sentinel Node Biopsy",
+  "q": "After lumpectomy for invasive breast cancer, what is the standard adjuvant local therapy?",
+  "options": {
+   "A": "Whole breast radiation",
+   "B": "No treatment",
+   "C": "Mastectomy",
+   "D": "Bilateral oophorectomy"
+  },
+  "correct": "A",
+  "explanation": "Breast-conserving surgery requires whole-breast radiation to reduce local recurrence."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Benign Breast Disease: Fibroadenoma, Cyst & Abscess",
+  "q": "A 22-year-old has a mobile, rubbery, well-circumscribed painless breast mass. What is the most likely diagnosis?",
+  "options": {
+   "A": "Fibroadenoma",
+   "B": "Invasive lobular carcinoma",
+   "C": "Phyllodes only",
+   "D": "Fat necrosis"
+  },
+  "correct": "A",
+  "explanation": "Fibroadenoma is the most common benign breast tumor in young women; ultrasound shows a well-circumscribed oval mass."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Benign Breast Disease: Fibroadenoma, Cyst & Abscess",
+  "q": "A 40-year-old has a palpable breast lump that disappears on aspiration of clear fluid. What is the next step?",
+  "options": {
+   "A": "Reassure and observe",
+   "B": "Mastectomy",
+   "C": "Chemotherapy",
+   "D": "Excisional biopsy"
+  },
+  "correct": "A",
+  "explanation": "A simple cyst that resolves entirely with clear aspirate needs no further workup; bloody fluid or residual mass would require evaluation."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Benign Breast Disease: Fibroadenoma, Cyst & Abscess",
+  "q": "A lactating woman has a fluctuant, erythematous breast mass with fever. What is the best treatment?",
+  "options": {
+   "A": "Ultrasound-guided aspiration or drainage with antibiotics and continued breastfeeding",
+   "B": "Mastectomy",
+   "C": "Stop all feeding and observe",
+   "D": "Radiation"
+  },
+  "correct": "A",
+  "explanation": "Lactational breast abscess is treated with needle aspiration or drainage plus anti-staphylococcal antibiotics, and continued milk removal."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Gynecomastia: Evaluation & Surgical Management",
+  "q": "A 16-year-old boy has bilateral tender subareolar enlargement during puberty. What is the best management?",
+  "options": {
+   "A": "Reassurance and observation",
+   "B": "Mastectomy",
+   "C": "Tamoxifen",
+   "D": "Testosterone injection"
+  },
+  "correct": "A",
+  "explanation": "Pubertal gynecomastia is common and usually resolves within 1-2 years."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Gynecomastia: Evaluation & Surgical Management",
+  "q": "A 60-year-old man has a hard, eccentric, nontender unilateral breast mass with nipple retraction. What is the next step?",
+  "options": {
+   "A": "Mammography and biopsy",
+   "B": "Observe",
+   "C": "Tamoxifen",
+   "D": "Reassure"
+  },
+  "correct": "A",
+  "explanation": "Hard unilateral eccentric masses suggest male breast cancer and require imaging and tissue diagnosis."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Gynecomastia: Evaluation & Surgical Management",
+  "q": "A man with persistent painful gynecomastia of 2 years duration, with normal endocrine workup, wants treatment. What is the best option?",
+  "options": {
+   "A": "Surgical excision with or without liposuction",
+   "B": "Spironolactone",
+   "C": "Radiation of the testes",
+   "D": "Wait 5 more years"
+  },
+  "correct": "A",
+  "explanation": "Long-standing fibrotic gynecomastia does not respond to medication and is treated surgically."
+ }
+]

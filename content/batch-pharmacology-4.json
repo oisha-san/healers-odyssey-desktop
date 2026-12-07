@@ -1,0 +1,587 @@
+[
+ {
+  "specialty": "Pharmacology",
+  "topic": "Beta-Lactam Antibiotics: Penicillins, Cephalosporins & Carbapenems",
+  "q": "A 30-year-old woman with a severe penicillin allergy (anaphylaxis) develops a Pseudomonas-negative gram-negative urinary sepsis. Which beta-lactam can be given with essentially no cross-reactivity to penicillins?",
+  "options": {
+   "A": "Aztreonam",
+   "B": "Cefepime",
+   "C": "Meropenem",
+   "D": "Piperacillin-tazobactam"
+  },
+  "correct": "A",
+  "explanation": "Aztreonam is a monobactam that does not cross-react with penicillin allergy and covers gram-negative aerobes. Cephalosporins and carbapenems have low but real cross-reactivity, and piperacillin is itself a penicillin."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Beta-Lactam Antibiotics: Penicillins, Cephalosporins & Carbapenems",
+  "q": "Penicillins and cephalosporins kill susceptible bacteria primarily by which mechanism?",
+  "options": {
+   "A": "Binding the D-Ala-D-Ala terminus of peptidoglycan precursors",
+   "B": "Inhibiting the 50S ribosomal subunit translocation step",
+   "C": "Inhibiting DNA gyrase and topoisomerase IV",
+   "D": "Binding penicillin-binding proteins and inhibiting transpeptidase cross-linking of peptidoglycan"
+  },
+  "correct": "D",
+  "explanation": "Beta-lactams bind PBPs (transpeptidases) and block peptidoglycan cross-linking, leading to autolysis. Binding D-Ala-D-Ala is the mechanism of vancomycin."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Beta-Lactam Antibiotics: Penicillins, Cephalosporins & Carbapenems",
+  "q": "A patient with a complicated intra-abdominal infection receives imipenem. The drug is always co-formulated with cilastatin. What is the purpose of cilastatin?",
+  "options": {
+   "A": "Inhibits bacterial beta-lactamase",
+   "B": "Reduces imipenem-induced seizure risk by blocking GABA antagonism",
+   "C": "Inhibits renal dehydropeptidase I to prevent imipenem inactivation",
+   "D": "Blocks renal tubular secretion of imipenem by OAT"
+  },
+  "correct": "C",
+  "explanation": "Imipenem is hydrolyzed by renal tubule dehydropeptidase I; cilastatin inhibits this enzyme, raising urinary levels and reducing nephrotoxic metabolites. It does not act on bacterial beta-lactamases."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Vancomycin: MRSA Coverage, Infusion Reactions & Monitoring",
+  "q": "Ten minutes into a rapid IV vancomycin infusion, a 62-year-old man develops flushing, pruritus, and an erythematous rash over the face, neck, and upper torso. BP is 118/76 mmHg. What is the best management?",
+  "options": {
+   "A": "Discontinue vancomycin permanently and avoid all glycopeptides",
+   "B": "Administer IM epinephrine",
+   "C": "Stop and restart the infusion at a slower rate with an antihistamine",
+   "D": "Switch to a cephalosporin because of IgE-mediated allergy"
+  },
+  "correct": "C",
+  "explanation": "This is vancomycin infusion reaction caused by non-IgE-mediated histamine release from mast cells. It is managed with slower infusion and antihistamines, not permanent discontinuation."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Vancomycin: MRSA Coverage, Infusion Reactions & Monitoring",
+  "q": "Vancomycin-resistant Enterococcus faecium is isolated from a blood culture. Resistance to vancomycin is most commonly due to which change?",
+  "options": {
+   "A": "Mutation of the PBP2a gene (mecA)",
+   "B": "Replacement of D-Ala-D-Ala with D-Ala-D-Lac in peptidoglycan precursors",
+   "C": "Methylation of 23S ribosomal RNA",
+   "D": "Efflux of the drug by a plasmid-encoded pump"
+  },
+  "correct": "B",
+  "explanation": "VRE alters the peptidoglycan precursor terminus to D-Ala-D-Lac, reducing vancomycin binding. mecA encoding PBP2a is the mechanism of methicillin resistance in S. aureus."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Vancomycin: MRSA Coverage, Infusion Reactions & Monitoring",
+  "q": "A 58-year-old man receives IV vancomycin for MRSA bacteremia for 10 days. Which adverse effect most warrants monitoring with serial serum creatinine and drug exposure levels?",
+  "options": {
+   "A": "Nephrotoxicity",
+   "B": "Pulmonary fibrosis",
+   "C": "Tendon rupture",
+   "D": "QT prolongation"
+  },
+  "correct": "A",
+  "explanation": "Vancomycin is renally cleared and nephrotoxic, so renal function and AUC- or trough-guided dosing are monitored. Pulmonary fibrosis and tendon rupture are linked to other drugs."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Macrolides, Tetracyclines & Aminoglycosides",
+  "q": "A 66-year-old man taking simvastatin is given clarithromycin for community-acquired pneumonia. Five days later he has severe myalgias, dark urine, and a markedly elevated CK. Which mechanism best explains this?",
+  "options": {
+   "A": "Inhibition of hepatic CYP3A4 by clarithromycin",
+   "B": "Induction of CYP2C9 by clarithromycin",
+   "C": "Displacement of simvastatin from albumin",
+   "D": "Direct renal tubular secretion competition"
+  },
+  "correct": "A",
+  "explanation": "Clarithromycin and erythromycin inhibit CYP3A4, raising simvastatin levels and causing rhabdomyolysis. Induction would lower statin levels."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Macrolides, Tetracyclines & Aminoglycosides",
+  "q": "A 60-year-old man in the ICU with gram-negative sepsis receives gentamicin. On day 6 creatinine rises from 1.1 to 2.4 mg/dL and urine shows muddy brown casts. Which is the most likely cause of the renal injury?",
+  "options": {
+   "A": "Acute interstitial nephritis with WBC casts",
+   "B": "Crystal nephropathy",
+   "C": "Renal papillary necrosis",
+   "D": "Acute tubular necrosis from drug accumulation in proximal tubular cells"
+  },
+  "correct": "D",
+  "explanation": "Aminoglycosides accumulate in proximal tubular cells, causing ATN with muddy brown casts; this is typically reversible. AIN is more typical of beta-lactams, with WBC casts and eosinophils."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Macrolides, Tetracyclines & Aminoglycosides",
+  "q": "A 24-year-old woman with Lyme disease takes doxycycline together with an iron-containing multivitamin and calcium antacid, and her response is poor. What is the most likely explanation?",
+  "options": {
+   "A": "Induction of hepatic metabolism by iron",
+   "B": "Inhibition of renal tubular secretion",
+   "C": "Chelation by divalent and trivalent cations reduces absorption",
+   "D": "Competition for the 50S ribosomal subunit"
+  },
+  "correct": "C",
+  "explanation": "Tetracyclines chelate Ca, Fe, Mg, and Al, which reduces GI absorption. They should be separated from antacids, dairy, and iron."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Fluoroquinolones, Metronidazole & Clindamycin",
+  "q": "A 67-year-old man taking prednisone for COPD begins levofloxacin for pneumonia. A week later he has sudden pain and swelling behind the right ankle and cannot plantar flex. What is the most likely cause?",
+  "options": {
+   "A": "Statin myopathy",
+   "B": "Deep venous thrombosis",
+   "C": "Fluoroquinolone-associated Achilles tendon rupture",
+   "D": "Gouty arthritis"
+  },
+  "correct": "C",
+  "explanation": "Fluoroquinolones carry a boxed warning for tendinopathy and rupture, with risk increased by age over 60 and corticosteroid use."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Fluoroquinolones, Metronidazole & Clindamycin",
+  "q": "A woman is treated for trichomoniasis. The next evening she drinks wine and develops flushing, palpitations, and nausea. Which drug was most likely prescribed?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Metronidazole",
+   "C": "Ciprofloxacin",
+   "D": "Clindamycin"
+  },
+  "correct": "B",
+  "explanation": "Metronidazole causes a disulfiram-like reaction with alcohol. Patients should avoid alcohol during and shortly after therapy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Fluoroquinolones, Metronidazole & Clindamycin",
+  "q": "A 55-year-old man develops profuse watery diarrhea, fever, and WBC 18,000/mm3 eight days after clindamycin for a dental abscess. Stool is positive for C. difficile toxin. Which is the best treatment?",
+  "options": {
+   "A": "Oral fidaxomicin",
+   "B": "Oral loperamide",
+   "C": "Oral ciprofloxacin",
+   "D": "Oral amoxicillin"
+  },
+  "correct": "A",
+  "explanation": "Clindamycin is a classic cause of C. difficile infection; fidaxomicin (or oral vancomycin) is first-line therapy. Antimotility agents risk toxic megacolon, and ciprofloxacin and amoxicillin further disrupt flora."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Trimethoprim-Sulfamethoxazole (TMP-SMX)",
+  "q": "A 38-year-old man with HIV has a CD4 count of 90/mm3 and is not on prophylaxis. Which drug is the best choice to prevent Pneumocystis jirovecii pneumonia?",
+  "options": {
+   "A": "Trimethoprim-sulfamethoxazole",
+   "B": "Fluconazole",
+   "C": "Azithromycin",
+   "D": "Acyclovir"
+  },
+  "correct": "A",
+  "explanation": "TMP-SMX is first-line PJP prophylaxis for CD4 below 200 and also protects against toxoplasmosis. Azithromycin is for MAC prophylaxis when indicated."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Trimethoprim-Sulfamethoxazole (TMP-SMX)",
+  "q": "A 72-year-old woman with a UTI is treated with TMP-SMX. She also takes lisinopril. Labs show potassium 6.3 mEq/L. Which mechanism explains the hyperkalemia caused by trimethoprim?",
+  "options": {
+   "A": "Inhibition of the Na-K-2Cl cotransporter",
+   "B": "Blockade of aldosterone synthesis",
+   "C": "Stimulation of renal potassium reabsorption by H-K ATPase",
+   "D": "Blockade of epithelial sodium channels in the collecting duct"
+  },
+  "correct": "D",
+  "explanation": "Trimethoprim acts like amiloride, blocking ENaC and reducing K+ secretion; ACE inhibitors add to the risk. Loop-type NKCC2 blockade would cause hypokalemia."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Trimethoprim-Sulfamethoxazole (TMP-SMX)",
+  "q": "Sulfamethoxazole acts at which step of bacterial folate synthesis?",
+  "options": {
+   "A": "Inhibition of dihydrofolate reductase",
+   "B": "Inhibition of thymidylate synthase",
+   "C": "Inhibition of dihydropteroate synthase, blocking PABA incorporation",
+   "D": "Inhibition of DNA gyrase"
+  },
+  "correct": "C",
+  "explanation": "Sulfonamides are PABA analogs that inhibit dihydropteroate synthase. Trimethoprim inhibits bacterial dihydrofolate reductase, giving sequential blockade."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antitubercular Drugs: RIPE Regimen & Side Effects",
+  "q": "A 45-year-old alcoholic man on RIPE therapy for tuberculosis develops numbness and tingling in both feet. Deficiency of which vitamin, caused by one of his drugs, is responsible and preventable with supplementation?",
+  "options": {
+   "A": "Thiamine (vitamin B1)",
+   "B": "Cobalamin (vitamin B12)",
+   "C": "Pyridoxine (vitamin B6)",
+   "D": "Niacin (vitamin B3)"
+  },
+  "correct": "C",
+  "explanation": "Isoniazid causes peripheral neuropathy by depleting pyridoxine, so B6 is given prophylactically, especially in alcoholics. Isoniazid can also cause niacin deficiency, but neuropathy is the pyridoxine effect."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antitubercular Drugs: RIPE Regimen & Side Effects",
+  "q": "A 28-year-old woman taking combined oral contraceptives begins treatment for pulmonary tuberculosis. Two months later she presents pregnant, and her tears and urine are orange. Which drug most likely explains both findings?",
+  "options": {
+   "A": "Isoniazid",
+   "B": "Rifampin",
+   "C": "Pyrazinamide",
+   "D": "Ethambutol"
+  },
+  "correct": "B",
+  "explanation": "Rifampin induces CYP450 enzymes, lowering contraceptive levels, and colors body fluids orange. Isoniazid is a CYP inhibitor."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antitubercular Drugs: RIPE Regimen & Side Effects",
+  "q": "A 50-year-old man on RIPE therapy reports blurred vision and difficulty distinguishing red from green. Which drug is most likely responsible?",
+  "options": {
+   "A": "Ethambutol",
+   "B": "Isoniazid",
+   "C": "Rifampin",
+   "D": "Pyrazinamide"
+  },
+  "correct": "A",
+  "explanation": "Ethambutol causes dose-related optic neuritis with decreased acuity and red-green color blindness; visual acuity and color vision are monitored. Pyrazinamide causes hyperuricemia and hepatotoxicity."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antifungals: Azoles, Polyenes & Echinocandins",
+  "q": "A 35-year-old man with HIV has cryptococcal meningitis and receives induction therapy with amphotericin B and flucytosine. On day 6 his creatinine is rising and potassium is 2.9 mEq/L. Which statement best explains amphotericin B?",
+  "options": {
+   "A": "It binds ergosterol and forms membrane pores, and also damages renal tubules",
+   "B": "It inhibits lanosterol 14-alpha-demethylase",
+   "C": "It blocks beta-glucan synthase",
+   "D": "It inhibits squalene epoxidase"
+  },
+  "correct": "A",
+  "explanation": "Amphotericin B binds fungal ergosterol, creating pores; toxicity includes nephrotoxicity with hypokalemia and hypomagnesemia. The listed distractors are the targets of azoles, echinocandins, and terbinafine."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antifungals: Azoles, Polyenes & Echinocandins",
+  "q": "A 62-year-old ICU patient with a central line has Candida albicans candidemia. Which is the preferred initial therapy?",
+  "options": {
+   "A": "Terbinafine",
+   "B": "Griseofulvin",
+   "C": "Nystatin",
+   "D": "Micafungin"
+  },
+  "correct": "D",
+  "explanation": "Echinocandins such as micafungin are first-line for candidemia in moderately to severely ill patients. Terbinafine and griseofulvin treat dermatophytes, and nystatin is topical."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antifungals: Azoles, Polyenes & Echinocandins",
+  "q": "A 29-year-old woman with vulvovaginal candidiasis receives a single dose of fluconazole. What is the mechanism of action of this drug?",
+  "options": {
+   "A": "Binding to ergosterol and forming pores",
+   "B": "Inhibition of (1,3)-beta-D-glucan synthase",
+   "C": "Inhibition of fungal cytochrome P450 lanosterol 14-alpha-demethylase, blocking ergosterol synthesis",
+   "D": "Inhibition of fungal microtubule function"
+  },
+  "correct": "C",
+  "explanation": "Azoles inhibit the P450 enzyme that converts lanosterol to ergosterol. Binding ergosterol is amphotericin B, and glucan synthase is the echinocandin target."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antivirals: Acyclovir, Oseltamivir, Antiretrovirals (HAART Classes)",
+  "q": "A 40-year-old man with AIDS has persistent mucocutaneous HSV lesions despite high-dose IV acyclovir. Which is the best next treatment?",
+  "options": {
+   "A": "Valacyclovir",
+   "B": "Ganciclovir",
+   "C": "Foscarnet",
+   "D": "Oseltamivir"
+  },
+  "correct": "C",
+  "explanation": "Acyclovir requires phosphorylation by viral thymidine kinase; resistance usually involves TK mutations. Foscarnet directly inhibits viral DNA polymerase and does not require TK activation, while ganciclovir and valacyclovir also depend on viral kinases."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antivirals: Acyclovir, Oseltamivir, Antiretrovirals (HAART Classes)",
+  "q": "A previously healthy 30-year-old man presents 24 hours after onset of fever, myalgias, and cough during influenza season; rapid test shows influenza A. Oseltamivir will inhibit which process?",
+  "options": {
+   "A": "M2 ion channel, preventing uncoating",
+   "B": "Viral neuraminidase, preventing release of progeny virions",
+   "C": "Viral RNA-dependent RNA polymerase",
+   "D": "HIV integrase strand transfer"
+  },
+  "correct": "B",
+  "explanation": "Oseltamivir inhibits neuraminidase and is best started within 48 hours of symptom onset. M2 blockade is the amantadine mechanism, now not used because of resistance."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antivirals: Acyclovir, Oseltamivir, Antiretrovirals (HAART Classes)",
+  "q": "Before starting an antiretroviral regimen containing abacavir, which test should be performed to reduce the risk of a severe hypersensitivity reaction?",
+  "options": {
+   "A": "HLA-B*57:01 genotype",
+   "B": "HLA-B*58:01 genotype",
+   "C": "Thiopurine methyltransferase activity",
+   "D": "G6PD level"
+  },
+  "correct": "A",
+  "explanation": "Abacavir hypersensitivity is strongly associated with HLA-B*57:01. HLA-B*58:01 predicts allopurinol hypersensitivity and TPMT activity is checked for azathioprine."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiparasitics: Chloroquine, Metronidazole, Albendazole & Ivermectin",
+  "q": "A 33-year-old man returns from Central America with a chloroquine-sensitive Plasmodium vivax infection. Chloroquine is started. Before adding primaquine to eradicate hypnozoites, which test is required?",
+  "options": {
+   "A": "G6PD level",
+   "B": "Hepatitis B surface antigen",
+   "C": "HLA-B*57:01",
+   "D": "Serum ceruloplasmin"
+  },
+  "correct": "A",
+  "explanation": "Primaquine can cause severe hemolysis in G6PD deficiency, so testing is required before use."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiparasitics: Chloroquine, Metronidazole, Albendazole & Ivermectin",
+  "q": "A 26-year-old immigrant presents with new-onset seizures. CT shows multiple cystic lesions with scolices consistent with neurocysticercosis. Albendazole is started along with corticosteroids. What is its mechanism?",
+  "options": {
+   "A": "Opening of glutamate-gated chloride channels",
+   "B": "Blockade of nicotinic acetylcholine receptors",
+   "C": "Inhibition of heme polymerase",
+   "D": "Binding of beta-tubulin and inhibition of microtubule polymerization"
+  },
+  "correct": "D",
+  "explanation": "Benzimidazoles such as albendazole bind helminth beta-tubulin. Glutamate-gated chloride channel opening is ivermectin, and heme polymerase inhibition is chloroquine."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiparasitics: Chloroquine, Metronidazole, Albendazole & Ivermectin",
+  "q": "A 45-year-old man from a rural tropical area has eosinophilia and a migratory, serpiginous itchy rash on the buttocks (larva currens). Stool shows rhabdoid larvae consistent with Strongyloides stercoralis. Which is the best treatment?",
+  "options": {
+   "A": "Praziquantel",
+   "B": "Pyrantel pamoate",
+   "C": "Ivermectin",
+   "D": "Nitazoxanide"
+  },
+  "correct": "C",
+  "explanation": "Ivermectin is first-line for strongyloidiasis; it acts on glutamate-gated chloride channels. Praziquantel treats flukes and tapeworms."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Cancer Chemotherapy: Alkylating Agents, Antimetabolites & Toxicities",
+  "q": "A 7-year-old girl with leukemia receives high-dose cyclophosphamide and develops gross hematuria and dysuria. Which metabolite is responsible, and what is the prophylactic agent?",
+  "options": {
+   "A": "Cisplatin; amifostine",
+   "B": "Acetaldehyde; leucovorin",
+   "C": "Acrolein; mesna",
+   "D": "Free radicals; dexrazoxane"
+  },
+  "correct": "C",
+  "explanation": "Cyclophosphamide is metabolized to acrolein, which injures bladder epithelium causing hemorrhagic cystitis. Mesna binds acrolein and hydration is also given."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Cancer Chemotherapy: Alkylating Agents, Antimetabolites & Toxicities",
+  "q": "A 5-year-old with ALL receives high-dose methotrexate and develops mucositis and pancytopenia. Which agent is the antidote?",
+  "options": {
+   "A": "Mesna",
+   "B": "Leucovorin (folinic acid)",
+   "C": "Dexrazoxane",
+   "D": "Amifostine"
+  },
+  "correct": "B",
+  "explanation": "Methotrexate inhibits DHFR; leucovorin bypasses the block and rescues normal cells. Mesna, dexrazoxane, and amifostine protect against other agents' toxicities."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Cancer Chemotherapy: Alkylating Agents, Antimetabolites & Toxicities",
+  "q": "A 27-year-old man treated with bleomycin, etoposide, and cisplatin for testicular cancer develops progressive dry cough and dyspnea. Imaging shows bibasilar reticular infiltrates and PFTs show restrictive disease. Which drug is most likely responsible?",
+  "options": {
+   "A": "Bleomycin",
+   "B": "Etoposide",
+   "C": "Cisplatin",
+   "D": "Vincristine"
+  },
+  "correct": "A",
+  "explanation": "Bleomycin causes dose-related pulmonary fibrosis, with little myelosuppression. Cisplatin causes nephrotoxicity, ototoxicity, and neuropathy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Targeted Cancer Therapy: Imatinib, Trastuzumab, Bevacizumab",
+  "q": "A 55-year-old man with leukocytosis, basophilia, and splenomegaly has the t(9;22) BCR-ABL fusion. Which is the most appropriate initial drug?",
+  "options": {
+   "A": "Imatinib",
+   "B": "Rituximab",
+   "C": "Trastuzumab",
+   "D": "Bevacizumab"
+  },
+  "correct": "A",
+  "explanation": "Imatinib is a BCR-ABL tyrosine kinase inhibitor and is first-line for Philadelphia chromosome-positive CML. Rituximab targets CD20 and trastuzumab targets HER2."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Targeted Cancer Therapy: Imatinib, Trastuzumab, Bevacizumab",
+  "q": "A 52-year-old woman with HER2-positive breast cancer previously received doxorubicin and is starting trastuzumab. Which monitoring is most important?",
+  "options": {
+   "A": "Serial audiometry",
+   "B": "Pulmonary function testing for DLCO",
+   "C": "Serial urinalysis for hemorrhagic cystitis",
+   "D": "Serial echocardiography for left ventricular ejection fraction"
+  },
+  "correct": "D",
+  "explanation": "Trastuzumab causes cardiomyopathy, particularly after anthracyclines, so LVEF is monitored. Audiometry is for cisplatin and DLCO for bleomycin."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Targeted Cancer Therapy: Imatinib, Trastuzumab, Bevacizumab",
+  "q": "A 60-year-old man with metastatic colon cancer receives a monoclonal antibody that binds VEGF-A. Which adverse effect set is most characteristic?",
+  "options": {
+   "A": "Acneiform rash and hypomagnesemia",
+   "B": "Dilated cardiomyopathy",
+   "C": "Hypertension and impaired wound healing",
+   "D": "Pulmonary fibrosis"
+  },
+  "correct": "C",
+  "explanation": "Bevacizumab causes hypertension, impaired wound healing, proteinuria, bleeding, and GI perforation. Acneiform rash and hypomagnesemia are typical of EGFR antibody cetuximab."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Immunosuppressants: Cyclosporine, Tacrolimus, Azathioprine, mTOR Inhibitors",
+  "q": "A kidney transplant recipient receives cyclosporine. What is its mechanism of immunosuppression?",
+  "options": {
+   "A": "Inhibiting inosine monophosphate dehydrogenase",
+   "B": "Binding CD3 on T cells",
+   "C": "Binding cyclophilin and inhibiting calcineurin, decreasing IL-2 transcription",
+   "D": "Blocking IL-2 receptor alpha chain"
+  },
+  "correct": "C",
+  "explanation": "Cyclosporine-cyclophilin complex inhibits calcineurin, preventing NFAT activation and IL-2 production. IMPDH inhibition is mycophenolate."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Immunosuppressants: Cyclosporine, Tacrolimus, Azathioprine, mTOR Inhibitors",
+  "q": "A 45-year-old kidney transplant recipient on azathioprine is started on allopurinol for gout. Two weeks later he has pancytopenia. What is the likely explanation?",
+  "options": {
+   "A": "Allopurinol induces CYP3A4",
+   "B": "Xanthine oxidase inhibition raises levels of azathioprine's active metabolite 6-mercaptopurine",
+   "C": "Azathioprine blocks allopurinol excretion",
+   "D": "Allopurinol inhibits TPMT"
+  },
+  "correct": "B",
+  "explanation": "6-MP is inactivated by xanthine oxidase; allopurinol inhibition causes toxic accumulation and bone marrow suppression, so the azathioprine dose must be reduced."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Immunosuppressants: Cyclosporine, Tacrolimus, Azathioprine, mTOR Inhibitors",
+  "q": "A transplant recipient receives an immunosuppressant that binds FKBP-12 and inhibits mTOR, blunting T-cell response to IL-2. Which drug is this?",
+  "options": {
+   "A": "Sirolimus",
+   "B": "Tacrolimus",
+   "C": "Cyclosporine",
+   "D": "Mycophenolate mofetil"
+  },
+  "correct": "A",
+  "explanation": "Sirolimus binds FKBP-12 and inhibits mTOR. Tacrolimus also binds FKBP-12 but the complex inhibits calcineurin."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Biologics: TNF-alpha Inhibitors, IL Inhibitors & Mechanism",
+  "q": "A 40-year-old woman with rheumatoid arthritis is to begin infliximab. Which test must be performed first?",
+  "options": {
+   "A": "Tuberculin skin test or interferon-gamma release assay",
+   "B": "Hepatitis A IgM",
+   "C": "HLA-B27",
+   "D": "Antinuclear antibody titer"
+  },
+  "correct": "A",
+  "explanation": "TNF-alpha is essential for granuloma maintenance, so inhibitors can reactivate latent TB; screening is required before therapy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Biologics: TNF-alpha Inhibitors, IL Inhibitors & Mechanism",
+  "q": "Which statement correctly describes etanercept?",
+  "options": {
+   "A": "A chimeric monoclonal antibody against TNF-alpha",
+   "B": "An IL-1 receptor antagonist",
+   "C": "A monoclonal antibody against IL-6 receptor",
+   "D": "A fusion protein of TNF receptor and IgG1 Fc acting as a decoy receptor for TNF-alpha"
+  },
+  "correct": "D",
+  "explanation": "Etanercept is a soluble TNF receptor-Fc fusion. Infliximab is the chimeric mAb, anakinra is the IL-1 receptor antagonist, and tocilizumab blocks IL-6 receptor."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Biologics: TNF-alpha Inhibitors, IL Inhibitors & Mechanism",
+  "q": "A 35-year-old man with severe plaque psoriasis refractory to topical therapy is given a monoclonal antibody against the p40 subunit shared by IL-12 and IL-23. Which drug is this?",
+  "options": {
+   "A": "Anakinra",
+   "B": "Omalizumab",
+   "C": "Ustekinumab",
+   "D": "Etanercept"
+  },
+  "correct": "C",
+  "explanation": "Ustekinumab blocks the shared p40 subunit of IL-12 and IL-23. Anakinra blocks IL-1R and omalizumab binds IgE."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Immunoglobulins: IVIG Uses & Rh Immune Globulin",
+  "q": "A 28-year-old Rh-negative woman at 28 weeks gestation has a negative antibody screen. Her partner is Rh-positive. What is the best next step?",
+  "options": {
+   "A": "No intervention until delivery",
+   "B": "Administer IVIG",
+   "C": "Administer Rh immune globulin",
+   "D": "Start high-dose corticosteroids"
+  },
+  "correct": "C",
+  "explanation": "Rh-negative unsensitized women receive RhIG at about 28 weeks and again within 72 hours of delivery of an Rh-positive infant, to prevent anti-D formation."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Immunoglobulins: IVIG Uses & Rh Immune Globulin",
+  "q": "A 4-year-old boy has had fever for 6 days with bilateral nonexudative conjunctivitis, a strawberry tongue, cervical lymphadenopathy, and swollen erythematous hands. Which treatment lowers the risk of coronary artery aneurysm?",
+  "options": {
+   "A": "Oral corticosteroids alone",
+   "B": "IVIG with aspirin",
+   "C": "Oral penicillin V",
+   "D": "Infliximab as first-line therapy alone"
+  },
+  "correct": "B",
+  "explanation": "This is Kawasaki disease; IVIG within 10 days of onset plus aspirin reduces coronary aneurysm risk. Antibiotics are not indicated."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Immunoglobulins: IVIG Uses & Rh Immune Globulin",
+  "q": "A 32-year-old man develops ascending symmetric weakness with areflexia 2 weeks after a diarrheal illness. CSF shows albuminocytologic dissociation. Which is an appropriate treatment?",
+  "options": {
+   "A": "IVIG",
+   "B": "Intravenous acyclovir",
+   "C": "High-dose oral prednisone",
+   "D": "Pyridostigmine"
+  },
+  "correct": "A",
+  "explanation": "This is Guillain-Barre syndrome; IVIG or plasmapheresis is effective, whereas corticosteroids are not."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Drug Toxicology: Acetaminophen, Salicylate, Digoxin & TCA Overdose",
+  "q": "A 22-year-old woman presents 5 hours after ingesting 25 g of acetaminophen. The level plots above the treatment line on the Rumack-Matthew nomogram. What is the mechanism of the appropriate antidote?",
+  "options": {
+   "A": "Replenishes glutathione and binds NAPQI",
+   "B": "Binds acetaminophen in the gut",
+   "C": "Competes for CYP2E1 as a substrate",
+   "D": "Increases renal excretion of acetaminophen"
+  },
+  "correct": "A",
+  "explanation": "N-acetylcysteine replenishes glutathione stores and directly binds the toxic metabolite NAPQI. Activated charcoal is the gut binder but is not the answer here."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Drug Toxicology: Acetaminophen, Salicylate, Digoxin & TCA Overdose",
+  "q": "A 30-year-old woman presents with tinnitus, tachypnea, and fever after ingesting many aspirin tablets. ABG: pH 7.48, pCO2 22 mmHg, HCO3 16 mEq/L, with an elevated anion gap. Which treatment enhances elimination?",
+  "options": {
+   "A": "Flumazenil",
+   "B": "Physostigmine",
+   "C": "Acidification of urine with ammonium chloride",
+   "D": "IV sodium bicarbonate for urinary alkalinization"
+  },
+  "correct": "D",
+  "explanation": "Salicylate toxicity gives mixed respiratory alkalosis and anion-gap metabolic acidosis. Bicarbonate alkalinizes the urine, trapping salicylate and increasing excretion."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Drug Toxicology: Acetaminophen, Salicylate, Digoxin & TCA Overdose",
+  "q": "A 70-year-old man on digoxin has nausea, visual changes with yellow halos, K 6.1 mEq/L, and frequent ventricular ectopy with a bidirectional pattern. Which is the best treatment?",
+  "options": {
+   "A": "Calcium gluconate",
+   "B": "Lidocaine alone",
+   "C": "Digoxin immune Fab",
+   "D": "Hemodialysis"
+  },
+  "correct": "C",
+  "explanation": "Life-threatening digoxin toxicity with hyperkalemia and arrhythmia is treated with digoxin-specific Fab. Calcium is relatively contraindicated, and dialysis does not remove digoxin because of its large volume of distribution."
+ }
+]

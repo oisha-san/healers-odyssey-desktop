@@ -1,0 +1,703 @@
+{
+ "specialty": "Medical Education",
+ "questions": [
+  {
+   "id": "q_290883b3",
+   "topics": [],
+   "q": "A student uses Anki flashcards daily rather than re-reading notes. This primarily uses which evidence-based principle?",
+   "options": {
+    "A": "Massed practice (cramming)",
+    "B": "Spaced repetition and active recall",
+    "C": "Interleaving",
+    "D": "Elaborative interrogation"
+   },
+   "correct": "B",
+   "explanation": "Spaced repetition + active recall (the testing effect) produce stronger memories than passive re-reading. Anki algorithms automate optimal spacing. Massed practice produces short-term retention only."
+  },
+  {
+   "id": "q_bc78f3c0",
+   "topics": [],
+   "q": "A junior doctor makes a prescribing error reaching a patient but causing no harm. Good safety culture response?",
+   "options": {
+    "A": "Identify and punish the individual",
+    "B": "Complete a Datix, conduct root cause analysis, and implement systems change",
+    "C": "Ignore it as no harm occurred",
+    "D": "Inform patient but take no other action"
+   },
+   "correct": "B",
+   "explanation": "Swiss Cheese model: errors have multiple contributing factors. Near-misses are crucial learning opportunities. Datix (UK): mandatory for all adverse events. Root cause analysis looks beyond the individual. Duty of Candour requires disclosure to patients."
+  },
+  {
+   "id": "q_6f6f92e1",
+   "topics": [],
+   "q": "A medical student performs venepuncture competently in simulation. Per Miller's pyramid, which level is demonstrated?",
+   "options": {
+    "A": "'Knows'",
+    "B": "'Knows how'",
+    "C": "'Shows how' (demonstrates in controlled setting)",
+    "D": "'Does' (performs in real practice)"
+   },
+   "correct": "C",
+   "explanation": "Miller's Pyramid: Knows → Knows How → Shows How → Does. Simulation = 'Shows How' — the step before autonomous clinical practice ('Does'). OSCEs assess 'Shows How'."
+  },
+  {
+   "id": "q_2fe2d9f4",
+   "topics": [],
+   "q": "A 4th-year student sees a senior registrar performing a procedure incorrectly that could harm the patient. Most appropriate immediate action?",
+   "options": {
+    "A": "Complete incident report after the procedure",
+    "B": "Say nothing",
+    "C": "Speak up immediately and directly to the registrar",
+    "D": "Ask a nurse to speak to the registrar"
+   },
+   "correct": "C",
+   "explanation": "GMC Good Medical Practice: all doctors must raise patient safety concerns. CUS technique: Concern, Uncomfortable, Stop/Safety issue. Graded assertiveness is taught in medical education."
+  },
+  {
+   "id": "q_fb895388",
+   "topics": [],
+   "q": "What does 'clinical equipoise' mean in the context of an RCT?",
+   "options": {
+    "A": "All participants receive the same treatment",
+    "B": "Genuine uncertainty within the expert medical community about which treatment arm is superior",
+    "C": "The trial is blinded",
+    "D": "Participants are allocated equally"
+   },
+   "correct": "B",
+   "explanation": "Clinical equipoise (Freedman 1987): genuine uncertainty among the medical community justifies randomisation. If evidence clearly favours one arm, the RCT is unethical. Loss of equipoise during an interim analysis may trigger early stopping."
+  },
+  {
+   "id": "q_fb1a8cd2",
+   "topics": [],
+   "q": "A question asks students to 'predict the outcome if a drug is given to a patient with a specific mutation.' Per Bloom's taxonomy, which level does this test?",
+   "options": {
+    "A": "Knowledge (remember)",
+    "B": "Comprehension (understand)",
+    "C": "Application or Analysis",
+    "D": "Recall only"
+   },
+   "correct": "C",
+   "explanation": "USMLE questions are predominantly at Apply and Analyse levels. Applying principles to novel clinical vignettes requires higher-order thinking than pure recall."
+  },
+  {
+   "id": "q_040d2e34",
+   "topics": [],
+   "q": "A medical school introduces peer-assisted learning where senior students teach junior students anatomy. Primary theoretical framework?",
+   "options": {
+    "A": "Behaviourism",
+    "B": "Vygotsky's Zone of Proximal Development and social constructivism",
+    "C": "Piaget's developmental stages",
+    "D": "Kolb's experiential learning cycle"
+   },
+   "correct": "B",
+   "explanation": "PAL is grounded in Vygotsky's ZPD — the gap between what a learner can do alone and with guidance from a more capable peer. Near-peer teaching is particularly effective (accessible language, scaffolding)."
+  },
+  {
+   "id": "q_87f690fb",
+   "topics": [],
+   "q": "A patient dies unexpectedly post-operatively. Family requests the M&M conference presentation. Under what framework are M&M discussions protected in the UK?",
+   "options": {
+    "A": "Fully public documents",
+    "B": "Protected as confidential quality improvement activities; Duty of Candour applies separately to the family",
+    "C": "Must be disclosed in all legal claims",
+    "D": "Protected only if coroner requests confidentiality"
+   },
+   "correct": "B",
+   "explanation": "M&M discussions are internally confidential to promote learning without fear of blame. However, Duty of Candour (Regulation 20) requires the provider to apologise and inform the family about notifiable safety incidents."
+  },
+  {
+   "id": "q_991896d7",
+   "topics": [],
+   "q": "A hospital introduces 'simulation-based learning' for final-year medical students before their F1 jobs. Which aspect of learning theory best explains why simulation is educationally effective?",
+   "options": {
+    "A": "Conditioning (Pavlov) — students learn through association",
+    "B": "Experiential learning cycle (Kolb) + deliberate practice + psychological safety for error without patient harm",
+    "C": "Behaviourism — reward and punishment",
+    "D": "Information processing theory alone"
+   },
+   "correct": "B",
+   "explanation": "Simulation is grounded in multiple theories: Kolb's experiential learning (do → reflect → theorise → experiment), deliberate practice (Ericsson — repeated practice with feedback to reach automaticity), and psychological safety (Edmondson — safe to fail and learn from errors). Simulation allows rehearsal of rare/high-stakes scenarios (CICO, anaphylaxis), reduces near-miss risk, and transfers to clinical practice. Meta-analyses show simulation-based medical education improves clinical outcomes."
+  },
+  {
+   "id": "q_20b9ccfd",
+   "topics": [],
+   "q": "A trainee receives feedback: 'Your history-taking was poor.' This is an example of which type of feedback and why is it ineffective?",
+   "options": {
+    "A": "Constructive feedback — specific and actionable",
+    "B": "Unhelpful feedback — vague, non-specific, no actionable guidance; effective feedback should use the BOOST/SBI model (Situation-Behaviour-Impact) and be specific, timely, and behaviourally focused",
+    "C": "Normative feedback",
+    "D": "360-degree feedback"
+   },
+   "correct": "B",
+   "explanation": "Effective feedback (BOOST model): Behaviour-based, Objective, Observed, Specific, Timely. 'Your history-taking was poor' is evaluative, not descriptive, and provides no information on what to change. Better: 'In the history of this patient with chest pain, you didn't ask about cardiac risk factors — this is important because it changes your differential diagnosis and management plan.' Pendleton's model, SBI (Situation-Behaviour-Impact), and the Calgary-Cambridge model are frameworks used in medical education."
+  },
+  {
+   "id": "q_d283730b",
+   "topics": [
+    "Objective Structured Clinical Examination (OSCE): Station Design & Marking"
+   ],
+   "q": "What is 'cognitive load theory' and how does it apply to teaching medical procedures to novice learners?",
+   "options": {
+    "A": "The idea that more information always improves learning",
+    "B": "Sweller's theory: working memory is limited; intrinsic + extraneous + germane load together determine learning. Reduce extraneous load (distractions), increase germane load (schema formation) for novices",
+    "C": "Learning is best achieved by observation alone",
+    "D": "Cognitive load is irrelevant in medical education"
+   },
+   "correct": "B",
+   "explanation": "Cognitive Load Theory (Sweller 1988): working memory has limited capacity. Intrinsic load (complexity of material), extraneous load (poorly designed instruction, distractions), germane load (mental effort in schema formation). For teaching a new procedural skill: reduce extraneous load (quiet environment, clear instructions), break task into steps (split attention effect), use worked examples before practice (OSCE preparation, simulation). As expertise develops, worked examples become redundant (expertise reversal effect).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a99169b3",
+   "topics": [],
+   "q": "A medical student struggles with time management during clinical rotations and is in danger of failing their attachment. The educational supervisor identifies this as a 'performance concern'. What is the recommended first-step approach?",
+   "options": {
+    "A": "Immediate referral to the GMC for fitness to practise",
+    "B": "Early, honest, structured conversation about the performance concern with documentation, a supportive action plan, and clear goals — escalate if no improvement",
+    "C": "No action until they formally fail an exam",
+    "D": "Peer support group without supervisor involvement"
+   },
+   "correct": "B",
+   "explanation": "Supporting learners in difficulty (UKFPO/GMC trainees in difficulty guidance): identify concern early, have a formal documented conversation (avoid collusion of silence), create a structured action plan with SMART goals, involve educational supervisor/programme director, consider pastoral support. Immediate GMC referral is reserved for serious patient safety concerns or dishonesty. Most performance concerns are remediable with early structured support."
+  },
+  {
+   "id": "q_4a3b12f0",
+   "topics": [],
+   "q": "A trainee receives feedback: 'Your history-taking was poor.' What makes effective feedback different from this?",
+   "options": {
+    "A": "Effective feedback is longer and more formal",
+    "B": "Effective feedback is behaviour-based, specific, observed, and actionable (SBI model: Situation-Behaviour-Impact) — 'In the chest pain assessment, you did not ask about cardiac risk factors, which changes the differential and management plan'",
+    "C": "Effective feedback is only given in writing",
+    "D": "The feedback given is already effective"
+   },
+   "correct": "B",
+   "explanation": "Effective feedback (BOOST/SBI model): Behaviour-based, Objective, Observed, Specific, Timely. 'Your history-taking was poor' is vague and non-actionable. Better: describe the specific behaviour observed, explain its impact, and suggest what to do differently. Pendleton's model and the Calgary-Cambridge framework are also used in medical education."
+  },
+  {
+   "id": "q_3f6299d6",
+   "topics": [],
+   "q": "What is cognitive load theory and how does it apply to teaching medical procedures to novice learners?",
+   "options": {
+    "A": "More information always leads to better learning",
+    "B": "Sweller's theory: working memory is limited. Reduce extraneous load (distractions, poor design), break tasks into steps (worked examples), and allow schema formation (germane load) — essential for teaching novice learners",
+    "C": "Learning is best achieved through passive observation alone",
+    "D": "Cognitive load is irrelevant in medical education"
+   },
+   "correct": "B",
+   "explanation": "Cognitive Load Theory (Sweller 1988): working memory has limited capacity. Intrinsic load (complexity), extraneous load (poor instruction, distractions), germane load (schema formation). For novices: break procedures into steps, use worked examples, reduce distractions. As expertise develops, worked examples become less helpful (expertise reversal effect)."
+  },
+  {
+   "id": "q_73260888",
+   "topics": [],
+   "q": "A medical student observes that a senior registrar is about to perform a procedure incorrectly in a way that could harm the patient. Most appropriate immediate action?",
+   "options": {
+    "A": "Complete an incident report after the procedure is finished",
+    "B": "Speak up immediately and directly to the registrar using graded assertiveness — GMC Good Medical Practice requires all doctors and medical students to raise patient safety concerns",
+    "C": "Ask a nurse to speak to the registrar on the student's behalf",
+    "D": "Say nothing to avoid embarrassment"
+   },
+   "correct": "B",
+   "explanation": "GMC Good Medical Practice (2024): all doctors must act when patients are at risk. Graded assertiveness: CUS technique — 'I am Concerned, I am Uncomfortable, this is a Safety issue.' Psychological safety and speaking-up skills should be taught explicitly. Fear of hierarchy is a known barrier. Document concerns and escalate further if the direct approach fails."
+  },
+  {
+   "id": "q_c7cc9a0c",
+   "topics": [],
+   "q": "What does the term 'clinical equipoise' mean in the context of conducting a randomised controlled trial?",
+   "options": {
+    "A": "All trial participants receive the same experimental treatment",
+    "B": "Genuine uncertainty within the expert medical community about which treatment arm is superior — this uncertainty ethically justifies randomising patients between arms",
+    "C": "The trial is double-blinded so participants cannot choose their treatment",
+    "D": "Participants are allocated equally and randomly between arms"
+   },
+   "correct": "B",
+   "explanation": "Clinical equipoise (Freedman 1987): a fundamental ethical requirement for RCTs. If strong evidence already favours one arm, randomisation withholds known effective treatment and is unethical. Individual physician equipoise is less stringent — the requirement is at the community level. Loss of equipoise during an interim analysis may trigger early stopping of the trial."
+  },
+  {
+   "id": "q_8b0f2bc6",
+   "topics": [],
+   "q": "A medical school uses OSCEs (Objective Structured Clinical Examinations) to assess students. What level of Miller's pyramid do OSCEs primarily assess?",
+   "options": {
+    "A": "'Knows' — factual recall of medical knowledge",
+    "B": "'Shows how' — demonstrates clinical skills in a structured, observed, controlled setting; OSCEs assess the third level of the pyramid",
+    "C": "'Does' — performs independently in real clinical practice",
+    "D": "'Knows how' — applies knowledge to written clinical vignettes"
+   },
+   "correct": "B",
+   "explanation": "Miller's Pyramid: Knows (MCQs, written exams) → Knows How (application, case vignettes) → Shows How (OSCEs, simulation, directly observed) → Does (workplace-based assessments, DOPS, mini-CEX in real practice). OSCEs assess Shows How — controlled demonstration of clinical skills. Workplace-based assessments (WPBAs) assess the 'Does' level."
+  },
+  {
+   "id": "q_07ebe5e0",
+   "topics": [],
+   "q": "A medical school introduces near-peer teaching (senior students teach junior students). What is the primary educational benefit?",
+   "options": {
+    "A": "Near-peers have more clinical knowledge than consultants",
+    "B": "Vygotsky's Zone of Proximal Development: near-peers were recently at the same level, use accessible language, and scaffold learning within the learner's ZPD; teaching also consolidates the teacher's own learning (Feynman technique)",
+    "C": "It reduces costs for the medical school",
+    "D": "It replaces all faculty-led teaching"
+   },
+   "correct": "B",
+   "explanation": "Near-peer assisted learning (PAL) is grounded in Vygotsky's ZPD. Near-peers provide appropriate scaffolding — they were recently at the same stage and understand common misconceptions. Both teacher and learner benefit: the teaching process deepens and consolidates the teacher's own understanding. Evidence supports equivalent or superior learning outcomes compared to faculty-led sessions for certain topics."
+  },
+  {
+   "id": "q_87866dd6",
+   "topics": [],
+   "q": "A trainee is placed on a supervised learning plan (remediation) due to poor performance. What does evidence suggest about the most effective remediation approach?",
+   "options": {
+    "A": "Punishment and public shaming improve performance most effectively",
+    "B": "Structured targeted support with SMART goals, regular formative feedback, a named educational supervisor, clear timelines, and addressing root causes (health, personal issues, learning differences) produces the best outcomes",
+    "C": "Remediation always fails — underperforming trainees should be removed immediately",
+    "D": "Simply repeating the same rotation is sufficient"
+   },
+   "correct": "B",
+   "explanation": "Evidence-based remediation: identify root causes (knowledge gaps, skills deficits, health/wellbeing issues, learning differences), create SMART goals, provide regular formative assessment with specific feedback, assign a named mentor/supervisor, and set clear milestones. Most performance concerns are remediable with early structured support. A blame-free, supportive culture improves outcomes. Late identification and intervention worsens prognosis."
+  },
+  {
+   "id": "q_02bb47ae",
+   "topics": [],
+   "q": "A patient dies unexpectedly following surgery. The hospital's morbidity and mortality conference discusses the case. Under what framework are M&M discussions protected in UK healthcare?",
+   "options": {
+    "A": "M&M presentations are fully public documents available to any requester",
+    "B": "M&M discussions are protected as confidential quality improvement activities to promote learning without fear of blame; however, the Duty of Candour (Regulation 20) separately requires informing the patient's family about notifiable safety incidents",
+    "C": "M&M discussions must be disclosed in full as part of any civil legal claim",
+    "D": "M&M discussions are only protected if the coroner requests confidentiality"
+   },
+   "correct": "B",
+   "explanation": "M&M conferences in UK NHS: internally confidential as quality improvement activities — promote learning, not blame. Duty of Candour (Health and Social Care Act 2008, Regulation 20): separate obligation to inform and apologise to the patient or family about notifiable safety incidents. The specific discussion content of M&M conferences is not routinely discoverable in civil proceedings, but clinical records and investigation reports are."
+  },
+  {
+   "id": "q_20f4c837",
+   "topics": [
+    "Medical Curriculum Design: Outcome-Based Education & Competency Frameworks"
+   ],
+   "q": "A medical school is redesigning its curriculum using an outcome-based education model. Which step should come first in the design process?",
+   "options": {
+    "A": "Assigning faculty to teaching blocks",
+    "B": "Choosing the assessment software platform",
+    "C": "Defining the graduate competencies expected at the end of training",
+    "D": "Selecting the lecture schedule for each module"
+   },
+   "correct": "C",
+   "explanation": "Outcome-based education begins with defining the intended exit outcomes (competencies), after which content, teaching methods and assessment are aligned backward to them. Scheduling, software and staffing are downstream decisions."
+  },
+  {
+   "id": "q_5edf478b",
+   "topics": [
+    "USMLE Step 1, 2 & 3: Exam Structure, Content Blueprint & Study Strategies"
+   ],
+   "q": "Which statement about the USMLE sequence is most accurate?",
+   "options": {
+    "A": "Step 1 and Step 2 CK are both scored pass/fail",
+    "B": "Step 2 CS is still a required component",
+    "C": "Step 1 is scored pass/fail, and Step 2 CK retains a three-digit numeric score",
+    "D": "Step 3 is taken before Step 2 CK"
+   },
+   "correct": "C",
+   "explanation": "Since 2022 Step 1 is reported pass/fail, while Step 2 CK still has a numeric score, making it more influential in residency selection. The Step 2 CS exam was permanently discontinued."
+  },
+  {
+   "id": "q_79a47c6e",
+   "topics": [
+    "Problem-Based Learning (PBL): Process, Tutor Role & Assessment"
+   ],
+   "q": "In a PBL tutorial, students are stuck on a case and look to the tutor to supply the diagnosis. What is the most appropriate tutor response?",
+   "options": {
+    "A": "Assign the case to another group",
+    "B": "Ask open-ended questions that prompt the group to identify what they know and need to learn",
+    "C": "Give a brief lecture summarizing the diagnosis",
+    "D": "Tell the students to read the textbook and return next week"
+   },
+   "correct": "B",
+   "explanation": "The PBL tutor is a facilitator who stimulates group reasoning and self-directed learning with open questions rather than delivering content. Lecturing undermines student-driven learning."
+  },
+  {
+   "id": "q_67ecc38b",
+   "topics": [
+    "Team-Based Learning (TBL): Readiness Assurance & Application Exercise"
+   ],
+   "q": "In team-based learning, what is the purpose of the readiness assurance process (RAP)?",
+   "options": {
+    "A": "To ensure students have prepared pre-class material through an individual then team test",
+    "B": "To grade teams on their final presentations",
+    "C": "To introduce new content through a lecture",
+    "D": "To assign students to permanent teams"
+   },
+   "correct": "A",
+   "explanation": "The RAP consists of an individual readiness test followed by the same test taken as a team, confirming pre-class preparation. Application exercises, not the RAP, are used to apply concepts to complex problems."
+  },
+  {
+   "id": "q_64ff19a2",
+   "topics": [
+    "Case-Based Learning & Clinical Reasoning Development"
+   ],
+   "q": "A third-year student learns internal medicine by working through written patient cases in small groups, discussing the presentation, differential and management with a faculty guide. This is best described as which approach?",
+   "options": {
+    "A": "Flipped lecture",
+    "B": "Programmed instruction",
+    "C": "Simulation-based mastery learning",
+    "D": "Case-based learning"
+   },
+   "correct": "D",
+   "explanation": "Case-based learning uses guided discussion of authentic cases, often with a predefined structure and facilitator, to develop clinical reasoning. It differs from PBL in being more structured with explicit learning goals."
+  },
+  {
+   "id": "q_65794d6b",
+   "topics": [
+    "Simulation in Medical Education: High-Fidelity Manikins & OSCE"
+   ],
+   "q": "An OSCE for third-year students includes ten timed stations where each student rotates through the same standardized tasks scored with checklists. What is the main advantage of this format?",
+   "options": {
+    "A": "It eliminates the need for examiner training",
+    "B": "It assesses knowledge recall more efficiently than multiple-choice questions",
+    "C": "It standardizes assessment of clinical skills across all examinees",
+    "D": "It measures long-term patient outcomes"
+   },
+   "correct": "C",
+   "explanation": "The OSCE exposes every candidate to the same structured stations and scoring, improving reliability for assessing clinical skills. It still requires examiner training and does not measure patient outcomes."
+  },
+  {
+   "id": "q_ed433cad",
+   "topics": [
+    "Standardized Patients (SP): Development, Training & Scoring"
+   ],
+   "q": "Which standardized patient (SP) training practice best improves scoring reliability across multiple SPs portraying the same case?",
+   "options": {
+    "A": "Using a different checklist for each SP",
+    "B": "Allowing each SP to improvise the history",
+    "C": "Eliminating the SP checklist",
+    "D": "Calibration sessions with checklist practice and rater feedback"
+   },
+   "correct": "D",
+   "explanation": "SPs require case-specific training and calibration with shared checklists and feedback so that portrayal and scoring are consistent. Improvisation and varied checklists lower reliability."
+  },
+  {
+   "id": "q_8710ca63",
+   "topics": [
+    "Clinical Reasoning: Hypothetico-Deductive vs Pattern Recognition"
+   ],
+   "q": "An experienced emergency physician instantly recognizes a classic presentation of anterior STEMI and activates the cath lab without generating a long differential. Which reasoning process is this?",
+   "options": {
+    "A": "Pattern recognition (nonanalytic reasoning)",
+    "B": "Bayesian probability calculation",
+    "C": "Exhaustive method",
+    "D": "Hypothetico-deductive reasoning"
+   },
+   "correct": "A",
+   "explanation": "Experts often use rapid pattern recognition for familiar presentations. Hypothetico-deductive reasoning generates and tests hypotheses stepwise and is typical of novices or atypical cases."
+  },
+  {
+   "id": "q_47d537b4",
+   "topics": [
+    "Diagnostic Errors: Cognitive Bias (Anchoring, Premature Closure, Availability)"
+   ],
+   "q": "A physician diagnoses anxiety in a patient with dyspnea and tachycardia because the patient previously had panic attacks, and does not consider pulmonary embolism despite a recent long flight. Which cognitive bias most directly explains this?",
+   "options": {
+    "A": "Framing effect",
+    "B": "Anchoring bias",
+    "C": "Overconfidence bias",
+    "D": "Availability bias"
+   },
+   "correct": "B",
+   "explanation": "Anchoring is fixation on an early impression despite contradicting information; premature closure often accompanies it. Availability bias would reflect over-weighting a recently memorable case."
+  },
+  {
+   "id": "q_ad1ffc38",
+   "topics": [
+    "Feedback in Medical Education: Formative vs Summative, Feedback Conversations"
+   ],
+   "q": "A resident gives feedback immediately after a procedure, describing specific observed behaviors and asking the learner for self-assessment before offering suggestions. Which feature makes this effective formative feedback?",
+   "options": {
+    "A": "It focuses on the learner's personality traits",
+    "B": "It is delivered publicly to motivate peers",
+    "C": "It is delayed until the end-of-rotation evaluation",
+    "D": "It is specific, timely, and involves learner self-reflection"
+   },
+   "correct": "D",
+   "explanation": "Effective formative feedback is timely, behavior-specific, and interactive, encouraging learner self-assessment. Personality-focused or public feedback is less effective, and summative evaluation is not formative."
+  },
+  {
+   "id": "q_b1b3eeb9",
+   "topics": [
+    "Workplace-Based Assessment: Mini-CEX, DOPS & Multi-Source Feedback"
+   ],
+   "q": "A faculty member observes a student take a focused history and perform a physical examination on a real patient, then rates performance and provides immediate feedback. Which tool is this?",
+   "options": {
+    "A": "360-degree evaluation",
+    "B": "Objective structured long case",
+    "C": "Mini-CEX",
+    "D": "DOPS"
+   },
+   "correct": "C",
+   "explanation": "The mini-clinical evaluation exercise (mini-CEX) is a brief observed clinical encounter with structured rating and feedback. DOPS focuses on procedural skills and multi-source feedback gathers ratings from multiple raters."
+  },
+  {
+   "id": "q_7331e5b9",
+   "topics": [
+    "Entrustable Professional Activities (EPAs): Milestones & Progression"
+   ],
+   "q": "Which statement best describes an entrustable professional activity (EPA)?",
+   "options": {
+    "A": "A single knowledge item tested on licensing exams",
+    "B": "A unit of professional work that can be entrusted to a learner once sufficient competence is shown",
+    "C": "A personality trait of successful trainees",
+    "D": "A teaching method using simulation"
+   },
+   "correct": "B",
+   "explanation": "EPAs are tasks of the profession entrusted to a trainee for unsupervised execution when competence is demonstrated, linking competencies to real work. Milestones describe developmental progression within competencies."
+  },
+  {
+   "id": "q_56ab63bf",
+   "topics": [
+    "ACGME Competencies: Medical Knowledge, Patient Care, ICS, SBP, PBLI, Professionalism"
+   ],
+   "q": "A resident leads a quality improvement project to reduce catheter-associated urinary tract infections on the ward. Which ACGME core competency is most directly demonstrated?",
+   "options": {
+    "A": "Interpersonal and Communication Skills",
+    "B": "Medical Knowledge",
+    "C": "Practice-Based Learning and Improvement",
+    "D": "Patient Care"
+   },
+   "correct": "C",
+   "explanation": "Practice-based learning and improvement involves systematically analyzing one's practice and implementing improvements, as in QI projects. Systems-based practice also overlaps, but the individual-practice improvement focus fits PBLI best."
+  },
+  {
+   "id": "q_653aae8c",
+   "topics": [
+    "Medical Student Well-being: Burnout Recognition & Prevention"
+   ],
+   "q": "A third-year student who was previously engaged now reports exhaustion, cynicism toward patients, and feeling unable to keep up. What is the most appropriate first step for the supervisor?",
+   "options": {
+    "A": "Fail the student for unprofessional attitude",
+    "B": "Meet privately, express concern, and connect the student with wellness or counseling resources",
+    "C": "Increase the student's patient load to improve engagement",
+    "D": "Ignore it, as it is normal for the clerkship"
+   },
+   "correct": "B",
+   "explanation": "Burnout features exhaustion, depersonalization and reduced efficacy; a supportive private conversation with referral to resources is appropriate. Punitive or dismissive responses worsen outcomes."
+  },
+  {
+   "id": "q_5ef9e4dc",
+   "topics": [
+    "Physician Burnout: Maslach Inventory, Moral Injury & Systemic Solutions"
+   ],
+   "q": "The Maslach Burnout Inventory assesses burnout using which three dimensions?",
+   "options": {
+    "A": "Workload, autonomy, compensation",
+    "B": "Empathy, compassion, resilience",
+    "C": "Emotional exhaustion, depersonalization, reduced personal accomplishment",
+    "D": "Anxiety, depression, insomnia"
+   },
+   "correct": "C",
+   "explanation": "The MBI measures emotional exhaustion, depersonalization (cynicism) and reduced sense of personal accomplishment. The other options are not MBI domains."
+  },
+  {
+   "id": "q_d6d75cd5",
+   "topics": [
+    "Impostor Syndrome in Medical Training"
+   ],
+   "q": "A third-year student with excellent evaluations constantly fears being exposed as a fraud and attributes success to luck. Which concept does this best describe?",
+   "options": {
+    "A": "Impostor syndrome",
+    "B": "Narcissistic personality disorder",
+    "C": "Confirmation bias",
+    "D": "Dunning-Kruger effect"
+   },
+   "correct": "A",
+   "explanation": "Impostor syndrome is persistent self-doubt and fear of being exposed as inadequate despite objective success. The Dunning-Kruger effect is overestimation of ability by low performers."
+  },
+  {
+   "id": "q_d56f4693",
+   "topics": [
+    "Teaching at the Bedside: Role Modeling, Questioning & One-Minute Preceptor"
+   ],
+   "q": "During the one-minute preceptor model, after the student presents a case and commits to a diagnosis, what is the next step?",
+   "options": {
+    "A": "Probe for supporting evidence",
+    "B": "Correct mistakes",
+    "C": "Reinforce what was right",
+    "D": "Teach a general rule"
+   },
+   "correct": "A",
+   "explanation": "The sequence is: get a commitment, probe for supporting evidence, teach general rules, reinforce what was right, then correct mistakes. Probing reveals the student's reasoning before teaching."
+  },
+  {
+   "id": "q_b8d84194",
+   "topics": [
+    "Flipped Classroom & E-learning in Medicine"
+   ],
+   "q": "In a flipped classroom model, which activity is typically done during in-person session time?",
+   "options": {
+    "A": "First exposure to basic content through video lectures",
+    "B": "Active application of previously studied material through problem solving and discussion",
+    "C": "Independent reading of the syllabus",
+    "D": "Passive transcription of slides"
+   },
+   "correct": "B",
+   "explanation": "Flipped classrooms move content delivery before class so that session time can be used for active learning and application. First exposure occurs outside class."
+  },
+  {
+   "id": "q_10a4df3f",
+   "topics": [
+    "Portfolio-Based Assessment in Medical Education"
+   ],
+   "q": "Which feature is most characteristic of a well-designed portfolio for assessment in medical education?",
+   "options": {
+    "A": "Peer ranking of classmates",
+    "B": "A single end-of-year multiple-choice exam",
+    "C": "Collection of artifacts with reflection and mentor review over time",
+    "D": "A record of attendance only"
+   },
+   "correct": "C",
+   "explanation": "Portfolios compile evidence of learning with learner reflection and regular mentor feedback to document growth. They are longitudinal rather than single-point measures."
+  },
+  {
+   "id": "q_6a980bcd",
+   "topics": [
+    "Journal Club: Critical Appraisal Skills & Evidence Evaluation"
+   ],
+   "q": "During journal club, a randomized trial reports significant benefit but 30% of participants were lost to follow-up unequally between arms. Which threat to validity is most relevant?",
+   "options": {
+    "A": "Attrition bias",
+    "B": "Lead-time bias",
+    "C": "Length bias",
+    "D": "Recall bias"
+   },
+   "correct": "A",
+   "explanation": "Substantial, differential loss to follow-up causes attrition bias, which can distort treatment effects. Intention-to-treat analysis helps mitigate it. Lead-time and length biases pertain to screening studies."
+  },
+  {
+   "id": "q_f885a71c",
+   "topics": [
+    "Interprofessional Education (IPE): Team Dynamics & Communication"
+   ],
+   "q": "During an interprofessional ward round, a nurse notices a medication dosing error but hesitates to speak to the attending. Which communication tool best structures a concise concern to the physician?",
+   "options": {
+    "A": "Socratic questioning",
+    "B": "SBAR",
+    "C": "Mini-CEX",
+    "D": "Delphi technique"
+   },
+   "correct": "B",
+   "explanation": "SBAR (Situation, Background, Assessment, Recommendation) is a structured team communication tool. A culture of psychological safety also encourages speaking up."
+  },
+  {
+   "id": "q_74583644",
+   "topics": [
+    "Professionalism & Medical Ethics in Training"
+   ],
+   "q": "A resident learns that a colleague was documenting physical exam findings that were not performed. What is the most appropriate action?",
+   "options": {
+    "A": "Report the concern through appropriate channels such as the program director",
+    "B": "Confront the colleague publicly in front of the team",
+    "C": "Copy the same practice to match the team",
+    "D": "Ignore it because it is a minor matter"
+   },
+   "correct": "A",
+   "explanation": "Falsifying documentation is a professionalism breach affecting patient safety, and trainees have an obligation to report through appropriate channels. Ignoring or public confrontation is inappropriate."
+  },
+  {
+   "id": "q_565e416b",
+   "topics": [
+    "Humanism in Medicine: Empathy, Compassion & Narrative Medicine"
+   ],
+   "q": "Narrative medicine encourages clinicians to do which of the following?",
+   "options": {
+    "A": "Focus solely on laboratory data",
+    "B": "Develop skills in attentive listening and reflective writing about patient stories",
+    "C": "Reduce documentation time",
+    "D": "Replace evidence-based guidelines with anecdotes"
+   },
+   "correct": "B",
+   "explanation": "Narrative medicine builds attentive listening, interpretation and reflective writing about illness experience to foster empathy and humanism. It complements rather than replaces evidence-based medicine."
+  },
+  {
+   "id": "q_0c3506e1",
+   "topics": [
+    "Health Literacy & Plain Language Communication"
+   ],
+   "q": "A physician explains a new anticoagulant to a patient with limited health literacy. Which technique best confirms patient understanding?",
+   "options": {
+    "A": "Using the teach-back method",
+    "B": "Asking 'Do you have any questions?'",
+    "C": "Giving a detailed pamphlet with medical terminology",
+    "D": "Speaking faster to cover all points"
+   },
+   "correct": "A",
+   "explanation": "Teach-back asks patients to explain information in their own words, verifying understanding. A generic 'any questions?' often fails to detect confusion."
+  },
+  {
+   "id": "q_1eb591f2",
+   "topics": [
+    "Teaching Procedural Skills: Cognitive Task Analysis & Deliberate Practice"
+   ],
+   "q": "A student learning lumbar puncture repeatedly practices on a simulator with expert coaching and focused feedback on specific weaknesses until reaching a set standard. This approach is best described as which of the following?",
+   "options": {
+    "A": "Deliberate practice",
+    "B": "Massed lecture",
+    "C": "Passive observation",
+    "D": "Random exposure"
+   },
+   "correct": "A",
+   "explanation": "Deliberate practice involves focused, repetitive practice of specific skills with immediate expert feedback to improve performance. Cognitive task analysis breaks the skill into decision steps to guide teaching."
+  },
+  {
+   "id": "q_f3c113f8",
+   "topics": [
+    "Remediation in Medical Education: Identification & Structured Support"
+   ],
+   "q": "A resident has repeated low evaluations in medical knowledge. Which is the best first step in a remediation process?",
+   "options": {
+    "A": "Identify the specific deficits through assessment and create a structured plan with goals and follow-up",
+    "B": "Wait until the end of the year",
+    "C": "Immediate dismissal from the program",
+    "D": "Reduce the resident's responsibilities without a plan"
+   },
+   "correct": "A",
+   "explanation": "Effective remediation begins with identifying the underlying deficit, then developing an individualized, time-bound plan with measurable goals and reassessment. Dismissal is reserved for failure of remediation."
+  },
+  {
+   "id": "q_be2fde4c",
+   "topics": [
+    "Assessment of Clinical Competence: Boards, Licensing & Re-certification"
+   ],
+   "q": "Which statement about specialty board certification is most accurate?",
+   "options": {
+    "A": "It replaces state licensing",
+    "B": "It is mandated by law before any physician can practice",
+    "C": "It is a voluntary process demonstrating advanced competence in a specialty after residency",
+    "D": "It is awarded after medical school graduation"
+   },
+   "correct": "C",
+   "explanation": "Board certification is generally voluntary and follows completion of residency, while state licensure (via USMLE) is the legal requirement. Many employers still require it."
+  },
+  {
+   "id": "q_143fe6dc",
+   "topics": [
+    "Continuing Medical Education (CME): Maintenance of Certification (MOC)"
+   ],
+   "q": "Which feature distinguishes Maintenance of Certification (MOC) from traditional CME?",
+   "options": {
+    "A": "MOC has no required assessment",
+    "B": "MOC includes ongoing assessment of knowledge and practice improvement, not just credit hours",
+    "C": "MOC is only for medical students",
+    "D": "MOC requires only attendance at lectures"
+   },
+   "correct": "B",
+   "explanation": "MOC programs include periodic assessment of knowledge, practice improvement and professionalism in addition to learning activities. CME generally tracks credit hours of educational activities."
+  },
+  {
+   "id": "q_0933dd2a",
+   "topics": [
+    "Future of Medical Education: AI, Virtual Reality & Adaptive Learning"
+   ],
+   "q": "Which is a recognized advantage of adaptive learning platforms in medical education?",
+   "options": {
+    "A": "They adjust content and difficulty based on individual performance",
+    "B": "They apply the same content sequence to all learners",
+    "C": "They remove the need for assessment",
+    "D": "They replace all faculty"
+   },
+   "correct": "A",
+   "explanation": "Adaptive platforms use learner performance data to personalize content and pacing, such as spaced repetition of weak areas. They supplement, not replace, faculty."
+  }
+ ]
+}

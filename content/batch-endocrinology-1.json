@@ -1,0 +1,769 @@
+[
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypothalamic-Pituitary Axis: Hormone Loops & Feedback",
+  "q": "A 45-year-old woman with asthma has taken prednisone 20 mg daily for 8 months. Which hormonal state is expected in her hypothalamic-pituitary-adrenal axis?",
+  "options": {
+   "A": "Decreased CRH and ACTH with adrenal atrophy",
+   "B": "Increased CRH and ACTH with adrenal hyperplasia",
+   "C": "Increased ACTH with decreased CRH",
+   "D": "Increased CRH with decreased ACTH and adrenal hypertrophy"
+  },
+  "correct": "A",
+  "explanation": "Exogenous glucocorticoid exerts negative feedback on the hypothalamus and pituitary, suppressing CRH and ACTH and causing atrophy of the zona fasciculata. Increased ACTH would occur only in primary adrenal insufficiency."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypothalamic-Pituitary Axis: Hormone Loops & Feedback",
+  "q": "Which hormone provides tonic inhibition of prolactin secretion from the anterior pituitary, such that pituitary stalk compression leads to hyperprolactinemia?",
+  "options": {
+   "A": "Thyrotropin-releasing hormone",
+   "B": "Dopamine",
+   "C": "Somatostatin",
+   "D": "Growth hormone-releasing hormone"
+  },
+  "correct": "B",
+  "explanation": "Hypothalamic dopamine acts on D2 receptors of lactotrophs to inhibit prolactin. TRH stimulates prolactin, and somatostatin inhibits GH and TSH, not prolactin."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypothalamic-Pituitary Axis: Hormone Loops & Feedback",
+  "q": "Which circulating hormone exerts negative feedback on both the hypothalamus and the anterior pituitary to regulate growth hormone secretion?",
+  "options": {
+   "A": "Cortisol",
+   "B": "Insulin",
+   "C": "IGF-1",
+   "D": "Thyroxine"
+  },
+  "correct": "C",
+  "explanation": "GH stimulates hepatic IGF-1, which inhibits GH release from somatotrophs and stimulates hypothalamic somatostatin. This is why IGF-1 reflects integrated GH secretion."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Pituitary MRI: Microadenoma vs Macroadenoma",
+  "q": "A 48-year-old man has headaches and difficulty seeing lateral objects. MRI shows a 2.5 cm sellar mass extending into the suprasellar cistern and abutting the optic chiasm. Which visual field defect is most likely?",
+  "options": {
+   "A": "Homonymous hemianopia",
+   "B": "Central scotoma of one eye",
+   "C": "Binasal hemianopia",
+   "D": "Bitemporal hemianopia"
+  },
+  "correct": "D",
+  "explanation": "A macroadenoma (10 mm or larger) with suprasellar extension compresses the crossing nasal retinal fibers at the chiasm, producing bitemporal hemianopia. Homonymous defects arise from lesions posterior to the chiasm."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Pituitary MRI: Microadenoma vs Macroadenoma",
+  "q": "A 35-year-old woman undergoes MRI for headaches and an incidental 5 mm hypoenhancing pituitary lesion is found. She has regular menses and no galactorrhea or Cushingoid or acromegalic features. What is the most appropriate next step?",
+  "options": {
+   "A": "Measure serum prolactin and IGF-1",
+   "B": "Transsphenoidal resection",
+   "C": "Stereotactic radiotherapy",
+   "D": "Start cabergoline empirically"
+  },
+  "correct": "A",
+  "explanation": "Lesions under 10 mm are microadenomas. Incidental ones need basic hormonal screening (prolactin, IGF-1, other tests as clinically indicated) and often no treatment. Surgery and radiotherapy are not indicated for an asymptomatic small lesion."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Pituitary MRI: Microadenoma vs Macroadenoma",
+  "q": "A 38-year-old woman has amenorrhea and a 2.2 cm nonfunctioning sellar mass on MRI. Serum prolactin is 65 ng/mL and unchanged on serial dilution of the sample. What best explains the prolactin level?",
+  "options": {
+   "A": "Autonomous prolactin secretion from a lactotroph macroadenoma",
+   "B": "Loss of dopamine inhibition from pituitary stalk compression",
+   "C": "Hook effect from extremely high prolactin",
+   "D": "Increased TRH from primary hypothyroidism"
+  },
+  "correct": "B",
+  "explanation": "A macroadenoma that compresses the stalk reduces dopamine delivery to lactotrophs, mildly raising prolactin (usually below 100-150 ng/mL). A prolactinoma of this size typically gives levels above 200 ng/mL, and a hook effect is excluded by the dilution result."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Prolactinoma: Dopamine Agonists (Cabergoline) & Fertility",
+  "q": "A 29-year-old woman has 8 months of amenorrhea and galactorrhea. Prolactin is 140 ng/mL, hCG is negative, TSH is normal, and MRI shows a 6 mm pituitary microadenoma. What is the most appropriate initial treatment?",
+  "options": {
+   "A": "Transsphenoidal surgery",
+   "B": "Pituitary radiotherapy",
+   "C": "Cabergoline",
+   "D": "Octreotide"
+  },
+  "correct": "C",
+  "explanation": "Dopamine agonists, preferably cabergoline, are first-line for symptomatic prolactinomas, normalizing prolactin, shrinking the tumor, and restoring gonadal function. Surgery is reserved for resistance or intolerance."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Prolactinoma: Dopamine Agonists (Cabergoline) & Fertility",
+  "q": "A 27-year-old woman with a prolactin-secreting microadenoma treated with cabergoline has restored menses and now conceives. What is the most appropriate management once pregnancy is confirmed?",
+  "options": {
+   "A": "Continue cabergoline at full dose throughout pregnancy",
+   "B": "Perform transsphenoidal surgery in the first trimester",
+   "C": "Obtain pituitary MRI each trimester",
+   "D": "Discontinue the dopamine agonist and monitor for tumor-enlargement symptoms"
+  },
+  "correct": "D",
+  "explanation": "For microadenomas, the dopamine agonist is stopped when pregnancy is confirmed since the risk of clinically significant growth is low; patients are followed for headache or visual change. Routine MRI is not needed unless symptoms arise."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Prolactinoma: Dopamine Agonists (Cabergoline) & Fertility",
+  "q": "A 50-year-old man with a giant prolactinoma has taken high-dose cabergoline for several years. Which complication should be monitored?",
+  "options": {
+   "A": "Cardiac valvular fibrosis",
+   "B": "Hypercalcemia",
+   "C": "Pulmonary arterial hypertension from hypoxia",
+   "D": "Adrenal crisis"
+  },
+  "correct": "A",
+  "explanation": "Cabergoline is a 5-HT2B agonist, and high cumulative doses are linked to cardiac valve regurgitation, so periodic echocardiography is advised in those on high doses. The other options are not recognized effects."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Acromegaly: IGF-1, GH Suppression Test & Somatostatin Analogues",
+  "q": "A 44-year-old man has enlarging hands, coarse facial features, jaw prognathism, and new carpal tunnel syndrome. Which test is the best initial screening study?",
+  "options": {
+   "A": "Random serum GH",
+   "B": "Serum IGF-1",
+   "C": "24-hour urinary free cortisol",
+   "D": "Serum prolactin"
+  },
+  "correct": "B",
+  "explanation": "GH is pulsatile, so a random level is unreliable; IGF-1 is stable and reflects integrated GH secretion, making it the screening test. Prolactin may be co-secreted but does not diagnose acromegaly."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Acromegaly: IGF-1, GH Suppression Test & Somatostatin Analogues",
+  "q": "A 46-year-old woman with features of acromegaly has an elevated age-adjusted IGF-1. What is the next step to confirm the diagnosis?",
+  "options": {
+   "A": "Pituitary MRI before any biochemical testing",
+   "B": "Insulin tolerance test",
+   "C": "Measure GH after a 75 g oral glucose load",
+   "D": "Overnight 1 mg dexamethasone suppression test"
+  },
+  "correct": "C",
+  "explanation": "Failure of GH to suppress below about 1 ng/mL after oral glucose confirms autonomous GH secretion. MRI follows biochemical confirmation, and the insulin tolerance test assesses GH deficiency."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Acromegaly: IGF-1, GH Suppression Test & Somatostatin Analogues",
+  "q": "A 52-year-old man with acromegaly has persistent disease after transsphenoidal surgery and is started on octreotide. Which adverse effect is most characteristic?",
+  "options": {
+   "A": "Nephrolithiasis",
+   "B": "Hypercalcemia",
+   "C": "Cataracts",
+   "D": "Cholelithiasis"
+  },
+  "correct": "D",
+  "explanation": "Somatostatin analogues reduce gallbladder motility and cholecystokinin release, causing gallstones and biliary sludge. They can also cause GI upset and glucose changes."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Panhypopituitarism: Causes & Hormone Replacement Priority",
+  "q": "A 31-year-old woman has severe postpartum hemorrhage with hypotension. Three months later she cannot breastfeed and has amenorrhea, fatigue, and cold intolerance. What is the most likely diagnosis?",
+  "options": {
+   "A": "Sheehan syndrome",
+   "B": "Lymphocytic hypophysitis",
+   "C": "Prolactinoma",
+   "D": "Hashimoto thyroiditis"
+  },
+  "correct": "A",
+  "explanation": "Pituitary infarction after postpartum hemorrhage causes panhypopituitarism, with failure of lactation from prolactin loss often the first sign. Hashimoto does not explain agalactorrhea and amenorrhea, and a prolactinoma would raise prolactin."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Panhypopituitarism: Causes & Hormone Replacement Priority",
+  "q": "A 55-year-old man with a pituitary macroadenoma has low morning cortisol, low free T4 with low TSH, and low testosterone. Which replacement should be started first?",
+  "options": {
+   "A": "Levothyroxine",
+   "B": "Hydrocortisone",
+   "C": "Testosterone",
+   "D": "Growth hormone"
+  },
+  "correct": "B",
+  "explanation": "Glucocorticoid must be replaced before thyroid hormone, because levothyroxine increases cortisol clearance and can precipitate adrenal crisis in untreated adrenal insufficiency."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Panhypopituitarism: Causes & Hormone Replacement Priority",
+  "q": "A 40-year-old man presents with sudden severe headache, vomiting, diplopia, visual loss, and hypotension. MRI shows hemorrhage into a known pituitary adenoma. Which treatment should be given immediately?",
+  "options": {
+   "A": "Oral levothyroxine",
+   "B": "Cabergoline",
+   "C": "IV hydrocortisone",
+   "D": "Desmopressin"
+  },
+  "correct": "C",
+  "explanation": "Pituitary apoplexy can cause acute secondary adrenal insufficiency, so empiric IV glucocorticoid is urgent, with neurosurgical decompression for visual deficit or reduced consciousness. Thyroid hormone alone could worsen adrenal insufficiency."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetes Insipidus: Central vs Nephrogenic, Water Deprivation Test",
+  "q": "A 30-year-old man has polyuria and polydipsia after head trauma. During a water deprivation test, urine osmolality stays at 150 mOsm/kg and rises to 480 mOsm/kg after desmopressin. What is the diagnosis?",
+  "options": {
+   "A": "Nephrogenic diabetes insipidus",
+   "B": "Primary polydipsia",
+   "C": "SIADH",
+   "D": "Central diabetes insipidus"
+  },
+  "correct": "D",
+  "explanation": "A substantial rise in urine osmolality after desmopressin (more than 50%) indicates ADH deficiency. In nephrogenic DI, urine stays dilute despite desmopressin, and in primary polydipsia urine concentrates with deprivation."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetes Insipidus: Central vs Nephrogenic, Water Deprivation Test",
+  "q": "A 42-year-old woman with bipolar disorder taking lithium has polyuria and persistently dilute urine despite desmopressin. Which treatment is most appropriate?",
+  "options": {
+   "A": "Hydrochlorothiazide",
+   "B": "Intranasal desmopressin",
+   "C": "Demeclocycline",
+   "D": "Fludrocortisone"
+  },
+  "correct": "A",
+  "explanation": "Thiazides induce mild volume depletion and enhance proximal reabsorption, reducing urine output in nephrogenic DI (amiloride is useful in lithium cases). Desmopressin fails because the kidney does not respond to ADH, and demeclocycline induces nephrogenic DI."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetes Insipidus: Central vs Nephrogenic, Water Deprivation Test",
+  "q": "A 36-year-old man on postoperative day 1 after transsphenoidal pituitary surgery has urine output of 6 L/day, serum sodium 149 mEq/L, and urine osmolality 110 mOsm/kg. Which is the most appropriate treatment?",
+  "options": {
+   "A": "3% saline",
+   "B": "Desmopressin",
+   "C": "Fluid restriction",
+   "D": "Hydrochlorothiazide"
+  },
+  "correct": "B",
+  "explanation": "Transient or permanent central DI after pituitary surgery responds to desmopressin, given with careful sodium monitoring. Fluid restriction would worsen hypernatremia, and 3% saline is for hyponatremia."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "SIADH: Euvolemic Hyponatremia, Causes & Tolvaptan vs Fluid Restriction",
+  "q": "A 65-year-old smoker has confusion, serum sodium 121 mEq/L, serum osmolality 255 mOsm/kg, urine osmolality 480 mOsm/kg, urine sodium 55 mEq/L, and is euvolemic. A central lung mass is found. What is the most likely mechanism?",
+  "options": {
+   "A": "Ectopic ACTH secretion",
+   "B": "Excess PTH-related peptide production",
+   "C": "Ectopic ADH secretion from small cell carcinoma",
+   "D": "Excess aldosterone secretion"
+  },
+  "correct": "C",
+  "explanation": "Small cell lung cancer can secrete ADH, producing SIADH with euvolemic hyponatremia and inappropriately concentrated urine. Ectopic ACTH produces hypokalemia and alkalosis, and PTHrP causes hypercalcemia."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "SIADH: Euvolemic Hyponatremia, Causes & Tolvaptan vs Fluid Restriction",
+  "q": "A 58-year-old man with chronic asymptomatic SIADH from an SSRI has serum sodium 128 mEq/L. After stopping the drug, which is the preferred initial management of persistent mild hyponatremia?",
+  "options": {
+   "A": "3% hypertonic saline bolus",
+   "B": "Isotonic saline infusion",
+   "C": "Demeclocycline as first choice",
+   "D": "Fluid restriction"
+  },
+  "correct": "D",
+  "explanation": "Fluid restriction is first-line for mild to moderate asymptomatic SIADH. Isotonic saline can worsen hyponatremia when urine osmolality exceeds that of saline, and hypertonic saline is reserved for severe symptoms."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "SIADH: Euvolemic Hyponatremia, Causes & Tolvaptan vs Fluid Restriction",
+  "q": "A patient with SIADH from a CNS disorder remains hyponatremic despite strict fluid restriction, and has no cirrhosis or heart failure. A V2-receptor antagonist is considered. What is the mechanism of tolvaptan?",
+  "options": {
+   "A": "Blocks ADH action at renal collecting duct V2 receptors, promoting free water excretion",
+   "B": "Stimulates aquaporin-2 insertion in collecting duct cells",
+   "C": "Inhibits the Na-K-2Cl cotransporter in the thick ascending limb",
+   "D": "Blocks sodium reabsorption in the distal convoluted tubule"
+  },
+  "correct": "A",
+  "explanation": "Tolvaptan antagonizes V2 receptors, reducing aquaporin-2 insertion and causing aquaresis, which raises serum sodium. Sodium must be monitored closely to avoid overly rapid correction and osmotic demyelination."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Type 1 Diabetes Mellitus: Autoimmune, GAD Antibodies & Insulin Types",
+  "q": "A 14-year-old boy has polyuria, polydipsia, and 6 kg weight loss over 3 weeks. Glucose is 480 mg/dL with ketonuria. Which autoantibody is most commonly detected in this condition?",
+  "options": {
+   "A": "Anti-thyroid peroxidase",
+   "B": "Anti-GAD65",
+   "C": "Anti-tissue transglutaminase",
+   "D": "Anti-parietal cell"
+  },
+  "correct": "B",
+  "explanation": "Type 1 diabetes results from autoimmune destruction of beta cells, with anti-GAD65, islet cell, insulin, and ZnT8 antibodies. The other antibodies mark associated autoimmune diseases rather than diabetes itself."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Type 1 Diabetes Mellitus: Autoimmune, GAD Antibodies & Insulin Types",
+  "q": "A 19-year-old with type 1 diabetes needs an insulin to cover carbohydrate at meals that can be injected right before eating and has the fastest onset. Which insulin is most appropriate?",
+  "options": {
+   "A": "NPH insulin",
+   "B": "Insulin glargine",
+   "C": "Insulin lispro",
+   "D": "Regular insulin"
+  },
+  "correct": "C",
+  "explanation": "Rapid-acting analogs (lispro, aspart, glulisine) begin working in 10-20 minutes and are given at meals. Regular insulin starts in about 30 minutes, and NPH and glargine provide basal coverage."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Type 1 Diabetes Mellitus: Autoimmune, GAD Antibodies & Insulin Types",
+  "q": "Which HLA haplotypes are most strongly associated with type 1 diabetes mellitus?",
+  "options": {
+   "A": "HLA-B27",
+   "B": "HLA-DR2",
+   "C": "HLA-B51",
+   "D": "HLA-DR3 and HLA-DR4"
+  },
+  "correct": "D",
+  "explanation": "Type 1 diabetes is linked to HLA-DR3 and DR4 (with DQ alleles). HLA-B27 is associated with seronegative spondyloarthropathies, DR2 with MS and Goodpasture, and B51 with Behcet disease."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Type 2 Diabetes Mellitus: Advanced Pathophysiology & Complications",
+  "q": "A pancreatic specimen from a patient with long-standing type 2 diabetes is examined. Which histologic finding is characteristic?",
+  "options": {
+   "A": "Islet amyloid deposition from amylin",
+   "B": "Lymphocytic insulitis",
+   "C": "Islet cell hyperplasia with ductal obstruction",
+   "D": "Hemosiderin deposition in islets"
+  },
+  "correct": "A",
+  "explanation": "Islet amyloid (amylin) deposits and beta-cell loss characterize type 2 diabetes. Insulitis is a feature of type 1, and hemosiderin deposition occurs in hemochromatosis."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Type 2 Diabetes Mellitus: Advanced Pathophysiology & Complications",
+  "q": "A 63-year-old man with type 2 diabetes, HFrEF, and eGFR 42 has an A1c of 8.2% on metformin. Which agent is the best addition?",
+  "options": {
+   "A": "Pioglitazone",
+   "B": "Empagliflozin",
+   "C": "Glipizide",
+   "D": "Saxagliptin"
+  },
+  "correct": "B",
+  "explanation": "SGLT2 inhibitors reduce heart-failure hospitalization and slow CKD progression. Pioglitazone causes fluid retention and is contraindicated in HF, and saxagliptin has been associated with increased HF hospitalization."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Type 2 Diabetes Mellitus: Advanced Pathophysiology & Complications",
+  "q": "A 72-year-old woman with type 2 diabetes has an eGFR of 22 mL/min/1.73 m2. Which of her medications should be discontinued?",
+  "options": {
+   "A": "Linagliptin",
+   "B": "Insulin glargine",
+   "C": "Metformin",
+   "D": "Pioglitazone"
+  },
+  "correct": "C",
+  "explanation": "Metformin is contraindicated at eGFR below 30 because of the risk of lactic acidosis. Linagliptin does not need renal adjustment, and insulin can be used with dose reduction."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Ketoacidosis: Anion Gap Acidosis, Potassium Management & Insulin Drip",
+  "q": "A 19-year-old with type 1 diabetes has vomiting, Kussmaul respirations, glucose 520 mg/dL, pH 7.1, bicarbonate 8 mEq/L, and positive serum ketones. Potassium is 4.8 mEq/L. What is the first step in management?",
+  "options": {
+   "A": "IV regular insulin bolus only",
+   "B": "IV sodium bicarbonate",
+   "C": "Subcutaneous long-acting insulin",
+   "D": "IV 0.9% saline"
+  },
+  "correct": "D",
+  "explanation": "Fluid resuscitation with isotonic saline is the first step, restoring perfusion and lowering glucose before and alongside insulin. Bicarbonate is not indicated unless pH is below 6.9."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Ketoacidosis: Anion Gap Acidosis, Potassium Management & Insulin Drip",
+  "q": "A patient in DKA has glucose 600 mg/dL, pH 7.05, and serum potassium 2.9 mEq/L. What should be done before starting the insulin infusion?",
+  "options": {
+   "A": "Replace potassium and delay insulin until K is at least 3.3 mEq/L",
+   "B": "Start insulin immediately and replace potassium later",
+   "C": "Give sodium bicarbonate to raise pH",
+   "D": "Give IV magnesium alone"
+  },
+  "correct": "A",
+  "explanation": "Insulin drives potassium into cells and can cause fatal hypokalemia, arrhythmia, and respiratory weakness. Insulin is held until potassium is at least 3.3 mEq/L."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Ketoacidosis: Anion Gap Acidosis, Potassium Management & Insulin Drip",
+  "q": "A patient in DKA has serum potassium of 5.9 mEq/L at presentation, although total body potassium is depleted. What best explains the elevated serum level?",
+  "options": {
+   "A": "Increased renal potassium retention from volume depletion",
+   "B": "Shift of potassium out of cells from insulin deficiency and hyperosmolality",
+   "C": "Excess dietary potassium intake",
+   "D": "Aldosterone deficiency"
+  },
+  "correct": "B",
+  "explanation": "Insulin deficiency, hypertonicity, and acidosis move potassium extracellularly, while osmotic diuresis wastes total body potassium. Levels fall quickly once insulin and fluids are given."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hyperosmolar Hyperglycemic State: No Ketones, Profound Dehydration",
+  "q": "A 78-year-old nursing home resident with type 2 diabetes is lethargic after a week of urinary infection. Glucose is 920 mg/dL, effective osmolality 345 mOsm/kg, pH 7.36, bicarbonate 22 mEq/L, and ketones are trace. What is the diagnosis?",
+  "options": {
+   "A": "Diabetic ketoacidosis",
+   "B": "Alcoholic ketoacidosis",
+   "C": "Hyperosmolar hyperglycemic state",
+   "D": "Lactic acidosis"
+  },
+  "correct": "C",
+  "explanation": "Extreme hyperglycemia, hyperosmolality, and absent significant acidosis or ketosis indicate HHS, typical of older type 2 patients with infection and dehydration."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hyperosmolar Hyperglycemic State: No Ketones, Profound Dehydration",
+  "q": "A patient with HHS has glucose 950 mg/dL, marked volume depletion, and hypotension. What is the most important initial therapy?",
+  "options": {
+   "A": "IV insulin bolus alone",
+   "B": "Sodium bicarbonate",
+   "C": "Subcutaneous insulin",
+   "D": "Aggressive IV 0.9% saline"
+  },
+  "correct": "D",
+  "explanation": "HHS is dominated by profound fluid deficit, so large-volume isotonic fluids come first and often lower glucose substantially. Insulin begun before volume repletion can worsen hypotension via shift of water into cells."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hyperosmolar Hyperglycemic State: No Ketones, Profound Dehydration",
+  "q": "Why do patients with HHS generally not develop significant ketoacidosis?",
+  "options": {
+   "A": "Residual insulin suppresses lipolysis and ketogenesis but cannot control hyperglycemia",
+   "B": "Absolute lack of glucagon",
+   "C": "Excess cortisol inhibition of fat breakdown",
+   "D": "Complete absence of insulin with preserved hepatic ketone clearance"
+  },
+  "correct": "A",
+  "explanation": "Small amounts of circulating insulin in type 2 diabetes are enough to inhibit adipose lipolysis and hepatic ketogenesis, but not enough to prevent hepatic glucose output and hyperglycemia. DKA requires near-absolute insulin deficiency."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypoglycemia: Insulinoma, Factitious & Reactive",
+  "q": "A 38-year-old woman has episodes of confusion and sweating after fasting, relieved by glucose. During a supervised fast, glucose is 38 mg/dL with insulin 18 microU/mL, C-peptide elevated, and sulfonylurea screen negative. What is the diagnosis?",
+  "options": {
+   "A": "Factitious insulin administration",
+   "B": "Insulinoma",
+   "C": "Adrenal insufficiency",
+   "D": "Reactive hypoglycemia"
+  },
+  "correct": "B",
+  "explanation": "Inappropriately high insulin and C-peptide with hypoglycemia and negative sulfonylurea screen indicate endogenous hyperinsulinism from an insulinoma. Exogenous insulin raises insulin but suppresses C-peptide."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypoglycemia: Insulinoma, Factitious & Reactive",
+  "q": "A 33-year-old nurse has recurrent fasting hypoglycemia. During an episode glucose is 36 mg/dL, insulin is markedly elevated, C-peptide is suppressed, and the sulfonylurea screen is negative. What is the most likely cause?",
+  "options": {
+   "A": "Insulinoma",
+   "B": "Sulfonylurea ingestion",
+   "C": "Exogenous insulin administration",
+   "D": "Insulin autoimmune syndrome"
+  },
+  "correct": "C",
+  "explanation": "High insulin with low C-peptide and proinsulin indicates exogenous insulin. Insulinoma and sulfonylurea ingestion both raise C-peptide."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypoglycemia: Insulinoma, Factitious & Reactive",
+  "q": "A 41-year-old woman who underwent Roux-en-Y gastric bypass has sweating and palpitations 2 hours after meals. Glucose is 45 mg/dL during an episode and normal when fasting. What is the first-line management?",
+  "options": {
+   "A": "Partial pancreatectomy",
+   "B": "Long-term insulin therapy",
+   "C": "Diazoxide as first-line therapy",
+   "D": "Small, frequent meals low in refined carbohydrate"
+  },
+  "correct": "D",
+  "explanation": "Post-bariatric postprandial hypoglycemia results from exaggerated insulin and GLP-1 responses, and treatment begins with dietary modification. Medical therapy or surgery is reserved for refractory cases."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Microvascular Complications: Retinopathy, Nephropathy & Neuropathy",
+  "q": "A 28-year-old man with type 1 diabetes for 8 years is screened for nephropathy. What is the earliest clinical marker of diabetic kidney disease?",
+  "options": {
+   "A": "Persistent albuminuria of 30-300 mg/g creatinine",
+   "B": "Nephrotic-range proteinuria",
+   "C": "Elevated serum creatinine",
+   "D": "Red blood cell casts"
+  },
+  "correct": "A",
+  "explanation": "Moderately increased albuminuria (formerly microalbuminuria) is the earliest sign of diabetic nephropathy and is detected with urine albumin-to-creatinine ratio. Nephrotic proteinuria and rising creatinine occur later."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Microvascular Complications: Retinopathy, Nephropathy & Neuropathy",
+  "q": "Which is the earliest ophthalmoscopic finding of diabetic retinopathy?",
+  "options": {
+   "A": "Neovascularization of the optic disc",
+   "B": "Microaneurysms",
+   "C": "Vitreous hemorrhage",
+   "D": "Retinal detachment"
+  },
+  "correct": "B",
+  "explanation": "Pericyte loss weakens capillary walls, producing microaneurysms in nonproliferative retinopathy. Neovascularization and vitreous hemorrhage characterize the proliferative stage."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Microvascular Complications: Retinopathy, Nephropathy & Neuropathy",
+  "q": "Chronic hyperglycemia contributes to diabetic neuropathy and cataract formation through which mechanism?",
+  "options": {
+   "A": "Increased glycogen synthase activity",
+   "B": "Defective hepatic gluconeogenesis",
+   "C": "Aldose reductase conversion of glucose to sorbitol",
+   "D": "Excess ketone body accumulation"
+  },
+  "correct": "C",
+  "explanation": "In insulin-independent tissues like lens, nerves, and Schwann cells, excess glucose is converted by aldose reductase to sorbitol, causing osmotic injury and oxidative stress."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Macrovascular Complications: CAD, PAD & Stroke Risk",
+  "q": "A 54-year-old man with type 2 diabetes, no known cardiovascular disease, and LDL 118 mg/dL asks about preventing heart disease. Which is the most appropriate therapy?",
+  "options": {
+   "A": "Fenofibrate",
+   "B": "Niacin",
+   "C": "Aspirin and no statin",
+   "D": "Moderate-intensity statin"
+  },
+  "correct": "D",
+  "explanation": "Adults with diabetes aged 40-75 should receive at least a moderate-intensity statin. Fibrates and niacin have not shown additional benefit with statins."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Macrovascular Complications: CAD, PAD & Stroke Risk",
+  "q": "A 66-year-old man with diabetes has calf claudication. Ankle-brachial index is 1.5 at rest. What is the next best step?",
+  "options": {
+   "A": "Toe-brachial index",
+   "B": "Reassurance because the ABI is normal",
+   "C": "Lower extremity angiography at once",
+   "D": "Begin warfarin"
+  },
+  "correct": "A",
+  "explanation": "Medial arterial calcification makes vessels noncompressible and falsely elevates the ABI (above 1.4) in diabetes. Toe pressures, which are spared, help diagnose PAD."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Macrovascular Complications: CAD, PAD & Stroke Risk",
+  "q": "A 60-year-old man with type 2 diabetes and prior myocardial infarction has A1c 7.8% on metformin. Which added agent has demonstrated cardiovascular mortality benefit?",
+  "options": {
+   "A": "Glipizide",
+   "B": "Liraglutide",
+   "C": "Saxagliptin",
+   "D": "NPH insulin"
+  },
+  "correct": "B",
+  "explanation": "GLP-1 receptor agonists such as liraglutide reduce major adverse cardiovascular events in patients with established ASCVD. Sulfonylureas, DPP-4 inhibitors, and NPH lack proven CV benefit."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Foot: Neuropathic vs Ischemic Ulcer, Charcot Foot",
+  "q": "A 58-year-old man with diabetes has a painless ulcer over the first metatarsal head surrounded by callus. The foot is warm with palpable pulses and reduced monofilament sensation. What is the most likely type of ulcer?",
+  "options": {
+   "A": "Arterial ischemic ulcer",
+   "B": "Venous stasis ulcer",
+   "C": "Neuropathic ulcer",
+   "D": "Pyoderma gangrenosum"
+  },
+  "correct": "C",
+  "explanation": "Painless plantar ulcers at pressure points with callus, loss of protective sensation, and intact pulses are neuropathic. Ischemic ulcers are painful with cool skin and absent pulses."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Foot: Neuropathic vs Ischemic Ulcer, Charcot Foot",
+  "q": "A 55-year-old woman with diabetic neuropathy has a swollen, warm, erythematous foot without a skin break. X-ray shows fragmentation of the midfoot bones. What is the most appropriate initial management?",
+  "options": {
+   "A": "Oral antibiotics for 6 weeks",
+   "B": "Early surgical amputation",
+   "C": "Compression therapy and ambulation",
+   "D": "Immobilization with non-weight-bearing total contact casting"
+  },
+  "correct": "D",
+  "explanation": "Acute Charcot neuroarthropathy is treated with immobilization and offloading to prevent collapse. Antibiotics are for infection, and continued weight bearing worsens deformity."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Diabetic Foot: Neuropathic vs Ischemic Ulcer, Charcot Foot",
+  "q": "A 70-year-old man with diabetes has a painful punctate ulcer on the toe, a cool hairless foot, absent pedal pulses, and ABI 0.4. What is the next best step?",
+  "options": {
+   "A": "Vascular imaging and revascularization evaluation",
+   "B": "Debridement and offloading alone",
+   "C": "Compression bandaging",
+   "D": "Hyperbaric oxygen as first-line"
+  },
+  "correct": "A",
+  "explanation": "Ischemic ulcers will not heal without restored perfusion, so imaging and revascularization are priorities. Compression is dangerous in arterial insufficiency."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypothyroidism: Primary (TSH↑), Secondary & Myxedema Coma",
+  "q": "A 38-year-old woman has fatigue, weight gain, and constipation. TSH is 28 mIU/L, free T4 is low, and anti-TPO antibodies are positive. Which histologic finding is expected on thyroid biopsy?",
+  "options": {
+   "A": "Granulomatous inflammation with multinucleated giant cells",
+   "B": "Lymphocytic infiltrate with germinal centers and Hurthle cells",
+   "C": "Dense fibrosis extending into neck structures",
+   "D": "Papillae with psammoma bodies"
+  },
+  "correct": "B",
+  "explanation": "Hashimoto thyroiditis shows lymphocytes with germinal centers and Hurthle (oncocytic) cells. Granulomas indicate subacute thyroiditis, and fibrosis indicates Riedel thyroiditis."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypothyroidism: Primary (TSH↑), Secondary & Myxedema Coma",
+  "q": "A 44-year-old woman has fatigue and cold intolerance. Free T4 is low and TSH is 1.4 mIU/L (normal range). Which is the best next step?",
+  "options": {
+   "A": "Measure anti-TPO antibodies only",
+   "B": "Radioactive iodine uptake scan",
+   "C": "Evaluate pituitary function with morning cortisol and pituitary MRI",
+   "D": "Start levothyroxine and titrate to TSH"
+  },
+  "correct": "C",
+  "explanation": "Low free T4 with inappropriately normal TSH suggests central hypothyroidism, so other pituitary axes (especially adrenal) and the sella should be assessed. TSH cannot be used to titrate therapy."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypothyroidism: Primary (TSH↑), Secondary & Myxedema Coma",
+  "q": "A 76-year-old woman found hypothermic with bradycardia, hypotension, hyponatremia, and altered mental status has a TSH of 90 mIU/L and a low free T4. Which therapy is most appropriate?",
+  "options": {
+   "A": "Oral levothyroxine alone",
+   "B": "Passive rewarming and fluids only",
+   "C": "IV hydrocortisone only",
+   "D": "IV levothyroxine plus IV hydrocortisone"
+  },
+  "correct": "D",
+  "explanation": "Myxedema coma is treated with IV levothyroxine along with glucocorticoid for possible coexisting adrenal insufficiency, plus supportive care. Oral absorption is unreliable in this setting."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hyperthyroidism: Graves' Disease, Toxic Adenoma & Jod-Basedow Phenomenon",
+  "q": "A 30-year-old woman has weight loss, tremor, heat intolerance, diffuse goiter, exophthalmos, and pretibial myxedema. What is the underlying mechanism?",
+  "options": {
+   "A": "Autoantibodies stimulating the TSH receptor",
+   "B": "Autoantibodies destroying thyroid peroxidase-bearing cells",
+   "C": "Excess pituitary TSH secretion",
+   "D": "hCG stimulation of the TSH receptor"
+  },
+  "correct": "A",
+  "explanation": "Graves disease is caused by thyroid-stimulating immunoglobulins that activate the TSH receptor, causing diffuse hormone overproduction. TSH is suppressed."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hyperthyroidism: Graves' Disease, Toxic Adenoma & Jod-Basedow Phenomenon",
+  "q": "A 58-year-old woman has thyrotoxicosis with suppressed TSH. Radioiodine scan shows a single focus of intense uptake with little uptake in the rest of the gland. What is the diagnosis?",
+  "options": {
+   "A": "Graves disease",
+   "B": "Toxic adenoma",
+   "C": "Subacute thyroiditis",
+   "D": "Factitious thyrotoxicosis"
+  },
+  "correct": "B",
+  "explanation": "A hot nodule with suppression of surrounding tissue indicates an autonomous toxic adenoma. Graves disease has diffuse uptake, and thyroiditis and factitious disease have low uptake."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hyperthyroidism: Graves' Disease, Toxic Adenoma & Jod-Basedow Phenomenon",
+  "q": "A 62-year-old woman with a long-standing nodular goiter from iodine-deficient region develops thyrotoxicosis after receiving IV iodinated contrast. What is this phenomenon called?",
+  "options": {
+   "A": "Wolff-Chaikoff effect",
+   "B": "Thyroid hormone resistance",
+   "C": "Jod-Basedow phenomenon",
+   "D": "Hashitoxicosis"
+  },
+  "correct": "C",
+  "explanation": "Iodine loading in a gland with autonomous nodules drives uncontrolled hormone synthesis, producing iodine-induced hyperthyroidism (Jod-Basedow). Wolff-Chaikoff is transient inhibition of hormone synthesis by excess iodine."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Thyroid Storm: Burch-Wartofsky Score & PTU/Beta-Blocker/Steroids",
+  "q": "A Burch-Wartofsky Point Scale score of what value or higher is highly suggestive of thyroid storm?",
+  "options": {
+   "A": "Fewer than 10",
+   "B": "10-24",
+   "C": "25-34",
+   "D": "45 or more"
+  },
+  "correct": "D",
+  "explanation": "A score of 45 or above is highly suggestive of thyroid storm, 25-44 suggests impending storm, and below 25 makes storm unlikely."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Thyroid Storm: Burch-Wartofsky Score & PTU/Beta-Blocker/Steroids",
+  "q": "In treating thyroid storm, why should iodine solution be given at least one hour after the thionamide?",
+  "options": {
+   "A": "To prevent iodine from serving as substrate for new hormone synthesis",
+   "B": "To prevent hepatotoxicity of the thionamide",
+   "C": "To increase thionamide absorption",
+   "D": "To avoid beta-blocker interaction"
+  },
+  "correct": "A",
+  "explanation": "The thionamide first blocks organification, so a later iodine load inhibits hormone release without fueling new synthesis. Giving iodine first could worsen thyrotoxicosis."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Thyroid Storm: Burch-Wartofsky Score & PTU/Beta-Blocker/Steroids",
+  "q": "Why is propylthiouracil often preferred over methimazole in thyroid storm?",
+  "options": {
+   "A": "It does not cross the placenta",
+   "B": "It also inhibits peripheral conversion of T4 to T3",
+   "C": "It has less risk of hepatotoxicity",
+   "D": "It reverses ophthalmopathy"
+  },
+  "correct": "B",
+  "explanation": "PTU blocks both thyroid hormone synthesis and peripheral deiodination of T4 to T3, giving faster effect. Its drawback is hepatotoxicity."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Thyroid Nodule Evaluation: ACE TI-RADS, FNA Indications",
+  "q": "A 45-year-old woman has a 2 cm thyroid nodule on palpation. TSH is 0.05 mIU/L with elevated free T4. What is the next step?",
+  "options": {
+   "A": "Fine-needle aspiration",
+   "B": "Total thyroidectomy",
+   "C": "Radioiodine uptake scan",
+   "D": "Repeat ultrasound in 12 months"
+  },
+  "correct": "C",
+  "explanation": "A suppressed TSH with a nodule suggests an autonomously functioning nodule, so a radionuclide scan is done first. Hot nodules are rarely malignant and generally do not need FNA."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Thyroid Nodule Evaluation: ACE TI-RADS, FNA Indications",
+  "q": "A 50-year-old woman with normal TSH has a 1.2 cm solid, hypoechoic thyroid nodule that is taller than wide with punctate echogenic foci on ultrasound. What is the most appropriate next step?",
+  "options": {
+   "A": "Follow-up ultrasound in 1 year",
+   "B": "Radioiodine ablation",
+   "C": "Levothyroxine suppression therapy",
+   "D": "Ultrasound-guided fine-needle aspiration"
+  },
+  "correct": "D",
+  "explanation": "These features make the nodule highly suspicious (TI-RADS 5), and FNA is recommended at 1 cm or larger. TSH suppression is not effective for nodules."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Thyroid Nodule Evaluation: ACE TI-RADS, FNA Indications",
+  "q": "A 2.4 cm thyroid nodule with normal TSH undergoes FNA, and the result is nondiagnostic because of insufficient follicular cells. What is the next step?",
+  "options": {
+   "A": "Repeat ultrasound-guided FNA",
+   "B": "Immediate total thyroidectomy",
+   "C": "Radioiodine therapy",
+   "D": "Discharge without follow-up"
+  },
+  "correct": "A",
+  "explanation": "Nondiagnostic cytology (Bethesda I) requires repeat ultrasound-guided FNA. Surgery is not indicated without a diagnosis or suspicious findings."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Thyroid Cancer: Papillary (Most Common), Follicular, Medullary & Anaplastic",
+  "q": "A 35-year-old man with a family history of MEN 2A is found to have medullary thyroid carcinoma and a RET mutation. What should be done before thyroidectomy?",
+  "options": {
+   "A": "Obtain a radioiodine scan",
+   "B": "Measure plasma metanephrines to exclude pheochromocytoma",
+   "C": "Measure thyroglobulin",
+   "D": "Start radioactive iodine therapy"
+  },
+  "correct": "B",
+  "explanation": "MEN 2A includes pheochromocytoma, which must be excluded and treated first because anesthesia or surgery can provoke a hypertensive crisis. Medullary carcinoma arises from C cells and does not take up radioiodine."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Thyroid Cancer: Papillary (Most Common), Follicular, Medullary & Anaplastic",
+  "q": "What feature distinguishes follicular thyroid carcinoma from follicular adenoma?",
+  "options": {
+   "A": "Nuclear grooves and Orphan Annie nuclei",
+   "B": "Psammoma bodies",
+   "C": "Capsular or vascular invasion",
+   "D": "Amyloid stroma"
+  },
+  "correct": "C",
+  "explanation": "Follicular carcinoma is diagnosed on the surgical specimen by capsular or vascular invasion, since cytology cannot distinguish it. Nuclear grooves and psammoma bodies characterize papillary carcinoma."
+ }
+]

@@ -1,0 +1,340 @@
+[
+ {
+  "specialty": "Geriatrics",
+  "topic": "Geriatric Assessment: Functional Status, Cognition, Mood & Social Support",
+  "q": "A 78-year-old woman is independent in bathing, dressing, toileting, transferring, continence, and feeding. Her daughter reports she now forgets to pay bills and cannot manage her pillbox. Which of the following is an instrumental activity of daily living (IADL) that is impaired?",
+  "options": {
+   "A": "Bathing",
+   "B": "Managing finances",
+   "C": "Transferring from bed to chair",
+   "D": "Continence"
+  },
+  "correct": "B",
+  "explanation": "Managing finances and medications are IADLs, which are lost earlier in cognitive decline. Bathing, transferring, and continence are basic ADLs (Katz index)."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Falls: Timed Up-and-Go, Multifactorial Risk Assessment & Prevention",
+  "q": "An 80-year-old woman reports one fall at home without injury. Her Timed Up-and-Go test takes 16 seconds. Which of the following is the most appropriate next step?",
+  "options": {
+   "A": "Multifactorial fall risk assessment with targeted interventions (medication review, orthostatic BP, vision, feet, strength and balance training)",
+   "B": "Reassurance, since a single fall without injury needs no evaluation",
+   "C": "Start a bisphosphonate to prevent fall-related fractures",
+   "D": "Advise bed rest and restriction of walking"
+  },
+  "correct": "A",
+  "explanation": "A TUG time of 12 seconds or more indicates increased fall risk and should trigger a multifactorial assessment and intervention. Bisphosphonates reduce fractures, not falls, and restricting activity worsens deconditioning."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Polypharmacy: Beers Criteria, STOPP/START & Deprescribing",
+  "q": "An 80-year-old man with insomnia takes diphenhydramine nightly. He now has confusion, dry mouth, and urinary retention. Which of the following is the best management?",
+  "options": {
+   "A": "Stop diphenhydramine and start cognitive behavioral therapy for insomnia",
+   "B": "Switch to zolpidem",
+   "C": "Switch to lorazepam",
+   "D": "Increase the diphenhydramine dose"
+  },
+  "correct": "A",
+  "explanation": "First-generation antihistamines are strongly anticholinergic and on the Beers list to avoid. Z-drugs and benzodiazepines are also on the Beers list because of delirium, falls, and fractures; CBT-I is first line."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Alzheimer's Disease: MMSE, MoCA, Cholinesterase Inhibitors & Memantine",
+  "q": "A 76-year-old woman with moderate-to-severe Alzheimer disease (MMSE 12) is already taking donepezil. Memantine is added. What is the mechanism of action of memantine?",
+  "options": {
+   "A": "Reversible inhibition of acetylcholinesterase",
+   "B": "Agonism at muscarinic M1 receptors",
+   "C": "Noncompetitive NMDA receptor antagonism",
+   "D": "Inhibition of monoamine oxidase B"
+  },
+  "correct": "C",
+  "explanation": "Memantine is a low-to-moderate-affinity noncompetitive NMDA glutamate receptor antagonist that limits excitotoxicity and is approved for moderate-to-severe AD. Donepezil is the cholinesterase inhibitor."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Vascular Dementia: Prevention & BP Control",
+  "q": "A 72-year-old man with a history of lacunar infarcts has stepwise cognitive decline, executive dysfunction, and a right-sided drift. BP is 168/96 mm Hg. MRI shows multiple subcortical infarcts and white matter disease. Which intervention is most effective at preventing further decline?",
+  "options": {
+   "A": "Ginkgo biloba",
+   "B": "Vitamin E",
+   "C": "Estrogen replacement",
+   "D": "Blood pressure control and management of vascular risk factors"
+  },
+  "correct": "D",
+  "explanation": "Vascular dementia is mainly prevented from progressing by controlling hypertension and other vascular risk factors (antiplatelet, statin, glucose, smoking cessation). Ginkgo, vitamin E, and estrogen have no proven benefit."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Lewy Body Dementia: Visual Hallucinations, DLB Criteria & Neuroleptic Sensitivity",
+  "q": "A 74-year-old man has fluctuating alertness, well-formed visual hallucinations of children, mild parkinsonism, and acts out his dreams at night. Which of the following is the best initial treatment for his hallucinations?",
+  "options": {
+   "A": "Haloperidol",
+   "B": "Rivastigmine",
+   "C": "Risperidone",
+   "D": "Olanzapine"
+  },
+  "correct": "B",
+  "explanation": "Dementia with Lewy bodies responds well to cholinesterase inhibitors such as rivastigmine, which can reduce hallucinations. Typical and many atypical antipsychotics can cause severe neuroleptic sensitivity reactions in DLB."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Frontotemporal Dementia: Behavioral Variant & Language Variants",
+  "q": "A 58-year-old man develops disinhibition, compulsive overeating, loss of empathy, and apathy over 2 years. Memory and visuospatial skills are relatively preserved. MRI shows frontal and anterior temporal atrophy. What is the most likely diagnosis?",
+  "options": {
+   "A": "Behavioral variant frontotemporal dementia",
+   "B": "Alzheimer disease",
+   "C": "Dementia with Lewy bodies",
+   "D": "Normal pressure hydrocephalus"
+  },
+  "correct": "A",
+  "explanation": "Early personality and behavioral change with relatively spared memory and frontotemporal atrophy indicates bvFTD. AD presents with early amnesia, and NPH shows gait disturbance, incontinence, and ventriculomegaly."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Mild Cognitive Impairment (MCI): Conversion Risk & Aducanumab",
+  "q": "A 70-year-old woman reports memory lapses. MoCA is 23/30, she is independent in all ADLs and IADLs, and workup for reversible causes is negative. Which is the most appropriate management?",
+  "options": {
+   "A": "Start donepezil",
+   "B": "Start memantine",
+   "C": "Regular aerobic exercise with periodic cognitive reassessment",
+   "D": "Start high-dose vitamin E"
+  },
+  "correct": "C",
+  "explanation": "This is mild cognitive impairment with preserved function. No drug has proven efficacy to delay progression to dementia; cholinesterase inhibitors are not recommended, while exercise and monitoring are advised."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Sarcopenia: SARC-F Questionnaire & Resistance Training",
+  "q": "A 79-year-old woman has a SARC-F score of 6, slow gait speed, and reduced grip strength. Which intervention is most appropriate?",
+  "options": {
+   "A": "Bed rest",
+   "B": "Vitamin C supplementation",
+   "C": "Estrogen therapy",
+   "D": "Progressive resistance training with adequate protein intake"
+  },
+  "correct": "D",
+  "explanation": "A SARC-F score of 4 or more suggests sarcopenia. Resistance exercise plus adequate protein is the best-supported treatment; no drug is approved."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Urinary Incontinence: Types, Evaluation & Bladder Training",
+  "q": "A 72-year-old woman has urinary urgency, frequency, and leakage on the way to the toilet. Urinalysis is normal and postvoid residual is low. What is the most appropriate first-line treatment?",
+  "options": {
+   "A": "Bladder training and timed voiding",
+   "B": "Oxybutynin",
+   "C": "Midurethral sling",
+   "D": "Indwelling urinary catheter"
+  },
+  "correct": "A",
+  "explanation": "This is urge incontinence (overactive bladder); behavioral therapy such as bladder training is first line. Anticholinergics like oxybutynin are second line and risky in older adults (confusion, retention)."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Benign Prostatic Hyperplasia in Older Men",
+  "q": "A 70-year-old man has weak stream and nocturia. Digital rectal examination shows a smooth, enlarged prostate estimated at 60 g. Which drug reduces prostate volume and long-term risk of acute urinary retention?",
+  "options": {
+   "A": "Tamsulosin",
+   "B": "Oxybutynin",
+   "C": "Finasteride",
+   "D": "Tadalafil"
+  },
+  "correct": "C",
+  "explanation": "Finasteride, a 5-alpha-reductase inhibitor, blocks conversion of testosterone to DHT and shrinks the prostate over months. Tamsulosin and tadalafil relieve symptoms without reducing gland size."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Hypertension in Elderly: Target BP & Orthostatic Hypotension",
+  "q": "An 82-year-old man taking amlodipine, hydrochlorothiazide, and doxazosin has dizziness on standing. Supine BP is 150/84 mm Hg and standing BP falls to 118/70 mm Hg. Which is the best next step?",
+  "options": {
+   "A": "Add fludrocortisone",
+   "B": "Add midodrine",
+   "C": "Discontinue doxazosin",
+   "D": "Increase hydrochlorothiazide dose"
+  },
+  "correct": "C",
+  "explanation": "Orthostatic hypotension in older adults is commonly drug induced; alpha-blockers are the usual culprit and should be stopped first. Adding pressors risks supine hypertension."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Heart Failure in Elderly: Atypical Presentation & Polypharmacy",
+  "q": "An 84-year-old woman with heart failure and reduced EF has worsening dyspnea and leg edema after starting ibuprofen for knee osteoarthritis. What is the best management?",
+  "options": {
+   "A": "Stop ibuprofen and use acetaminophen",
+   "B": "Continue ibuprofen and increase furosemide",
+   "C": "Switch to celecoxib",
+   "D": "Add diltiazem"
+  },
+  "correct": "A",
+  "explanation": "NSAIDs, including COX-2 inhibitors, cause sodium and water retention and precipitate HF decompensation; they should be avoided. Non-dihydropyridine CCBs are also harmful in HFrEF."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Atrial Fibrillation: CHA2DS2-VASc in Elderly & Anticoagulation Risk",
+  "q": "An 80-year-old woman with hypertension and diabetes has new atrial fibrillation. She has had two falls in the past year. What is the best management for stroke prevention?",
+  "options": {
+   "A": "Aspirin alone",
+   "B": "No antithrombotic therapy because of falls risk",
+   "C": "Dabigatran plus aspirin",
+   "D": "Apixaban"
+  },
+  "correct": "D",
+  "explanation": "Her CHA2DS2-VASc score is 5 (age 75 or older 2, female sex 1, hypertension 1, diabetes 1). Fall risk alone is not a contraindication, and a DOAC is preferred; aspirin is not effective for stroke prevention in AF."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Diabetes in Elderly: Individualized HbA1c Targets & Hypoglycemia Risk",
+  "q": "An 84-year-old nursing home resident with advanced dementia and CKD has HbA1c of 6.4% on glimepiride and has had two hypoglycemic episodes. What is the best action?",
+  "options": {
+   "A": "Continue glimepiride and add insulin",
+   "B": "Stop glimepiride and accept a more relaxed HbA1c target",
+   "C": "Aim for HbA1c below 6%",
+   "D": "Add a second sulfonylurea"
+  },
+  "correct": "B",
+  "explanation": "In older adults with limited life expectancy and complex health, overtreatment and hypoglycemia should be avoided; deintensify and relax the target (for example below 8%). Sulfonylureas are high-risk agents on the Beers list."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Depression in Elderly: GDS Screening & Antidepressant Selection",
+  "q": "A 76-year-old man has low mood, anhedonia, and weight loss. His GDS-15 score is 9. He has a history of falls and benign prostatic hyperplasia. Which is the most appropriate antidepressant?",
+  "options": {
+   "A": "Amitriptyline",
+   "B": "Paroxetine",
+   "C": "Diazepam",
+   "D": "Sertraline"
+  },
+  "correct": "D",
+  "explanation": "A GDS-15 score above 5 suggests depression. SSRIs such as sertraline are first line; TCAs and paroxetine are strongly anticholinergic and on the Beers list, and monitoring for hyponatremia is advised."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Dysphagia in Elderly: FOIS Scale, Thickened Fluids & Gastrostomy Decision",
+  "q": "An 80-year-old man with advanced Alzheimer dementia has recurrent aspiration pneumonia and refuses food. His family asks about a feeding tube. What is the most appropriate recommendation?",
+  "options": {
+   "A": "Place a PEG tube",
+   "B": "Begin total parenteral nutrition",
+   "C": "Careful hand feeding with a goals-of-care discussion",
+   "D": "Place a nasogastric tube"
+  },
+  "correct": "C",
+  "explanation": "In advanced dementia, tube feeding does not prevent aspiration, improve survival, or heal pressure ulcers. Careful hand feeding focused on comfort is recommended."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Pressure Ulcers: NPUAP Classification, Prevention & Wound Care",
+  "q": "A bedridden 85-year-old woman has a sacral ulcer with full-thickness skin loss and visible subcutaneous fat. No bone, tendon, or muscle is exposed. What is the stage?",
+  "options": {
+   "A": "Stage 1",
+   "B": "Stage 2",
+   "C": "Stage 3",
+   "D": "Stage 4"
+  },
+  "correct": "C",
+  "explanation": "Stage 3 pressure injury is full-thickness skin loss with visible fat; stage 4 exposes muscle, tendon, or bone. Stage 2 is partial thickness with a dermis wound bed."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Elder Abuse & Neglect: Recognition & Reporting",
+  "q": "An 82-year-old woman presents with bruises on her inner arms and a delay in seeking care. Her son does all the talking and does not let her answer. What is the best next step?",
+  "options": {
+   "A": "Interview the patient alone",
+   "B": "Confront the son about abuse",
+   "C": "Wait for proof before taking action",
+   "D": "Question her in front of her son"
+  },
+  "correct": "A",
+  "explanation": "Interviewing the patient separately is the first step in assessing elder abuse. If abuse is suspected, physicians in most states must report to Adult Protective Services without needing proof."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "End-of-Life Care: Advance Directives, POLST & Comfort Measures",
+  "q": "A 84-year-old woman with metastatic cancer and a prognosis of under 1 year does not want CPR or intubation. Which document best ensures EMS will honor her wishes?",
+  "options": {
+   "A": "Living will",
+   "B": "POLST form",
+   "C": "Durable power of attorney for health care",
+   "D": "Organ donor card"
+  },
+  "correct": "B",
+  "explanation": "A POLST is a portable, signed medical order for seriously ill patients that EMS can follow. A living will and healthcare proxy are advance directives but are not actionable medical orders."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Palliative Care vs Hospice: Eligibility, Goals & Family Communication",
+  "q": "A 79-year-old man with advanced heart failure has frequent hospitalizations, dyspnea, and distress. He wants to continue disease-directed therapy. Which is most appropriate?",
+  "options": {
+   "A": "Palliative care consultation alongside current treatment",
+   "B": "Hospice enrollment now",
+   "C": "No referral until treatment fails",
+   "D": "Discharge from cardiology care"
+  },
+  "correct": "A",
+  "explanation": "Palliative care can be given at any stage of serious illness alongside disease-directed therapy. Hospice requires a prognosis of about 6 months or less and typically forgoing curative treatment."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Nutrition in Elderly: Malnutrition (MNA) & Supplementation",
+  "q": "An 83-year-old woman has lost 8 kg over 6 months, and her MNA-SF score is 6. Which is the best initial management?",
+  "options": {
+   "A": "Megestrol acetate",
+   "B": "Total parenteral nutrition",
+   "C": "PEG tube placement",
+   "D": "Oral nutritional supplements with food fortification, and evaluation for reversible causes"
+  },
+  "correct": "D",
+  "explanation": "An MNA-SF score of 0 to 7 indicates malnutrition. First steps are treating reversible causes and oral supplements; megestrol is on the Beers list and enteral or parenteral feeding is not first line."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Immunizations in Elderly: Influenza, Pneumococcal (PCV15/PCV20) & Shingrix",
+  "q": "A healthy 67-year-old woman has never received a pneumococcal vaccine. Which is the most appropriate recommendation?",
+  "options": {
+   "A": "A single dose of PCV20",
+   "B": "PPSV23 alone",
+   "C": "PCV13 followed by PPSV23 in 1 year",
+   "D": "Defer vaccination until age 75"
+  },
+  "correct": "A",
+  "explanation": "Current CDC guidance recommends a single dose of PCV20 (or PCV21) for unvaccinated older adults, with no PPSV23 needed. PCV13 and PPSV23 alone are outdated regimens."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Pain Management in Elderly: WHO Ladder & Non-opioid Preference",
+  "q": "A 78-year-old woman with CKD stage 3b (eGFR 40) has mild-to-moderate knee osteoarthritis pain. Which is the best initial pharmacologic therapy?",
+  "options": {
+   "A": "Ibuprofen",
+   "B": "Scheduled acetaminophen",
+   "C": "Tramadol",
+   "D": "Morphine"
+  },
+  "correct": "B",
+  "explanation": "Acetaminophen is first-line for mild-to-moderate pain in older adults. Oral NSAIDs should be avoided in CKD, and opioids and tramadol carry more risk (falls, confusion, hyponatremia)."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Driving Safety Assessment in Older Adults",
+  "q": "An 80-year-old man with mild Alzheimer dementia had two near-miss collisions recently. He wants to keep driving. What is the most appropriate next step?",
+  "options": {
+   "A": "Allow driving without restriction",
+   "B": "Formal on-road driving evaluation",
+   "C": "Restrict driving only at night, no further evaluation",
+   "D": "Report only after a crash occurs"
+  },
+  "correct": "B",
+  "explanation": "A formal on-road assessment, often by an occupational therapy driving specialist, objectively determines fitness to drive. Office tests alone cannot reliably predict driving safety."
+ },
+ {
+  "specialty": "Geriatrics",
+  "topic": "Hospital-at-Home & Transitional Care Programs",
+  "q": "An 81-year-old woman who lives alone is being discharged after pneumonia, on 9 medications. Which intervention best reduces 30-day readmission risk?",
+  "options": {
+   "A": "Transitional care with medication reconciliation and early post-discharge follow-up",
+   "B": "Extended hospital stay with no follow-up plan",
+   "C": "A pamphlet only, with follow-up in 2 months",
+   "D": "Adding more medications to the regimen"
+  },
+  "correct": "A",
+  "explanation": "Structured transitional care (medication reconciliation, nurse contact, and early visit within 7 to 14 days) reduces readmissions. Discharge without a follow-up plan increases risk."
+ }
+]

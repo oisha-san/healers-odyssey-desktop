@@ -1,0 +1,688 @@
+{
+ "specialty": "Medical Ethics",
+ "questions": [
+  {
+   "id": "q_5436f6fa",
+   "topics": [],
+   "q": "A 16-year-old girl presents requesting the oral contraceptive pill without parental knowledge. She is in a consensual relationship, understands the risks, and does not want her parents involved. What is the most appropriate action?",
+   "options": {
+    "A": "Refuse without parental consent",
+    "B": "Contact parents for consent",
+    "C": "Prescribe under Gillick/Fraser competency if she demonstrates sufficient maturity",
+    "D": "Refer to a specialist"
+   },
+   "correct": "C",
+   "explanation": "Gillick competency (UK) / Mature minor doctrine (US): a minor can consent to medical treatment if they demonstrate sufficient understanding and maturity — specifically for contraception under the Fraser guidelines. Criteria: she understands advice, cannot be persuaded to involve parents, will likely have sex anyway, physical/mental health suffers without contraception. Confidentiality applies."
+  },
+  {
+   "id": "q_e850cb63",
+   "topics": [
+    "Refusal of Treatment: Competent Patients & Jehovah's Witnesses"
+   ],
+   "q": "A 45-year-old Jehovah's Witness requires urgent surgery for a ruptured spleen. She has a valid advance directive refusing blood products. She is now unconscious. Her husband insists surgeons should give blood. What should happen?",
+   "options": {
+    "A": "Give blood — saving life overrides refusal",
+    "B": "Follow the advance directive and operate without blood transfusion",
+    "C": "Wait for legal advice before operating",
+    "D": "Give blood because she is incapacitated"
+   },
+   "correct": "B",
+   "explanation": "Valid advance directive from a competent adult is legally binding (Mental Capacity Act 2005, US common law). A competent adult's refusal of treatment — even lifesaving treatment — must be respected. The husband has no legal authority to override. Operating without blood transfusion, using cell salvage and haemostatic techniques, is the correct approach. Document clearly.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_10f88357",
+   "topics": [
+    "Research Ethics: Belmont Report, IRB Oversight & Informed Consent"
+   ],
+   "q": "A drug company sponsors a clinical trial and retains the right to suppress publication of unfavourable results. From an ethics standpoint, which principle is PRIMARILY violated?",
+   "options": {
+    "A": "Beneficence",
+    "B": "Non-maleficence",
+    "C": "Justice — specifically distributive justice and research integrity",
+    "D": "Autonomy"
+   },
+   "correct": "C",
+   "explanation": "Publication bias violates justice: it distorts the evidence base that clinicians and patients rely on, unfairly advantages the sponsor, and wastes research participants' contribution. It also violates non-maleficence (harm from biased prescribing) and research ethics principle of transparency. The Declaration of Helsinki requires all clinical trials to be registered and results published.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_224db5b3",
+   "topics": [],
+   "q": "A 55-year-old man with alcoholic liver disease refuses a liver biopsy. He is alert and can explain his reasons. His wife insists you proceed. Ethical obligation?",
+   "options": {
+    "A": "Proceed — clinically necessary",
+    "B": "Respect the refusal — a competent adult can refuse any treatment",
+    "C": "Seek a court order",
+    "D": "Follow wife's wishes as next of kin"
+   },
+   "correct": "B",
+   "explanation": "MCA 2005: a competent adult has an absolute right to refuse any medical intervention. Alcohol use does not remove capacity. Document informed refusal. The wife has no legal authority to override a competent patient."
+  },
+  {
+   "id": "q_811fe253",
+   "topics": [],
+   "q": "An HIV-positive patient refuses to inform his long-term sexual partner. Correct approach?",
+   "options": {
+    "A": "Tell the partner immediately",
+    "B": "Urge disclosure; if refused after counselling, consider disclosure per GMC confidentiality guidance",
+    "C": "Do nothing — confidentiality is absolute",
+    "D": "Report to public health immediately"
+   },
+   "correct": "B",
+   "explanation": "GMC Confidentiality 2017: breaching confidentiality may be justified when risk to third party is serious and real. Process: counsel patient → if refused and risk remains, consider disclosure. Confidentiality is not absolute."
+  },
+  {
+   "id": "q_1f5fe35e",
+   "topics": [],
+   "q": "A detained patient under the MHA refuses ECT that her team believes is life-saving. No advance decision. What applies?",
+   "options": {
+    "A": "MCA 2005 governs — give ECT if in best interests",
+    "B": "ECT requires SOAD (Second Opinion Appointed Doctor) approval for detained patients",
+    "C": "Detention alone authorises any treatment",
+    "D": "Family consent is sufficient"
+   },
+   "correct": "B",
+   "explanation": "In England, ECT for detained patients requires specific safeguards (Section 58A MHA). A SOAD from the CQC must certify appropriateness and lack of capacity. A capacitous detainee who refuses cannot be given ECT except in emergency (Section 62)."
+  },
+  {
+   "id": "q_738bc2e3",
+   "topics": [],
+   "q": "A junior doctor witnesses a consultant performing an unnecessary procedure for financial gain. The clinical director takes no action. What should she do?",
+   "options": {
+    "A": "Do nothing to avoid conflict",
+    "B": "Report to police immediately",
+    "C": "Escalate to Medical Director, GMC, or CQC using whistleblowing procedures",
+    "D": "Discuss with the patient only"
+   },
+   "correct": "C",
+   "explanation": "GMC Good Medical Practice 2024: doctors must act when patients are at risk of harm. Whistleblowing pathway: immediate senior → medical director → regulatory bodies (GMC, CQC). The Public Interest Disclosure Act 1998 protects good-faith disclosures."
+  },
+  {
+   "id": "q_235d5207",
+   "topics": [],
+   "q": "A 72-year-old man with advanced renal and heart failure asks if he can refuse CPR. Your answer?",
+   "options": {
+    "A": "No — DNACPR orders can only be issued by doctors",
+    "B": "Yes — a competent patient can request that CPR not be attempted",
+    "C": "No — CPR must be attempted on all patients",
+    "D": "Yes, but only if family agrees"
+   },
+   "correct": "B",
+   "explanation": "A competent patient can request DNACPR — document as advance decision under MCA. Equally, a patient cannot demand CPR if clinically futile. Resuscitation Council UK: DNACPR is a medical decision but patient's wishes are central."
+  },
+  {
+   "id": "q_6e21ad6f",
+   "topics": [
+    "Resource Allocation: QALY, Triage & Rationing During Crises"
+   ],
+   "q": "In resource allocation: a drug extends life 3 months in 10 very ill patients vs a prevention programme benefiting 100 moderate-severity patients. This illustrates a conflict between?",
+   "options": {
+    "A": "Autonomy vs beneficence",
+    "B": "Beneficence (individual) vs justice (utilitarian/maximising benefit to the many)",
+    "C": "Non-maleficence vs autonomy",
+    "D": "Confidentiality vs public interest"
+   },
+   "correct": "B",
+   "explanation": "Distributive justice: utilitarian QALY-based approach (NICE methodology) favours greatest good for greatest number. The rule of rescue argument favours identifiable dying patients. NICE uses £20,000-30,000/QALY threshold.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_9e37b390",
+   "topics": [],
+   "q": "A pharmaceutical company offers a specialist speaking fees and conference travel. He prescribes the company's product. This represents?",
+   "options": {
+    "A": "Standard acceptable industry practice",
+    "B": "A conflict of interest that must be declared and managed",
+    "C": "Only a problem if prescribing decisions change",
+    "D": "Not an issue below £1000"
+   },
+   "correct": "B",
+   "explanation": "GMC Good Medical Practice and ABPI code: any financial relationship with an industry whose products you prescribe is a potential conflict of interest. Must be declared (to employer, journals, professional bodies) and managed. No acceptable gift threshold for prescribers."
+  },
+  {
+   "id": "q_bca36c4a",
+   "topics": [
+    "Informed Consent: Components, Capacity & Documentation"
+   ],
+   "q": "Research team uses patient records without consent to identify trial participants. This breaches which fundamental principle?",
+   "options": {
+    "A": "Beneficence only",
+    "B": "Informed consent and respect for autonomy",
+    "C": "Justice only",
+    "D": "Non-maleficence only"
+   },
+   "correct": "B",
+   "explanation": "Declaration of Helsinki: informed consent is a fundamental requirement. Using records without consent violates autonomy. Waived consent requires ethical approval and public benefit demonstration.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_64580482",
+   "topics": [
+    "Confidentiality: HIPAA, Exceptions & Duty to Warn (Tarasoff)"
+   ],
+   "q": "A 16-year-old girl presents requesting contraception and explicitly asks for complete confidentiality from her parents. She is assessed as Gillick competent. Can you prescribe and maintain confidentiality?",
+   "options": {
+    "A": "No — parents must always be informed for under-18s",
+    "B": "Yes — a Gillick-competent minor can consent to confidential contraceptive treatment; confidentiality should be maintained unless there is a child protection concern",
+    "C": "Only if both parents agree",
+    "D": "No — contraception requires parental consent below age 16"
+   },
+   "correct": "B",
+   "explanation": "Gillick competence (Fraser guidelines for contraception): a minor under 16 can consent to contraceptive treatment if: competent to understand the advice, cannot be persuaded to involve parents, likely to begin or continue sexual activity with or without contraception, physical/mental health will suffer without advice/treatment, best interests require contraception. Confidentiality must be maintained unless child protection concerns (abuse, exploitation). Provides legal protection to the clinician (Fraser Guidelines, House of Lords 1986).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_92bb69aa",
+   "topics": [],
+   "q": "A surgeon is about to perform a laparoscopic cholecystectomy. Intraoperatively, the anatomy is unclear. He decides to proceed with the dissection, causing a common bile duct injury. The patient is not told about the injury. Under Duty of Candour (Regulation 20), what is required?",
+   "options": {
+    "A": "Only document in the notes — no obligation to tell the patient",
+    "B": "Tell the patient (or, if incapacitated, their family) about the unexpected outcome as soon as reasonably practicable, give a written apology, and offer a meeting to discuss the incident",
+    "C": "Only inform if the patient specifically asks",
+    "D": "Wait 30 days before informing the patient"
+   },
+   "correct": "B",
+   "explanation": "Duty of Candour (CQC Regulation 20, Health and Social Care Act 2008): statutory duty for all NHS organisations. A notifiable safety incident (unintended/unexpected harm that required treatment to prevent death/serious harm) must be disclosed: inform patient/next of kin as soon as practicable, written notification within 10 working days, written apology. Separate from GMC professional obligation of candour (Good Medical Practice: you must be open and honest with patients when things go wrong)."
+  },
+  {
+   "id": "q_1ad11466",
+   "topics": [],
+   "q": "A hospital ethics committee is asked to review a case where a severely premature neonate (24 weeks gestation) is kept on full life support against the parents' wishes. The parents wish treatment to be withdrawn. What ethical framework applies?",
+   "options": {
+    "A": "The hospital has absolute authority to continue treatment",
+    "B": "Best interests framework: a multidisciplinary team (including parents) should make a joint decision based on the child's best interests; if disagreement persists, court ruling may be sought (as in Gard, Haastrup cases)",
+    "C": "Parents have absolute veto power over all clinical decisions",
+    "D": "The child's best interests are defined only by the clinical team"
+   },
+   "correct": "B",
+   "explanation": "Best interests of the child (Children Act 1989, MCA 2005 principles): neither parents nor clinicians have absolute authority. A multidisciplinary best interests meeting should include parents (whose views are important but not determinative), clinical team, ethics committee. If impasse: High Court application for a declaration (as in Charlie Gard case). Factors: quality of life, likelihood of survival, pain and suffering, parental wishes. UK courts have found in some cases that continuing treatment is not in the best interests of the child."
+  },
+  {
+   "id": "q_fe8dffe6",
+   "topics": [],
+   "q": "A 14-year-old boy refuses a blood transfusion for severe anaemia on religious (Jehovah's Witness) grounds. His parents also refuse. He is assessed as having Gillick competence. What is the legal position?",
+   "options": {
+    "A": "His religious beliefs take absolute precedence over clinical judgement",
+    "B": "Under UK law, courts have consistently held that a child's refusal of life-saving treatment can be overridden if it is in their best interests — apply for a Specific Issue Order or give the transfusion in an immediate life-threatening emergency without waiting for court",
+    "C": "Parental consent alone is sufficient to withhold life-saving treatment",
+    "D": "Gillick competence gives children absolute right to refuse any treatment"
+   },
+   "correct": "B",
+   "explanation": "Under-16 refusal of life-saving treatment (UK): unlike adults, even a Gillick-competent child's refusal of life-saving treatment can be overridden by the courts (or by the clinical team in an immediate emergency). The court has a parens patriae jurisdiction. The child's views are given increasing weight with age and maturity but are not legally absolute. This differs fundamentally from the adult position under the MCA 2005."
+  },
+  {
+   "id": "q_b339c4c7",
+   "topics": [],
+   "q": "A surgeon causes a common bile duct injury during a laparoscopic cholecystectomy. The patient is not informed. What does the Duty of Candour (Regulation 20) require?",
+   "options": {
+    "A": "Only document the injury in the operative notes — no obligation to inform the patient",
+    "B": "Inform the patient (or family if incapacitated) as soon as reasonably practicable; provide a written apology within 10 working days; offer a meeting to discuss the incident and what has been learned",
+    "C": "Only inform the patient if they specifically ask whether anything went wrong",
+    "D": "Wait 30 days to be certain before informing the patient"
+   },
+   "correct": "B",
+   "explanation": "Duty of Candour (CQC Regulation 20, Health and Social Care Act 2008): statutory duty on all NHS organisations. A notifiable safety incident (unintended or unexpected harm requiring treatment to prevent death or serious harm) must be disclosed. Requirements: inform patient or next of kin as soon as practicable, written notification within 10 working days, written apology. Separate from GMC individual professional duty of candour."
+  },
+  {
+   "id": "q_e3ce3846",
+   "topics": [],
+   "q": "A 45-year-old woman has an advance decision to refuse treatment (ADRT) refusing mechanical ventilation under any circumstances. She is now admitted unconscious after a drug overdose and requires intubation. How should the ADRT be assessed?",
+   "options": {
+    "A": "All ADRTs are always enforceable without any further assessment",
+    "B": "Assess validity (written, signed, witnessed, made with capacity, not made under duress, not withdrawn) and applicability (does it clearly cover this specific clinical situation — an overdose may not have been the anticipated circumstance)",
+    "C": "ADRTs are not legally binding in England and Wales",
+    "D": "A drug overdose automatically makes the ADRT inapplicable"
+   },
+   "correct": "B",
+   "explanation": "ADRT validity (MCA 2005): made when person had capacity, in writing for life-sustaining treatment, signed, witnessed, explicitly states refusal applies even if life is at risk. Applicability: does it cover the current situation? If reasonable doubt about validity or applicability exists: treat in best interests while the uncertainty is resolved urgently. If clearly valid and applicable: legally binding and must be respected."
+  },
+  {
+   "id": "q_820ac14e",
+   "topics": [],
+   "q": "A junior doctor discovers that a senior colleague regularly arrives to work intoxicated and has made several prescribing errors. After speaking to the colleague directly, the problem continues. What is the doctor's duty?",
+   "options": {
+    "A": "Do nothing further — patient confidentiality and colleague loyalty take precedence",
+    "B": "Escalate to the clinical director, medical director, or directly to the GMC — patient safety overrides professional loyalty; GMC Good Medical Practice 2024 requires doctors to act when patients are at risk from an impaired colleague",
+    "C": "Wait until a serious adverse event occurs before escalating",
+    "D": "Speak to the colleague's family and GP instead"
+   },
+   "correct": "B",
+   "explanation": "GMC Good Medical Practice (2024, Domain 4): doctors must act when they believe patients are at risk from an impaired or poorly performing colleague. Pathway: speak to colleague (done), then escalate — clinical director, medical director, MHPS (Maintaining High Professional Standards), GMC if risk is serious or persistent. Failure to escalate is itself a fitness-to-practise concern. Sick doctors should be treated with compassion, not just punished."
+  },
+  {
+   "id": "q_44d2ecd2",
+   "topics": [
+    "Resource Allocation: QALY, Triage & Rationing During Crises"
+   ],
+   "q": "In UK healthcare resource allocation, NICE uses the quality-adjusted life year (QALY) framework. What tension does this create?",
+   "options": {
+    "A": "QALYs are universally accepted with no ethical objections",
+    "B": "QALY-based allocation maximises aggregate population health (utilitarian) but may disadvantage individuals with severe, rare, or end-of-life diseases — creating tension between justice (maximising benefit to the many) and beneficence (helping the most vulnerable)",
+    "C": "QALYs always favour expensive treatments",
+    "D": "QALYs have no relevance to resource allocation decisions"
+   },
+   "correct": "B",
+   "explanation": "NICE uses a threshold of approximately £20,000-30,000 per QALY for standard treatments. End-of-life and rare disease criteria allow higher thresholds. Ethical tensions: utilitarian QALY maximisation vs the rule of rescue (identifiable dying patients), fair innings argument (elderly have had their share), and severity of disease. These tensions are debated in health economics and bioethics.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a5517085",
+   "topics": [],
+   "q": "A pharmaceutical company offers a consultant generous speaking fees and all-expenses-paid conference travel. The consultant is involved in prescribing decisions for the company's product. What is the ethical position?",
+   "options": {
+    "A": "This is standard industry practice and fully acceptable",
+    "B": "This represents a conflict of interest that must be declared to the employer, journal editors, and professional bodies, and may require recusal from relevant prescribing or formulary decisions if material influence is likely",
+    "C": "It is only a problem if prescribing decisions measurably change",
+    "D": "There is an acceptable gift threshold below which no declaration is needed"
+   },
+   "correct": "B",
+   "explanation": "GMC Good Medical Practice and ABPI code: any financial relationship with an industry whose products you may prescribe is a potential conflict of interest. Must be declared and managed — not just avoided. No acceptable financial threshold for prescribers. Transparency Act equivalent (Sunshine Act) requires disclosure. The test: would a reasonable person feel the relationship could influence clinical judgement?"
+  },
+  {
+   "id": "q_e6a0fe2e",
+   "topics": [],
+   "q": "A 72-year-old man with advanced renal and heart failure asks whether he can refuse CPR. What is the correct answer?",
+   "options": {
+    "A": "No — DNACPR orders can only be issued by clinicians",
+    "B": "Yes — a competent adult can request that CPR not be attempted; this should be documented as an advance decision or DNACPR order; equally, patients cannot demand CPR if clinicians assess it as clinically futile",
+    "C": "No — CPR must always be attempted on any patient who has not been assessed by a consultant",
+    "D": "Yes, but only if the patient's family agrees with the decision"
+   },
+   "correct": "B",
+   "explanation": "DNACPR decisions: a competent patient has the right to refuse CPR — this should be documented. Equally, patients cannot demand CPR if clinicians judge it futile (ECHR Article 2 does not require futile treatment). Resuscitation Council UK: DNACPR is primarily a clinical decision but the patient's informed wishes are central. Family should be involved but cannot override a competent patient's expressed wishes."
+  },
+  {
+   "id": "q_f6f7c2fa",
+   "topics": [
+    "Research Ethics: Belmont Report, IRB Oversight & Informed Consent",
+    "Informed Consent: Components, Capacity & Documentation"
+   ],
+   "q": "Research investigators use patient records without individual consent to identify trial participants for a study on a common disease. Which fundamental research ethics principle is most clearly violated?",
+   "options": {
+    "A": "Beneficence alone",
+    "B": "Informed consent and respect for patient autonomy — the Declaration of Helsinki (2013) and Good Clinical Practice require voluntary informed consent for research involving human subjects",
+    "C": "Justice (equitable participant selection) alone",
+    "D": "Non-maleficence alone"
+   },
+   "correct": "B",
+   "explanation": "Declaration of Helsinki (2013) and ICH GCP: informed consent is a fundamental requirement for all research involving human participants. Using identifiable records without consent violates autonomy. Waived consent (e.g. for large database studies) requires prospective ethical approval, public benefit justification, and usually a privacy impact assessment. The Caldicott principles also govern use of patient data in research.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_231612fc",
+   "topics": [
+    "Four Principles of Bioethics: Autonomy, Beneficence, Non-maleficence, Justice"
+   ],
+   "q": "A 58-year-old man with stage III colon cancer is fully informed of the benefits and risks of adjuvant chemotherapy and, after reflection, declines it. His oncologist disagrees but respects his decision and documents the discussion. Which ethical principle is the oncologist primarily upholding?",
+   "options": {
+    "A": "Non-maleficence",
+    "B": "Autonomy",
+    "C": "Beneficence",
+    "D": "Distributive justice"
+   },
+   "correct": "B",
+   "explanation": "Respecting an informed, capable patient's refusal of treatment upholds autonomy. Beneficence would favor pursuing the treatment the physician believes is in the patient's interest, which is why it is not the principle being honored here."
+  },
+  {
+   "id": "q_9a32936e",
+   "topics": [
+    "Decision-Making Capacity vs Competency: Assessment Tools"
+   ],
+   "q": "A 72-year-old man with mild dementia is admitted with pneumonia and refuses IV antibiotics. His daughter says he has dementia and cannot decide. What is the most appropriate way to determine his ability to refuse treatment?",
+   "options": {
+    "A": "Assess whether he can understand the information, appreciate its relevance to himself, reason about options, and express a consistent choice about this decision",
+    "B": "A Mini-Mental State Examination score below 24 establishes that he lacks capacity",
+    "C": "A diagnosis of dementia automatically means he lacks decision-making capacity",
+    "D": "A court must declare him incompetent before his refusal can be set aside"
+   },
+   "correct": "A",
+   "explanation": "Capacity is decision-specific and is assessed clinically by any physician using understanding, appreciation, reasoning, and expression of a choice. Cognitive screening scores and diagnoses alone do not determine capacity, and competency is a legal determination made by a court."
+  },
+  {
+   "id": "q_12e88378",
+   "topics": [
+    "Surrogate Decision Making: Hierarchy & Best Interest Standard"
+   ],
+   "q": "An 80-year-old woman is unresponsive after a massive stroke. She has no advance directive or designated proxy. Her husband, her adult daughter, and a close friend are all present. Who should serve as the primary surrogate decision maker?",
+   "options": {
+    "A": "Her husband",
+    "B": "Her close friend",
+    "C": "Her adult daughter",
+    "D": "The hospital ethics committee"
+   },
+   "correct": "A",
+   "explanation": "Absent a proxy, the surrogate hierarchy generally begins with the spouse, then adult children, parents, siblings, and then others. The surrogate uses substituted judgment based on the patient's known wishes and, if unknown, the best interest standard."
+  },
+  {
+   "id": "q_ea706b4c",
+   "topics": [
+    "Advance Directives: Living Will, Healthcare Proxy & POLST"
+   ],
+   "q": "A 78-year-old man with end-stage COPD wants to avoid intubation and CPR in any setting, including at home, and wants EMS to follow his wishes. Which document is most appropriate?",
+   "options": {
+    "A": "A living will alone",
+    "B": "A POLST form completed with his physician",
+    "C": "A durable power of attorney for finances",
+    "D": "A healthcare proxy designation alone"
+   },
+   "correct": "B",
+   "explanation": "A POLST is a portable medical order signed by a clinician that EMS and other facilities can act on for patients with serious advanced illness. A living will or proxy designation is not an actionable medical order and may not be followed by EMS in an emergency."
+  },
+  {
+   "id": "q_b388d7ef",
+   "topics": [
+    "Truth-Telling: Disclosure of Diagnosis & Prognostic Uncertainty"
+   ],
+   "q": "The family of an 85-year-old competent man with newly diagnosed metastatic pancreatic cancer asks the physician not to tell him the diagnosis because it will upset him. What is the best next step?",
+   "options": {
+    "A": "Invoke therapeutic privilege and withhold the diagnosis until the family agrees",
+    "B": "Comply with the family's request and withhold the diagnosis",
+    "C": "Disclose the full diagnosis and prognosis immediately without asking his preferences",
+    "D": "Speak with the patient privately and ask how much information he wants and who should be involved in decisions"
+   },
+   "correct": "D",
+   "explanation": "Competent patients have the right to decide what they want to know, so the physician should elicit his preferences. Withholding information at the family's request violates autonomy, and therapeutic privilege is very narrowly applied."
+  },
+  {
+   "id": "q_db960232",
+   "topics": [
+    "Breaking Confidentiality: Public Health Reporting & Child Abuse"
+   ],
+   "q": "A 4-year-old boy is brought to the ED with a spiral femur fracture and multiple bruises in different stages of healing. His father gives a changing account of a fall. What is the most appropriate action?",
+   "options": {
+    "A": "Keep the concerns confidential to preserve the physician-parent relationship",
+    "B": "Obtain the parents' written permission before making any report",
+    "C": "Report suspected abuse to child protective services",
+    "D": "Wait for definitive proof of abuse before reporting"
+   },
+   "correct": "C",
+   "explanation": "Physicians are mandated reporters and must report reasonable suspicion of child abuse; proof is not required and parental consent is not needed. This is a legal exception to confidentiality."
+  },
+  {
+   "id": "q_63407588",
+   "topics": [
+    "Consent for Minors: Mature Minor Doctrine & Emancipated Minors"
+   ],
+   "q": "A 16-year-old girl who is married, lives independently, and supports herself is brought to the ED with signs of acute appendicitis and needs surgery. Her parents cannot be reached. Who can provide informed consent for the operation?",
+   "options": {
+    "A": "An older sibling who is a legal adult",
+    "B": "The patient herself, as an emancipated minor",
+    "C": "A court-appointed guardian ad litem",
+    "D": "Only a parent or legal guardian"
+   },
+   "correct": "B",
+   "explanation": "Emancipated minors (for example, those who are married, self-supporting, or in the military) can consent to their own medical care. Parental consent and court orders are therefore not required."
+  },
+  {
+   "id": "q_3f3a83d4",
+   "topics": [
+    "End-of-Life Ethics: Withdrawing vs Withholding Treatment"
+   ],
+   "q": "An ICU team and the family of a ventilator-dependent patient with irreversible anoxic brain injury agree that the patient would not want prolonged life support. A resident states that stopping the ventilator is ethically worse than never having started it. Which statement is most accurate?",
+   "options": {
+    "A": "Withdrawing life-sustaining treatment is equivalent to euthanasia",
+    "B": "Withdrawing a treatment is ethically equivalent to withholding it when it no longer serves the patient's goals",
+    "C": "Treatment once started must be continued until the patient dies",
+    "D": "Withdrawal requires a court order but withholding does not"
+   },
+   "correct": "B",
+   "explanation": "There is no ethical or legal distinction between withholding and withdrawing treatment that is not consistent with the patient's goals. Withdrawal allows the underlying disease to take its course and is not euthanasia."
+  },
+  {
+   "id": "q_d4499c5a",
+   "topics": [
+    "Do Not Resuscitate Orders: Physician Orders & Patient Wishes"
+   ],
+   "q": "A 70-year-old man with metastatic lung cancer and a valid DNR order is scheduled for palliative surgery to relieve a bowel obstruction. What is the most appropriate approach to his DNR order perioperatively?",
+   "options": {
+    "A": "Consider the DNR order void once anesthesia begins",
+    "B": "Automatically suspend the DNR order for the duration of surgery",
+    "C": "Discuss the order with him beforehand and reach an informed decision to maintain, modify, or suspend it",
+    "D": "Let the anesthesiologist decide unilaterally whether to honor it"
+   },
+   "correct": "C",
+   "explanation": "Required reconsideration means the DNR is reviewed with the patient or surrogate, who decides what applies during the procedure. Automatic suspension disregards patient autonomy."
+  },
+  {
+   "id": "q_7bec08b7",
+   "topics": [
+    "Medical Futility: Definition, Process & Institutional Policy"
+   ],
+   "q": "A 66-year-old man has multiorgan failure with no reasonable chance of recovery despite maximal support. His family insists on continuing full resuscitation, and the team believes CPR would be futile. What is the most appropriate next step?",
+   "options": {
+    "A": "Obtain a court order before any further discussion",
+    "B": "Immediately write a DNR order without informing the family",
+    "C": "Follow the institutional futility policy, including continued communication and ethics consultation",
+    "D": "Provide whatever the family demands because of their autonomy"
+   },
+   "correct": "C",
+   "explanation": "Disputes over futility are handled through a fair process: communication, a second opinion, ethics consultation, and the institutional policy. Unilateral decisions undermine trust, while unlimited deference to demands ignores physician integrity."
+  },
+  {
+   "id": "q_47d9feeb",
+   "topics": [
+    "Physician-Assisted Death: MAID Laws & Eligibility Criteria"
+   ],
+   "q": "Under US state death-with-dignity statutes, which of the following patients is eligible for medical aid in dying?",
+   "options": {
+    "A": "A 70-year-old man with terminal cancer who asks the physician to give him a lethal injection",
+    "B": "A 58-year-old woman with ALS and a prognosis of 4 months confirmed by two physicians, who is capable and requests an oral medication she can self-administer",
+    "C": "A 40-year-old man with severe treatment-resistant depression but no terminal illness",
+    "D": "A 75-year-old woman with advanced dementia whose family requests it"
+   },
+   "correct": "B",
+   "explanation": "Eligibility generally requires an adult resident with a terminal illness (prognosis of about 6 months or less), decision-making capacity, and self-administration of the drug. Psychiatric illness alone, surrogate requests, and physician-administered injection (euthanasia) do not qualify."
+  },
+  {
+   "id": "q_b141a487",
+   "topics": [
+    "Organ Transplant Ethics: Allocation Principles & UNOS Policy"
+   ],
+   "q": "A transplant committee is deciding how to allocate a donor liver among several candidates. Which criterion is most appropriate?",
+   "options": {
+    "A": "The candidate's status as a public figure",
+    "B": "Medical urgency as reflected by the MELD score, along with blood-type and size compatibility",
+    "C": "The candidate's perceived social worth or occupation",
+    "D": "The candidate's ability to pay"
+   },
+   "correct": "B",
+   "explanation": "UNOS allocation uses objective medical criteria such as urgency, expected benefit, and compatibility, along with waiting time and geography. Social worth, wealth, and celebrity are not acceptable criteria."
+  },
+  {
+   "id": "q_6d21cfb0",
+   "topics": [
+    "Randomized Controlled Trials: Equipoise, Placebo Use & Stopping Rules"
+   ],
+   "q": "In a double-blind trial comparing a new anticoagulant with standard therapy, a planned interim analysis shows significantly lower mortality in the new drug arm. What is the most appropriate action?",
+   "options": {
+    "A": "Continue until the planned end date to maximize statistical power",
+    "B": "Continue the trial but stop reporting interim data",
+    "C": "The data safety monitoring board recommends stopping the trial early so all participants can receive the better therapy",
+    "D": "Unblind the investigators but continue enrollment unchanged"
+   },
+   "correct": "C",
+   "explanation": "Independent data safety monitoring boards can stop a trial early for overwhelming benefit, since continuing would violate clinical equipoise. Withholding a clearly superior treatment from the control arm is unethical."
+  },
+  {
+   "id": "q_7a52273b",
+   "topics": [
+    "Vulnerable Populations in Research: Prisoners, Children & Pregnant Women"
+   ],
+   "q": "An investigator plans a minimal-risk observational study of sleep habits in 12-year-old children. The parents of one child agree to participation. In addition to the parents' permission, what is required?",
+   "options": {
+    "A": "A court order",
+    "B": "The child's assent",
+    "C": "A waiver of all consent requirements",
+    "D": "Consent from the child alone"
+   },
+   "correct": "B",
+   "explanation": "Research with children requires parental permission plus the child's assent when the child is capable of giving it. Parental permission is not waived simply because the study is low risk."
+  },
+  {
+   "id": "q_f2825fd4",
+   "topics": [
+    "Conflicts of Interest: Pharmaceutical Industry & Disclosure Requirements"
+   ],
+   "q": "A cardiologist who receives consulting fees from a device manufacturer is invited to present trial results on that manufacturer's device at a national conference. What is the most appropriate action?",
+   "options": {
+    "A": "No disclosure is needed if the data are accurate",
+    "B": "Disclose the financial relationship to the audience and organizers",
+    "C": "Disclose only if the device performs poorly",
+    "D": "Decline all invitations from any funded source"
+   },
+   "correct": "B",
+   "explanation": "Conflicts of interest are managed primarily by transparent disclosure so that others can evaluate possible bias. Accuracy of the data does not remove the duty to disclose."
+  },
+  {
+   "id": "q_1029ebe2",
+   "topics": [
+    "Crisis Standards of Care: Pandemic Triage Frameworks"
+   ],
+   "q": "During a pandemic surge, a hospital has more patients needing ventilators than it has available. Which allocation approach is most consistent with accepted crisis standards of care?",
+   "options": {
+    "A": "Perceived social contribution of the patient",
+    "B": "Ability to pay for care",
+    "C": "First come, first served",
+    "D": "Prioritize by an objective, consistently applied assessment of likelihood of short-term survival, such as SOFA score, to save the most lives"
+   },
+   "correct": "D",
+   "explanation": "Crisis frameworks aim to maximize benefit using objective clinical criteria applied equally to all patients. First-come allocation, wealth, and social worth are not clinically relevant and are considered unjust."
+  },
+  {
+   "id": "q_2a689bf2",
+   "topics": [
+    "Social Justice in Medicine: Health Disparities & Structural Racism"
+   ],
+   "q": "A community clinic in a historically redlined neighborhood serves a largely Black population with high asthma admission rates linked to housing conditions and air pollution. Which concept best explains these disparities?",
+   "options": {
+    "A": "Innate biological differences between racial groups",
+    "B": "Patient nonadherence as the sole cause",
+    "C": "Structural racism shaping housing, environmental exposures, and access to care",
+    "D": "Random variation unrelated to social factors"
+   },
+   "correct": "C",
+   "explanation": "Structural racism refers to historical and current policies, such as redlining, that produce unequal living conditions and health outcomes. Race is a social, not a biological, determinant, and attributing disparities solely to patient behavior ignores these systems."
+  },
+  {
+   "id": "q_d45b731b",
+   "topics": [
+    "Cultural Competency: Interpreter Services & Culturally Sensitive Care"
+   ],
+   "q": "A Spanish-speaking patient with limited English proficiency requires informed consent for a procedure. His bilingual 10-year-old son offers to interpret. What is the most appropriate approach?",
+   "options": {
+    "A": "Use a qualified professional medical interpreter",
+    "B": "Ask a bilingual housekeeping staff member to interpret",
+    "C": "Use hand gestures and simple English",
+    "D": "Allow the 10-year-old son to interpret"
+   },
+   "correct": "A",
+   "explanation": "Qualified medical interpreters should be used for consent and clinical discussions. Children and untrained staff risk errors, breaches of confidentiality, and undue burden."
+  },
+  {
+   "id": "q_35d6144d",
+   "topics": [
+    "Ethical Issues in Psychiatry: Involuntary Commitment & Restraint Use"
+   ],
+   "q": "Which of the following patients meets criteria for involuntary psychiatric hospitalization?",
+   "options": {
+    "A": "A 45-year-old woman with major depression, a specific suicide plan with intent and means, who refuses admission",
+    "B": "A 25-year-old man who uses cocaine and wants to continue",
+    "C": "A 60-year-old woman with eccentric beliefs who works and cares for herself",
+    "D": "A 30-year-old man with schizophrenia who is calm, lives with family, and declines medication"
+   },
+   "correct": "A",
+   "explanation": "Involuntary commitment requires a mental illness with imminent danger to self or others, or grave disability. Refusing treatment, substance use, or unusual beliefs alone are insufficient."
+  },
+  {
+   "id": "q_1c581105",
+   "topics": [
+    "Pediatric Ethics: Parental Rights vs Child Welfare"
+   ],
+   "q": "A 6-year-old girl has newly diagnosed acute lymphoblastic leukemia with a high likelihood of cure with chemotherapy. Her parents refuse all treatment on religious grounds. What is the most appropriate step?",
+   "options": {
+    "A": "Respect the parents' decision as an exercise of parental autonomy",
+    "B": "Seek a court order authorizing treatment",
+    "C": "Administer chemotherapy covertly without informing the parents",
+    "D": "Delay treatment until the child is old enough to decide"
+   },
+   "correct": "B",
+   "explanation": "Parents may not refuse effective, life-saving treatment for a child; the state can intervene through the courts under the child's best interest standard. Covert treatment is deceptive and inappropriate."
+  },
+  {
+   "id": "q_19c1e443",
+   "topics": [
+    "Adolescent Confidentiality: STI, Substance Abuse & Reproductive Health"
+   ],
+   "q": "A 15-year-old girl asks a physician for gonorrhea and chlamydia testing and says she does not want her parents told. She has no signs of coercion or abuse. What is the most appropriate response?",
+   "options": {
+    "A": "Refuse testing until a parent attends the visit",
+    "B": "Test and treat her confidentially without parental notification",
+    "C": "Notify her parents of the results",
+    "D": "Require parental consent before testing"
+   },
+   "correct": "B",
+   "explanation": "In all US states, minors can consent to the diagnosis and treatment of sexually transmitted infections, and the visit remains confidential. Other circumstances, such as suspected abuse, would change the analysis."
+  },
+  {
+   "id": "q_26579980",
+   "topics": [
+    "Reproductive Ethics: Abortion, Contraception & Assisted Reproduction"
+   ],
+   "q": "A physician morally objects to prescribing emergency contraception. A woman presents requesting it. In a non-emergency setting, what is the most appropriate action?",
+   "options": {
+    "A": "Prescribe it despite the objection because conscience claims are never allowed",
+    "B": "Decline without telling her about the option or where to get it",
+    "C": "Lecture her about the physician's moral views before prescribing",
+    "D": "Inform her of the option and refer her promptly to a provider who will prescribe it"
+   },
+   "correct": "D",
+   "explanation": "Conscientious objection is permitted but must not impede access: the physician must be transparent, respectful, and ensure timely referral. Failing to inform the patient abandons her."
+  },
+  {
+   "id": "q_de2c3cbe",
+   "topics": [
+    "Genetic Testing Ethics: Privacy, Discrimination & Incidental Findings"
+   ],
+   "q": "A 30-year-old man tests positive for a BRCA1 pathogenic variant and worries about discrimination. Under the Genetic Information Nondiscrimination Act (GINA), which of the following is NOT protected?",
+   "options": {
+    "A": "Eligibility for life insurance",
+    "B": "Health insurance premiums",
+    "C": "Hiring decisions by employers",
+    "D": "Group health plan coverage"
+   },
+   "correct": "A",
+   "explanation": "GINA bars discrimination based on genetic information in health insurance and employment. It does not cover life, disability, or long-term care insurance."
+  },
+  {
+   "id": "q_ea57c8cf",
+   "topics": [
+    "AI & Technology Ethics in Medicine: Bias, Privacy & Decision Support"
+   ],
+   "q": "A hospital plans to deploy a machine-learning sepsis prediction tool trained mostly on data from one demographic group at a single center. What is the most appropriate step before deployment?",
+   "options": {
+    "A": "Remove clinician ability to override its recommendations",
+    "B": "Validate its performance across demographic subgroups and in the local patient population",
+    "C": "Deploy it widely because algorithms are inherently objective",
+    "D": "Skip validation if the developer reports high overall accuracy"
+   },
+   "correct": "B",
+   "explanation": "Algorithms can encode bias from unrepresentative training data and cause inequitable care, so subgroup and local validation are needed with clinician oversight. Overall accuracy can conceal poor performance in underrepresented groups."
+  },
+  {
+   "id": "q_79ccacb8",
+   "topics": [
+    "Global Health Ethics: Research in Low-Income Countries & Standard of Care"
+   ],
+   "q": "A sponsor proposes a trial in a low-income country of a new regimen to prevent mother-to-child HIV transmission, using a placebo control, although a proven effective regimen exists but is expensive. According to the Declaration of Helsinki, what should the control group receive?",
+   "options": {
+    "A": "Placebo, because the local standard of care is no treatment",
+    "B": "Whatever the host country can afford",
+    "C": "No intervention, with participants informed of the risk",
+    "D": "The best proven intervention available"
+   },
+   "correct": "D",
+   "explanation": "The Declaration of Helsinki holds that new interventions should be tested against the best proven intervention, with placebo reserved for when no proven intervention exists or compelling methodological reasons exist and no serious harm results. Using a lower local standard exploits vulnerable populations."
+  }
+ ]
+}

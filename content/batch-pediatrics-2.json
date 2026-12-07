@@ -1,0 +1,769 @@
+[
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Asthma: Severity Classification & Step Therapy",
+  "q": "A 8-year-old boy has cough and wheeze 3 days per week and a nighttime awakening about once a month. He uses albuterol 3 days per week with no limitation of normal activity. Spirometry is normal between episodes. Which is the most appropriate management?",
+  "options": {
+   "A": "Albuterol as needed only",
+   "B": "Daily low-dose inhaled corticosteroid",
+   "C": "Daily medium-dose inhaled corticosteroid plus a long-acting beta agonist",
+   "D": "Short course of oral prednisone"
+  },
+  "correct": "B",
+  "explanation": "Symptoms more than 2 days per week but not daily indicate mild persistent asthma, for which a daily low-dose ICS is preferred. SABA alone is for intermittent asthma, and ICS-LABA is reserved for higher steps."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Asthma: Severity Classification & Step Therapy",
+  "q": "A 6-year-old girl with persistent asthma on daily inhaled fluticasone by metered-dose inhaler without a spacer has a sore mouth. Examination shows white plaques on the tongue and buccal mucosa that scrape off. Which measure would most likely have prevented this problem?",
+  "options": {
+   "A": "Use of a spacer and rinsing the mouth after each dose",
+   "B": "Switching to oral montelukast alone",
+   "C": "Taking the inhaler at bedtime only",
+   "D": "Adding an oral antihistamine"
+  },
+  "correct": "A",
+  "explanation": "Oropharyngeal candidiasis is the most common local adverse effect of ICS and is reduced by using a spacer and rinsing the mouth after use. The other measures do not reduce oropharyngeal drug deposition."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Asthma: Severity Classification & Step Therapy",
+  "q": "A 7-year-old girl with known asthma presents to the ED with wheezing, retractions, and speaking in short sentences. SpO2 is 91% on room air. Which is the most appropriate initial management?",
+  "options": {
+   "A": "Oral montelukast and observation",
+   "B": "IV aminophylline infusion",
+   "C": "Inhaled albuterol with ipratropium and a systemic corticosteroid",
+   "D": "IV magnesium sulfate alone"
+  },
+  "correct": "C",
+  "explanation": "Moderate-to-severe exacerbations are treated with oxygen, repeated inhaled SABA (with ipratropium) and early systemic corticosteroids. Magnesium is reserved for severe refractory cases, and montelukast and aminophylline are not recommended acutely."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Cystic Fibrosis: Genetics, Diagnosis & Pulmonary Management",
+  "q": "A 2-year-old boy has recurrent pneumonias, bulky greasy stools, and poor weight gain. Sweat chloride is 85 mmol/L. His parents are healthy. The most common mutation causing this disease results in which mechanism?",
+  "options": {
+   "A": "Misfolded CFTR protein that is degraded and not delivered to the cell surface",
+   "B": "Overactive epithelial sodium channel with normal CFTR",
+   "C": "Defective dynein arms of cilia",
+   "D": "Deficiency of alpha-1 antitrypsin in hepatocytes"
+  },
+  "correct": "A",
+  "explanation": "Cystic fibrosis is autosomal recessive; the F508 deletion causes misfolding of CFTR, which is degraded in the ER, so chloride secretion is lost. Dynein defects cause primary ciliary dyskinesia."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Cystic Fibrosis: Genetics, Diagnosis & Pulmonary Management",
+  "q": "A full-term newborn has abdominal distension and failure to pass meconium in 48 hours. Contrast enema shows a microcolon with inspissated meconium in the terminal ileum. Which test best confirms the underlying diagnosis?",
+  "options": {
+   "A": "Rectal suction biopsy",
+   "B": "Sweat chloride test by pilocarpine iontophoresis",
+   "C": "Fecal elastase",
+   "D": "Chest CT"
+  },
+  "correct": "B",
+  "explanation": "Meconium ileus is highly associated with cystic fibrosis, confirmed by sweat chloride of 60 mmol/L or more. Rectal biopsy diagnoses Hirschsprung disease, and fecal elastase only assesses pancreatic insufficiency."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Cystic Fibrosis: Genetics, Diagnosis & Pulmonary Management",
+  "q": "A 10-year-old girl with cystic fibrosis has chronic cough with thick, purulent sputum that is difficult to clear. Which inhaled medication acts by cleaving extracellular DNA released from degraded neutrophils?",
+  "options": {
+   "A": "Albuterol",
+   "B": "Dornase alfa",
+   "C": "Ipratropium",
+   "D": "Cromolyn"
+  },
+  "correct": "B",
+  "explanation": "Dornase alfa is recombinant human DNase that reduces sputum viscosity by cleaving neutrophil-derived DNA and improves lung function in CF. Albuterol and ipratropium are bronchodilators and cromolyn is a mast cell stabilizer."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Otitis Media: Acute & Chronic, Antibiotic Criteria",
+  "q": "A 14-month-old girl has fever of 38.5 C and ear tugging for 2 days. Otoscopy of both ears shows bulging, erythematous tympanic membranes with decreased mobility. She has not received antibiotics recently. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Observation without antibiotics",
+   "B": "High-dose amoxicillin",
+   "C": "Oral azithromycin",
+   "D": "Tympanostomy tubes"
+  },
+  "correct": "B",
+  "explanation": "Bilateral AOM in a child younger than 2 years warrants antibiotics, and high-dose amoxicillin (80-90 mg/kg/day) is first line. Observation is only for select older children with mild unilateral disease."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Otitis Media: Acute & Chronic, Antibiotic Criteria",
+  "q": "A 3-year-old boy has fever and a bulging, purulent tympanic membrane. He completed a course of amoxicillin for sinusitis 3 weeks ago. Which is the most appropriate antibiotic?",
+  "options": {
+   "A": "Amoxicillin",
+   "B": "Amoxicillin-clavulanate",
+   "C": "Penicillin V",
+   "D": "Doxycycline"
+  },
+  "correct": "B",
+  "explanation": "Amoxicillin within the previous 30 days increases the likelihood of beta-lactamase-producing H. influenzae or M. catarrhalis, so amoxicillin-clavulanate is chosen. Doxycycline is avoided in young children."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Otitis Media: Acute & Chronic, Antibiotic Criteria",
+  "q": "A 4-year-old girl has had bilateral middle ear effusions for 4 months without signs of acute infection. An audiogram shows a mild conductive hearing loss and she has speech delay. Which is the most appropriate next step?",
+  "options": {
+   "A": "Repeat course of amoxicillin",
+   "B": "Oral decongestants",
+   "C": "Tympanostomy tube placement",
+   "D": "Systemic corticosteroids"
+  },
+  "correct": "C",
+  "explanation": "Otitis media with effusion persisting 3 months or more with documented hearing loss or language delay is an indication for tympanostomy tubes. Antibiotics, decongestants, and steroids do not improve outcomes."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Otitis Externa",
+  "q": "A 12-year-old boy who swims daily has ear pain worsened by pulling on the pinna. The ear canal is erythematous, edematous, and filled with purulent debris. Which organism is the most common cause?",
+  "options": {
+   "A": "Streptococcus pneumoniae",
+   "B": "Pseudomonas aeruginosa",
+   "C": "Haemophilus influenzae",
+   "D": "Aspergillus niger"
+  },
+  "correct": "B",
+  "explanation": "Acute otitis externa is most commonly caused by Pseudomonas aeruginosa and Staphylococcus aureus. S. pneumoniae and H. influenzae cause otitis media."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Otitis Externa",
+  "q": "A 9-year-old girl with tympanostomy tubes has acute otitis externa with otorrhea through a known tympanic membrane perforation. Which topical therapy is most appropriate?",
+  "options": {
+   "A": "Neomycin-polymyxin B-hydrocortisone drops",
+   "B": "Ciprofloxacin-dexamethasone drops",
+   "C": "Acetic acid drops alone",
+   "D": "Clotrimazole drops"
+  },
+  "correct": "B",
+  "explanation": "With a perforation or tubes, a nonototoxic topical fluoroquinolone is preferred. Neomycin-containing and acidifying drops can be ototoxic or irritating to the middle ear."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Otitis Externa",
+  "q": "A 10-year-old boy has itching and fullness of the right ear after 2 weeks of antibiotic ear drops. The canal contains white fluffy debris with black dots. Which is the most likely cause?",
+  "options": {
+   "A": "Pseudomonas aeruginosa",
+   "B": "Staphylococcus aureus",
+   "C": "Aspergillus species",
+   "D": "Group A Streptococcus"
+  },
+  "correct": "C",
+  "explanation": "Otomycosis follows prolonged topical antibacterial use and shows fluffy debris with black spores typical of Aspergillus. Treatment is canal debridement and topical antifungal. Bacterial otitis externa would not worsen with antibiotics."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Streptococcal Pharyngitis & Tonsillitis",
+  "q": "A 7-year-old boy has fever, sore throat, tonsillar exudates, tender anterior cervical lymphadenopathy, and no cough. A rapid antigen detection test is negative. Which is the most appropriate next step?",
+  "options": {
+   "A": "Throat culture",
+   "B": "Start penicillin empirically without further testing",
+   "C": "Anti-streptolysin O titer",
+   "D": "Monospot test"
+  },
+  "correct": "A",
+  "explanation": "In children, a negative rapid antigen test should be followed by a throat culture because of its lower sensitivity. ASO titers reflect past infection and are not used for acute diagnosis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Streptococcal Pharyngitis & Tonsillitis",
+  "q": "A 6-year-old girl is diagnosed with group A streptococcal pharyngitis. Prompt antibiotic therapy is most effective at preventing which complication?",
+  "options": {
+   "A": "Acute rheumatic fever",
+   "B": "Poststreptococcal glomerulonephritis",
+   "C": "Kawasaki disease",
+   "D": "IgA vasculitis"
+  },
+  "correct": "A",
+  "explanation": "Antibiotics started within about 9 days of illness prevent acute rheumatic fever. They do not reliably prevent poststreptococcal glomerulonephritis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Streptococcal Pharyngitis & Tonsillitis",
+  "q": "A 9-year-old boy with culture-proven group A streptococcal pharyngitis has a history of anaphylaxis to amoxicillin. Which is the most appropriate antibiotic?",
+  "options": {
+   "A": "Cephalexin",
+   "B": "Clindamycin",
+   "C": "Doxycycline",
+   "D": "Ciprofloxacin"
+  },
+  "correct": "B",
+  "explanation": "With a history of immediate-type penicillin hypersensitivity, clindamycin (or a macrolide) is used. Cephalexin is avoided because of cross-reactivity, and doxycycline and fluoroquinolones are not appropriate in children."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Peritonsillar Abscess",
+  "q": "A 16-year-old girl has 4 days of severe sore throat, fever, trismus, and a muffled voice. Examination shows a unilateral tonsillar bulge with uvular deviation to the opposite side. What is the most likely diagnosis?",
+  "options": {
+   "A": "Peritonsillar abscess",
+   "B": "Epiglottitis",
+   "C": "Infectious mononucleosis",
+   "D": "Diphtheria"
+  },
+  "correct": "A",
+  "explanation": "Trismus, hot-potato voice, and a unilateral bulging tonsil with uvular deviation are classic for peritonsillar abscess. Mononucleosis causes bilateral tonsillar enlargement without trismus."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Peritonsillar Abscess",
+  "q": "A 15-year-old boy with a confirmed peritonsillar abscess is hemodynamically stable with a patent airway. Which is the most appropriate management?",
+  "options": {
+   "A": "Oral penicillin and discharge without drainage",
+   "B": "Needle aspiration or incision and drainage plus antibiotics",
+   "C": "Immediate tonsillectomy under emergency conditions",
+   "D": "Corticosteroids alone"
+  },
+  "correct": "B",
+  "explanation": "Treatment is drainage by needle aspiration or incision, plus antibiotics active against streptococci and oral anaerobes. Antibiotics alone are insufficient for an established abscess."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Peritonsillar Abscess",
+  "q": "Which organism is the most common single pathogen isolated from peritonsillar abscesses in adolescents?",
+  "options": {
+   "A": "Streptococcus pyogenes",
+   "B": "Haemophilus influenzae type b",
+   "C": "Corynebacterium diphtheriae",
+   "D": "Candida albicans"
+  },
+  "correct": "A",
+  "explanation": "Group A Streptococcus is the most common isolate, often with oral anaerobes. Hib and diphtheria cause epiglottitis and pseudomembranous pharyngitis, respectively."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Pneumonia: Bacterial & Viral",
+  "q": "A 4-year-old fully immunized girl has fever, cough, and tachypnea for 2 days. She has focal crackles and a lobar infiltrate on chest radiograph. SpO2 is 97% and she is tolerating oral intake. Which is the most appropriate treatment?",
+  "options": {
+   "A": "High-dose amoxicillin",
+   "B": "Azithromycin",
+   "C": "Oseltamivir",
+   "D": "Intramuscular gentamicin"
+  },
+  "correct": "A",
+  "explanation": "High-dose amoxicillin covers S. pneumoniae, the leading cause of bacterial community-acquired pneumonia in preschoolers, and is first line for outpatients. Azithromycin is for atypical pathogens."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Pneumonia: Bacterial & Viral",
+  "q": "A 9-year-old boy has a 10-day history of low-grade fever, headache, and dry cough. He appears well. Chest radiograph shows bilateral patchy interstitial infiltrates. Which is the most appropriate therapy?",
+  "options": {
+   "A": "Amoxicillin",
+   "B": "Azithromycin",
+   "C": "Ceftriaxone",
+   "D": "Vancomycin"
+  },
+  "correct": "B",
+  "explanation": "This is typical for Mycoplasma pneumoniae, which lacks a cell wall and responds to macrolides such as azithromycin. Beta-lactams and vancomycin act on cell walls and are ineffective."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Pneumonia: Bacterial & Viral",
+  "q": "A 2-year-old boy has 3 days of rhinorrhea, low-grade fever, wheeze, and tachypnea. Chest radiograph shows bilateral perihilar interstitial infiltrates and RSV PCR is positive. SpO2 is 95%. Which is the most appropriate management?",
+  "options": {
+   "A": "Supportive care without antibiotics",
+   "B": "Amoxicillin-clavulanate",
+   "C": "Intravenous ribavirin",
+   "D": "Azithromycin"
+  },
+  "correct": "A",
+  "explanation": "Viral pneumonia is managed supportively with hydration and oxygen as needed. Antibiotics are not indicated without evidence of bacterial coinfection."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Gastroenteritis & Dehydration: Oral Rehydration Therapy",
+  "q": "A 2-year-old girl has 2 days of watery diarrhea and vomiting. She is alert, has dry mucous membranes, slightly decreased urine output, and tolerates sips. Which is the most appropriate management?",
+  "options": {
+   "A": "Oral rehydration solution in small frequent volumes",
+   "B": "IV normal saline 20 mL/kg bolus",
+   "C": "Clear apple juice",
+   "D": "Loperamide"
+  },
+  "correct": "A",
+  "explanation": "Mild-to-moderate dehydration is treated with reduced-osmolarity oral rehydration solution given in small frequent amounts. High-sugar juices worsen diarrhea, and loperamide is not recommended in young children."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Gastroenteritis & Dehydration: Oral Rehydration Therapy",
+  "q": "A 3-year-old boy with gastroenteritis is lethargic with cool extremities, weak pulses, capillary refill of 4 seconds, and sunken eyes. What is the most appropriate initial step?",
+  "options": {
+   "A": "Oral rehydration over 4 hours",
+   "B": "IV isotonic crystalloid bolus of 20 mL/kg",
+   "C": "Ondansetron and discharge",
+   "D": "Hypotonic IV fluids at maintenance rate"
+  },
+  "correct": "B",
+  "explanation": "Signs of severe dehydration or shock require rapid IV isotonic crystalloid boluses (20 mL/kg), repeated as needed. Oral therapy is inadequate for a lethargic child in shock."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Gastroenteritis & Dehydration: Oral Rehydration Therapy",
+  "q": "A 4-year-old girl has bloody diarrhea and abdominal cramps without fever after eating undercooked ground beef. Stool testing shows Shiga toxin-producing E. coli O157:H7. Which is the most appropriate management?",
+  "options": {
+   "A": "Ciprofloxacin",
+   "B": "Loperamide",
+   "C": "Supportive care with hydration, avoiding antibiotics",
+   "D": "TMP-SMX"
+  },
+  "correct": "C",
+  "explanation": "Antibiotics and antimotility agents are avoided in STEC infection because they may increase the risk of hemolytic uremic syndrome. Management is supportive with monitoring of renal function and hemoglobin."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pyloric Stenosis: Projectile Vomiting & Surgical Correction",
+  "q": "A 5-week-old firstborn boy has nonbilious projectile vomiting after every feed but remains hungry. Which acid-base and electrolyte abnormality is most likely?",
+  "options": {
+   "A": "Hyperchloremic metabolic acidosis",
+   "B": "Hypochloremic hypokalemic metabolic alkalosis",
+   "C": "Hyperkalemic metabolic acidosis",
+   "D": "Respiratory alkalosis with hyperkalemia"
+  },
+  "correct": "B",
+  "explanation": "Loss of gastric HCl causes hypochloremic metabolic alkalosis, and renal potassium wasting with volume depletion adds hypokalemia. Acidosis is not expected with pure gastric outlet obstruction."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pyloric Stenosis: Projectile Vomiting & Surgical Correction",
+  "q": "A 6-week-old boy with hypertrophic pyloric stenosis confirmed on ultrasound has had fluid and electrolyte abnormalities corrected. What is the most appropriate definitive management?",
+  "options": {
+   "A": "Thickened feeds with acid suppression",
+   "B": "Ramstedt pyloromyotomy",
+   "C": "Pyloric balloon dilation",
+   "D": "Nissen fundoplication"
+  },
+  "correct": "B",
+  "explanation": "Definitive treatment is surgical pyloromyotomy after resuscitation. Surgery is not an emergency until alkalosis and dehydration are corrected. Fundoplication treats reflux, not pyloric hypertrophy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intussusception: Currant Jelly Stool & Air-Contrast Enema",
+  "q": "An 8-month-old boy has episodic severe crying with drawing up of the legs, vomiting, and lethargy between episodes. Stool is currant jelly in appearance and a sausage-shaped right abdominal mass is palpable. Which is the best initial diagnostic study?",
+  "options": {
+   "A": "Abdominal ultrasound",
+   "B": "Upper GI series",
+   "C": "Plain abdominal film only",
+   "D": "Abdominal CT with oral contrast"
+  },
+  "correct": "A",
+  "explanation": "Ultrasound is highly sensitive and shows the target sign in intussusception, without radiation. A plain film is insensitive and CT is not first line in children."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intussusception: Currant Jelly Stool & Air-Contrast Enema",
+  "q": "A 10-month-old with ultrasound-confirmed ileocolic intussusception is hemodynamically stable with no peritoneal signs or free air. What is the most appropriate next step?",
+  "options": {
+   "A": "Emergency laparotomy",
+   "B": "Air-contrast enema reduction",
+   "C": "Observation for 48 hours",
+   "D": "Oral antibiotics"
+  },
+  "correct": "B",
+  "explanation": "Image-guided air or contrast enema is both diagnostic and therapeutic in stable patients. Surgery is reserved for peritonitis, perforation, or failed reduction."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Intussusception: Currant Jelly Stool & Air-Contrast Enema",
+  "q": "A 6-year-old boy with IgA vasculitis (palpable purpura and arthralgia) develops colicky abdominal pain, vomiting, and bloody stool. Which complication is most likely?",
+  "options": {
+   "A": "Pyloric stenosis",
+   "B": "Ileoileal intussusception",
+   "C": "Malrotation with volvulus",
+   "D": "Hirschsprung enterocolitis"
+  },
+  "correct": "B",
+  "explanation": "IgA vasculitis causes bowel wall edema and hemorrhage that can serve as a lead point for intussusception, often ileoileal. The other options are congenital conditions of infancy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Appendicitis in Children",
+  "q": "A 10-year-old boy has periumbilical pain that migrated to the right lower quadrant, anorexia, low-grade fever, and WBC of 14,000/uL. He is stable with RLQ tenderness. Which is the most appropriate next imaging study?",
+  "options": {
+   "A": "Graded compression ultrasound of the abdomen",
+   "B": "Contrast CT of the abdomen first",
+   "C": "Barium enema",
+   "D": "Plain abdominal radiographs"
+  },
+  "correct": "A",
+  "explanation": "Ultrasound is the preferred first imaging study in children because it avoids radiation. CT is used if ultrasound is nondiagnostic."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Appendicitis in Children",
+  "q": "A 12-year-old girl with suspected appendicitis has right lower quadrant pain on extension of the right hip. Which appendix position is most likely?",
+  "options": {
+   "A": "Retrocecal",
+   "B": "Pelvic",
+   "C": "Subhepatic",
+   "D": "Preileal"
+  },
+  "correct": "A",
+  "explanation": "A positive psoas sign suggests an inflamed retrocecal appendix irritating the iliopsoas muscle. A pelvic appendix is associated with a positive obturator sign."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Appendicitis in Children",
+  "q": "An 8-year-old boy underwent appendectomy for perforated appendicitis. On day 6 he develops fever, diarrhea, and tenesmus with leukocytosis. Rectal examination reveals a tender boggy anterior mass. What is the most likely diagnosis?",
+  "options": {
+   "A": "Pelvic abscess",
+   "B": "Clostridioides difficile colitis",
+   "C": "Small bowel obstruction",
+   "D": "Intussusception"
+  },
+  "correct": "A",
+  "explanation": "Postoperative fever with diarrhea and tenesmus plus a rectal mass suggests a pelvic abscess following perforation. It is confirmed by imaging and treated with drainage and antibiotics."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hirschsprung Disease",
+  "q": "A 2-day-old term boy has abdominal distension and has not passed meconium. Rectal examination is followed by explosive release of stool and gas. Which test is diagnostic?",
+  "options": {
+   "A": "Contrast enema",
+   "B": "Sweat chloride test",
+   "C": "Rectal suction biopsy",
+   "D": "Abdominal ultrasound"
+  },
+  "correct": "C",
+  "explanation": "Absence of ganglion cells with hypertrophic nerve trunks on rectal suction biopsy is the gold standard for Hirschsprung disease. Contrast enema is suggestive only, and sweat chloride tests for CF."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hirschsprung Disease",
+  "q": "Hirschsprung disease is most commonly associated with which chromosomal abnormality?",
+  "options": {
+   "A": "Turner syndrome (45,X)",
+   "B": "Trisomy 21",
+   "C": "Trisomy 18",
+   "D": "Klinefelter syndrome (47,XXY)"
+  },
+  "correct": "B",
+  "explanation": "Trisomy 21 is the most common chromosomal abnormality associated with Hirschsprung disease. The other syndromes are not typically linked."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hirschsprung Disease",
+  "q": "A 3-week-old infant with known Hirschsprung disease awaiting surgery has fever, abdominal distension, lethargy, and foul-smelling explosive diarrhea. What is the most appropriate management?",
+  "options": {
+   "A": "Oral loperamide and outpatient follow-up",
+   "B": "Fluid resuscitation, IV antibiotics, and rectal decompression",
+   "C": "Gluten-free diet",
+   "D": "Immediate pyloromyotomy"
+  },
+  "correct": "B",
+  "explanation": "This is Hirschsprung-associated enterocolitis, a life-threatening complication treated with resuscitation, broad-spectrum antibiotics, and rectal irrigation or decompression. Antimotility drugs are contraindicated."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Celiac Disease: Diagnosis & Gluten-Free Diet",
+  "q": "A 3-year-old girl has chronic diarrhea, abdominal distension, poor weight gain, and iron deficiency anemia that started after cereals were introduced. What is the best initial test?",
+  "options": {
+   "A": "Serum IgA tissue transglutaminase antibody with total IgA",
+   "B": "HLA-DQ2/DQ8 genotyping alone",
+   "C": "Sweat chloride test",
+   "D": "Stool alpha-1 antitrypsin"
+  },
+  "correct": "A",
+  "explanation": "tTG-IgA is the best initial screening test for celiac disease and is interpreted alongside total IgA. HLA typing has poor positive predictive value and is only useful to rule out disease."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Celiac Disease: Diagnosis & Gluten-Free Diet",
+  "q": "A 6-year-old boy is diagnosed with celiac disease. His parents ask about treatment. What is the most appropriate management?",
+  "options": {
+   "A": "Strict lifelong gluten-free diet",
+   "B": "Gluten-free diet for 6 months followed by rechallenge",
+   "C": "Oral prednisone",
+   "D": "Mesalamine"
+  },
+  "correct": "A",
+  "explanation": "Treatment is lifelong strict avoidance of wheat, barley, and rye. Rechallenge is not routine and immunosuppressants are not first line."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Celiac Disease: Diagnosis & Gluten-Free Diet",
+  "q": "A 5-year-old child with positive tTG-IgA undergoes duodenal biopsy while eating a normal diet. Which histologic finding is most characteristic of celiac disease?",
+  "options": {
+   "A": "Villous atrophy with crypt hyperplasia and intraepithelial lymphocytosis",
+   "B": "Periodic acid-Schiff positive macrophages in the lamina propria",
+   "C": "Noncaseating granulomas",
+   "D": "Eosinophilic infiltrate with preserved villi"
+  },
+  "correct": "A",
+  "explanation": "Celiac disease shows villous blunting, crypt hyperplasia, and increased intraepithelial lymphocytes. PAS-positive macrophages indicate Whipple disease."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric GERD",
+  "q": "A 4-month-old boy regurgitates small amounts after most feeds but is content, feeds well, and has gained weight appropriately. Examination is normal. What is the most appropriate management?",
+  "options": {
+   "A": "Reassurance and parental education",
+   "B": "Proton pump inhibitor for 8 weeks",
+   "C": "Upper GI contrast series",
+   "D": "Metoclopramide"
+  },
+  "correct": "A",
+  "explanation": "A thriving infant with effortless regurgitation has physiologic reflux ('happy spitter') and needs only reassurance. PPIs are not effective in this group and have adverse effects."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric GERD",
+  "q": "A 6-week-old boy with long-standing regurgitation now has bilious green vomiting and abdominal distension. What is the most appropriate next step?",
+  "options": {
+   "A": "Upper GI contrast series",
+   "B": "Start proton pump inhibitor",
+   "C": "Thicken the formula",
+   "D": "Reassurance"
+  },
+  "correct": "A",
+  "explanation": "Bilious vomiting is an alarm sign and suggests malrotation with midgut volvulus, which requires urgent upper GI contrast study and surgical consultation. Acid suppression would delay diagnosis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric GERD",
+  "q": "A 14-year-old boy has heartburn and regurgitation 3 times per week for 2 months. He has no dysphagia, weight loss, or anemia. What is the most appropriate management?",
+  "options": {
+   "A": "Immediate Nissen fundoplication",
+   "B": "Lifestyle changes and an empiric 4- to 8-week PPI trial",
+   "C": "Esophageal manometry",
+   "D": "Barium swallow"
+  },
+  "correct": "B",
+  "explanation": "In adolescents with typical GERD symptoms and no alarm features, lifestyle modification with an empiric PPI trial is appropriate. Endoscopy is reserved for alarm features or treatment failure."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Functional Abdominal Pain & Constipation",
+  "q": "A 3-year-old girl has hard pellet-like stools every 4 days, painful defecation, stool withholding, and fecal soiling. Her growth and neurologic examination are normal and a large stool mass is palpable. Which is the most appropriate management?",
+  "options": {
+   "A": "Polyethylene glycol with behavioral toilet training",
+   "B": "Rectal suction biopsy",
+   "C": "Barium enema",
+   "D": "Increase whole milk intake"
+  },
+  "correct": "A",
+  "explanation": "Functional constipation with fecal impaction is treated with disimpaction and maintenance polyethylene glycol, plus toilet routines. Biopsy is for suspected Hirschsprung disease, which is unlikely given normal early stooling."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Functional Abdominal Pain & Constipation",
+  "q": "A 9-year-old girl has recurrent periumbilical pain for 4 months that does not wake her at night. She has normal growth, a normal examination, and normal CBC, ESR, and urinalysis. What is the most appropriate management?",
+  "options": {
+   "A": "Reassurance and supportive care for functional abdominal pain",
+   "B": "Colonoscopy",
+   "C": "Abdominal CT",
+   "D": "Empiric antibiotics"
+  },
+  "correct": "A",
+  "explanation": "In the absence of alarm features, recurrent abdominal pain is functional and managed with reassurance and a positive diagnosis. Invasive testing is unnecessary."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Functional Abdominal Pain & Constipation",
+  "q": "Which finding in a child with chronic abdominal pain most strongly suggests an organic rather than functional cause?",
+  "options": {
+   "A": "Unintentional weight loss with growth deceleration",
+   "B": "Periumbilical location of pain",
+   "C": "Pain worsened by school stress",
+   "D": "Normal appetite and normal examination"
+  },
+  "correct": "A",
+  "explanation": "Weight loss, growth failure, nocturnal symptoms, bloody stool, and fever are red flags for organic disease such as IBD. Periumbilical, stress-related pain is typical of functional pain."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Febrile Seizures: Simple vs Complex",
+  "q": "An 18-month-old boy has a generalized tonic-clonic seizure lasting 3 minutes during a fever of 39.5 C. He returns to baseline within 20 minutes. This is his first seizure, and examination shows an otitis media. What is the most appropriate management?",
+  "options": {
+   "A": "Reassurance and treatment of the fever source without further neurologic workup",
+   "B": "Lumbar puncture",
+   "C": "EEG and MRI of the brain",
+   "D": "Daily phenobarbital prophylaxis"
+  },
+  "correct": "A",
+  "explanation": "A simple febrile seizure in a well-appearing child does not require LP, EEG, or neuroimaging, and continuous prophylaxis is not recommended. Parents should be reassured."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Febrile Seizures: Simple vs Complex",
+  "q": "A 3-year-old boy has a right arm focal clonic seizure lasting 18 minutes with a temperature of 39.2 C. How is this event best classified?",
+  "options": {
+   "A": "Simple febrile seizure",
+   "B": "Complex febrile seizure",
+   "C": "Infantile spasms",
+   "D": "Absence seizure"
+  },
+  "correct": "B",
+  "explanation": "Febrile seizures are complex if focal, longer than 15 minutes, or recurring within 24 hours. This event is both focal and prolonged."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Febrile Seizures: Simple vs Complex",
+  "q": "Parents of a child who had a simple febrile seizure ask about the risk of developing epilepsy later. Which statement is most accurate?",
+  "options": {
+   "A": "The risk is about 1-2%, slightly above the general population",
+   "B": "The risk is about 25%",
+   "C": "The risk is about 50%",
+   "D": "The risk is zero"
+  },
+  "correct": "A",
+  "explanation": "After a simple febrile seizure the risk of epilepsy is about 1-2%, only slightly above baseline. Complex features and family history raise the risk."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Epilepsy: Childhood Absence, Juvenile Myoclonic, Infantile Spasms",
+  "q": "A 7-year-old girl has dozens of 10-second staring spells daily, easily provoked by hyperventilation. EEG shows 3-Hz generalized spike-and-wave discharges. What is the first-line drug?",
+  "options": {
+   "A": "Ethosuximide",
+   "B": "Carbamazepine",
+   "C": "Phenytoin",
+   "D": "Gabapentin"
+  },
+  "correct": "A",
+  "explanation": "Childhood absence epilepsy is treated first line with ethosuximide. Carbamazepine and phenytoin can aggravate absence seizures."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Epilepsy: Childhood Absence, Juvenile Myoclonic, Infantile Spasms",
+  "q": "A 15-year-old boy has morning jerks of the arms causing him to drop objects and a generalized tonic-clonic seizure after a night of sleep deprivation. EEG shows generalized polyspike-and-wave discharges. What is the most likely diagnosis?",
+  "options": {
+   "A": "Juvenile myoclonic epilepsy",
+   "B": "Childhood absence epilepsy",
+   "C": "Benign rolandic epilepsy",
+   "D": "Lennox-Gastaut syndrome"
+  },
+  "correct": "A",
+  "explanation": "Myoclonic jerks on awakening, GTCs, and sleep-deprivation triggering in an adolescent are classic for juvenile myoclonic epilepsy. Rolandic epilepsy causes nocturnal focal seizures in younger children."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Epilepsy: Childhood Absence, Juvenile Myoclonic, Infantile Spasms",
+  "q": "A 6-month-old infant has clusters of flexor spasms on awakening and has lost previously acquired developmental milestones. EEG shows a chaotic, high-amplitude pattern with multifocal spikes. Which is the most appropriate treatment?",
+  "options": {
+   "A": "ACTH",
+   "B": "Ethosuximide",
+   "C": "Carbamazepine",
+   "D": "Phenytoin"
+  },
+  "correct": "A",
+  "explanation": "This is infantile spasms with hypsarrhythmia, treated with ACTH (or vigabatrin). Ethosuximide, carbamazepine, and phenytoin are ineffective or can worsen it."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Bacterial Meningitis in Children: Neisseria, Strep pneumoniae",
+  "q": "A 17-year-old college student living in a dormitory has fever, severe headache, neck stiffness, and a rapidly spreading petechial and purpuric rash. CSF Gram stain shows gram-negative diplococci. Which organism is responsible?",
+  "options": {
+   "A": "Neisseria meningitidis",
+   "B": "Streptococcus pneumoniae",
+   "C": "Listeria monocytogenes",
+   "D": "Haemophilus influenzae type b"
+  },
+  "correct": "A",
+  "explanation": "Gram-negative diplococci with petechial rash in an adolescent in close quarters indicate N. meningitidis. S. pneumoniae is a gram-positive diplococcus."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Bacterial Meningitis in Children: Neisseria, Strep pneumoniae",
+  "q": "A 4-year-old unvaccinated child has fever, vomiting, and neck stiffness. CSF shows 2,000 WBC/uL with neutrophil predominance, low glucose, and high protein. Which empiric therapy is most appropriate?",
+  "options": {
+   "A": "Vancomycin plus ceftriaxone",
+   "B": "Ampicillin plus gentamicin",
+   "C": "Ceftriaxone alone",
+   "D": "Acyclovir alone"
+  },
+  "correct": "A",
+  "explanation": "Empiric therapy covers resistant S. pneumoniae with vancomycin plus a third-generation cephalosporin. Ampicillin plus gentamicin is for neonates, and ceftriaxone alone may not cover resistant pneumococci."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Bacterial Meningitis in Children: Neisseria, Strep pneumoniae",
+  "q": "A 5-year-old girl is hospitalized with meningococcal meningitis. Her 3-year-old sibling lives in the same household. Which is the most appropriate step for the sibling?",
+  "options": {
+   "A": "Rifampin chemoprophylaxis",
+   "B": "Oral amoxicillin",
+   "C": "Observation only",
+   "D": "Meningococcal vaccine alone"
+  },
+  "correct": "A",
+  "explanation": "Household contacts of meningococcal disease receive chemoprophylaxis such as rifampin, ceftriaxone, or ciprofloxacin. Vaccine alone does not give immediate protection."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Viral Meningitis & Encephalitis",
+  "q": "A 6-year-old boy has fever, headache, and photophobia in August. CSF shows 150 WBC/uL with lymphocyte predominance, normal glucose, and mildly elevated protein. Which pathogen is the most likely cause?",
+  "options": {
+   "A": "Enterovirus",
+   "B": "Neisseria meningitidis",
+   "C": "Mycobacterium tuberculosis",
+   "D": "Cryptococcus neoformans"
+  },
+  "correct": "A",
+  "explanation": "Enteroviruses are the most common cause of viral meningitis, with summer-fall predominance. The CSF profile (lymphocytes, normal glucose) argues against bacterial causes."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Viral Meningitis & Encephalitis",
+  "q": "An 8-year-old girl has fever, behavior change, and a focal seizure. MRI shows right temporal lobe hyperintensity. What is the most appropriate immediate management?",
+  "options": {
+   "A": "IV acyclovir",
+   "B": "IV ceftriaxone alone",
+   "C": "Oral valacyclovir",
+   "D": "Observation pending CSF results"
+  },
+  "correct": "A",
+  "explanation": "This presentation suggests HSV encephalitis, which must be treated empirically with IV acyclovir without waiting for PCR results. Oral therapy is inadequate."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Viral Meningitis & Encephalitis",
+  "q": "An unvaccinated 7-year-old boy has parotid swelling followed by headache, vomiting, and neck stiffness. CSF shows lymphocytic pleocytosis with normal glucose. Which virus is the most likely cause?",
+  "options": {
+   "A": "Mumps virus",
+   "B": "Rotavirus",
+   "C": "Varicella-zoster virus",
+   "D": "Rhinovirus"
+  },
+  "correct": "A",
+  "explanation": "Mumps causes parotitis and can lead to aseptic meningitis in unvaccinated children. It is vaccine-preventable with the MMR vaccine."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Cerebral Palsy: Classification & Rehabilitation",
+  "q": "A 2-year-old boy born at 28 weeks has toe-walking, scissoring of the legs, and increased tone more marked in the legs than the arms. Which lesion most likely accounts for this?",
+  "options": {
+   "A": "Periventricular leukomalacia",
+   "B": "Basal ganglia bilirubin deposition",
+   "C": "Cerebellar hypoplasia",
+   "D": "Anterior horn cell loss"
+  },
+  "correct": "A",
+  "explanation": "Spastic diplegia in preterm infants is associated with periventricular leukomalacia, which damages corticospinal fibers to the legs. Basal ganglia bilirubin causes dyskinetic CP."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Cerebral Palsy: Classification & Rehabilitation",
+  "q": "A 4-year-old boy had severe neonatal hyperbilirubinemia. He now has involuntary writhing movements, sensorineural hearing loss, and upward gaze palsy. What is the most likely mechanism?",
+  "options": {
+   "A": "Unconjugated bilirubin deposition in the basal ganglia",
+   "B": "Hypoxic damage to watershed cortex",
+   "C": "Intraventricular hemorrhage with hydrocephalus",
+   "D": "Demyelination of peripheral nerves"
+  },
+  "correct": "A",
+  "explanation": "Kernicterus causes dyskinetic (athetoid) cerebral palsy with hearing loss and gaze palsy from bilirubin toxicity to the basal ganglia and brainstem nuclei."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Cerebral Palsy: Classification & Rehabilitation",
+  "q": "A 5-year-old girl with spastic cerebral palsy walks on her toes due to gastrocnemius spasticity. Which is the most appropriate intervention in addition to physical therapy and orthoses?",
+  "options": {
+   "A": "Botulinum toxin A injection",
+   "B": "Systemic corticosteroids",
+   "C": "Antiepileptic drugs",
+   "D": "Gastrocnemius resection for all patients immediately"
+  },
+  "correct": "A",
+  "explanation": "Botulinum toxin injections reduce focal spasticity and aid gait when combined with therapy and bracing. Steroids and antiepileptics do not treat spasticity."
+ }
+]

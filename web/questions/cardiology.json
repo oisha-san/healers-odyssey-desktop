@@ -1,0 +1,2673 @@
+{
+ "specialty": "Cardiology",
+ "questions": [
+  {
+   "id": "q_f314414d",
+   "topics": [],
+   "q": "A 65-year-old man with anterior STEMI undergoes PCI. Post-procedure he develops sudden hypotension, elevated JVP, Kussmaul's sign, and clear lung fields. ECG shows ST elevation in V1, right-sided V4R. Diagnosis?",
+   "options": {
+    "A": "Left ventricular failure",
+    "B": "Right ventricular infarction",
+    "C": "Ventricular septal defect",
+    "D": "Cardiac tamponade"
+   },
+   "correct": "B",
+   "explanation": "RV infarction: occurs in 30-50% of inferior MIs (and some anterior MIs). Classic triad: hypotension, elevated JVP, clear lungs. Kussmaul's sign (JVP rises with inspiration). ST elevation in right-sided leads (V3R, V4R). Treatment: IV fluids (NOT diuretics), avoid nitrates."
+  },
+  {
+   "id": "q_f8ddc962",
+   "topics": [
+    "Wolff-Parkinson-White Syndrome: Delta Wave & Accessory Pathway"
+   ],
+   "q": "A 30-year-old athlete collapses during a marathon. ECG shows delta waves, short PR interval, and widened QRS. He has a history of palpitations. What is the mechanism of his arrhythmia?",
+   "options": {
+    "A": "Delayed afterdepolarisations in Purkinje fibres",
+    "B": "Pre-excitation via accessory pathway (Bundle of Kent)",
+    "C": "Enhanced automaticity of AV node",
+    "D": "Triggered activity from early afterdepolarisations"
+   },
+   "correct": "B",
+   "explanation": "Wolff-Parkinson-White syndrome: accessory pathway (Bundle of Kent) bypasses the AV node, causing ventricular pre-excitation. Delta wave = slurred upstroke of QRS. Risk: if AF develops, rapid conduction through the accessory pathway can cause VF. Ablation is curative.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_f6ab41ea",
+   "topics": [
+    "Mitral Stenosis: Rheumatic Etiology & Commissurotomy"
+   ],
+   "q": "A 55-year-old woman has dyspnoea on exertion and a low-pitched diastolic rumble at the apex. She had rheumatic fever as a child. Echo shows mitral valve area of 1.0 cm². What haemodynamic change is most expected?",
+   "options": {
+    "A": "Elevated pulmonary wedge pressure",
+    "B": "Decreased left atrial pressure",
+    "C": "Increased cardiac output",
+    "D": "Decreased pulmonary vascular resistance"
+   },
+   "correct": "A",
+   "explanation": "Severe mitral stenosis (area <1.5 cm²): obstruction to LV filling increases left atrial and pulmonary venous pressure → pulmonary oedema. AF is common (large LA). Treatment: diuretics, rate control, balloon mitral valvotomy or MVR.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_8bbed9ce",
+   "topics": [
+    "Pericardial Effusion & Cardiac Tamponade: Beck's Triad & Pericardiocentesis"
+   ],
+   "q": "A 45-year-old woman with lupus presents with dyspnoea, muffled heart sounds, raised JVP, and hypotension. ECG shows low-voltage complexes with electrical alternans. Immediate next step?",
+   "options": {
+    "A": "IV furosemide",
+    "B": "Pericardiocentesis",
+    "C": "IV methylprednisolone",
+    "D": "Urgent echocardiography first"
+   },
+   "correct": "B",
+   "explanation": "Cardiac tamponade: Beck's triad = muffled heart sounds + raised JVP + hypotension. Electrical alternans on ECG (heart swinging in pericardial fluid). Although echo confirms, this is a clinical emergency — if haemodynamically compromised, pericardiocentesis should not be delayed. SLE is a common cause of pericardial effusion → tamponade.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_1d129d34",
+   "topics": [],
+   "q": "A 35-year-old woman has progressive dyspnoea and oedema 8 weeks post-partum. Echo: EF 25%, dilated LV. Most likely diagnosis and specific treatment?",
+   "options": {
+    "A": "Viral myocarditis — immunosuppression",
+    "B": "Peripartum cardiomyopathy — bromocriptine + standard HF therapy",
+    "C": "Hypertensive heart disease — antihypertensives",
+    "D": "Familial DCM — ICD"
+   },
+   "correct": "B",
+   "explanation": "Peripartum cardiomyopathy: LV dysfunction last trimester or within 5 months of delivery. Bromocriptine (prolactin inhibitor) reduces prolactin cleavage product toxic to cardiomyocytes. Plus ACEi/ARB, beta-blocker, diuretic. 50% recover LV function."
+  },
+  {
+   "id": "q_4ea46e1b",
+   "topics": [],
+   "q": "A 70-year-old man has syncope on exertion. Echo: AVA 0.7 cm², mean gradient 70 mmHg. No angina or dyspnoea. Median survival without treatment?",
+   "options": {
+    "A": ">10 years — monitor annually",
+    "B": "5 years — defer to symptomatic",
+    "C": "<3 years once syncope occurs",
+    "D": "Medical management adequate"
+   },
+   "correct": "C",
+   "explanation": "Severe AS: once symptoms appear — angina (5 yr), syncope (3 yr), HF (1-2 yr). Exertional syncope = median ~3 year survival. AVR/TAVI indicated when symptomatic. Asymptomatic severe AS with very low EF or very high gradient may also need early intervention."
+  },
+  {
+   "id": "q_6a5efd8d",
+   "topics": [
+    "Aortic Stenosis: Valve Area, Mean Gradient & TAVR vs SAVR"
+   ],
+   "q": "A 70-year-old man has severe aortic stenosis (AVA 0.8 cm², mean gradient 55 mmHg, peak velocity 4.8 m/s) and LVEF 35%. He is NYHA III with syncope. Treatment of choice?",
+   "options": {
+    "A": "Medical management with ACE inhibitors only",
+    "B": "Surgical aortic valve replacement (SAVR) or TAVI based on operative risk (STS/EuroSCORE)",
+    "C": "Balloon aortic valvuloplasty as definitive treatment",
+    "D": "Watchful waiting until LVEF improves"
+   },
+   "correct": "B",
+   "explanation": "Severe AS with symptoms (syncope, angina, dyspnoea) = Class I indication for AVR. AVA <1 cm² + mean gradient >40 mmHg = severe. TAVI (transcatheter aortic valve implantation) is recommended for high/prohibitive surgical risk (PARTNER trial) and is now also offered to intermediate and low-risk patients. SAVR for low-intermediate risk. Median survival without AVR: 2-3 years once symptoms develop. Balloon valvuloplasty: bridge to definitive therapy only.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_be248720",
+   "topics": [],
+   "q": "A 45-year-old woman has recurrent episodes of crushing chest pain at rest, typically in the early morning, associated with transient ST elevation that resolves spontaneously within minutes. Coronary angiogram is normal. Diagnosis?",
+   "options": {
+    "A": "NSTEMI",
+    "B": "Vasospastic (Prinzmetal's) angina",
+    "C": "Stable angina",
+    "D": "Pulmonary embolism"
+   },
+   "correct": "B",
+   "explanation": "Vasospastic (Prinzmetal's) angina: coronary artery spasm → transient ST elevation at rest, typically nocturnal/early morning. Normal coronaries on angiogram. Diagnosis: provocation test with IV ergonovine or acetylcholine. Treatment: calcium channel blockers (first-line — diltiazem, verapamil, amlodipine) + long-acting nitrates. Avoid beta-blockers (can worsen spasm). Associated with: smoking, cocaine, Raynaud's."
+  },
+  {
+   "id": "q_9e839c87",
+   "topics": [
+    "Ventricular Fibrillation & Sudden Cardiac Death"
+   ],
+   "q": "A 25-year-old man collapses during a football match. Resuscitated from ventricular fibrillation. ECG post-arrest shows a Wolff-Parkinson-White pattern (delta wave, short PR, broad QRS). Next step?",
+   "options": {
+    "A": "Beta-blockers alone",
+    "B": "Electrophysiology study (EPS) ± catheter ablation of the accessory pathway",
+    "C": "Aspirin and anticoagulation",
+    "D": "ICD alone without ablation"
+   },
+   "correct": "B",
+   "explanation": "WPW with VF/syncope = manifest pre-excitation with rapid conduction via accessory pathway → high-risk. EPS identifies the accessory pathway and assesses its refractory period (short SPERP = high risk). Catheter ablation is curative (>95% success) and the definitive treatment. Avoid AV nodal blocking agents (digoxin, verapamil, adenosine) in pre-excited AF — can precipitate VF by enhancing accessory pathway conduction.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ad04bad8",
+   "topics": [],
+   "q": "A 60-year-old man has heart failure (EF 55%, diastolic dysfunction). Echo shows dilated LA, E/e' ratio 14, elevated BNP. This presentation is called?",
+   "options": {
+    "A": "HFrEF (Heart Failure with reduced ejection fraction)",
+    "B": "HFpEF (Heart Failure with preserved ejection fraction)",
+    "C": "Dilated cardiomyopathy",
+    "D": "Restrictive cardiomyopathy"
+   },
+   "correct": "B",
+   "explanation": "HFpEF (EF ≥50%): diastolic dysfunction — impaired ventricular relaxation/filling. E/e' >14 = elevated LV filling pressures. Risk factors: hypertension, diabetes, obesity, AF, female sex. Treatment: diuretics (symptom relief), SGLT2i (empagliflozin — EMPEROR-Preserved trial shows benefit), BP control, rate control. Unlike HFrEF, beta-blockers, ACEi, and MRA have less clear benefit."
+  },
+  {
+   "id": "q_ddfe3d80",
+   "topics": [
+    "Torsades de Pointes: Long QT Causes & Magnesium Treatment"
+   ],
+   "q": "A 55-year-old man has a long QT interval (QTc 510 ms) on his routine ECG. He takes amiodarone and has recently started clarithromycin. What is the most dangerous arrhythmia that can result?",
+   "options": {
+    "A": "Atrial fibrillation",
+    "B": "Torsades de Pointes (TdP) — polymorphic VT that can degenerate to VF",
+    "C": "Sinus bradycardia",
+    "D": "LBBB"
+   },
+   "correct": "B",
+   "explanation": "Drug-induced QT prolongation: drugs blocking hERG (IKr) K+ channel → prolonged repolarisation → early afterdepolarisations → Torsades de Pointes. Risk: QTc >500 ms, female sex, hypokalaemia, bradycardia. Amiodarone + clarithromycin (CYP3A4 inhibitor increasing amiodarone levels) = synergistic QT prolongation. Management: remove offending drugs, IV magnesium, overdrive pacing for recurrent TdP.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_c1b39a2b",
+   "topics": [],
+   "q": "A 40-year-old woman has progressive dyspnoea on exertion. Echo shows a right ventricular systolic pressure of 55 mmHg, dilated RA, and a 'D-shaped' left ventricle. Right heart catheterisation: mean PAP 35 mmHg, PCWP 10 mmHg. Diagnosis?",
+   "options": {
+    "A": "Left heart failure causing secondary pulmonary hypertension",
+    "B": "Pulmonary arterial hypertension (PAH) — Group 1",
+    "C": "Pulmonary embolism — Group 4",
+    "D": "Mitral stenosis — Group 2"
+   },
+   "correct": "B",
+   "explanation": "PAH diagnosis: mPAP >25 mmHg + PCWP ≤15 mmHg (normal left heart filling pressures) + PVR >3 WU on right heart catheterisation. D-shaped LV = RV pressure overload. Group 1 PAH (idiopathic, heritable, drug-induced, connective tissue disease). Treatment: endothelin receptor antagonists (ambrisentan, bosentan), PDE5 inhibitors (sildenafil, tadalafil), prostacyclin analogues (epoprostenol, iloprost). Combination therapy."
+  },
+  {
+   "id": "q_552b0954",
+   "topics": [
+    "Mitral Stenosis: Rheumatic Etiology & Commissurotomy"
+   ],
+   "q": "A 75-year-old man with AF (CHA2DS2-VASc score 5) has been on warfarin (INR 2-3.5) for 5 years. He takes no other medications. Should he switch to a DOAC?",
+   "options": {
+    "A": "No — warfarin is always preferred in AF",
+    "B": "Yes — DOACs (apixaban, rivaroxaban, edoxaban, dabigatran) are preferred over warfarin in non-valvular AF: same/superior stroke prevention, lower intracranial haemorrhage risk",
+    "C": "No — DOACs are contraindicated in the elderly",
+    "D": "Only if INR is unstable"
+   },
+   "correct": "B",
+   "explanation": "NICE NG196/ESC 2020: DOACs are preferred over warfarin for non-valvular AF. Landmark trials (RE-LY, ROCKET-AF, ARISTOTLE, ENGAGE AF): DOACs = non-inferior or superior for stroke prevention, with significantly lower intracranial haemorrhage rates. DOAC advantages: no INR monitoring, fewer drug interactions, predictable pharmacokinetics. Exceptions where warfarin is still preferred: mechanical heart valves, moderate-severe mitral stenosis.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_64916198",
+   "topics": [],
+   "q": "A 65-year-old man has inferior STEMI (ST elevation in II, III, aVF). He develops sudden hypotension (BP 70/40), raised JVP, and clear lung fields. ECG shows ST elevation also in V4R. Diagnosis?",
+   "options": {
+    "A": "Left ventricular failure — furosemide",
+    "B": "Right ventricular infarction — IV fluid challenge (avoid nitrates)",
+    "C": "Pulmonary embolism — anticoagulation",
+    "D": "Aortic dissection — beta-blockers"
+   },
+   "correct": "B",
+   "explanation": "RV infarction: complicates ~40% of inferior STEMIs. Classic triad: hypotension, raised JVP, clear lungs. ST elevation in V4R (right-sided lead) is diagnostic. Treatment: volume loading (RV depends on preload) + vasopressors + reperfusion. AVOID: nitrates and diuretics (reduce preload → catastrophic hypotension). Mortality of inferior STEMI + RV infarction is much higher than isolated inferior STEMI."
+  },
+  {
+   "id": "q_525fc855",
+   "topics": [
+    "Mitral Stenosis: Rheumatic Etiology & Commissurotomy"
+   ],
+   "q": "A 50-year-old woman has a mid-diastolic rumbling murmur at the apex with an opening snap. Echo confirms MVA 1.1 cm². Most common underlying cause?",
+   "options": {
+    "A": "Congenital mitral stenosis",
+    "B": "Rheumatic fever causing rheumatic heart disease with commissural fusion and leaflet thickening",
+    "C": "Mitral annular calcification",
+    "D": "Systemic lupus erythematosus"
+   },
+   "correct": "B",
+   "explanation": "Mitral stenosis: ~90% due to rheumatic fever. Mid-diastolic rumble + opening snap. Normal MVA = 4-6 cm². Severe MS = MVA <1.5 cm². Treatment: diuretics, rate control, anticoagulation for AF, balloon valvuloplasty or surgery.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_07689dc6",
+   "topics": [],
+   "q": "A 35-year-old athlete with HOCM (septal thickness 25 mm, LVOT gradient 45 mmHg) has syncope during exercise. Which drug is absolutely contraindicated?",
+   "options": {
+    "A": "Beta-blockers",
+    "B": "Vasodilators including nitrates, ACE inhibitors, and ARBs — reduce preload and worsen LVOT obstruction causing catastrophic hypotension",
+    "C": "Disopyramide",
+    "D": "Verapamil"
+   },
+   "correct": "B",
+   "explanation": "HOCM: avoid vasodilators (nitrates, ACEi/ARBs, dihydropyridine CCBs), digoxin, and volume depletion — all worsen dynamic LVOT obstruction. First-line: beta-blockers. Second-line: disopyramide, verapamil or diltiazem."
+  },
+  {
+   "id": "q_37e4ca6a",
+   "topics": [],
+   "q": "A 45-year-old woman has recurrent rest chest pain with transient ST elevation that resolves spontaneously. Coronary angiogram is normal. Diagnosis?",
+   "options": {
+    "A": "NSTEMI",
+    "B": "Vasospastic (Prinzmetal's) angina — coronary artery spasm. First-line treatment: calcium channel blockers (diltiazem, verapamil)",
+    "C": "Stable angina",
+    "D": "Pulmonary embolism"
+   },
+   "correct": "B",
+   "explanation": "Vasospastic angina: coronary spasm → transient ST elevation at rest, typically nocturnal or early morning. Normal coronaries on angiography. Provocation test: IV ergonovine or acetylcholine. Treatment: CCBs first-line. Avoid beta-blockers (can worsen spasm)."
+  },
+  {
+   "id": "q_8f08654a",
+   "topics": [],
+   "q": "A 60-year-old man has HFpEF (EF 55%, E/e' ratio 14, elevated BNP). What is the most evidence-based treatment?",
+   "options": {
+    "A": "Same as HFrEF — ACEi, beta-blocker, and MRA",
+    "B": "SGLT2 inhibitors (empagliflozin — EMPEROR-Preserved trial) and diuretics for symptom relief; ACEi and beta-blockers have less clear mortality benefit in HFpEF",
+    "C": "No treatment available for HFpEF",
+    "D": "Digoxin as first-line"
+   },
+   "correct": "B",
+   "explanation": "HFpEF (EF ≥50%): diastolic dysfunction, impaired ventricular relaxation. EMPEROR-Preserved: empagliflozin reduced CV death and HF hospitalisation. Diuretics for symptoms. Unlike HFrEF, ACEi and beta-blockers do not clearly improve mortality."
+  },
+  {
+   "id": "q_26fdb16e",
+   "topics": [
+    "Mitral Stenosis: Rheumatic Etiology & Commissurotomy"
+   ],
+   "q": "A 65-year-old with non-valvular AF (CHA2DS2-VASc score 5) has been on warfarin for 5 years. Should he switch to a DOAC?",
+   "options": {
+    "A": "No — warfarin is always preferred in AF",
+    "B": "Yes — DOACs are now preferred for non-valvular AF: equivalent or superior stroke prevention with significantly lower rates of intracranial haemorrhage (NICE NG196, ESC 2020)",
+    "C": "No — DOACs are contraindicated in elderly patients",
+    "D": "Only if INR is consistently unstable"
+   },
+   "correct": "B",
+   "explanation": "DOACs (apixaban, rivaroxaban, edoxaban, dabigatran) are first choice for non-valvular AF over warfarin. Advantages: no INR monitoring, fewer drug interactions, lower intracranial haemorrhage. Exceptions: mechanical heart valves, moderate-severe mitral stenosis.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_f3b38958",
+   "topics": [],
+   "q": "Inferior STEMI with hypotension, raised JVP, clear lung fields, and ST elevation in lead V4R. Diagnosis and treatment?",
+   "options": {
+    "A": "Left ventricular failure — give furosemide",
+    "B": "Right ventricular infarction — IV fluid challenge; strictly avoid nitrates and diuretics which reduce preload catastrophically",
+    "C": "Pulmonary embolism — anticoagulation",
+    "D": "Aortic dissection — beta-blockers"
+   },
+   "correct": "B",
+   "explanation": "RV infarction: complicates ~40% of inferior STEMIs. Classic triad: hypotension, raised JVP, clear lungs. V4R ST elevation is diagnostic. Treatment: volume loading (RV is preload-dependent). AVOID nitrates and diuretics."
+  },
+  {
+   "id": "q_8d277745",
+   "topics": [],
+   "q": "A patient with HFrEF (EF 25%, LBBB QRS 160 ms) remains NYHA III on optimal medical therapy. Which device therapy is indicated?",
+   "options": {
+    "A": "ICD alone without resynchronisation",
+    "B": "CRT-D (cardiac resynchronisation therapy with defibrillator) — biventricular pacing corrects LBBB dyssynchrony and improves EF, symptoms, and mortality",
+    "C": "Simple pacemaker only — no defibrillator needed",
+    "D": "No device therapy is indicated"
+   },
+   "correct": "B",
+   "explanation": "CRT: indicated for HFrEF (EF ≤35%) + LBBB (QRS ≥150 ms) + NYHA II-IV on optimal medical therapy. Biventricular pacing corrects intraventricular dyssynchrony. CRT-D if EF ≤35% with reasonable life expectancy (CARE-HF, COMPANION trials)."
+  },
+  {
+   "id": "q_f33fad38",
+   "topics": [],
+   "q": "A 25-year-old woman has QTc 520 ms, notched bifid T waves, and VF arrest during exercise. Her father died suddenly aged 30. Diagnosis?",
+   "options": {
+    "A": "Acquired long QT from medications",
+    "B": "Congenital long QT syndrome (LQTS) — most likely LQT2 (KCNH2/HERG mutation) given exercise trigger and bifid T waves. ICD plus beta-blockers",
+    "C": "Brugada syndrome",
+    "D": "Hypertrophic cardiomyopathy"
+   },
+   "correct": "B",
+   "explanation": "LQT2 (KCNH2/HERG): exercise or arousal-triggered, notched bifid T wave. QTc >500 ms = high risk. Management: beta-blockers + ICD for high-risk or cardiac arrest survivors. Avoid QT-prolonging drugs. Mandatory family screening."
+  },
+  {
+   "id": "q_651ab58d",
+   "topics": [
+    "Acute Coronary Syndrome: STEMI vs NSTEMI vs Unstable Angina"
+   ],
+   "q": "A 58-year-old man has 40 minutes of crushing chest pain. ECG shows 3 mm ST elevation in V2–V5. The nearest PCI centre is 3 hours away; no contraindications. What is the most appropriate reperfusion strategy?",
+   "options": {
+    "A": "Heparin and medical therapy only",
+    "B": "Transfer for PCI without any other therapy",
+    "C": "Fibrinolysis within 30 minutes of arrival, then transfer",
+    "D": "Wait for troponin result before deciding"
+   },
+   "correct": "C",
+   "explanation": "When primary PCI cannot be done within 120 minutes of first medical contact, fibrinolysis (door-to-needle ≤30 min) is preferred, followed by transfer for angiography."
+  },
+  {
+   "id": "q_f6e9623c",
+   "topics": [
+    "Acute Coronary Syndrome: STEMI vs NSTEMI vs Unstable Angina"
+   ],
+   "q": "A 65-year-old woman has rest chest pain for 30 minutes that resolved. ECG shows 1 mm ST depression in V4–V6. Troponin I is markedly elevated. What is the diagnosis?",
+   "options": {
+    "A": "Prinzmetal angina",
+    "B": "Unstable angina",
+    "C": "STEMI",
+    "D": "NSTEMI"
+   },
+   "correct": "D",
+   "explanation": "Ischaemic symptoms with ST depression and a positive troponin indicate NSTEMI. Unstable angina has a normal troponin; STEMI requires ST elevation."
+  },
+  {
+   "id": "q_9b9ecb6b",
+   "topics": [
+    "Acute Coronary Syndrome: STEMI vs NSTEMI vs Unstable Angina"
+   ],
+   "q": "A patient with an inferior STEMI is given aspirin and heparin and is about to receive nitroglycerin. Which finding is a contraindication to nitrates?",
+   "options": {
+    "A": "Sildenafil taken 6 hours ago",
+    "B": "Blood pressure 150/90 mmHg",
+    "C": "Troponin elevation",
+    "D": "Heart rate 88/min"
+   },
+   "correct": "A",
+   "explanation": "Nitrates are contraindicated with recent PDE-5 inhibitor use (profound hypotension), and also in RV infarction and hypotension."
+  },
+  {
+   "id": "q_ba804be6",
+   "topics": [
+    "Heart Failure with Reduced EF (HFrEF): GDMT"
+   ],
+   "q": "A 62-year-old man with HFrEF (EF 30%) remains NYHA III on an ACE inhibitor, beta-blocker and loop diuretic. K+ 4.2, eGFR 70. Which addition reduces mortality?",
+   "options": {
+    "A": "Spironolactone",
+    "B": "Amlodipine",
+    "C": "Verapamil",
+    "D": "Digoxin"
+   },
+   "correct": "A",
+   "explanation": "Mineralocorticoid receptor antagonists reduce mortality in HFrEF with NYHA II–IV symptoms when K+ and renal function allow. Non-dihydropyridine CCBs worsen HFrEF."
+  },
+  {
+   "id": "q_e62cebf2",
+   "topics": [
+    "Heart Failure with Reduced EF (HFrEF): GDMT"
+   ],
+   "q": "Which beta-blockers have mortality benefit in HFrEF?",
+   "options": {
+    "A": "Metoprolol succinate, carvedilol, bisoprolol",
+    "B": "Atenolol, propranolol, labetalol",
+    "C": "Metoprolol tartrate, atenolol, pindolol",
+    "D": "Sotalol, esmolol, nadolol"
+   },
+   "correct": "A",
+   "explanation": "Only bisoprolol, carvedilol and metoprolol succinate have proven mortality benefit in HFrEF; they are started once the patient is euvolaemic."
+  },
+  {
+   "id": "q_d1556db1",
+   "topics": [
+    "Heart Failure with Reduced EF (HFrEF): GDMT"
+   ],
+   "q": "A patient with HFrEF on ACE inhibitor develops a persistent dry cough. What is the best change?",
+   "options": {
+    "A": "Stop the ACE inhibitor and give no replacement",
+    "B": "Switch to an ARB or sacubitril/valsartan",
+    "C": "Add a thiazide",
+    "D": "Switch to hydralazine alone"
+   },
+   "correct": "B",
+   "explanation": "Cough is a bradykinin-mediated ACE-inhibitor effect; switch to an ARB, or sacubitril/valsartan (never co-administered with an ACE inhibitor — 36-hour washout needed)."
+  },
+  {
+   "id": "q_e75abdb3",
+   "topics": [
+    "Atrial Fibrillation: CHA2DS2-VASc Score & Anticoagulation"
+   ],
+   "q": "A 72-year-old woman with hypertension and diabetes has non-valvular atrial fibrillation. What is her CHA2DS2-VASc score?",
+   "options": {
+    "A": "2",
+    "B": "5",
+    "C": "4",
+    "D": "3"
+   },
+   "correct": "C",
+   "explanation": "Age 65–74 (1) + female sex (1) + hypertension (1) + diabetes (1) = 4. A score ≥2 in men or ≥3 in women favours oral anticoagulation."
+  },
+  {
+   "id": "q_174875a8",
+   "topics": [
+    "Atrial Fibrillation: CHA2DS2-VASc Score & Anticoagulation"
+   ],
+   "q": "Which patient with atrial fibrillation should receive warfarin rather than a DOAC?",
+   "options": {
+    "A": "Diabetes",
+    "B": "Moderate-severe mitral stenosis",
+    "C": "Age 80",
+    "D": "Prior stroke"
+   },
+   "correct": "B",
+   "explanation": "DOACs are not recommended in AF with moderate-severe rheumatic mitral stenosis or a mechanical valve; warfarin is used."
+  },
+  {
+   "id": "q_6628dad6",
+   "topics": [
+    "Atrial Fibrillation: CHA2DS2-VASc Score & Anticoagulation"
+   ],
+   "q": "A haemodynamically unstable patient has new-onset AF with rapid ventricular rate (BP 80/50, confusion). What is the next step?",
+   "options": {
+    "A": "Synchronised DC cardioversion",
+    "B": "Oral metoprolol",
+    "C": "IV amiodarone",
+    "D": "IV diltiazem"
+   },
+   "correct": "A",
+   "explanation": "Instability due to tachyarrhythmia mandates immediate synchronised electrical cardioversion."
+  },
+  {
+   "id": "q_8f27ad9e",
+   "topics": [
+    "Supraventricular Tachycardia (SVT): AVNRT, AVRT & Adenosine"
+   ],
+   "q": "A 24-year-old has a regular narrow-complex tachycardia at 180/min, BP 120/80. Vagal manoeuvres fail. What is the next drug?",
+   "options": {
+    "A": "Atropine",
+    "B": "Digoxin",
+    "C": "Adenosine 6 mg rapid IV push",
+    "D": "Amiodarone infusion"
+   },
+   "correct": "C",
+   "explanation": "Stable AVNRT/AVRT: vagal manoeuvres, then adenosine 6 mg then 12 mg by rapid push followed by flush."
+  },
+  {
+   "id": "q_e1f24940",
+   "topics": [
+    "Supraventricular Tachycardia (SVT): AVNRT, AVRT & Adenosine"
+   ],
+   "q": "Adenosine is relatively contraindicated in which patient?",
+   "options": {
+    "A": "Stable regular narrow-complex tachycardia",
+    "B": "Asthma",
+    "C": "Pregnancy",
+    "D": "AVNRT in a young woman"
+   },
+   "correct": "B",
+   "explanation": "Adenosine can precipitate bronchospasm, so it is avoided in asthma (verapamil or cardioversion are alternatives). It is considered safe in pregnancy."
+  },
+  {
+   "id": "q_d1fbc308",
+   "topics": [
+    "Supraventricular Tachycardia (SVT): AVNRT, AVRT & Adenosine"
+   ],
+   "q": "What is the most common mechanism of paroxysmal SVT in adults?",
+   "options": {
+    "A": "Atrial re-entry",
+    "B": "Automatic atrial focus",
+    "C": "Accessory pathway AVRT",
+    "D": "AV nodal re-entrant tachycardia"
+   },
+   "correct": "D",
+   "explanation": "AVNRT (slow–fast re-entry within the AV node) is the most common paroxysmal SVT, typically in young women."
+  },
+  {
+   "id": "q_9db4c9b7",
+   "topics": [
+    "Infective Endocarditis: Duke Criteria, Organisms & Antibiotic Regimens"
+   ],
+   "q": "A 30-year-old IV drug user has fever, a new tricuspid regurgitation murmur and septic pulmonary emboli. What is the most likely organism?",
+   "options": {
+    "A": "Candida albicans",
+    "B": "Staphylococcus aureus",
+    "C": "Enterococcus faecalis",
+    "D": "Streptococcus viridans"
+   },
+   "correct": "B",
+   "explanation": "Right-sided endocarditis in IV drug users is most often S. aureus."
+  },
+  {
+   "id": "q_5ec0ff0e",
+   "topics": [
+    "Infective Endocarditis: Duke Criteria, Organisms & Antibiotic Regimens"
+   ],
+   "q": "A patient with a recent dental extraction and previously damaged mitral valve has subacute endocarditis. Which organism is most likely?",
+   "options": {
+    "A": "Staphylococcus aureus",
+    "B": "HACEK organisms",
+    "C": "Staphylococcus epidermidis",
+    "D": "Viridans group streptococci"
+   },
+   "correct": "D",
+   "explanation": "Viridans streptococci typically cause subacute endocarditis on abnormal native valves after dental procedures."
+  },
+  {
+   "id": "q_8f57bcc4",
+   "topics": [
+    "Infective Endocarditis: Duke Criteria, Organisms & Antibiotic Regimens"
+   ],
+   "q": "Which of the following is a major Duke criterion?",
+   "options": {
+    "A": "Positive blood cultures with a typical organism from two separate sets",
+    "B": "Osler nodes",
+    "C": "Fever ≥38°C",
+    "D": "Vascular phenomena such as Janeway lesions"
+   },
+   "correct": "A",
+   "explanation": "Major criteria: typical organism in two separate cultures (or persistently positive cultures), and evidence of endocardial involvement (vegetation on echo, new regurgitation). Fever, Osler nodes and Janeway lesions are minor."
+  },
+  {
+   "id": "q_cd5b6037",
+   "topics": [
+    "Acute Pericarditis: Causes, ECG Changes & NSAIDs/Colchicine"
+   ],
+   "q": "A 28-year-old man has sharp pleuritic chest pain relieved by leaning forward, with diffuse ST elevation and PR depression. What is the first-line treatment?",
+   "options": {
+    "A": "Prednisone alone",
+    "B": "Pericardiocentesis",
+    "C": "Aspirin/NSAID plus colchicine",
+    "D": "Anticoagulation"
+   },
+   "correct": "C",
+   "explanation": "Acute idiopathic pericarditis: NSAIDs plus colchicine; steroids are second-line and increase recurrence."
+  },
+  {
+   "id": "q_34bfe967",
+   "topics": [
+    "Acute Pericarditis: Causes, ECG Changes & NSAIDs/Colchicine"
+   ],
+   "q": "Which ECG finding favours pericarditis over STEMI?",
+   "options": {
+    "A": "Diffuse concave ST elevation with PR depression",
+    "B": "T-wave inversion before ST normalisation",
+    "C": "Q waves",
+    "D": "Reciprocal ST depression in the inferior leads"
+   },
+   "correct": "A",
+   "explanation": "Pericarditis causes diffuse concave ST elevation and PR depression (except aVR, which shows the reverse), with no reciprocal changes."
+  },
+  {
+   "id": "q_9bcd364f",
+   "topics": [
+    "Acute Pericarditis: Causes, ECG Changes & NSAIDs/Colchicine"
+   ],
+   "q": "A patient with pericarditis should avoid which activity?",
+   "options": {
+    "A": "Eating a normal diet",
+    "B": "Strenuous exercise until symptoms resolve",
+    "C": "Driving",
+    "D": "Light walking"
+   },
+   "correct": "B",
+   "explanation": "Athletes and active patients should restrict strenuous activity until symptoms resolve and inflammatory markers normalise (about 3 months for athletes)."
+  },
+  {
+   "id": "q_40a079e6",
+   "topics": [
+    "Aortic Dissection: Stanford A vs B & Management"
+   ],
+   "q": "A 60-year-old hypertensive man has sudden tearing chest pain radiating to the back. BP 190/100. CT shows dissection of the ascending aorta. What is the treatment?",
+   "options": {
+    "A": "Elective TEVAR",
+    "B": "Medical therapy only",
+    "C": "Thrombolysis",
+    "D": "Emergency surgical repair"
+   },
+   "correct": "D",
+   "explanation": "Stanford type A (ascending aorta) dissection is a surgical emergency; IV beta-blocker is started while preparing for the OR."
+  },
+  {
+   "id": "q_98f64898",
+   "topics": [
+    "Aortic Dissection: Stanford A vs B & Management"
+   ],
+   "q": "First drug in the management of acute aortic dissection?",
+   "options": {
+    "A": "Hydralazine",
+    "B": "Nifedipine",
+    "C": "IV esmolol/labetalol to reduce heart rate and shear stress",
+    "D": "Nitroglycerin alone"
+   },
+   "correct": "C",
+   "explanation": "Reduce impulse (dP/dt) first with an IV beta-blocker to a target HR ~60, then add vasodilator for systolic BP <120. A vasodilator alone causes reflex tachycardia and increases shear stress."
+  },
+  {
+   "id": "q_d70245dd",
+   "topics": [
+    "Aortic Dissection: Stanford A vs B & Management"
+   ],
+   "q": "An uncomplicated Stanford type B dissection is best managed by:",
+   "options": {
+    "A": "Immediate open surgery",
+    "B": "Pericardiocentesis",
+    "C": "Medical therapy with BP and HR control",
+    "D": "Thrombolysis"
+   },
+   "correct": "C",
+   "explanation": "Uncomplicated type B dissection is managed medically; endovascular repair (TEVAR) is for malperfusion, rupture, or progression."
+  },
+  {
+   "id": "q_1b996542",
+   "topics": [
+    "Pulmonary Embolism: Simplified PESI & Systemic Thrombolysis Criteria"
+   ],
+   "q": "A haemodynamically stable patient has PE confirmed on CTPA with normal troponin and RV function. What is the preferred treatment?",
+   "options": {
+    "A": "Embolectomy",
+    "B": "IVC filter in all patients",
+    "C": "Anticoagulation (e.g. DOAC)",
+    "D": "Systemic thrombolysis"
+   },
+   "correct": "C",
+   "explanation": "Low-risk PE is treated with anticoagulation; thrombolysis is for haemodynamically unstable (high-risk) PE."
+  },
+  {
+   "id": "q_1856bc57",
+   "topics": [
+    "Pulmonary Embolism: Simplified PESI & Systemic Thrombolysis Criteria"
+   ],
+   "q": "A patient with PE has BP 78/40 despite fluids, and RV dilatation on echo. No contraindication. What is the next step?",
+   "options": {
+    "A": "Systemic thrombolysis",
+    "B": "Discharge on DOAC",
+    "C": "LMWH alone",
+    "D": "Outpatient V/Q scan"
+   },
+   "correct": "A",
+   "explanation": "Massive PE with haemodynamic instability warrants systemic thrombolysis (alteplase) in addition to anticoagulation."
+  },
+  {
+   "id": "q_d229be11",
+   "topics": [
+    "Pulmonary Embolism: Simplified PESI & Systemic Thrombolysis Criteria"
+   ],
+   "q": "Which is an absolute contraindication to systemic thrombolysis?",
+   "options": {
+    "A": "Age >75",
+    "B": "Recent minor trauma",
+    "C": "Controlled hypertension",
+    "D": "Prior intracranial haemorrhage"
+   },
+   "correct": "D",
+   "explanation": "Previous intracranial haemorrhage, ischaemic stroke within 3 months, intracranial neoplasm, and active internal bleeding are absolute contraindications."
+  },
+  {
+   "id": "q_7aa41af1",
+   "topics": [
+    "Hypertrophic Cardiomyopathy: LVOT Obstruction & SCD Prevention"
+   ],
+   "q": "A 19-year-old athlete collapses during sport. Echo shows asymmetric septal hypertrophy 22 mm. What is the best way to reduce SCD risk in high-risk patients?",
+   "options": {
+    "A": "Beta-blocker only",
+    "B": "Implantable cardioverter-defibrillator",
+    "C": "Amlodipine",
+    "D": "Digoxin"
+   },
+   "correct": "B",
+   "explanation": "ICD is used for secondary prevention and for primary prevention in patients with high-risk features (family history of SCD, massive LVH ≥30 mm, unexplained syncope, NSVT)."
+  },
+  {
+   "id": "q_326ffdbf",
+   "topics": [
+    "Hypertrophic Cardiomyopathy: LVOT Obstruction & SCD Prevention"
+   ],
+   "q": "Which manoeuvre increases the murmur of hypertrophic cardiomyopathy?",
+   "options": {
+    "A": "Passive leg raise",
+    "B": "Valsalva",
+    "C": "Handgrip",
+    "D": "Squatting"
+   },
+   "correct": "B",
+   "explanation": "Valsalva (and standing) reduces preload, narrowing the LVOT and intensifying the murmur; squatting and leg raise decrease it."
+  },
+  {
+   "id": "q_0473d57c",
+   "topics": [
+    "Hypertrophic Cardiomyopathy: LVOT Obstruction & SCD Prevention"
+   ],
+   "q": "Which drug should be AVOIDED in symptomatic HCM with outflow obstruction?",
+   "options": {
+    "A": "Diuretics in high doses and vasodilators like nitrates",
+    "B": "Verapamil",
+    "C": "Disopyramide",
+    "D": "Beta-blockers"
+   },
+   "correct": "A",
+   "explanation": "Drugs that reduce preload or afterload (diuretics, nitrates, ACE inhibitors, dihydropyridines) can worsen LVOT obstruction. First-line therapy is beta-blocker or verapamil."
+  },
+  {
+   "id": "q_a8309f21",
+   "topics": [
+    "Aortic Regurgitation: Acute vs Chronic & Surgical Timing"
+   ],
+   "q": "A 35-year-old Marfan patient has a diastolic decrescendo murmur, wide pulse pressure and bounding pulses. Which finding is a Duroziez sign?",
+   "options": {
+    "A": "Pistol-shot femoral sounds",
+    "B": "Visible capillary pulsations",
+    "C": "Systolic and diastolic femoral murmur on compression",
+    "D": "Head bobbing"
+   },
+   "correct": "C",
+   "explanation": "Duroziez: systolic and diastolic femoral bruit with light compression. Head bobbing is de Musset; capillary pulsation is Quincke; pistol-shot is Traube."
+  },
+  {
+   "id": "q_c9553306",
+   "topics": [
+    "Aortic Regurgitation: Acute vs Chronic & Surgical Timing"
+   ],
+   "q": "Which finding in chronic AR is an indication for surgery in an asymptomatic patient?",
+   "options": {
+    "A": "Wide pulse pressure",
+    "B": "Mild LV dilatation",
+    "C": "LVEF ≤55% or LVESD >50 mm",
+    "D": "Austin Flint murmur"
+   },
+   "correct": "C",
+   "explanation": "Asymptomatic severe AR with LVEF ≤55% or LV end-systolic dimension >50 mm warrants valve surgery."
+  },
+  {
+   "id": "q_f4ce0b9f",
+   "topics": [
+    "Aortic Regurgitation: Acute vs Chronic & Surgical Timing"
+   ],
+   "q": "A patient with acute AR from aortic dissection is in pulmonary oedema. What treatment is contraindicated?",
+   "options": {
+    "A": "Urgent surgery",
+    "B": "Intra-aortic balloon pump",
+    "C": "Nitroprusside",
+    "D": "Beta-blocker"
+   },
+   "correct": "D",
+   "explanation": "Beta-blockers are avoided in acute severe AR because they block the compensatory tachycardia (shortens diastole) and may precipitate collapse. Treat with surgery and vasodilators."
+  },
+  {
+   "id": "q_4ad623aa",
+   "topics": [
+    "Complete Heart Block: Indications for Pacemaker"
+   ],
+   "q": "A 78-year-old has syncope, HR 35, and ECG shows P waves unrelated to QRS complexes. What is the definitive treatment?",
+   "options": {
+    "A": "Permanent pacemaker",
+    "B": "Atropine long term",
+    "C": "Observation",
+    "D": "Digoxin"
+   },
+   "correct": "A",
+   "explanation": "Symptomatic complete (third-degree) AV block usually requires permanent pacing."
+  },
+  {
+   "id": "q_d14d2a05",
+   "topics": [
+    "Complete Heart Block: Indications for Pacemaker"
+   ],
+   "q": "Which of the following is NOT an indication for permanent pacing?",
+   "options": {
+    "A": "Third-degree block with syncope",
+    "B": "Mobitz II AV block",
+    "C": "Asymptomatic first-degree AV block",
+    "D": "Symptomatic sinus bradycardia without reversible cause"
+   },
+   "correct": "C",
+   "explanation": "Asymptomatic first-degree AV block and asymptomatic Mobitz I do not need pacing."
+  },
+  {
+   "id": "q_9c8c933a",
+   "topics": [
+    "Complete Heart Block: Indications for Pacemaker"
+   ],
+   "q": "A patient with inferior MI develops transient complete heart block with narrow-complex escape rhythm. What is the usual course?",
+   "options": {
+    "A": "Usually resolves within days",
+    "B": "Always requires thrombolysis",
+    "C": "Is a contraindication to beta-blockers forever",
+    "D": "Needs permanent pacemaker in all"
+   },
+   "correct": "A",
+   "explanation": "Inferior MI AV block is usually nodal (vagal/ischaemic) and often transient; temporary support if unstable, with permanent pacing rarely needed."
+  },
+  {
+   "id": "q_80b97a0b",
+   "topics": [
+    "Deep Vein Thrombosis: Wells Score & Anticoagulation Duration"
+   ],
+   "q": "A patient with unilateral calf swelling, recent surgery, and pitting oedema scores 3 on Wells. What is next?",
+   "options": {
+    "A": "CT angiography",
+    "B": "Stop work-up",
+    "C": "D-dimer only",
+    "D": "Compression ultrasound"
+   },
+   "correct": "D",
+   "explanation": "Wells ≥2 = DVT likely: proceed directly to compression ultrasonography. D-dimer is used when probability is low."
+  },
+  {
+   "id": "q_ba8d6fca",
+   "topics": [
+    "Deep Vein Thrombosis: Wells Score & Anticoagulation Duration"
+   ],
+   "q": "How long should a first provoked DVT (major transient risk factor) be anticoagulated?",
+   "options": {
+    "A": "Indefinitely",
+    "B": "3 months",
+    "C": "12 months",
+    "D": "1 week"
+   },
+   "correct": "B",
+   "explanation": "Provoked DVT: 3 months. Unprovoked: at least 3 months then consider extended therapy; cancer: as long as active."
+  },
+  {
+   "id": "q_7ecf794d",
+   "topics": [
+    "Deep Vein Thrombosis: Wells Score & Anticoagulation Duration"
+   ],
+   "q": "Which anticoagulant is preferred for cancer-associated DVT?",
+   "options": {
+    "A": "DOAC or LMWH",
+    "B": "Aspirin",
+    "C": "No anticoagulation",
+    "D": "Warfarin"
+   },
+   "correct": "A",
+   "explanation": "Current guidelines favour DOACs (apixaban, rivaroxaban, edoxaban) or LMWH over warfarin for cancer-associated VTE."
+  },
+  {
+   "id": "q_7544fcc1",
+   "topics": [
+    "Myocardial Infarction: Complications (MR, VSD, Free Wall Rupture, Aneurysm)"
+   ],
+   "q": "A patient 4 days after an anterior MI develops sudden hypotension, harsh new pansystolic murmur at the left sternal edge, and a thrill. What is the diagnosis?",
+   "options": {
+    "A": "Pericarditis",
+    "B": "Papillary muscle rupture",
+    "C": "Free wall rupture",
+    "D": "Ventricular septal rupture"
+   },
+   "correct": "D",
+   "explanation": "Post-MI VSD produces a harsh pansystolic murmur at the left sternal border with a step-up in O2 saturation from RA to RV."
+  },
+  {
+   "id": "q_043c7493",
+   "topics": [
+    "Myocardial Infarction: Complications (MR, VSD, Free Wall Rupture, Aneurysm)"
+   ],
+   "q": "Five days after an inferior MI, a patient develops acute pulmonary oedema with a soft apical murmur. Which structure is likely ruptured?",
+   "options": {
+    "A": "Posteromedial papillary muscle",
+    "B": "Interventricular septum",
+    "C": "Anterolateral papillary muscle",
+    "D": "Chordae of tricuspid valve"
+   },
+   "correct": "A",
+   "explanation": "The posteromedial papillary muscle has a single blood supply (PDA) and ruptures more often in inferior MI, causing acute mitral regurgitation."
+  },
+  {
+   "id": "q_c17a006e",
+   "topics": [
+    "Myocardial Infarction: Complications (MR, VSD, Free Wall Rupture, Aneurysm)"
+   ],
+   "q": "Which post-MI complication presents with sudden pulseless electrical activity and tamponade 5–10 days after an anterior MI?",
+   "options": {
+    "A": "Dressler syndrome",
+    "B": "Reinfarction",
+    "C": "Ventricular free wall rupture",
+    "D": "LV aneurysm"
+   },
+   "correct": "C",
+   "explanation": "Free wall rupture causes haemopericardium with tamponade and PEA, typically 3–7 days post MI."
+  },
+  {
+   "id": "q_73376cdf",
+   "topics": [
+    "Hypertensive Crisis: Labetalol, Nicardipine & Nitroprusside"
+   ],
+   "q": "A patient with hypertensive encephalopathy has BP 240/140. What is the goal in the first hour?",
+   "options": {
+    "A": "Normalise BP immediately",
+    "B": "Avoid any reduction",
+    "C": "Reduce BP to 120/80 over 1 hour",
+    "D": "Reduce MAP by ≤25%"
+   },
+   "correct": "D",
+   "explanation": "Reduce mean arterial pressure by no more than 25% in the first hour, then gradually to 160/100 over 2–6 hours; excessive drops risk cerebral hypoperfusion."
+  },
+  {
+   "id": "q_0ef1deaa",
+   "topics": [
+    "Hypertensive Crisis: Labetalol, Nicardipine & Nitroprusside"
+   ],
+   "q": "Which drug is first-line for hypertensive emergency with aortic dissection?",
+   "options": {
+    "A": "Nifedipine",
+    "B": "Esmolol (± nitroprusside)",
+    "C": "Hydralazine",
+    "D": "Furosemide"
+   },
+   "correct": "B",
+   "explanation": "Aortic dissection needs rapid beta-blockade (esmolol/labetalol) first, with a vasodilator added for systolic BP <120."
+  },
+  {
+   "id": "q_2d733c4d",
+   "topics": [
+    "Hypertensive Crisis: Labetalol, Nicardipine & Nitroprusside"
+   ],
+   "q": "Prolonged nitroprusside infusion carries the risk of:",
+   "options": {
+    "A": "Cyanide toxicity",
+    "B": "Hypokalaemia",
+    "C": "Ototoxicity",
+    "D": "Hepatotoxicity"
+   },
+   "correct": "A",
+   "explanation": "Nitroprusside releases cyanide (and thiocyanate); risk is higher with renal/hepatic dysfunction and long infusions. Hydroxocobalamin/sodium thiosulfate are antidotes."
+  },
+  {
+   "id": "q_d4f050b0",
+   "topics": [
+    "ECG: STEMI Patterns & Localization"
+   ],
+   "q": "ST elevation in leads II, III and aVF with reciprocal depression in I and aVL indicates occlusion of which artery most commonly?",
+   "options": {
+    "A": "Right coronary artery",
+    "B": "Left anterior descending",
+    "C": "Left main",
+    "D": "Left circumflex only"
+   },
+   "correct": "A",
+   "explanation": "Inferior STEMI is most often from the RCA (about 80%); check right-sided leads (V4R) for RV involvement."
+  },
+  {
+   "id": "q_b6ebf4ac",
+   "topics": [
+    "ECG: STEMI Patterns & Localization"
+   ],
+   "q": "ST elevation in V1–V4 corresponds to which territory?",
+   "options": {
+    "A": "Inferior (RCA)",
+    "B": "Posterior (PDA)",
+    "C": "Lateral (LCx)",
+    "D": "Anteroseptal (LAD)"
+   },
+   "correct": "D",
+   "explanation": "V1–V4 = septal/anterior wall supplied by the LAD."
+  },
+  {
+   "id": "q_11d730bc",
+   "topics": [
+    "ECG: STEMI Patterns & Localization"
+   ],
+   "q": "ST depression in V1–V3 with tall R waves suggests:",
+   "options": {
+    "A": "Anterior ischaemia",
+    "B": "Posterior MI",
+    "C": "Pericarditis",
+    "D": "LVH only"
+   },
+   "correct": "B",
+   "explanation": "Posterior STEMI appears as horizontal ST depression and tall R waves in V1–V3; confirm with posterior leads V7–V9."
+  },
+  {
+   "id": "q_c2e250f3",
+   "topics": [
+    "ECG: Rate, Rhythm, Axis, Intervals & Morphology"
+   ],
+   "q": "A 7-year-old girl with long-standing severe pulmonary hypertension has an ECG showing a predominantly negative QRS in lead I and a positive QRS in aVF. Which is the most likely cause of this axis?",
+   "options": {
+    "A": "Ostium primum atrial septal defect",
+    "B": "Left anterior fascicular block",
+    "C": "Left bundle branch block",
+    "D": "Right ventricular hypertrophy"
+   },
+   "correct": "D",
+   "explanation": "Negative lead I with positive aVF indicates right axis deviation, which is expected with RV hypertrophy. The other options classically cause left axis deviation."
+  },
+  {
+   "id": "q_8fe6a58a",
+   "topics": [
+    "ECG: Rate, Rhythm, Axis, Intervals & Morphology"
+   ],
+   "q": "An ECG in a 55-year-old man with a regular rhythm and a P wave before each QRS shows an R-R interval of exactly 4 large boxes. What is the heart rate?",
+   "options": {
+    "A": "150 beats/min",
+    "B": "60 beats/min",
+    "C": "75 beats/min",
+    "D": "100 beats/min"
+   },
+   "correct": "C",
+   "explanation": "Heart rate is approximately 300 divided by the number of large boxes between R waves: 300/4 = 75 beats/min. The rhythm is normal sinus."
+  },
+  {
+   "id": "q_5d68a130",
+   "topics": [
+    "ECG: Rate, Rhythm, Axis, Intervals & Morphology"
+   ],
+   "q": "A 60-year-old woman with a parathyroid adenoma has serum calcium of 13.5 mg/dL. Which ECG finding is most expected?",
+   "options": {
+    "A": "Prominent U waves",
+    "B": "Shortened QT interval",
+    "C": "Peaked T waves",
+    "D": "Prolonged QT interval"
+   },
+   "correct": "B",
+   "explanation": "Hypercalcemia shortens the ST segment and QT interval, whereas hypocalcemia prolongs it. Peaked T waves suggest hyperkalemia and U waves suggest hypokalemia."
+  },
+  {
+   "id": "q_adc59a38",
+   "topics": [
+    "ECG: Arrhythmia Recognition — AF, SVT, VT, VF, Heart Blocks"
+   ],
+   "q": "A 70-year-old man with hypertension has palpitations. ECG shows a narrow-complex tachycardia at 130/min with irregularly irregular R-R intervals and no discernible P waves. What is the diagnosis?",
+   "options": {
+    "A": "Atrial flutter with 2:1 block",
+    "B": "Multifocal atrial tachycardia with a single ectopic focus",
+    "C": "AV nodal reentrant tachycardia",
+    "D": "Atrial fibrillation"
+   },
+   "correct": "D",
+   "explanation": "Absent P waves with an irregularly irregular ventricular response is diagnostic of AF. Flutter with fixed block is regular and AVNRT is regular."
+  },
+  {
+   "id": "q_4ebd172d",
+   "topics": [
+    "ECG: Arrhythmia Recognition — AF, SVT, VT, VF, Heart Blocks"
+   ],
+   "q": "A 68-year-old woman has recurrent syncope. ECG shows a constant PR interval of 0.16 s with intermittent non-conducted P waves and a wide QRS. What is the best management?",
+   "options": {
+    "A": "Permanent pacemaker implantation",
+    "B": "Atropine at home as needed",
+    "C": "Observation only",
+    "D": "Temporary use of beta blockers"
+   },
+   "correct": "A",
+   "explanation": "This is Mobitz type II block, an infranodal block that can progress abruptly to complete heart block, so a permanent pacemaker is indicated. Atropine is unreliable for infranodal block."
+  },
+  {
+   "id": "q_57ffb027",
+   "topics": [
+    "ECG: Arrhythmia Recognition — AF, SVT, VT, VF, Heart Blocks"
+   ],
+   "q": "A stable 25-year-old woman has abrupt-onset palpitations. ECG shows a regular narrow-complex tachycardia at 180/min without visible P waves. Vagal maneuvers fail. What is the next best step?",
+   "options": {
+    "A": "IV adenosine",
+    "B": "IV digoxin",
+    "C": "Synchronized cardioversion at 200 J",
+    "D": "IV amiodarone"
+   },
+   "correct": "A",
+   "explanation": "Stable regular narrow-complex tachycardia (SVT) that fails vagal maneuvers is treated with IV adenosine. Cardioversion is reserved for instability."
+  },
+  {
+   "id": "q_c6d425ba",
+   "topics": [
+    "TIMI & GRACE Risk Scores"
+   ],
+   "q": "Which of the following is NOT a variable in the TIMI risk score for unstable angina/NSTEMI?",
+   "options": {
+    "A": "Elevated BNP",
+    "B": "Age 65 years or older",
+    "C": "ST-segment deviation of 0.5 mm or more",
+    "D": "Aspirin use in the prior 7 days"
+   },
+   "correct": "A",
+   "explanation": "The TIMI UA/NSTEMI score uses age, 3 or more CAD risk factors, known stenosis of 50% or more, recent aspirin use, 2 or more anginal episodes in 24 hours, ST deviation and positive cardiac markers. BNP is not included."
+  },
+  {
+   "id": "q_62c43fbd",
+   "topics": [
+    "TIMI & GRACE Risk Scores"
+   ],
+   "q": "A 62-year-old man with NSTEMI is pain free and hemodynamically stable with no arrhythmia or heart failure. His GRACE risk score is high (greater than 140). What is the most appropriate timing of coronary angiography?",
+   "options": {
+    "A": "Within 24 hours",
+    "B": "Within 72 hours",
+    "C": "Only if recurrent ischemia develops",
+    "D": "Immediately within 2 hours"
+   },
+   "correct": "A",
+   "explanation": "A high GRACE score (greater than 140) favors an early invasive strategy within 24 hours. Immediate angiography is reserved for very high-risk features such as refractory angina or hemodynamic instability."
+  },
+  {
+   "id": "q_25728667",
+   "topics": [
+    "TIMI & GRACE Risk Scores"
+   ],
+   "q": "Which variable is included in the GRACE risk score but not in the TIMI UA/NSTEMI score?",
+   "options": {
+    "A": "ST-segment deviation",
+    "B": "Killip class",
+    "C": "Elevated cardiac biomarkers",
+    "D": "Age"
+   },
+   "correct": "B",
+   "explanation": "GRACE incorporates age, heart rate, systolic BP, creatinine, Killip class, cardiac arrest at admission, ST deviation and biomarkers. Killip class is not part of TIMI, whereas age, ST deviation and markers are shared."
+  },
+  {
+   "id": "q_b818505f",
+   "topics": [
+    "Heart Failure with Preserved EF (HFpEF): Diagnosis & Treatment"
+   ],
+   "q": "A 72-year-old obese woman with hypertension has exertional dyspnea and edema. Echo shows LVEF 60%, left atrial enlargement, LV hypertrophy and E/e' of 16. NT-proBNP is elevated. What is the most likely diagnosis?",
+   "options": {
+    "A": "Heart failure with preserved ejection fraction",
+    "B": "Constrictive pericarditis",
+    "C": "Heart failure with reduced ejection fraction",
+    "D": "Isolated right heart failure from cor pulmonale"
+   },
+   "correct": "A",
+   "explanation": "Symptoms of HF with elevated natriuretic peptides, normal EF and echo evidence of diastolic dysfunction (high E/e', LA enlargement) define HFpEF."
+  },
+  {
+   "id": "q_9f3de728",
+   "topics": [
+    "Heart Failure with Preserved EF (HFpEF): Diagnosis & Treatment"
+   ],
+   "q": "Which drug class has been shown to reduce the combined risk of cardiovascular death or HF hospitalization in HFpEF?",
+   "options": {
+    "A": "Beta blockers",
+    "B": "Digoxin",
+    "C": "SGLT2 inhibitors",
+    "D": "ACE inhibitors"
+   },
+   "correct": "C",
+   "explanation": "Empagliflozin and dapagliflozin reduced HF hospitalization or CV death in HFpEF trials. ACE inhibitors, beta blockers and digoxin have not shown such benefit."
+  },
+  {
+   "id": "q_26d2b998",
+   "topics": [
+    "Heart Failure with Preserved EF (HFpEF): Diagnosis & Treatment"
+   ],
+   "q": "Which best explains pulmonary congestion in a patient with HFpEF and an LVEF of 60%?",
+   "options": {
+    "A": "Markedly reduced systolic contractility with dilated ventricle",
+    "B": "Right ventricular infarction",
+    "C": "Severe primary mitral regurgitation",
+    "D": "Impaired ventricular relaxation with increased stiffness raising LV end-diastolic pressure"
+   },
+   "correct": "D",
+   "explanation": "HFpEF is caused by impaired relaxation and reduced compliance, which raise LV filling pressure and left atrial and pulmonary venous pressure despite preserved EF."
+  },
+  {
+   "id": "q_f108d66c",
+   "topics": [
+    "Acute Decompensated Heart Failure: Diuresis & Vasodilators"
+   ],
+   "q": "A 70-year-old man presents with acute pulmonary edema, BP 175/100 mmHg, and an SpO2 of 86%. Which initial pharmacologic therapy is most appropriate?",
+   "options": {
+    "A": "IV dobutamine and IV nitroglycerin",
+    "B": "IV furosemide and IV esmolol",
+    "C": "IV furosemide and IV nitroglycerin",
+    "D": "Oral metolazone alone"
+   },
+   "correct": "C",
+   "explanation": "Hypertensive pulmonary edema is treated with IV loop diuretics and vasodilators such as nitroglycerin. Beta blockers and inotropes are inappropriate in decompensated congestion without low output."
+  },
+  {
+   "id": "q_1c75310e",
+   "topics": [
+    "Acute Decompensated Heart Failure: Diuresis & Vasodilators"
+   ],
+   "q": "A patient with ADHF has persistent congestion and poor urine output despite escalating IV furosemide doses. What is the most appropriate addition?",
+   "options": {
+    "A": "Metolazone",
+    "B": "IV metoprolol",
+    "C": "Nesiritide infusion",
+    "D": "Increase oral ACE inhibitor dose"
+   },
+   "correct": "A",
+   "explanation": "Adding a thiazide-type diuretic blocks distal tubular sodium reabsorption (sequential nephron blockade) and overcomes loop diuretic resistance. Nesiritide did not improve outcomes."
+  },
+  {
+   "id": "q_bd5352c8",
+   "topics": [
+    "Acute Decompensated Heart Failure: Diuresis & Vasodilators"
+   ],
+   "q": "What is the main hemodynamic effect of intravenous nitroglycerin in acute pulmonary edema?",
+   "options": {
+    "A": "Venodilation that reduces preload",
+    "B": "Inhibition of the Na-K-2Cl cotransporter",
+    "C": "Increased myocardial contractility",
+    "D": "Selective arteriolar vasoconstriction"
+   },
+   "correct": "A",
+   "explanation": "At usual doses nitroglycerin mainly dilates veins, reducing preload and pulmonary congestion. It is not an inotrope and does not act on the loop transporter."
+  },
+  {
+   "id": "q_e355cda9",
+   "topics": [
+    "Cardiogenic Shock: Inotropes & Mechanical Support"
+   ],
+   "q": "A 64-year-old man in cardiogenic shock after anterior MI has a MAP of 55 mmHg despite volume status being optimized. Which vasopressor is preferred?",
+   "options": {
+    "A": "Dopamine",
+    "B": "Norepinephrine",
+    "C": "Isoproterenol",
+    "D": "Phenylephrine"
+   },
+   "correct": "B",
+   "explanation": "Norepinephrine is the preferred vasopressor in cardiogenic shock; dopamine causes more arrhythmias and mortality in this setting. Phenylephrine raises afterload without inotropy and isoproterenol is vasodilatory."
+  },
+  {
+   "id": "q_4a4274f8",
+   "topics": [
+    "Cardiogenic Shock: Inotropes & Mechanical Support"
+   ],
+   "q": "A 58-year-old man with anterior STEMI develops cardiogenic shock with BP 78/50 mmHg and cool extremities. What is the best definitive therapy?",
+   "options": {
+    "A": "Fibrinolysis alone",
+    "B": "Intra-aortic balloon pump alone",
+    "C": "Emergency revascularization by PCI of the culprit artery",
+    "D": "Medical therapy with diuretics only"
+   },
+   "correct": "C",
+   "explanation": "Early mechanical revascularization improves survival in MI-related cardiogenic shock. IABP alone has not improved mortality and fibrinolysis is inferior to PCI."
+  },
+  {
+   "id": "q_4653bdda",
+   "topics": [
+    "Cardiogenic Shock: Inotropes & Mechanical Support"
+   ],
+   "q": "Which condition is an absolute contraindication to intra-aortic balloon pump placement?",
+   "options": {
+    "A": "Acute myocardial infarction with shock",
+    "B": "Significant aortic regurgitation",
+    "C": "Ventricular septal rupture",
+    "D": "Acute mitral regurgitation"
+   },
+   "correct": "B",
+   "explanation": "Diastolic inflation would worsen aortic regurgitation. IABP is useful in acute MR and ventricular septal rupture because it reduces afterload."
+  },
+  {
+   "id": "q_bdde8e4a",
+   "topics": [
+    "Dilated Cardiomyopathy: Causes & Prognosis"
+   ],
+   "q": "A 45-year-old man with 15 years of heavy alcohol use has dyspnea; echo shows a dilated LV with an EF of 25%. Which intervention offers the greatest chance of improving his EF?",
+   "options": {
+    "A": "Cardiac transplantation",
+    "B": "Calcium channel blocker therapy",
+    "C": "Long-term amiodarone",
+    "D": "Complete abstinence from alcohol"
+   },
+   "correct": "D",
+   "explanation": "Alcohol-related dilated cardiomyopathy can partly reverse with abstinence plus standard HF therapy. Transplant is a late option."
+  },
+  {
+   "id": "q_bfc98db2",
+   "topics": [
+    "Dilated Cardiomyopathy: Causes & Prognosis"
+   ],
+   "q": "A 52-year-old woman who received doxorubicin for breast cancer 2 years ago now has HF with a dilated, hypokinetic LV. What is the most likely mechanism of her cardiomyopathy?",
+   "options": {
+    "A": "Autoimmune myocarditis from viral infection",
+    "B": "Iron-mediated free radical injury to myocytes",
+    "C": "Amyloid fibril deposition",
+    "D": "Coronary vasospasm"
+   },
+   "correct": "B",
+   "explanation": "Anthracycline cardiotoxicity is cumulative dose-dependent and caused by oxidative damage from free radicals, resulting in dilated cardiomyopathy."
+  },
+  {
+   "id": "q_1891525b",
+   "topics": [
+    "Dilated Cardiomyopathy: Causes & Prognosis"
+   ],
+   "q": "A 50-year-old man with nonischemic dilated cardiomyopathy has an EF of 25% and NYHA class II symptoms after 4 months of optimized guideline-directed medical therapy. Which is the best next step?",
+   "options": {
+    "A": "Immediate heart transplant listing",
+    "B": "Repeat echocardiography in 5 years",
+    "C": "Implantable cardioverter-defibrillator",
+    "D": "Amiodarone for sudden death prevention"
+   },
+   "correct": "C",
+   "explanation": "A primary prevention ICD is indicated for EF of 35% or less at NYHA class II-III after at least 3 months of optimal therapy with expected survival over 1 year. Amiodarone does not improve survival."
+  },
+  {
+   "id": "q_82acf84b",
+   "topics": [
+    "Restrictive Cardiomyopathy: Amyloid & Sarcoid Causes"
+   ],
+   "q": "A 68-year-old man with carpal tunnel syndrome has HF with low-voltage ECG and thickened ventricular walls on echo. Which biopsy finding confirms the likely diagnosis?",
+   "options": {
+    "A": "Iron deposition within myocytes",
+    "B": "Fibrofatty replacement of the right ventricle",
+    "C": "Apple-green birefringence with Congo red under polarized light",
+    "D": "Noncaseating granulomas"
+   },
+   "correct": "C",
+   "explanation": "Findings suggest cardiac amyloidosis, confirmed by Congo red staining with apple-green birefringence. Granulomas indicate sarcoidosis."
+  },
+  {
+   "id": "q_ca09a133",
+   "topics": [
+    "Restrictive Cardiomyopathy: Amyloid & Sarcoid Causes"
+   ],
+   "q": "A 40-year-old woman with bilateral hilar lymphadenopathy develops new high-grade AV block and an infiltrative cardiomyopathy. Biopsy shows noncaseating granulomas. What is the first-line treatment?",
+   "options": {
+    "A": "Corticosteroids",
+    "B": "Dexrazoxane",
+    "C": "Digoxin",
+    "D": "Penicillamine"
+   },
+   "correct": "A",
+   "explanation": "Cardiac sarcoidosis is treated with corticosteroids, with pacemaker or ICD as needed. Digoxin is not an appropriate therapy."
+  },
+  {
+   "id": "q_1a9ac6cc",
+   "topics": [
+    "Restrictive Cardiomyopathy: Amyloid & Sarcoid Causes"
+   ],
+   "q": "Which finding favors restrictive cardiomyopathy over constrictive pericarditis?",
+   "options": {
+    "A": "Septal bounce on echo",
+    "B": "Reduced septal mitral annular e' velocity on tissue Doppler",
+    "C": "Pericardial calcification on CT",
+    "D": "Respiratory variation of more than 25% in mitral inflow"
+   },
+   "correct": "B",
+   "explanation": "Restrictive cardiomyopathy shows reduced myocardial relaxation velocities (low e'), whereas constriction typically preserves e'. The other findings suggest pericardial constriction."
+  },
+  {
+   "id": "q_2dacd598",
+   "topics": [
+    "Arrhythmogenic Right Ventricular Dysplasia (ARVD)"
+   ],
+   "q": "A 22-year-old athlete has palpitations and ECG showing T-wave inversion in V1-V3 and a small positive deflection at the end of the QRS. Which ECG finding is this?",
+   "options": {
+    "A": "Delta wave",
+    "B": "Epsilon wave",
+    "C": "J-point elevation",
+    "D": "Osborn wave"
+   },
+   "correct": "B",
+   "explanation": "An epsilon wave in the right precordial leads is a characteristic of ARVD/ARVC, reflecting delayed RV depolarization."
+  },
+  {
+   "id": "q_046cd705",
+   "topics": [
+    "Arrhythmogenic Right Ventricular Dysplasia (ARVD)"
+   ],
+   "q": "What is the underlying pathology and genetic basis of ARVD?",
+   "options": {
+    "A": "Interstitial granulomas from autoimmune disease",
+    "B": "Fibrofatty replacement of RV myocardium from desmosomal gene mutations",
+    "C": "Amyloid deposition from transthyretin mutations",
+    "D": "Myocyte disarray from sarcomere gene mutations"
+   },
+   "correct": "B",
+   "explanation": "ARVD is typically autosomal dominant with mutations in desmosomal proteins such as plakoglobin and desmoplakin, leading to fibrofatty replacement of RV myocardium."
+  },
+  {
+   "id": "q_253f7cf7",
+   "topics": [
+    "Arrhythmogenic Right Ventricular Dysplasia (ARVD)"
+   ],
+   "q": "A 28-year-old man with ARVD is resuscitated from sustained ventricular tachycardia with left bundle branch block morphology. What is the best strategy to prevent sudden death?",
+   "options": {
+    "A": "Calcium channel blocker",
+    "B": "Catheter ablation of the AV node",
+    "C": "Implantable cardioverter-defibrillator",
+    "D": "Reassurance and annual follow-up"
+   },
+   "correct": "C",
+   "explanation": "Survivors of sustained VT/VF with ARVD need an ICD for secondary prevention along with exercise restriction. Calcium channel blockers do not prevent sudden death."
+  },
+  {
+   "id": "q_cc04c71e",
+   "topics": [
+    "Atrial Flutter: Sawtooth Pattern & Catheter Ablation"
+   ],
+   "q": "A 65-year-old man has a regular narrow-complex tachycardia at 150/min with sawtooth waves at about 300/min in leads II, III and aVF. What is the diagnosis?",
+   "options": {
+    "A": "Sinus tachycardia",
+    "B": "Atrial fibrillation",
+    "C": "Typical atrial flutter with 2:1 AV conduction",
+    "D": "AV nodal reentrant tachycardia"
+   },
+   "correct": "C",
+   "explanation": "Sawtooth flutter waves at about 300/min with 2:1 conduction produce a regular ventricular rate near 150/min. AF has no organized atrial activity."
+  },
+  {
+   "id": "q_63d87b3f",
+   "topics": [
+    "Atrial Flutter: Sawtooth Pattern & Catheter Ablation"
+   ],
+   "q": "What is the target of catheter ablation in typical atrial flutter?",
+   "options": {
+    "A": "Left atrial appendage",
+    "B": "Bundle of His",
+    "C": "Pulmonary vein ostia",
+    "D": "Cavotricuspid isthmus"
+   },
+   "correct": "D",
+   "explanation": "Typical flutter uses a macroreentrant circuit around the tricuspid annulus through the cavotricuspid isthmus; ablating it has a high cure rate."
+  },
+  {
+   "id": "q_70bb79c7",
+   "topics": [
+    "Atrial Flutter: Sawtooth Pattern & Catheter Ablation"
+   ],
+   "q": "A 70-year-old man with hypertension and diabetes has atrial flutter. Which is the most appropriate approach to stroke prevention?",
+   "options": {
+    "A": "Long-term anticoagulation based on CHA2DS2-VASc score",
+    "B": "Anticoagulation for 4 weeks only",
+    "C": "No anticoagulation since the rhythm is regular",
+    "D": "Aspirin alone"
+   },
+   "correct": "A",
+   "explanation": "Atrial flutter carries a thromboembolic risk similar to AF, so anticoagulation follows CHA2DS2-VASc. This patient has a score of at least 3."
+  },
+  {
+   "id": "q_2c84aec9",
+   "topics": [
+    "Wolff-Parkinson-White Syndrome: Delta Wave & Accessory Pathway"
+   ],
+   "q": "A 28-year-old man with known WPW has palpitations. ECG shows an irregular wide-complex tachycardia at 220/min. He is hemodynamically stable. Which drug is most appropriate?",
+   "options": {
+    "A": "IV verapamil",
+    "B": "IV adenosine",
+    "C": "IV digoxin",
+    "D": "IV procainamide"
+   },
+   "correct": "D",
+   "explanation": "Pre-excited AF should be treated with agents that slow the accessory pathway, such as procainamide. AV nodal blockers can accelerate conduction through the pathway and cause VF."
+  },
+  {
+   "id": "q_cfb07e27",
+   "topics": [
+    "Wolff-Parkinson-White Syndrome: Delta Wave & Accessory Pathway"
+   ],
+   "q": "A 24-year-old woman with a short PR interval, delta wave and recurrent orthodromic AV reentrant tachycardia wants definitive therapy. What is the best option?",
+   "options": {
+    "A": "Lifelong amiodarone",
+    "B": "Lifelong digoxin",
+    "C": "Radiofrequency catheter ablation of the accessory pathway",
+    "D": "Permanent pacemaker"
+   },
+   "correct": "C",
+   "explanation": "Catheter ablation of the accessory pathway is curative with a high success rate. Digoxin can be dangerous in WPW."
+  },
+  {
+   "id": "q_ff1e5bc9",
+   "topics": [
+    "Ventricular Tachycardia: Monomorphic vs Polymorphic"
+   ],
+   "q": "A 66-year-old man with a prior MI has recurrent sustained monomorphic VT. What is the most likely underlying mechanism?",
+   "options": {
+    "A": "Enhanced automaticity of the sinoatrial node",
+    "B": "Early afterdepolarizations",
+    "C": "Conduction over an accessory pathway",
+    "D": "Reentry around a myocardial scar"
+   },
+   "correct": "D",
+   "explanation": "Monomorphic VT after MI arises from scar-related reentry circuits. Early afterdepolarizations cause torsades de pointes."
+  },
+  {
+   "id": "q_5cd733f4",
+   "topics": [
+    "Ventricular Tachycardia: Monomorphic vs Polymorphic"
+   ],
+   "q": "A 55-year-old man with acute chest pain, ST-segment elevation and runs of polymorphic VT with a normal QT interval needs which intervention?",
+   "options": {
+    "A": "Discontinuation of QT-prolonging drugs",
+    "B": "Overdrive pacing alone",
+    "C": "IV magnesium sulfate as definitive therapy",
+    "D": "Urgent coronary reperfusion"
+   },
+   "correct": "D",
+   "explanation": "Polymorphic VT with a normal QT in the setting of acute ischemia is treated by treating the ischemia with reperfusion. Magnesium is for torsades with long QT."
+  },
+  {
+   "id": "q_5b6c5bea",
+   "topics": [
+    "Ventricular Tachycardia: Monomorphic vs Polymorphic"
+   ],
+   "q": "An unresponsive pulseless patient has VT on the monitor. After starting CPR, which is the most appropriate next step?",
+   "options": {
+    "A": "IV adenosine",
+    "B": "Unsynchronized high-energy defibrillation",
+    "C": "IV amiodarone before any shock",
+    "D": "Synchronized cardioversion at 100 J"
+   },
+   "correct": "B",
+   "explanation": "Pulseless VT is treated like VF with immediate unsynchronized defibrillation. Drugs are given after shocks if VT persists."
+  },
+  {
+   "id": "q_4c8027eb",
+   "topics": [
+    "Torsades de Pointes: Long QT Causes & Magnesium Treatment"
+   ],
+   "q": "A 60-year-old woman receiving haloperidol has a QTc of 560 ms and runs of polymorphic VT with twisting axis but remains hemodynamically stable. What is the best treatment?",
+   "options": {
+    "A": "IV amiodarone",
+    "B": "Oral sotalol",
+    "C": "IV magnesium sulfate",
+    "D": "IV procainamide"
+   },
+   "correct": "C",
+   "explanation": "IV magnesium is first-line for torsades regardless of serum level. Amiodarone, procainamide and sotalol prolong the QT."
+  },
+  {
+   "id": "q_1bd9487c",
+   "topics": [
+    "Torsades de Pointes: Long QT Causes & Magnesium Treatment"
+   ],
+   "q": "A 15-year-old boy has syncope while swimming. ECG shows a QTc of 490 ms. Which is the preferred first-line therapy?",
+   "options": {
+    "A": "Calcium channel blocker",
+    "B": "Class IA antiarrhythmic",
+    "C": "Beta blocker such as nadolol",
+    "D": "Digoxin"
+   },
+   "correct": "C",
+   "explanation": "Exercise or swimming-triggered syncope suggests LQT1 where beta blockers are first-line to reduce adrenergic-triggered torsades."
+  },
+  {
+   "id": "q_b07e541a",
+   "topics": [
+    "Ventricular Fibrillation & Sudden Cardiac Death"
+   ],
+   "q": "What is the most common underlying cause of sudden cardiac death in adults older than 35 years?",
+   "options": {
+    "A": "Hypertrophic cardiomyopathy",
+    "B": "Coronary artery disease",
+    "C": "Long QT syndrome",
+    "D": "Myocarditis"
+   },
+   "correct": "B",
+   "explanation": "Ischemic heart disease with ventricular arrhythmias is the most frequent cause in adults older than 35; HCM is more common in young athletes."
+  },
+  {
+   "id": "q_124b177c",
+   "topics": [
+    "Ventricular Fibrillation & Sudden Cardiac Death"
+   ],
+   "q": "A 62-year-old man survives VF arrest 5 days after STEMI with no reversible trigger, and his EF is 30%. What is the best way to prevent recurrence?",
+   "options": {
+    "A": "Oral amiodarone alone",
+    "B": "Beta blocker alone",
+    "C": "Implantable cardioverter-defibrillator",
+    "D": "No additional therapy"
+   },
+   "correct": "C",
+   "explanation": "VF occurring more than 48 hours after MI without a reversible cause warrants an ICD for secondary prevention. Antiarrhythmic drugs do not improve survival."
+  },
+  {
+   "id": "q_dbb4b954",
+   "topics": [
+    "Sick Sinus Syndrome"
+   ],
+   "q": "A 74-year-old woman has episodes of palpitations followed by dizziness. Holter shows paroxysmal AF terminating with a 5-second sinus pause. What is the diagnosis?",
+   "options": {
+    "A": "Vasovagal syncope",
+    "B": "Tachycardia-bradycardia syndrome",
+    "C": "Mobitz type II block",
+    "D": "Long QT syndrome"
+   },
+   "correct": "B",
+   "explanation": "Alternating atrial tachyarrhythmias and bradycardia or pauses after termination define tachy-brady syndrome, a form of sick sinus syndrome."
+  },
+  {
+   "id": "q_2240cade",
+   "topics": [
+    "Sick Sinus Syndrome"
+   ],
+   "q": "A 78-year-old man has symptomatic sinus node dysfunction with pauses and no reversible cause. What is the definitive treatment?",
+   "options": {
+    "A": "Beta blocker",
+    "B": "Permanent pacemaker",
+    "C": "Chronic atropine",
+    "D": "Digoxin"
+   },
+   "correct": "B",
+   "explanation": "Symptomatic sick sinus syndrome is treated with permanent pacing. Beta blockers and digoxin worsen bradycardia."
+  },
+  {
+   "id": "q_23bac486",
+   "topics": [
+    "Sick Sinus Syndrome"
+   ],
+   "q": "What is the most common cause of sick sinus syndrome in elderly patients?",
+   "options": {
+    "A": "Hyperthyroidism",
+    "B": "Rheumatic fever",
+    "C": "Idiopathic degenerative fibrosis of the sinoatrial node",
+    "D": "Lyme carditis"
+   },
+   "correct": "C",
+   "explanation": "Age-related fibrosis of the sinus node is the most common cause. Lyme carditis causes AV block, typically."
+  },
+  {
+   "id": "q_be8e1dc0",
+   "topics": [
+    "Aortic Stenosis: Valve Area, Mean Gradient & TAVR vs SAVR"
+   ],
+   "q": "A 68-year-old man has syncope on exertion, a crescendo-decrescendo murmur radiating to the carotids and a delayed, weak carotid upstroke. Echo shows an aortic valve area of 0.7 cm2 and mean gradient of 50 mmHg. What is the best next step?",
+   "options": {
+    "A": "Annual echo surveillance",
+    "B": "Aortic valve replacement",
+    "C": "Start a beta blocker",
+    "D": "Start a vasodilator"
+   },
+   "correct": "B",
+   "explanation": "Symptomatic severe AS requires valve replacement as it is the only intervention that improves survival. Vasodilators can cause hypotension."
+  },
+  {
+   "id": "q_8bceadbb",
+   "topics": [
+    "Aortic Stenosis: Valve Area, Mean Gradient & TAVR vs SAVR"
+   ],
+   "q": "An 84-year-old man with symptomatic severe aortic stenosis and a life expectancy over 1 year has no anatomic contraindication to transfemoral access. Which is the preferred intervention?",
+   "options": {
+    "A": "Medical therapy only",
+    "B": "Transcatheter aortic valve replacement",
+    "C": "Balloon valvuloplasty alone",
+    "D": "Surgical aortic valve replacement"
+   },
+   "correct": "B",
+   "explanation": "For patients older than 80 years, TAVR is preferred. SAVR is favored in patients younger than 65."
+  },
+  {
+   "id": "q_b79520a5",
+   "topics": [
+    "Mitral Regurgitation: Primary (Myxomatous) vs Secondary"
+   ],
+   "q": "What is the underlying mechanism of primary mitral regurgitation caused by mitral valve prolapse?",
+   "options": {
+    "A": "Rheumatic commissural fusion",
+    "B": "Papillary muscle displacement from infarction",
+    "C": "Annular dilation from LV enlargement",
+    "D": "Myxomatous degeneration of the leaflets"
+   },
+   "correct": "D",
+   "explanation": "Primary MR from MVP results from myxomatous leaflet degeneration. Annular dilation and papillary displacement cause secondary MR."
+  },
+  {
+   "id": "q_3ae33f88",
+   "topics": [
+    "Mitral Regurgitation: Primary (Myxomatous) vs Secondary"
+   ],
+   "q": "A 66-year-old man with ischemic cardiomyopathy (EF 30%) and moderate-to-severe secondary MR remains symptomatic despite optimal guideline-directed therapy. Which intervention is appropriate in selected patients?",
+   "options": {
+    "A": "Stopping all neurohormonal therapy",
+    "B": "Percutaneous balloon mitral valvuloplasty",
+    "C": "Aortic valve replacement",
+    "D": "Transcatheter edge-to-edge mitral repair"
+   },
+   "correct": "D",
+   "explanation": "In carefully selected patients with persistent symptoms on maximal GDMT, edge-to-edge repair reduces HF hospitalization and mortality in the COAPT trial."
+  },
+  {
+   "id": "q_177fc71c",
+   "topics": [
+    "Mitral Regurgitation: Primary (Myxomatous) vs Secondary"
+   ],
+   "q": "A 70-year-old woman has sudden pulmonary edema and a soft systolic murmur 3 days after an inferior MI. Which is the most likely cause?",
+   "options": {
+    "A": "Posteromedial papillary muscle rupture",
+    "B": "Ventricular free wall rupture",
+    "C": "Dressler syndrome",
+    "D": "Anterolateral papillary muscle rupture"
+   },
+   "correct": "A",
+   "explanation": "The posteromedial papillary muscle has a single blood supply from the posterior descending artery, so it ruptures after inferior MI causing acute MR."
+  },
+  {
+   "id": "q_e2619416",
+   "topics": [
+    "Tricuspid & Pulmonic Valve Disease"
+   ],
+   "q": "A 28-year-old man who injects drugs has fever and a holosystolic murmur at the left lower sternal border that increases with inspiration. What is the most likely valve lesion?",
+   "options": {
+    "A": "Tricuspid regurgitation",
+    "B": "Mitral regurgitation",
+    "C": "Aortic regurgitation",
+    "D": "Ventricular septal defect"
+   },
+   "correct": "A",
+   "explanation": "A murmur that augments with inspiration (Carvallo sign) at the left lower sternal border indicates TR, commonly from S. aureus tricuspid endocarditis in injection drug users."
+  },
+  {
+   "id": "q_8990deaf",
+   "topics": [
+    "Tricuspid & Pulmonic Valve Disease"
+   ],
+   "q": "A 52-year-old woman with flushing, diarrhea and wheezing has a metastatic carcinoid tumor with liver involvement. Which valvular lesions are most likely?",
+   "options": {
+    "A": "Tricuspid regurgitation and pulmonic stenosis",
+    "B": "Pulmonic regurgitation and mitral stenosis",
+    "C": "Aortic stenosis and mitral regurgitation",
+    "D": "Mitral stenosis and aortic regurgitation"
+   },
+   "correct": "A",
+   "explanation": "Serotonin from liver metastases deposits plaque on right-sided valves, causing TR and pulmonic stenosis. Lung MAO inactivates serotonin before it reaches left-sided valves."
+  },
+  {
+   "id": "q_36863c8b",
+   "topics": [
+    "Tricuspid & Pulmonic Valve Disease"
+   ],
+   "q": "A 10-year-old boy with short stature, webbed neck and ptosis has a systolic ejection murmur at the left upper sternal border with an ejection click that decreases with inspiration. What is the best treatment?",
+   "options": {
+    "A": "Surgical mitral valve repair",
+    "B": "Pulmonary artery banding",
+    "C": "Percutaneous balloon valvuloplasty",
+    "D": "Lifelong anticoagulation"
+   },
+   "correct": "C",
+   "explanation": "Noonan syndrome is commonly associated with valvular pulmonic stenosis, treated with balloon valvuloplasty when significant."
+  },
+  {
+   "id": "q_74d9ea25",
+   "topics": [
+    "Non-Infective Endocarditis: Libman-Sacks & Marantic"
+   ],
+   "q": "A 28-year-old woman with SLE has a new murmur. Echo shows verrucous vegetations on both surfaces of the mitral valve, and three blood cultures are negative. What is the diagnosis?",
+   "options": {
+    "A": "Marantic endocarditis",
+    "B": "Libman-Sacks endocarditis",
+    "C": "Staphylococcus aureus endocarditis",
+    "D": "Acute rheumatic fever"
+   },
+   "correct": "B",
+   "explanation": "Verrucous sterile vegetations on both sides of the valve in SLE, with negative cultures, are typical of Libman-Sacks endocarditis, associated with antiphospholipid antibodies."
+  },
+  {
+   "id": "q_7079ce1c",
+   "topics": [
+    "Non-Infective Endocarditis: Libman-Sacks & Marantic"
+   ],
+   "q": "A 62-year-old man with metastatic pancreatic adenocarcinoma has multiple embolic strokes. Echo shows small sterile vegetations along the mitral valve closure lines. What is the diagnosis?",
+   "options": {
+    "A": "Libman-Sacks endocarditis",
+    "B": "Marantic (nonbacterial thrombotic) endocarditis",
+    "C": "Carcinoid heart disease",
+    "D": "Subacute bacterial endocarditis"
+   },
+   "correct": "B",
+   "explanation": "Small, sterile fibrin-platelet vegetations at valve closure lines in a hypercoagulable malignancy are marantic endocarditis."
+  },
+  {
+   "id": "q_f4e2d360",
+   "topics": [
+    "Non-Infective Endocarditis: Libman-Sacks & Marantic"
+   ],
+   "q": "A patient with marantic endocarditis from adenocarcinoma has recurrent embolic strokes. Which is the best anticoagulant strategy?",
+   "options": {
+    "A": "Warfarin",
+    "B": "Six weeks of IV antibiotics",
+    "C": "Aspirin alone",
+    "D": "Therapeutic heparin"
+   },
+   "correct": "D",
+   "explanation": "Heparin (UFH or LMWH) plus treatment of the underlying cancer is recommended. Warfarin is less effective in cancer-associated hypercoagulability and antibiotics do not treat sterile vegetations."
+  },
+  {
+   "id": "q_17cbfabf",
+   "topics": [
+    "Pericardial Effusion & Cardiac Tamponade: Beck's Triad & Pericardiocentesis"
+   ],
+   "q": "A 58-year-old man with lung cancer has dyspnea, BP 85/55 mmHg, distended neck veins, muffled heart sounds and pulsus paradoxus. Echo shows a large effusion with right atrial diastolic collapse. What is the best next step?",
+   "options": {
+    "A": "IV furosemide",
+    "B": "NSAIDs",
+    "C": "Observation with repeat echo in 1 week",
+    "D": "Urgent pericardiocentesis"
+   },
+   "correct": "D",
+   "explanation": "This is cardiac tamponade (Beck's triad) requiring urgent pericardial drainage. Diuretics reduce preload and worsen hemodynamics."
+  },
+  {
+   "id": "q_7d8067fb",
+   "topics": [
+    "Pericardial Effusion & Cardiac Tamponade: Beck's Triad & Pericardiocentesis"
+   ],
+   "q": "Which ECG finding is most specific for a large pericardial effusion?",
+   "options": {
+    "A": "Epsilon waves",
+    "B": "Diffuse ST elevation with PR depression",
+    "C": "Delta waves",
+    "D": "Electrical alternans"
+   },
+   "correct": "D",
+   "explanation": "Electrical alternans reflects the heart swinging within the fluid-filled pericardial sac. Diffuse ST elevation with PR depression suggests pericarditis."
+  },
+  {
+   "id": "q_7051fe83",
+   "topics": [
+    "Constrictive Pericarditis vs Restrictive Cardiomyopathy"
+   ],
+   "q": "A 58-year-old man with a history of tuberculosis presents with progressive leg edema, ascites, and exertional dyspnea. Examination shows elevated JVP that rises with inspiration and a diastolic pericardial knock. Chest radiograph shows pericardial calcification. What is the most likely diagnosis?",
+   "options": {
+    "A": "Cardiac tamponade",
+    "B": "Constrictive pericarditis",
+    "C": "Restrictive cardiomyopathy",
+    "D": "Right ventricular infarction"
+   },
+   "correct": "B",
+   "explanation": "Pericardial knock, Kussmaul sign, and pericardial calcification after TB indicate constrictive pericarditis. Restrictive cardiomyopathy lacks calcified pericardium and a knock."
+  },
+  {
+   "id": "q_74b01396",
+   "topics": [
+    "Constrictive Pericarditis vs Restrictive Cardiomyopathy"
+   ],
+   "q": "A patient with heart failure symptoms and normal LV systolic function undergoes echocardiography and catheterization. Which finding most strongly favors constrictive pericarditis over restrictive cardiomyopathy?",
+   "options": {
+    "A": "Marked respiratory variation in ventricular filling with ventricular interdependence (septal bounce)",
+    "B": "Pulmonary artery systolic pressure above 60 mmHg",
+    "C": "Marked biatrial enlargement with thickened ventricular walls",
+    "D": "Markedly elevated BNP"
+   },
+   "correct": "A",
+   "explanation": "Constriction isolates the heart from intrathoracic pressure changes, producing exaggerated respirophasic septal shift and ventricular interdependence. Restriction shows biatrial enlargement, high BNP, and higher pulmonary pressures."
+  },
+  {
+   "id": "q_5d1d6635",
+   "topics": [
+    "Constrictive Pericarditis vs Restrictive Cardiomyopathy"
+   ],
+   "q": "A 63-year-old man with chronic constrictive pericarditis confirmed by cardiac catheterization has persistent NYHA class III symptoms and refractory edema despite maximal diuretic therapy. What is the definitive treatment?",
+   "options": {
+    "A": "Pericardiocentesis",
+    "B": "Colchicine alone",
+    "C": "Pericardiectomy",
+    "D": "Heart transplantation"
+   },
+   "correct": "C",
+   "explanation": "Pericardiectomy is the definitive therapy for chronic, symptomatic constrictive pericarditis not controlled by diuretics. Pericardiocentesis treats effusion, not a rigid fibrotic pericardium."
+  },
+  {
+   "id": "q_3f707f5d",
+   "topics": [
+    "Myocarditis: Viral Causes, Dallas Criteria & MRI"
+   ],
+   "q": "A 24-year-old man develops chest pain and dyspnea 1 week after a flu-like illness. ECG shows diffuse ST elevation, troponin is elevated, and coronary angiography is normal. Which pathogen is the classic cause of this condition in North America?",
+   "options": {
+    "A": "Trypanosoma cruzi",
+    "B": "Toxoplasma gondii",
+    "C": "Corynebacterium diphtheriae",
+    "D": "Coxsackievirus B"
+   },
+   "correct": "D",
+   "explanation": "Enteroviruses, especially coxsackievirus B, are the classic cause of viral myocarditis in developed countries. T. cruzi is a cause in endemic Latin America, and diphtheria toxin is now rare."
+  },
+  {
+   "id": "q_79054dbb",
+   "topics": [
+    "Myocarditis: Viral Causes, Dallas Criteria & MRI"
+   ],
+   "q": "Endomyocardial biopsy is performed in a patient with fulminant myocarditis. According to the Dallas criteria, which finding establishes the diagnosis?",
+   "options": {
+    "A": "Eosinophilic myocyte staining with coagulative necrosis and neutrophils",
+    "B": "Intracellular amyloid deposition on Congo red staining",
+    "C": "Inflammatory infiltrate with adjacent myocyte necrosis or degeneration not typical of ischemic injury",
+    "D": "Normal myocytes with only interstitial fibrosis"
+   },
+   "correct": "D",
+   "explanation": "The Dallas criteria require a lymphocytic infiltrate with myocyte necrosis or degeneration not typical of ischemic damage. Fibrosis alone, ischemic coagulative necrosis, and amyloid do not meet it."
+  },
+  {
+   "id": "q_f75d3b8e",
+   "topics": [
+    "Myocarditis: Viral Causes, Dallas Criteria & MRI"
+   ],
+   "q": "A hemodynamically stable 28-year-old with suspected acute myocarditis and normal coronary arteries undergoes cardiac MRI. Which finding is most characteristic?",
+   "options": {
+    "A": "Subepicardial or midwall late gadolinium enhancement of the lateral wall",
+    "B": "Isolated pericardial thickening exceeding 4 mm without myocardial change",
+    "C": "Subendocardial enhancement confined to the septum with delayed nulling failure",
+    "D": "Transmural late gadolinium enhancement in a single coronary territory"
+   },
+   "correct": "A",
+   "explanation": "Myocarditis typically shows patchy subepicardial or midwall LGE with edema (Lake Louise criteria). Subendocardial or transmural enhancement in a coronary distribution indicates infarction."
+  },
+  {
+   "id": "q_d77e6bdd",
+   "topics": [
+    "Thoracic Aortic Aneurysm"
+   ],
+   "q": "A 22-year-old tall man with arachnodactyly, pectus excavatum, and lens subluxation is found to have an aortic root diameter of 4.6 cm. What is the underlying molecular defect?",
+   "options": {
+    "A": "Mutation in COL3A1",
+    "B": "Mutation in COL1A1",
+    "C": "Mutation in the fibrillin-1 gene (FBN1)",
+    "D": "Mutation in the elastin gene"
+   },
+   "correct": "C",
+   "explanation": "Marfan syndrome results from FBN1 mutations, leading to excess TGF-beta signaling and aortic root dilation. COL3A1 causes vascular Ehlers-Danlos and COL1A1 causes osteogenesis imperfecta."
+  },
+  {
+   "id": "q_f99e016f",
+   "topics": [
+    "Thoracic Aortic Aneurysm"
+   ],
+   "q": "A 62-year-old man with an untreated genital ulcer decades ago has an ascending aortic aneurysm with linear calcification on chest radiograph. Which histologic process is most likely responsible?",
+   "options": {
+    "A": "Obliterative endarteritis of the vasa vasorum",
+    "B": "Atherosclerotic intimal plaque",
+    "C": "Granulomatous inflammation with giant cells",
+    "D": "Cystic medial degeneration"
+   },
+   "correct": "A",
+   "explanation": "Tertiary syphilis causes endarteritis of the vasa vasorum with medial ischemia, scarring, and ascending aortic aneurysm. Cystic medial degeneration is seen in Marfan syndrome and aging."
+  },
+  {
+   "id": "q_11f317ab",
+   "topics": [
+    "Thoracic Aortic Aneurysm"
+   ],
+   "q": "A 45-year-old man with a bicuspid aortic valve is found to have an asymptomatic 5.7 cm ascending aortic aneurysm. What is the most appropriate management?",
+   "options": {
+    "A": "Thoracic endovascular aortic repair (TEVAR)",
+    "B": "Annual imaging with beta-blocker only",
+    "C": "Elective surgical repair",
+    "D": "Repeat CT in 6 months"
+   },
+   "correct": "C",
+   "explanation": "Ascending aortic aneurysms of 5.5 cm or more warrant surgical repair, with an even lower threshold in high-risk patients. TEVAR is used for descending thoracic disease, not the ascending aorta."
+  },
+  {
+   "id": "q_18a8c90c",
+   "topics": [
+    "Abdominal Aortic Aneurysm: Screening & Endovascular Repair"
+   ],
+   "q": "A 67-year-old man with a 30-pack-year smoking history has no symptoms. What is the recommended AAA screening strategy?",
+   "options": {
+    "A": "Contrast CT angiography every 5 years",
+    "B": "One-time abdominal ultrasonography",
+    "C": "Annual abdominal ultrasonography",
+    "D": "No screening is indicated"
+   },
+   "correct": "B",
+   "explanation": "USPSTF recommends one-time ultrasound screening in men aged 65 to 75 who have ever smoked. CT is not used for screening because of radiation and cost."
+  },
+  {
+   "id": "q_eda4cf6b",
+   "topics": [
+    "Abdominal Aortic Aneurysm: Screening & Endovascular Repair"
+   ],
+   "q": "A 70-year-old man presents with sudden severe back pain, hypotension (80/50 mmHg), and a pulsatile abdominal mass. What is the next best step?",
+   "options": {
+    "A": "Intravenous beta-blocker alone",
+    "B": "Abdominal ultrasonography then observation",
+    "C": "Immediate transfer to the operating room for repair",
+    "D": "CT angiography of the abdomen"
+   },
+   "correct": "C",
+   "explanation": "A ruptured AAA with instability requires emergent surgical or endovascular repair without delay for imaging. CT is reserved for stable patients."
+  },
+  {
+   "id": "q_4ae2c4f8",
+   "topics": [
+    "Abdominal Aortic Aneurysm: Screening & Endovascular Repair"
+   ],
+   "q": "Six months after endovascular aneurysm repair, a patient has an enlarging aneurysm sac on surveillance CT. Contrast fills the sac from retrograde flow via a lumbar artery. Which type of endoleak is this, and is it the most common?",
+   "options": {
+    "A": "Type IV endoleak from graft porosity",
+    "B": "Type I endoleak at the graft attachment site",
+    "C": "Type III endoleak from graft component separation",
+    "D": "Type II endoleak, the most common type"
+   },
+   "correct": "D",
+   "explanation": "Type II endoleaks, from retrograde flow via lumbar or inferior mesenteric branches, are the most common after EVAR. Type I and III leaks are high-pressure and need prompt repair."
+  },
+  {
+   "id": "q_cce3d7a6",
+   "topics": [
+    "Pulmonary Hypertension: WHO Classification I–V & Targeted Therapy"
+   ],
+   "q": "A 65-year-old man with severe COPD and chronic hypoxemia has a mean pulmonary artery pressure of 38 mmHg and normal wedge pressure. Which WHO group applies?",
+   "options": {
+    "A": "Group 3",
+    "B": "Group 4",
+    "C": "Group 2",
+    "D": "Group 1"
+   },
+   "correct": "A",
+   "explanation": "Pulmonary hypertension due to chronic lung disease or hypoxia is WHO group 3. Group 2 is left heart disease and group 4 is chronic thromboembolic disease."
+  },
+  {
+   "id": "q_72467578",
+   "topics": [
+    "Pulmonary Hypertension: WHO Classification I–V & Targeted Therapy"
+   ],
+   "q": "A 50-year-old woman with prior pulmonary emboli has persistent dyspnea. V/Q scan shows multiple mismatched segmental defects and right heart catheterization confirms pulmonary hypertension. What is the treatment of choice if she is operable?",
+   "options": {
+    "A": "Heart-lung transplantation",
+    "B": "Sildenafil monotherapy",
+    "C": "Continuous IV epoprostenol",
+    "D": "Pulmonary thromboendarterectomy"
+   },
+   "correct": "D",
+   "explanation": "CTEPH (group 4) is potentially curable with pulmonary thromboendarterectomy plus lifelong anticoagulation. PAH drugs are used only for inoperable disease."
+  },
+  {
+   "id": "q_2f9c66c3",
+   "topics": [
+    "Pulmonary Hypertension: WHO Classification I–V & Targeted Therapy"
+   ],
+   "q": "A 28-year-old woman with pulmonary arterial hypertension is stable on therapy and wishes to become pregnant. Which of her medications is contraindicated because of teratogenicity?",
+   "options": {
+    "A": "Treprostinil",
+    "B": "Epoprostenol",
+    "C": "Sildenafil",
+    "D": "Bosentan"
+   },
+   "correct": "D",
+   "explanation": "Endothelin receptor antagonists such as bosentan are teratogenic and contraindicated in pregnancy. Pregnancy is itself high-risk in PAH and should be avoided."
+  },
+  {
+   "id": "q_b54f8923",
+   "topics": [
+    "Peripheral Artery Disease: ABI, Rutherford Classification & Revascularization"
+   ],
+   "q": "A 70-year-old diabetic man with calf claudication has an ABI of 1.45 bilaterally. What is the best next test?",
+   "options": {
+    "A": "Repeat ABI at rest",
+    "B": "No further testing; PAD is excluded",
+    "C": "Toe-brachial index",
+    "D": "Conventional angiography"
+   },
+   "correct": "C",
+   "explanation": "An ABI above 1.40 indicates noncompressible calcified vessels and is unreliable. The toe-brachial index is the next test because digital arteries are usually spared."
+  },
+  {
+   "id": "q_c8b4909c",
+   "topics": [
+    "Peripheral Artery Disease: ABI, Rutherford Classification & Revascularization"
+   ],
+   "q": "A 66-year-old smoker has exertional calf pain relieved by rest and an ABI of 0.70. In addition to antiplatelet therapy, statin, and smoking cessation, which is the best initial therapy to improve walking distance?",
+   "options": {
+    "A": "Femoral-popliteal bypass",
+    "B": "Warfarin",
+    "C": "Supervised exercise therapy",
+    "D": "Percutaneous angioplasty with stenting"
+   },
+   "correct": "C",
+   "explanation": "Supervised exercise is first-line therapy for claudication and improves walking distance. Revascularization is reserved for lifestyle-limiting claudication after failure of exercise and medical therapy."
+  },
+  {
+   "id": "q_50e7e942",
+   "topics": [
+    "Peripheral Artery Disease: ABI, Rutherford Classification & Revascularization"
+   ],
+   "q": "A 70-year-old man with atrial fibrillation off anticoagulation develops a sudden painful, pale, cold leg with sensory loss and mild muscle weakness; arterial Doppler signals are absent (Rutherford IIb). What is the next step?",
+   "options": {
+    "A": "Oral aspirin and outpatient follow-up",
+    "B": "Immediate amputation",
+    "C": "CT scan and observation for 24 hours",
+    "D": "Intravenous unfractionated heparin and emergent revascularization"
+   },
+   "correct": "D",
+   "explanation": "Rutherford IIb acute limb ischemia is immediately threatened but salvageable, requiring heparin and urgent embolectomy or thrombolysis. Delay risks irreversible ischemia."
+  },
+  {
+   "id": "q_d78c261b",
+   "topics": [
+    "Familial Hypercholesterolemia: LDL-C Thresholds & PCSK9 Inhibitors"
+   ],
+   "q": "A 40-year-old asymptomatic man has an LDL-C of 215 mg/dL on repeat testing, no diabetes, and a low calculated 10-year risk. What is the best management?",
+   "options": {
+    "A": "Start ezetimibe monotherapy",
+    "B": "Defer treatment until the risk score exceeds 7.5%",
+    "C": "Lifestyle modification alone for 6 months",
+    "D": "Start a high-intensity statin"
+   },
+   "correct": "D",
+   "explanation": "LDL-C of 190 mg/dL or higher suggests familial hypercholesterolemia and warrants a high-intensity statin regardless of risk score."
+  },
+  {
+   "id": "q_5c36dc5c",
+   "topics": [
+    "Familial Hypercholesterolemia: LDL-C Thresholds & PCSK9 Inhibitors"
+   ],
+   "q": "A 30-year-old man has LDL-C 260 mg/dL, Achilles tendon xanthomas, and a father who had MI at age 45. What is the most common genetic defect?",
+   "options": {
+    "A": "Apolipoprotein C-II deficiency",
+    "B": "Apolipoprotein E2 homozygosity",
+    "C": "LDL receptor gene mutation",
+    "D": "Lipoprotein lipase deficiency"
+   },
+   "correct": "C",
+   "explanation": "Familial hypercholesterolemia is most commonly due to loss-of-function LDLR mutations. The other options cause hypertriglyceridemia or dysbetalipoproteinemia."
+  },
+  {
+   "id": "q_2c6b348d",
+   "topics": [
+    "Familial Hypercholesterolemia: LDL-C Thresholds & PCSK9 Inhibitors"
+   ],
+   "q": "A 55-year-old man with heterozygous FH and prior MI has LDL-C 118 mg/dL despite maximally tolerated high-intensity statin plus ezetimibe. Which is the best next addition?",
+   "options": {
+    "A": "Cholestyramine",
+    "B": "PCSK9 inhibitor (evolocumab or alirocumab)",
+    "C": "Fenofibrate",
+    "D": "Niacin"
+   },
+   "correct": "B",
+   "explanation": "In very high-risk ASCVD with LDL-C above threshold on statin plus ezetimibe, PCSK9 monoclonal antibodies lower LDL-C by about 50-60% and reduce events. Niacin and fibrates lack such benefit."
+  },
+  {
+   "id": "q_a75fd95f",
+   "topics": [
+    "Metabolic Syndrome & Cardiovascular Risk"
+   ],
+   "q": "A 50-year-old man has waist 106 cm, triglycerides 180 mg/dL, HDL 38 mg/dL, BP 128/82 mmHg, and fasting glucose 96 mg/dL. Which statement is correct?",
+   "options": {
+    "A": "He does not qualify; fasting glucose of 126 or more is required",
+    "B": "He does not qualify because blood pressure is below 130/80",
+    "C": "He meets criteria for metabolic syndrome with 3 of 5 findings",
+    "D": "He does not qualify; at least 4 criteria are required"
+   },
+   "correct": "C",
+   "explanation": "Metabolic syndrome requires any 3 of 5: waist, TG 150 or above, low HDL, BP 130/85 or above or treated, fasting glucose 100 or above. He meets waist, TG, and HDL."
+  },
+  {
+   "id": "q_9ef53a9e",
+   "topics": [
+    "Metabolic Syndrome & Cardiovascular Risk"
+   ],
+   "q": "Which underlying process is considered central to the pathogenesis of metabolic syndrome?",
+   "options": {
+    "A": "Insulin resistance with visceral adiposity",
+    "B": "Excess ACTH-driven cortisol production",
+    "C": "Autoimmune destruction of pancreatic beta cells",
+    "D": "Primary hyperaldosteronism"
+   },
+   "correct": "A",
+   "explanation": "Visceral adiposity and insulin resistance drive the dyslipidemia, hypertension, and hyperglycemia of metabolic syndrome. It raises both diabetes and cardiovascular risk."
+  },
+  {
+   "id": "q_9a36eb4c",
+   "topics": [
+    "Metabolic Syndrome & Cardiovascular Risk"
+   ],
+   "q": "A 45-year-old woman with metabolic syndrome and BMI 33 kg/m2 has normal fasting glucose. What is the best initial management?",
+   "options": {
+    "A": "Metformin",
+    "B": "Lifestyle modification with weight loss, diet, and exercise",
+    "C": "Statin plus fibrate",
+    "D": "Bariatric surgery"
+   },
+   "correct": "B",
+   "explanation": "Lifestyle change is first-line for metabolic syndrome and lowers progression to diabetes and CVD. Drugs target individual components later if needed."
+  },
+  {
+   "id": "q_c7d77c34",
+   "topics": [
+    "Adult Congenital Heart Disease: Eisenmenger Syndrome"
+   ],
+   "q": "A 28-year-old woman with an unrepaired large VSD since childhood now has cyanosis, clubbing, and a loud single S2. What best explains her cyanosis?",
+   "options": {
+    "A": "Progressive pulmonary valve stenosis",
+    "B": "Anomalous pulmonary venous drainage",
+    "C": "Pulmonary vascular resistance exceeding systemic resistance, reversing the shunt to right-to-left",
+    "D": "Left ventricular outflow obstruction"
+   },
+   "correct": "C",
+   "explanation": "Chronic left-to-right flow causes pulmonary vascular remodeling; when PVR exceeds systemic, the shunt reverses (Eisenmenger syndrome)."
+  },
+  {
+   "id": "q_c5500b4d",
+   "topics": [
+    "Adult Congenital Heart Disease: Eisenmenger Syndrome"
+   ],
+   "q": "A woman with Eisenmenger syndrome has headache, visual blurring, and fatigue. Hematocrit is 68% and she is iron-replete and euvolemic. What is the best treatment?",
+   "options": {
+    "A": "Routine daily aspirin",
+    "B": "Closure of the shunt defect",
+    "C": "Phlebotomy with isovolumic fluid replacement",
+    "D": "Loop diuretics"
+   },
+   "correct": "C",
+   "explanation": "Secondary erythrocytosis can cause hyperviscosity symptoms; isovolumic phlebotomy relieves symptoms. Defect closure is contraindicated in established Eisenmenger syndrome."
+  },
+  {
+   "id": "q_79bed5cd",
+   "topics": [
+    "Adult Congenital Heart Disease: Eisenmenger Syndrome"
+   ],
+   "q": "A 26-year-old woman with Eisenmenger syndrome asks about pregnancy. What is the appropriate counseling?",
+   "options": {
+    "A": "Pregnancy is safe after closing the defect",
+    "B": "Pregnancy is safe with prophylactic anticoagulation",
+    "C": "Pregnancy is contraindicated because of very high maternal mortality",
+    "D": "Pregnancy is safe if bosentan is continued"
+   },
+   "correct": "C",
+   "explanation": "Pregnancy in Eisenmenger syndrome carries maternal mortality of roughly 30-50%, and it should be avoided; contraception and termination counseling are advised."
+  },
+  {
+   "id": "q_a952a37b",
+   "topics": [
+    "Channelopathies: Long QT, Brugada & CPVT Syndrome"
+   ],
+   "q": "A 60-year-old woman on haloperidol and ondansetron has a QTc of 540 ms and develops brief episodes of polymorphic VT with twisting QRS morphology while stable. What is the best treatment?",
+   "options": {
+    "A": "Intravenous magnesium sulfate",
+    "B": "Synchronized cardioversion routinely",
+    "C": "Intravenous procainamide",
+    "D": "Intravenous amiodarone"
+   },
+   "correct": "A",
+   "explanation": "Torsades de pointes is treated with IV magnesium and removal of QT-prolonging drugs. Procainamide and amiodarone further prolong QT."
+  },
+  {
+   "id": "q_91c03540",
+   "topics": [
+    "Channelopathies: Long QT, Brugada & CPVT Syndrome"
+   ],
+   "q": "A 38-year-old man of Southeast Asian descent has syncope and an ECG with coved ST elevation in V1-V2 with right bundle branch pattern. What is the best management?",
+   "options": {
+    "A": "Implantable cardioverter-defibrillator",
+    "B": "Class IC antiarrhythmic therapy",
+    "C": "Beta-blocker therapy",
+    "D": "Catheter ablation of the AV node"
+   },
+   "correct": "A",
+   "explanation": "Brugada syndrome with syncope warrants an ICD. Class IC drugs unmask the pattern, and beta-blockers do not prevent arrhythmia here."
+  },
+  {
+   "id": "q_5ab6dba5",
+   "topics": [
+    "Channelopathies: Long QT, Brugada & CPVT Syndrome"
+   ],
+   "q": "A 12-year-old boy has syncope during exertion. Resting ECG and QTc are normal, but exercise testing produces bidirectional ventricular tachycardia. What is the most likely diagnosis?",
+   "options": {
+    "A": "Catecholaminergic polymorphic VT (RYR2 mutation)",
+    "B": "Long QT syndrome type 1",
+    "C": "Hypertrophic cardiomyopathy",
+    "D": "Brugada syndrome"
+   },
+   "correct": "A",
+   "explanation": "CPVT shows exercise- or adrenergic-triggered bidirectional VT with a structurally normal heart and normal QT, treated with beta-blockers."
+  },
+  {
+   "id": "q_2a2e0267",
+   "topics": [
+    "Cardiac Sarcoidosis & Cardiac Amyloidosis (ATTR & AL)"
+   ],
+   "q": "A 40-year-old man with hilar lymphadenopathy develops new high-grade AV block. Which test best supports a diagnosis of cardiac sarcoidosis?",
+   "options": {
+    "A": "Cardiac MRI showing patchy late gadolinium enhancement",
+    "B": "Dobutamine stress echocardiography",
+    "C": "Endomyocardial biopsy as the initial test",
+    "D": "Coronary angiography"
+   },
+   "correct": "A",
+   "explanation": "Cardiac MRI with LGE (or FDG-PET) is the key noninvasive test. Biopsy is low-yield because granulomas are patchy."
+  },
+  {
+   "id": "q_f6e41858",
+   "topics": [
+    "Cardiac Sarcoidosis & Cardiac Amyloidosis (ATTR & AL)"
+   ],
+   "q": "A 78-year-old man has HFpEF, carpal tunnel syndrome, low-voltage ECG, and thick LV walls. No monoclonal protein is found, and Tc-99m pyrophosphate scan shows grade 3 uptake. Which therapy improves outcomes?",
+   "options": {
+    "A": "Tafamidis",
+    "B": "High-dose beta-blocker",
+    "C": "Digoxin",
+    "D": "Verapamil"
+   },
+   "correct": "A",
+   "explanation": "This is wild-type ATTR cardiac amyloidosis, and tafamidis stabilizes transthyretin and reduces mortality. Digoxin and CCBs bind fibrils or are poorly tolerated."
+  },
+  {
+   "id": "q_baee5f05",
+   "topics": [
+    "Cardiac Sarcoidosis & Cardiac Amyloidosis (ATTR & AL)"
+   ],
+   "q": "A 62-year-old man has heart failure, thick LV walls with low-voltage ECG, nephrotic-range proteinuria, and macroglossia. Which is the best first test to determine the amyloid type?",
+   "options": {
+    "A": "Serum free light chains with serum and urine immunofixation",
+    "B": "TTR genetic testing",
+    "C": "Endomyocardial biopsy before any other test",
+    "D": "Tc-99m pyrophosphate scan alone"
+   },
+   "correct": "A",
+   "explanation": "Screening for monoclonal protein is first because AL amyloidosis is urgent; PYP scanning alone can misclassify AL as ATTR."
+  },
+  {
+   "id": "q_5bed9340",
+   "topics": [
+    "Cardiovascular Risk Assessment: Pooled Cohort Equations"
+   ],
+   "q": "A 55-year-old nondiabetic man has a 10-year ASCVD risk of 12% by the pooled cohort equations and is uncertain about taking a statin. What is the next best step?",
+   "options": {
+    "A": "Exercise stress test",
+    "B": "Carotid duplex ultrasonography",
+    "C": "Coronary artery calcium score",
+    "D": "Coronary angiography"
+   },
+   "correct": "C",
+   "explanation": "For intermediate risk (7.5% to under 20%) with uncertainty, CAC scoring helps guide statin decisions; a score of 0 may defer therapy."
+  },
+  {
+   "id": "q_4db9cdd4",
+   "topics": [
+    "Cardiovascular Risk Assessment: Pooled Cohort Equations"
+   ],
+   "q": "Which variable is a direct input to the pooled cohort equations?",
+   "options": {
+    "A": "Family history of premature CAD",
+    "B": "Smoking status",
+    "C": "Body mass index",
+    "D": "LDL cholesterol"
+   },
+   "correct": "B",
+   "explanation": "PCE inputs: age, sex, race, total cholesterol, HDL, systolic BP, BP treatment, diabetes, and smoking. Family history is a risk enhancer, not an input."
+  },
+  {
+   "id": "q_17015749",
+   "topics": [
+    "Cardiovascular Risk Assessment: Pooled Cohort Equations"
+   ],
+   "q": "A 52-year-old woman has a 6.2% 10-year ASCVD risk and stage 3 chronic kidney disease. What is the most appropriate recommendation?",
+   "options": {
+    "A": "Aspirin 81 mg daily",
+    "B": "Lifestyle modification only",
+    "C": "Niacin",
+    "D": "Moderate-intensity statin after clinician-patient discussion"
+   },
+   "correct": "D",
+   "explanation": "Borderline risk (5% to under 7.5%) with a risk enhancer such as CKD favors a moderate-intensity statin."
+  },
+  {
+   "id": "q_6d03e317",
+   "topics": [
+    "Echocardiography: TTE vs TEE, Valvular & Function Assessment"
+   ],
+   "q": "A patient with atrial fibrillation of unknown duration needs cardioversion and has not been anticoagulated. Which test best excludes left atrial appendage thrombus?",
+   "options": {
+    "A": "Chest CT without contrast",
+    "B": "Transesophageal echocardiography",
+    "C": "Dobutamine stress echocardiography",
+    "D": "Transthoracic echocardiography"
+   },
+   "correct": "B",
+   "explanation": "TEE visualizes the LA appendage with high sensitivity; TTE cannot reliably exclude appendage thrombus."
+  },
+  {
+   "id": "q_57b3ffa0",
+   "topics": [
+    "Echocardiography: TTE vs TEE, Valvular & Function Assessment"
+   ],
+   "q": "Which echocardiographic finding is consistent with severe aortic stenosis?",
+   "options": {
+    "A": "Mean gradient 15 mmHg",
+    "B": "Aortic valve area 1.6 cm2",
+    "C": "Aortic valve area 0.8 cm2",
+    "D": "Peak aortic velocity 2.5 m/s"
+   },
+   "correct": "C",
+   "explanation": "Severe AS: AVA of 1.0 cm2 or less, peak velocity 4 m/s or more, mean gradient 40 mmHg or more."
+  },
+  {
+   "id": "q_da910adb",
+   "topics": [
+    "Echocardiography: TTE vs TEE, Valvular & Function Assessment"
+   ],
+   "q": "A patient with hypotension, tachycardia, and muffled heart sounds has a large pericardial effusion on echo. Which finding best indicates tamponade physiology?",
+   "options": {
+    "A": "Right ventricular diastolic collapse",
+    "B": "Bileaflet mitral prolapse",
+    "C": "Concentric LV hypertrophy",
+    "D": "Systolic anterior motion of the mitral valve"
+   },
+   "correct": "A",
+   "explanation": "Chamber collapse of the RA or RV in diastole indicates elevated intrapericardial pressure. The other options reflect other conditions."
+  },
+  {
+   "id": "q_e08dfc2c",
+   "topics": [
+    "Cardiac MRI: Viability, Cardiomyopathy & Pericardium"
+   ],
+   "q": "A patient with ischemic cardiomyopathy has cardiac MRI before revascularization. Which finding predicts poor functional recovery?",
+   "options": {
+    "A": "Transmural late gadolinium enhancement exceeding 50% of wall thickness",
+    "B": "Normal T2 signal in a hypokinetic segment",
+    "C": "Subendocardial enhancement under 25% of wall thickness",
+    "D": "No late gadolinium enhancement"
+   },
+   "correct": "A",
+   "explanation": "Greater LGE transmurality reflects scar and nonviable myocardium; less than 25% predicts recovery."
+  },
+  {
+   "id": "q_ec3e862b",
+   "topics": [
+    "Cardiac MRI: Viability, Cardiomyopathy & Pericardium"
+   ],
+   "q": "A 25-year-old with beta-thalassemia major on chronic transfusions is evaluated for myocardial iron overload. Which test is best?",
+   "options": {
+    "A": "ECG",
+    "B": "Serum ferritin",
+    "C": "Transthoracic echocardiography ejection fraction",
+    "D": "Cardiac MRI T2* imaging"
+   },
+   "correct": "D",
+   "explanation": "Cardiac T2* MRI directly quantifies myocardial iron. Ferritin correlates poorly with cardiac iron, and echo detects dysfunction late."
+  },
+  {
+   "id": "q_85f30831",
+   "topics": [
+    "Cardiac MRI: Viability, Cardiomyopathy & Pericardium"
+   ],
+   "q": "Cardiac MRI is requested to support a diagnosis of constrictive pericarditis. Which finding is most supportive?",
+   "options": {
+    "A": "Midwall septal enhancement",
+    "B": "Isolated RV dilation with a normal pericardium",
+    "C": "Pericardial thickening above 4 mm with diastolic septal flattening",
+    "D": "Subendocardial late gadolinium enhancement in a coronary territory"
+   },
+   "correct": "C",
+   "explanation": "MRI shows thickened pericardium with septal bounce on cine imaging in constriction. The other findings suggest infarct, cardiomyopathy, or RV disease."
+  },
+  {
+   "id": "q_c78a63b9",
+   "topics": [
+    "Coronary Angiography & PCI: Drug-Eluting Stents & Restenosis"
+   ],
+   "q": "A 60-year-old man with NSTEMI is treated with a drug-eluting stent. What is the recommended minimum duration of dual antiplatelet therapy?",
+   "options": {
+    "A": "Lifelong DAPT",
+    "B": "12 months",
+    "C": "3 weeks",
+    "D": "1 month"
+   },
+   "correct": "B",
+   "explanation": "After ACS treated with a stent, DAPT is recommended for at least 12 months unless bleeding risk dictates otherwise."
+  },
+  {
+   "id": "q_d012b91b",
+   "topics": [
+    "Coronary Angiography & PCI: Drug-Eluting Stents & Restenosis"
+   ],
+   "q": "Eight months after receiving a bare-metal stent, a patient has gradually recurrent exertional angina. What is the most likely mechanism?",
+   "options": {
+    "A": "Neointimal hyperplasia from smooth muscle proliferation",
+    "B": "Aortic dissection extending to the ostium",
+    "C": "Acute stent thrombosis",
+    "D": "Coronary vasospasm"
+   },
+   "correct": "A",
+   "explanation": "In-stent restenosis typically develops over 3 to 12 months from neointimal smooth muscle proliferation. Acute thrombosis presents as sudden MI."
+  },
+  {
+   "id": "q_ab9d9390",
+   "topics": [
+    "Coronary Angiography & PCI: Drug-Eluting Stents & Restenosis"
+   ],
+   "q": "A 62-year-old man presents with an anterior STEMI 10 days after DES placement; he stopped clopidogrel on his own. What is the most likely cause?",
+   "options": {
+    "A": "Coronary vasospasm",
+    "B": "Stent thrombosis",
+    "C": "Neointimal hyperplasia",
+    "D": "Stent fracture"
+   },
+   "correct": "B",
+   "explanation": "Premature P2Y12 inhibitor discontinuation is the strongest predictor of stent thrombosis, which presents abruptly as STEMI."
+  },
+  {
+   "id": "q_92076eac",
+   "topics": [
+    "TAVR & Transcatheter Structural Interventions"
+   ],
+   "q": "An 84-year-old woman with severe symptomatic aortic stenosis is considered high risk for surgery. What is the best treatment?",
+   "options": {
+    "A": "Medical therapy alone",
+    "B": "Balloon aortic valvuloplasty as definitive therapy",
+    "C": "Surgical valve replacement",
+    "D": "Transcatheter aortic valve replacement"
+   },
+   "correct": "D",
+   "explanation": "TAVR is recommended for symptomatic severe AS in patients who are high surgical risk or of advanced age."
+  },
+  {
+   "id": "q_b4cabce7",
+   "topics": [
+    "TAVR & Transcatheter Structural Interventions"
+   ],
+   "q": "Which conduction abnormality is most common after TAVR?",
+   "options": {
+    "A": "Mobitz type I AV block with no progression",
+    "B": "Right bundle branch block",
+    "C": "New left bundle branch block",
+    "D": "Sinus arrest"
+   },
+   "correct": "C",
+   "explanation": "The conduction system lies adjacent to the aortic annulus, so new LBBB is the most common conduction abnormality; high-grade block may need pacing."
+  },
+  {
+   "id": "q_88077685",
+   "topics": [
+    "TAVR & Transcatheter Structural Interventions"
+   ],
+   "q": "A 78-year-old man has atrial fibrillation with CHA2DS2-VASc of 5 and recurrent major GI bleeding on anticoagulation. What is the best stroke prevention option?",
+   "options": {
+    "A": "Percutaneous left atrial appendage occlusion",
+    "B": "Cardioversion alone",
+    "C": "Aspirin alone with no other therapy",
+    "D": "AV node ablation"
+   },
+   "correct": "A",
+   "explanation": "LAA occlusion is an option for patients with contraindications to long-term anticoagulation."
+  },
+  {
+   "id": "q_835d09bb",
+   "topics": [
+    "Cardiac Resynchronization Therapy & ICD"
+   ],
+   "q": "A 62-year-old woman with nonischemic cardiomyopathy, EF 30%, NYHA III on optimal therapy, sinus rhythm, and LBBB with QRS 165 ms. What is the best device?",
+   "options": {
+    "A": "Single-chamber ICD",
+    "B": "No device",
+    "C": "Dual-chamber pacemaker",
+    "D": "CRT with defibrillator"
+   },
+   "correct": "D",
+   "explanation": "EF of 35% or less, LBBB with QRS 150 ms or more, sinus rhythm, and NYHA II to IV on GDMT is a class I CRT indication; EF 30% also qualifies for an ICD."
+  },
+  {
+   "id": "q_fb6ca120",
+   "topics": [
+    "Cardiac Resynchronization Therapy & ICD"
+   ],
+   "q": "A 58-year-old man had an MI 3 weeks ago, has EF 28% on GDMT, and is asymptomatic. What is the best approach?",
+   "options": {
+    "A": "Implant ICD now",
+    "B": "Start amiodarone prophylaxis",
+    "C": "Repeat echocardiography at least 40 days after MI before deciding on ICD",
+    "D": "Implant CRT now"
+   },
+   "correct": "C",
+   "explanation": "Primary-prevention ICDs require at least 40 days after MI because EF may recover from stunning."
+  },
+  {
+   "id": "q_f0f50e5f",
+   "topics": [
+    "Cardiac Resynchronization Therapy & ICD"
+   ],
+   "q": "A 55-year-old man survived an out-of-hospital VF arrest not due to a reversible cause. EF is 40%. What is the best management?",
+   "options": {
+    "A": "Catheter ablation alone",
+    "B": "Amiodarone alone",
+    "C": "Beta-blocker alone",
+    "D": "Implantable cardioverter-defibrillator"
+   },
+   "correct": "D",
+   "explanation": "Survivors of VF or hemodynamically unstable VT without reversible cause should receive an ICD for secondary prevention."
+  },
+  {
+   "id": "q_63c4d1e7",
+   "topics": [
+    "Heart Transplantation & Mechanical Circulatory Support (LVAD)"
+   ],
+   "q": "A 72-year-old man with end-stage ischemic cardiomyopathy and inotrope dependence is ineligible for transplantation. What is the best option?",
+   "options": {
+    "A": "LVAD as destination therapy",
+    "B": "LVAD as bridge to recovery only",
+    "C": "Cardiac resynchronization therapy",
+    "D": "Heart transplantation"
+   },
+   "correct": "A",
+   "explanation": "LVAD destination therapy improves survival in advanced HF patients who are not transplant candidates."
+  },
+  {
+   "id": "q_b69951fd",
+   "topics": [
+    "Heart Transplantation & Mechanical Circulatory Support (LVAD)"
+   ],
+   "q": "A patient with an LVAD has recurrent GI bleeding from arteriovenous malformations. Which mechanism contributes?",
+   "options": {
+    "A": "Heparin-induced thrombocytopenia",
+    "B": "Acquired von Willebrand syndrome from shear-induced loss of high-molecular-weight multimers",
+    "C": "Hemophilia A",
+    "D": "Vitamin K deficiency"
+   },
+   "correct": "B",
+   "explanation": "Continuous-flow shear degrades large vWF multimers, causing bleeding from angiodysplasia."
+  },
+  {
+   "id": "q_4743b936",
+   "topics": [
+    "Heart Transplantation & Mechanical Circulatory Support (LVAD)"
+   ],
+   "q": "A heart transplant recipient 5 years later has declining EF without chest pain. Angiography shows diffuse concentric coronary narrowing. What is the diagnosis?",
+   "options": {
+    "A": "Coronary vasospasm",
+    "B": "Cardiac allograft vasculopathy",
+    "C": "Focal atherosclerotic CAD",
+    "D": "Acute cellular rejection"
+   },
+   "correct": "B",
+   "explanation": "Allograft vasculopathy is diffuse and concentric and often painless because the graft is denervated; it is a leading cause of late death."
+  },
+  {
+   "id": "q_9ee77914",
+   "topics": [
+    "Cardiac Rehabilitation & Secondary Prevention"
+   ],
+   "q": "A 65-year-old man post-MI on atorvastatin 80 mg has LDL-C of 82 mg/dL. What is the best next step?",
+   "options": {
+    "A": "No change",
+    "B": "Switch to niacin",
+    "C": "Stop statin and start fenofibrate",
+    "D": "Add ezetimibe"
+   },
+   "correct": "D",
+   "explanation": "Very high-risk ASCVD with LDL-C of 70 mg/dL or above on maximal statin warrants adding ezetimibe."
+  },
+  {
+   "id": "q_fa8fc148",
+   "topics": [
+    "Cardiac Rehabilitation & Secondary Prevention"
+   ],
+   "q": "Which single lifestyle intervention provides the greatest mortality reduction for a smoker after MI?",
+   "options": {
+    "A": "Moderate alcohol intake",
+    "B": "Smoking cessation",
+    "C": "Weight loss of 5%",
+    "D": "Mediterranean diet"
+   },
+   "correct": "B",
+   "explanation": "Quitting smoking reduces recurrent MI and death by roughly a third, the largest effect of lifestyle measures."
+  },
+  {
+   "id": "q_677980d6",
+   "topics": [
+    "Cardiac Rehabilitation & Secondary Prevention"
+   ],
+   "q": "Which condition is an absolute contraindication to starting an exercise-based cardiac rehabilitation program?",
+   "options": {
+    "A": "Stable angina after stenting",
+    "B": "Stable HFrEF",
+    "C": "Recent CABG",
+    "D": "Unstable angina"
+   },
+   "correct": "D",
+   "explanation": "Unstable angina must be stabilized first. Stable HF, post-CABG, and stable CAD are indications for cardiac rehabilitation."
+  }
+ ]
+}

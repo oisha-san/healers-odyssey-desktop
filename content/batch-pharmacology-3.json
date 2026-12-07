@@ -1,0 +1,665 @@
+[
+ {
+  "specialty": "Pharmacology",
+  "topic": "Oral Contraceptives: Estrogen-Progestin & Progestin-Only",
+  "q": "A 24-year-old woman asks how her combined estrogen-progestin pill prevents pregnancy. What is the primary mechanism of contraceptive action?",
+  "options": {
+   "A": "Suppression of FSH and the LH surge, preventing ovulation",
+   "B": "Direct spermicidal action in the vagina",
+   "C": "Increased FSH secretion causing follicular atresia",
+   "D": "Blockade of fertilization by inhibiting sperm capacitance in the uterus only"
+  },
+  "correct": "A",
+  "explanation": "Estrogen and progestin exert negative feedback on the hypothalamus and pituitary, suppressing FSH and the LH surge so ovulation does not occur. Thickened cervical mucus and endometrial atrophy are secondary effects."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Oral Contraceptives: Estrogen-Progestin & Progestin-Only",
+  "q": "A 34-year-old woman with migraine with aura requests contraception. Which method is most appropriate?",
+  "options": {
+   "A": "Combined estrogen-progestin pill",
+   "B": "Progestin-only pill",
+   "C": "Combined transdermal patch",
+   "D": "Combined vaginal ring"
+  },
+  "correct": "B",
+  "explanation": "Migraine with aura carries an increased risk of ischemic stroke that is further raised by estrogen, so all estrogen-containing methods are contraindicated. Progestin-only methods are safe."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Oral Contraceptives: Estrogen-Progestin & Progestin-Only",
+  "q": "A 22-year-old woman taking a combined oral contraceptive is started on rifampin for tuberculosis. Why is she at risk of contraceptive failure?",
+  "options": {
+   "A": "Rifampin inhibits intestinal absorption of ethinyl estradiol",
+   "B": "Rifampin competitively blocks estrogen receptors",
+   "C": "Rifampin induces hepatic CYP3A4, increasing hormone metabolism",
+   "D": "Rifampin inhibits CYP3A4, causing breakthrough bleeding only"
+  },
+  "correct": "C",
+  "explanation": "Rifampin is a potent CYP450 inducer that accelerates clearance of ethinyl estradiol and progestin, lowering levels below the ovulation-suppressing threshold. Backup or alternative contraception is needed."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bisphosphonates: Alendronate, Mechanism & Complications",
+  "q": "A 68-year-old postmenopausal woman with osteoporosis is started on alendronate. What is its mechanism of action?",
+  "options": {
+   "A": "Binds RANK ligand and prevents osteoclast maturation",
+   "B": "Stimulates PTH receptors on osteoblasts to increase bone formation",
+   "C": "Binds estrogen receptors in bone to reduce resorption",
+   "D": "Inhibits farnesyl pyrophosphate synthase in osteoclasts, inducing apoptosis"
+  },
+  "correct": "D",
+  "explanation": "Nitrogen-containing bisphosphonates are pyrophosphate analogs that inhibit farnesyl pyrophosphate synthase in the mevalonate pathway, impairing osteoclast function and survival. RANKL binding describes denosumab."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bisphosphonates: Alendronate, Mechanism & Complications",
+  "q": "A 70-year-old woman started on alendronate 2 weeks ago reports retrosternal burning pain and painful swallowing. She took the tablet at bedtime with a sip of water. What is the most likely diagnosis?",
+  "options": {
+   "A": "Pill-induced esophagitis",
+   "B": "Eosinophilic esophagitis",
+   "C": "Achalasia",
+   "D": "Esophageal adenocarcinoma"
+  },
+  "correct": "A",
+  "explanation": "Alendronate is directly irritating to esophageal mucosa; it must be taken fasting with a full glass of water while upright for at least 30 minutes. Patients with esophageal disorders should avoid oral bisphosphonates."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bisphosphonates: Alendronate, Mechanism & Complications",
+  "q": "A 72-year-old woman on alendronate for 8 years develops dull right thigh pain. Radiograph shows lateral cortical thickening with a transverse subtrochanteric stress fracture. What is the most likely diagnosis?",
+  "options": {
+   "A": "Osteonecrosis of the femoral head",
+   "B": "Atypical femoral fracture from oversuppressed bone turnover",
+   "C": "Osteomalacia with Looser zones",
+   "D": "Paget disease of bone"
+  },
+  "correct": "B",
+  "explanation": "Long-term bisphosphonate use can suppress bone remodeling and cause atypical subtrochanteric or diaphyseal femoral fractures, often preceded by prodromal thigh pain. Osteonecrosis of the jaw is another recognized complication."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Benzodiazepines: Mechanism, Uses, Tolerance & Dependence",
+  "q": "Which of the following best describes how benzodiazepines enhance inhibitory neurotransmission?",
+  "options": {
+   "A": "Increase the duration of GABA-A chloride channel opening",
+   "B": "Directly open the chloride channel in the absence of GABA",
+   "C": "Increase the frequency of GABA-A chloride channel opening",
+   "D": "Block GABA-B receptor-mediated potassium efflux"
+  },
+  "correct": "C",
+  "explanation": "Benzodiazepines bind an allosteric site on GABA-A and increase the frequency of GABA-gated Cl- channel opening. Barbiturates increase the duration of opening and can open the channel directly at high doses."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Benzodiazepines: Mechanism, Uses, Tolerance & Dependence",
+  "q": "A 58-year-old man with alcoholic cirrhosis is admitted with tremor, tachycardia, and anxiety 36 hours after his last drink. Which benzodiazepine is preferred for withdrawal in this patient?",
+  "options": {
+   "A": "Diazepam",
+   "B": "Chlordiazepoxide",
+   "C": "Flurazepam",
+   "D": "Lorazepam"
+  },
+  "correct": "D",
+  "explanation": "Lorazepam is cleared by glucuronidation with no active metabolites, so it is safer in hepatic impairment. Diazepam and chlordiazepoxide undergo oxidative metabolism to long-acting active metabolites that accumulate in cirrhosis."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Benzodiazepines: Mechanism, Uses, Tolerance & Dependence",
+  "q": "A 50-year-old woman who has taken alprazolam daily for years wants to stop it. What is the most appropriate approach?",
+  "options": {
+   "A": "Gradual dose taper over weeks to months",
+   "B": "Abrupt discontinuation with propranolol cover",
+   "C": "Replace it with zolpidem and stop alprazolam immediately",
+   "D": "Give flumazenil daily to prevent withdrawal"
+  },
+  "correct": "A",
+  "explanation": "Abrupt cessation after chronic use can precipitate rebound anxiety, autonomic hyperactivity, and seizures from GABA-A adaptation. A slow taper is recommended; flumazenil can itself precipitate withdrawal."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Non-Benzodiazepine Hypnotics (Z-drugs): Zolpidem & Eszopiclone",
+  "q": "Zolpidem produces sedation but has minimal anxiolytic, muscle relaxant, or anticonvulsant activity. Which property best explains this?",
+  "options": {
+   "A": "Agonism at GABA-B receptors",
+   "B": "Selective binding to the BZ1 (omega-1, alpha-1) site of the GABA-A receptor",
+   "C": "Blockade of histamine H1 receptors",
+   "D": "Agonism at melatonin MT1 and MT2 receptors"
+  },
+  "correct": "B",
+  "explanation": "Z-drugs preferentially bind the alpha-1 containing GABA-A subtype, giving hypnotic effects with less effect on other benzodiazepine actions. Ramelteon is the melatonin receptor agonist."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Non-Benzodiazepine Hypnotics (Z-drugs): Zolpidem & Eszopiclone",
+  "q": "A 40-year-old woman is found by her husband cooking and eating in the kitchen at 3 AM with no memory of it the next day. She started a new sleep medication last week. Which drug is the most likely cause?",
+  "options": {
+   "A": "Ramelteon",
+   "B": "Trazodone",
+   "C": "Zolpidem",
+   "D": "Melatonin"
+  },
+  "correct": "C",
+  "explanation": "Zolpidem and other Z-drugs carry a boxed warning for complex sleep behaviors such as sleepwalking, eating, and driving while not fully awake. The drug should be stopped if these occur."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Non-Benzodiazepine Hypnotics (Z-drugs): Zolpidem & Eszopiclone",
+  "q": "A 45-year-old man is brought in drowsy with shallow respirations after taking an excess of zolpidem. Which drug can reverse the effect?",
+  "options": {
+   "A": "Naloxone",
+   "B": "Physostigmine",
+   "C": "Acetylcysteine",
+   "D": "Flumazenil"
+  },
+  "correct": "D",
+  "explanation": "Zolpidem acts at the benzodiazepine site of GABA-A, which flumazenil competitively antagonizes. Naloxone reverses opioids only."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiepileptics: Valproate, Carbamazepine, Phenytoin, Levetiracetam",
+  "q": "A 26-year-old woman with generalized epilepsy plans to become pregnant. Which antiepileptic is associated with the highest risk of neural tube defects and reduced offspring IQ?",
+  "options": {
+   "A": "Valproate",
+   "B": "Levetiracetam",
+   "C": "Lamotrigine",
+   "D": "Lacosamide"
+  },
+  "correct": "A",
+  "explanation": "Valproate has the highest teratogenic risk among common antiepileptics, including spina bifida and neurodevelopmental impairment. Levetiracetam and lamotrigine are considered safer in pregnancy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiepileptics: Valproate, Carbamazepine, Phenytoin, Levetiracetam",
+  "q": "A 35-year-old man of Southeast Asian ancestry is to start carbamazepine for focal seizures. Which genetic test should be performed beforehand?",
+  "options": {
+   "A": "HLA-B*5701",
+   "B": "HLA-B*1502",
+   "C": "HLA-B*5801",
+   "D": "HLA-B*27"
+  },
+  "correct": "B",
+  "explanation": "HLA-B*1502 is associated with carbamazepine-induced Stevens-Johnson syndrome and toxic epidermal necrolysis in patients of Asian ancestry. HLA-B*5701 relates to abacavir and HLA-B*5801 to allopurinol."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiepileptics: Valproate, Carbamazepine, Phenytoin, Levetiracetam",
+  "q": "A 30-year-old man on phenytoin has a small dose increase and develops nystagmus, ataxia, and diplopia with a markedly raised serum level. Which property explains this?",
+  "options": {
+   "A": "Rapid renal elimination with first-order kinetics",
+   "B": "Induction of its own metabolism through CYP2C9",
+   "C": "Saturable (zero-order) metabolism at therapeutic doses",
+   "D": "High volume of distribution with no hepatic metabolism"
+  },
+  "correct": "C",
+  "explanation": "Phenytoin metabolism saturates within the therapeutic range, so small dose increases produce disproportionate rises in plasma concentration and toxicity such as nystagmus and ataxia."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Newer Antiepileptics: Lamotrigine, Lacosamide, Topiramate",
+  "q": "A 25-year-old woman with epilepsy takes valproate and lamotrigine is added. Three weeks later she develops a diffuse rash with mucosal involvement. Which interaction increases this risk?",
+  "options": {
+   "A": "Valproate induces CYP3A4, increasing lamotrigine toxic metabolites",
+   "B": "Lamotrigine displaces valproate from albumin",
+   "C": "Valproate decreases lamotrigine renal clearance by tubular secretion",
+   "D": "Valproate inhibits glucuronidation of lamotrigine, raising its levels"
+  },
+  "correct": "D",
+  "explanation": "Valproate inhibits UDP-glucuronosyltransferase, roughly doubling lamotrigine half-life and raising SJS risk, especially with rapid titration. Lamotrigine should be started at a low dose and titrated slowly."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Newer Antiepileptics: Lamotrigine, Lacosamide, Topiramate",
+  "q": "A 32-year-old woman taking topiramate for migraine prophylaxis presents with severe flank pain and hematuria. CT shows a ureteral stone. Which mechanism of topiramate most likely contributed?",
+  "options": {
+   "A": "Carbonic anhydrase inhibition causing alkaline urine and low urinary citrate",
+   "B": "Inhibition of uric acid secretion in the proximal tubule",
+   "C": "Increased intestinal oxalate absorption",
+   "D": "Enhanced renal calcium reabsorption via thiazide-like effect"
+  },
+  "correct": "A",
+  "explanation": "Topiramate weakly inhibits carbonic anhydrase, causing metabolic acidosis, hypocitraturia, and alkaline urine that favor calcium phosphate stones. Other effects include weight loss and cognitive slowing."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Newer Antiepileptics: Lamotrigine, Lacosamide, Topiramate",
+  "q": "Which is the primary mechanism of action of lacosamide?",
+  "options": {
+   "A": "Binds synaptic vesicle protein SV2A",
+   "B": "Enhances slow inactivation of voltage-gated sodium channels",
+   "C": "Blocks T-type calcium channels in thalamic neurons",
+   "D": "Binds the alpha-2-delta subunit of voltage-gated calcium channels"
+  },
+  "correct": "B",
+  "explanation": "Lacosamide selectively enhances slow inactivation of sodium channels. SV2A binding is levetiracetam, T-type calcium blockade is ethosuximide, and alpha-2-delta binding is gabapentin and pregabalin."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Parkinson's Drugs: Levodopa/Carbidopa, DA Agonists, MAO-B Inhibitors",
+  "q": "Levodopa is given with carbidopa to a patient with Parkinson disease. What is the role of carbidopa?",
+  "options": {
+   "A": "Inhibits central dopa decarboxylase to prolong dopamine action",
+   "B": "Inhibits COMT to reduce 3-O-methyldopa formation",
+   "C": "Inhibits peripheral dopa decarboxylase, increasing CNS levodopa delivery",
+   "D": "Crosses the blood-brain barrier and acts as a dopamine agonist"
+  },
+  "correct": "C",
+  "explanation": "Carbidopa does not cross the blood-brain barrier; it blocks peripheral conversion of levodopa to dopamine, reducing nausea and orthostasis and allowing a lower levodopa dose."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Parkinson's Drugs: Levodopa/Carbidopa, DA Agonists, MAO-B Inhibitors",
+  "q": "A 62-year-old man with Parkinson disease starts a new medication and two months later his wife reports he is gambling compulsively and has had sudden episodes of falling asleep during the day. Which drug is the most likely cause?",
+  "options": {
+   "A": "Benztropine",
+   "B": "Entacapone",
+   "C": "Selegiline",
+   "D": "Pramipexole"
+  },
+  "correct": "D",
+  "explanation": "Dopamine agonists such as pramipexole and ropinirole can cause impulse control disorders (gambling, hypersexuality) and sudden sleep attacks. Benztropine is more likely to cause anticholinergic effects."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Parkinson's Drugs: Levodopa/Carbidopa, DA Agonists, MAO-B Inhibitors",
+  "q": "What is the mechanism by which rasagiline benefits patients with Parkinson disease?",
+  "options": {
+   "A": "Inhibits MAO-B, reducing central dopamine degradation",
+   "B": "Inhibits COMT, reducing peripheral levodopa breakdown",
+   "C": "Blocks NMDA receptors to release stored dopamine",
+   "D": "Inhibits peripheral dopa decarboxylase"
+  },
+  "correct": "A",
+  "explanation": "Rasagiline and selegiline selectively inhibit MAO-B, which metabolizes dopamine in the brain, thereby increasing dopamine availability. Entacapone is the COMT inhibitor."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antipsychotics: Typical (Haloperidol) vs Atypical (Clozapine, Olanzapine)",
+  "q": "A 28-year-old man with schizophrenia has failed trials of two other antipsychotics and is started on clozapine. Which monitoring is required?",
+  "options": {
+   "A": "Serum prolactin every month",
+   "B": "Regular absolute neutrophil count",
+   "C": "Serum calcium every month",
+   "D": "Annual dilated eye examination for retinal toxicity"
+  },
+  "correct": "B",
+  "explanation": "Clozapine can cause potentially fatal agranulocytosis, so ANC monitoring is mandatory (REMS). It also causes seizures, myocarditis, and sialorrhea."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antipsychotics: Typical (Haloperidol) vs Atypical (Clozapine, Olanzapine)",
+  "q": "A psychiatrist chooses olanzapine over haloperidol for a 22-year-old with a first psychotic episode to reduce the risk of extrapyramidal symptoms. Which property most accounts for the lower EPS risk of atypical antipsychotics?",
+  "options": {
+   "A": "Selective D1 receptor blockade",
+   "B": "Agonism at muscarinic M1 receptors",
+   "C": "Prominent 5-HT2A antagonism relative to D2 blockade",
+   "D": "Irreversible binding of D2 receptors"
+  },
+  "correct": "C",
+  "explanation": "Atypical antipsychotics block 5-HT2A strongly relative to D2, which facilitates dopamine release in the nigrostriatal pathway and lowers EPS risk. Haloperidol is a high-potency D2 antagonist."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antipsychotics: Typical (Haloperidol) vs Atypical (Clozapine, Olanzapine)",
+  "q": "A 45-year-old woman on chlorpromazine develops dry mouth, sedation, and orthostatic hypotension. Blockade of which receptors best explains these effects?",
+  "options": {
+   "A": "D2 in the nigrostriatal pathway only",
+   "B": "5-HT2C and D3 only",
+   "C": "Beta-1 and beta-2 adrenergic receptors",
+   "D": "Muscarinic, histamine H1, and alpha-1 adrenergic receptors"
+  },
+  "correct": "D",
+  "explanation": "Low-potency typical antipsychotics such as chlorpromazine have prominent anticholinergic (dry mouth), antihistaminic (sedation), and alpha-1 blocking (orthostasis) effects. High-potency agents cause more EPS."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antipsychotic Side Effects: EPS, Tardive Dyskinesia, NMS, Metabolic Syndrome",
+  "q": "A 20-year-old man is given intramuscular haloperidol in the emergency department and 4 hours later develops sustained neck twisting and upward eye deviation. What is the most appropriate treatment?",
+  "options": {
+   "A": "Intramuscular benztropine",
+   "B": "Dantrolene",
+   "C": "Propranolol",
+   "D": "Bromocriptine"
+  },
+  "correct": "A",
+  "explanation": "This is acute dystonia, an early EPS effect of high-potency antipsychotics, and responds rapidly to anticholinergics (benztropine) or diphenhydramine. Dantrolene is used for NMS and malignant hyperthermia."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antipsychotic Side Effects: EPS, Tardive Dyskinesia, NMS, Metabolic Syndrome",
+  "q": "A 30-year-old man started on haloperidol 5 days ago has fever 40 C, lead-pipe rigidity, confusion, autonomic instability, and CK of 12,000 U/L. After stopping the drug and starting supportive care, which medication is most appropriate?",
+  "options": {
+   "A": "Benztropine",
+   "B": "Dantrolene",
+   "C": "Cyproheptadine",
+   "D": "Propranolol"
+  },
+  "correct": "B",
+  "explanation": "This is neuroleptic malignant syndrome; dantrolene (or bromocriptine) treats the muscle rigidity and hyperthermia. Cyproheptadine treats serotonin syndrome and benztropine does not address NMS."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antipsychotic Side Effects: EPS, Tardive Dyskinesia, NMS, Metabolic Syndrome",
+  "q": "A 55-year-old man treated with haloperidol for 10 years has involuntary lip smacking and tongue protrusion. Which is the best pharmacologic treatment?",
+  "options": {
+   "A": "Benztropine",
+   "B": "Propranolol",
+   "C": "Valbenazine",
+   "D": "Dantrolene"
+  },
+  "correct": "C",
+  "explanation": "This is tardive dyskinesia; VMAT2 inhibitors such as valbenazine and deutetrabenazine are first-line. Anticholinergics such as benztropine can worsen TD."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "SSRIs & SNRIs: Mechanism, Indications & Sexual Side Effects",
+  "q": "A 30-year-old man on sertraline for depression reports delayed ejaculation and is distressed. Which substitution is most likely to preserve efficacy while minimizing sexual dysfunction?",
+  "options": {
+   "A": "Paroxetine",
+   "B": "Citalopram",
+   "C": "Venlafaxine",
+   "D": "Bupropion"
+  },
+  "correct": "D",
+  "explanation": "Bupropion acts on dopamine and norepinephrine and does not significantly cause sexual dysfunction. SSRIs and SNRIs raise serotonin, causing delayed orgasm and anorgasmia."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "SSRIs & SNRIs: Mechanism, Indications & Sexual Side Effects",
+  "q": "A 40-year-old woman on sertraline takes dextromethorphan cough syrup and develops agitation, fever, diarrhea, hyperreflexia, and inducible clonus. Which drug is most appropriate for treatment?",
+  "options": {
+   "A": "Cyproheptadine",
+   "B": "Dantrolene",
+   "C": "Bromocriptine",
+   "D": "Benztropine"
+  },
+  "correct": "A",
+  "explanation": "This is serotonin syndrome; after stopping serotonergic agents and giving benzodiazepines, cyproheptadine (5-HT2A antagonist) is the antidote. Dantrolene is for NMS and malignant hyperthermia."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "SSRIs & SNRIs: Mechanism, Indications & Sexual Side Effects",
+  "q": "A 58-year-old man with depression also has painful diabetic peripheral neuropathy. Which single drug is the best choice?",
+  "options": {
+   "A": "Sertraline",
+   "B": "Duloxetine",
+   "C": "Bupropion",
+   "D": "Mirtazapine"
+  },
+  "correct": "B",
+  "explanation": "SNRIs such as duloxetine inhibit serotonin and norepinephrine reuptake and are first-line for diabetic neuropathic pain as well as depression. SSRIs have little analgesic efficacy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "TCAs & MAOIs: Uses, Overdose & Drug Interactions",
+  "q": "A 35-year-old woman is brought in after an intentional amitriptyline overdose with hypotension, seizure, and a QRS of 140 ms. Which treatment is most appropriate?",
+  "options": {
+   "A": "Intravenous flumazenil",
+   "B": "Intravenous physostigmine",
+   "C": "Intravenous sodium bicarbonate",
+   "D": "Intravenous calcium gluconate"
+  },
+  "correct": "C",
+  "explanation": "TCA cardiotoxicity from sodium channel blockade is treated with sodium bicarbonate, which narrows the QRS and reverses hypotension. Flumazenil may precipitate seizures in TCA overdose."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "TCAs & MAOIs: Uses, Overdose & Drug Interactions",
+  "q": "A 45-year-old woman on phenelzine develops severe headache and BP 220/120 mmHg after eating aged cheese and cured meats. What is the mechanism?",
+  "options": {
+   "A": "Increased serotonin release causing serotonin syndrome",
+   "B": "Blockade of alpha-1 receptors causing reflex tachycardia",
+   "C": "Inhibition of CYP2D6 raising drug levels",
+   "D": "Impaired tyramine breakdown with excess norepinephrine release"
+  },
+  "correct": "D",
+  "explanation": "Irreversible nonselective MAO inhibition prevents gut and hepatic metabolism of dietary tyramine, which displaces norepinephrine from vesicles and causes hypertensive crisis."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "TCAs & MAOIs: Uses, Overdose & Drug Interactions",
+  "q": "A 70-year-old man with BPH takes amitriptyline for neuropathic pain and develops acute urinary retention and dry mouth. Which action of the drug best explains this?",
+  "options": {
+   "A": "Muscarinic receptor blockade",
+   "B": "Alpha-2 receptor agonism",
+   "C": "Serotonin reuptake inhibition",
+   "D": "Dopamine D2 receptor blockade"
+  },
+  "correct": "A",
+  "explanation": "TCAs have strong antimuscarinic effects causing urinary retention, dry mouth, constipation, and confusion, especially in older adults. Tertiary amines such as amitriptyline are the worst offenders."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Mood Stabilizers: Lithium Toxicity & Monitoring",
+  "q": "A 45-year-old woman with bipolar disorder on stable lithium therapy is started on a new drug and 2 weeks later develops coarse tremor, ataxia, and confusion. Which drug most likely precipitated this?",
+  "options": {
+   "A": "Omeprazole",
+   "B": "Hydrochlorothiazide",
+   "C": "Atorvastatin",
+   "D": "Levothyroxine"
+  },
+  "correct": "B",
+  "explanation": "Thiazides, NSAIDs, ACE inhibitors, and ARBs reduce renal lithium clearance by increasing proximal sodium and lithium reabsorption, causing toxicity with a narrow therapeutic index."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Mood Stabilizers: Lithium Toxicity & Monitoring",
+  "q": "A 50-year-old man on lithium for 15 years has polyuria and polydipsia. Urine osmolality remains low after desmopressin. Which treatment is most appropriate?",
+  "options": {
+   "A": "Desmopressin",
+   "B": "Demeclocycline",
+   "C": "Amiloride",
+   "D": "Furosemide"
+  },
+  "correct": "C",
+  "explanation": "This is nephrogenic diabetes insipidus from lithium. Amiloride blocks ENaC, through which lithium enters collecting duct cells. Demeclocycline would worsen the problem."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Mood Stabilizers: Lithium Toxicity & Monitoring",
+  "q": "Before starting lithium in a 30-year-old woman with bipolar disorder, which baseline laboratory tests are most appropriate?",
+  "options": {
+   "A": "Liver enzymes and CBC",
+   "B": "Lipid panel and hemoglobin A1c",
+   "C": "Serum amylase and lipase",
+   "D": "Serum creatinine and TSH"
+  },
+  "correct": "D",
+  "explanation": "Lithium is renally cleared and may cause nephrotoxicity and hypothyroidism, so creatinine and TSH are checked at baseline and periodically. A pregnancy test is also advised due to Ebstein anomaly risk."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Opioid Analgesics: Morphine, Fentanyl, Methadone & Naloxone",
+  "q": "A 28-year-old man is found unresponsive with respiratory rate 5/min and pinpoint pupils. Which drug is the most appropriate immediate treatment?",
+  "options": {
+   "A": "Naloxone",
+   "B": "Flumazenil",
+   "C": "Physostigmine",
+   "D": "Atropine"
+  },
+  "correct": "A",
+  "explanation": "Pinpoint pupils with respiratory depression suggest opioid toxicity; naloxone is a competitive mu-receptor antagonist that rapidly reverses it. Its short duration may require repeat dosing or an infusion."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Opioid Analgesics: Morphine, Fentanyl, Methadone & Naloxone",
+  "q": "A 35-year-old man with opioid use disorder is maintained on high-dose methadone and has an episode of syncope. Which adverse effect is the most concerning?",
+  "options": {
+   "A": "Agranulocytosis",
+   "B": "QT interval prolongation with torsades de pointes",
+   "C": "Hepatic necrosis",
+   "D": "Pulmonary fibrosis"
+  },
+  "correct": "B",
+  "explanation": "Methadone blocks cardiac hERG potassium channels, causing QT prolongation and torsades, so ECG monitoring is recommended at higher doses."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Opioid Analgesics: Morphine, Fentanyl, Methadone & Naloxone",
+  "q": "A 65-year-old man with metastatic cancer on long-term morphine has persistent constipation. To which effect of morphine does tolerance NOT typically develop?",
+  "options": {
+   "A": "Euphoria",
+   "B": "Respiratory depression",
+   "C": "Constipation",
+   "D": "Nausea and vomiting"
+  },
+  "correct": "C",
+  "explanation": "Tolerance develops to analgesia, euphoria, sedation, respiratory depression, and nausea, but not to miosis and constipation, so a bowel regimen is needed."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "NSAIDs: COX Inhibition, GI Side Effects & Renal Toxicity",
+  "q": "A 62-year-old man taking naproxen for knee osteoarthritis presents with epigastric pain and melena. Which mechanism best explains his lesion?",
+  "options": {
+   "A": "Increased gastrin release from antral G cells",
+   "B": "Direct stimulation of parietal cell histamine release",
+   "C": "Reduced gastric blood flow due to thromboxane inhibition",
+   "D": "Decreased prostaglandin-mediated mucus and bicarbonate secretion"
+  },
+  "correct": "D",
+  "explanation": "COX-1 inhibition lowers PGE2 and PGI2 synthesis, which are needed for mucosal protection and gastric blood flow, leading to ulceration. Misoprostol, a PGE1 analog, can offset this."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "NSAIDs: COX Inhibition, GI Side Effects & Renal Toxicity",
+  "q": "A 70-year-old man with heart failure on furosemide and lisinopril takes ibuprofen for back pain and develops acute kidney injury. Which mechanism best explains this?",
+  "options": {
+   "A": "Loss of prostaglandin-mediated afferent arteriolar vasodilation",
+   "B": "Loss of angiotensin II-mediated efferent constriction",
+   "C": "Direct tubular toxicity from ibuprofen crystals",
+   "D": "Increased renin release causing glomerular hypertension"
+  },
+  "correct": "A",
+  "explanation": "NSAIDs inhibit prostaglandins that dilate the afferent arteriole; with volume depletion and ACE inhibition, GFR drops, a combination known as the triple whammy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "NSAIDs: COX Inhibition, GI Side Effects & Renal Toxicity",
+  "q": "Why does the antiplatelet effect of low-dose aspirin persist for 7 to 10 days after the last dose, whereas that of ibuprofen resolves within hours?",
+  "options": {
+   "A": "Aspirin has a half-life of several days",
+   "B": "Aspirin irreversibly acetylates COX-1 and platelets cannot synthesize new enzyme",
+   "C": "Aspirin is stored in platelet granules",
+   "D": "Aspirin inhibits thromboxane receptors permanently"
+  },
+  "correct": "B",
+  "explanation": "Aspirin covalently acetylates COX; anucleate platelets cannot resynthesize it, so function returns only as new platelets form. Other NSAIDs are reversible inhibitors."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Local Anesthetics: Esters vs Amides & Toxicity",
+  "q": "A 28-year-old woman with a prior allergic reaction to procaine needs local anesthesia for a minor procedure. Which agent is the safest choice?",
+  "options": {
+   "A": "Tetracaine",
+   "B": "Benzocaine",
+   "C": "Lidocaine",
+   "D": "Chloroprocaine"
+  },
+  "correct": "C",
+  "explanation": "Procaine is an ester metabolized to para-aminobenzoic acid, which causes allergic reactions; amides such as lidocaine do not share this and are safer. Esters have one i in the name, amides have two."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Local Anesthetics: Esters vs Amides & Toxicity",
+  "q": "A 55-year-old man develops seizures, then ventricular arrhythmia and hypotension, seconds after a nerve block with bupivacaine when the needle is inadvertently placed intravenously. Which treatment is most appropriate?",
+  "options": {
+   "A": "Intravenous flumazenil",
+   "B": "Intravenous naloxone",
+   "C": "Intravenous atropine alone",
+   "D": "Intravenous lipid emulsion"
+  },
+  "correct": "D",
+  "explanation": "This is local anesthetic systemic toxicity, which is treated with airway support, seizure control, and lipid emulsion therapy. Bupivacaine is especially cardiotoxic due to prolonged sodium channel binding."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Local Anesthetics: Esters vs Amides & Toxicity",
+  "q": "Local anesthetic infiltration is often ineffective in an abscess. Which explanation is most accurate?",
+  "options": {
+   "A": "Acidic tissue increases the ionized fraction, reducing diffusion across the nerve membrane",
+   "B": "Acidic tissue increases drug metabolism by plasma esterases",
+   "C": "Infected tissue increases drug binding to sodium channels",
+   "D": "Inflammation increases the nonionized fraction, trapping the drug extracellularly"
+  },
+  "correct": "A",
+  "explanation": "Local anesthetics are weak bases; in acidic infected tissue, more drug is ionized and cannot cross the lipid membrane to reach the intracellular binding site of the sodium channel."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "General Anesthetics: Inhalational (MAC) & Intravenous Agents",
+  "q": "Which property of an inhaled anesthetic best predicts rapid induction and rapid recovery?",
+  "options": {
+   "A": "High blood:gas partition coefficient",
+   "B": "Low blood:gas partition coefficient",
+   "C": "High oil:gas partition coefficient",
+   "D": "Low minimum alveolar concentration"
+  },
+  "correct": "B",
+  "explanation": "Agents with low blood solubility (such as desflurane and nitrous oxide) equilibrate quickly between alveoli and brain. Potency is determined by oil:gas solubility and reflected by MAC."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "General Anesthetics: Inhalational (MAC) & Intravenous Agents",
+  "q": "A 30-year-old man with hypotension and hemorrhage from a motor vehicle crash needs emergent induction. Which IV agent is most appropriate?",
+  "options": {
+   "A": "Propofol",
+   "B": "Thiopental",
+   "C": "Ketamine",
+   "D": "Midazolam"
+  },
+  "correct": "C",
+  "explanation": "Ketamine, an NMDA antagonist, increases sympathetic outflow, heart rate, and blood pressure, making it suitable in hypotension and bronchospasm. Propofol and thiopental cause vasodilation and myocardial depression."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "General Anesthetics: Inhalational (MAC) & Intravenous Agents",
+  "q": "A 20-year-old man develops masseter rigidity, temperature 40.5 C, and rising end-tidal CO2 after induction with sevoflurane and succinylcholine. What is the mechanism of the drug used to treat this condition?",
+  "options": {
+   "A": "Blocks nicotinic receptors at the neuromuscular junction",
+   "B": "Inhibits acetylcholinesterase",
+   "C": "Antagonizes GABA-A receptors",
+   "D": "Blocks the ryanodine receptor to reduce sarcoplasmic reticulum calcium release"
+  },
+  "correct": "D",
+  "explanation": "This is malignant hyperthermia, treated with dantrolene, which blocks RyR1-mediated calcium release from the sarcoplasmic reticulum in skeletal muscle."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Neuromuscular Blocking Agents: Depolarizing vs Non-depolarizing",
+  "q": "A 35-year-old man with 40% total body surface area burns sustained 10 days ago needs urgent intubation. Why should succinylcholine be avoided?",
+  "options": {
+   "A": "Upregulated extrajunctional acetylcholine receptors can cause life-threatening hyperkalemia",
+   "B": "Increased risk of anaphylaxis from burn exposure",
+   "C": "Markedly delayed onset due to reduced cholinesterase",
+   "D": "Severe bradycardia from muscarinic blockade"
+  },
+  "correct": "A",
+  "explanation": "Burns, crush injury, denervation, and prolonged immobilization upregulate extrajunctional nicotinic receptors; succinylcholine then causes massive potassium efflux and cardiac arrest."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Neuromuscular Blocking Agents: Depolarizing vs Non-depolarizing",
+  "q": "Which drug reverses rocuronium-induced neuromuscular blockade by directly encapsulating the drug molecule?",
+  "options": {
+   "A": "Neostigmine",
+   "B": "Sugammadex",
+   "C": "Atropine",
+   "D": "Dantrolene"
+  },
+  "correct": "B",
+  "explanation": "Sugammadex is a modified cyclodextrin that binds rocuronium and vecuronium in plasma. Neostigmine acts indirectly by inhibiting acetylcholinesterase."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Neuromuscular Blocking Agents: Depolarizing vs Non-depolarizing",
+  "q": "A 30-year-old man remains paralyzed 3 hours after a single dose of succinylcholine. A genetic variant of plasma butyrylcholinesterase is suspected. What is the most appropriate management?",
+  "options": {
+   "A": "Administer neostigmine",
+   "B": "Administer dantrolene",
+   "C": "Continue sedation and mechanical ventilation until recovery",
+   "D": "Administer sugammadex"
+  },
+  "correct": "C",
+  "explanation": "Reduced pseudocholinesterase activity prolongs succinylcholine action; supportive ventilation with sedation is sufficient. Neostigmine inhibits cholinesterase and would prolong the depolarizing block."
+ }
+]

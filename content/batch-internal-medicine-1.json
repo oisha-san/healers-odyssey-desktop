@@ -1,0 +1,639 @@
+[
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hypertension: Classification, Diagnosis & Management",
+  "q": "A 55-year-old Black man with no other medical conditions has BP of 156/98 mmHg on three separate visits, confirmed by home readings. eGFR is normal and urine albumin is negative. Which is the most appropriate initial antihypertensive agent?",
+  "options": {
+   "A": "Atenolol",
+   "B": "Lisinopril",
+   "C": "Chlorthalidone",
+   "D": "Doxazosin"
+  },
+  "correct": "C",
+  "explanation": "A thiazide-type diuretic (or a calcium channel blocker) is preferred initial therapy in Black patients without CKD or diabetes. ACE inhibitors are less effective as monotherapy in this group, and beta-blockers and alpha-blockers are not first-line."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Type 2 Diabetes Mellitus: Diagnosis & Initial Management",
+  "q": "A 46-year-old obese woman is asymptomatic. Fasting plasma glucose is 112 mg/dL and HbA1c is 6.0%, with a similar result on repeat testing. What is the most likely diagnosis?",
+  "options": {
+   "A": "Normal glucose metabolism",
+   "B": "Prediabetes",
+   "C": "Type 2 diabetes mellitus",
+   "D": "MODY"
+  },
+  "correct": "B",
+  "explanation": "Fasting glucose 100-125 mg/dL and HbA1c 5.7-6.4% define prediabetes. Diabetes requires fasting glucose >=126 mg/dL or HbA1c >=6.5% (confirmed)."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Type 2 Diabetes Mellitus: Diagnosis & Initial Management",
+  "q": "A 52-year-old man with BMI 33 is newly diagnosed with type 2 diabetes. HbA1c is 8.2%, eGFR is 95 mL/min, and he has no cardiovascular disease or heart failure. Along with lifestyle modification, which drug is the most appropriate initial therapy?",
+  "options": {
+   "A": "Glipizide",
+   "B": "Metformin",
+   "C": "Pioglitazone",
+   "D": "Insulin glargine"
+  },
+  "correct": "B",
+  "explanation": "Metformin is first-line for type 2 diabetes in patients with normal renal function and no compelling indication for another agent. Sulfonylureas cause hypoglycemia and weight gain, and insulin is not needed at this HbA1c without catabolic symptoms."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Type 2 Diabetes Mellitus: Diagnosis & Initial Management",
+  "q": "A 63-year-old man with type 2 diabetes and HFrEF (EF 30%) is taking metformin with HbA1c of 7.9%. Which agent should be added?",
+  "options": {
+   "A": "Pioglitazone",
+   "B": "Saxagliptin",
+   "C": "Glipizide",
+   "D": "Empagliflozin"
+  },
+  "correct": "D",
+  "explanation": "SGLT2 inhibitors lower HbA1c and reduce heart failure hospitalizations and mortality. Thiazolidinediones cause fluid retention and worsen HF, and saxagliptin is associated with increased HF hospitalization."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hyperlipidemia & Dyslipidemia Management",
+  "q": "A 56-year-old man had an acute myocardial infarction 3 months ago and takes only aspirin. LDL-C is 160 mg/dL. Which is the most appropriate lipid-lowering therapy?",
+  "options": {
+   "A": "Fenofibrate",
+   "B": "Niacin",
+   "C": "Ezetimibe alone",
+   "D": "Atorvastatin 80 mg"
+  },
+  "correct": "D",
+  "explanation": "High-intensity statin therapy is first-line for clinical ASCVD and reduces mortality. Ezetimibe, fibrates and niacin lack this benefit as initial therapy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hyperlipidemia & Dyslipidemia Management",
+  "q": "A 60-year-old man with prior MI has an LDL-C of 90 mg/dL despite maximally tolerated atorvastatin. Ezetimibe is added. What is its mechanism of action?",
+  "options": {
+   "A": "Inhibition of HMG-CoA reductase",
+   "B": "Binding of bile acids in the intestine",
+   "C": "Inhibition of NPC1L1-mediated intestinal cholesterol absorption",
+   "D": "Activation of PPAR-alpha"
+  },
+  "correct": "C",
+  "explanation": "Ezetimibe blocks the NPC1L1 transporter at the intestinal brush border, decreasing cholesterol absorption. HMG-CoA reductase inhibition is the statin mechanism and bile acid binding is that of resins."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hyperlipidemia & Dyslipidemia Management",
+  "q": "A 38-year-old man with poorly controlled diabetes has eruptive xanthomas, lipemia retinalis and triglycerides of 1,350 mg/dL. He has not had abdominal pain. Which complication is he at greatest risk of?",
+  "options": {
+   "A": "Acute pancreatitis",
+   "B": "Hepatic cirrhosis",
+   "C": "Cholelithiasis",
+   "D": "Aortic stenosis"
+  },
+  "correct": "A",
+  "explanation": "Severe hypertriglyceridemia (typically >1,000 mg/dL) is a well-established cause of acute pancreatitis. Cholelithiasis is not the main risk, and cirrhosis and aortic stenosis are unrelated."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Coronary Artery Disease: Risk Factors & Pathophysiology",
+  "q": "Which is the earliest event in the pathogenesis of atherosclerosis?",
+  "options": {
+   "A": "Fibrous cap formation",
+   "B": "Endothelial injury and dysfunction",
+   "C": "Plaque calcification",
+   "D": "Plaque rupture with thrombosis"
+  },
+  "correct": "B",
+  "explanation": "Endothelial dysfunction permits LDL entry and oxidation in the intima, initiating inflammation and foam cell formation. Fibrous cap formation, calcification and rupture are later events."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Coronary Artery Disease: Risk Factors & Pathophysiology",
+  "q": "At angiography of a patient with stable coronary artery disease, which vessel segment is the most common site of atherosclerotic stenosis?",
+  "options": {
+   "A": "Proximal left anterior descending artery",
+   "B": "Distal right coronary artery",
+   "C": "Left circumflex marginal branch",
+   "D": "Posterior descending artery"
+  },
+  "correct": "A",
+  "explanation": "Atherosclerosis most often affects the proximal LAD, followed by the RCA and then the LCx. The other listed segments are less common sites."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Coronary Artery Disease: Risk Factors & Pathophysiology",
+  "q": "Which plaque feature most increases the risk of rupture and acute coronary thrombosis?",
+  "options": {
+   "A": "Thick fibrous cap with small lipid core",
+   "B": "Extensive dense calcification",
+   "C": "Thin fibrous cap over a large lipid core",
+   "D": "Complete luminal obstruction by fibrous tissue"
+  },
+  "correct": "C",
+  "explanation": "Vulnerable plaques have a thin fibrous cap, a large lipid-rich necrotic core and heavy inflammation. Stable, calcified or fibrotic plaques rupture less often."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Stable Angina: Diagnosis & Medical Management",
+  "q": "A 62-year-old man has substernal pressure on climbing stairs that resolves within 5 minutes of rest. Resting ECG is normal and he can walk on a treadmill. What is the most appropriate next test?",
+  "options": {
+   "A": "Urgent coronary angiography",
+   "B": "Dobutamine stress echocardiography",
+   "C": "Exercise treadmill ECG",
+   "D": "CT pulmonary angiography"
+  },
+  "correct": "C",
+  "explanation": "Exercise ECG stress testing is the initial test for patients with an intermediate pretest probability, a normal baseline ECG and the ability to exercise. Pharmacologic stress is reserved for those unable to exercise."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Stable Angina: Diagnosis & Medical Management",
+  "q": "A 64-year-old man with stable angina has a prior MI and EF of 40%. Heart rate is 88/min and BP is 130/80 mmHg. Which is the most appropriate initial antianginal agent?",
+  "options": {
+   "A": "Metoprolol succinate",
+   "B": "Isosorbide mononitrate",
+   "C": "Ranolazine",
+   "D": "Nifedipine"
+  },
+  "correct": "A",
+  "explanation": "Beta-blockers are first-line for angina with prior MI or reduced EF, reducing symptoms and improving outcomes. Short-acting dihydropyridines can cause reflex tachycardia, and nitrates and ranolazine are add-ons."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Stable Angina: Diagnosis & Medical Management",
+  "q": "A 60-year-old man with stable angina takes isosorbide mononitrate. He asks about using sildenafil for erectile dysfunction. What is the main risk of combining them?",
+  "options": {
+   "A": "QT prolongation",
+   "B": "Severe hypotension",
+   "C": "Hyperkalemia",
+   "D": "Bronchospasm"
+  },
+  "correct": "B",
+  "explanation": "Nitrates and PDE-5 inhibitors both increase cGMP, causing profound vasodilation and life-threatening hypotension. The combination is contraindicated."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Heart Failure: Basic CHF Diagnosis & Classification",
+  "q": "A 68-year-old man has dyspnea, orthopnea, bibasilar crackles, an S3, elevated JVP and leg edema. BNP is markedly elevated. Which test best determines the type of heart failure?",
+  "options": {
+   "A": "Transthoracic echocardiography",
+   "B": "Coronary angiography",
+   "C": "V/Q scan",
+   "D": "Chest CT"
+  },
+  "correct": "A",
+  "explanation": "Echocardiography measures LVEF and distinguishes HFrEF from HFpEF and shows valvular and structural causes. BNP supports the diagnosis but cannot classify it."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Heart Failure: Basic CHF Diagnosis & Classification",
+  "q": "A 70-year-old woman with known heart failure is comfortable at rest but gets short of breath walking 50 meters on level ground. What is her NYHA functional class?",
+  "options": {
+   "A": "Class I",
+   "B": "Class II",
+   "C": "Class III",
+   "D": "Class IV"
+  },
+  "correct": "C",
+  "explanation": "NYHA III means comfort at rest with marked limitation, as symptoms occur with less-than-ordinary activity. Class II has slight limitation and class IV has symptoms at rest."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Heart Failure: Basic CHF Diagnosis & Classification",
+  "q": "A 58-year-old man had an anterior MI 6 months ago. He has no symptoms, but echocardiography shows an EF of 30%. What is his ACC/AHA heart failure stage?",
+  "options": {
+   "A": "Stage A",
+   "B": "Stage B",
+   "C": "Stage C",
+   "D": "Stage D"
+  },
+  "correct": "B",
+  "explanation": "Stage B is structural heart disease (such as reduced EF or prior MI) without current or past symptoms. Stage A is risk factors only, and stage C requires symptoms."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "COPD: Diagnosis, Staging & Exacerbation Management",
+  "q": "A 64-year-old man with a 40-pack-year history has chronic productive cough and exertional dyspnea. Which finding confirms COPD?",
+  "options": {
+   "A": "Flattened diaphragms on chest radiograph",
+   "B": "Post-bronchodilator FEV1/FVC of 0.62",
+   "C": "Decreased FVC with normal FEV1/FVC",
+   "D": "A 15% rise in FEV1 after bronchodilator"
+  },
+  "correct": "B",
+  "explanation": "COPD requires persistent airflow obstruction, defined as post-bronchodilator FEV1/FVC below 0.70. Radiographic changes are supportive but not diagnostic."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "COPD: Diagnosis, Staging & Exacerbation Management",
+  "q": "A 70-year-old man with COPD is admitted with an exacerbation, with wheeze, purulent sputum and SpO2 of 84% on room air. Oxygen is started. What is the appropriate target oxygen saturation?",
+  "options": {
+   "A": "88-92%",
+   "B": "80-84%",
+   "C": "93-95%",
+   "D": "98-100%"
+  },
+  "correct": "A",
+  "explanation": "In COPD exacerbation, controlled oxygen to an SpO2 of 88-92% avoids hypoxemia while limiting CO2 retention. Higher targets risk hypercapnia."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "COPD: Diagnosis, Staging & Exacerbation Management",
+  "q": "A 68-year-old man with severe COPD has PaO2 of 52 mmHg at rest on room air, with peripheral edema and cor pulmonale. Which intervention prolongs his survival?",
+  "options": {
+   "A": "Inhaled corticosteroid",
+   "B": "Long-term oxygen therapy for more than 15 hours daily",
+   "C": "Oral theophylline",
+   "D": "Long-acting beta agonist"
+  },
+  "correct": "B",
+  "explanation": "Long-term oxygen improves survival in COPD with resting PaO2 <=55 mmHg or cor pulmonale. Inhaled therapies reduce symptoms and exacerbations but not mortality in this setting."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Asthma: Diagnosis, Severity Classification & Management",
+  "q": "A 20-year-old woman has episodic wheeze and nocturnal cough triggered by cold air and exercise. Office spirometry is normal. Which test best supports the diagnosis?",
+  "options": {
+   "A": "Methacholine challenge test",
+   "B": "DLCO",
+   "C": "Alpha-1 antitrypsin level",
+   "D": "High-resolution chest CT"
+  },
+  "correct": "A",
+  "explanation": "When spirometry is normal, bronchial hyperresponsiveness on methacholine challenge supports asthma, and it has high negative predictive value. The others do not test for it."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Asthma: Diagnosis, Severity Classification & Management",
+  "q": "A 25-year-old man has cough and wheeze 4 days per week and nighttime awakenings 3 times per month. He uses albuterol 4 days per week with no limitation of activity. How is his asthma classified?",
+  "options": {
+   "A": "Intermittent",
+   "B": "Mild persistent",
+   "C": "Moderate persistent",
+   "D": "Severe persistent"
+  },
+  "correct": "B",
+  "explanation": "Symptoms more than 2 days per week but not daily, with 3-4 nighttime awakenings per month, define mild persistent asthma. Intermittent requires 2 or fewer days and nights."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Asthma: Diagnosis, Severity Classification & Management",
+  "q": "A 30-year-old woman with asthma presents with severe wheezing and dyspnea, speaking in short phrases. Which is the most appropriate first-line treatment?",
+  "options": {
+   "A": "IV aminophylline",
+   "B": "IV magnesium sulfate",
+   "C": "Subcutaneous epinephrine",
+   "D": "Inhaled albuterol"
+  },
+  "correct": "D",
+  "explanation": "Repeated inhaled short-acting beta agonists are the first-line treatment, with systemic corticosteroids added early. Magnesium is for refractory cases, and theophylline is not recommended."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Community-Acquired Pneumonia: Diagnosis & Treatment",
+  "q": "A healthy 30-year-old man with no comorbidities and no recent antibiotic use has fever, productive cough and lobar consolidation. He is stable and treated as an outpatient. Which is the most appropriate therapy?",
+  "options": {
+   "A": "Amoxicillin",
+   "B": "Vancomycin plus piperacillin-tazobactam",
+   "C": "Ceftriaxone plus azithromycin IV",
+   "D": "Levofloxacin"
+  },
+  "correct": "A",
+  "explanation": "Amoxicillin (or doxycycline) is recommended for healthy outpatients with CAP. Fluoroquinolones are reserved for those with comorbidities, and broad IV regimens are not needed."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Community-Acquired Pneumonia: Diagnosis & Treatment",
+  "q": "A 58-year-old smoker returns from a hotel stay with fever, watery diarrhea, confusion and a lobar infiltrate. Sodium is 128 mEq/L. Which test is most useful for diagnosis?",
+  "options": {
+   "A": "Sputum Gram stain",
+   "B": "Urinary Legionella antigen",
+   "C": "Cold agglutinin titer",
+   "D": "Blood culture only"
+  },
+  "correct": "B",
+  "explanation": "Hyponatremia, GI symptoms and neurologic findings suggest Legionella, best detected by urinary antigen. Gram stain shows few organisms because Legionella stains poorly."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Community-Acquired Pneumonia: Diagnosis & Treatment",
+  "q": "A 66-year-old man with pneumonia has persistent fever after 4 days of antibiotics. Chest imaging shows a large pleural effusion. Thoracentesis shows pH 7.0, low glucose and elevated LDH. What is the next best step?",
+  "options": {
+   "A": "Continue antibiotics only",
+   "B": "Repeat thoracentesis in 1 week",
+   "C": "Chest tube drainage",
+   "D": "Diuretic therapy"
+  },
+  "correct": "C",
+  "explanation": "Pleural fluid pH below 7.2 indicates a complicated effusion or empyema requiring drainage with a chest tube plus antibiotics. Antibiotics alone do not clear loculated infected fluid."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Urinary Tract Infection: Uncomplicated & Complicated",
+  "q": "A 24-year-old nonpregnant woman has 2 days of dysuria and frequency without fever or flank pain. Urinalysis shows pyuria and nitrites. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Ciprofloxacin for 14 days",
+   "B": "IV ceftriaxone",
+   "C": "Nitrofurantoin for 5 days",
+   "D": "Amoxicillin-clavulanate for 14 days"
+  },
+  "correct": "C",
+  "explanation": "Nitrofurantoin for 5 days is a first-line option for uncomplicated cystitis. Fluoroquinolones should be avoided because of adverse effects and resistance."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Urinary Tract Infection: Uncomplicated & Complicated",
+  "q": "A 26-year-old woman at 10 weeks of gestation has a routine urine culture growing more than 100,000 CFU/mL of E. coli. She has no symptoms. What is the most appropriate management?",
+  "options": {
+   "A": "Treat with cephalexin",
+   "B": "Ciprofloxacin for 3 days",
+   "C": "No treatment, repeat culture at 28 weeks",
+   "D": "No treatment or follow-up"
+  },
+  "correct": "A",
+  "explanation": "Asymptomatic bacteriuria in pregnancy should be treated because it can progress to pyelonephritis. Fluoroquinolones are avoided in pregnancy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Urinary Tract Infection: Uncomplicated & Complicated",
+  "q": "A 78-year-old woman with a chronic indwelling urinary catheter has no fever or urinary symptoms. Routine urine culture grows more than 100,000 CFU/mL of E. coli. What is the best management?",
+  "options": {
+   "A": "Ciprofloxacin for 7 days",
+   "B": "IV ceftriaxone",
+   "C": "No antibiotic treatment",
+   "D": "Daily nitrofurantoin prophylaxis"
+  },
+  "correct": "C",
+  "explanation": "Asymptomatic bacteriuria in catheterized patients should not be treated, because treatment promotes resistance without benefit. Screening is also not recommended."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Pyelonephritis: Diagnosis & Treatment",
+  "q": "A 25-year-old woman has fever, flank pain, vomiting and costovertebral angle tenderness. Which urinalysis finding most strongly indicates upper tract involvement?",
+  "options": {
+   "A": "Nitrite positivity",
+   "B": "White blood cell casts",
+   "C": "Hematuria",
+   "D": "Leukocyte esterase"
+  },
+  "correct": "B",
+  "explanation": "WBC casts form in renal tubules and indicate pyelonephritis. Nitrites, pyuria and hematuria can occur with cystitis."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Pyelonephritis: Diagnosis & Treatment",
+  "q": "A 28-year-old woman at 24 weeks of gestation has fever, flank pain and costovertebral angle tenderness. Which is the most appropriate management?",
+  "options": {
+   "A": "Oral ciprofloxacin as outpatient",
+   "B": "Oral nitrofurantoin for 7 days",
+   "C": "Single-dose fosfomycin",
+   "D": "Hospitalization with IV ceftriaxone"
+  },
+  "correct": "D",
+  "explanation": "Pyelonephritis in pregnancy requires hospitalization and IV antibiotics such as ceftriaxone, because of the risk of sepsis and preterm labor. Nitrofurantoin and fosfomycin do not reach renal tissue adequately."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Pyelonephritis: Diagnosis & Treatment",
+  "q": "A 55-year-old woman with poorly controlled diabetes has severe pyelonephritis with sepsis. CT shows gas within the renal parenchyma. What is the most likely diagnosis?",
+  "options": {
+   "A": "Xanthogranulomatous pyelonephritis",
+   "B": "Renal papillary necrosis",
+   "C": "Perinephric abscess",
+   "D": "Emphysematous pyelonephritis"
+  },
+  "correct": "D",
+  "explanation": "Gas in the renal parenchyma in a diabetic patient indicates emphysematous pyelonephritis, usually from E. coli. Xanthogranulomatous disease involves staghorn calculi and a destroyed kidney."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Iron Deficiency Anemia: Diagnosis & Treatment",
+  "q": "A 32-year-old woman with heavy menses has fatigue, Hb of 8.9 g/dL and MCV of 70 fL. Which iron study pattern is expected?",
+  "options": {
+   "A": "Low ferritin, high TIBC, low serum iron",
+   "B": "High ferritin, low TIBC, low serum iron",
+   "C": "High ferritin, normal TIBC, high serum iron",
+   "D": "Low ferritin, low TIBC, high serum iron"
+  },
+  "correct": "A",
+  "explanation": "Iron deficiency causes low ferritin, low serum iron, and compensatory high TIBC. High ferritin with low TIBC suggests anemia of chronic disease."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Iron Deficiency Anemia: Diagnosis & Treatment",
+  "q": "A 62-year-old man has iron deficiency anemia with Hb of 9 g/dL and ferritin of 8 ng/mL. He has no overt bleeding. What is the most appropriate next step?",
+  "options": {
+   "A": "Bone marrow biopsy",
+   "B": "Upper and lower GI endoscopic evaluation",
+   "C": "Repeat CBC in 6 months",
+   "D": "Hemoglobin electrophoresis"
+  },
+  "correct": "B",
+  "explanation": "In adult men and postmenopausal women, iron deficiency requires evaluation for GI blood loss, including colorectal cancer, with endoscopy and colonoscopy. Replacing iron alone misses the underlying cause."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Iron Deficiency Anemia: Diagnosis & Treatment",
+  "q": "A 60-year-old woman with rheumatoid arthritis has a microcytic anemia with ferritin of 350 ng/mL and low TIBC. What is the underlying mechanism?",
+  "options": {
+   "A": "Increased hepcidin blocking iron release",
+   "B": "Impaired heme synthesis from lead",
+   "C": "Reduced dietary iron intake",
+   "D": "Chronic gastrointestinal blood loss"
+  },
+  "correct": "A",
+  "explanation": "Inflammation raises hepcidin, which traps iron in macrophages and limits absorption, producing anemia of chronic disease. Iron deficiency would show low ferritin and high TIBC."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Vitamin B12 & Folate Deficiency Anemia",
+  "q": "A 65-year-old woman has macrocytic anemia, hypersegmented neutrophils, paresthesias and loss of vibration sense. What is the most likely underlying mechanism?",
+  "options": {
+   "A": "Autoantibodies against intrinsic factor",
+   "B": "Dietary folate deficiency",
+   "C": "Defective iron absorption",
+   "D": "Bone marrow aplasia"
+  },
+  "correct": "A",
+  "explanation": "Pernicious anemia results from autoimmune destruction of parietal cells and intrinsic factor, impairing B12 absorption. Folate deficiency does not cause neurologic findings."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Vitamin B12 & Folate Deficiency Anemia",
+  "q": "A 50-year-old man with alcohol use disorder has macrocytic anemia and a poor diet, without neurologic findings. Which laboratory pattern is expected in folate deficiency?",
+  "options": {
+   "A": "Elevated MMA and elevated homocysteine",
+   "B": "Elevated MMA and normal homocysteine",
+   "C": "Normal MMA and elevated homocysteine",
+   "D": "Normal MMA and normal homocysteine"
+  },
+  "correct": "C",
+  "explanation": "Folate deficiency raises homocysteine but not MMA, whereas B12 deficiency raises both. Normal MMA with elevated homocysteine therefore points to folate."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Vitamin B12 & Folate Deficiency Anemia",
+  "q": "A 70-year-old man has B12 deficiency with macrocytic anemia, glossitis and numbness of the feet with impaired proprioception. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Oral folic acid alone",
+   "B": "Oral ferrous sulfate",
+   "C": "Parenteral cyanocobalamin",
+   "D": "Erythropoietin"
+  },
+  "correct": "C",
+  "explanation": "Parenteral cyanocobalamin treats B12 deficiency and prevents neurologic progression. Folic acid alone can correct the anemia while neurologic damage worsens."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hypothyroidism: Diagnosis & Levothyroxine Therapy",
+  "q": "A 45-year-old woman has fatigue, cold intolerance and constipation. TSH is 18 mIU/L with low free T4. Which test best identifies the most likely cause?",
+  "options": {
+   "A": "Anti-TSH receptor antibodies",
+   "B": "Anti-thyroid peroxidase antibodies",
+   "C": "Radioactive iodine uptake scan",
+   "D": "Serum thyroglobulin"
+  },
+  "correct": "B",
+  "explanation": "Hashimoto thyroiditis is the most common cause of hypothyroidism in iodine-sufficient regions and is indicated by anti-TPO antibodies. TSH receptor antibodies are found in Graves disease."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hypothyroidism: Diagnosis & Levothyroxine Therapy",
+  "q": "A 50-year-old woman on stable levothyroxine has rising TSH after starting ferrous sulfate and calcium. What is the most likely explanation?",
+  "options": {
+   "A": "Reduced levothyroxine absorption",
+   "B": "Increased hepatic metabolism",
+   "C": "Increased thyroid hormone binding globulin",
+   "D": "Thyroid autoimmunity worsening"
+  },
+  "correct": "A",
+  "explanation": "Iron and calcium bind levothyroxine in the gut, reducing absorption. Levothyroxine should be taken on an empty stomach and separated by about 4 hours."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hypothyroidism: Diagnosis & Levothyroxine Therapy",
+  "q": "A 78-year-old woman is brought in during winter with confusion, temperature of 34 C, bradycardia, hypotension and sodium of 120 mEq/L. TSH is markedly elevated. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral levothyroxine alone",
+   "B": "IV levothyroxine plus IV hydrocortisone",
+   "C": "Passive rewarming only",
+   "D": "Oral methimazole"
+  },
+  "correct": "B",
+  "explanation": "Myxedema coma requires IV levothyroxine, with stress-dose hydrocortisone to cover possible adrenal insufficiency. Oral absorption is unreliable in this state."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hyperthyroidism: Graves' Disease & Toxic Nodular Goiter",
+  "q": "A 30-year-old woman has weight loss, heat intolerance, diffuse goiter, exophthalmos and pretibial myxedema. What is the underlying mechanism?",
+  "options": {
+   "A": "Antibodies stimulating the TSH receptor",
+   "B": "Autonomous thyroid nodule",
+   "C": "Antibodies destroying thyroid peroxidase",
+   "D": "Pituitary TSH-secreting adenoma"
+  },
+  "correct": "A",
+  "explanation": "Graves disease is caused by TSH receptor-stimulating IgG antibodies. A toxic nodule would not produce ophthalmopathy or dermopathy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hyperthyroidism: Graves' Disease & Toxic Nodular Goiter",
+  "q": "A 65-year-old woman has palpitations, weight loss and a palpable thyroid nodule. TSH is suppressed and free T4 is elevated. Which radioactive iodine uptake pattern is expected?",
+  "options": {
+   "A": "Diffusely increased uptake",
+   "B": "Absent uptake",
+   "C": "Focal uptake in the nodule with suppression elsewhere",
+   "D": "Patchy low uptake"
+  },
+  "correct": "C",
+  "explanation": "A toxic adenoma shows focal uptake in the autonomous nodule while the rest of the gland is suppressed. Diffuse uptake is seen in Graves, and low uptake in thyroiditis."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Hyperthyroidism: Graves' Disease & Toxic Nodular Goiter",
+  "q": "A 27-year-old woman at 8 weeks of gestation is diagnosed with Graves disease and needs antithyroid therapy. Which is the preferred drug?",
+  "options": {
+   "A": "Methimazole",
+   "B": "Radioactive iodine ablation",
+   "C": "Propylthiouracil",
+   "D": "Total thyroidectomy"
+  },
+  "correct": "C",
+  "explanation": "PTU is preferred in the first trimester because methimazole is associated with teratogenicity. Radioactive iodine is contraindicated in pregnancy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "GERD: Diagnosis, Lifestyle Modifications & PPIs",
+  "q": "A 40-year-old man has postprandial heartburn and regurgitation twice weekly relieved by antacids, without alarm features. What is the most appropriate next step?",
+  "options": {
+   "A": "Upper endoscopy",
+   "B": "Nissen fundoplication",
+   "C": "H. pylori stool antigen",
+   "D": "Lifestyle modification and an 8-week trial of daily PPI"
+  },
+  "correct": "D",
+  "explanation": "Typical GERD without alarm features is managed with lifestyle changes and an empiric PPI trial. Endoscopy is for alarm features or treatment failure."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "GERD: Diagnosis, Lifestyle Modifications & PPIs",
+  "q": "A 55-year-old man with long-standing GERD has had 3 months of progressive dysphagia and 5 kg weight loss. What is the next best step?",
+  "options": {
+   "A": "Increase the PPI dose and observe",
+   "B": "Upper endoscopy",
+   "C": "24-hour pH monitoring",
+   "D": "Trial of an H2 blocker"
+  },
+  "correct": "B",
+  "explanation": "Dysphagia and weight loss are alarm features requiring prompt endoscopy to exclude malignancy or stricture. Empiric therapy would delay the diagnosis."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "GERD: Diagnosis, Lifestyle Modifications & PPIs",
+  "q": "A 58-year-old man with long-standing GERD undergoes endoscopy. Biopsy shows intestinal metaplasia with goblet cells in the distal esophagus. He is at increased risk of which malignancy?",
+  "options": {
+   "A": "Esophageal squamous cell carcinoma",
+   "B": "Esophageal adenocarcinoma",
+   "C": "Gastric lymphoma",
+   "D": "Esophageal leiomyosarcoma"
+  },
+  "correct": "B",
+  "explanation": "Barrett esophagus is intestinal metaplasia from chronic reflux and predisposes to esophageal adenocarcinoma. Squamous cell carcinoma is associated with smoking and alcohol."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Peptic Ulcer Disease: H. pylori & NSAID-Induced",
+  "q": "A 45-year-old woman with a duodenal ulcer and H. pylori infection has a severe penicillin allergy and previously took a macrolide. Which regimen is most appropriate?",
+  "options": {
+   "A": "PPI, clarithromycin and amoxicillin",
+   "B": "PPI, bismuth, tetracycline and metronidazole",
+   "C": "PPI, levofloxacin and amoxicillin",
+   "D": "PPI monotherapy for 8 weeks"
+  },
+  "correct": "B",
+  "explanation": "Bismuth quadruple therapy avoids both penicillin and macrolides and is a preferred first-line regimen. The others contain amoxicillin, or fail to eradicate H. pylori."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Peptic Ulcer Disease: H. pylori & NSAID-Induced",
+  "q": "A 60-year-old man taking naproxen for osteoarthritis develops epigastric pain, and endoscopy shows a gastric ulcer. How do NSAIDs cause this injury?",
+  "options": {
+   "A": "Increased gastrin secretion",
+   "B": "Stimulation of parietal cell histamine receptors",
+   "C": "Decreased protective prostaglandins through COX-1 inhibition",
+   "D": "Direct infection of gastric mucosa"
+  },
+  "correct": "C",
+  "explanation": "COX-1 inhibition reduces prostaglandins, which lowers mucus and bicarbonate secretion and mucosal blood flow. Stopping the NSAID and giving a PPI is the treatment."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Peptic Ulcer Disease: H. pylori & NSAID-Induced",
+  "q": "A 62-year-old man with known duodenal ulcer disease has sudden severe epigastric pain. He has a rigid abdomen and BP of 85/50 mmHg, and upright chest radiograph shows free air under the diaphragm. What is the next best step?",
+  "options": {
+   "A": "Urgent upper endoscopy with clipping",
+   "B": "HIDA scan",
+   "C": "Fluid resuscitation and emergency surgical repair",
+   "D": "Oral PPI and observation"
+  },
+  "correct": "C",
+  "explanation": "Free air with peritonitis indicates perforation, requiring resuscitation, IV antibiotics and surgical repair. Endoscopy insufflates air and does not close a perforation."
+ }
+]

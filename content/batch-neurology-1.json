@@ -1,0 +1,652 @@
+[
+ {
+  "specialty": "Neurology",
+  "topic": "Neurological Examination: Mental Status, Cranial Nerves, Motor, Sensory, Reflexes",
+  "q": "A 45-year-old man has neck pain radiating to the lateral forearm and thumb. Examination shows weak wrist extension and a diminished brachioradialis reflex. Which nerve root is most likely compressed?",
+  "options": {
+   "A": "C5",
+   "B": "C6",
+   "C": "C7",
+   "D": "C8"
+  },
+  "correct": "B",
+  "explanation": "C6 supplies wrist extension, the brachioradialis/biceps reflexes, and sensation of the thumb. C7 radiculopathy would reduce the triceps reflex and affect the middle finger."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neurological Examination: Mental Status, Cranial Nerves, Motor, Sensory, Reflexes",
+  "q": "A 50-year-old man has left-sided hearing loss. A 512-Hz tuning fork placed on the vertex is heard louder in the left ear, and on the left side bone conduction is louder than air conduction. What is the most likely finding?",
+  "options": {
+   "A": "Left sensorineural hearing loss",
+   "B": "Right conductive hearing loss",
+   "C": "Left conductive hearing loss",
+   "D": "Right sensorineural hearing loss"
+  },
+  "correct": "C",
+  "explanation": "In conductive loss Weber lateralizes to the affected ear and Rinne is abnormal (BC > AC). In sensorineural loss Weber lateralizes to the normal ear and Rinne remains normal."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Localization of Lesions: Cortex, Capsule, Brainstem, Cerebellum, SC, PNS",
+  "q": "A 66-year-old man has sudden weakness of the right face, arm, and leg that are equally affected. He has no aphasia, neglect, visual field defect, or sensory loss. Where is the lesion most likely located?",
+  "options": {
+   "A": "Posterior limb of the left internal capsule",
+   "B": "Left MCA cortical territory",
+   "C": "Left medial frontal cortex",
+   "D": "Right cerebellar hemisphere"
+  },
+  "correct": "A",
+  "explanation": "Dense, equal face-arm-leg weakness without cortical signs indicates a small lesion where motor fibers are tightly packed, such as the internal capsule (lacunar pure motor stroke). Cortical lesions typically produce aphasia, neglect, or unequal weakness."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Localization of Lesions: Cortex, Capsule, Brainstem, Cerebellum, SC, PNS",
+  "q": "A 30-year-old man is stabbed in the back, injuring the right half of the spinal cord at T8. Which finding is expected?",
+  "options": {
+   "A": "Loss of pain and temperature on the right below the lesion",
+   "B": "Loss of vibration sense on the left below the lesion",
+   "C": "Flaccid paralysis of the left leg",
+   "D": "Loss of pain and temperature sensation on the left below the level of the lesion"
+  },
+  "correct": "D",
+  "explanation": "Brown-Sequard syndrome causes ipsilateral weakness and loss of proprioception/vibration, and contralateral loss of pain and temperature since spinothalamic fibers cross near their level of entry."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Localization of Lesions: Cortex, Capsule, Brainstem, Cerebellum, SC, PNS",
+  "q": "A 55-year-old man with chronic alcohol use has a wide-based, staggering gait and cannot tandem walk. Finger-to-nose and heel-to-shin testing are normal, and there is no nystagmus. Which structure is most likely affected?",
+  "options": {
+   "A": "Cerebellar hemisphere",
+   "B": "Cerebellar vermis",
+   "C": "Dorsal columns",
+   "D": "Posterior limb of internal capsule"
+  },
+  "correct": "B",
+  "explanation": "Truncal and gait ataxia with preserved limb coordination localizes to the midline vermis (alcohol-related degeneration of the anterior vermis). Hemispheric lesions cause ipsilateral limb dysmetria. Dorsal column loss would produce a positive Romberg with impaired position sense."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Acute Ischemic Stroke: Vascular Territories & NIHSS",
+  "q": "A 60-year-old man has sudden vertigo, hoarseness, and dysphagia. Examination shows right Horner syndrome, loss of pain and temperature on the right face, and loss of pain and temperature on the left body. Which artery is most likely occluded?",
+  "options": {
+   "A": "Right anterior inferior cerebellar artery",
+   "B": "Basilar artery",
+   "C": "Right posterior inferior cerebellar artery (or vertebral artery)",
+   "D": "Right posterior cerebral artery"
+  },
+  "correct": "C",
+  "explanation": "This is lateral medullary (Wallenberg) syndrome from PICA or vertebral artery occlusion. AICA occlusion causes a lateral pontine syndrome with facial paralysis and hearing loss."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Acute Ischemic Stroke: Vascular Territories & NIHSS",
+  "q": "A 72-year-old woman has sudden left leg weakness greater than arm weakness, with abulia and urinary incontinence. Face and speech are normal. Which artery is most likely involved?",
+  "options": {
+   "A": "Right middle cerebral artery",
+   "B": "Right anterior cerebral artery",
+   "C": "Right posterior cerebral artery",
+   "D": "Right lenticulostriate branches"
+  },
+  "correct": "B",
+  "explanation": "ACA supplies the medial frontal and parietal lobes, which carry the leg motor/sensory areas and frontal-lobe functions (abulia, incontinence). MCA strokes produce face/arm greater than leg weakness."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Acute Ischemic Stroke: Vascular Territories & NIHSS",
+  "q": "Which statement about the National Institutes of Health Stroke Scale (NIHSS) is correct?",
+  "options": {
+   "A": "Scores range from 0 to 100, with higher scores indicating a milder stroke",
+   "B": "Scores range from 0 to 15, with higher scores indicating a more severe stroke",
+   "C": "It is scored only from CT findings",
+   "D": "Scores range from 0 to 42, with higher scores indicating a more severe stroke"
+  },
+  "correct": "D",
+  "explanation": "The NIHSS is a bedside 15-item clinical score from 0 to 42; higher scores indicate greater severity and predict outcome and large vessel occlusion. It is not based on imaging."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Stroke Management: tPA Criteria, Thrombectomy Window & Secondary Prevention",
+  "q": "A 68-year-old man presents 90 minutes after sudden left hemiparesis and slurred speech. CT head shows no hemorrhage. Which history is an absolute contraindication to IV alteplase?",
+  "options": {
+   "A": "Blood pressure of 175/95 mmHg",
+   "B": "Age of 82 years",
+   "C": "Apixaban taken 12 hours ago",
+   "D": "Ischemic stroke 8 months ago"
+  },
+  "correct": "C",
+  "explanation": "A DOAC dose within the previous 48 hours (with normal renal function) precludes thrombolysis. BP below 185/110, age over 80 within the 3-hour window, and stroke more than 3 months ago are not contraindications."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Stroke Management: tPA Criteria, Thrombectomy Window & Secondary Prevention",
+  "q": "A 70-year-old woman has right hemiparesis and aphasia, last known well 10 hours ago. NIHSS is 16. CT shows no hemorrhage and a small early infarct; CT angiography shows left M1 occlusion, and perfusion imaging shows a large salvageable penumbra. What is the best next step?",
+  "options": {
+   "A": "Mechanical thrombectomy",
+   "B": "IV alteplase",
+   "C": "Aspirin and observation",
+   "D": "IV heparin infusion"
+  },
+  "correct": "A",
+  "explanation": "Thrombectomy is indicated for large vessel occlusion up to 24 hours in patients selected by perfusion or MRI mismatch (DAWN/DEFUSE-3). She is outside the window for IV thrombolysis (4.5 hours)."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Stroke Management: tPA Criteria, Thrombectomy Window & Secondary Prevention",
+  "q": "A 66-year-old man with newly diagnosed atrial fibrillation has a cardioembolic ischemic stroke. Which is the best long-term secondary prevention strategy?",
+  "options": {
+   "A": "Aspirin alone",
+   "B": "Clopidogrel alone",
+   "C": "Aspirin plus clopidogrel indefinitely",
+   "D": "Oral anticoagulation with a DOAC such as apixaban"
+  },
+  "correct": "D",
+  "explanation": "Cardioembolic stroke from AF is prevented by anticoagulation, with DOACs preferred over warfarin. Antiplatelets are far less effective for this mechanism."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Hemorrhagic Stroke: ICH Score & Hypertension Management",
+  "q": "An 82-year-old man has an acute intracerebral hemorrhage. GCS is 14, hematoma volume is 35 mL, there is intraventricular extension, and the hemorrhage is supratentorial. What is his ICH score?",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  },
+  "correct": "C",
+  "explanation": "One point each for age 80 or older, volume 30 mL or more, and IVH; GCS 13-15 and supratentorial location score 0. Total is 3."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Hemorrhagic Stroke: ICH Score & Hypertension Management",
+  "q": "A 60-year-old man has an acute spontaneous intracerebral hemorrhage with BP 220/120 mmHg. Which approach is recommended?",
+  "options": {
+   "A": "Lower SBP promptly to a target around 130-150 mmHg with IV nicardipine or labetalol",
+   "B": "Permissive hypertension up to 220 mmHg",
+   "C": "Lower SBP below 100 mmHg within 1 hour",
+   "D": "Withhold all antihypertensives for 48 hours"
+  },
+  "correct": "A",
+  "explanation": "Acute BP lowering to about 130-150 mmHg is safe and reduces hematoma expansion risk; avoiding excessively low SBP prevents hypoperfusion. Permissive hypertension applies to ischemic stroke without thrombolysis."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Hemorrhagic Stroke: ICH Score & Hypertension Management",
+  "q": "A 74-year-old man taking warfarin has an acute intracerebral hemorrhage. INR is 4.2. Which is the best reversal strategy?",
+  "options": {
+   "A": "Fresh frozen plasma alone",
+   "B": "IV four-factor prothrombin complex concentrate plus IV vitamin K",
+   "C": "Protamine sulfate",
+   "D": "Platelet transfusion"
+  },
+  "correct": "B",
+  "explanation": "PCC rapidly corrects the INR with low volume, and vitamin K sustains the correction. FFP is slower and volume-heavy; protamine reverses heparin."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Subarachnoid Hemorrhage: Hunt & Hess Grade, CT Head & Angiography",
+  "q": "A 40-year-old woman has a sudden, severe headache, the worst of her life, that began 2 hours ago, with neck stiffness. Neurologic examination is normal. What is the best next step?",
+  "options": {
+   "A": "Lumbar puncture",
+   "B": "MRI brain with gadolinium",
+   "C": "Noncontrast CT of the head",
+   "D": "EEG"
+  },
+  "correct": "C",
+  "explanation": "Noncontrast CT is the first test for suspected SAH and is highly sensitive within 6 hours of onset. LP is reserved for a negative CT when suspicion remains."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Subarachnoid Hemorrhage: Hunt & Hess Grade, CT Head & Angiography",
+  "q": "A 52-year-old woman with SAH is drowsy and confused with a mild focal deficit. Which Hunt and Hess grade fits best?",
+  "options": {
+   "A": "Grade 1",
+   "B": "Grade 2",
+   "C": "Grade 5",
+   "D": "Grade 3"
+  },
+  "correct": "D",
+  "explanation": "Grade 3 is drowsiness, confusion, or mild focal deficit. Grade 2 is moderate-severe headache with nuchal rigidity and at most cranial nerve palsy; grade 5 is coma."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Subarachnoid Hemorrhage: Hunt & Hess Grade, CT Head & Angiography",
+  "q": "A 55-year-old man is diagnosed with aneurysmal SAH. Which medication reduces the risk of poor outcome from delayed cerebral ischemia?",
+  "options": {
+   "A": "Oral nimodipine",
+   "B": "Intravenous mannitol",
+   "C": "Aspirin",
+   "D": "Prophylactic IV phenytoin"
+  },
+  "correct": "A",
+  "explanation": "Nimodipine, a calcium channel blocker, improves outcomes after aneurysmal SAH by reducing delayed ischemic deficits from vasospasm. Antiplatelets are avoided due to rebleeding risk."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Transient Ischemic Attack: ABCD2 Score & Dual Antiplatelet",
+  "q": "A 72-year-old diabetic man has 20 minutes of slurred speech without weakness. BP is 150/90 mmHg. What is his ABCD2 score?",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "6"
+  },
+  "correct": "C",
+  "explanation": "Age 60 or older (1), BP 140/90 or higher (1), speech disturbance without weakness (1), duration 10-59 minutes (1), diabetes (1) gives 5."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Transient Ischemic Attack: ABCD2 Score & Dual Antiplatelet",
+  "q": "A 60-year-old woman has a TIA with ABCD2 score of 5. She has no contraindication to antiplatelets and no cause requiring anticoagulation. What is the best treatment?",
+  "options": {
+   "A": "Aspirin alone lifelong without other therapy",
+   "B": "Aspirin plus clopidogrel for 21 days, then single antiplatelet therapy",
+   "C": "Warfarin with INR target 2-3",
+   "D": "Aspirin plus clopidogrel indefinitely"
+  },
+  "correct": "B",
+  "explanation": "Short-term dual antiplatelet therapy started within 24 hours reduces early recurrent stroke in high-risk TIA (CHANCE/POINT). Longer duration increases bleeding without added benefit."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Transient Ischemic Attack: ABCD2 Score & Dual Antiplatelet",
+  "q": "A 64-year-old man has 30 minutes of left hand weakness that resolved fully. MRI shows restricted diffusion in the right precentral gyrus. What is the most accurate diagnosis?",
+  "options": {
+   "A": "Transient ischemic attack",
+   "B": "Migraine with aura",
+   "C": "Focal seizure with Todd paralysis",
+   "D": "Ischemic stroke"
+  },
+  "correct": "D",
+  "explanation": "By the tissue-based definition, a TIA has no acute infarct on imaging. Restricted diffusion indicates infarction, so this is an ischemic stroke despite resolved symptoms."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cerebral Venous Sinus Thrombosis: D-dimer, MRV & Anticoagulation",
+  "q": "A 26-year-old woman taking oral contraceptives has 5 days of headache, papilledema, and a generalized seizure. Noncontrast CT is unremarkable. Which test is best to confirm the diagnosis?",
+  "options": {
+   "A": "Lumbar puncture",
+   "B": "Digital subtraction angiography of the carotids",
+   "C": "MR venography",
+   "D": "Transcranial Doppler"
+  },
+  "correct": "C",
+  "explanation": "Cerebral venous sinus thrombosis is confirmed with MR or CT venography; noncontrast CT is often normal. LP is not diagnostic and is risky before imaging with papilledema."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cerebral Venous Sinus Thrombosis: D-dimer, MRV & Anticoagulation",
+  "q": "A 30-year-old woman postpartum has cerebral venous sinus thrombosis with a small hemorrhagic venous infarct. What is the best initial treatment?",
+  "options": {
+   "A": "Anticoagulation with heparin",
+   "B": "Aspirin alone",
+   "C": "IV alteplase",
+   "D": "Observation until hemorrhage resolves"
+  },
+  "correct": "A",
+  "explanation": "Anticoagulation (LMWH or UFH) is first-line in CVST, even with hemorrhagic infarction, to promote recanalization and prevent propagation."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cerebral Venous Sinus Thrombosis: D-dimer, MRV & Anticoagulation",
+  "q": "A 28-year-old woman has headache and weakness of both legs. MRI shows bilateral parasagittal hemorrhagic infarcts. Which venous structure is most likely thrombosed?",
+  "options": {
+   "A": "Cavernous sinus",
+   "B": "Superior sagittal sinus",
+   "C": "Sigmoid sinus",
+   "D": "Straight sinus"
+  },
+  "correct": "B",
+  "explanation": "Superior sagittal sinus thrombosis impairs drainage of the parasagittal cortex, producing bilateral leg-predominant deficits and hemorrhagic infarcts. Cavernous sinus thrombosis presents with ophthalmoplegia and proptosis."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Carotid Artery Disease: Endarterectomy vs Stenting Criteria",
+  "q": "A 65-year-old man has a transient episode of right arm weakness. Carotid duplex and CTA show 80% stenosis of the left internal carotid artery. What is the best management?",
+  "options": {
+   "A": "Aspirin alone",
+   "B": "Observation with repeat duplex in 1 year",
+   "C": "Anticoagulation with warfarin only",
+   "D": "Carotid endarterectomy within 2 weeks plus medical therapy"
+  },
+  "correct": "D",
+  "explanation": "Symptomatic carotid stenosis of 70-99% benefits substantially from endarterectomy (NASCET), ideally within 2 weeks of the event."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Carotid Artery Disease: Endarterectomy vs Stenting Criteria",
+  "q": "A 64-year-old man with a recent TIA has 80% symptomatic left ICA stenosis. He had radiation to the neck for laryngeal cancer. Which revascularization is preferred?",
+  "options": {
+   "A": "Carotid artery stenting",
+   "B": "Carotid endarterectomy",
+   "C": "Medical therapy only",
+   "D": "Subclavian-carotid bypass"
+  },
+  "correct": "A",
+  "explanation": "Prior neck radiation (hostile neck) increases surgical risk and favors stenting in symptomatic patients; endarterectomy is otherwise preferred, particularly after age 70."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Carotid Artery Disease: Endarterectomy vs Stenting Criteria",
+  "q": "A 62-year-old man has a TIA. Imaging shows 40% stenosis of the ipsilateral internal carotid artery. What is the best management?",
+  "options": {
+   "A": "Carotid endarterectomy",
+   "B": "Intensive medical therapy with antiplatelet and high-intensity statin",
+   "C": "Carotid stenting",
+   "D": "Anticoagulation for life"
+  },
+  "correct": "B",
+  "explanation": "Revascularization benefits symptomatic patients with 50% or greater stenosis; below 50%, medical therapy alone is recommended."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Epilepsy: Classification \u2014 Focal, Generalized & Unknown Onset",
+  "q": "A 30-year-old man has 1 minute of rhythmic jerking of his left hand while fully awake and able to respond. Which classification is most accurate?",
+  "options": {
+   "A": "Focal impaired awareness seizure",
+   "B": "Generalized tonic-clonic seizure",
+   "C": "Focal aware motor-onset seizure",
+   "D": "Absence seizure"
+  },
+  "correct": "C",
+  "explanation": "Localized motor activity with preserved awareness is a focal aware seizure under the ILAE classification. Impaired awareness or bilateral involvement would change the label."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Epilepsy: Classification \u2014 Focal, Generalized & Unknown Onset",
+  "q": "A 25-year-old man is found by his roommate convulsing with generalized tonic-clonic activity. No one witnessed the onset, and the EEG is normal. How is this seizure best classified?",
+  "options": {
+   "A": "Generalized-onset tonic-clonic seizure",
+   "B": "Unknown-onset tonic-clonic seizure",
+   "C": "Focal to bilateral tonic-clonic seizure",
+   "D": "Focal impaired awareness seizure"
+  },
+  "correct": "B",
+  "explanation": "When onset is not observed or known, the ILAE classification uses unknown onset. Generalized or focal origin cannot be assigned without evidence."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Epilepsy: Classification \u2014 Focal, Generalized & Unknown Onset",
+  "q": "A 22-year-old woman reports a rising epigastric sensation, followed by loss of consciousness and generalized convulsions. How is this seizure classified?",
+  "options": {
+   "A": "Focal to bilateral tonic-clonic seizure",
+   "B": "Generalized tonic-clonic seizure",
+   "C": "Unknown-onset seizure",
+   "D": "Myoclonic seizure"
+  },
+  "correct": "A",
+  "explanation": "The aura (rising epigastric sensation) indicates a focal onset that then spreads to both hemispheres, which is a focal to bilateral tonic-clonic seizure."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Seizure Semiology: Tonic-Clonic, Absence, Myoclonic & Focal with Impaired Awareness",
+  "q": "An 8-year-old girl has brief staring spells lasting about 10 seconds with eyelid fluttering, provoked by hyperventilation. What is the expected EEG finding?",
+  "options": {
+   "A": "Hypsarrhythmia",
+   "B": "Periodic sharp wave complexes",
+   "C": "Focal temporal spikes",
+   "D": "Generalized 3-Hz spike-and-wave discharges"
+  },
+  "correct": "D",
+  "explanation": "Childhood absence epilepsy shows generalized 3-Hz spike-and-wave on EEG. Hypsarrhythmia is seen in infantile spasms."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Seizure Semiology: Tonic-Clonic, Absence, Myoclonic & Focal with Impaired Awareness",
+  "q": "A 16-year-old boy has morning myoclonic jerks and an occasional generalized tonic-clonic seizure after sleep deprivation. Which is the best drug?",
+  "options": {
+   "A": "Carbamazepine",
+   "B": "Valproate",
+   "C": "Phenytoin",
+   "D": "Ethosuximide"
+  },
+  "correct": "B",
+  "explanation": "Juvenile myoclonic epilepsy is treated with valproate (or levetiracetam). Carbamazepine and phenytoin can worsen myoclonic and absence seizures; ethosuximide does not cover tonic-clonic seizures."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Seizure Semiology: Tonic-Clonic, Absence, Myoclonic & Focal with Impaired Awareness",
+  "q": "A 28-year-old woman has episodes of rising epigastric sensation, deja vu, then staring, lip smacking, and automatisms for 90 seconds, followed by confusion. Where does the seizure most likely originate?",
+  "options": {
+   "A": "Mesial temporal lobe",
+   "B": "Occipital lobe",
+   "C": "Primary motor cortex",
+   "D": "Parietal lobe"
+  },
+  "correct": "A",
+  "explanation": "Epigastric aura, deja vu, oral automatisms, and impaired awareness with postictal confusion are characteristic of mesial temporal lobe epilepsy."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Status Epilepticus: Benzodiazepine \u2192 Fosphenytoin \u2192 Propofol",
+  "q": "A 30-year-old man is brought in actively convulsing for 8 minutes. No IV access is available. Which is the best initial treatment?",
+  "options": {
+   "A": "Intravenous phenytoin",
+   "B": "Intravenous propofol infusion",
+   "C": "Intramuscular midazolam",
+   "D": "Oral levetiracetam"
+  },
+  "correct": "C",
+  "explanation": "First-line therapy is a benzodiazepine; IM midazolam is as effective as IV lorazepam when IV access is unavailable (RAMPART)."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Status Epilepticus: Benzodiazepine \u2192 Fosphenytoin \u2192 Propofol",
+  "q": "A 40-year-old woman continues to seize 15 minutes after receiving two adequate doses of IV lorazepam. What is the next best step?",
+  "options": {
+   "A": "IV fosphenytoin loading dose",
+   "B": "Repeat benzodiazepine indefinitely only",
+   "C": "Oral lamotrigine",
+   "D": "IV propofol infusion as the next agent"
+  },
+  "correct": "A",
+  "explanation": "Status epilepticus second-line treatment is an IV antiseizure drug such as fosphenytoin (levetiracetam or valproate are alternatives). Anesthetic infusions such as propofol are reserved for refractory status."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Status Epilepticus: Benzodiazepine \u2192 Fosphenytoin \u2192 Propofol",
+  "q": "A 35-year-old man's convulsions stop after treatment for status epilepticus but he remains comatose 2 hours later. What is the best next step?",
+  "options": {
+   "A": "Discontinue antiseizure medications",
+   "B": "Continuous EEG monitoring",
+   "C": "Lumbar puncture for opening pressure only",
+   "D": "Observe without further testing"
+  },
+  "correct": "B",
+  "explanation": "Persistent unresponsiveness after convulsive status may reflect nonconvulsive status epilepticus, which requires EEG for diagnosis."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Epilepsy Surgery: Pre-surgical Evaluation & Outcomes",
+  "q": "A 32-year-old woman continues to have disabling focal seizures despite adequate trials of two tolerated and appropriately chosen antiseizure drugs. What is the best next step?",
+  "options": {
+   "A": "Add a third antiseizure drug and continue to observe",
+   "B": "Vagus nerve stimulation first without evaluation",
+   "C": "Referral to a comprehensive epilepsy center for presurgical evaluation",
+   "D": "Reassurance and lifestyle modification only"
+  },
+  "correct": "C",
+  "explanation": "Failure of two appropriate drugs defines drug-resistant epilepsy, and these patients should be evaluated for surgery with video-EEG and MRI."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Epilepsy Surgery: Pre-surgical Evaluation & Outcomes",
+  "q": "A 29-year-old man has drug-resistant focal impaired awareness seizures. MRI shows left hippocampal sclerosis concordant with video-EEG findings. Which treatment offers the highest chance of seizure freedom?",
+  "options": {
+   "A": "Anterior temporal lobectomy",
+   "B": "Corpus callosotomy",
+   "C": "Vagus nerve stimulation",
+   "D": "Functional hemispherectomy"
+  },
+  "correct": "A",
+  "explanation": "Resection of a concordant mesial temporal focus gives seizure freedom in about two-thirds of patients, much higher than continued medical therapy. Callosotomy and VNS are palliative."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Epilepsy Surgery: Pre-surgical Evaluation & Outcomes",
+  "q": "Before left temporal lobectomy, a patient undergoes an intracarotid amobarbital (Wada) test. What is its main purpose?",
+  "options": {
+   "A": "To localize the seizure focus",
+   "B": "To measure cerebral blood flow",
+   "C": "To identify cortical dysplasia",
+   "D": "To lateralize language and memory function"
+  },
+  "correct": "D",
+  "explanation": "The Wada test temporarily anesthetizes one hemisphere to determine language dominance and assess contralateral memory reserve before surgery."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Migraine: Pathophysiology, Triptan Use & CGRP Antagonists",
+  "q": "A 24-year-old woman has a scintillating visual disturbance that spreads over 20 minutes and is followed by headache. Which mechanism underlies the aura?",
+  "options": {
+   "A": "Cerebral vasoconstriction causing infarction",
+   "B": "Cortical spreading depression",
+   "C": "Increased intracranial pressure",
+   "D": "Epileptic discharges in the occipital cortex"
+  },
+  "correct": "B",
+  "explanation": "Migraine aura is caused by a slowly propagating wave of neuronal and glial depolarization (cortical spreading depression), not by ischemia or seizure."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Migraine: Pathophysiology, Triptan Use & CGRP Antagonists",
+  "q": "A 52-year-old man with a prior myocardial infarction has an acute migraine attack. Which drug should be avoided?",
+  "options": {
+   "A": "Naproxen",
+   "B": "Ubrogepant",
+   "C": "Sumatriptan",
+   "D": "Metoclopramide"
+  },
+  "correct": "C",
+  "explanation": "Triptans are 5-HT1B/1D agonists causing vasoconstriction and are contraindicated in coronary artery disease. Gepants do not cause vasoconstriction."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Migraine: Pathophysiology, Triptan Use & CGRP Antagonists",
+  "q": "A 34-year-old woman has 8 migraine days per month despite adequate trials of topiramate, propranolol, and amitriptyline. Which preventive therapy is most appropriate?",
+  "options": {
+   "A": "Erenumab",
+   "B": "Daily sumatriptan",
+   "C": "Daily ergotamine",
+   "D": "Daily oxycodone"
+  },
+  "correct": "A",
+  "explanation": "CGRP pathway monoclonal antibodies such as erenumab (CGRP receptor) are indicated after other preventives fail. Daily acute agents and opioids cause medication-overuse headache."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cluster Headache: Suicidal Headache, O2 & Verapamil Prophylaxis",
+  "q": "A 35-year-old male smoker has nightly attacks of severe left periorbital pain lasting 1 hour with tearing, nasal congestion, and ptosis. Which is the best acute treatment?",
+  "options": {
+   "A": "Oral ibuprofen",
+   "B": "Oral sumatriptan",
+   "C": "IV morphine",
+   "D": "High-flow 100% oxygen by non-rebreather mask"
+  },
+  "correct": "D",
+  "explanation": "High-flow oxygen aborts most cluster attacks within minutes. Oral triptans and NSAIDs act too slowly for brief, severe attacks."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cluster Headache: Suicidal Headache, O2 & Verapamil Prophylaxis",
+  "q": "A man with cluster headache is started on verapamil prophylaxis. Which test is most important before and during dose escalation?",
+  "options": {
+   "A": "Electrocardiogram",
+   "B": "Electroencephalogram",
+   "C": "Liver function tests",
+   "D": "Echocardiogram for ejection fraction"
+  },
+  "correct": "A",
+  "explanation": "High-dose verapamil can prolong the PR interval and cause heart block, so ECG is required at baseline and with dose increases."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Idiopathic Intracranial Hypertension (Pseudotumor Cerebri): Papilledema & Acetazolamide",
+  "q": "A 28-year-old obese woman has daily headaches, transient visual obscurations, and pulsatile tinnitus. Fundoscopy shows bilateral papilledema. MRI and MR venography are normal. Lumbar puncture opening pressure is 36 cm H2O with normal CSF composition. What is the diagnosis?",
+  "options": {
+   "A": "Cerebral venous sinus thrombosis",
+   "B": "Idiopathic intracranial hypertension",
+   "C": "Chronic meningitis",
+   "D": "Brain tumor"
+  },
+  "correct": "B",
+  "explanation": "Papilledema with elevated opening pressure, normal CSF, and normal imaging in an obese young woman defines IIH."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Idiopathic Intracranial Hypertension (Pseudotumor Cerebri): Papilledema & Acetazolamide",
+  "q": "A 30-year-old obese woman with IIH has mild visual field enlargement of the blind spot. What is the best initial pharmacotherapy?",
+  "options": {
+   "A": "Prednisone",
+   "B": "Mannitol",
+   "C": "Acetazolamide",
+   "D": "Levetiracetam"
+  },
+  "correct": "C",
+  "explanation": "Acetazolamide reduces CSF production and, with weight loss, is first-line for IIH. Steroids are not recommended and can cause weight gain."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Idiopathic Intracranial Hypertension (Pseudotumor Cerebri): Papilledema & Acetazolamide",
+  "q": "A 30-year-old woman with IIH has worsening visual field loss despite maximal acetazolamide dosing. What is the next best step?",
+  "options": {
+   "A": "Optic nerve sheath fenestration or CSF shunting",
+   "B": "Increase fluid intake",
+   "C": "Add oral prednisone and observe",
+   "D": "Reassure and repeat in 6 months"
+  },
+  "correct": "A",
+  "explanation": "Progressive vision loss despite medical therapy warrants urgent surgical intervention (ONSF or shunt) to preserve vision."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Giant Cell Arteritis: Temporal Artery Biopsy, ESR & Immediate Steroids",
+  "q": "A 74-year-old woman has new temporal headache, jaw claudication, ESR of 98 mm/h, and sudden vision loss in the right eye. What is the best next step?",
+  "options": {
+   "A": "Wait for temporal artery biopsy results before treatment",
+   "B": "Start high-dose glucocorticoids immediately, then arrange temporal artery biopsy",
+   "C": "Start aspirin only and reassess in 1 week",
+   "D": "Start methotrexate monotherapy"
+  },
+  "correct": "B",
+  "explanation": "Giant cell arteritis with visual symptoms is an emergency; steroids should not be delayed for biopsy, which remains positive for days to weeks after starting treatment."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Giant Cell Arteritis: Temporal Artery Biopsy, ESR & Immediate Steroids",
+  "q": "Temporal artery biopsy of a patient with giant cell arteritis most likely shows which finding?",
+  "options": {
+   "A": "Granulomatous inflammation with multinucleated giant cells and fragmented internal elastic lamina",
+   "B": "Transmural fibrinoid necrosis with microaneurysms",
+   "C": "Small-vessel leukocytoclastic vasculitis",
+   "D": "Eosinophil-rich necrotizing granulomas of small vessels"
+  },
+  "correct": "A",
+  "explanation": "GCA is a granulomatous vasculitis of medium and large arteries. Fibrinoid necrosis with microaneurysms is typical of polyarteritis nodosa."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Giant Cell Arteritis: Temporal Artery Biopsy, ESR & Immediate Steroids",
+  "q": "A 78-year-old woman with giant cell arteritis has sudden painless monocular vision loss. Fundoscopy shows a pale, swollen optic disc. What is the most likely cause?",
+  "options": {
+   "A": "Optic neuritis",
+   "B": "Vitreous hemorrhage",
+   "C": "Arteritic anterior ischemic optic neuropathy",
+   "D": "Retinal detachment"
+  },
+  "correct": "C",
+  "explanation": "Inflammatory occlusion of the posterior ciliary arteries causes ischemia of the optic nerve head, producing a pale swollen disc. Optic neuritis is usually painful and occurs in younger patients."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Alzheimer's Disease: Amyloid Cascade, Biomarkers & Cholinesterase Inhibitors",
+  "q": "A 74-year-old woman has progressive memory loss. Which CSF biomarker profile supports Alzheimer disease?",
+  "options": {
+   "A": "Decreased amyloid beta-42 with elevated phosphorylated tau",
+   "B": "Elevated amyloid beta-42 with decreased tau",
+   "C": "Elevated 14-3-3 protein with normal tau",
+   "D": "Decreased glucose with elevated protein"
+  },
+  "correct": "A",
+  "explanation": "Alzheimer disease shows reduced CSF Abeta42 (sequestered in plaques) and increased total and phosphorylated tau. Elevated 14-3-3 suggests Creutzfeldt-Jakob disease."
+ }
+]

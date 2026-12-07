@@ -1,0 +1,752 @@
+{
+ "specialty": "Biochemistry",
+ "questions": [
+  {
+   "id": "q_1a6ae0fd",
+   "topics": [],
+   "q": "An infant presents with jaundice, cataracts, and hypoglycaemia after starting milk feeds. Urine is positive for reducing substances but negative for glucose on dipstick. Enzyme deficiency is most likely in which pathway?",
+   "options": {
+    "A": "Fructose metabolism",
+    "B": "Galactose metabolism",
+    "C": "Glycogen storage",
+    "D": "Amino acid metabolism"
+   },
+   "correct": "B",
+   "explanation": "Classic galactosaemia: deficiency of galactose-1-phosphate uridylyltransferase. Galactose (from lactose in milk) accumulates. Urine has reducing sugars (galactose) but dipstick only detects glucose. Features: jaundice, cataracts, liver disease, E. coli sepsis."
+  },
+  {
+   "id": "q_d286fec0",
+   "topics": [],
+   "q": "A patient on INH for TB develops peripheral neuropathy. Which vitamin deficiency is responsible?",
+   "options": {
+    "A": "Vitamin B12",
+    "B": "Vitamin B6 (pyridoxine)",
+    "C": "Thiamine",
+    "D": "Niacin"
+   },
+   "correct": "B",
+   "explanation": "INH inhibits the enzyme that activates pyridoxine (vitamin B6) by competing with it. B6 is a cofactor for many enzymes including those in neurotransmitter synthesis. Peripheral neuropathy results. Prophylactic B6 is given with INH."
+  },
+  {
+   "id": "q_624faa41",
+   "topics": [],
+   "q": "A newborn fails to thrive and has a 'musty' urine odour. Testing shows elevated phenylalanine. What is the mechanism of intellectual disability in untreated phenylketonuria?",
+   "options": {
+    "A": "Phenylalanine directly toxic to neurones",
+    "B": "Phenylalanine competitively inhibits transport of other amino acids across blood-brain barrier",
+    "C": "Tyrosine deficiency prevents dopamine synthesis",
+    "D": "Phenylpyruvate inhibits myelination"
+   },
+   "correct": "B",
+   "explanation": "Elevated phenylalanine outcompetes other large neutral amino acids (tyrosine, tryptophan) for the LAT1 transporter at the BBB, causing deficiency of neurotransmitter precursors. The result is impaired brain development."
+  },
+  {
+   "id": "q_c879bb0d",
+   "topics": [],
+   "q": "Which enzyme is deficient in a patient with alkaptonuria who has dark-staining cartilage and urine that turns black on standing?",
+   "options": {
+    "A": "Tyrosinase",
+    "B": "Homogentisate oxidase",
+    "C": "Phenylalanine hydroxylase",
+    "D": "Fumarylacetoacetate hydrolase"
+   },
+   "correct": "B",
+   "explanation": "Alkaptonuria: deficiency of homogentisate oxidase causes accumulation of homogentisic acid (tyrosine degradation intermediate), which polymerises and darkens (ochronosis). Urine turns dark on standing."
+  },
+  {
+   "id": "q_31f8c763",
+   "topics": [],
+   "q": "A 3-day-old neonate is jaundiced. Total bilirubin is 320 μmol/L (mostly unconjugated). Which enzyme deficiency causes Crigler-Najjar syndrome type 1 (severe neonatal jaundice with neurological damage)?",
+   "options": {
+    "A": "Glucuronyl transferase (UGT1A1) — cannot conjugate bilirubin",
+    "B": "Glucose-6-phosphatase",
+    "C": "Phenylalanine hydroxylase",
+    "D": "Branched-chain alpha-keto acid dehydrogenase"
+   },
+   "correct": "A",
+   "explanation": "Crigler-Najjar Type 1: complete absence of UGT1A1 (UDP-glucuronosyltransferase). Unconjugated bilirubin accumulates → crosses BBB → kernicterus. Phototherapy 10-16h/day is life-sustaining; liver transplant is curative. Gilbert syndrome: mild UGT1A1 deficiency, benign. Type 2: partial deficiency, responds to phenobarbital (induces UGT1A1)."
+  },
+  {
+   "id": "q_f9c77707",
+   "topics": [],
+   "q": "A 20-year-old woman has a homocysteine level of 85 μmol/L. She is found to have MTHFR (methylenetetrahydrofolate reductase) C677T mutation. Which vitamin supplementation reduces homocysteine?",
+   "options": {
+    "A": "Vitamin B12 alone",
+    "B": "Folic acid (5-methyltetrahydrofolate) ± B6 ± B12",
+    "C": "Vitamin C",
+    "D": "Niacin (B3)"
+   },
+   "correct": "B",
+   "explanation": "Homocysteine metabolism requires: folate (as 5-MTHF, co-factor for MTHFR remethylation), B12 (co-factor for methionine synthase), and B6 (co-factor for cystathionine beta-synthase, transulphuration). MTHFR C677T reduces MTHFR activity → elevated homocysteine → cardiovascular risk. Treatment: 5-methyltetrahydrofolate, B6, B12."
+  },
+  {
+   "id": "q_0f94dec6",
+   "topics": [],
+   "q": "A 6-month-old infant has hypoglycaemia, hepatomegaly, and lactic acidosis. She improves with glucose infusion but worsens when given fructose or galactose. Liver biopsy shows glycogen accumulation. Most likely diagnosis?",
+   "options": {
+    "A": "Medium-chain acyl-CoA dehydrogenase (MCAD) deficiency",
+    "B": "Glycogen storage disease type I (Von Gierke — G6Pase deficiency)",
+    "C": "Galactosaemia",
+    "D": "Hereditary fructose intolerance"
+   },
+   "correct": "B",
+   "explanation": "GSD type I (Von Gierke): glucose-6-phosphatase deficiency → cannot release glucose from glycogen or gluconeogenesis → severe fasting hypoglycaemia, hepatomegaly (glycogen accumulation), lactic acidosis, hyperlipidaemia. Both fructose-1-phosphate and galactose-1-phosphate feed into glucose-6-phosphate (which cannot be converted to free glucose). Treatment: continuous glucose (raw cornstarch), avoidance of fructose/galactose."
+  },
+  {
+   "id": "q_02f50824",
+   "topics": [],
+   "q": "Phenylketonuria (PKU) is caused by a deficiency of phenylalanine hydroxylase (PAH), resulting in accumulation of phenylalanine and its metabolites. What is the characteristic clinical finding if untreated?",
+   "options": {
+    "A": "Yellowing of skin and sclera",
+    "B": "Intellectual disability, seizures, mousy/musty urine odour (phenylacetate), fair skin and hair (melanin synthesis impaired)",
+    "C": "Cherry-red spot at macula",
+    "D": "Progressive spastic paraparesis"
+   },
+   "correct": "B",
+   "explanation": "PKU (AR, PAH deficiency): phenylalanine accumulates, competes with tyrosine for neurotransmitter/melanin synthesis. Features: intellectual disability (IQ <50 if untreated), eczema, seizures, mousy urine odour (phenylacetate, phenyllactate). Tyrosine depletion impairs melanin synthesis (fair skin/hair/eyes). Treatment: phenylalanine-restricted diet + tetrahydrobiopterin (BH4, sapropterin) for BH4-responsive cases. Neonatal screening (Guthrie test)."
+  },
+  {
+   "id": "q_cb88012e",
+   "topics": [
+    "Urea Cycle: Steps & Clinical Disorders",
+    "Pyrimidine Synthesis & Salvage"
+   ],
+   "q": "In the urea cycle, which enzyme deficiency is most common, causes hyperammonaemia, and is X-linked?",
+   "options": {
+    "A": "Carbamoyl phosphate synthetase I (CPS1) — AR",
+    "B": "Ornithine transcarbamylase (OTC) — X-linked",
+    "C": "Argininosuccinate lyase — AR",
+    "D": "Arginase — AR"
+   },
+   "correct": "B",
+   "explanation": "OTC deficiency: most common urea cycle disorder, X-linked. Males severely affected (neonatal hyperammonaemia → encephalopathy). Females: carrier state, variable presentation. Features: vomiting, lethargy, seizures, coma. Urine: elevated orotic acid (carbamoyl phosphate overflows into pyrimidine synthesis). Treatment: protein restriction, sodium benzoate/phenylbutyrate (alternative nitrogen excretion), liver transplant.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_14533c2d",
+   "topics": [
+    "Krebs Cycle (Citric Acid Cycle): Reactions & Regulation"
+   ],
+   "q": "A patient with alcoholism has Wernicke's encephalopathy (confusion, ophthalmoplegia, ataxia). Which enzyme requires thiamine (B1) as a cofactor and is critically deficient?",
+   "options": {
+    "A": "Pyruvate kinase",
+    "B": "Pyruvate dehydrogenase (PDH) and alpha-ketoglutarate dehydrogenase",
+    "C": "Lactate dehydrogenase",
+    "D": "Phosphofructokinase"
+   },
+   "correct": "B",
+   "explanation": "Thiamine-dependent enzymes: PDH (pyruvate → acetyl-CoA), alpha-ketoglutarate dehydrogenase (Krebs cycle), transketolase (pentose phosphate pathway). Deficiency → lactic acidosis (pyruvate cannot enter TCA), decreased NADH production, neuronal energy failure. Treatment: IV thiamine BEFORE glucose (glucose without thiamine can precipitate Wernicke's).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ab379345",
+   "topics": [],
+   "q": "LDL cholesterol is elevated in familial hypercholesterolaemia (FH) due to a mutation in which protein?",
+   "options": {
+    "A": "PCSK9",
+    "B": "LDL receptor (LDLR)",
+    "C": "Apolipoprotein B-100 (ApoB-100)",
+    "D": "HMG-CoA reductase"
+   },
+   "correct": "B",
+   "explanation": "Familial hypercholesterolaemia (FH): most commonly caused by LDLR mutation (AD), preventing LDL clearance from circulation. LDL > 5 mmol/L heterozygous, >13 mmol/L homozygous. Features: tendon xanthomata, corneal arcus, premature CVD. Treatment: high-intensity statin + ezetimibe + PCSK9 inhibitor (evolocumab, alirocumab). ApoB-100 mutations (familial defective ApoB-100) are the second most common cause. PCSK9 loss-of-function = protected from CVD."
+  },
+  {
+   "id": "q_146729e8",
+   "topics": [],
+   "q": "A 25-year-old man has raised serum iron, transferrin saturation 85%, elevated ferritin (1,200 μg/L), and liver biopsy showing hepatic iron overload. His brother is also affected. Diagnosis and gene?",
+   "options": {
+    "A": "Wilson disease — ATP7B",
+    "B": "Hereditary haemochromatosis — HFE gene (C282Y mutation)",
+    "C": "Thalassaemia — beta-globin gene",
+    "D": "Porphyria — UROD gene"
+   },
+   "correct": "B",
+   "explanation": "Hereditary haemochromatosis (HH): most common inherited metabolic liver disease in Northern Europeans. HFE gene mutation C282Y (90%) or H63D. AR inheritance. Iron overloads liver, pancreas, heart, gonads, skin. Complications: cirrhosis, diabetes ('bronze diabetes'), cardiomyopathy, arthropathy, hypogonadism. Treatment: phlebotomy (venesection) to reduce iron stores. Screen first-degree relatives."
+  },
+  {
+   "id": "q_8dce9910",
+   "topics": [],
+   "q": "A 2-year-old has progressive neurodegeneration, a cherry-red spot at the macula, and absent hexosaminidase A activity. Diagnosis?",
+   "options": {
+    "A": "Niemann-Pick disease",
+    "B": "Tay-Sachs disease (GM2 gangliosidosis — hexosaminidase A deficiency, AR, common in Ashkenazi Jewish population)",
+    "C": "Krabbe disease",
+    "D": "Gaucher disease"
+   },
+   "correct": "B",
+   "explanation": "Tay-Sachs: hexosaminidase A deficiency → GM2 ganglioside accumulation in neurons → progressive neurodegeneration, cherry-red spot. Fatal by age 3-5. Carrier screening: Ashkenazi Jewish population (1 in 30 carrier frequency)."
+  },
+  {
+   "id": "q_ea64ca27",
+   "topics": [],
+   "q": "A 35-year-old man has attacks of severe abdominal pain, neuropsychiatric symptoms, and dark urine after barbiturate exposure. Urine ALA and PBG are elevated. Diagnosis?",
+   "options": {
+    "A": "Lead poisoning",
+    "B": "Acute intermittent porphyria (AIP) — PBG deaminase deficiency; triggers include barbiturates, sulphonamides, alcohol, fasting",
+    "C": "Wilson disease",
+    "D": "Hereditary haemochromatosis"
+   },
+   "correct": "B",
+   "explanation": "AIP: PBG deaminase deficiency → ALA/PBG accumulation. Attacks triggered by drugs (barbiturates, phenytoin, sulphonamides, OCP), fasting, stress. Features: abdominal pain, neuropsychiatric symptoms, motor neuropathy. Treatment: IV haem arginate, glucose loading."
+  },
+  {
+   "id": "q_a1781007",
+   "topics": [],
+   "q": "Untreated PKU (phenylketonuria) — what are the classic clinical features?",
+   "options": {
+    "A": "Yellowing of skin and sclera",
+    "B": "Intellectual disability, seizures, mousy urine odour from phenylacetate, fair skin and hair from impaired melanin synthesis — screened by neonatal Guthrie test",
+    "C": "Cherry-red spot at the macula",
+    "D": "Progressive spastic paraparesis"
+   },
+   "correct": "B",
+   "explanation": "PKU (AR, PAH deficiency): phenylalanine accumulates → impairs brain development → intellectual disability, seizures, eczema, mousy/musty odour. Tyrosine depletion → reduced melanin → fair phenotype. Treatment: phenylalanine-restricted diet + tetrahydrobiopterin for responsive cases."
+  },
+  {
+   "id": "q_ef3ea20a",
+   "topics": [],
+   "q": "A 25-year-old man has raised serum iron, TSAT 85%, ferritin 1200, hepatic iron overload, and his brother is similarly affected. Diagnosis and gene?",
+   "options": {
+    "A": "Wilson disease — ATP7B",
+    "B": "Hereditary haemochromatosis — HFE gene (C282Y mutation, autosomal recessive)",
+    "C": "Thalassaemia — beta-globin gene",
+    "D": "Porphyria — UROD gene"
+   },
+   "correct": "B",
+   "explanation": "Hereditary haemochromatosis: most common inherited metabolic liver disease in Northern Europeans. HFE C282Y mutation in 90%. Complications: cirrhosis, bronze diabetes, cardiomyopathy, arthropathy. Treatment: phlebotomy (venesection)."
+  },
+  {
+   "id": "q_74a76779",
+   "topics": [],
+   "q": "Which enzyme is deficient in classic galactosaemia, and what is the most dangerous neonatal complication?",
+   "options": {
+    "A": "Galactokinase — causes cataracts only",
+    "B": "Galactose-1-phosphate uridyltransferase (GALT) — accumulation of Gal-1-P causes liver failure, neonatal E. coli sepsis, intellectual disability, and cataracts",
+    "C": "GALE — UDP-galactose-4-epimerase",
+    "D": "Lactase — causing lactose intolerance only"
+   },
+   "correct": "B",
+   "explanation": "Classic galactosaemia (GALT deficiency): AR. Gal-1-P accumulates (toxic). Neonatal E. coli sepsis is a characteristic early complication (impaired neutrophil bactericidal activity). Newborn screening mandatory. Treatment: lactose-free diet."
+  },
+  {
+   "id": "q_e0f85671",
+   "topics": [],
+   "q": "A patient on isoniazid develops peripheral neuropathy in a glove-and-stocking distribution. Mechanism and prevention?",
+   "options": {
+    "A": "INH directly damages myelin sheaths",
+    "B": "INH inhibits pyridoxine (B6) phosphorylation → pyridoxal phosphate deficiency → impaired neurotransmitter synthesis. Prevent with pyridoxine 10-50 mg/day co-prescribed",
+    "C": "INH causes folate deficiency",
+    "D": "INH causes hypothyroidism"
+   },
+   "correct": "B",
+   "explanation": "INH competes with pyridoxine for enzymes → depletes pyridoxal phosphate → impaired GABA/serotonin synthesis + axonal injury. Risk factors: slow acetylators (NAT2), malnourishment, alcoholism, diabetes. Prevention: pyridoxine 10-50 mg/day with INH in all high-risk patients."
+  },
+  {
+   "id": "q_99491608",
+   "topics": [],
+   "q": "A newborn has jaundice, spherocytes on blood film, negative DAT, and increased osmotic fragility. Diagnosis?",
+   "options": {
+    "A": "ABO haemolytic disease of the newborn",
+    "B": "Hereditary spherocytosis (HS) — spectrin or ankyrin membrane protein defect, autosomal dominant, increased MCHC, increased osmotic fragility, splenomegaly",
+    "C": "Sickle cell disease",
+    "D": "Beta-thalassaemia"
+   },
+   "correct": "B",
+   "explanation": "Hereditary spherocytosis: defects in RBC membrane proteins → spherocytes → splenic trapping and haemolysis. Negative DAT (no immune cause). Increased osmotic fragility. Treatment: folic acid, transfusion for severe crisis, splenectomy for moderate-severe HS."
+  },
+  {
+   "id": "q_e25817e4",
+   "topics": [],
+   "q": "The citric acid (TCA/Krebs) cycle occurs where in the cell and what is its primary role?",
+   "options": {
+    "A": "Cytoplasm — directly produces ATP via substrate-level phosphorylation only",
+    "B": "Mitochondrial matrix — oxidises acetyl-CoA to CO2, generating NADH and FADH2 for the electron transport chain to produce the majority of cellular ATP",
+    "C": "Nucleus — involved in DNA replication",
+    "D": "Endoplasmic reticulum — involved in protein synthesis"
+   },
+   "correct": "B",
+   "explanation": "TCA cycle (mitochondrial matrix): acetyl-CoA + oxaloacetate → 2 CO2 + 3 NADH + 1 FADH2 + 1 GTP per turn. NADH/FADH2 feed into the ETC → proton gradient → ATP synthase → ~32 ATP per glucose."
+  },
+  {
+   "id": "q_503873a5",
+   "topics": [
+    "Carbohydrate Metabolism: Glycolysis & Pyruvate Dehydrogenase"
+   ],
+   "q": "A 6-month-old boy has hypotonia, developmental delay, and persistent lactic acidosis with elevated lactate and pyruvate and a normal lactate-to-pyruvate ratio. Pyruvate dehydrogenase deficiency is diagnosed. Which dietary modification is most appropriate?",
+   "options": {
+    "A": "High-fat, low-carbohydrate (ketogenic) diet",
+    "B": "High-protein diet rich in alanine and glutamine",
+    "C": "High-carbohydrate diet with frequent glucose feeds",
+    "D": "High-fructose diet"
+   },
+   "correct": "A",
+   "explanation": "In PDH deficiency, pyruvate cannot enter the TCA cycle, so carbohydrate worsens lactic acidosis. A ketogenic diet supplies acetyl-CoA via ketones and fatty acids, bypassing PDH (lysine and leucine are purely ketogenic). Alanine and glutamine would be converted to pyruvate or worsen the block."
+  },
+  {
+   "id": "q_4fb1463d",
+   "topics": [
+    "Gluconeogenesis & Glycogenolysis"
+   ],
+   "q": "A 48-year-old man with chronic alcohol use is found confused after several days without food. Glucose is 38 mg/dL and there is lactic acidosis. Which mechanism best explains impaired gluconeogenesis in this patient?",
+   "options": {
+    "A": "Depletion of hepatic biotin stores preventing pyruvate carboxylation",
+    "B": "Increased NADH/NAD+ ratio diverting pyruvate to lactate and oxaloacetate to malate",
+    "C": "Inhibition of glucose-6-phosphatase by ethanol",
+    "D": "Increased fructose-2,6-bisphosphate activating PFK-1"
+   },
+   "correct": "B",
+   "explanation": "Ethanol oxidation by alcohol and aldehyde dehydrogenase generates large amounts of NADH, which drives pyruvate to lactate and oxaloacetate to malate, depriving gluconeogenesis of its substrates. Glucose-6-phosphatase is not directly inhibited by ethanol."
+  },
+  {
+   "id": "q_b77285df",
+   "topics": [
+    "Glycogen Synthesis (Glycogenesis) & Storage Disorders"
+   ],
+   "q": "A 3-year-old boy has hepatomegaly and fasting hypoglycemia with ketosis. Lactate and uric acid are normal. Liver biopsy shows glycogen with abnormally short outer branches (limit dextrin). Which enzyme is deficient?",
+   "options": {
+    "A": "Debranching enzyme (alpha-1,6-glucosidase)",
+    "B": "Lysosomal acid alpha-glucosidase",
+    "C": "Glucose-6-phosphatase",
+    "D": "Glycogen branching enzyme"
+   },
+   "correct": "A",
+   "explanation": "Cori disease (GSD III) results from debranching enzyme deficiency, causing accumulation of limit dextrin and fasting hypoglycemia with normal lactate and uric acid. Glucose-6-phosphatase deficiency (von Gierke) causes lactic acidosis and hyperuricemia; branching enzyme deficiency yields long unbranched chains and cirrhosis."
+  },
+  {
+   "id": "q_9ce9bf3b",
+   "topics": [
+    "Oxidative Phosphorylation & Electron Transport Chain"
+   ],
+   "q": "A 35-year-old woman is rescued from a house fire and has headache, confusion, severe lactic acidosis, and a bitter-almond odor on her breath. Pulse oximetry is normal. Which electron transport chain component is most directly inhibited?",
+   "options": {
+    "A": "ATP synthase (Complex V)",
+    "B": "Cytochrome c oxidase (Complex IV)",
+    "C": "Cytochrome bc1 (Complex III)",
+    "D": "NADH dehydrogenase (Complex I)"
+   },
+   "correct": "B",
+   "explanation": "Cyanide binds the ferric iron of cytochrome a3 in Complex IV, halting electron transfer to oxygen and forcing anaerobic metabolism with lactic acidosis. Complex III is inhibited by antimycin A and ATP synthase by oligomycin."
+  },
+  {
+   "id": "q_0436e98a",
+   "topics": [
+    "ATP Synthesis: Chemiosmotic Theory"
+   ],
+   "q": "A 29-year-old woman who took an over-the-counter weight-loss supplement presents with hyperthermia, tachycardia, and diaphoresis. The agent is 2,4-dinitrophenol. What is its mechanism of action?",
+   "options": {
+    "A": "Inhibits the F0 proton channel of ATP synthase",
+    "B": "Blocks electron transfer at cytochrome c oxidase",
+    "C": "Inhibits the adenine nucleotide translocase",
+    "D": "Carries protons across the inner mitochondrial membrane, dissipating the proton gradient"
+   },
+   "correct": "D",
+   "explanation": "Uncouplers such as 2,4-dinitrophenol shuttle protons back into the matrix, so electron transport continues (increased O2 consumption) but the energy is released as heat rather than ATP. Oligomycin blocks F0, and cyanide blocks Complex IV, both of which would stop respiration."
+  },
+  {
+   "id": "q_19bd768e",
+   "topics": [
+    "Fatty Acid Oxidation (Beta-Oxidation)"
+   ],
+   "q": "A 10-month-old boy develops vomiting and lethargy after an overnight fast during a viral illness. Glucose is low, urine ketones are absent, and urine contains hexanoylglycine and suberylglycine. Which enzyme is deficient?",
+   "options": {
+    "A": "Glucose-6-phosphatase",
+    "B": "Ornithine transcarbamylase",
+    "C": "Galactose-1-phosphate uridyltransferase",
+    "D": "Medium-chain acyl-CoA dehydrogenase"
+   },
+   "correct": "D",
+   "explanation": "MCAD deficiency impairs beta-oxidation of medium-chain fatty acids, causing hypoketotic hypoglycemia and dicarboxylic aciduria during fasting. Glucose-6-phosphatase deficiency would produce lactic acidosis and hepatomegaly with ketosis."
+  },
+  {
+   "id": "q_cd580d14",
+   "topics": [
+    "Fatty Acid Synthesis & Lipogenesis"
+   ],
+   "q": "After a carbohydrate-rich meal, insulin activates the rate-limiting enzyme of hepatic fatty acid synthesis. Its product also inhibits carnitine acyltransferase I. Which enzyme is this?",
+   "options": {
+    "A": "Acetyl-CoA carboxylase",
+    "B": "Fatty acid synthase",
+    "C": "HMG-CoA reductase",
+    "D": "Citrate lyase"
+   },
+   "correct": "A",
+   "explanation": "Acetyl-CoA carboxylase (biotin-dependent) converts acetyl-CoA to malonyl-CoA, the committed step of fatty acid synthesis, and malonyl-CoA blocks CPT-I to prevent futile oxidation. HMG-CoA reductase regulates cholesterol synthesis."
+  },
+  {
+   "id": "q_fa8a1c76",
+   "topics": [
+    "Ketogenesis & Ketone Body Utilization"
+   ],
+   "q": "A 22-year-old man with type 1 diabetes has DKA with serum beta-hydroxybutyrate markedly elevated. The liver produces ketone bodies in large amounts but cannot use them for energy. Which hepatic enzyme deficiency explains this?",
+   "options": {
+    "A": "HMG-CoA lyase",
+    "B": "Beta-hydroxybutyrate dehydrogenase",
+    "C": "HMG-CoA synthase",
+    "D": "Succinyl-CoA:acetoacetate CoA transferase (thiophorase)"
+   },
+   "correct": "D",
+   "explanation": "The liver lacks thiophorase, needed to convert acetoacetate to acetoacetyl-CoA, so it exports ketones to extrahepatic tissues (brain, muscle) for use. HMG-CoA synthase and lyase are required for ketone synthesis, which the liver performs."
+  },
+  {
+   "id": "q_262351e8",
+   "topics": [
+    "Cholesterol Synthesis (Mevalonate Pathway) & Regulation"
+   ],
+   "q": "A 45-year-old man with LDL cholesterol of 210 mg/dL is started on atorvastatin. Which mechanism accounts for the major LDL-lowering effect?",
+   "options": {
+    "A": "Activation of PPAR-alpha increasing lipoprotein lipase activity",
+    "B": "Inhibition of intestinal cholesterol absorption via NPC1L1",
+    "C": "Increased fecal bile acid excretion by binding in the gut",
+    "D": "Reduced intracellular cholesterol activates SREBP-2, increasing hepatic LDL receptor expression"
+   },
+   "correct": "D",
+   "explanation": "Statins inhibit HMG-CoA reductase; the fall in hepatocyte cholesterol activates SREBP-2, upregulating LDL receptors and clearing LDL. Ezetimibe blocks NPC1L1, resins bind bile acids, and fibrates act via PPAR-alpha."
+  },
+  {
+   "id": "q_d5858419",
+   "topics": [
+    "Lipoprotein Metabolism: VLDL, LDL, HDL"
+   ],
+   "q": "Which apolipoprotein is the major structural protein of HDL and the activator of lecithin-cholesterol acyltransferase (LCAT)?",
+   "options": {
+    "A": "Apolipoprotein B-48",
+    "B": "Apolipoprotein A-I",
+    "C": "Apolipoprotein B-100",
+    "D": "Apolipoprotein C-II"
+   },
+   "correct": "B",
+   "explanation": "ApoA-I activates LCAT, which esterifies free cholesterol on nascent HDL, allowing maturation and reverse cholesterol transport. ApoC-II activates lipoprotein lipase, and apoB-100 and apoB-48 are components of LDL/VLDL and chylomicrons."
+  },
+  {
+   "id": "q_68a2780d",
+   "topics": [
+    "Amino Acid Metabolism: Transamination & Oxidative Deamination"
+   ],
+   "q": "During amino acid catabolism in the liver, most aminotransferases transfer amino groups from diverse amino acids onto one acceptor to form a product that is then oxidatively deaminated by glutamate dehydrogenase. Which pair is correct?",
+   "options": {
+    "A": "Fumarate accepts the amino group, forming aspartate",
+    "B": "Oxaloacetate accepts the amino group, forming glutamate",
+    "C": "Alpha-ketoglutarate accepts the amino group, forming glutamate",
+    "D": "Pyruvate accepts the amino group, forming glutamine"
+   },
+   "correct": "C",
+   "explanation": "Aminotransferases (requiring PLP) funnel amino groups onto alpha-ketoglutarate to make glutamate, which glutamate dehydrogenase deaminates to release NH4+ for the urea cycle and regenerate alpha-ketoglutarate. Glutamine is formed by glutamine synthetase, not transamination."
+  },
+  {
+   "id": "q_d3f88caf",
+   "topics": [
+    "Purine Synthesis & Degradation"
+   ],
+   "q": "A 4-year-old boy has self-mutilating behavior, dystonia, intellectual disability, and orange crystals in his diapers. Serum uric acid is markedly elevated. Which enzyme is deficient?",
+   "options": {
+    "A": "Adenosine deaminase",
+    "B": "Adenine phosphoribosyltransferase",
+    "C": "Hypoxanthine-guanine phosphoribosyltransferase",
+    "D": "Xanthine oxidase"
+   },
+   "correct": "C",
+   "explanation": "Lesch-Nyhan syndrome (X-linked) is due to HGPRT deficiency; failed purine salvage raises PRPP and de novo synthesis, causing hyperuricemia and neurologic features. ADA deficiency causes SCID; xanthine oxidase deficiency causes low uric acid."
+  },
+  {
+   "id": "q_056b5bd7",
+   "topics": [
+    "Hemoglobin Structure, Oxygen-Binding Curve & Cooperativity"
+   ],
+   "q": "A mountaineer living at high altitude for several weeks develops increased erythrocyte 2,3-bisphosphoglycerate. What is the effect on hemoglobin?",
+   "options": {
+    "A": "Stabilization of the R state",
+    "B": "Decreased oxygen affinity with a rightward shift of the dissociation curve",
+    "C": "Decreased P50 with increased cooperativity",
+    "D": "Increased oxygen affinity with a leftward shift of the curve"
+   },
+   "correct": "B",
+   "explanation": "2,3-BPG binds the central cavity of deoxyhemoglobin, stabilizing the T state, lowering oxygen affinity, raising P50, and enhancing oxygen unloading in tissues. Leftward shift is caused by HbF, CO, and low temperature."
+  },
+  {
+   "id": "q_388064af",
+   "topics": [
+    "Hemoglobin Variants: HbS, HbC, HbF"
+   ],
+   "q": "A 4-month-old with sickle cell disease has been asymptomatic, but at 8 months develops dactylitis. Which explains the initial absence of symptoms?",
+   "options": {
+    "A": "High levels of HbF (alpha2gamma2) interfere with HbS polymerization",
+    "B": "Increased HbA2 levels prevent sickling",
+    "C": "Maternal IgG protects red cells from hemolysis",
+    "D": "Neonatal red cells have increased 2,3-BPG binding"
+   },
+   "correct": "A",
+   "explanation": "HbF lacks beta chains and does not incorporate into HbS polymers, so infants are protected until the gamma-to-beta switch occurs around 6 months. Hydroxyurea works by raising HbF."
+  },
+  {
+   "id": "q_53ac527a",
+   "topics": [
+    "Porphyrin Synthesis & Heme Degradation"
+   ],
+   "q": "A 3-year-old child living in an old house has microcytic anemia, abdominal pain, and basophilic stippling. Blood lead level is elevated. Which heme synthesis enzymes are most inhibited?",
+   "options": {
+    "A": "ALA dehydratase and ferrochelatase",
+    "B": "ALA synthase and porphobilinogen deaminase",
+    "C": "Uroporphyrinogen III synthase and ALA synthase",
+    "D": "Uroporphyrinogen decarboxylase and coproporphyrinogen oxidase"
+   },
+   "correct": "A",
+   "explanation": "Lead inhibits ALA dehydratase (raising ALA) and ferrochelatase (raising protoporphyrin), causing sideroblast-like anemia with basophilic stippling. ALA synthase is the rate-limiting step but is not the main lead target."
+  },
+  {
+   "id": "q_17894fd6",
+   "topics": [
+    "Bilirubin Metabolism & Jaundice Types"
+   ],
+   "q": "A 19-year-old man develops mild jaundice during a febrile illness with fasting. Unconjugated bilirubin is 3.0 mg/dL; AST, ALT, and ALP are normal; there is no hemolysis. Which is the underlying defect?",
+   "options": {
+    "A": "Impaired hepatic storage of conjugated bilirubin",
+    "B": "Absent UGT1A1 activity",
+    "C": "Defective canalicular MRP2 excretion of conjugated bilirubin",
+    "D": "Mildly reduced UDP-glucuronosyltransferase (UGT1A1) activity"
+   },
+   "correct": "D",
+   "explanation": "Gilbert syndrome features reduced UGT1A1 activity with benign episodic unconjugated hyperbilirubinemia triggered by fasting or stress. Dubin-Johnson causes conjugated hyperbilirubinemia, and Crigler-Najjar type I has absent UGT1A1 with severe jaundice."
+  },
+  {
+   "id": "q_da2c60c0",
+   "topics": [
+    "Collagen Synthesis & Disorders (Scurvy, OI, EDS)"
+   ],
+   "q": "A 6-year-old boy has had multiple fractures from minor trauma, blue sclerae, and hearing loss. Which is the most likely defect?",
+   "options": {
+    "A": "Defective type IV collagen",
+    "B": "Defective type III collagen",
+    "C": "Quantitative or structural defect of type I collagen",
+    "D": "Defective fibrillin-1"
+   },
+   "correct": "C",
+   "explanation": "Osteogenesis imperfecta typically results from COL1A1 or COL1A2 mutations producing deficient or abnormal type I collagen (bone, sclera, dentin, ear). Type III defects cause vascular EDS, and type IV defects cause Alport syndrome."
+  },
+  {
+   "id": "q_ea1f1a5f",
+   "topics": [
+    "Enzyme Kinetics: Michaelis-Menten & Inhibition Types"
+   ],
+   "q": "In methanol poisoning, ethanol is given to compete with methanol for alcohol dehydrogenase. Which describes the effect of ethanol on the enzyme's kinetics for methanol?",
+   "options": {
+    "A": "Km is unchanged and Vmax decreases",
+    "B": "Km and Vmax both increase",
+    "C": "Km increases and Vmax is unchanged",
+    "D": "Km decreases and Vmax decreases"
+   },
+   "correct": "C",
+   "explanation": "Ethanol is a competitive inhibitor binding the same active site; it raises apparent Km but Vmax remains unchanged because excess substrate can overcome inhibition. Noncompetitive inhibition lowers Vmax with unchanged Km."
+  },
+  {
+   "id": "q_874267ef",
+   "topics": [
+    "Vitamins: Fat-Soluble (A, D, E, K) — Roles & Deficiencies"
+   ],
+   "q": "A newborn delivered at home without any prophylaxis develops bleeding from the umbilical stump on day 5. PT is prolonged. Which biochemical process is impaired?",
+   "options": {
+    "A": "Transamination of amino acids",
+    "B": "Hydroxylation of proline residues in procollagen",
+    "C": "Gamma-carboxylation of glutamate residues on clotting factors II, VII, IX, and X",
+    "D": "Isomerization of retinal in the visual cycle"
+   },
+   "correct": "C",
+   "explanation": "Vitamin K is a cofactor for gamma-glutamyl carboxylase, which enables calcium binding by factors II, VII, IX, X and proteins C and S. Newborns have low stores and sterile guts, so prophylactic vitamin K is given."
+  },
+  {
+   "id": "q_5202ff09",
+   "topics": [
+    "Vitamins: Water-Soluble B-Complex — Roles & Deficiencies"
+   ],
+   "q": "A 40-year-old man whose diet is mostly corn has photosensitive dermatitis over the neck, chronic diarrhea, and cognitive decline. Which deficiency is most likely?",
+   "options": {
+    "A": "Pyridoxine",
+    "B": "Niacin",
+    "C": "Thiamine",
+    "D": "Riboflavin"
+   },
+   "correct": "B",
+   "explanation": "Pellagra (dermatitis, diarrhea, dementia) results from niacin deficiency, as in corn-based diets with unavailable niacin and low tryptophan. Thiamine deficiency causes Wernicke-Korsakoff and beriberi."
+  },
+  {
+   "id": "q_bf4ef21b",
+   "topics": [
+    "Vitamin C (Ascorbic Acid): Collagen Synthesis & Scurvy"
+   ],
+   "q": "A 72-year-old man living alone on a tea-and-toast diet has gingival bleeding, perifollicular hemorrhages, and corkscrew hairs. Which step in collagen synthesis is impaired?",
+   "options": {
+    "A": "Hydroxylation of proline and lysine residues",
+    "B": "Formation of the triple helix in the nucleus",
+    "C": "Cleavage of procollagen propeptides",
+    "D": "Cross-linking of tropocollagen by lysyl oxidase"
+   },
+   "correct": "A",
+   "explanation": "Vitamin C is required for prolyl and lysyl hydroxylases, which stabilize the collagen triple helix; deficiency causes scurvy. Lysyl oxidase is copper-dependent, and propeptide cleavage occurs extracellularly."
+  },
+  {
+   "id": "q_24107986",
+   "topics": [
+    "DNA Structure, Replication & Repair Mechanisms"
+   ],
+   "q": "A 5-year-old girl has severe sunburn after minimal sun exposure, freckling, and early basal cell carcinomas. Which DNA repair pathway is defective?",
+   "options": {
+    "A": "Mismatch repair",
+    "B": "Non-homologous end joining",
+    "C": "Base excision repair",
+    "D": "Nucleotide excision repair"
+   },
+   "correct": "D",
+   "explanation": "Xeroderma pigmentosum results from defective nucleotide excision repair, so UV-induced pyrimidine dimers are not removed. Mismatch repair defects cause Lynch syndrome."
+  },
+  {
+   "id": "q_6d1785de",
+   "topics": [
+    "RNA Transcription & Processing"
+   ],
+   "q": "A 50-year-old man who ate wild mushrooms has GI symptoms followed by delayed hepatotoxicity. Amanita phalloides toxin is suspected. Which enzyme is inhibited?",
+   "options": {
+    "A": "DNA polymerase beta",
+    "B": "RNA polymerase II",
+    "C": "RNA polymerase I",
+    "D": "RNA polymerase III"
+   },
+   "correct": "B",
+   "explanation": "Alpha-amanitin inhibits RNA polymerase II, blocking mRNA synthesis and causing hepatocyte death. Pol I synthesizes rRNA and Pol III synthesizes tRNA."
+  },
+  {
+   "id": "q_5b34174a",
+   "topics": [
+    "Translation: Ribosomes, tRNA & Post-translational Modification"
+   ],
+   "q": "A 1-year-old has coarse facies, clouded corneas, joint restriction, and high serum lysosomal enzyme levels. Fibroblasts show inclusion bodies. Which defect is responsible?",
+   "options": {
+    "A": "Defective ubiquitination of misfolded proteins",
+    "B": "Failure to cleave the signal peptide in the rough ER",
+    "C": "Absent lysosomal acid hydrolase genes",
+    "D": "Failure to add mannose-6-phosphate to lysosomal enzymes in the Golgi"
+   },
+   "correct": "D",
+   "explanation": "I-cell disease results from deficient N-acetylglucosamine-1-phosphotransferase, so enzymes are secreted rather than targeted to lysosomes via the M6P signal."
+  },
+  {
+   "id": "q_2fa235df",
+   "topics": [
+    "Gene Regulation: Promoters, Enhancers & Transcription Factors"
+   ],
+   "q": "In E. coli, which condition produces maximal transcription of the lac operon?",
+   "options": {
+    "A": "High glucose and high lactose",
+    "B": "Low glucose and high lactose",
+    "C": "Low glucose and low lactose",
+    "D": "High glucose and low lactose"
+   },
+   "correct": "B",
+   "explanation": "High lactose yields allolactose, which releases the repressor; low glucose raises cAMP, activating CAP to enhance RNA polymerase binding. Both are needed for maximal transcription."
+  },
+  {
+   "id": "q_7dcef16b",
+   "topics": [
+    "Recombinant DNA Technology: PCR, Cloning & CRISPR"
+   ],
+   "q": "In CRISPR-Cas9 genome editing, which component determines the specific DNA sequence that is cut?",
+   "options": {
+    "A": "The Cas9 helicase domain",
+    "B": "DNA ligase",
+    "C": "A guide RNA complementary to the target DNA sequence",
+    "D": "A restriction enzyme recognition palindrome"
+   },
+   "correct": "C",
+   "explanation": "A guide RNA base-pairs with the target DNA next to a PAM site and directs Cas9 to make a double-strand break. Cas9 itself provides nuclease activity but not sequence specificity."
+  },
+  {
+   "id": "q_eb99d951",
+   "topics": [
+    "Inborn Errors of Metabolism: PKU, Homocystinuria, Maple Syrup Urine Disease"
+   ],
+   "q": "A tall 12-year-old boy with intellectual disability has downward lens dislocation and a prior deep venous thrombosis. Urine nitroprusside test is positive. Which enzyme is deficient?",
+   "options": {
+    "A": "Homogentisate oxidase",
+    "B": "Phenylalanine hydroxylase",
+    "C": "Branched-chain alpha-ketoacid dehydrogenase",
+    "D": "Cystathionine beta-synthase"
+   },
+   "correct": "D",
+   "explanation": "Homocystinuria due to cystathionine beta-synthase deficiency causes elevated homocysteine and methionine, marfanoid habitus, downward ectopia lentis, and thrombosis. Treatment includes pyridoxine and cysteine supplementation."
+  },
+  {
+   "id": "q_283912d6",
+   "topics": [
+    "Lysosomal Storage Diseases: Gaucher, Niemann-Pick, Tay-Sachs, Fabry"
+   ],
+   "q": "A 7-month-old Ashkenazi Jewish infant has regression, hyperacusis, hypotonia, and a cherry-red macular spot. There is no hepatosplenomegaly. Which substance accumulates?",
+   "options": {
+    "A": "GM2 ganglioside",
+    "B": "Glucocerebroside",
+    "C": "Globotriaosylceramide",
+    "D": "Sphingomyelin"
+   },
+   "correct": "A",
+   "explanation": "Tay-Sachs disease results from hexosaminidase A deficiency with GM2 ganglioside accumulation and no organomegaly. Niemann-Pick accumulates sphingomyelin with hepatosplenomegaly."
+  },
+  {
+   "id": "q_d09071b5",
+   "topics": [
+    "Glycogen Storage Diseases: Pompe, Von Gierke, McArdle"
+   ],
+   "q": "A 16-year-old boy develops muscle cramps and dark urine after vigorous exercise. Forearm ischemic exercise testing shows no rise in lactate. Which enzyme is deficient?",
+   "options": {
+    "A": "Acid alpha-glucosidase",
+    "B": "Muscle glycogen phosphorylase",
+    "C": "Glycogen debranching enzyme",
+    "D": "Glucose-6-phosphatase"
+   },
+   "correct": "B",
+   "explanation": "McArdle disease (GSD V) is caused by myophosphorylase deficiency; glycogen cannot be mobilized for anaerobic exercise, causing cramps, myoglobinuria, and no lactate rise."
+  },
+  {
+   "id": "q_d238f02a",
+   "topics": [
+    "Peroxisomal Disorders: Zellweger Syndrome"
+   ],
+   "q": "A newborn has severe hypotonia, seizures, craniofacial dysmorphism, and hepatomegaly. Peroxisome biogenesis disorder is suspected. Which laboratory finding is expected?",
+   "options": {
+    "A": "Elevated medium-chain acylcarnitines",
+    "B": "Elevated very-long-chain fatty acids",
+    "C": "Elevated glucocerebroside",
+    "D": "Elevated branched-chain ketoacids"
+   },
+   "correct": "B",
+   "explanation": "Zellweger syndrome is due to PEX gene mutations; peroxisomes fail to oxidize VLCFA, which accumulate in plasma. Medium-chain acylcarnitines are elevated in MCAD deficiency."
+  },
+  {
+   "id": "q_7b0f262a",
+   "topics": [
+    "Free Radical Biology & Antioxidant Systems"
+   ],
+   "q": "A 9-year-old boy develops dark urine, jaundice, and Heinz bodies after eating fava beans. Which process is directly impaired?",
+   "options": {
+    "A": "Respiratory burst of neutrophils by NADPH oxidase",
+    "B": "Conversion of superoxide to hydrogen peroxide by superoxide dismutase",
+    "C": "Regeneration of reduced glutathione due to inadequate NADPH",
+    "D": "Conversion of hydrogen peroxide to water by catalase"
+   },
+   "correct": "C",
+   "explanation": "G6PD deficiency decreases NADPH from the pentose phosphate pathway, so glutathione reductase cannot maintain reduced glutathione, leaving red cells vulnerable to oxidative stress. NADPH oxidase defect causes chronic granulomatous disease."
+  },
+  {
+   "id": "q_88350518",
+   "topics": [
+    "Signal Transduction: cAMP, IP3/DAG, MAPK, JAK-STAT Pathways"
+   ],
+   "q": "A traveler has profuse rice-water diarrhea due to Vibrio cholerae. Which mechanism explains secretory diarrhea?",
+   "options": {
+    "A": "ADP-ribosylation of Gi alpha, decreasing cAMP",
+    "B": "Activation of guanylyl cyclase increasing cGMP",
+    "C": "ADP-ribosylation of Gs alpha, increasing adenylyl cyclase activity and cAMP",
+    "D": "Inhibition of phospholipase C decreasing IP3"
+   },
+   "correct": "C",
+   "explanation": "Cholera toxin locks Gs alpha in its active state, raising cAMP and chloride secretion by CFTR. Pertussis toxin modifies Gi, and ETEC heat-stable toxin activates guanylyl cyclase."
+  }
+ ]
+}

@@ -1,0 +1,548 @@
+[
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pleural Empyema: Drainage Indications & Fibrinolysis",
+  "q": "A 58-year-old man has fever and cough for 10 days despite antibiotics for pneumonia. Chest imaging shows a large free-flowing right effusion. Pleural fluid analysis: pH 6.9, glucose 30 mg/dL, LDH 1500 U/L. Gram stain is negative. What is the next best step?",
+  "options": {
+   "A": "Chest tube drainage of the pleural space",
+   "B": "Continue antibiotics alone and reassess in 1 week",
+   "C": "Repeat diagnostic thoracentesis in 48 hours",
+   "D": "Start diuretic therapy"
+  },
+  "correct": "A",
+  "explanation": "Pleural fluid pH <7.2 or glucose <40 mg/dL indicates a complicated effusion/empyema that needs drainage; antibiotics alone fail because the infected fluid is not cleared."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pleural Empyema: Drainage Indications & Fibrinolysis",
+  "q": "A 65-year-old man with empyema has a chest tube in place, but CT shows multiple loculations and drainage is poor. He has no contraindication to fibrinolytics. Which intrapleural therapy is best?",
+  "options": {
+   "A": "Streptokinase alone",
+   "B": "Alteplase (tPA) plus dornase alfa (DNase)",
+   "C": "DNase alone",
+   "D": "Saline irrigation alone"
+  },
+  "correct": "B",
+  "explanation": "MIST-2 showed that tPA combined with DNase improves drainage and reduces surgical referral, while either agent alone did not; streptokinase was ineffective in MIST-1."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pleural Empyema: Drainage Indications & Fibrinolysis",
+  "q": "A 50-year-old woman with empyema has had a chest tube and intrapleural tPA/DNase for 7 days. She remains febrile with persistent loculated collection and elevated CRP. What is the next best step?",
+  "options": {
+   "A": "Extend the same fibrinolytic course for another 4 weeks",
+   "B": "Switch to oral antibiotics and discharge",
+   "C": "Referral for VATS decortication",
+   "D": "Perform repeat daily needle thoracentesis"
+  },
+  "correct": "C",
+  "explanation": "Failure of drainage plus fibrinolytics with ongoing sepsis warrants surgical drainage and decortication, typically by VATS."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Malignant Pleural Effusion & Mesothelioma",
+  "q": "A 62-year-old shipyard worker, exposed to asbestos 30 years ago, has dyspnea, chest pain and a unilateral exudative effusion with nodular pleural thickening. Pleural biopsy shows epithelioid cells positive for calretinin and WT-1 and negative for CEA. What is the diagnosis?",
+  "options": {
+   "A": "Metastatic lung adenocarcinoma",
+   "B": "Benign asbestos-related pleural effusion",
+   "C": "Asbestosis",
+   "D": "Malignant pleural mesothelioma"
+  },
+  "correct": "D",
+  "explanation": "Calretinin and WT-1 positivity with CEA negativity favors mesothelioma; adenocarcinoma stains for CEA and TTF-1."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Malignant Pleural Effusion & Mesothelioma",
+  "q": "A 60-year-old woman with metastatic breast cancer has a recurrent symptomatic malignant effusion. After therapeutic thoracentesis, imaging shows the lung does not re-expand (trapped lung). What is the best management?",
+  "options": {
+   "A": "Tunneled indwelling pleural catheter",
+   "B": "Talc pleurodesis",
+   "C": "Repeat thoracentesis only when asymptomatic",
+   "D": "Observation without drainage"
+  },
+  "correct": "A",
+  "explanation": "Pleurodesis requires pleural apposition and fails with trapped lung; an indwelling pleural catheter allows home drainage."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Malignant Pleural Effusion & Mesothelioma",
+  "q": "A 70-year-old man with known lung cancer has an incidental small right pleural effusion on CT. He has no dyspnea or other symptoms. What is the best management of the effusion?",
+  "options": {
+   "A": "Talc pleurodesis",
+   "B": "Observation without pleural intervention",
+   "C": "Indwelling pleural catheter",
+   "D": "Chest tube drainage"
+  },
+  "correct": "B",
+  "explanation": "Asymptomatic malignant effusions do not require drainage; intervention is for symptom relief."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Spontaneous Pneumothorax: Primary vs Secondary, PSP Guidelines",
+  "q": "A tall, thin 19-year-old male smoker has mild right pleuritic chest pain. He is stable with SpO2 98% on room air. Chest radiograph shows a rim of air under 2 cm at the hilum level. What is the best management?",
+  "options": {
+   "A": "Immediate chest tube",
+   "B": "VATS pleurodesis",
+   "C": "Observation with outpatient follow-up",
+   "D": "Needle decompression"
+  },
+  "correct": "C",
+  "explanation": "Small, minimally symptomatic primary spontaneous pneumothorax in a stable patient is managed conservatively with follow-up; the air reabsorbs."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Spontaneous Pneumothorax: Primary vs Secondary, PSP Guidelines",
+  "q": "A 65-year-old man with COPD (FEV1 35% predicted) has sudden dyspnea. Chest radiograph shows a 3 cm right pneumothorax, RR 28, SpO2 89%. What is the best management?",
+  "options": {
+   "A": "Outpatient observation with oxygen",
+   "B": "Immediate VATS bullectomy",
+   "C": "Reassurance and repeat radiograph in 1 week",
+   "D": "Admission and small-bore chest tube drainage"
+  },
+  "correct": "D",
+  "explanation": "Secondary spontaneous pneumothorax with a large size and symptoms in poor reserve needs admission and drainage; observation is unsafe."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Spontaneous Pneumothorax: Primary vs Secondary, PSP Guidelines",
+  "q": "A 24-year-old man has a second ipsilateral spontaneous pneumothorax within 6 months. What is the best next step to prevent recurrence?",
+  "options": {
+   "A": "VATS with bullectomy and pleurodesis",
+   "B": "Oral corticosteroids",
+   "C": "Long-term home oxygen",
+   "D": "Smoking cessation alone"
+  },
+  "correct": "A",
+  "explanation": "A recurrent pneumothorax is an indication for definitive surgical management, typically VATS blebectomy with pleurodesis."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Obstructive Sleep Apnea: AHI, CPAP Titration & Cardiovascular Risk",
+  "q": "Polysomnography in a 48-year-old man shows 22 apneas and hypopneas per hour of sleep. How is the OSA severity classified?",
+  "options": {
+   "A": "Mild",
+   "B": "Moderate",
+   "C": "Severe",
+   "D": "Normal"
+  },
+  "correct": "B",
+  "explanation": "AHI 5-15 is mild, 15-30 moderate, and >30 severe."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Obstructive Sleep Apnea: AHI, CPAP Titration & Cardiovascular Risk",
+  "q": "During CPAP titration polysomnography for a patient with severe OSA, what is the goal of pressure adjustment?",
+  "options": {
+   "A": "Highest tolerated pressure regardless of events",
+   "B": "Pressure that normalizes daytime PaCO2",
+   "C": "Lowest pressure that abolishes apneas, hypopneas, snoring and arousals, including REM supine sleep",
+   "D": "Pressure that keeps awake SpO2 above 98%"
+  },
+  "correct": "C",
+  "explanation": "Titration aims at the minimal effective pressure that eliminates obstructive events in all stages and positions, worst typically in REM supine."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Obstructive Sleep Apnea: AHI, CPAP Titration & Cardiovascular Risk",
+  "q": "A 55-year-old man with BMI 36 has hypertension resistant to 3 drugs and untreated severe OSA. Which mechanism most directly contributes to his hypertension?",
+  "options": {
+   "A": "Decreased renin-angiotensin activity",
+   "B": "Increased atrial natriuretic peptide release",
+   "C": "Enhanced vagal tone during sleep",
+   "D": "Sympathetic activation from recurrent nocturnal hypoxemia and arousals"
+  },
+  "correct": "D",
+  "explanation": "Intermittent hypoxia and arousals raise sympathetic output, causing non-dipping and resistant hypertension; CPAP modestly lowers BP."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Obesity Hypoventilation Syndrome: CPAP vs BiPAP",
+  "q": "A 45-year-old woman with BMI 46 has daytime somnolence. ABG on room air shows PaCO2 52 mmHg, serum bicarbonate 34 mEq/L, and spirometry is normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Obesity hypoventilation syndrome",
+   "B": "COPD",
+   "C": "Central sleep apnea",
+   "D": "Neuromuscular hypoventilation"
+  },
+  "correct": "A",
+  "explanation": "BMI >=30, awake hypercapnia (PaCO2 >45) and sleep-disordered breathing without other causes define OHS; normal spirometry excludes COPD."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Obesity Hypoventilation Syndrome: CPAP vs BiPAP",
+  "q": "A stable outpatient with obesity hypoventilation syndrome and severe coexisting OSA (AHI 55) has no severe sustained hypoxemia. What is the best initial therapy?",
+  "options": {
+   "A": "Bilevel PAP with backup rate",
+   "B": "CPAP with weight loss counseling",
+   "C": "Supplemental oxygen alone",
+   "D": "Acetazolamide alone"
+  },
+  "correct": "B",
+  "explanation": "Most OHS patients with severe OSA respond to CPAP; BiPAP is reserved for persistent hypoventilation or hypoxemia despite CPAP."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Central Sleep Apnea & Cheyne-Stokes Respiration",
+  "q": "A 70-year-old man with HFrEF (EF 25%) has waxing and waning breathing with apneic pauses at night. Polysomnography shows crescendo-decrescendo tidal volumes and no respiratory effort during apneas. What is the diagnosis?",
+  "options": {
+   "A": "Obstructive sleep apnea",
+   "B": "Obesity hypoventilation syndrome",
+   "C": "Cheyne-Stokes respiration (central sleep apnea)",
+   "D": "Kussmaul breathing"
+  },
+  "correct": "C",
+  "explanation": "Absence of effort during apneas with a crescendo-decrescendo pattern in heart failure is Cheyne-Stokes central sleep apnea."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Central Sleep Apnea & Cheyne-Stokes Respiration",
+  "q": "What is the key mechanism of Cheyne-Stokes respiration in heart failure?",
+  "options": {
+   "A": "Collapse of the pharyngeal airway",
+   "B": "Blunted central chemosensitivity to CO2 from chronic hypercapnia",
+   "C": "Diaphragm weakness from phrenic nerve injury",
+   "D": "Hyperventilation driving PaCO2 below the apneic threshold"
+  },
+  "correct": "D",
+  "explanation": "Increased chemosensitivity and prolonged circulatory delay cause overshoot hyperventilation, hypocapnia and then central apnea."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Central Sleep Apnea & Cheyne-Stokes Respiration",
+  "q": "A patient with HFrEF (EF 30%) and predominantly central sleep apnea is considered for therapy. Which therapy should be avoided because of increased cardiovascular mortality?",
+  "options": {
+   "A": "Adaptive servo-ventilation",
+   "B": "Optimized guideline-directed heart failure therapy",
+   "C": "Nocturnal supplemental oxygen",
+   "D": "CPAP"
+  },
+  "correct": "A",
+  "explanation": "SERVE-HF showed higher cardiovascular mortality with ASV in HFrEF (EF <=45%) with predominant CSA."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Lung Cancer: Small Cell vs Non-Small Cell, Staging & Treatment",
+  "q": "A 62-year-old smoker has lung adenocarcinoma with a malignant pleural effusion confirmed by cytology and no other metastases. What is the stage?",
+  "options": {
+   "A": "Stage IIIB",
+   "B": "Stage IV (M1a)",
+   "C": "Stage IIIA",
+   "D": "Stage IIB"
+  },
+  "correct": "B",
+  "explanation": "Malignant pleural or pericardial effusion is M1a disease, which is stage IV."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Lung Cancer: Small Cell vs Non-Small Cell, Staging & Treatment",
+  "q": "A 66-year-old smoker has extensive-stage small cell lung cancer with liver metastases. What is the standard first-line treatment?",
+  "options": {
+   "A": "Lobectomy with adjuvant chemotherapy",
+   "B": "Concurrent chemoradiation with curative intent",
+   "C": "Platinum plus etoposide with an immune checkpoint inhibitor",
+   "D": "EGFR tyrosine kinase inhibitor"
+  },
+  "correct": "C",
+  "explanation": "Extensive-stage SCLC is treated with systemic chemotherapy plus atezolizumab or durvalumab; surgery is for very early stage disease."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Lung Cancer: Small Cell vs Non-Small Cell, Staging & Treatment",
+  "q": "A 58-year-old never-smoker has stage IV lung adenocarcinoma with an EGFR exon 19 deletion. What is the best first-line therapy?",
+  "options": {
+   "A": "Cisplatin and etoposide",
+   "B": "Crizotinib",
+   "C": "Pembrolizumab alone",
+   "D": "Osimertinib"
+  },
+  "correct": "D",
+  "explanation": "EGFR-mutant NSCLC is treated first-line with an EGFR TKI such as osimertinib; crizotinib targets ALK/ROS1."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Lung Nodule Work-Up: Fleischner Guidelines & PET/CT",
+  "q": "A 50-year-old nonsmoking woman has an incidental 4 mm solid pulmonary nodule on CT with no risk factors for lung cancer. What is recommended per Fleischner guidelines?",
+  "options": {
+   "A": "No routine follow-up",
+   "B": "PET/CT",
+   "C": "CT in 3 months",
+   "D": "CT-guided biopsy"
+  },
+  "correct": "A",
+  "explanation": "A solid nodule <6 mm in a low-risk patient needs no routine follow-up."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Lung Nodule Work-Up: Fleischner Guidelines & PET/CT",
+  "q": "A 65-year-old smoker has a 12 mm spiculated solid nodule in the right upper lobe with an estimated intermediate probability of malignancy. What is the best next step?",
+  "options": {
+   "A": "Chest radiograph in 6 months",
+   "B": "PET/CT",
+   "C": "CT in 12 months",
+   "D": "Sputum cytology"
+  },
+  "correct": "B",
+  "explanation": "For solid nodules >8 mm with intermediate probability, PET/CT helps stratify malignancy and guide biopsy or staging."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Lung Nodule Work-Up: Fleischner Guidelines & PET/CT",
+  "q": "Which lesion is most likely to give a false-negative PET/CT result?",
+  "options": {
+   "A": "Squamous cell carcinoma 3 cm",
+   "B": "Histoplasmoma",
+   "C": "Adenocarcinoma in situ presenting as a ground-glass nodule",
+   "D": "Large cell carcinoma 4 cm"
+  },
+  "correct": "C",
+  "explanation": "Lesions with low metabolic activity, such as AIS/lepidic tumors and carcinoid, can be PET-negative; granulomas cause false positives."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Bronchoscopy: Diagnostic & Therapeutic Indications",
+  "q": "A 3-year-old child has sudden choking while eating peanuts, followed by wheeze and decreased breath sounds on the right. What is the best method to remove the foreign body?",
+  "options": {
+   "A": "Flexible bronchoscopy at bedside",
+   "B": "Chest physiotherapy and bronchodilators",
+   "C": "Observation",
+   "D": "Rigid bronchoscopy"
+  },
+  "correct": "D",
+  "explanation": "Rigid bronchoscopy secures the airway and allows removal of foreign bodies, especially in children."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Bronchoscopy: Diagnostic & Therapeutic Indications",
+  "q": "A 38-year-old man with HIV, CD4 40/uL, has fever, dry cough and diffuse interstitial infiltrates. Induced sputum is negative for Pneumocystis. What is the best next step?",
+  "options": {
+   "A": "Bronchoalveolar lavage via bronchoscopy",
+   "B": "Empiric therapy only with no further testing",
+   "C": "Repeat chest radiograph in 4 weeks",
+   "D": "Pleural biopsy"
+  },
+  "correct": "A",
+  "explanation": "BAL has high yield for PCP when sputum induction is negative."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Bronchoscopy: Diagnostic & Therapeutic Indications",
+  "q": "A 68-year-old smoker has hemoptysis and a visible endobronchial mass in the right main bronchus on flexible bronchoscopy. What sampling provides best diagnostic yield?",
+  "options": {
+   "A": "Bronchial washings alone",
+   "B": "Forceps endobronchial biopsy",
+   "C": "Sputum cytology",
+   "D": "Transbronchial needle aspiration only"
+  },
+  "correct": "B",
+  "explanation": "Visible endobronchial lesions are best diagnosed by direct forceps biopsy, with higher yield than washings or brushings."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "EBUS & Navigational Bronchoscopy for Staging",
+  "q": "A patient with lung cancer needs mediastinal staging. Which node station cannot be reached by standard EBUS-TBNA?",
+  "options": {
+   "A": "Station 4R (lower paratracheal)",
+   "B": "Station 7 (subcarinal)",
+   "C": "Station 5 (aortopulmonary window)",
+   "D": "Station 11 (interlobar)"
+  },
+  "correct": "C",
+  "explanation": "EBUS reaches stations 2, 4, 7, 10, 11; the aortopulmonary stations 5 and 6 need mediastinotomy."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "EBUS & Navigational Bronchoscopy for Staging",
+  "q": "A 64-year-old with a central right lung mass has a PET-avid subcarinal node on CT. What is the preferred minimally invasive test to confirm mediastinal staging?",
+  "options": {
+   "A": "Mediastinoscopy as first test",
+   "B": "Thoracentesis",
+   "C": "Sputum cytology",
+   "D": "EBUS-TBNA"
+  },
+  "correct": "D",
+  "explanation": "EBUS-TBNA is the preferred first minimally invasive staging test for mediastinal nodes, with high sensitivity."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "EBUS & Navigational Bronchoscopy for Staging",
+  "q": "A 70-year-old with severe emphysema has a 1.8 cm peripheral nodule in the outer third of the lung. Which sampling approach is most appropriate to limit pneumothorax risk?",
+  "options": {
+   "A": "Electromagnetic navigational bronchoscopy",
+   "B": "CT-guided transthoracic needle biopsy",
+   "C": "Standard bronchoscopy with washing",
+   "D": "Thoracentesis"
+  },
+  "correct": "A",
+  "explanation": "Transthoracic biopsy has high pneumothorax risk in emphysema; navigational bronchoscopy samples peripheral nodules through the airways."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Thoracentesis: Technique, LDH/Protein Criteria",
+  "q": "A 70-year-old man on diuretics for heart failure has a pleural effusion whose protein and LDH meet Light criteria for an exudate. Which finding supports a transudate despite this?",
+  "options": {
+   "A": "Pleural fluid pH of 7.1",
+   "B": "Serum-effusion albumin gradient >1.2 g/dL",
+   "C": "Pleural LDH more than 2/3 the upper limit of normal serum",
+   "D": "Pleural/serum protein ratio >0.5"
+  },
+  "correct": "B",
+  "explanation": "Diuresis can falsely produce exudative criteria; an albumin gradient >1.2 g/dL indicates a transudate."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Thoracentesis: Technique, LDH/Protein Criteria",
+  "q": "During ultrasound-guided thoracentesis, where should the needle be inserted relative to the rib?",
+  "options": {
+   "A": "Just below the inferior border of the rib",
+   "B": "Midway through the intercostal space with no rib reference",
+   "C": "Just above the superior border of the rib",
+   "D": "At the center of the rib"
+  },
+  "correct": "C",
+  "explanation": "The neurovascular bundle runs along the inferior rib border, so the needle passes over the top of the rib."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Chest Tube: Indications, Types & Management",
+  "q": "Where is the chest tube usually inserted for a pneumothorax in the 'triangle of safety'?",
+  "options": {
+   "A": "2nd intercostal space, midclavicular line",
+   "B": "8th intercostal space, posterior axillary line",
+   "C": "6th intercostal space, lateral to the spine",
+   "D": "4th-5th intercostal space, anterior to the midaxillary line"
+  },
+  "correct": "D",
+  "explanation": "The triangle of safety is bounded by pectoralis major, latissimus dorsi and the 5th intercostal space."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Chest Tube: Indications, Types & Management",
+  "q": "A patient with a chest tube for pneumothorax has continuous bubbling in the water-seal chamber. What does this indicate?",
+  "options": {
+   "A": "Persistent air leak or system leak",
+   "B": "Normal lung re-expansion",
+   "C": "Tube obstruction by clot",
+   "D": "Tube dislodged into the abdomen"
+  },
+  "correct": "A",
+  "explanation": "Continuous bubbling in the water seal means air is continuously entering the system, from a bronchopleural fistula or a leak in the circuit; tidaling alone is normal."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Chest Tube: Indications, Types & Management",
+  "q": "A 28-year-old man with a stab wound to the chest has immediate drainage of 1500 mL of blood on chest tube placement. What is the next step?",
+  "options": {
+   "A": "Clamp the chest tube",
+   "B": "Emergency thoracotomy",
+   "C": "Insert a second chest tube and observe",
+   "D": "Intrapleural tPA"
+  },
+  "correct": "B",
+  "explanation": "Initial output >=1500 mL, or >200 mL/hour over 2-4 hours, indicates ongoing hemorrhage requiring thoracotomy."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Mechanical Ventilation: Volume vs Pressure Control, Weaning",
+  "q": "A patient with ARDS is placed on volume-control ventilation. What tidal volume is recommended for lung protection?",
+  "options": {
+   "A": "10 mL/kg actual body weight",
+   "B": "12 mL/kg predicted body weight",
+   "C": "6 mL/kg predicted body weight",
+   "D": "8-10 mL/kg predicted body weight with plateau pressure 40"
+  },
+  "correct": "C",
+  "explanation": "The ARDSNet strategy uses 6 mL/kg PBW with plateau pressure <=30 cmH2O to reduce mortality."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Mechanical Ventilation: Volume vs Pressure Control, Weaning",
+  "q": "Which finding best predicts successful extubation during a weaning trial?",
+  "options": {
+   "A": "Negative inspiratory force of -10 cmH2O",
+   "B": "Minute ventilation of 18 L/min",
+   "C": "PaO2/FiO2 of 120 on PEEP 10",
+   "D": "Rapid shallow breathing index of 80"
+  },
+  "correct": "D",
+  "explanation": "RSBI (RR/tidal volume in L) <105 predicts success; weak NIF, high minute ventilation and poor oxygenation predict failure."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Non-Invasive Ventilation: CPAP, BiPAP & HFNC",
+  "q": "A 66-year-old with COPD exacerbation is alert, RR 30, ABG pH 7.28, PaCO2 70 mmHg. What is the best initial ventilatory support?",
+  "options": {
+   "A": "BiPAP (noninvasive ventilation)",
+   "B": "Immediate intubation",
+   "C": "CPAP only",
+   "D": "High-flow oxygen by non-rebreather mask alone"
+  },
+  "correct": "A",
+  "explanation": "NIV reduces intubation and mortality in COPD exacerbation with acute respiratory acidosis in a cooperative patient."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Non-Invasive Ventilation: CPAP, BiPAP & HFNC",
+  "q": "A COPD patient in acute hypercapnic failure is obtunded (GCS 8) and vomiting. What is the best next step?",
+  "options": {
+   "A": "Trial of BiPAP",
+   "B": "Endotracheal intubation",
+   "C": "High-flow nasal cannula",
+   "D": "CPAP"
+  },
+  "correct": "B",
+  "explanation": "Altered consciousness and inability to protect the airway are contraindications to NIV."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Non-Invasive Ventilation: CPAP, BiPAP & HFNC",
+  "q": "Which mechanism contributes to the benefit of high-flow nasal cannula in hypoxemic respiratory failure?",
+  "options": {
+   "A": "Fixed inspiratory pressure support of 10 cmH2O",
+   "B": "Backup mandatory respiratory rate",
+   "C": "Washout of nasopharyngeal dead space with low-level positive airway pressure",
+   "D": "Reduction in alveolar surface tension"
+  },
+  "correct": "C",
+  "explanation": "HFNC delivers heated, humidified gas at high flow, washing out dead space and providing modest PEEP, but no pressure support."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Rehabilitation: Exercise Prescription & Outcomes",
+  "q": "A 68-year-old man was hospitalized for a COPD exacerbation. When is pulmonary rehabilitation best started?",
+  "options": {
+   "A": "After 6 months of clinical stability",
+   "B": "Only after FEV1 exceeds 50% predicted",
+   "C": "Only during the hospital stay",
+   "D": "Within 4 weeks of hospital discharge"
+  },
+  "correct": "D",
+  "explanation": "GOLD recommends starting pulmonary rehabilitation within 4 weeks after discharge; it reduces readmission."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Rehabilitation: Exercise Prescription & Outcomes",
+  "q": "After an 8-week pulmonary rehabilitation program, which outcome is most expected in a patient with COPD?",
+  "options": {
+   "A": "Improved 6-minute walk distance and quality of life without a change in FEV1",
+   "B": "FEV1 increase of more than 300 mL",
+   "C": "Reversal of emphysema on CT",
+   "D": "Elimination of the need for inhalers"
+  },
+  "correct": "A",
+  "explanation": "Rehabilitation improves exercise capacity, dyspnea and health status, but not the underlying airflow obstruction."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Rehabilitation: Exercise Prescription & Outcomes",
+  "q": "Which exercise prescription is recommended in a pulmonary rehabilitation program?",
+  "options": {
+   "A": "Upper-limb exercise only",
+   "B": "Supervised aerobic plus resistance training with education, 2-3 sessions weekly for 6-12 weeks",
+   "C": "Bed rest until symptoms resolve",
+   "D": "Maximal-intensity training 7 days per week"
+  },
+  "correct": "B",
+  "explanation": "Programs combine endurance and strength training, self-management education and supervision for at least 6-8 weeks."
+ }
+]

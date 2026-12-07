@@ -1,0 +1,704 @@
+[
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Tricyclic Antidepressant Overdose: Sodium Bicarbonate",
+  "q": "A 34-year-old woman is brought in 1 hour after ingesting a large quantity of amitriptyline. BP is 80/50 mmHg, HR 128/min, GCS 11. ECG shows a wide-complex sinus tachycardia with QRS 140 ms and a terminal R wave in aVR. Which is the most appropriate next step?",
+  "options": {
+   "A": "IV physostigmine",
+   "B": "IV sodium bicarbonate bolus",
+   "C": "IV flumazenil",
+   "D": "IV amiodarone"
+  },
+  "correct": "B",
+  "explanation": "TCA toxicity with QRS widening or hypotension is treated with sodium bicarbonate to overcome sodium channel blockade. Amiodarone further blocks channels and physostigmine and flumazenil can cause seizures or arrhythmias."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Tricyclic Antidepressant Overdose: Sodium Bicarbonate",
+  "q": "QRS widening and ventricular arrhythmias in tricyclic antidepressant overdose result primarily from which action?",
+  "options": {
+   "A": "Blockade of fast cardiac sodium channels",
+   "B": "Blockade of delayed rectifier potassium channels",
+   "C": "Blockade of L-type calcium channels",
+   "D": "Excessive muscarinic M2 stimulation"
+  },
+  "correct": "A",
+  "explanation": "Fast sodium channel blockade slows phase 0 depolarization in the His-Purkinje system and myocardium, widening the QRS. Sodium load and alkalinization reverse this effect."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Tricyclic Antidepressant Overdose: Sodium Bicarbonate",
+  "q": "A 28-year-old man with a tricyclic antidepressant overdose has a generalized tonic-clonic seizure in the ED. Which is the best initial treatment?",
+  "options": {
+   "A": "IV phenytoin",
+   "B": "IV physostigmine",
+   "C": "IV lorazepam",
+   "D": "IV flumazenil"
+  },
+  "correct": "C",
+  "explanation": "Benzodiazepines are first-line for TCA-induced seizures. Phenytoin is ineffective, and physostigmine and flumazenil may precipitate seizures, asystole, or arrhythmias."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Organophosphate Poisoning: SLUDGE & Atropine",
+  "q": "A farmer is brought in confused after spraying pesticide. He has drooling, tearing, vomiting, diarrhea, pinpoint pupils, HR 48/min, diffuse wheezing with copious bronchial secretions, and muscle fasciculations. What is the most likely diagnosis?",
+  "options": {
+   "A": "Anticholinergic toxicity",
+   "B": "Sympathomimetic toxicity",
+   "C": "Opioid intoxication",
+   "D": "Organophosphate poisoning"
+  },
+  "correct": "D",
+  "explanation": "Muscarinic and nicotinic excess from acetylcholinesterase inhibition causes SLUDGE, bradycardia, bronchorrhea, miosis, and fasciculations. Anticholinergic toxicity gives dry skin, mydriasis, and tachycardia."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Organophosphate Poisoning: SLUDGE & Atropine",
+  "q": "A patient with organophosphate poisoning has bradycardia and profuse bronchorrhea. Which is the most appropriate initial drug, and what is the dosing endpoint?",
+  "options": {
+   "A": "Atropine, titrated until bronchial secretions dry",
+   "B": "Physostigmine, titrated until pupils dilate",
+   "C": "Neostigmine, titrated until HR normalizes",
+   "D": "Atropine, titrated until fasciculations stop"
+  },
+  "correct": "A",
+  "explanation": "Atropine blocks muscarinic receptors; the endpoint is drying of respiratory secretions, not heart rate or pupil size. Physostigmine and neostigmine worsen cholinergic excess, and atropine does not affect fasciculations."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Organophosphate Poisoning: SLUDGE & Atropine",
+  "q": "An organophosphate-poisoned patient has received adequate atropine, and secretions are dry, but he still has fasciculations and proximal muscle weakness. Which drug addresses these findings?",
+  "options": {
+   "A": "Glycopyrrolate",
+   "B": "Pralidoxime",
+   "C": "Physostigmine",
+   "D": "Dantrolene"
+  },
+  "correct": "B",
+  "explanation": "Pralidoxime reactivates acetylcholinesterase at the nicotinic neuromuscular junction before aging occurs, reversing weakness and fasciculations. Atropine acts only on muscarinic receptors."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Carbon Monoxide Poisoning: Cherry-Red Skin & Hyperbaric O2",
+  "q": "A family of four presents in winter with headache, dizziness, and nausea. They use a gas space heater in a closed room. One member has pink-red skin. Which test best confirms the diagnosis?",
+  "options": {
+   "A": "Pulse oximetry",
+   "B": "Arterial PaO2 on blood gas",
+   "C": "Co-oximetry for carboxyhemoglobin",
+   "D": "Serum lactate"
+  },
+  "correct": "C",
+  "explanation": "Co-oximetry measures carboxyhemoglobin directly. Pulse oximetry and PaO2 are typically normal because CO-bound hemoglobin reads like oxyhemoglobin."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Carbon Monoxide Poisoning: Cherry-Red Skin & Hyperbaric O2",
+  "q": "A patient with carbon monoxide poisoning has SpO2 99% on room air but is lethargic with a headache. Which mechanism explains the tissue hypoxia?",
+  "options": {
+   "A": "Carboxyhemoglobin reduces oxygen-carrying capacity and shifts the dissociation curve left",
+   "B": "Carboxyhemoglobin shifts the dissociation curve right, increasing release",
+   "C": "Inhibition of methemoglobin reductase",
+   "D": "Reduced dissolved oxygen in plasma (low PaO2)"
+  },
+  "correct": "A",
+  "explanation": "CO binds hemoglobin with about 200-fold higher affinity than O2, reducing O2 content and impairing unloading via a left shift, while PaO2 and pulse oximetry remain misleadingly normal."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Carbon Monoxide Poisoning: Cherry-Red Skin & Hyperbaric O2",
+  "q": "A 40-year-old man rescued from a house fire is confused and ataxic. Carboxyhemoglobin is 28%. He is on 100% oxygen by non-rebreather. Which additional therapy is indicated?",
+  "options": {
+   "A": "Methylene blue",
+   "B": "Sodium nitrite",
+   "C": "N-acetylcysteine",
+   "D": "Hyperbaric oxygen"
+  },
+  "correct": "D",
+  "explanation": "Neurologic deficits or loss of consciousness with CO poisoning are indications for hyperbaric oxygen, which shortens the carboxyhemoglobin half-life and may reduce delayed neurologic sequelae. Nitrites are used for cyanide."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Electrolyte Emergencies: Severe Hyperkalemia, Hyponatremia",
+  "q": "A 55-year-old man with ESRD who missed dialysis has weakness. K+ is 7.4 mEq/L, and ECG shows peaked T waves and a widened QRS. What is the first treatment?",
+  "options": {
+   "A": "IV regular insulin with dextrose",
+   "B": "IV calcium gluconate",
+   "C": "Sodium polystyrene sulfonate",
+   "D": "Nebulized albuterol"
+  },
+  "correct": "B",
+  "explanation": "IV calcium stabilizes the myocardial membrane within minutes in hyperkalemia with ECG changes. Insulin and albuterol shift K+ but do not protect the myocardium directly."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Electrolyte Emergencies: Severe Hyperkalemia, Hyponatremia",
+  "q": "A 60-year-old woman on a thiazide has a generalized seizure. Serum Na+ is 108 mEq/L. What is the most appropriate management?",
+  "options": {
+   "A": "0.9% saline infusion over 24 hours",
+   "B": "Fluid restriction alone",
+   "C": "3% hypertonic saline bolus",
+   "D": "Tolvaptan"
+  },
+  "correct": "C",
+  "explanation": "Severe symptomatic hyponatremia with seizure requires hypertonic saline boluses to raise Na+ quickly by a few mEq/L. Fluid restriction alone is too slow for seizures."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Electrolyte Emergencies: Severe Hyperkalemia, Hyponatremia",
+  "q": "A chronic alcoholic with Na+ of 105 mEq/L was treated aggressively, and Na+ is now 128 mEq/L 24 hours later. Three days later he develops dysarthria, dysphagia, and quadriparesis. What is the diagnosis?",
+  "options": {
+   "A": "Osmotic demyelination syndrome",
+   "B": "Wernicke encephalopathy",
+   "C": "Cerebral edema",
+   "D": "Guillain-Barre syndrome"
+  },
+  "correct": "A",
+  "explanation": "Correcting chronic hyponatremia faster than 8-10 mEq/L per 24 hours causes osmotic demyelination, classically of the pons, with delayed quadriparesis and bulbar signs. Alcoholism is a risk factor."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Kidney Injury: ER Evaluation & Indications for Dialysis",
+  "q": "A 68-year-old man has 2 days of vomiting and poor intake. BP is 98/60 mmHg with orthostasis, creatinine 2.8 mg/dL, BUN 60 mg/dL. Which urine finding is expected?",
+  "options": {
+   "A": "FeNa below 1%",
+   "B": "FeNa above 2%",
+   "C": "Muddy brown granular casts",
+   "D": "White blood cell casts"
+  },
+  "correct": "A",
+  "explanation": "Prerenal azotemia from volume depletion shows avid sodium retention (FeNa <1%) and a BUN:creatinine ratio above 20. Muddy brown casts indicate ATN."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Kidney Injury: ER Evaluation & Indications for Dialysis",
+  "q": "A 62-year-old man with AKI from sepsis, BUN 160 mg/dL, develops chest pain and a pericardial friction rub. ECG shows diffuse ST elevation. What is the most appropriate treatment?",
+  "options": {
+   "A": "Pericardiocentesis",
+   "B": "High-dose corticosteroids",
+   "C": "Urgent hemodialysis",
+   "D": "Thrombolysis"
+  },
+  "correct": "C",
+  "explanation": "Uremic pericarditis is an indication for dialysis (AEIOU: acidosis, electrolytes, intoxication, overload, uremia). Dialysis treats the underlying cause; thrombolysis risks hemopericardium."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Kidney Injury: ER Evaluation & Indications for Dialysis",
+  "q": "A 58-year-old man has creatinine rising from 1.0 to 3.4 mg/dL after 12 hours of hypotension during surgery. Urinalysis shows muddy brown granular casts, and FeNa is 3%. What is the diagnosis?",
+  "options": {
+   "A": "Prerenal azotemia",
+   "B": "Acute tubular necrosis",
+   "C": "Acute interstitial nephritis",
+   "D": "Postrenal obstruction"
+  },
+  "correct": "B",
+  "explanation": "Prolonged ischemia causes ATN, characterized by muddy brown casts and FeNa above 2% because tubular sodium reabsorption fails. Prerenal azotemia would have FeNa below 1%."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Heatstroke: Exertional vs Classic & Rapid Cooling",
+  "q": "A 78-year-old woman is found confused in her apartment without air conditioning during a heat wave. Temp is 41.2 C, skin is hot and dry, and she is tachycardic and hypotensive. What is the most likely diagnosis?",
+  "options": {
+   "A": "Classic heatstroke",
+   "B": "Heat exhaustion",
+   "C": "Neuroleptic malignant syndrome",
+   "D": "Malignant hyperthermia"
+  },
+  "correct": "A",
+  "explanation": "Core temperature above 40 C with CNS dysfunction in a heat wave without exertion is classic (non-exertional) heatstroke in the elderly. Heat exhaustion lacks CNS dysfunction."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Heatstroke: Exertional vs Classic & Rapid Cooling",
+  "q": "A 22-year-old football player collapses during summer practice with core temp 41.8 C and confusion. Which is the most effective initial treatment?",
+  "options": {
+   "A": "Acetaminophen",
+   "B": "Cold water immersion",
+   "C": "Dantrolene",
+   "D": "Ice packs to the groin and axillae only"
+  },
+  "correct": "B",
+  "explanation": "Rapid cooling with cold water immersion gives the lowest mortality in exertional heatstroke. Antipyretics are ineffective as the hypothalamic set point is normal."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Heatstroke: Exertional vs Classic & Rapid Cooling",
+  "q": "A marathon runner with exertional heatstroke has dark urine, CK 45,000 U/L, and creatinine 2.1 mg/dL after cooling. Which complication is most likely?",
+  "options": {
+   "A": "Central diabetes insipidus",
+   "B": "Adrenal crisis",
+   "C": "Hypocalcemic tetany",
+   "D": "Rhabdomyolysis with acute kidney injury"
+  },
+  "correct": "D",
+  "explanation": "Exertional heatstroke causes muscle breakdown with myoglobinuria and AKI; treat with aggressive IV fluids. Early hypocalcemia is common but the key complication is renal injury."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypothermia & Frostbite Management",
+  "q": "A hypothermic hiker with a core temp of 28 C has bradycardia. Which ECG finding is characteristic?",
+  "options": {
+   "A": "Osborn (J) waves",
+   "B": "Delta waves",
+   "C": "Epsilon waves",
+   "D": "Prominent U waves"
+  },
+  "correct": "A",
+  "explanation": "Osborn waves are a positive deflection at the QRS-ST junction typical of hypothermia. Delta waves signify WPW; epsilon waves signify ARVC."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypothermia & Frostbite Management",
+  "q": "A hiker has white, hard, insensate toes after prolonged cold exposure. No refreezing risk exists. What is the best initial management?",
+  "options": {
+   "A": "Rubbing the toes with snow",
+   "B": "Rapid rewarming in circulating warm water (about 37-39 C)",
+   "C": "Dry heat from an open fire",
+   "D": "Immediate amputation"
+  },
+  "correct": "B",
+  "explanation": "Rapid rewarming in warm water plus analgesia is standard for frostbite when refreezing will not occur. Rubbing and dry heat cause further tissue damage, and amputation is delayed until demarcation."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypothermia & Frostbite Management",
+  "q": "A hypothermic patient at 27 C is pulseless in ventricular fibrillation. What is the most appropriate approach?",
+  "options": {
+   "A": "Declare death after 20 minutes of CPR",
+   "B": "Repeat high-dose epinephrine every 3-5 minutes",
+   "C": "Continue CPR with active core rewarming (ECMO if available)",
+   "D": "Passive external rewarming only"
+  },
+  "correct": "C",
+  "explanation": "Severe hypothermia protects the brain and the heart is often unresponsive until rewarmed. Resuscitation continues with active core rewarming, as no one is dead until warm and dead."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Drowning & Near-Drowning",
+  "q": "A rescuer pulls a 25-year-old man from a pool, unresponsive with a pulse but not breathing. What is the first priority?",
+  "options": {
+   "A": "Abdominal thrusts to remove water",
+   "B": "Rescue breaths",
+   "C": "Chest compressions only",
+   "D": "Cervical spine imaging before any intervention"
+  },
+  "correct": "B",
+  "explanation": "Drowning kills through hypoxia, so ventilation is the priority; abdominal thrusts are not recommended. Compressions-only CPR is inadequate for hypoxic arrest."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Drowning & Near-Drowning",
+  "q": "Which is the primary pathophysiologic mechanism of injury in drowning, regardless of fresh or salt water?",
+  "options": {
+   "A": "Hypoxemia",
+   "B": "Hyponatremia from fresh water",
+   "C": "Hemolysis from hypotonic fluid",
+   "D": "Hypernatremia from salt water"
+  },
+  "correct": "A",
+  "explanation": "Laryngospasm and aspiration cause hypoxemia and subsequent hypoxic brain injury. Significant electrolyte shifts are uncommon in clinical drowning."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Drowning & Near-Drowning",
+  "q": "A 6-year-old boy was submerged briefly in a pool, coughed on rescue, and is now alert with SpO2 98% and clear lungs. What is the best management?",
+  "options": {
+   "A": "Discharge immediately",
+   "B": "Prophylactic IV antibiotics",
+   "C": "Corticosteroids",
+   "D": "Observe for several hours with repeat exam"
+  },
+  "correct": "D",
+  "explanation": "Pulmonary edema or aspiration pneumonitis can appear late, so asymptomatic patients are observed for about 4-6 hours. Antibiotics and steroids are not indicated."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Electric Injury & Lightning Strike",
+  "q": "Lightning strikes a group of five hikers. One is pulseless and apneic, three are moaning with burns, and one is walking and confused. Which patient is treated first?",
+  "options": {
+   "A": "The moaning hikers with burns",
+   "B": "The confused walking hiker",
+   "C": "The pulseless apneic hiker",
+   "D": "The hiker with the most extensive burns"
+  },
+  "correct": "C",
+  "explanation": "Lightning triage is reversed: victims in respiratory or cardiac arrest are resuscitated first because they often respond to prompt CPR."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Electric Injury & Lightning Strike",
+  "q": "An electrician has a high-voltage burn to the hand and foot. Urine is dark, dipstick heme-positive with no RBCs, and CK is 30,000 U/L. What is the most appropriate management?",
+  "options": {
+   "A": "Aggressive IV crystalloid fluids",
+   "B": "Fluid restriction because burn area is small",
+   "C": "IV furosemide alone",
+   "D": "Observe and repeat CK in 24 hours"
+  },
+  "correct": "A",
+  "explanation": "Deep muscle injury from high-voltage current causes rhabdomyolysis and myoglobinuria, which require aggressive IV fluids to maintain urine output. Surface burns underestimate damage."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Electric Injury & Lightning Strike",
+  "q": "A man grasps a household live wire and cannot release it, then collapses. Which arrhythmia is most likely from low-voltage alternating current?",
+  "options": {
+   "A": "Asystole",
+   "B": "Torsades de pointes",
+   "C": "Complete heart block",
+   "D": "Ventricular fibrillation"
+  },
+  "correct": "D",
+  "explanation": "Low-voltage AC at 60 Hz can cause tetany and ventricular fibrillation. High-voltage DC and lightning more often cause asystole."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Testicular Torsion: Doppler US & Surgical Emergency",
+  "q": "A 13-year-old boy has sudden severe left scrotal pain with nausea. The testis is high-riding with a horizontal lie, and the cremasteric reflex is absent. What is the most likely diagnosis?",
+  "options": {
+   "A": "Epididymitis",
+   "B": "Testicular torsion",
+   "C": "Torsion of the appendix testis",
+   "D": "Incarcerated inguinal hernia"
+  },
+  "correct": "B",
+  "explanation": "Abrupt onset, high-riding horizontal testis, and absent cremasteric reflex indicate testicular torsion. Epididymitis has a gradual onset and a preserved reflex."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Testicular Torsion: Doppler US & Surgical Emergency",
+  "q": "Which scrotal Doppler ultrasound finding confirms testicular torsion?",
+  "options": {
+   "A": "Absent or decreased intratesticular arterial flow",
+   "B": "Increased flow with an enlarged epididymis",
+   "C": "Anechoic fluid around the testis only",
+   "D": "Dilated pampiniform veins on Valsalva"
+  },
+  "correct": "A",
+  "explanation": "Decreased or absent flow to the affected testis (or a whirlpool sign of the cord) confirms torsion. Increased flow suggests epididymitis."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Testicular Torsion: Doppler US & Surgical Emergency",
+  "q": "During surgical exploration for torsion, the affected testis is detorsed and viable. What additional step is recommended?",
+  "options": {
+   "A": "Orchiectomy of the contralateral testis",
+   "B": "Observation without further surgery",
+   "C": "Fixation of both testes (bilateral orchiopexy)",
+   "D": "Antibiotics only"
+  },
+  "correct": "C",
+  "explanation": "The bell-clapper deformity is usually bilateral, so the contralateral testis is also fixed to prevent future torsion. Salvage is best within about 6 hours."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Urinary Retention",
+  "q": "A 72-year-old man with BPH has suprapubic pain and cannot void for 12 hours. Bladder scan shows 850 mL. What is the next step?",
+  "options": {
+   "A": "Cystoscopy",
+   "B": "CT of the abdomen",
+   "C": "Oral alpha-blocker alone",
+   "D": "Urethral catheterization"
+  },
+  "correct": "D",
+  "explanation": "Acute urinary retention is treated with immediate bladder decompression by catheter. Alpha-blockers and cystoscopy may follow but do not provide immediate relief."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Urinary Retention",
+  "q": "After catheterization drains 1.8 L, a patient produces 350 mL/h of urine and becomes lightheaded with BP 95/55 mmHg. What is the most appropriate management?",
+  "options": {
+   "A": "IV isotonic fluid replacement with electrolyte monitoring",
+   "B": "Clamp the catheter",
+   "C": "Desmopressin",
+   "D": "Furosemide"
+  },
+  "correct": "A",
+  "explanation": "Post-obstructive diuresis can cause volume and electrolyte loss, so replace losses with IV fluids and monitor electrolytes. Clamping risks recurrent obstruction."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Urinary Retention",
+  "q": "A 30-year-old woman has urinary retention, low back pain, saddle anesthesia, and bilateral leg weakness. What is the most appropriate next test?",
+  "options": {
+   "A": "Renal ultrasound",
+   "B": "Emergent MRI of the lumbosacral spine",
+   "C": "Urine culture",
+   "D": "Pelvic ultrasound"
+  },
+  "correct": "B",
+  "explanation": "Retention with saddle anesthesia and bilateral weakness suggests cauda equina syndrome, which requires emergent MRI and neurosurgical decompression."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Ectopic Pregnancy: B-hCG & Transvaginal Ultrasound",
+  "q": "A 26-year-old woman at 7 weeks by LMP has pelvic pain and light vaginal bleeding. Serum hCG is 4,200 mIU/mL. Transvaginal US shows an empty uterus, a left adnexal mass, and small free fluid. What is the most likely diagnosis?",
+  "options": {
+   "A": "Threatened abortion",
+   "B": "Hydatidiform mole",
+   "C": "Ectopic pregnancy",
+   "D": "Ovarian torsion"
+  },
+  "correct": "C",
+  "explanation": "hCG above the discriminatory zone with no intrauterine gestation and an adnexal mass indicates ectopic pregnancy, most often in the fallopian tube."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Ectopic Pregnancy: B-hCG & Transvaginal Ultrasound",
+  "q": "A woman with a positive pregnancy test has severe abdominal pain, BP 78/40 mmHg, HR 130/min, and free fluid in Morison pouch on FAST. What is the best management?",
+  "options": {
+   "A": "Emergent surgery",
+   "B": "Methotrexate",
+   "C": "Repeat hCG in 48 hours",
+   "D": "Expectant management"
+  },
+  "correct": "A",
+  "explanation": "Hemodynamic instability with suspected ruptured ectopic requires immediate surgical control of bleeding. Methotrexate is only for stable, unruptured cases."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Ectopic Pregnancy: B-hCG & Transvaginal Ultrasound",
+  "q": "A hemodynamically stable woman has mild pain, hCG 1,800 mIU/mL, and a 2.5 cm unruptured tubal mass with no cardiac activity. CBC and liver and renal function are normal. What is the best treatment?",
+  "options": {
+   "A": "Dilation and curettage",
+   "B": "Methotrexate",
+   "C": "Laparoscopic salpingectomy",
+   "D": "Oral misoprostol"
+  },
+  "correct": "B",
+  "explanation": "Methotrexate is appropriate for stable, unruptured ectopic pregnancy with low hCG, small mass, and no fetal cardiac activity, with normal labs. D&C does not treat tubal pregnancy."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Pediatric Emergencies: Fever Without Source, Dehydration, Stridor",
+  "q": "A 3-week-old boy has rectal temperature 38.4 C but looks well. What is the best management?",
+  "options": {
+   "A": "Admission with full sepsis evaluation including LP and empiric IV antibiotics",
+   "B": "Acetaminophen and discharge",
+   "C": "Oral amoxicillin and follow-up in 48 hours",
+   "D": "Observation without testing"
+  },
+  "correct": "A",
+  "explanation": "Febrile neonates have a high rate of serious bacterial infection even when well-appearing and need a full workup and empiric IV antibiotics."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Pediatric Emergencies: Fever Without Source, Dehydration, Stridor",
+  "q": "A 2-year-old has a barking cough, inspiratory stridor only when agitated, and low-grade fever after a URI. What is the best treatment?",
+  "options": {
+   "A": "Amoxicillin",
+   "B": "Single dose of dexamethasone",
+   "C": "Nebulized albuterol",
+   "D": "Endotracheal intubation"
+  },
+  "correct": "B",
+  "explanation": "This is mild viral croup, for which a single dose of corticosteroid is first-line. Antibiotics are not indicated, and intubation is for impending failure."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Pediatric Emergencies: Fever Without Source, Dehydration, Stridor",
+  "q": "An 18-month-old with gastroenteritis has dry mucous membranes, mild tachycardia, and is drinking when offered. What is the best treatment?",
+  "options": {
+   "A": "IV normal saline bolus",
+   "B": "Loperamide",
+   "C": "Oral rehydration solution in small frequent amounts",
+   "D": "Withhold feeds for 24 hours"
+  },
+  "correct": "C",
+  "explanation": "Mild-to-moderate dehydration is managed with oral rehydration. IV fluids are reserved for severe dehydration or failure of oral therapy; antimotility agents are avoided in children."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Epistaxis Management",
+  "q": "A 12-year-old has had a nosebleed for 10 minutes from the left nostril while sitting. Where is the likely source, and what is the first step?",
+  "options": {
+   "A": "Kiesselbach plexus; pinch the soft part of the nose for 10-15 minutes leaning forward",
+   "B": "Sphenopalatine artery; anterior packing at once",
+   "C": "Kiesselbach plexus; tilt the head back and pinch the bridge",
+   "D": "Anterior ethmoid artery; silver nitrate cautery"
+  },
+  "correct": "A",
+  "explanation": "Most epistaxis is anterior from Kiesselbach plexus and responds to sustained direct pressure on the soft nose while leaning forward."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Epistaxis Management",
+  "q": "Anterior epistaxis persists after 15 minutes of pressure and topical oxymetazoline. A small bleeding vessel is visible on the anterior septum. What is the next step?",
+  "options": {
+   "A": "Posterior balloon packing",
+   "B": "Silver nitrate cautery",
+   "C": "Embolization",
+   "D": "Fresh frozen plasma"
+  },
+  "correct": "B",
+  "explanation": "A visible anterior bleeding point is cauterized with silver nitrate after vasoconstrictor and anesthetic. If cautery fails, anterior packing is next."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Epistaxis Management",
+  "q": "A 70-year-old hypertensive man has bleeding down the posterior pharynx despite anterior packing. Which vessel is the most likely source?",
+  "options": {
+   "A": "Anterior ethmoid artery",
+   "B": "Superior labial artery",
+   "C": "Kiesselbach plexus",
+   "D": "Sphenopalatine artery branches"
+  },
+  "correct": "D",
+  "explanation": "Posterior epistaxis arises from sphenopalatine artery branches (Woodruff plexus) and requires posterior packing or balloon tamponade with admission."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Foreign Body Aspiration & Ingestion",
+  "q": "A 2-year-old suddenly begins coughing and wheezing while eating peanuts. Breath sounds are decreased on the right, and an expiratory chest film shows right hyperinflation. What is the next step?",
+  "options": {
+   "A": "Albuterol nebulization",
+   "B": "Back blows",
+   "C": "Rigid bronchoscopy",
+   "D": "Oral antibiotics"
+  },
+  "correct": "C",
+  "explanation": "Unilateral air trapping after choking indicates a bronchial foreign body, requiring bronchoscopic removal. Bronchodilators do not help."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Foreign Body Aspiration & Ingestion",
+  "q": "A 3-year-old swallowed a button battery, and X-ray shows it in the esophagus. What is the best management?",
+  "options": {
+   "A": "Emergent endoscopic removal",
+   "B": "Repeat X-ray in 24 hours",
+   "C": "Oral laxatives",
+   "D": "Induce emesis"
+  },
+  "correct": "A",
+  "explanation": "An esophageal button battery causes liquefactive necrosis within hours and requires emergent removal. Observation risks perforation or fistula."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Foreign Body Aspiration & Ingestion",
+  "q": "A 4-year-old swallowed a coin; he is asymptomatic and X-ray shows the coin in the stomach. What is the best management?",
+  "options": {
+   "A": "Emergent endoscopy",
+   "B": "Expectant observation for passage",
+   "C": "Surgical removal",
+   "D": "Induction of emesis"
+  },
+  "correct": "B",
+  "explanation": "Coins beyond the esophagus usually pass spontaneously, so observation is appropriate. Esophageal coins require removal."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Procedural Sedation & Analgesia in the ER",
+  "q": "Which mechanism best describes ketamine, used for dissociative sedation during fracture reduction?",
+  "options": {
+   "A": "NMDA receptor antagonism",
+   "B": "GABA-A receptor potentiation",
+   "C": "Mu opioid receptor agonism",
+   "D": "Alpha-2 agonism"
+  },
+  "correct": "A",
+  "explanation": "Ketamine blocks NMDA receptors, producing analgesia and amnesia with preserved airway reflexes and respiratory drive."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Procedural Sedation & Analgesia in the ER",
+  "q": "A patient develops hypoventilation after midazolam for a procedure. Stimulation and airway repositioning are insufficient. Which reversal agent is appropriate?",
+  "options": {
+   "A": "Naloxone",
+   "B": "Physostigmine",
+   "C": "Sugammadex",
+   "D": "Flumazenil"
+  },
+  "correct": "D",
+  "explanation": "Flumazenil is a competitive benzodiazepine antagonist, used cautiously because it may precipitate seizures in dependent patients. Naloxone reverses opioids."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Procedural Sedation & Analgesia in the ER",
+  "q": "A hypotensive 68-year-old man with AF needs synchronized cardioversion. BP is 90/60 mmHg. Which sedative is the best choice?",
+  "options": {
+   "A": "Propofol",
+   "B": "Etomidate",
+   "C": "Midazolam",
+   "D": "Dexmedetomidine"
+  },
+  "correct": "B",
+  "explanation": "Etomidate gives rapid sedation with minimal hemodynamic effect. Propofol and midazolam cause hypotension; dexmedetomidine can cause bradycardia and hypotension."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "FAST Exam & Point-of-Care Ultrasound",
+  "q": "A 30-year-old with blunt abdominal trauma is hypotensive (BP 70/40 mmHg) with fluid in Morison pouch on FAST. What is the next step?",
+  "options": {
+   "A": "CT abdomen with contrast",
+   "B": "Observation and repeat FAST",
+   "C": "Emergent laparotomy",
+   "D": "Diagnostic peritoneal lavage"
+  },
+  "correct": "C",
+  "explanation": "Hemodynamic instability with positive FAST indicates intra-abdominal hemorrhage needing surgery. CT is only for stable patients."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "FAST Exam & Point-of-Care Ultrasound",
+  "q": "A stable 25-year-old after a motor vehicle collision has persistent abdominal pain and a negative FAST. What is the best next step?",
+  "options": {
+   "A": "CT abdomen and pelvis with IV contrast",
+   "B": "Discharge",
+   "C": "Repeat FAST in 1 week",
+   "D": "Exploratory laparotomy"
+  },
+  "correct": "A",
+  "explanation": "FAST has limited sensitivity for retroperitoneal and hollow viscus injury and cannot exclude solid organ injury, so a stable patient with persistent symptoms needs CT."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "FAST Exam & Point-of-Care Ultrasound",
+  "q": "On an extended FAST of a trauma patient with dyspnea, M-mode shows a barcode sign and lung sliding is absent on the right. What does this indicate?",
+  "options": {
+   "A": "Pleural effusion",
+   "B": "Pericardial tamponade",
+   "C": "Pulmonary embolism",
+   "D": "Pneumothorax"
+  },
+  "correct": "D",
+  "explanation": "Absent lung sliding with a barcode (stratosphere) sign is the ultrasound hallmark of pneumothorax."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Mass Casualty Triage: START & JumpSTART",
+  "q": "In START triage, a mass-casualty victim is able to walk. How should this patient be categorized?",
+  "options": {
+   "A": "Minor (green)",
+   "B": "Delayed (yellow)",
+   "C": "Immediate (red)",
+   "D": "Expectant (black)"
+  },
+  "correct": "A",
+  "explanation": "Any victim who can walk is minor (green) and directed to a designated area, which is the first step in START."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Mass Casualty Triage: START & JumpSTART",
+  "q": "A non-ambulatory adult victim is breathing at 36 breaths/min. Which START category applies?",
+  "options": {
+   "A": "Delayed (yellow)",
+   "B": "Immediate (red)",
+   "C": "Minor (green)",
+   "D": "Expectant (black)"
+  },
+  "correct": "B",
+  "explanation": "In START, a respiratory rate above 30/min makes the patient immediate (red) without further assessment."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Mass Casualty Triage: START & JumpSTART",
+  "q": "In JumpSTART, a 5-year-old child is not breathing after airway repositioning but has a palpable pulse. What is the next step?",
+  "options": {
+   "A": "Tag as expectant (black)",
+   "B": "Tag as minor (green)",
+   "C": "Give five rescue breaths",
+   "D": "Begin chest compressions"
+  },
+  "correct": "C",
+  "explanation": "In JumpSTART, apneic children with a pulse receive five rescue breaths; if breathing resumes they are tagged immediate, otherwise expectant."
+ }
+]

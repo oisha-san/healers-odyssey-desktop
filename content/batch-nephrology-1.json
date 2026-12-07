@@ -1,0 +1,509 @@
+[
+ {
+  "specialty": "Nephrology",
+  "topic": "GFR Calculation: CKD-EPI & MDRD Formulas",
+  "q": "A laboratory updates its eGFR reporting from the 2009 to the 2021 CKD-EPI creatinine equation. Which change was made?",
+  "options": {
+   "A": "Addition of body weight as a variable",
+   "B": "Addition of 24-hour urine creatinine as a variable",
+   "C": "Removal of the race coefficient",
+   "D": "Replacement of serum creatinine with BUN"
+  },
+  "correct": "C",
+  "explanation": "The 2021 CKD-EPI creatinine equation uses serum creatinine, age, and sex only and no longer includes a race coefficient. It does not use weight; body weight is a Cockcroft-Gault variable."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "GFR Calculation: CKD-EPI & MDRD Formulas",
+  "q": "A 24-year-old muscular bodybuilder who takes creatine supplements has serum creatinine 1.4 mg/dL and creatinine-based eGFR 58 mL/min/1.73 m2. Urinalysis is normal and there is no albuminuria. Which is the best next step to confirm kidney function?",
+  "options": {
+   "A": "Measure serum cystatin C and calculate eGFR",
+   "B": "Renal biopsy",
+   "C": "Start an ACE inhibitor",
+   "D": "Repeat creatinine-based eGFR using the MDRD equation"
+  },
+  "correct": "A",
+  "explanation": "Creatinine-based eGFR is unreliable with high muscle mass or creatine intake; cystatin C is independent of muscle mass and is used to confirm eGFR. MDRD also relies on creatinine and would be equally misleading."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "GFR Calculation: CKD-EPI & MDRD Formulas",
+  "q": "Which variable is used in the Cockcroft-Gault equation for estimating renal function but is NOT part of the CKD-EPI creatinine equation?",
+  "options": {
+   "A": "Serum creatinine",
+   "B": "Age",
+   "C": "Sex",
+   "D": "Body weight"
+  },
+  "correct": "D",
+  "explanation": "Cockcroft-Gault uses age, weight, sex, and serum creatinine, giving creatinine clearance in mL/min. CKD-EPI uses creatinine, age, and sex and is normalized to body surface area."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Urinalysis Interpretation: Casts, Protein, Hematuria & Microscopy",
+  "q": "A 22-year-old man has dark urine and hypertension 2 weeks after a sore throat. Urine microscopy shows dysmorphic RBCs and red cell casts. These casts most strongly indicate bleeding from which site?",
+  "options": {
+   "A": "The bladder",
+   "B": "The glomerulus",
+   "C": "The renal pelvis",
+   "D": "The urethra"
+  },
+  "correct": "B",
+  "explanation": "RBC casts form when red cells pass through damaged glomerular capillaries and are molded in the tubule; they are diagnostic of glomerulonephritis. Lower urinary tract bleeding produces non-dysmorphic RBCs without casts."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Urinalysis Interpretation: Casts, Protein, Hematuria & Microscopy",
+  "q": "A 35-year-old woman has periorbital edema. Urinalysis shows 4+ protein, and microscopy reveals oval fat bodies with Maltese cross appearance under polarized light plus fatty casts. Which condition is most likely?",
+  "options": {
+   "A": "Nephrotic syndrome",
+   "B": "Acute pyelonephritis",
+   "C": "Prerenal azotemia",
+   "D": "Acute tubular necrosis"
+  },
+  "correct": "A",
+  "explanation": "Oval fat bodies and fatty casts reflect heavy lipiduria and are typical of nephrotic-range proteinuria. Pyelonephritis shows WBC casts, and ATN shows muddy brown granular casts."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Urinalysis Interpretation: Casts, Protein, Hematuria & Microscopy",
+  "q": "A 62-year-old man with anemia and back pain has 3+ protein on sulfosalicylic acid testing but a negative urine dipstick for protein. What is the most likely explanation?",
+  "options": {
+   "A": "Heavy albuminuria",
+   "B": "Gross hematuria",
+   "C": "Urinary excretion of free light chains",
+   "D": "Myoglobinuria"
+  },
+  "correct": "C",
+  "explanation": "The dipstick detects mainly albumin, whereas sulfosalicylic acid precipitates all proteins including Bence Jones light chains. This pattern suggests multiple myeloma."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: KDIGO Classification & Pre-renal, Intrinsic, Post-renal",
+  "q": "A 70-year-old man has a baseline creatinine of 0.9 mg/dL. After septic shock his creatinine is 2.8 mg/dL. According to KDIGO criteria, what is the AKI stage?",
+  "options": {
+   "A": "Stage 1",
+   "B": "Stage 3",
+   "C": "Stage 2",
+   "D": "No AKI by KDIGO criteria"
+  },
+  "correct": "B",
+  "explanation": "A creatinine rise to 3.0 times baseline or more defines KDIGO stage 3 (2.8 is 3.1 times 0.9), as does creatinine 4.0 mg/dL or more or initiation of renal replacement therapy. Stage 2 is 2.0 to 2.9 times baseline."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: KDIGO Classification & Pre-renal, Intrinsic, Post-renal",
+  "q": "A 45-year-old woman with 3 days of vomiting and diarrhea has BP 90/55 mmHg, dry mucous membranes, and creatinine 2.4 mg/dL (baseline 0.8). Which urine findings are most likely?",
+  "options": {
+   "A": "Urine sodium below 20 mEq/L, FeNa below 1%, and bland sediment",
+   "B": "FeNa above 2% with muddy brown casts",
+   "C": "Urine osmolality near 300 mOsm/kg with FeNa above 2%",
+   "D": "RBC casts with dysmorphic RBCs"
+  },
+  "correct": "A",
+  "explanation": "Prerenal AKI from volume depletion causes avid sodium and water retention, giving low urinary sodium, FeNa below 1%, concentrated urine, and bland sediment. Muddy brown casts and FeNa above 2% indicate ATN."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: KDIGO Classification & Pre-renal, Intrinsic, Post-renal",
+  "q": "A 74-year-old man with benign prostatic hyperplasia has had no urine output for 12 hours with lower abdominal discomfort. Creatinine is 3.1 mg/dL (baseline 1.0). Bedside ultrasound shows a markedly distended bladder. What is the best next step?",
+  "options": {
+   "A": "Administer a 2 L normal saline bolus",
+   "B": "Perform renal biopsy",
+   "C": "Start hemodialysis",
+   "D": "Place a urinary catheter"
+  },
+  "correct": "D",
+  "explanation": "This is postrenal AKI from bladder outlet obstruction, and bladder decompression via catheter is the immediate treatment. A fluid bolus will not relieve obstruction, and dialysis is not indicated at this point."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: ATN Pathophysiology, Muddy Brown Casts & Recovery",
+  "q": "A 66-year-old man develops oliguria and creatinine rise from 1.0 to 3.4 mg/dL after a prolonged hypotensive episode during aortic surgery. Creatinine does not improve with IV fluids. Urine shows muddy brown granular casts and FeNa of 3%. What is the most likely diagnosis?",
+  "options": {
+   "A": "Prerenal azotemia",
+   "B": "Acute tubular necrosis",
+   "C": "Acute interstitial nephritis",
+   "D": "Postrenal obstruction"
+  },
+  "correct": "B",
+  "explanation": "Ischemic ATN follows prolonged hypoperfusion and is characterized by muddy brown granular casts of sloughed tubular cells, FeNa above 2%, and failure to respond to volume. Prerenal azotemia would reverse with fluids and have FeNa below 1%."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: ATN Pathophysiology, Muddy Brown Casts & Recovery",
+  "q": "Which nephron segments are most susceptible to ischemic acute tubular necrosis?",
+  "options": {
+   "A": "Proximal tubule (S3 segment) and medullary thick ascending limb",
+   "B": "Glomerular capillary tuft and podocytes",
+   "C": "Cortical collecting duct and papilla",
+   "D": "Distal convoluted tubule and macula densa"
+  },
+  "correct": "A",
+  "explanation": "These segments have high metabolic demand for active transport and operate in a relatively hypoxic medullary environment, so they are injured first by ischemia. The glomerulus is not the primary site in ATN."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: ATN Pathophysiology, Muddy Brown Casts & Recovery",
+  "q": "A patient recovering from ATN enters a polyuric phase with urine output of 4 L/day. Which complication is most likely if fluids are not replaced?",
+  "options": {
+   "A": "Hyperkalemia with volume overload",
+   "B": "Hypernatremia from sodium retention",
+   "C": "Hypovolemia with hypokalemia and hypomagnesemia",
+   "D": "Metabolic alkalosis with hypocalcemia only"
+  },
+  "correct": "C",
+  "explanation": "During recovery, regenerating tubules cannot yet reabsorb sodium, water, and electrolytes normally, so large urinary losses cause volume depletion and hypokalemia or hypomagnesemia. Hyperkalemia is typical of the oliguric phase."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: Contrast-Induced Nephropathy Prevention",
+  "q": "A 68-year-old man with CKD stage 3 (eGFR 40) will undergo contrast CT with IV contrast. Which is the best measure to reduce the risk of contrast-induced nephropathy?",
+  "options": {
+   "A": "Furosemide to induce forced diuresis",
+   "B": "Prophylactic hemodialysis after the scan",
+   "C": "Mannitol infusion",
+   "D": "Intravenous isotonic saline volume expansion"
+  },
+  "correct": "D",
+  "explanation": "Isotonic volume expansion is the best-supported preventive measure, along with minimizing contrast volume and holding nephrotoxins. Forced diuresis and prophylactic dialysis do not prevent injury and may worsen it."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: Contrast-Induced Nephropathy Prevention",
+  "q": "A 64-year-old diabetic man undergoes coronary angiography. Which describes the typical course of contrast-induced nephropathy?",
+  "options": {
+   "A": "Creatinine rises only after 4-6 weeks and is permanent",
+   "B": "Creatinine rises within 24-48 hours, peaks at 3-5 days, and returns toward baseline within 7-10 days",
+   "C": "Creatinine peaks at 6 hours and normalizes within 12 hours",
+   "D": "Creatinine rises at 3 weeks with eosinophiluria and rash"
+  },
+  "correct": "B",
+  "explanation": "Contrast nephropathy is a form of ATN that typically follows this time course and usually resolves. Delayed rash and eosinophiluria suggest interstitial nephritis."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "AKI: Contrast-Induced Nephropathy Prevention",
+  "q": "Which mechanism best explains contrast-induced nephropathy?",
+  "options": {
+   "A": "Renal medullary vasoconstriction with direct tubular cell toxicity",
+   "B": "Immune complex deposition in the glomerular basement membrane",
+   "C": "Intratubular crystal obstruction by uric acid",
+   "D": "Allergic T-cell mediated interstitial inflammation"
+  },
+  "correct": "A",
+  "explanation": "Contrast causes medullary ischemia through vasoconstriction plus direct oxidative injury to tubular epithelium, producing ATN. It is not an immune-complex or hypersensitivity process."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "CKD: KDIGO Staging (GFR & Albuminuria), Complications & Management",
+  "q": "A 62-year-old man with type 2 diabetes has eGFR 38 mL/min/1.73 m2 and urine albumin-to-creatinine ratio 450 mg/g, persistent for over 3 months. What is his KDIGO CKD category?",
+  "options": {
+   "A": "G3a A2",
+   "B": "G3b A3",
+   "C": "G4 A2",
+   "D": "G3b A2"
+  },
+  "correct": "B",
+  "explanation": "eGFR 30-44 is G3b, and albuminuria above 300 mg/g is A3. G3a is eGFR 45-59 and A2 is 30-300 mg/g."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "CKD: KDIGO Staging (GFR & Albuminuria), Complications & Management",
+  "q": "A 58-year-old woman with CKD has eGFR 22 mL/min/1.73 m2 and hemoglobin 9.2 g/dL with normocytic indices. Ferritin is 60 ng/mL and transferrin saturation is 12%. What is the best next step?",
+  "options": {
+   "A": "Start an erythropoiesis-stimulating agent alone",
+   "B": "Red blood cell transfusion",
+   "C": "Iron supplementation",
+   "D": "Bone marrow biopsy"
+  },
+  "correct": "C",
+  "explanation": "Iron deficiency must be corrected before or alongside ESA therapy, as ESAs are less effective without adequate iron stores. Transfusion is avoided in CKD unless necessary, as it risks sensitization."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "CKD: KDIGO Staging (GFR & Albuminuria), Complications & Management",
+  "q": "A 55-year-old man with CKD stage 4 has serum bicarbonate 17 mEq/L, normal potassium, and no volume overload. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral sodium bicarbonate",
+   "B": "Calcium acetate",
+   "C": "Intravenous 0.9% saline infusion",
+   "D": "Sodium polystyrene sulfonate"
+  },
+  "correct": "A",
+  "explanation": "KDIGO suggests oral alkali when serum bicarbonate falls below 22 mEq/L to slow CKD progression and protect bone. Calcium acetate is a phosphate binder, not an alkali therapy."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "CKD-MBD: Calcium, Phosphorus, PTH Dysregulation & Renal Osteodystrophy",
+  "q": "A 60-year-old man with eGFR 32 has Ca 8.2 mg/dL, phosphate 5.6 mg/dL, and elevated PTH. Which mechanism best explains his PTH elevation?",
+  "options": {
+   "A": "Autonomous parathyroid adenoma causing hypercalcemia",
+   "B": "Excess renal 1-alpha hydroxylase activity",
+   "C": "Increased intestinal calcium absorption",
+   "D": "Phosphate retention and decreased calcitriol synthesis leading to hypocalcemia"
+  },
+  "correct": "D",
+  "explanation": "In CKD, reduced phosphate excretion and loss of renal 1-alpha hydroxylase lower calcitriol and calcium, stimulating secondary hyperparathyroidism. A primary adenoma would cause hypercalcemia."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "CKD-MBD: Calcium, Phosphorus, PTH Dysregulation & Renal Osteodystrophy",
+  "q": "A 50-year-old long-term hemodialysis patient has bone pain. Radiographs show subperiosteal resorption of the phalanges and a salt-and-pepper skull; PTH is markedly elevated. What is the diagnosis?",
+  "options": {
+   "A": "Osteitis fibrosa cystica",
+   "B": "Osteomalacia",
+   "C": "Adynamic bone disease",
+   "D": "Osteopetrosis"
+  },
+  "correct": "A",
+  "explanation": "High PTH drives increased osteoclastic resorption with fibrosis, giving osteitis fibrosa cystica, the high-turnover renal osteodystrophy. Adynamic bone disease has low PTH and low turnover."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "CKD-MBD: Calcium, Phosphorus, PTH Dysregulation & Renal Osteodystrophy",
+  "q": "A 48-year-old hemodialysis patient has phosphate 7.2 mg/dL, calcium 9.0 mg/dL, and PTH 600 pg/mL. What is the best initial management?",
+  "options": {
+   "A": "Urgent parathyroidectomy",
+   "B": "Dietary phosphate restriction and a phosphate binder with meals",
+   "C": "Calcitriol alone",
+   "D": "Calcium supplements between meals"
+  },
+  "correct": "B",
+  "explanation": "Hyperphosphatemia should be controlled first with diet and meal-time binders, since it drives PTH secretion. Vitamin D analogs raise phosphate and calcium and are less appropriate before control."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypertension in CKD: RAAS Blockade & Blood Pressure Targets",
+  "q": "A 55-year-old man with diabetic CKD and proteinuria starts lisinopril. One week later creatinine rises from 1.6 to 1.9 mg/dL and potassium is 4.8 mEq/L. What is the best next step?",
+  "options": {
+   "A": "Stop lisinopril permanently",
+   "B": "Switch to an ARB",
+   "C": "Continue lisinopril and monitor creatinine and potassium",
+   "D": "Add spironolactone immediately"
+  },
+  "correct": "C",
+  "explanation": "A creatinine rise of up to 30% after starting RAAS blockade is expected from lowered intraglomerular pressure and should not prompt discontinuation. Switching to an ARB would cause the same hemodynamic effect."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypertension in CKD: RAAS Blockade & Blood Pressure Targets",
+  "q": "According to the 2021 KDIGO guideline, what is the suggested systolic blood pressure target for adults with CKD not on dialysis, when tolerated?",
+  "options": {
+   "A": "Below 120 mmHg using standardized office measurement",
+   "B": "Below 140 mmHg",
+   "C": "Below 150 mmHg",
+   "D": "Below 160 mmHg"
+  },
+  "correct": "A",
+  "explanation": "KDIGO 2021 suggests targeting systolic BP below 120 mmHg with standardized office measurement when tolerated, with caution for frailty or limited life expectancy. Higher targets were used in older guidelines."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypertension in CKD: RAAS Blockade & Blood Pressure Targets",
+  "q": "A 69-year-old smoker with diffuse atherosclerosis starts an ACE inhibitor, and within one week creatinine rises from 1.4 to 2.5 mg/dL. Which is the most likely cause?",
+  "options": {
+   "A": "Allergic interstitial nephritis",
+   "B": "Bilateral renal artery stenosis with loss of efferent arteriolar tone",
+   "C": "Contrast nephropathy",
+   "D": "Post-streptococcal glomerulonephritis"
+  },
+  "correct": "B",
+  "explanation": "In bilateral renal artery stenosis, GFR depends on angiotensin II constriction of the efferent arteriole, and ACE inhibition abolishes it causing AKI. Interstitial nephritis would typically follow days to weeks with rash and eosinophilia."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Diabetic Nephropathy: Microalbuminuria, GFR Decline & SGLT2 Inhibitors",
+  "q": "A 60-year-old man with type 2 diabetes has eGFR 40 and urine ACR 500 mg/g despite maximally tolerated lisinopril. Which agent should be added to slow CKD progression?",
+  "options": {
+   "A": "Empagliflozin",
+   "B": "Pioglitazone",
+   "C": "Glyburide",
+   "D": "Saxagliptin"
+  },
+  "correct": "A",
+  "explanation": "SGLT2 inhibitors reduce albuminuria, GFR decline, and cardiovascular events in diabetic kidney disease, even with reduced eGFR. Pioglitazone, sulfonylureas, and DPP-4 inhibitors lack proven renal protection."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Nephrotic Syndrome: Edema, Hypoalbuminemia, Proteinuria & Hyperlipidemia",
+  "q": "A 30-year-old woman with nephrotic syndrome develops acute left flank pain and gross hematuria. Doppler shows a thrombus in the left renal vein. Which mechanism most directly predisposed to this?",
+  "options": {
+   "A": "Urinary loss of immunoglobulin G",
+   "B": "Urinary loss of antithrombin III",
+   "C": "Urinary loss of transferrin",
+   "D": "Increased hepatic albumin synthesis"
+  },
+  "correct": "B",
+  "explanation": "Loss of antithrombin III in urine creates a hypercoagulable state, especially in membranous nephropathy, predisposing to renal vein thrombosis. IgG loss predisposes to infection."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Nephrotic Syndrome: Edema, Hypoalbuminemia, Proteinuria & Hyperlipidemia",
+  "q": "A 6-year-old boy with nephrotic syndrome presents with fever, abdominal pain, and ascites. Peritoneal fluid has 800 neutrophils/mm3. Which organism is the most likely cause?",
+  "options": {
+   "A": "Escherichia coli only",
+   "B": "Candida albicans",
+   "C": "Streptococcus pneumoniae",
+   "D": "Mycobacterium tuberculosis"
+  },
+  "correct": "C",
+  "explanation": "Urinary loss of IgG and complement factors predisposes nephrotic patients to infection with encapsulated organisms, particularly S. pneumoniae peritonitis in children."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Minimal Change Disease: Steroid Response & Relapse",
+  "q": "A 28-year-old man with painless cervical lymphadenopathy develops nephrotic syndrome. Which glomerular lesion is most likely?",
+  "options": {
+   "A": "Minimal change disease",
+   "B": "Membranous nephropathy",
+   "C": "Post-infectious glomerulonephritis",
+   "D": "Anti-GBM disease"
+  },
+  "correct": "A",
+  "explanation": "Hodgkin lymphoma is a classic secondary cause of minimal change disease, with normal light microscopy and effacement of podocyte foot processes on electron microscopy."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Minimal Change Disease: Steroid Response & Relapse",
+  "q": "A 5-year-old with minimal change disease achieved remission on prednisone and now has her first relapse, with 3+ proteinuria and edema, 4 months later. What is the most appropriate management?",
+  "options": {
+   "A": "Renal biopsy before any therapy",
+   "B": "Immediate cyclophosphamide",
+   "C": "Switch to long-term ACE inhibitor alone",
+   "D": "Repeat a course of prednisone"
+  },
+  "correct": "D",
+  "explanation": "Relapses in steroid-sensitive disease are treated with another steroid course; steroid-sparing agents are reserved for frequent relapsers or steroid-dependent patients."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Focal Segmental Glomerulosclerosis (FSGS): Primary vs Secondary",
+  "q": "A 40-year-old man with BMI 42 has proteinuria of 3 g/day, albumin 3.8 g/dL, and no edema. Biopsy shows FSGS with segmental foot process effacement. What is the best management?",
+  "options": {
+   "A": "High-dose prednisone for 16 weeks",
+   "B": "ACE inhibitor and weight loss",
+   "C": "Rituximab",
+   "D": "Cyclophosphamide"
+  },
+  "correct": "B",
+  "explanation": "This is secondary (adaptive) FSGS caused by hyperfiltration, with sub-nephrotic features and segmental effacement; treatment targets the cause and uses RAAS blockade, not immunosuppression."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Focal Segmental Glomerulosclerosis (FSGS): Primary vs Secondary",
+  "q": "A 28-year-old Black man has nephrotic syndrome with FSGS on biopsy. Which genetic variant most increases his risk of this disease?",
+  "options": {
+   "A": "APOL1 risk alleles (G1/G2)",
+   "B": "PLA2R1 mutation",
+   "C": "COL4A5 mutation",
+   "D": "CFTR mutation"
+  },
+  "correct": "A",
+  "explanation": "APOL1 G1 and G2 variants, common in people of African ancestry, markedly increase the risk of FSGS and collapsing glomerulopathy. COL4A5 mutations cause Alport syndrome."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Focal Segmental Glomerulosclerosis (FSGS): Primary vs Secondary",
+  "q": "A 35-year-old man with untreated HIV has nephrotic-range proteinuria and large echogenic kidneys. What is the likely biopsy finding?",
+  "options": {
+   "A": "Minimal change disease",
+   "B": "Membranous nephropathy",
+   "C": "Collapsing variant of FSGS",
+   "D": "IgA nephropathy"
+  },
+  "correct": "C",
+  "explanation": "HIV-associated nephropathy classically shows collapsing FSGS with tubular microcysts. Antiretroviral therapy is central to treatment."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Membranous Nephropathy: PLA2R Antibody & Rituximab",
+  "q": "A 55-year-old man has nephrotic syndrome. Biopsy shows diffuse capillary wall thickening with subepithelial deposits. Which serologic test is most specific for the likely diagnosis?",
+  "options": {
+   "A": "Anti-GBM antibody",
+   "B": "c-ANCA",
+   "C": "Anti-dsDNA antibody",
+   "D": "Anti-PLA2R antibody"
+  },
+  "correct": "D",
+  "explanation": "Anti-phospholipase A2 receptor antibodies are found in about 70% of primary membranous nephropathy and are highly specific. Anti-dsDNA suggests lupus nephritis."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Membranous Nephropathy: PLA2R Antibody & Rituximab",
+  "q": "A 68-year-old smoker has biopsy-proven membranous nephropathy with negative anti-PLA2R antibodies. What is the best next step?",
+  "options": {
+   "A": "Age-appropriate malignancy screening",
+   "B": "Immediate rituximab",
+   "C": "Repeat renal biopsy",
+   "D": "High-dose prednisone monotherapy"
+  },
+  "correct": "A",
+  "explanation": "Anti-PLA2R-negative membranous nephropathy in older adults suggests a secondary cause, particularly malignancy, so screening is warranted before immunosuppression."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Membranous Nephropathy: PLA2R Antibody & Rituximab",
+  "q": "A 52-year-old man with anti-PLA2R-positive membranous nephropathy has proteinuria of 9 g/day and a declining eGFR despite 6 months of RAAS blockade. Which is the best treatment?",
+  "options": {
+   "A": "Continue ACE inhibitor alone",
+   "B": "Rituximab",
+   "C": "Glucocorticoid monotherapy",
+   "D": "Plasmapheresis"
+  },
+  "correct": "B",
+  "explanation": "Rituximab is a first-line option for high-risk disease: it depletes CD20 B cells and reduces anti-PLA2R antibodies. Glucocorticoid monotherapy is ineffective."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Membranoproliferative GN: Type I, II & III",
+  "q": "A 45-year-old man with chronic hepatitis C has hematuria, proteinuria, low C3 and C4, and positive cryoglobulins. Biopsy shows tram-track basement membranes. What is the most likely diagnosis?",
+  "options": {
+   "A": "Dense deposit disease",
+   "B": "Minimal change disease",
+   "C": "Membranoproliferative glomerulonephritis type I",
+   "D": "IgA nephropathy"
+  },
+  "correct": "C",
+  "explanation": "Type I MPGN shows subendothelial deposits with tram-tracking and is associated with HCV-related cryoglobulinemia. Dense deposit disease shows intramembranous deposits and low C3 only."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Membranoproliferative GN: Type I, II & III",
+  "q": "A 14-year-old girl has proteinuria and hematuria with low C3 and normal C4. Electron microscopy shows dense intramembranous deposits. Which mechanism underlies her disease?",
+  "options": {
+   "A": "C3 nephritic factor stabilizing the alternative pathway C3 convertase",
+   "B": "Antibodies against the glomerular basement membrane",
+   "C": "Anti-PLA2R antibodies",
+   "D": "Immune complexes activating the classical pathway"
+  },
+  "correct": "A",
+  "explanation": "Dense deposit disease (C3 glomerulopathy) results from alternative pathway dysregulation, with C3 nephritic factor stabilizing C3 convertase and causing persistent low C3 with normal C4."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Membranoproliferative GN: Type I, II & III",
+  "q": "A 10-year-old developed post-pharyngitis nephritis. Three months later he still has proteinuria, hematuria, and low C3. Which diagnosis is most likely?",
+  "options": {
+   "A": "Post-streptococcal glomerulonephritis",
+   "B": "Membranoproliferative glomerulonephritis",
+   "C": "IgA nephropathy",
+   "D": "Alport syndrome"
+  },
+  "correct": "B",
+  "explanation": "Hypocomplementemia in PSGN normalizes within 6-8 weeks; persistence beyond 8-12 weeks suggests MPGN or C3 glomerulopathy. IgA nephropathy has normal complement."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "IgA Nephropathy: Macroscopic Hematuria after URI & Oxford Classification",
+  "q": "Which histologic feature is included in the Oxford MEST-C classification of IgA nephropathy?",
+  "options": {
+   "A": "Tubular atrophy/interstitial fibrosis",
+   "B": "Tram-track basement membranes",
+   "C": "Subepithelial humps",
+   "D": "Wire-loop lesions"
+  },
+  "correct": "A",
+  "explanation": "MEST-C scores mesangial hypercellularity, endocapillary hypercellularity, segmental sclerosis, tubular atrophy/interstitial fibrosis, and crescents. The other lesions describe MPGN, PSGN, and lupus nephritis."
+ }
+]

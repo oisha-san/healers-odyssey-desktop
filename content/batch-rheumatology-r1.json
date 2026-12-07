@@ -1,0 +1,470 @@
+[
+ {
+  "specialty": "Rheumatology",
+  "topic": "Rheumatologic History & Physical Exam: Synovitis, Enthesitis & Tenosynovitis",
+  "q": "A 28-year-old man has low back pain, heel pain, and a swollen, uniformly 'sausage-shaped' third toe. Examination shows tenderness at the Achilles tendon insertion. Which finding best defines the heel lesion?",
+  "options": {
+   "A": "Inflammation at the site where tendon or ligament inserts into bone",
+   "B": "Inflammation of the synovial lining of the subtalar joint",
+   "C": "Inflammation of the tendon sheath only",
+   "D": "Bursal inflammation from crystal deposition"
+  },
+  "correct": "A",
+  "explanation": "Enthesitis is inflammation at tendon/ligament insertions into bone and is characteristic of spondyloarthritis. Synovitis involves the joint lining and tenosynovitis the tendon sheath; the sausage digit (dactylitis) combines flexor tenosynovitis and joint inflammation."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Joint Aspiration & Synovial Fluid Analysis: Inflammatory vs Non-inflammatory",
+  "q": "A 58-year-old woman has a warm, swollen knee for 3 days. Aspiration yields cloudy fluid with WBC 18,000/uL (85% neutrophils), negative Gram stain and no crystals. Which interpretation is most appropriate?",
+  "options": {
+   "A": "Normal fluid",
+   "B": "Non-inflammatory effusion consistent with osteoarthritis",
+   "C": "Inflammatory effusion; consider RA or other inflammatory arthritis",
+   "D": "Hemarthrosis from trauma"
+  },
+  "correct": "C",
+  "explanation": "Synovial WBC of 2,000-50,000/uL is inflammatory, and RA and other inflammatory arthritides fit. Non-inflammatory fluid (OA) has WBC below 2,000/uL; septic arthritis is usually above 50,000/uL, though overlap occurs and cultures matter."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Rheumatoid Arthritis: ACR/EULAR Criteria, RF, Anti-CCP & DMARD Therapy",
+  "q": "A 45-year-old woman has 4 months of symmetric swelling of the MCP and PIP joints with morning stiffness of 2 hours. RF is positive at high titer, anti-CCP is positive, and CRP is elevated. Which first-line DMARD is recommended?",
+  "options": {
+   "A": "Hydroxychloroquine alone",
+   "B": "Methotrexate",
+   "C": "Adalimumab as monotherapy",
+   "D": "Long-term prednisone alone"
+  },
+  "correct": "B",
+  "explanation": "Methotrexate is the anchor first-line csDMARD for RA. Hydroxychloroquine monotherapy is reserved for mild disease, and biologics are used after csDMARD inadequacy; steroids are only a bridge."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "RA Complications: Felty Syndrome, Caplan Syndrome & Extra-articular",
+  "q": "A 55-year-old woman with long-standing seropositive RA has splenomegaly and recurrent bacterial infections. CBC shows an absolute neutrophil count of 700/uL. Which diagnosis is most likely?",
+  "options": {
+   "A": "Caplan syndrome",
+   "B": "Felty syndrome",
+   "C": "Sjogren syndrome",
+   "D": "Methotrexate-induced pneumonitis"
+  },
+  "correct": "B",
+  "explanation": "Felty syndrome is the triad of RA, splenomegaly, and neutropenia, seen in long-standing seropositive disease. Caplan syndrome is RA with pneumoconiosis nodules in the lung."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Systemic Lupus Erythematosus: ACR/EULAR 2019 Criteria & ANA Subtypes",
+  "q": "A 26-year-old woman has a malar rash, oral ulcers, and arthritis. ANA is positive at 1:320. Which antibody is most specific for SLE and, along with anti-dsDNA, is included in the 2019 criteria immunologic domain?",
+  "options": {
+   "A": "Anti-histone",
+   "B": "Anti-centromere",
+   "C": "Anti-Smith",
+   "D": "Anti-Jo-1"
+  },
+  "correct": "C",
+  "explanation": "Anti-Smith (and anti-dsDNA) are highly specific for SLE. Anti-histone suggests drug-induced lupus, anti-centromere limited scleroderma, and anti-Jo-1 antisynthetase syndrome."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "SLE Complications: Lupus Nephritis, Libman-Sacks, Antiphospholipid",
+  "q": "A 24-year-old woman with SLE has new foamy urine and leg edema. BP is 150/95 mmHg, urinalysis shows RBC casts and 3+ protein, and anti-dsDNA is rising with low C3. What is the next best step?",
+  "options": {
+   "A": "Renal biopsy",
+   "B": "Start high-dose NSAIDs",
+   "C": "Repeat urinalysis in 6 months",
+   "D": "Start warfarin"
+  },
+  "correct": "A",
+  "explanation": "Suspected lupus nephritis needs renal biopsy to determine ISN/RPS class, which guides immunosuppression. NSAIDs would worsen renal function."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Antiphospholipid Syndrome: Clot Risk, Livedo Reticularis & Hydroxychloroquine",
+  "q": "A 32-year-old woman has had two unprovoked DVTs, a mid-trimester fetal loss, and a lacy violaceous skin pattern on the legs. Lupus anticoagulant is positive on repeat testing 12 weeks apart. What is the long-term management of her thrombosis?",
+  "options": {
+   "A": "Aspirin alone",
+   "B": "Rivaroxaban",
+   "C": "Warfarin with a target INR of 2-3",
+   "D": "Hydroxychloroquine alone"
+  },
+  "correct": "C",
+  "explanation": "Warfarin is the anticoagulant of choice for thrombotic APS; DOACs are inferior, especially in triple-positive and arterial disease. Aspirin alone is insufficient after venous thrombosis."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Sjögren's Syndrome: Sicca Symptoms, Anti-Ro/La & Lymphoma Risk",
+  "q": "A 50-year-old woman has dry eyes, dry mouth, and bilateral parotid enlargement. Anti-Ro/SSA is positive. Which complication carries the greatest increased risk in this disease?",
+  "options": {
+   "A": "Hepatocellular carcinoma",
+   "B": "Marginal zone B-cell lymphoma",
+   "C": "Thyroid papillary carcinoma",
+   "D": "Multiple myeloma"
+  },
+  "correct": "B",
+  "explanation": "Sjogren syndrome carries a significantly increased risk of non-Hodgkin lymphoma, most often MALT/marginal zone type. Persistent parotid enlargement, low C4, and cryoglobulinemia are risk markers."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Diffuse Systemic Sclerosis: Anti-Scl-70 & Lung/Renal/Cardiac Complications",
+  "q": "A 40-year-old woman with diffuse cutaneous systemic sclerosis and anti-Scl-70 antibodies develops progressive exertional dyspnea and a dry cough. HRCT shows basal reticular opacities. Which pulmonary complication is most likely?",
+  "options": {
+   "A": "Interstitial lung disease",
+   "B": "Pulmonary embolism",
+   "C": "Sarcoidosis",
+   "D": "Pleural mesothelioma"
+  },
+  "correct": "A",
+  "explanation": "Anti-Scl-70 (topoisomerase I) is associated with diffuse disease and pulmonary fibrosis/ILD. Anti-centromere is more linked to pulmonary arterial hypertension in limited disease."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Polymyositis & Dermatomyositis: CK, Anti-Jo-1 & ILD Risk",
+  "q": "A 45-year-old woman has progressive proximal muscle weakness, a heliotrope rash, and Gottron papules. CK is elevated. Which finding on muscle biopsy is characteristic of this condition?",
+  "options": {
+   "A": "Rimmed vacuoles",
+   "B": "Perifascicular atrophy",
+   "C": "Endomysial CD8+ T cell invasion of non-necrotic fibers",
+   "D": "Ragged red fibers"
+  },
+  "correct": "B",
+  "explanation": "Dermatomyositis shows perifascicular atrophy with perimysial inflammation caused by complement-mediated microangiopathy. Endomysial CD8+ infiltrates indicate polymyositis, and rimmed vacuoles inclusion body myositis."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Inclusion Body Myositis: Distal Weakness & IBM Resistance to Steroids",
+  "q": "A 68-year-old man has 3 years of slowly progressive weakness with difficulty gripping and finger flexion weakness plus quadriceps weakness. CK is mildly elevated and there is no response to prednisone. Which diagnosis is most likely?",
+  "options": {
+   "A": "Polymyositis",
+   "B": "Dermatomyositis",
+   "C": "Inclusion body myositis",
+   "D": "Myasthenia gravis"
+  },
+  "correct": "C",
+  "explanation": "Inclusion body myositis presents in older men with asymmetric finger flexor and quadriceps weakness, mild CK elevation, and steroid resistance. Polymyositis would respond to steroids."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Mixed Connective Tissue Disease (MCTD): Anti-U1-RNP",
+  "q": "A 35-year-old woman has Raynaud phenomenon, swollen hands, arthralgias, and myositis. ANA shows a speckled pattern and anti-U1-RNP is high titer, with absent anti-dsDNA. Which diagnosis is most likely?",
+  "options": {
+   "A": "Systemic lupus erythematosus",
+   "B": "Mixed connective tissue disease",
+   "C": "Diffuse systemic sclerosis",
+   "D": "Sjogren syndrome"
+  },
+  "correct": "B",
+  "explanation": "High-titer anti-U1-RNP with overlapping features of SLE, scleroderma, and myositis defines MCTD. Anti-dsDNA and anti-Sm would suggest SLE."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Undifferentiated CTD",
+  "q": "A 30-year-old woman has fatigue, Raynaud phenomenon, arthralgias, and a positive ANA but does not meet criteria for SLE, scleroderma, or other defined CTD. Symptoms have been present for 8 months. What is the most appropriate management?",
+  "options": {
+   "A": "Start cyclophosphamide",
+   "B": "Start high-dose steroids",
+   "C": "Observe with regular follow-up and symptomatic treatment",
+   "D": "Perform renal biopsy"
+  },
+  "correct": "C",
+  "explanation": "Undifferentiated CTD often stays stable or remits; many patients evolve to a defined CTD over years. Treatment is symptomatic with monitoring, not aggressive immunosuppression."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Gout: Urate Crystal Deposition, Tophi & Urate-Lowering Therapy",
+  "q": "A 52-year-old man has had three attacks of podagra. Serum urate is 9.5 mg/dL, and he has tophi on his ears. Between attacks he is asymptomatic. Which drug is first-line for long-term urate lowering?",
+  "options": {
+   "A": "Colchicine",
+   "B": "Allopurinol",
+   "C": "Probenecid",
+   "D": "Indomethacin"
+  },
+  "correct": "B",
+  "explanation": "Allopurinol, a xanthine oxidase inhibitor, is the first-line urate-lowering therapy, started at a low dose and titrated to urate below 6 mg/dL. Colchicine and NSAIDs treat or prevent flares but do not lower urate."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Pseudogout (CPPD): Calcium Pyrophosphate Crystals & Chondrocalcinosis",
+  "q": "A 72-year-old woman has an acutely swollen right knee. Aspiration shows rhomboid-shaped crystals with weakly positive birefringence. X-ray shows linear calcification of the menisci. What is the diagnosis?",
+  "options": {
+   "A": "Gout",
+   "B": "Pseudogout",
+   "C": "Septic arthritis",
+   "D": "Hemochromatosis arthropathy only"
+  },
+  "correct": "B",
+  "explanation": "Rhomboid, weakly positively birefringent calcium pyrophosphate crystals with chondrocalcinosis indicate CPPD (pseudogout). Gout shows needle-shaped, strongly negatively birefringent crystals."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Psoriatic Arthritis: CASPAR Criteria, Dactylitis & Enthesitis",
+  "q": "A 35-year-old man with psoriasis has an entire swollen second toe, DIP involvement, nail pitting, and Achilles insertional pain. RF is negative. Which finding best fits this diagnosis?",
+  "options": {
+   "A": "Heberden nodes with bony enlargement",
+   "B": "Pencil-in-cup deformity on X-ray",
+   "C": "Subcutaneous nodules over extensor surfaces",
+   "D": "Positive anti-CCP"
+  },
+  "correct": "B",
+  "explanation": "Psoriatic arthritis (dactylitis, enthesitis, nail disease) shows pencil-in-cup erosions and periostitis on radiographs. It is seronegative; Heberden nodes are OA."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "IBD-Associated Arthropathy: Peripheral vs Axial",
+  "q": "A 30-year-old man with Crohn disease has low back pain with morning stiffness that improves with exercise. Sacroiliac MRI shows bone marrow edema. Which statement about this joint disease is correct?",
+  "options": {
+   "A": "It parallels intestinal disease activity",
+   "B": "It is independent of bowel disease activity",
+   "C": "It is associated with positive RF",
+   "D": "It is caused by NSAID use"
+  },
+  "correct": "B",
+  "explanation": "Axial arthropathy (sacroiliitis/spondylitis) in IBD runs independently of bowel activity and is HLA-B27 associated, unlike peripheral type 1 arthritis, which parallels flares. RF is typically negative."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Osteoarthritis: Cartilage Degradation, Osteophytes & Intra-articular Injections",
+  "q": "A 65-year-old woman has bilateral knee pain that worsens with activity and improves with rest. X-ray shows joint-space narrowing and osteophytes. Her knee is mildly swollen despite acetaminophen and NSAIDs. Which is the best next step in treatment?",
+  "options": {
+   "A": "Intra-articular corticosteroid injection",
+   "B": "Methotrexate",
+   "C": "Allopurinol",
+   "D": "Systemic prednisone 40 mg"
+  },
+  "correct": "A",
+  "explanation": "Intra-articular corticosteroid is appropriate for symptomatic knee OA inadequately controlled by oral analgesics. DMARDs and urate-lowering therapy have no role in OA."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Crystalline Arthropathies: Acute vs Intercritical vs Chronic Tophaceous Gout",
+  "q": "A 60-year-old man had a first attack of podagra 1 year ago, and now is asymptomatic with urate 8.2 mg/dL and no tophi. During this intercritical period, which is correct?",
+  "options": {
+   "A": "Urate crystals may persist in the joints",
+   "B": "Joint fluid is always crystal-free",
+   "C": "Urate-lowering therapy is contraindicated",
+   "D": "Colchicine is required indefinitely"
+  },
+  "correct": "A",
+  "explanation": "Monosodium urate crystals can be found in asymptomatic joints between attacks, so ongoing hyperuricemia leads to progressive deposition and chronic tophaceous gout. Urate-lowering therapy is indicated with recurrent attacks."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Polymyalgia Rheumatica: Shoulder/Hip Girdle Stiffness & Rapid Steroid Response",
+  "q": "A 70-year-old woman has 3 weeks of bilateral shoulder and hip girdle stiffness, worse in the morning, with ESR of 85 mm/h. Muscle strength is normal and CK is normal. Which is the best treatment?",
+  "options": {
+   "A": "Methotrexate alone",
+   "B": "Low-dose prednisone (12.5-25 mg daily)",
+   "C": "NSAIDs alone",
+   "D": "Cyclophosphamide"
+  },
+  "correct": "B",
+  "explanation": "Polymyalgia rheumatica responds dramatically to low-dose prednisone, 12.5-25 mg daily. Normal CK and strength distinguish it from myositis."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Giant Cell Arteritis: Ischemic Vision Loss Emergency",
+  "q": "A 74-year-old woman has new temporal headache, jaw claudication, and sudden painless vision loss in the left eye. ESR is 100 mm/h. What is the most appropriate immediate step?",
+  "options": {
+   "A": "Temporal artery biopsy before any treatment",
+   "B": "Start high-dose glucocorticoids immediately",
+   "C": "Start low-dose aspirin only",
+   "D": "MRI of the brain and wait for results"
+  },
+  "correct": "B",
+  "explanation": "Giant cell arteritis with visual loss is an emergency, and high-dose glucocorticoids (often IV methylprednisolone) must start without waiting for biopsy to prevent permanent blindness. Biopsy remains reliable for days after steroids begin."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Takayasu Arteritis: Pulseless Disease & Subclavian Steal",
+  "q": "A 25-year-old woman has fatigue, arm claudication, and absent left radial pulse with a 40 mmHg blood pressure difference between arms. ESR is elevated. Which vessels are most characteristically involved?",
+  "options": {
+   "A": "Aorta and its major branches",
+   "B": "Small cutaneous venules",
+   "C": "Medium muscular renal arteries only",
+   "D": "Temporal arteries"
+  },
+  "correct": "A",
+  "explanation": "Takayasu arteritis is a granulomatous large-vessel vasculitis of the aorta and its main branches in young women. Subclavian stenosis causes pulse deficit and potential subclavian steal."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Polyarteritis Nodosa: Medium Vessel, Hepatitis B Association",
+  "q": "A 45-year-old man with chronic hepatitis B has fever, weight loss, livedo reticularis, hypertension, and testicular pain. ANCA is negative. Angiography shows microaneurysms of renal arteries. What is the diagnosis?",
+  "options": {
+   "A": "Granulomatosis with polyangiitis",
+   "B": "Polyarteritis nodosa",
+   "C": "Microscopic polyangiitis",
+   "D": "Henoch-Schonlein purpura"
+  },
+  "correct": "B",
+  "explanation": "PAN is a medium-vessel necrotizing vasculitis associated with HBV, ANCA-negative, sparing the lungs, with aneurysms on angiography. MPA is ANCA-positive with glomerulonephritis and pulmonary capillaritis."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "ANCA-Associated Vasculitis: GPA, MPA & EGPA — Organ Involvement",
+  "q": "A 40-year-old man with asthma, sinusitis, peripheral eosinophilia (25%), and mononeuritis multiplex develops palpable purpura. Which disease is most likely?",
+  "options": {
+   "A": "Granulomatosis with polyangiitis",
+   "B": "Microscopic polyangiitis",
+   "C": "Eosinophilic granulomatosis with polyangiitis",
+   "D": "Polyarteritis nodosa"
+  },
+  "correct": "C",
+  "explanation": "EGPA (Churg-Strauss) features asthma, eosinophilia, and neuropathy, with pANCA (MPO) positivity in a subset. GPA has necrotizing granulomas of the upper airway and lungs plus glomerulonephritis, with c-ANCA."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "IgA Vasculitis (HSP): Purpura, Nephritis, Joint & GI",
+  "q": "A 7-year-old boy has palpable purpura on the buttocks and legs, colicky abdominal pain, and knee arthritis after an upper respiratory infection. Which finding on biopsy would be expected?",
+  "options": {
+   "A": "IgA deposition in vessel walls",
+   "B": "Pauci-immune necrotizing vasculitis",
+   "C": "Granulomas with giant cells",
+   "D": "Cryoglobulin deposits"
+  },
+  "correct": "A",
+  "explanation": "IgA vasculitis (Henoch-Schonlein purpura) shows leukocytoclastic vasculitis with IgA immune-complex deposition. Pauci-immune vasculitis is ANCA-associated."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Cryoglobulinemia: Type I, II & III — Hepatitis C Association",
+  "q": "A 55-year-old man with chronic hepatitis C has palpable purpura, arthralgia, and low C4 with positive rheumatoid factor. Which cryoglobulin type is most likely?",
+  "options": {
+   "A": "Type I",
+   "B": "Type II (mixed, monoclonal IgM RF)",
+   "C": "Type III with polyclonal IgG only",
+   "D": "Cold agglutinin disease"
+  },
+  "correct": "B",
+  "explanation": "Hepatitis C is the classic cause of mixed cryoglobulinemia, particularly type II (monoclonal IgM with RF activity plus polyclonal IgG). Type I is associated with lymphoproliferative disorders like myeloma."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Behçet's Disease: Oral & Genital Ulcers, Uveitis & Pathergy",
+  "q": "A 28-year-old man from Turkey has recurrent painful oral ulcers, genital ulcers, and uveitis. A skin prick produces a pustule after 48 hours. Which is this phenomenon?",
+  "options": {
+   "A": "Pathergy",
+   "B": "Koebner phenomenon",
+   "C": "Auspitz sign",
+   "D": "Nikolsky sign"
+  },
+  "correct": "A",
+  "explanation": "Pathergy, a pustule at needle-prick sites, is characteristic of Behcet disease, a variable-vessel vasculitis with HLA-B51 association. Koebner is lesions at trauma sites in psoriasis."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Still's Disease: Adult-Onset, Salmon Rash & Quotidian Fever",
+  "q": "A 24-year-old woman has 3 weeks of daily spiking fevers to 40 C that resolve between spikes, an evanescent salmon-colored rash, arthritis, and ferritin of 12,000 ng/mL. RF and ANA are negative. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Adult-onset Still disease",
+   "B": "SLE",
+   "C": "Rheumatic fever",
+   "D": "Infectious mononucleosis"
+  },
+  "correct": "A",
+  "explanation": "Quotidian fever, evanescent salmon rash, arthritis, leukocytosis, and markedly elevated ferritin with negative serologies indicate adult-onset Still disease after exclusion of infection and malignancy."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Fibromyalgia: Widespread Pain, Tender Points & Non-restorative Sleep",
+  "q": "A 38-year-old woman has 1 year of widespread pain, fatigue, and unrefreshing sleep. Examination shows diffuse tender points with normal joints. ESR, CRP, TSH, and CK are normal. Which is the best initial intervention?",
+  "options": {
+   "A": "Prednisone",
+   "B": "Aerobic exercise and patient education",
+   "C": "Opioid therapy",
+   "D": "Methotrexate"
+  },
+  "correct": "B",
+  "explanation": "Fibromyalgia first-line therapy is education and graded aerobic exercise, with duloxetine, pregabalin, or amitriptyline as adjuncts. Steroids and opioids are ineffective or harmful."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Osteoporosis & Fragility Fractures in Rheumatic Disease",
+  "q": "A 60-year-old woman with RA on long-term therapy has a vertebral compression fracture after minimal trauma. DXA T-score at the hip is -2.8. Which medication is first-line for pharmacologic treatment?",
+  "options": {
+   "A": "Oral bisphosphonate",
+   "B": "Estrogen alone",
+   "C": "Calcitonin",
+   "D": "Vitamin D alone"
+  },
+  "correct": "A",
+  "explanation": "Oral bisphosphonates (alendronate) are first-line for osteoporosis with a fragility fracture; they inhibit osteoclast-mediated resorption. Calcitonin is weaker, and vitamin D alone does not treat established osteoporosis."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Corticosteroid-Induced Osteoporosis & Prevention",
+  "q": "A 55-year-old man will start prednisone 20 mg daily for polymyalgia rheumatica and is expected to take it for over 3 months. Which measure is appropriate to prevent bone loss?",
+  "options": {
+   "A": "Calcium and vitamin D with fracture-risk assessment and consideration of bisphosphonate",
+   "B": "Avoid all calcium",
+   "C": "Start estrogen therapy",
+   "D": "No intervention until fracture occurs"
+  },
+  "correct": "A",
+  "explanation": "Guidelines recommend calcium and vitamin D for all patients on prolonged glucocorticoids, plus fracture-risk assessment and oral bisphosphonate in moderate- or high-risk patients. Waiting for a fracture is inappropriate."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "DMARDs: MTX, HCQ, SSZ, LEF — Mechanism & Monitoring",
+  "q": "A 50-year-old woman begins methotrexate for RA. Which supplement is given to reduce its toxicity, and which mechanism explains the drug's action?",
+  "options": {
+   "A": "Folic acid; dihydrofolate reductase inhibition",
+   "B": "Vitamin B12; purine synthesis blockade",
+   "C": "Iron; COX inhibition",
+   "D": "Vitamin D; JAK inhibition"
+  },
+  "correct": "A",
+  "explanation": "Methotrexate inhibits dihydrofolate reductase, and folic acid reduces mucositis, cytopenias, and hepatotoxicity. Monitor CBC, LFTs, and creatinine regularly."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Biologic DMARDs: TNF-α, IL-6, IL-17, IL-23, JAK Inhibitors",
+  "q": "A 42-year-old man with ankylosing spondylitis has not responded to two NSAIDs. Which biologic class is appropriate next?",
+  "options": {
+   "A": "TNF-alpha inhibitor or IL-17 inhibitor",
+   "B": "Anti-CD20 monoclonal antibody",
+   "C": "CTLA4-Ig only",
+   "D": "Oral methotrexate"
+  },
+  "correct": "A",
+  "explanation": "Axial spondyloarthritis refractory to NSAIDs is treated with TNF or IL-17 inhibitors. Conventional DMARDs like methotrexate are ineffective for axial disease."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Biologic Screening: TB, HBV & PCP Prophylaxis Before Starting",
+  "q": "A 48-year-old woman with RA is starting infliximab. Which screening test is mandatory before beginning therapy?",
+  "options": {
+   "A": "Interferon-gamma release assay or tuberculin skin test",
+   "B": "Serum ceruloplasmin",
+   "C": "Lumbar puncture",
+   "D": "Bone marrow biopsy"
+  },
+  "correct": "A",
+  "explanation": "TNF inhibitors increase risk of reactivation of latent TB, so all patients need TB screening (IGRA or TST) before starting. HBV serologies are also checked."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Antinuclear Antibody Panel Interpretation: ANA, Anti-dsDNA, Anti-Sm, Anti-Ro",
+  "q": "A 30-year-old woman has a positive ANA at 1:640 with homogeneous pattern. Which antibody test result would be most specific to confirm SLE?",
+  "options": {
+   "A": "Anti-dsDNA positive",
+   "B": "Anti-histone positive",
+   "C": "Anti-centromere positive",
+   "D": "Anti-Scl-70 positive"
+  },
+  "correct": "A",
+  "explanation": "Anti-dsDNA and anti-Sm are specific for SLE; anti-dsDNA also tracks disease activity and nephritis. Anti-histone is seen in drug-induced lupus."
+ },
+ {
+  "specialty": "Rheumatology",
+  "topic": "Complement (C3, C4, CH50): Consumption in SLE & MPGN",
+  "q": "A 22-year-old woman with SLE has fatigue, hematuria, and proteinuria. Which laboratory pattern best reflects active immune-complex disease?",
+  "options": {
+   "A": "Low C3 and C4 with elevated anti-dsDNA",
+   "B": "High C3 and C4",
+   "C": "Normal complement with high CRP",
+   "D": "Low C3 with normal C4 and elevated ANCA"
+  },
+  "correct": "A",
+  "explanation": "Immune complexes activate the classical pathway, consuming C3 and C4 in active lupus nephritis. Isolated low C3 with normal C4 suggests alternative pathway activation, as in some MPGN types."
+ }
+]

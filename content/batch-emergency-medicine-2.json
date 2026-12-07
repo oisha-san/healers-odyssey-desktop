@@ -1,0 +1,730 @@
+[
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hemothorax: Chest Tube Insertion",
+  "q": "A 28-year-old man is brought in after a stab wound to the right chest. BP is 84/50 mmHg, HR 128/min. There is dullness to percussion and absent breath sounds at the right base, and the trachea is midline. What is the most appropriate next step?",
+  "options": {
+   "A": "Right tube thoracostomy with a large-bore chest tube",
+   "B": "Needle decompression in the 2nd intercostal space",
+   "C": "Pericardiocentesis",
+   "D": "CT scan of the chest before intervention"
+  },
+  "correct": "A",
+  "explanation": "Findings indicate massive hemothorax; a large-bore chest tube drains blood and allows monitoring of output. Needle decompression treats tension pneumothorax, which would show hyperresonance and tracheal deviation."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hemothorax: Chest Tube Insertion",
+  "q": "During placement of a chest tube for traumatic hemothorax in an adult, which insertion site is correct?",
+  "options": {
+   "A": "Second intercostal space in the midclavicular line, over the inferior border of the rib",
+   "B": "Fifth intercostal space just anterior to the midaxillary line, over the superior border of the rib",
+   "C": "Eighth intercostal space in the posterior axillary line",
+   "D": "Fifth intercostal space in the midclavicular line, over the inferior border of the rib"
+  },
+  "correct": "B",
+  "explanation": "The 'safe triangle' site at the 4th-5th intercostal space anterior to the midaxillary line is standard. The tube passes over the upper rib border to avoid the neurovascular bundle running under the rib."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hemothorax: Chest Tube Insertion",
+  "q": "A trauma patient has a chest tube placed for hemothorax and 1600 mL of blood drains immediately. Which is the most appropriate next step?",
+  "options": {
+   "A": "Clamp the chest tube and observe",
+   "B": "Remove the tube and place a second one",
+   "C": "Emergent thoracotomy",
+   "D": "Repeat chest radiograph in 24 hours"
+  },
+  "correct": "C",
+  "explanation": "Initial output of 1500 mL or more (or ongoing loss above about 200 mL/h for 2-4 hours) indicates major vascular or cardiac injury requiring operative control. Clamping a tube does not stop hemorrhage."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Pulmonary Embolism: WELLS Score, CTA & Thrombolysis",
+  "q": "A 30-year-old woman has pleuritic chest pain for one day. HR is 88/min, SpO2 97%. She has no leg swelling, recent surgery, prior VTE, hemoptysis or malignancy, and PE is not the most likely diagnosis. What is the next best step?",
+  "options": {
+   "A": "CT pulmonary angiography",
+   "B": "Ventilation-perfusion scan",
+   "C": "Start therapeutic heparin",
+   "D": "Obtain a D-dimer"
+  },
+  "correct": "D",
+  "explanation": "She has a low Wells score (low pretest probability), so a negative D-dimer can safely exclude PE. CTPA is reserved for a positive D-dimer or higher pretest probability."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Pulmonary Embolism: WELLS Score, CTA & Thrombolysis",
+  "q": "A 58-year-old man with eGFR 20 mL/min has pleuritic chest pain, tachycardia and hypoxia, and a high pretest probability of PE. He is hemodynamically stable. Which imaging study is most appropriate?",
+  "options": {
+   "A": "Ventilation-perfusion scan",
+   "B": "CT pulmonary angiography with contrast",
+   "C": "Chest radiograph alone",
+   "D": "Pulmonary angiography with contrast"
+  },
+  "correct": "A",
+  "explanation": "V/Q scanning avoids iodinated contrast and is preferred when renal failure or contrast allergy makes CTPA unsafe. Contrast-based studies risk worsening kidney injury."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Pulmonary Embolism: WELLS Score, CTA & Thrombolysis",
+  "q": "A 64-year-old woman with a confirmed saddle PE and right ventricular strain on echocardiography has BP 78/40 mmHg despite fluids. No contraindications are present. Which treatment is most appropriate?",
+  "options": {
+   "A": "Enoxaparin alone",
+   "B": "Systemic thrombolysis with alteplase",
+   "C": "Inferior vena cava filter alone",
+   "D": "Oral warfarin"
+  },
+  "correct": "B",
+  "explanation": "PE with sustained hypotension is high-risk (massive) and warrants systemic thrombolysis unless contraindicated. Anticoagulation alone is insufficient in an unstable patient."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Abdomen: Differential Diagnosis & Surgical Triage",
+  "q": "A 72-year-old man with atrial fibrillation has sudden severe periumbilical pain. Abdominal examination is soft with minimal tenderness. Lactate is elevated. What is the best next step?",
+  "options": {
+   "A": "Upright abdominal radiograph only",
+   "B": "Oral contrast barium study",
+   "C": "CT angiography of the abdomen",
+   "D": "Observation with analgesia"
+  },
+  "correct": "C",
+  "explanation": "Pain out of proportion to examination in a patient with embolic risk suggests acute mesenteric ischemia; CT angiography is the diagnostic test, followed by revascularization. Delay increases bowel infarction."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Abdomen: Differential Diagnosis & Surgical Triage",
+  "q": "A 60-year-old man on chronic NSAIDs develops sudden severe epigastric pain. He lies still with a board-like rigid abdomen. Upright chest radiograph shows free air under the diaphragm. What is the best management?",
+  "options": {
+   "A": "Upper endoscopy with biopsy first",
+   "B": "Barium swallow",
+   "C": "IV proton pump inhibitor and observation",
+   "D": "Fluid resuscitation, broad-spectrum antibiotics and surgical repair"
+  },
+  "correct": "D",
+  "explanation": "Free air with peritonitis indicates perforated peptic ulcer, a surgical emergency. Endoscopy insufflates air and is contraindicated, and barium risks peritoneal contamination."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Abdomen: Differential Diagnosis & Surgical Triage",
+  "q": "A 68-year-old hypertensive smoker has sudden abdominal and back pain, BP 70/40 mmHg, and a pulsatile abdominal mass. What is the most appropriate next step?",
+  "options": {
+   "A": "Immediate transfer to the operating room for repair",
+   "B": "CT angiography before any intervention",
+   "C": "Abdominal MRI",
+   "D": "Admit for serial abdominal examinations"
+  },
+  "correct": "A",
+  "explanation": "Hypotension with a pulsatile mass signals ruptured abdominal aortic aneurysm; unstable patients go directly to surgery. CT is only for stable patients."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Appendicitis: Alvarado Score & Imaging",
+  "q": "In the Alvarado score for appendicitis, which two findings are each assigned 2 points?",
+  "options": {
+   "A": "Anorexia and nausea",
+   "B": "Right lower quadrant tenderness and leukocytosis",
+   "C": "Migration of pain and fever",
+   "D": "Rebound tenderness and left shift"
+  },
+  "correct": "B",
+  "explanation": "RLQ tenderness and leukocytosis (WBC above 10,000) score 2 each; other items such as migration, anorexia, nausea, rebound, fever and left shift score 1 each. A score of 7 or more suggests high probability."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Appendicitis: Alvarado Score & Imaging",
+  "q": "A pregnant woman at 22 weeks has right-sided abdominal pain, nausea and low-grade fever. Which is the most appropriate initial imaging?",
+  "options": {
+   "A": "CT abdomen with IV contrast",
+   "B": "Plain abdominal radiograph",
+   "C": "Graded compression ultrasonography",
+   "D": "Barium enema"
+  },
+  "correct": "C",
+  "explanation": "Ultrasound is the first-line test in pregnancy because it avoids radiation; MRI follows if it is inconclusive. CT is reserved for situations where other options fail."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Appendicitis: Alvarado Score & Imaging",
+  "q": "A stable 35-year-old man has had right lower quadrant pain and fever for 6 days. CT shows a 5 cm periappendiceal abscess without free perforation. What is the best management?",
+  "options": {
+   "A": "Immediate open appendectomy",
+   "B": "Oral antibiotics and discharge",
+   "C": "Observation without antibiotics",
+   "D": "Percutaneous drainage and IV antibiotics"
+  },
+  "correct": "D",
+  "explanation": "A contained appendiceal abscess is treated with image-guided drainage and antibiotics, with interval appendectomy considered later. Emergent surgery in an inflamed phlegmon carries higher morbidity."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Diabetic Ketoacidosis (DKA): Fluid, Insulin & Electrolytes",
+  "q": "A 19-year-old with type 1 diabetes has DKA with glucose 480 mg/dL, pH 7.12 and bicarbonate 8 mEq/L. Serum potassium is 2.9 mEq/L. What is the best next step?",
+  "options": {
+   "A": "Hold insulin and replace potassium with IV fluids",
+   "B": "Start insulin infusion immediately",
+   "C": "Give sodium bicarbonate bolus",
+   "D": "Start insulin and replace potassium afterward"
+  },
+  "correct": "A",
+  "explanation": "Insulin shifts potassium into cells and can cause fatal arrhythmias; insulin is delayed until potassium is at least 3.3 mEq/L. Bicarbonate is not indicated at pH above 6.9."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Diabetic Ketoacidosis (DKA): Fluid, Insulin & Electrolytes",
+  "q": "A patient with DKA on an insulin infusion and IV fluids has glucose 220 mg/dL but remains acidotic with an anion gap of 22. What should be done?",
+  "options": {
+   "A": "Stop the insulin infusion",
+   "B": "Add dextrose to IV fluids and continue insulin",
+   "C": "Switch to subcutaneous insulin",
+   "D": "Give a sodium bicarbonate bolus"
+  },
+  "correct": "B",
+  "explanation": "Insulin must continue until the ketoacidosis resolves; dextrose is added when glucose falls to about 200-250 mg/dL to avoid hypoglycemia. Stopping insulin allows ketogenesis to persist."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Diabetic Ketoacidosis (DKA): Fluid, Insulin & Electrolytes",
+  "q": "A patient with DKA has an admission potassium of 5.8 mEq/L. Why is total body potassium nevertheless depleted?",
+  "options": {
+   "A": "Excessive intake of potassium-rich foods",
+   "B": "Insulin-driven movement into cells before presentation",
+   "C": "Renal losses from osmotic diuresis and ketoanion excretion",
+   "D": "Gastrointestinal absorption failure"
+  },
+  "correct": "C",
+  "explanation": "Insulin deficiency and acidosis shift potassium out of cells, masking true depletion from urinary losses. Serum potassium falls once insulin and fluids are given."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hyperosmolar Hyperglycemic State (HHS)",
+  "q": "A 74-year-old nursing home resident with type 2 diabetes is lethargic and dehydrated. Glucose is 920 mg/dL, effective osmolality 340 mOsm/kg, pH 7.36, bicarbonate 24 mEq/L, with trace ketones. What is the diagnosis?",
+  "options": {
+   "A": "Diabetic ketoacidosis",
+   "B": "Alcoholic ketoacidosis",
+   "C": "Lactic acidosis",
+   "D": "Hyperosmolar hyperglycemic state"
+  },
+  "correct": "D",
+  "explanation": "Extreme hyperglycemia, high osmolality and absence of significant acidosis or ketosis define HHS. DKA would show pH below 7.3 and bicarbonate below 18 mEq/L."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hyperosmolar Hyperglycemic State (HHS)",
+  "q": "What is the most important initial treatment for a hemodynamically unstable patient with HHS?",
+  "options": {
+   "A": "Aggressive IV isotonic saline",
+   "B": "Insulin bolus",
+   "C": "Sodium bicarbonate infusion",
+   "D": "Hypotonic fluids only"
+  },
+  "correct": "A",
+  "explanation": "HHS causes profound volume depletion, so fluid resuscitation with isotonic saline comes first; insulin follows once volume is restored. Insulin alone can drop osmolality and BP further."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hyperosmolar Hyperglycemic State (HHS)",
+  "q": "Which is the most common precipitating factor for HHS?",
+  "options": {
+   "A": "Excess insulin dosing",
+   "B": "Infection such as pneumonia or urinary tract infection",
+   "C": "Cocaine intoxication",
+   "D": "Diet high in carbohydrates"
+  },
+  "correct": "B",
+  "explanation": "Infection is the leading precipitant, with other causes including MI, stroke and medications such as steroids. Look for and treat the underlying trigger."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypoglycemia: Recognition & Dextrose/Glucagon",
+  "q": "A diabetic patient is found unresponsive with a glucose of 32 mg/dL. No IV access is available. Which is the best treatment?",
+  "options": {
+   "A": "Oral glucose gel",
+   "B": "Subcutaneous insulin",
+   "C": "Glucagon 1 mg intramuscularly",
+   "D": "Oral orange juice"
+  },
+  "correct": "C",
+  "explanation": "Unresponsive patients cannot safely take oral glucose; IM glucagon is effective without IV access. IV dextrose is given once access is obtained."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypoglycemia: Recognition & Dextrose/Glucagon",
+  "q": "Which findings together constitute Whipple's triad for hypoglycemia?",
+  "options": {
+   "A": "Hypoglycemia, high insulin and high C-peptide only",
+   "B": "Tremor, sweating and tachycardia",
+   "C": "Low glucose, ketonuria and acidosis",
+   "D": "Hypoglycemic symptoms, low measured plasma glucose, and relief with glucose administration"
+  },
+  "correct": "D",
+  "explanation": "Whipple's triad confirms true hypoglycemia as the cause of symptoms. Insulin and C-peptide testing is for determining etiology."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypoglycemia: Recognition & Dextrose/Glucagon",
+  "q": "A 60-year-old on glipizide has recurrent hypoglycemia after dextrose correction. Which agent is most appropriate to prevent recurrence?",
+  "options": {
+   "A": "Octreotide",
+   "B": "Glucagon infusion",
+   "C": "Metformin",
+   "D": "Diazoxide withdrawal only"
+  },
+  "correct": "A",
+  "explanation": "Sulfonylureas cause insulin release; octreotide inhibits pancreatic insulin secretion. Glucagon is less effective because it also stimulates insulin release in this setting."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Adrenal Crisis: Hydrocortisone Emergency Dosing",
+  "q": "A 45-year-old woman with Addison disease has vomiting, BP 80/50 mmHg, Na 124 mEq/L, K 6.2 mEq/L and glucose 55 mg/dL. What is the best immediate treatment?",
+  "options": {
+   "A": "Fludrocortisone orally",
+   "B": "Hydrocortisone 100 mg IV and isotonic saline",
+   "C": "Dexamethasone 1 mg orally",
+   "D": "Insulin and potassium restriction"
+  },
+  "correct": "B",
+  "explanation": "Adrenal crisis requires immediate IV hydrocortisone (typically 100 mg) with saline and dextrose as needed. Oral therapy is inadequate in a vomiting, hypotensive patient."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Adrenal Crisis: Hydrocortisone Emergency Dosing",
+  "q": "After an initial 100 mg IV hydrocortisone bolus for adrenal crisis, which maintenance regimen is standard?",
+  "options": {
+   "A": "Prednisone 5 mg daily",
+   "B": "Hydrocortisone 10 mg orally daily",
+   "C": "Hydrocortisone 200 mg per 24 hours as infusion or 50 mg IV every 6 hours",
+   "D": "Fludrocortisone 0.1 mg daily alone"
+  },
+  "correct": "C",
+  "explanation": "High-dose hydrocortisone provides adequate glucocorticoid and sufficient mineralocorticoid effect. Fludrocortisone is added only when the dose falls below about 50 mg per day."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Adrenal Crisis: Hydrocortisone Emergency Dosing",
+  "q": "A previously undiagnosed patient presents with suspected adrenal crisis and shock. What is the best approach?",
+  "options": {
+   "A": "Perform cosyntropin test before any treatment",
+   "B": "Wait for morning cortisol level",
+   "C": "Give fludrocortisone alone until diagnosis is confirmed",
+   "D": "Draw cortisol and ACTH, then give hydrocortisone immediately without waiting for results"
+  },
+  "correct": "D",
+  "explanation": "Treatment is life-saving and must not be delayed for testing; baseline samples can be drawn first. Confirmation follows after stabilization."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Altered Mental Status: AEIOU-TIPS Approach",
+  "q": "A 55-year-old man with chronic alcohol use is confused with ataxia and nystagmus. Glucose is 60 mg/dL. What should be given first?",
+  "options": {
+   "A": "IV thiamine before or with dextrose",
+   "B": "IV dextrose alone",
+   "C": "IV naloxone",
+   "D": "IV flumazenil"
+  },
+  "correct": "A",
+  "explanation": "Features suggest Wernicke encephalopathy; glucose given before thiamine can precipitate or worsen it. Thiamine is given first or concurrently."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Altered Mental Status: AEIOU-TIPS Approach",
+  "q": "Which bedside test should be performed immediately in every patient with acute altered mental status?",
+  "options": {
+   "A": "Lumbar puncture",
+   "B": "Fingerstick blood glucose",
+   "C": "Urine drug screen",
+   "D": "Head MRI"
+  },
+  "correct": "B",
+  "explanation": "Hypoglycemia is rapidly reversible and quickly detectable, so glucose is checked first. The other tests follow depending on findings."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Altered Mental Status: AEIOU-TIPS Approach",
+  "q": "A confused patient has an anion gap metabolic acidosis, osmolar gap, and calcium oxalate crystals in urine. Which antidote is indicated?",
+  "options": {
+   "A": "Naloxone",
+   "B": "Physostigmine",
+   "C": "Fomepizole",
+   "D": "Acetylcysteine"
+  },
+  "correct": "C",
+  "explanation": "Findings indicate ethylene glycol poisoning; fomepizole inhibits alcohol dehydrogenase, blocking toxic metabolites. Acetylcysteine treats acetaminophen toxicity."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Head Injury: GCS, Concussion to Severe TBI",
+  "q": "A trauma patient opens eyes to pain, makes incomprehensible sounds, and extends the arms abnormally to pain. What is the GCS?",
+  "options": {
+   "A": "5",
+   "B": "8",
+   "C": "9",
+   "D": "6"
+  },
+  "correct": "D",
+  "explanation": "Eye opening to pain = 2, incomprehensible sounds = 2, extension (decerebrate) = 2, total 6. A score of 8 or below indicates severe injury and need for airway protection."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Head Injury: GCS, Concussion to Severe TBI",
+  "q": "A 19-year-old soccer player has brief confusion and headache after a head collision, with no loss of consciousness and a normal neurologic examination. What is the best advice?",
+  "options": {
+   "A": "No same-day return to play, followed by gradual stepwise return",
+   "B": "Immediate return to play if asymptomatic",
+   "C": "CT head for all concussions",
+   "D": "Bed rest for several weeks"
+  },
+  "correct": "A",
+  "explanation": "Concussion management requires removal from play and a graded return once symptoms resolve. Imaging is not routinely required with a normal examination."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Head Injury: GCS, Concussion to Severe TBI",
+  "q": "A man is struck on the temple and loses consciousness briefly, then wakes and talks before deteriorating. CT shows a lens-shaped extra-axial hemorrhage. Which vessel is most likely injured?",
+  "options": {
+   "A": "Bridging veins",
+   "B": "Middle meningeal artery",
+   "C": "Anterior communicating artery",
+   "D": "Basilar artery"
+  },
+  "correct": "B",
+  "explanation": "A lucid interval with biconvex hematoma indicates epidural hematoma from middle meningeal artery rupture beneath the pterion. Subdural hematoma is crescent-shaped from bridging veins."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Increased Intracranial Pressure: Herniation Signs & Management",
+  "q": "After head trauma a patient develops a dilated right pupil and contralateral hemiparesis. Which is the best immediate treatment?",
+  "options": {
+   "A": "Lumbar puncture",
+   "B": "High-dose dexamethasone",
+   "C": "IV mannitol or hypertonic saline",
+   "D": "Fluid restriction alone"
+  },
+  "correct": "C",
+  "explanation": "Findings suggest uncal herniation; osmotic therapy lowers ICP quickly, alongside head elevation and neurosurgical evaluation. Lumbar puncture risks worsening herniation."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Increased Intracranial Pressure: Herniation Signs & Management",
+  "q": "Which triad is characteristic of impending brainstem herniation from raised intracranial pressure?",
+  "options": {
+   "A": "Hypotension, tachycardia and tachypnea",
+   "B": "Fever, rigidity and photophobia",
+   "C": "Bradycardia, hypotension and warm skin",
+   "D": "Hypertension, bradycardia and irregular respirations"
+  },
+  "correct": "D",
+  "explanation": "Cushing's triad reflects the brainstem response to preserve cerebral perfusion. Neurogenic shock instead gives hypotension with bradycardia."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Increased Intracranial Pressure: Herniation Signs & Management",
+  "q": "Brief hyperventilation is used for acute herniation. What is its mechanism for lowering ICP?",
+  "options": {
+   "A": "Lowered PaCO2 causes cerebral vasoconstriction and reduced cerebral blood volume",
+   "B": "Increased CSF production",
+   "C": "Direct reduction of brain water content",
+   "D": "Increased venous return from the brain"
+  },
+  "correct": "A",
+  "explanation": "Hypocapnia reduces cerebral blood flow and volume, but prolonged use risks ischemia, so it is only a temporizing measure (PaCO2 about 30-35 mmHg)."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Spinal Cord Injury: NEXUS Criteria & Immobilization",
+  "q": "Which blunt trauma patient can have the cervical spine cleared clinically without imaging using NEXUS criteria?",
+  "options": {
+   "A": "Alert patient with a painful femur fracture and no neck pain",
+   "B": "Alert, sober patient with no midline tenderness, no focal deficit and no distracting injury",
+   "C": "Patient with mild alcohol intoxication and no neck pain",
+   "D": "Alert patient with midline cervical tenderness"
+  },
+  "correct": "B",
+  "explanation": "NEXUS requires no midline tenderness, no focal deficit, normal alertness, no intoxication and no painful distracting injury. Failing any criterion requires imaging."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Spinal Cord Injury: NEXUS Criteria & Immobilization",
+  "q": "An unconscious trauma patient with suspected cervical injury needs airway opening. Which maneuver is preferred?",
+  "options": {
+   "A": "Head tilt-chin lift",
+   "B": "Neck flexion",
+   "C": "Jaw thrust with manual in-line stabilization",
+   "D": "Neck extension with sniffing position"
+  },
+  "correct": "C",
+  "explanation": "Jaw thrust minimizes cervical movement while opening the airway. Head tilt moves the neck and risks worsening a spinal injury."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Spinal Cord Injury: NEXUS Criteria & Immobilization",
+  "q": "After a fall, a patient with a T4 cord injury has BP 80/50 mmHg, HR 48/min, and warm, dry skin. What is the most likely diagnosis?",
+  "options": {
+   "A": "Hemorrhagic shock",
+   "B": "Cardiogenic shock",
+   "C": "Spinal shock",
+   "D": "Neurogenic shock"
+  },
+  "correct": "D",
+  "explanation": "Loss of sympathetic tone gives vasodilation with hypotension and bradycardia, and warm skin. Hemorrhagic shock gives tachycardia with cool extremities."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Fractures & Dislocations: Reduction & Splinting Techniques",
+  "q": "Before reducing an anterior shoulder dislocation, which neurologic structure should be specifically assessed?",
+  "options": {
+   "A": "Axillary nerve sensation over the lateral deltoid",
+   "B": "Ulnar nerve sensation over the little finger",
+   "C": "Radial nerve wrist extension only",
+   "D": "Median nerve opposition only"
+  },
+  "correct": "A",
+  "explanation": "The axillary nerve is most commonly injured in anterior shoulder dislocation. Neurovascular status should be documented before and after reduction."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Fractures & Dislocations: Reduction & Splinting Techniques",
+  "q": "A young man falls on an outstretched hand and has tenderness in the anatomic snuffbox, but radiographs are normal. What is the best management?",
+  "options": {
+   "A": "Discharge without immobilization",
+   "B": "Thumb spica splint with repeat imaging in 10-14 days",
+   "C": "Elastic bandage and early mobilization",
+   "D": "Casting the elbow in extension"
+  },
+  "correct": "B",
+  "explanation": "Occult scaphoid fracture is likely, and immobilization is needed because of risk of avascular necrosis of the proximal pole."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Fractures & Dislocations: Reduction & Splinting Techniques",
+  "q": "A driver in a head-on collision has a shortened, adducted, internally rotated leg consistent with posterior hip dislocation. Which complication is most associated with delayed reduction?",
+  "options": {
+   "A": "Compartment syndrome of the forearm",
+   "B": "Deep vein thrombosis of the arm",
+   "C": "Avascular necrosis of the femoral head",
+   "D": "Greater trochanter bursitis"
+  },
+  "correct": "C",
+  "explanation": "Early reduction (within about 6 hours) lowers the risk of avascular necrosis. Sciatic nerve injury also occurs but AVN correlates with delay."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Wound Care & Laceration Repair",
+  "q": "A 40-year-old man has a rusty nail puncture wound. He completed his primary tetanus series and last received a booster 8 years ago. What is the appropriate prophylaxis?",
+  "options": {
+   "A": "Tetanus immune globulin only",
+   "B": "Tetanus immune globulin plus vaccine",
+   "C": "No prophylaxis",
+   "D": "Tetanus toxoid-containing vaccine only"
+  },
+  "correct": "D",
+  "explanation": "For a dirty wound, a booster is needed if more than 5 years have passed. Immune globulin is only for those with fewer than 3 doses or unknown history."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Wound Care & Laceration Repair",
+  "q": "A man presents with a laceration over the metacarpophalangeal joint after punching someone in the mouth. What is the best management?",
+  "options": {
+   "A": "Irrigation, leave open and start amoxicillin-clavulanate",
+   "B": "Primary closure and no antibiotics",
+   "C": "Skin adhesive only",
+   "D": "Wound sutured tightly and discharge"
+  },
+  "correct": "A",
+  "explanation": "Clenched-fist human bite wounds carry a high risk of infection with deep joint involvement and need exploration, irrigation and antibiotics; they are not closed primarily."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Wound Care & Laceration Repair",
+  "q": "Which intervention most effectively reduces infection risk in a contaminated laceration before closure?",
+  "options": {
+   "A": "Scrubbing the wound with concentrated povidone-iodine",
+   "B": "High-volume irrigation with tap water or normal saline",
+   "C": "Irrigating with hydrogen peroxide",
+   "D": "Routine prophylactic antibiotics for all wounds"
+  },
+  "correct": "B",
+  "explanation": "Pressure irrigation removes bacteria and debris. Antiseptics are cytotoxic to tissue, and antibiotics are not routine for simple wounds."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Burns: Rule of Nines, Fluid Resuscitation (Parkland Formula)",
+  "q": "An adult has burns of the entire anterior trunk and the entire right upper limb. By the rule of nines, what percentage of TBSA is burned?",
+  "options": {
+   "A": "18%",
+   "B": "36%",
+   "C": "27%",
+   "D": "45%"
+  },
+  "correct": "C",
+  "explanation": "Anterior trunk is 18% and one arm is 9%, totaling 27%."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Burns: Rule of Nines, Fluid Resuscitation (Parkland Formula)",
+  "q": "A 70-kg adult has 30% TBSA partial-thickness burns. By the Parkland formula, how much fluid should be given in the first 8 hours?",
+  "options": {
+   "A": "8400 mL of lactated Ringer's",
+   "B": "2100 mL of lactated Ringer's",
+   "C": "1000 mL of dextrose",
+   "D": "4200 mL of lactated Ringer's"
+  },
+  "correct": "D",
+  "explanation": "Total = 4 mL x 70 kg x 30 = 8400 mL over 24 hours, with half (4200 mL) in the first 8 hours from the time of the burn."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Burns: Rule of Nines, Fluid Resuscitation (Parkland Formula)",
+  "q": "A man is rescued from a house fire with facial burns, singed nasal hairs, hoarseness and carbonaceous sputum. What is the best next step?",
+  "options": {
+   "A": "Early endotracheal intubation",
+   "B": "Observation with humidified oxygen",
+   "C": "Chest physiotherapy",
+   "D": "Prophylactic steroids"
+  },
+  "correct": "A",
+  "explanation": "Signs of inhalation injury predict progressive airway edema, so early intubation is indicated before swelling prevents it."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Crush Injury & Rhabdomyolysis",
+  "q": "A man is trapped under rubble for 6 hours. Urine dipstick is strongly positive for blood, but microscopy shows no red blood cells. Which is the best explanation?",
+  "options": {
+   "A": "Hematuria from bladder injury",
+   "B": "Myoglobinuria",
+   "C": "Hemoglobinuria from transfusion reaction",
+   "D": "Urinary tract infection"
+  },
+  "correct": "B",
+  "explanation": "Heme-positive urine without RBCs is characteristic of myoglobin from rhabdomyolysis. CK is typically more than 5 times the upper limit of normal."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Crush Injury & Rhabdomyolysis",
+  "q": "A patient with crush injury and CK 40,000 U/L is hemodynamically stable. What is the most important initial therapy?",
+  "options": {
+   "A": "Fluid restriction",
+   "B": "Furosemide",
+   "C": "Aggressive IV isotonic saline",
+   "D": "Oral hydration only"
+  },
+  "correct": "C",
+  "explanation": "Early aggressive hydration protects kidneys from myoglobin-induced acute kidney injury. Diuretics without volume repletion worsen injury."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Crush Injury & Rhabdomyolysis",
+  "q": "A patient with rhabdomyolysis has potassium 7.2 mEq/L with peaked T waves. What is the first drug to give?",
+  "options": {
+   "A": "Oral sodium polystyrene",
+   "B": "IV furosemide",
+   "C": "IV sodium bicarbonate",
+   "D": "IV calcium gluconate"
+  },
+  "correct": "D",
+  "explanation": "Calcium stabilizes the myocardial membrane within minutes; insulin with glucose and other measures follow to shift potassium."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Overdose & Toxicology: Common Agents & Antidotes",
+  "q": "A farmer has salivation, lacrimation, urination, diarrhea, bronchorrhea and bradycardia after pesticide exposure. Which treatment is appropriate?",
+  "options": {
+   "A": "Atropine and pralidoxime",
+   "B": "Naloxone",
+   "C": "Flumazenil",
+   "D": "Fomepizole"
+  },
+  "correct": "A",
+  "explanation": "Organophosphates inhibit acetylcholinesterase; atropine reverses muscarinic effects and pralidoxime reactivates the enzyme."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Overdose & Toxicology: Common Agents & Antidotes",
+  "q": "A patient who overdosed on amitriptyline has QRS of 140 ms and hypotension. What is the best therapy?",
+  "options": {
+   "A": "Physostigmine",
+   "B": "Sodium bicarbonate",
+   "C": "Flumazenil",
+   "D": "Procainamide"
+  },
+  "correct": "B",
+  "explanation": "Sodium bicarbonate narrows the QRS and treats cardiotoxicity from sodium channel blockade. Physostigmine can cause seizures and asystole in TCA toxicity."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Overdose & Toxicology: Common Agents & Antidotes",
+  "q": "A patient who ingested propranolol has bradycardia and hypotension unresponsive to atropine. Which agent is most appropriate?",
+  "options": {
+   "A": "Naloxone",
+   "B": "Physostigmine",
+   "C": "Glucagon",
+   "D": "Flumazenil"
+  },
+  "correct": "C",
+  "explanation": "Glucagon increases cAMP independent of beta receptors, boosting heart rate and contractility in beta-blocker toxicity."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acetaminophen Overdose: NAC Protocol & Rumack-Matthew Nomogram",
+  "q": "In which situation is the Rumack-Matthew nomogram valid for guiding NAC therapy?",
+  "options": {
+   "A": "Chronic repeated supratherapeutic ingestion",
+   "B": "Ingestion with unknown time",
+   "C": "Extended-release ingestion with level at 1 hour",
+   "D": "A single acute ingestion with known time and a level drawn at least 4 hours later"
+  },
+  "correct": "D",
+  "explanation": "The nomogram applies to a single acute ingestion with a level taken 4 to 24 hours after ingestion. It is unreliable for chronic or unknown-time exposure."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acetaminophen Overdose: NAC Protocol & Rumack-Matthew Nomogram",
+  "q": "What is the mechanism by which acetylcysteine protects the liver in acetaminophen overdose?",
+  "options": {
+   "A": "Replenishes glutathione to detoxify NAPQI",
+   "B": "Inhibits cytochrome P450 competitively only",
+   "C": "Increases renal excretion of acetaminophen",
+   "D": "Binds acetaminophen in the gut"
+  },
+  "correct": "A",
+  "explanation": "Toxic NAPQI overwhelms glutathione stores; NAC supplies cysteine for glutathione synthesis and acts as a substrate for detoxification."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acetaminophen Overdose: NAC Protocol & Rumack-Matthew Nomogram",
+  "q": "A patient presents with ingestion of unknown time, detectable acetaminophen level and elevated AST. What is the best management?",
+  "options": {
+   "A": "Wait for repeat level in 4 hours",
+   "B": "Start acetylcysteine",
+   "C": "Give activated charcoal only",
+   "D": "Give no treatment as the nomogram cannot be used"
+  },
+  "correct": "B",
+  "explanation": "With unknown timing and evidence of liver injury, NAC is started regardless of the level."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Opioid Overdose: Naloxone Dosing",
+  "q": "A chronic opioid user is found with respiratory rate of 5/min and pinpoint pupils. In the ED, which naloxone approach is most appropriate?",
+  "options": {
+   "A": "Single large 10 mg IV bolus",
+   "B": "Oral naloxone",
+   "C": "Titrated small IV doses to restore adequate breathing",
+   "D": "Flumazenil IV"
+  },
+  "correct": "C",
+  "explanation": "Small titrated doses restore ventilation while limiting precipitated withdrawal and agitation in dependent patients; support ventilation first."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Opioid Overdose: Naloxone Dosing",
+  "q": "A patient who overdosed on methadone is reversed with naloxone and becomes alert. What is the best next step?",
+  "options": {
+   "A": "Immediate discharge",
+   "B": "Oral naltrexone and discharge",
+   "C": "Single-dose observation for 15 minutes",
+   "D": "Prolonged observation, considering naloxone infusion"
+  },
+  "correct": "D",
+  "explanation": "Naloxone lasts 30-90 minutes, shorter than methadone, so respiratory depression can recur and prolonged monitoring or infusion is needed."
+ }
+]

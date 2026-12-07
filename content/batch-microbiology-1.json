@@ -1,0 +1,704 @@
+[
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Structure & Gram Staining Classification",
+  "q": "Which structural component is present in the cell wall of gram-positive bacteria but absent from gram-negative bacteria?",
+  "options": {
+   "A": "Teichoic acid",
+   "B": "Lipid A",
+   "C": "Outer membrane porins",
+   "D": "Periplasmic space"
+  },
+  "correct": "A",
+  "explanation": "Teichoic and lipoteichoic acids are embedded in the thick peptidoglycan of gram-positive cells. Lipid A, porins, and a periplasmic space are features of gram-negative bacteria."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Structure & Gram Staining Classification",
+  "q": "A 20-year-old college student has 10 days of low-grade fever and dry cough. Chest x-ray shows patchy interstitial infiltrates, and cold agglutinins are positive. Sputum Gram stain shows no organisms and amoxicillin has failed. Which feature best explains these findings?",
+  "options": {
+   "A": "Thick mycolic acid-rich cell wall",
+   "B": "Lack of a peptidoglycan cell wall",
+   "C": "Outer membrane containing lipopolysaccharide",
+   "D": "Obligate intracellular replication"
+  },
+  "correct": "B",
+  "explanation": "Mycoplasma pneumoniae has no cell wall, so it does not stain on Gram stain and is intrinsically resistant to beta-lactams. Mycolic acid is found in mycobacteria, and Mycoplasma can be grown extracellularly."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Structure & Gram Staining Classification",
+  "q": "A 65-year-old man develops fever, hypotension, and DIC after urosepsis from a gram-negative rod. Which bacterial component is chiefly responsible for the septic shock?",
+  "options": {
+   "A": "O-antigen polysaccharide",
+   "B": "Teichoic acid",
+   "C": "Lipid A of lipopolysaccharide",
+   "D": "Peptidoglycan cross-links"
+  },
+  "correct": "C",
+  "explanation": "Lipid A is the endotoxin of LPS; it activates TLR4 on macrophages and causes release of TNF-alpha, IL-1, and IL-6. The O antigen determines serotype but is not the toxic moiety."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Growth, Metabolism & Culture Media",
+  "q": "A 22-year-old sexually active man has purulent urethral discharge, and Gram stain shows intracellular gram-negative diplococci. Which culture medium is most appropriate for isolating the organism from a urethral swab?",
+  "options": {
+   "A": "MacConkey agar",
+   "B": "Loeffler medium",
+   "C": "Eosin methylene blue agar",
+   "D": "Thayer-Martin agar"
+  },
+  "correct": "D",
+  "explanation": "Neisseria gonorrhoeae requires enriched chocolate agar with antibiotics (vancomycin, colistin, nystatin), as in Thayer-Martin medium, to suppress normal flora. MacConkey and EMB select for enteric gram-negative rods."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Growth, Metabolism & Culture Media",
+  "q": "A 55-year-old man has a pelvic abscess from which anaerobic bacteria are cultured. Which property of anaerobes explains why aminoglycosides are ineffective against them?",
+  "options": {
+   "A": "Aminoglycoside uptake requires oxygen-dependent transport",
+   "B": "Anaerobes lack ribosomes",
+   "C": "Anaerobes have an outer membrane that blocks entry",
+   "D": "Anaerobes produce aminoglycoside-modifying acetylases"
+  },
+  "correct": "A",
+  "explanation": "Aminoglycoside entry across the bacterial membrane depends on oxygen-dependent electron transport, so anaerobes are intrinsically resistant. Anaerobes do have ribosomes, and the resistance is not due to enzymatic modification."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Growth, Metabolism & Culture Media",
+  "q": "A 30-year-old woman has dysuria, and urine culture on MacConkey agar grows pink colonies of oxidase-negative gram-negative rods. Which organism is most likely?",
+  "options": {
+   "A": "Salmonella enterica",
+   "B": "Escherichia coli",
+   "C": "Shigella sonnei",
+   "D": "Proteus mirabilis"
+  },
+  "correct": "B",
+  "explanation": "E. coli ferments lactose, producing acid that turns the colonies pink on MacConkey agar. Salmonella, Shigella, and Proteus are non-lactose fermenters and form colorless colonies."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Genetics: Transformation, Transduction & Conjugation",
+  "q": "In an experiment, mice are injected with live nonencapsulated (rough) pneumococci mixed with heat-killed encapsulated (smooth) pneumococci, and the mice die. Live encapsulated bacteria are recovered. Which process explains this?",
+  "options": {
+   "A": "Transduction",
+   "B": "Conjugation",
+   "C": "Transformation",
+   "D": "Transposition"
+  },
+  "correct": "C",
+  "explanation": "Transformation is uptake of naked DNA from the environment, as in Griffith's experiment with S. pneumoniae. Transduction requires a bacteriophage and conjugation requires cell-to-cell contact."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Genetics: Transformation, Transduction & Conjugation",
+  "q": "Avirulent Corynebacterium diphtheriae strains become toxin-producing after being infected by a lysogenic bacteriophage carrying the tox gene. Which process does this describe?",
+  "options": {
+   "A": "Conjugation via an F pilus",
+   "B": "Transformation",
+   "C": "Transposition",
+   "D": "Transduction (lysogenic conversion)"
+  },
+  "correct": "D",
+  "explanation": "Phage-mediated transfer of the diphtheria toxin gene is transduction, and the resulting acquisition of virulence is lysogenic conversion. Conjugation requires a pilus and transformation involves naked DNA."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Genetics: Transformation, Transduction & Conjugation",
+  "q": "Multidrug resistance spreads rapidly among gram-negative rods in an ICU. The resistance genes are on a plasmid transferred directly between bacteria through a sex pilus. Which mechanism is responsible?",
+  "options": {
+   "A": "Conjugation",
+   "B": "Transformation",
+   "C": "Generalized transduction",
+   "D": "Phase variation"
+  },
+  "correct": "A",
+  "explanation": "Conjugation transfers plasmids (such as R plasmids) via a sex pilus and is the main way resistance spreads among gram-negative bacilli. Transduction needs a phage vector."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Virulence Factors: Toxins, Adhesins & Capsules",
+  "q": "A 28-year-old woman has fulminant sepsis 3 months after splenectomy. Which virulence factor most explains her susceptibility to the responsible organism?",
+  "options": {
+   "A": "Protein A",
+   "B": "Polysaccharide capsule",
+   "C": "Exotoxin A",
+   "D": "Type IV pili"
+  },
+  "correct": "B",
+  "explanation": "Polysaccharide capsules resist phagocytosis unless opsonized, and the spleen is the main site for clearing opsonized encapsulated bacteria. Protein A and exotoxin A are not responsible for this vulnerability."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Virulence Factors: Toxins, Adhesins & Capsules",
+  "q": "A traveler has profuse watery 'rice-water' diarrhea with a stool Gram stain showing curved gram-negative rods. What is the mechanism of the causative toxin?",
+  "options": {
+   "A": "Inactivation of the 60S ribosomal subunit",
+   "B": "ADP-ribosylation of elongation factor 2",
+   "C": "ADP-ribosylation of Gs, increasing cAMP",
+   "D": "Cleavage of synaptobrevin"
+  },
+  "correct": "C",
+  "explanation": "Cholera toxin ADP-ribosylates the Gs protein, locking adenylate cyclase on and raising cAMP, which causes chloride and water secretion. Shiga toxin inactivates the 60S subunit and diphtheria toxin modifies EF-2."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacterial Virulence Factors: Toxins, Adhesins & Capsules",
+  "q": "A 26-year-old woman has fever, flank pain, and pyuria. Urine culture grows E. coli. Which virulence factor is most important for the bacteria to ascend and colonize the kidney?",
+  "options": {
+   "A": "Shiga toxin",
+   "B": "Heat-stable enterotoxin",
+   "C": "K1 capsular antigen",
+   "D": "P fimbriae"
+  },
+  "correct": "D",
+  "explanation": "P fimbriae bind to uroepithelial cell receptors and are key in pyelonephritis. K1 capsule is associated with neonatal meningitis, and the toxins cause diarrheal disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Antibiotic Mechanisms of Action",
+  "q": "A 70-year-old woman with pneumonia is treated with amoxicillin. What is the mechanism of action of this drug?",
+  "options": {
+   "A": "Inhibition of transpeptidase cross-linking of peptidoglycan",
+   "B": "Inhibition of DNA gyrase",
+   "C": "Binding to the 30S ribosomal subunit",
+   "D": "Inhibition of dihydrofolate reductase"
+  },
+  "correct": "A",
+  "explanation": "Beta-lactams bind penicillin-binding proteins (transpeptidases) and block peptidoglycan cross-linking, causing cell lysis. DNA gyrase is the target of fluoroquinolones."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Antibiotic Mechanisms of Action",
+  "q": "A 60-year-old man with a urinary tract infection is given ciprofloxacin. Which is the primary target of this drug?",
+  "options": {
+   "A": "RNA polymerase",
+   "B": "DNA gyrase (topoisomerase II) and topoisomerase IV",
+   "C": "50S ribosomal subunit",
+   "D": "Dihydropteroate synthase"
+  },
+  "correct": "B",
+  "explanation": "Fluoroquinolones inhibit bacterial topoisomerase II (gyrase) and topoisomerase IV, blocking DNA replication. RNA polymerase is inhibited by rifampin."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Antibiotic Mechanisms of Action",
+  "q": "A 24-year-old woman with atypical pneumonia is treated with azithromycin. What is the mechanism of action?",
+  "options": {
+   "A": "Binds the 30S subunit and prevents initiation complex formation",
+   "B": "Inhibits bacterial RNA polymerase",
+   "C": "Binds the 50S subunit and blocks translocation",
+   "D": "Inhibits folate synthesis"
+  },
+  "correct": "C",
+  "explanation": "Macrolides bind the 23S rRNA of the 50S subunit and block translocation. Aminoglycosides act on the 30S subunit and rifampin inhibits RNA polymerase."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Antibiotic Resistance Mechanisms (MRSA, ESBL, VRE, CRE)",
+  "q": "A 50-year-old man has a skin abscess that fails to respond to cephalexin, and culture grows Staphylococcus aureus resistant to oxacillin. Which mechanism underlies this resistance?",
+  "options": {
+   "A": "Production of an extended-spectrum beta-lactamase",
+   "B": "Substitution of D-Ala-D-Lac in the peptidoglycan precursor",
+   "C": "Production of a carbapenemase",
+   "D": "mecA-encoded altered penicillin-binding protein (PBP2a)"
+  },
+  "correct": "D",
+  "explanation": "MRSA carries mecA, which encodes PBP2a with low affinity for beta-lactams. D-Ala-D-Lac causes vancomycin resistance in enterococci."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Antibiotic Resistance Mechanisms (MRSA, ESBL, VRE, CRE)",
+  "q": "A 72-year-old woman has a urinary tract infection with Klebsiella pneumoniae resistant to ceftriaxone but susceptible to meropenem, and she has bacteremia. Which treatment is most appropriate?",
+  "options": {
+   "A": "Meropenem",
+   "B": "Ceftriaxone at a higher dose",
+   "C": "Ampicillin-sulbactam",
+   "D": "Cefepime"
+  },
+  "correct": "A",
+  "explanation": "This pattern indicates an ESBL producer; ESBLs hydrolyze third-generation cephalosporins but not carbapenems, which are the treatment of choice for serious infections. Cephalosporins, including cefepime, are unreliable."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Antibiotic Resistance Mechanisms (MRSA, ESBL, VRE, CRE)",
+  "q": "A hospitalized patient has Klebsiella pneumoniae bacteremia resistant to meropenem and ertapenem. Which mechanism is most likely?",
+  "options": {
+   "A": "Production of PBP2a",
+   "B": "Production of a carbapenemase such as KPC",
+   "C": "Ribosomal methylation",
+   "D": "Alteration of D-Ala-D-Ala to D-Ala-D-Lac"
+  },
+  "correct": "B",
+  "explanation": "Carbapenem-resistant Enterobacterales commonly produce carbapenemases such as KPC that hydrolyze carbapenems. PBP2a is the MRSA mechanism and D-Ala-D-Lac mediates vancomycin resistance."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Sterilization, Disinfection & Antisepsis",
+  "q": "Which method is most reliable for sterilizing reusable surgical instruments, including killing bacterial spores?",
+  "options": {
+   "A": "70% ethanol",
+   "B": "Pasteurization",
+   "C": "Steam autoclave at 121 degrees C under pressure",
+   "D": "Quaternary ammonium compounds"
+  },
+  "correct": "C",
+  "explanation": "Autoclaving with pressurized steam at 121 degrees C kills spores. Alcohols, pasteurization, and quaternary ammonium compounds do not reliably kill spores."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Sterilization, Disinfection & Antisepsis",
+  "q": "A hospital sterile processing department uses spore testing to verify autoclave function. Which organism's spores are used as the biological indicator?",
+  "options": {
+   "A": "Bacillus anthracis",
+   "B": "Clostridium perfringens",
+   "C": "Clostridium botulinum",
+   "D": "Geobacillus stearothermophilus"
+  },
+  "correct": "D",
+  "explanation": "Geobacillus (Bacillus) stearothermophilus spores are used to check autoclave efficacy because they are highly heat resistant and nonpathogenic."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Sterilization, Disinfection & Antisepsis",
+  "q": "Which method is best for sterilizing a heat-sensitive plastic device such as a disposable endoscope component?",
+  "options": {
+   "A": "Ethylene oxide gas",
+   "B": "Steam autoclave",
+   "C": "Dry heat oven",
+   "D": "Boiling water"
+  },
+  "correct": "A",
+  "explanation": "Ethylene oxide is an alkylating gas that sterilizes heat- and moisture-sensitive items. Autoclave, dry heat, and boiling can damage plastics, and boiling does not kill spores."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Staphylococcus aureus & MRSA: Toxin-Mediated Diseases",
+  "q": "A 24-year-old woman uses tampons during her period and develops fever, diffuse erythroderma, hypotension, and vomiting. What is the mechanism of the toxin responsible?",
+  "options": {
+   "A": "ADP-ribosylation of EF-2",
+   "B": "Superantigen binding MHC II and T-cell receptor Vbeta",
+   "C": "Cleavage of desmoglein 1",
+   "D": "Increase in cAMP via Gs"
+  },
+  "correct": "B",
+  "explanation": "TSST-1 from S. aureus is a superantigen that cross-links MHC II with the Vbeta region of the TCR, causing massive cytokine release. Exfoliative toxin cleaves desmoglein 1."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Staphylococcus aureus & MRSA: Toxin-Mediated Diseases",
+  "q": "A 2-year-old has fever, perioral crusting, and diffuse erythema with skin that sloughs on gentle rubbing (positive Nikolsky sign). Which protein is cleaved by the causative toxin?",
+  "options": {
+   "A": "Desmoglein 3",
+   "B": "BP180 (type XVII collagen)",
+   "C": "Desmoglein 1",
+   "D": "Type IV collagen"
+  },
+  "correct": "C",
+  "explanation": "Staphylococcal scalded skin syndrome is due to exfoliative toxin that cleaves desmoglein 1 in the stratum granulosum. Desmoglein 3 is the target in pemphigus vulgaris."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Staphylococcus aureus & MRSA: Toxin-Mediated Diseases",
+  "q": "Four hours after eating potato salad at a picnic, several people develop acute vomiting and cramps without fever. One patient is mildly dehydrated. What is the most appropriate management?",
+  "options": {
+   "A": "Oral vancomycin",
+   "B": "Ciprofloxacin",
+   "C": "Metronidazole",
+   "D": "Oral or IV fluids and supportive care"
+  },
+  "correct": "D",
+  "explanation": "Staphylococcal food poisoning is caused by a preformed heat-stable enterotoxin, has a short incubation, and resolves within 24 hours with supportive care. Antibiotics are not indicated."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coagulase-Negative Staphylococci: S. epidermidis, S. saprophyticus",
+  "q": "A 70-year-old woman has an indwelling IV catheter and bacteremia with gram-positive cocci in clusters that are coagulase negative. Which virulence factor best explains persistence on the catheter?",
+  "options": {
+   "A": "Polysaccharide biofilm (slime layer)",
+   "B": "Protein A",
+   "C": "TSST-1",
+   "D": "Coagulase"
+  },
+  "correct": "A",
+  "explanation": "S. epidermidis forms biofilms on prosthetic material and catheters. Coagulase, protein A, and TSST-1 are S. aureus factors."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coagulase-Negative Staphylococci: S. epidermidis, S. saprophyticus",
+  "q": "A 22-year-old sexually active woman has dysuria and pyuria. Urine culture grows catalase-positive, coagulase-negative gram-positive cocci in clusters. Which additional finding identifies the organism?",
+  "options": {
+   "A": "Susceptibility to novobiocin",
+   "B": "Resistance to novobiocin",
+   "C": "Optochin susceptibility",
+   "D": "Bacitracin susceptibility"
+  },
+  "correct": "B",
+  "explanation": "S. saprophyticus is novobiocin resistant, unlike S. epidermidis, and is a common cause of UTI in young women. Optochin and bacitracin tests are for streptococci."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coagulase-Negative Staphylococci: S. epidermidis, S. saprophyticus",
+  "q": "A 60-year-old man had prosthetic valve replacement 2 months ago and now has fever; blood cultures grow methicillin-resistant coagulase-negative staphylococci. Which drug is the most appropriate part of treatment?",
+  "options": {
+   "A": "Nafcillin",
+   "B": "Ceftriaxone",
+   "C": "Vancomycin",
+   "D": "Penicillin G"
+  },
+  "correct": "C",
+  "explanation": "Prosthetic valve endocarditis with methicillin-resistant S. epidermidis is treated with vancomycin (usually with rifampin and gentamicin). Beta-lactams are ineffective against methicillin-resistant strains."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus pyogenes (Group A Strep): Pharyngitis, Impetigo, Rheumatic Fever",
+  "q": "A 7-year-old has fever, sore throat, tonsillar exudates, tender anterior cervical nodes, and no cough. A rapid antigen detection test is negative. What is the next best step?",
+  "options": {
+   "A": "Empiric penicillin without further testing",
+   "B": "Antistreptolysin O titer",
+   "C": "Monospot test",
+   "D": "Throat culture"
+  },
+  "correct": "D",
+  "explanation": "In children a negative rapid antigen test should be followed by throat culture because of its lower sensitivity. ASO titers reflect past infection and are not used for acute diagnosis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus pyogenes (Group A Strep): Pharyngitis, Impetigo, Rheumatic Fever",
+  "q": "A 10-year-old develops migratory polyarthritis and carditis 3 weeks after untreated pharyngitis. What is the pathogenesis of this disease?",
+  "options": {
+   "A": "Antibodies to M protein cross-react with host cardiac tissue",
+   "B": "Direct bacterial invasion of the myocardium",
+   "C": "Superantigen-mediated T-cell activation",
+   "D": "Bacterial endotoxin release"
+  },
+  "correct": "A",
+  "explanation": "Rheumatic fever results from molecular mimicry between group A strep M protein and host tissues such as myosin and valvular tissue. It is not due to direct bacterial invasion."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus pyogenes (Group A Strep): Pharyngitis, Impetigo, Rheumatic Fever",
+  "q": "A 7-year-old has cola-colored urine, periorbital edema, and hypertension 2 weeks after a skin infection with impetigo. C3 is low. What does electron microscopy of a renal biopsy most likely show?",
+  "options": {
+   "A": "Effacement of podocyte foot processes without deposits",
+   "B": "Subepithelial immune complex humps",
+   "C": "Splitting of the glomerular basement membrane",
+   "D": "Subendothelial deposits with tram-track appearance"
+  },
+  "correct": "B",
+  "explanation": "Poststreptococcal glomerulonephritis shows subepithelial humps from immune complex deposition. Minimal change disease shows only foot-process effacement."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus pneumoniae: Pneumonia, Meningitis, Otitis Media",
+  "q": "A 62-year-old man has fever, productive cough with rusty sputum, and lobar consolidation. Sputum shows lancet-shaped gram-positive diplococci. Which laboratory test confirms the organism?",
+  "options": {
+   "A": "Bacitracin susceptibility",
+   "B": "Novobiocin resistance",
+   "C": "Optochin susceptibility",
+   "D": "Catalase positivity"
+  },
+  "correct": "C",
+  "explanation": "S. pneumoniae is alpha-hemolytic, optochin sensitive, and bile soluble. Bacitracin differentiates group A strep and novobiocin is for staphylococci."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus pneumoniae: Pneumonia, Meningitis, Otitis Media",
+  "q": "A 35-year-old man has fever, headache, and nuchal rigidity. CSF shows gram-positive diplococci and neutrophils. Which is the most appropriate empirical antibiotic regimen?",
+  "options": {
+   "A": "Ampicillin alone",
+   "B": "Ciprofloxacin",
+   "C": "Penicillin G alone",
+   "D": "Vancomycin plus ceftriaxone"
+  },
+  "correct": "D",
+  "explanation": "Pneumococcal meningitis is treated empirically with vancomycin plus a third-generation cephalosporin because of penicillin resistance. Ampicillin and penicillin alone are not reliable."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus pneumoniae: Pneumonia, Meningitis, Otitis Media",
+  "q": "A 2-year-old has fever, ear pain, and a bulging erythematous tympanic membrane with decreased mobility. Which is the most appropriate first-line treatment?",
+  "options": {
+   "A": "High-dose amoxicillin",
+   "B": "Azithromycin",
+   "C": "Ciprofloxacin",
+   "D": "Oral vancomycin"
+  },
+  "correct": "A",
+  "explanation": "Acute otitis media is commonly due to S. pneumoniae and nontypeable H. influenzae; high-dose amoxicillin is first-line. Fluoroquinolones are not recommended for children."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus agalactiae (Group B Strep): Neonatal Sepsis & Meningitis",
+  "q": "A pregnant woman at 36 weeks has a positive rectovaginal culture for group B streptococcus. Which is the best way to prevent neonatal infection?",
+  "options": {
+   "A": "Oral amoxicillin for 10 days now",
+   "B": "IV penicillin G during labor",
+   "C": "Elective cesarean delivery",
+   "D": "Vaccination of the neonate at birth"
+  },
+  "correct": "B",
+  "explanation": "Intrapartum IV penicillin G prophylaxis for colonized mothers prevents early-onset GBS disease. Antepartum treatment does not eliminate colonization, and no vaccine is currently available."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus agalactiae (Group B Strep): Neonatal Sepsis & Meningitis",
+  "q": "A 2-day-old neonate has fever, lethargy, and a CSF Gram stain showing gram-positive cocci. The organism is beta-hemolytic, bacitracin resistant, and CAMP positive. Which test would also identify it?",
+  "options": {
+   "A": "Optochin susceptibility",
+   "B": "Bacitracin susceptibility",
+   "C": "Hippurate hydrolysis",
+   "D": "Growth in 6.5% NaCl"
+  },
+  "correct": "C",
+  "explanation": "Group B strep is hippurate hydrolysis positive, bacitracin resistant, and CAMP positive. Group A strep is bacitracin sensitive."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Streptococcus agalactiae (Group B Strep): Neonatal Sepsis & Meningitis",
+  "q": "Which maternal factor most increases the risk of early-onset group B streptococcal disease in a newborn?",
+  "options": {
+   "A": "Elective cesarean before labor with intact membranes",
+   "B": "Postterm gestation",
+   "C": "Maternal hypertension",
+   "D": "Rupture of membranes for 20 hours"
+  },
+  "correct": "D",
+  "explanation": "Prolonged rupture of membranes (over 18 hours), prematurity, and maternal fever are risk factors for early-onset GBS disease. Cesarean with intact membranes carries little risk."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterococcus faecalis & faecium: VRE",
+  "q": "A patient with a hospital-acquired infection has Enterococcus faecium resistant to vancomycin. What is the mechanism of resistance?",
+  "options": {
+   "A": "Replacement of D-Ala-D-Ala with D-Ala-D-Lac",
+   "B": "Production of PBP2a",
+   "C": "Production of ESBL",
+   "D": "Ribosomal methylation"
+  },
+  "correct": "A",
+  "explanation": "VRE substitutes D-Ala-D-Lac for D-Ala-D-Ala in peptidoglycan precursors, which reduces vancomycin binding. PBP2a causes methicillin resistance in staphylococci."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterococcus faecalis & faecium: VRE",
+  "q": "A 78-year-old man with a urinary catheter has a UTI. The gram-positive cocci are bile-esculin positive. Which test distinguishes Enterococcus from Streptococcus bovis?",
+  "options": {
+   "A": "Optochin susceptibility",
+   "B": "Growth in 6.5% NaCl",
+   "C": "Bacitracin susceptibility",
+   "D": "Hippurate hydrolysis"
+  },
+  "correct": "B",
+  "explanation": "Enterococci (group D) grow in 6.5% NaCl and bile-esculin media, whereas S. bovis does not tolerate 6.5% NaCl. Optochin is used for pneumococcus."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterococcus faecalis & faecium: VRE",
+  "q": "A 65-year-old has bacteremia with vancomycin-resistant Enterococcus faecium. Which drug is most appropriate?",
+  "options": {
+   "A": "Vancomycin",
+   "B": "Cefazolin",
+   "C": "Linezolid",
+   "D": "Ceftriaxone"
+  },
+  "correct": "C",
+  "explanation": "Linezolid (or daptomycin) is used for VRE. Enterococci are intrinsically resistant to cephalosporins, and vancomycin is inactive against VRE."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium perfringens: Gas Gangrene & Food Poisoning",
+  "q": "A 30-year-old man has an open tibial fracture after a motorcycle accident. Two days later he has severe pain, crepitus, and dark bullae, and a Gram stain shows large gram-positive rods. Which toxin is responsible for the tissue destruction?",
+  "options": {
+   "A": "Exfoliative toxin",
+   "B": "Tetanospasmin",
+   "C": "Edema factor",
+   "D": "Alpha toxin (lecithinase)"
+  },
+  "correct": "D",
+  "explanation": "C. perfringens alpha toxin is a lecithinase that hydrolyzes phospholipids, causing myonecrosis and hemolysis. Tetanospasmin acts on neurons."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium perfringens: Gas Gangrene & Food Poisoning",
+  "q": "A patient with gas gangrene of the leg has spreading crepitus and hypotension. What is the most important step in management?",
+  "options": {
+   "A": "Emergent surgical debridement",
+   "B": "Oral amoxicillin",
+   "C": "Hyperbaric oxygen alone",
+   "D": "Wait for culture results"
+  },
+  "correct": "A",
+  "explanation": "Gas gangrene requires urgent surgical debridement plus high-dose penicillin and clindamycin. Delay or antibiotics alone is not adequate."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium perfringens: Gas Gangrene & Food Poisoning",
+  "q": "Ten hours after eating reheated beef stew, a group of diners develops watery diarrhea and cramps without fever or vomiting, resolving in 24 hours. Which statement best explains why reheating did not prevent illness?",
+  "options": {
+   "A": "The food contained a preformed heat-stable toxin",
+   "B": "Heat-resistant spores survived cooking, germinated, and the organism produced enterotoxin in the gut",
+   "C": "Endotoxin was released from dead bacteria",
+   "D": "The organism invaded the colonic mucosa"
+  },
+  "correct": "B",
+  "explanation": "C. perfringens spores survive cooking, germinate as food cools, and produce enterotoxin in the intestine. Preformed toxin describes S. aureus and B. cereus emetic illness."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium tetani: Tetanus & Toxoid Immunization",
+  "q": "A 35-year-old has painful muscle spasms, trismus, and opisthotonus after a puncture wound. What is the mechanism of the responsible toxin?",
+  "options": {
+   "A": "Blocks acetylcholine release at the neuromuscular junction",
+   "B": "Increases cAMP in enterocytes",
+   "C": "Cleaves SNARE protein synaptobrevin, blocking release of inhibitory neurotransmitters",
+   "D": "Inactivates the 60S ribosomal subunit"
+  },
+  "correct": "C",
+  "explanation": "Tetanospasmin cleaves synaptobrevin and blocks release of GABA and glycine from Renshaw cells, giving spastic paralysis. Botulinum toxin blocks ACh release and causes flaccid paralysis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium tetani: Tetanus & Toxoid Immunization",
+  "q": "A 40-year-old man who has never been vaccinated steps on a rusty nail. Which is the most appropriate management?",
+  "options": {
+   "A": "Tdap alone",
+   "B": "Tetanus immune globulin alone",
+   "C": "Antibiotics alone",
+   "D": "Tdap and tetanus immune globulin"
+  },
+  "correct": "D",
+  "explanation": "A tetanus-prone wound in an unvaccinated person needs both active immunization (Tdap/Td) and passive immunization with TIG. Antibiotics do not neutralize toxin."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium tetani: Tetanus & Toxoid Immunization",
+  "q": "A 6-day-old neonate born at home with the umbilical cord cut using an unsterilized instrument has poor feeding and generalized spasms. Which measure would have best prevented this?",
+  "options": {
+   "A": "Maternal immunization with tetanus toxoid",
+   "B": "Neonatal penicillin prophylaxis",
+   "C": "Cesarean delivery",
+   "D": "Exclusive breastfeeding"
+  },
+  "correct": "A",
+  "explanation": "Neonatal tetanus is prevented by maternal tetanus toxoid immunization, which provides passive antibodies, and by clean cord care. Breastfeeding does not protect against it."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium botulinum: Botulism Toxin Mechanism",
+  "q": "What is the mechanism of action of botulinum toxin?",
+  "options": {
+   "A": "Cleaves synaptobrevin in inhibitory neurons",
+   "B": "Cleaves SNARE proteins, blocking acetylcholine release",
+   "C": "Blocks postsynaptic acetylcholine receptors",
+   "D": "Inhibits acetylcholinesterase"
+  },
+  "correct": "B",
+  "explanation": "Botulinum toxin cleaves SNARE proteins at the presynaptic terminal, preventing ACh release and causing flaccid paralysis. Tetanospasmin acts on inhibitory interneurons."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium botulinum: Botulism Toxin Mechanism",
+  "q": "A 3-month-old infant has constipation, poor suck, weak cry, and hypotonia. The mother recently gave him honey. What is the most appropriate treatment?",
+  "options": {
+   "A": "Equine antitoxin",
+   "B": "Oral vancomycin",
+   "C": "Human botulism immune globulin",
+   "D": "Gentamicin"
+  },
+  "correct": "C",
+  "explanation": "Infant botulism is treated with human-derived botulism immune globulin (BabyBIG). Aminoglycosides can worsen neuromuscular blockade."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridium botulinum: Botulism Toxin Mechanism",
+  "q": "A 40-year-old man who ate home-canned green beans has blurred vision, dilated pupils, dysphagia, and descending symmetric weakness without fever or sensory loss. What is the most likely diagnosis?",
+  "options": {
+   "A": "Guillain-Barre syndrome",
+   "B": "Myasthenia gravis",
+   "C": "Lambert-Eaton syndrome",
+   "D": "Botulism"
+  },
+  "correct": "D",
+  "explanation": "Descending flaccid paralysis with cranial nerve findings and anticholinergic signs after home-canned food is botulism. Guillain-Barre is typically ascending."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridioides difficile: Pseudomembranous Colitis",
+  "q": "A 70-year-old woman who recently took clindamycin has 3 days of watery diarrhea, fever, and leukocytosis. Which is the most appropriate diagnostic test?",
+  "options": {
+   "A": "Stool testing for C. difficile toxin or toxin genes",
+   "B": "Colonoscopy",
+   "C": "Stool ova and parasite exam",
+   "D": "Blood cultures"
+  },
+  "correct": "A",
+  "explanation": "C. difficile infection is confirmed by stool toxin immunoassay or PCR in a patient with unexplained diarrhea and antibiotic exposure. Colonoscopy is reserved for unclear cases."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridioides difficile: Pseudomembranous Colitis",
+  "q": "A 68-year-old woman has a first episode of mild to moderate C. difficile infection. Which is the preferred initial therapy per current IDSA guidelines?",
+  "options": {
+   "A": "IV vancomycin",
+   "B": "Oral fidaxomicin",
+   "C": "IV metronidazole",
+   "D": "Loperamide"
+  },
+  "correct": "B",
+  "explanation": "Oral fidaxomicin is preferred (oral vancomycin is an acceptable alternative). IV vancomycin is not excreted into the colon, and antimotility agents are discouraged."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Clostridioides difficile: Pseudomembranous Colitis",
+  "q": "Which is the mechanism of toxins A and B of Clostridioides difficile?",
+  "options": {
+   "A": "ADP-ribosylation of Gs",
+   "B": "ADP-ribosylation of EF-2",
+   "C": "Glucosylation of Rho GTPases, disrupting the actin cytoskeleton",
+   "D": "Cleavage of synaptobrevin"
+  },
+  "correct": "C",
+  "explanation": "C. difficile toxins A and B glucosylate Rho GTPases, causing cell rounding, death, and pseudomembrane formation. Cholera toxin acts on Gs."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacillus anthracis: Cutaneous, Inhalation & GI Anthrax",
+  "q": "A 45-year-old hide worker has fever and dry cough, followed by dyspnea and shock. Chest x-ray shows widened mediastinum, and blood cultures grow large gram-positive rods in chains. What is the most likely diagnosis?",
+  "options": {
+   "A": "Community-acquired pneumococcal pneumonia",
+   "B": "Gas gangrene",
+   "C": "Tuberculosis",
+   "D": "Inhalational anthrax"
+  },
+  "correct": "D",
+  "explanation": "Mediastinal widening from hemorrhagic mediastinitis is characteristic of inhalational anthrax from B. anthracis spores. Pneumococcus would show a lobar infiltrate."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacillus anthracis: Cutaneous, Inhalation & GI Anthrax",
+  "q": "A 40-year-old farmer has a painless black eschar with surrounding edema on his forearm after contact with sick livestock. Which treatment is most appropriate?",
+  "options": {
+   "A": "Ciprofloxacin",
+   "B": "Ceftriaxone",
+   "C": "Trimethoprim-sulfamethoxazole",
+   "D": "Metronidazole"
+  },
+  "correct": "A",
+  "explanation": "Cutaneous anthrax is treated with ciprofloxacin or doxycycline. Cephalosporins and TMP-SMX are not recommended."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacillus anthracis: Cutaneous, Inhalation & GI Anthrax",
+  "q": "Which is the mechanism of action of edema factor of Bacillus anthracis?",
+  "options": {
+   "A": "Zinc metalloprotease cleaving MAP kinase kinase",
+   "B": "Calmodulin-dependent adenylate cyclase increasing cAMP",
+   "C": "Inactivation of EF-2",
+   "D": "Lecithinase activity"
+  },
+  "correct": "B",
+  "explanation": "Edema factor is a calmodulin-dependent adenylate cyclase that increases cAMP, causing edema. Lethal factor is the protease that cleaves MAPKK."
+ }
+]

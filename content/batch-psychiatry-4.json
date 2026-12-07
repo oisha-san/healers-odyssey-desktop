@@ -1,0 +1,639 @@
+[
+ {
+  "specialty": "Psychiatry",
+  "topic": "Neuroleptic Malignant Syndrome (NMS): Fever, Rigidity & CK",
+  "q": "A 28-year-old man started haloperidol 3 days ago for acute psychosis. He now has temperature 40 C, lead-pipe rigidity, confusion, labile blood pressure, and diaphoresis. CK is 8,500 U/L. What is the most likely diagnosis?",
+  "options": {
+   "A": "Neuroleptic malignant syndrome",
+   "B": "Serotonin syndrome",
+   "C": "Acute dystonic reaction",
+   "D": "Malignant catatonia due to schizophrenia"
+  },
+  "correct": "A",
+  "explanation": "Fever, lead-pipe rigidity, autonomic instability, altered mentation, and markedly raised CK after a dopamine antagonist indicate NMS. Serotonin syndrome features clonus and hyperreflexia, and dystonia does not cause fever or high CK."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Neuroleptic Malignant Syndrome (NMS): Fever, Rigidity & CK",
+  "q": "A patient with confirmed neuroleptic malignant syndrome is still on his antipsychotic. After stopping the drug, what is the most appropriate next step in management?",
+  "options": {
+   "A": "Add benztropine and continue the antipsychotic at a lower dose",
+   "B": "Supportive care with IV fluids and active cooling in a monitored setting",
+   "C": "Give cyproheptadine",
+   "D": "Switch to a different high-potency antipsychotic"
+  },
+  "correct": "B",
+  "explanation": "The offending dopamine antagonist is stopped and supportive care (fluids, cooling, monitoring) is the foundation; dantrolene or bromocriptine are added for severe cases. Cyproheptadine treats serotonin syndrome, and anticholinergics do not treat NMS."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Neuroleptic Malignant Syndrome (NMS): Fever, Rigidity & CK",
+  "q": "A patient with neuroleptic malignant syndrome has CK of 45,000 U/L and dark brown urine. Which complication is most likely if untreated?",
+  "options": {
+   "A": "Acute hepatic failure",
+   "B": "Acute pancreatitis",
+   "C": "Acute kidney injury from myoglobinuria",
+   "D": "Pulmonary fibrosis"
+  },
+  "correct": "C",
+  "explanation": "Rhabdomyolysis releases myoglobin, which causes pigment nephropathy and acute kidney injury; aggressive IV hydration is used to prevent it. Hepatic failure and pancreatitis are not typical consequences."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Serotonin Syndrome: Hunter Criteria & Cyproheptadine",
+  "q": "A 35-year-old woman on sertraline is given tramadol for pain. Within hours she develops agitation, diaphoresis, diarrhea, tremor, mydriasis, and inducible clonus. Which diagnosis is most likely?",
+  "options": {
+   "A": "Neuroleptic malignant syndrome",
+   "B": "Anticholinergic toxicity",
+   "C": "Thyroid storm",
+   "D": "Serotonin syndrome"
+  },
+  "correct": "D",
+  "explanation": "Serotonergic drug combination plus clonus, tremor, autonomic hyperactivity, and agitation meets Hunter criteria for serotonin syndrome. Anticholinergic toxicity gives dry skin, not diaphoresis or clonus."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Serotonin Syndrome: Hunter Criteria & Cyproheptadine",
+  "q": "Which finding best distinguishes serotonin syndrome from neuroleptic malignant syndrome?",
+  "options": {
+   "A": "Hyperreflexia and clonus with rapid onset within 24 hours",
+   "B": "Lead-pipe rigidity with bradyreflexia",
+   "C": "Markedly elevated CK",
+   "D": "Fever"
+  },
+  "correct": "A",
+  "explanation": "Serotonin syndrome shows neuromuscular hyperexcitability (hyperreflexia, clonus) and develops rapidly; NMS develops over days with bradyreflexia and lead-pipe rigidity. Fever and high CK can occur in both."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Serotonin Syndrome: Hunter Criteria & Cyproheptadine",
+  "q": "A patient with moderate serotonin syndrome continues to have agitation and hyperthermia despite stopping the offending drugs and giving benzodiazepines. Which agent is most appropriate to add?",
+  "options": {
+   "A": "Bromocriptine",
+   "B": "Cyproheptadine",
+   "C": "Dantrolene",
+   "D": "Haloperidol"
+  },
+  "correct": "B",
+  "explanation": "Cyproheptadine is a 5-HT2A antagonist with antihistamine activity and is the recommended antidote. Bromocriptine is a dopamine agonist that can worsen serotonin syndrome, and antipsychotic D2 blockade does not address the mechanism."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Antidepressant Discontinuation Syndrome",
+  "q": "A 40-year-old woman abruptly stopped paroxetine 3 days ago. She reports dizziness, electric shock-like sensations, nausea, irritability, and flu-like malaise. Vital signs and reflexes are normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Serotonin syndrome",
+   "B": "Relapse of major depressive disorder",
+   "C": "Antidepressant discontinuation syndrome",
+   "D": "Generalized anxiety disorder"
+  },
+  "correct": "C",
+  "explanation": "Onset within days of stopping a short-half-life SSRI with sensory disturbances, dizziness, and flu-like symptoms is typical of discontinuation syndrome. Relapse occurs more gradually and lacks the physical symptoms."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Antidepressant Discontinuation Syndrome",
+  "q": "Which antidepressant is associated with the highest risk of discontinuation syndrome when stopped abruptly?",
+  "options": {
+   "A": "Fluoxetine",
+   "B": "Bupropion",
+   "C": "Aripiprazole",
+   "D": "Paroxetine"
+  },
+  "correct": "D",
+  "explanation": "Paroxetine has a short half-life and no active metabolite, so abrupt cessation causes a high rate of discontinuation symptoms. Fluoxetine's long-lived active metabolite norfluoxetine self-tapers, giving the lowest risk."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Antidepressant Discontinuation Syndrome",
+  "q": "A patient has mild but distressing discontinuation symptoms after stopping venlafaxine abruptly. What is the most appropriate management?",
+  "options": {
+   "A": "Reinstate the antidepressant and taper more gradually",
+   "B": "Start a long-term benzodiazepine",
+   "C": "Admit for monitored detoxification",
+   "D": "Add an antipsychotic"
+  },
+  "correct": "A",
+  "explanation": "Symptoms resolve quickly when the drug is restarted, after which a slower taper is used. Benzodiazepines and antipsychotics do not address the cause."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Lithium Toxicity: Monitoring & Management",
+  "q": "A 62-year-old man on long-term lithium was recently started on lisinopril and hydrochlorothiazide. He now has coarse tremor, vomiting, diarrhea, ataxia, and confusion. What is the most appropriate next step?",
+  "options": {
+   "A": "Give activated charcoal",
+   "B": "Stop lithium, obtain a serum level, and give IV isotonic saline",
+   "C": "Add propranolol and continue lithium",
+   "D": "Start IV furosemide to enhance excretion"
+  },
+  "correct": "B",
+  "explanation": "ACE inhibitors and thiazides reduce lithium clearance and cause toxicity. Management is to stop lithium and restore volume with saline; charcoal does not bind lithium, and diuretics worsen retention. Dialysis is reserved for severe toxicity."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Lithium Toxicity: Monitoring & Management",
+  "q": "A 45-year-old woman on lithium for 6 years has polyuria and polydipsia with dilute urine that does not concentrate after desmopressin. Which drug is most appropriate for her lithium-induced condition?",
+  "options": {
+   "A": "Hydrochlorothiazide",
+   "B": "Desmopressin",
+   "C": "Amiloride",
+   "D": "Spironolactone and lithium dose doubling"
+  },
+  "correct": "C",
+  "explanation": "This is nephrogenic diabetes insipidus; amiloride blocks lithium entry through ENaC in collecting duct cells. Thiazides can help NDI but raise lithium levels, and desmopressin fails because the kidney is resistant to ADH."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Tardive Dyskinesia: Valbenazine & VMAT2 Inhibitors",
+  "q": "A 58-year-old woman on risperidone for 8 years has new repetitive lip smacking, tongue protrusion, and chewing movements. There is no rigidity or tremor. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute dystonia",
+   "B": "Drug-induced parkinsonism",
+   "C": "Akathisia",
+   "D": "Tardive dyskinesia"
+  },
+  "correct": "D",
+  "explanation": "Late-onset repetitive orofacial choreiform movements after prolonged antipsychotic use are tardive dyskinesia. Dystonia is sustained muscle spasm early in treatment, and akathisia is inner restlessness."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Tardive Dyskinesia: Valbenazine & VMAT2 Inhibitors",
+  "q": "Valbenazine and deutetrabenazine improve tardive dyskinesia by which mechanism?",
+  "options": {
+   "A": "Inhibition of vesicular monoamine transporter 2",
+   "B": "Blockade of postsynaptic D2 receptors",
+   "C": "Agonism at D2 receptors",
+   "D": "Inhibition of acetylcholinesterase"
+  },
+  "correct": "A",
+  "explanation": "VMAT2 inhibitors reduce packaging of monoamines (mainly dopamine) into presynaptic vesicles, lowering dopaminergic signaling. D2 blockade is what causes TD, and D2 agonists would not be first-line."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Tardive Dyskinesia: Valbenazine & VMAT2 Inhibitors",
+  "q": "A patient with Huntington disease and chorea is considered for deutetrabenazine. Which adverse effect requires the most careful monitoring?",
+  "options": {
+   "A": "Agranulocytosis",
+   "B": "Depression and suicidality",
+   "C": "Hepatic failure",
+   "D": "Nephrogenic diabetes insipidus"
+  },
+  "correct": "B",
+  "explanation": "VMAT2 inhibitors such as tetrabenazine and deutetrabenazine carry a boxed warning for depression and suicidality in Huntington disease. Agranulocytosis is associated with clozapine."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Suicidal Ideation & Risk Assessment: Columbia Protocol",
+  "q": "A patient says, \"Sometimes I wish I were dead,\" but denies thoughts of killing himself, any method, or intent. According to the Columbia Suicide Severity Rating Scale, this is best classified as:",
+  "options": {
+   "A": "Active ideation with a specific method",
+   "B": "Active ideation with intent",
+   "C": "Passive suicidal ideation (wish to be dead)",
+   "D": "Active ideation with plan and intent"
+  },
+  "correct": "C",
+  "explanation": "A wish to be dead without active thoughts of suicide is the first level of the C-SSRS. Higher levels involve nonspecific active thoughts, a method, intent, and plan."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Suicidal Ideation & Risk Assessment: Columbia Protocol",
+  "q": "Which of the following is the strongest single predictor of eventual completed suicide?",
+  "options": {
+   "A": "Female sex",
+   "B": "Age under 25 years",
+   "C": "Being married",
+   "D": "Previous suicide attempt"
+  },
+  "correct": "D",
+  "explanation": "A prior attempt is the strongest predictor. Women attempt more often but men complete more often, and marriage is protective."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Suicidal Ideation & Risk Assessment: Columbia Protocol",
+  "q": "A 32-year-old man with major depression states he plans to overdose tonight, has stockpiled pills, and says he intends to die. What is the most appropriate next step?",
+  "options": {
+   "A": "Arrange psychiatric hospital admission with continuous observation",
+   "B": "Obtain a no-suicide contract and schedule a follow-up in 1 week",
+   "C": "Start an SSRI and discharge home with family",
+   "D": "Refer to outpatient CBT"
+  },
+  "correct": "A",
+  "explanation": "Active ideation with plan, means, and intent indicates high acute risk requiring inpatient admission, involuntary if necessary. No-suicide contracts are not protective and outpatient plans are inadequate."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Homicidal Ideation & Violence Risk: Tarasoff Duty to Warn",
+  "q": "During therapy, a patient tells his psychiatrist that he intends to kill his ex-girlfriend, whom he names, and that he has bought a gun. What is the psychiatrist's most appropriate action?",
+  "options": {
+   "A": "Maintain strict confidentiality and increase session frequency",
+   "B": "Take reasonable steps to protect her, such as warning her and notifying police",
+   "C": "Wait to see whether the threat is repeated at the next visit",
+   "D": "Document the statement only"
+  },
+  "correct": "B",
+  "explanation": "Tarasoff established a duty to protect identifiable victims from serious threats of violence; confidentiality is breached as needed to warn the victim and/or notify law enforcement."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Homicidal Ideation & Violence Risk: Tarasoff Duty to Warn",
+  "q": "Which situation most clearly triggers a Tarasoff duty to protect?",
+  "options": {
+   "A": "A patient has vague anger toward people who annoy him but no plan",
+   "B": "A patient had a violent assault 10 years ago",
+   "C": "A patient states he will shoot his specific coworker tomorrow and has a weapon",
+   "D": "A patient has passive suicidal ideation"
+  },
+  "correct": "C",
+  "explanation": "The duty arises from a serious threat of violence toward a reasonably identifiable victim. Vague anger, past history alone, and passive suicidal ideation do not trigger it."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Homicidal Ideation & Violence Risk: Tarasoff Duty to Warn",
+  "q": "Which factor is the best single predictor of future violent behavior?",
+  "options": {
+   "A": "Diagnosis of major depressive disorder",
+   "B": "Age over 65 years",
+   "C": "Being married",
+   "D": "History of past violence"
+  },
+  "correct": "D",
+  "explanation": "Past violence is the strongest predictor of future violence. Others contribute risk (substance use, young age, male sex) but predict less strongly."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Electroconvulsive Therapy (ECT): Indications & Procedure",
+  "q": "A 72-year-old woman has severe psychotic depression, has stopped eating, and is acutely suicidal. Antidepressant trials have failed. Which treatment is most appropriate?",
+  "options": {
+   "A": "Electroconvulsive therapy",
+   "B": "Increase the SSRI dose and wait 6 weeks",
+   "C": "Add lorazepam alone",
+   "D": "Psychodynamic psychotherapy"
+  },
+  "correct": "A",
+  "explanation": "ECT is first-line for severe psychotic depression with food refusal or acute suicidality, and has rapid, high response rates. Delaying with further medication trials is unsafe."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Electroconvulsive Therapy (ECT): Indications & Procedure",
+  "q": "Which is the most common adverse effect of electroconvulsive therapy?",
+  "options": {
+   "A": "Permanent structural brain damage",
+   "B": "Transient confusion and retrograde amnesia",
+   "C": "Intracranial hemorrhage",
+   "D": "Development of epilepsy"
+  },
+  "correct": "B",
+  "explanation": "ECT commonly causes short-term disorientation and memory loss, especially retrograde amnesia. Brain damage and epilepsy are not established consequences."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Transcranial Magnetic Stimulation (TMS)",
+  "q": "Repetitive transcranial magnetic stimulation for treatment-resistant depression is typically applied to which region?",
+  "options": {
+   "A": "Occipital cortex",
+   "B": "Cerebellar vermis",
+   "C": "Left dorsolateral prefrontal cortex",
+   "D": "Primary motor cortex of the right hand"
+  },
+  "correct": "C",
+  "explanation": "Standard TMS for depression stimulates the left DLPFC, which is hypoactive in depression. Other regions are not therapeutic targets for MDD."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Transcranial Magnetic Stimulation (TMS)",
+  "q": "Which of the following is an absolute contraindication to TMS?",
+  "options": {
+   "A": "Failure of two antidepressant trials",
+   "B": "Mild hypertension",
+   "C": "Osteoporosis",
+   "D": "Ferromagnetic implant near the coil, such as an aneurysm clip in the head"
+  },
+  "correct": "D",
+  "explanation": "Magnetic fields can move or heat metallic implants in or near the head, so these are contraindicated. Treatment resistance is the indication."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Transcranial Magnetic Stimulation (TMS)",
+  "q": "A 40-year-old woman with major depression has not responded to two SSRIs. She wants a treatment that avoids anesthesia, induced seizure, and memory impairment. Which is most appropriate?",
+  "options": {
+   "A": "Transcranial magnetic stimulation",
+   "B": "Bilateral electroconvulsive therapy",
+   "C": "Monoamine oxidase inhibitor plus tyramine-rich diet",
+   "D": "Lithium augmentation"
+  },
+  "correct": "A",
+  "explanation": "TMS is noninvasive, needs no anesthesia, does not induce a seizure, and has no significant cognitive adverse effects. ECT requires anesthesia and a seizure, and carries amnesia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Ketamine & Esketamine for Treatment-Resistant Depression",
+  "q": "Ketamine produces rapid antidepressant effects primarily through which mechanism?",
+  "options": {
+   "A": "Serotonin reuptake inhibition",
+   "B": "NMDA glutamate receptor antagonism",
+   "C": "GABA-A receptor potentiation",
+   "D": "Monoamine oxidase inhibition"
+  },
+  "correct": "B",
+  "explanation": "Ketamine blocks NMDA receptors, increasing downstream glutamate/AMPA signaling and synaptogenesis, with effects within hours. Conventional antidepressants act on monoamines."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Ketamine & Esketamine for Treatment-Resistant Depression",
+  "q": "A patient with treatment-resistant depression is prescribed intranasal esketamine. Which administration requirement applies?",
+  "options": {
+   "A": "Take-home daily dosing without monitoring",
+   "B": "Administer only as an adjunct to an antipsychotic",
+   "C": "Self-administer under supervision and be observed in the clinic for at least 2 hours",
+   "D": "Give with a benzodiazepine to prevent all dissociation"
+  },
+  "correct": "C",
+  "explanation": "Esketamine is given in a certified healthcare setting with observation for sedation, dissociation, and blood pressure rises, along with an oral antidepressant. It is not a take-home drug."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Ketamine & Esketamine for Treatment-Resistant Depression",
+  "q": "Which is a contraindication to esketamine?",
+  "options": {
+   "A": "Hypothyroidism",
+   "B": "Gastroesophageal reflux disease",
+   "C": "Mild asthma",
+   "D": "Aneurysmal vascular disease"
+  },
+  "correct": "D",
+  "explanation": "Esketamine raises blood pressure and is contraindicated in aneurysmal vascular disease, AVM, and prior intracranial hemorrhage. The other conditions are not contraindications."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychotherapy Modalities: CBT, DBT, Psychodynamic, ACT",
+  "q": "A 24-year-old woman has chronic suicidal thoughts, self-cutting, unstable relationships, and affective instability. Which psychotherapy has the best evidence?",
+  "options": {
+   "A": "Dialectical behavior therapy",
+   "B": "Exposure and response prevention",
+   "C": "Motivational interviewing",
+   "D": "Classical psychoanalysis"
+  },
+  "correct": "A",
+  "explanation": "DBT, combining skills training in distress tolerance, emotion regulation, and mindfulness, is first-line for borderline personality disorder with self-harm. ERP is for OCD."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychotherapy Modalities: CBT, DBT, Psychodynamic, ACT",
+  "q": "A 30-year-old man spends hours washing his hands because of fears of contamination. Which psychotherapy is first-line?",
+  "options": {
+   "A": "Free association psychoanalysis",
+   "B": "Exposure and response prevention",
+   "C": "Supportive therapy",
+   "D": "Motivational interviewing"
+  },
+  "correct": "B",
+  "explanation": "ERP, a form of CBT, is the first-line psychotherapy for OCD. Psychodynamic approaches lack strong evidence for it."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychotherapy Modalities: CBT, DBT, Psychodynamic, ACT",
+  "q": "Which therapy emphasizes accepting unwanted thoughts and feelings while committing to values-based action to build psychological flexibility?",
+  "options": {
+   "A": "Cognitive therapy with cognitive restructuring",
+   "B": "Psychodynamic psychotherapy",
+   "C": "Acceptance and commitment therapy",
+   "D": "Interpersonal therapy"
+  },
+  "correct": "C",
+  "explanation": "ACT teaches acceptance and mindfulness rather than challenging thought content. Traditional CBT aims to restructure distorted cognitions."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychiatric Emergencies: Agitation Management",
+  "q": "A 30-year-old man with schizophrenia is pacing, shouting, and clenching his fists in the emergency department but has no weapon and is not violent yet. What is the best first step?",
+  "options": {
+   "A": "Immediate physical restraint",
+   "B": "Seclusion without evaluation",
+   "C": "IM haloperidol without offering other options",
+   "D": "Verbal de-escalation in a calm, low-stimulation setting"
+  },
+  "correct": "D",
+  "explanation": "The least restrictive approach, verbal de-escalation, is used first. Medication is offered next, and restraint is a last resort."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychiatric Emergencies: Agitation Management",
+  "q": "An agitated psychotic patient needs IM haloperidol and lorazepam. Which drug is commonly added to reduce the risk of acute dystonia?",
+  "options": {
+   "A": "Diphenhydramine",
+   "B": "Lithium",
+   "C": "Buspirone",
+   "D": "Bupropion"
+  },
+  "correct": "A",
+  "explanation": "Diphenhydramine (or benztropine) has anticholinergic action that prevents acute dystonic reactions from high-potency antipsychotics. Lithium, buspirone, and bupropion do not."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychiatric Emergencies: Agitation Management",
+  "q": "A 25-year-old man is agitated, diaphoretic, and tachycardic with dilated pupils after using cocaine. Which is the best initial medication?",
+  "options": {
+   "A": "IV propranolol",
+   "B": "IV lorazepam",
+   "C": "IM haloperidol alone",
+   "D": "IV phenytoin"
+  },
+  "correct": "B",
+  "explanation": "Benzodiazepines treat agitation, tachycardia, and hypertension and lower seizure risk in cocaine intoxication. Beta-blockers risk unopposed alpha stimulation, and antipsychotics alone lower seizure threshold."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Involuntary Holds & Competency Assessment",
+  "q": "Which criterion is generally required to hold a patient involuntarily for psychiatric evaluation?",
+  "options": {
+   "A": "Any psychiatric diagnosis",
+   "B": "Request by family",
+   "C": "Mental disorder with danger to self or others, or grave disability",
+   "D": "Refusal to take medications"
+  },
+  "correct": "C",
+  "explanation": "Involuntary holds require a mental illness and imminent danger to self or others or inability to care for oneself. A diagnosis or refusal alone is insufficient."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Involuntary Holds & Competency Assessment",
+  "q": "A patient with newly diagnosed cancer says, \"I understand the doctors say I have cancer, but they are lying; I am perfectly healthy.\" Which element of decision-making capacity is impaired?",
+  "options": {
+   "A": "Expressing a choice",
+   "B": "Understanding information",
+   "C": "Reasoning about options",
+   "D": "Appreciation"
+  },
+  "correct": "D",
+  "explanation": "Appreciation is applying the information to one's own situation; this patient can repeat the facts but denies they apply to him. The other abilities are not primarily affected here."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Involuntary Holds & Competency Assessment",
+  "q": "Who makes a legal determination that a patient is incompetent?",
+  "options": {
+   "A": "A court",
+   "B": "The treating psychiatrist",
+   "C": "The hospital pharmacist",
+   "D": "The patient's family"
+  },
+  "correct": "A",
+  "explanation": "Capacity is a clinical, decision-specific judgment by physicians, while competency is a legal determination made by a judge."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Forensic Psychiatry: Insanity Defense & Criminal Responsibility",
+  "q": "A man with psychosis stabs a neighbor, believing she is a demon dog. Under the M'Naghten rule, he may be found not guilty by reason of insanity if he:",
+  "options": {
+   "A": "Was intoxicated",
+   "B": "Did not know the nature of the act or that it was wrong due to mental disease",
+   "C": "Acted impulsively",
+   "D": "Has any psychiatric diagnosis"
+  },
+  "correct": "B",
+  "explanation": "M'Naghten is a cognitive test: due to a disease of the mind, the person did not know the nature/quality of the act or that it was wrong. Impulsivity or diagnosis alone is insufficient."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Forensic Psychiatry: Insanity Defense & Criminal Responsibility",
+  "q": "A defendant with schizophrenia cannot understand the charges against him or assist his attorney. Which legal issue is being evaluated?",
+  "options": {
+   "A": "Criminal responsibility at the time of the offense",
+   "B": "Testamentary capacity",
+   "C": "Competency to stand trial",
+   "D": "Diminished capacity"
+  },
+  "correct": "C",
+  "explanation": "Competency to stand trial concerns the present ability to understand proceedings and assist counsel (Dusky). Insanity concerns mental state at the time of the offense."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Forensic Psychiatry: Insanity Defense & Criminal Responsibility",
+  "q": "After a defendant is found not guilty by reason of insanity, what is the most likely disposition?",
+  "options": {
+   "A": "Immediate unconditional release",
+   "B": "Sentencing to prison",
+   "C": "Probation without treatment",
+   "D": "Commitment to a secure psychiatric facility"
+  },
+  "correct": "D",
+  "explanation": "NGRI defendants are typically committed to a forensic psychiatric facility until no longer dangerous due to mental illness. They are not punished with prison."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Consultation-Liaison Psychiatry",
+  "q": "A 30-year-old woman has sudden unilateral leg weakness after a stressful event. Neurologic examination is normal apart from a positive Hoover sign, and MRI is normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Functional neurological symptom disorder",
+   "B": "Malingering",
+   "C": "Multiple sclerosis",
+   "D": "Factitious disorder"
+  },
+  "correct": "A",
+  "explanation": "A positive Hoover sign with normal imaging indicates functional neurological symptom (conversion) disorder. Malingering requires conscious fabrication for external gain."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Consultation-Liaison Psychiatry",
+  "q": "A nurse has recurrent hypoglycemia. Labs show high insulin and low C-peptide. She denies diabetes and has no diabetic medications at home. What is the most likely explanation?",
+  "options": {
+   "A": "Insulinoma",
+   "B": "Factitious disorder",
+   "C": "Somatic symptom disorder",
+   "D": "Illness anxiety disorder"
+  },
+  "correct": "B",
+  "explanation": "High insulin with low C-peptide indicates exogenous insulin, here self-administered to assume the sick role, which is factitious disorder. Insulinoma would raise both insulin and C-peptide."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Consultation-Liaison Psychiatry",
+  "q": "A hospitalized patient with Parkinson disease develops delirium with agitation and hallucinations. Which antipsychotic is preferred?",
+  "options": {
+   "A": "Haloperidol",
+   "B": "Risperidone",
+   "C": "Quetiapine",
+   "D": "Metoclopramide"
+  },
+  "correct": "C",
+  "explanation": "Quetiapine has low D2 affinity and is least likely to worsen parkinsonism. Haloperidol, risperidone, and metoclopramide are potent D2 blockers."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Geriatric Psychiatry: Depression, Delirium & Dementia in Elderly",
+  "q": "A 76-year-old woman has low mood, anhedonia, and poor sleep, and complains of memory loss but answers \"I don't know\" to questions with poor effort. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Alzheimer disease",
+   "B": "Vascular dementia",
+   "C": "Delirium",
+   "D": "Major depressive disorder with cognitive symptoms (pseudodementia)"
+  },
+  "correct": "D",
+  "explanation": "Prominent mood symptoms with effortful cognitive complaints suggest depression causing cognitive impairment; patients with dementia usually minimize deficits and try to answer."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Geriatric Psychiatry: Depression, Delirium & Dementia in Elderly",
+  "q": "An 82-year-old man with a urinary tract infection has acute confusion and fluctuating attention over hours. What is the best management?",
+  "options": {
+   "A": "Treat the underlying infection and use environmental measures",
+   "B": "Start a long-term benzodiazepine",
+   "C": "Apply physical restraints",
+   "D": "Begin donepezil"
+  },
+  "correct": "A",
+  "explanation": "Delirium is managed by treating the cause and supportive measures such as reorientation and sleep hygiene. Benzodiazepines and restraints worsen delirium."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Geriatric Psychiatry: Depression, Delirium & Dementia in Elderly",
+  "q": "Antipsychotic use in elderly patients with dementia-related psychosis carries a boxed warning for which risk?",
+  "options": {
+   "A": "Hepatic failure",
+   "B": "Increased all-cause mortality",
+   "C": "Agranulocytosis",
+   "D": "Nephrogenic diabetes insipidus"
+  },
+  "correct": "B",
+  "explanation": "Antipsychotics increase mortality (cardiovascular events, infections) in elderly patients with dementia. Agranulocytosis is a clozapine risk."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Child & Adolescent Psychiatry Overview",
+  "q": "An 8-year-old boy has inattention and hyperactivity at school and home for more than 6 months, impairing performance. Which is the first-line pharmacotherapy?",
+  "options": {
+   "A": "Risperidone",
+   "B": "Fluoxetine",
+   "C": "Methylphenidate",
+   "D": "Lithium"
+  },
+  "correct": "C",
+  "explanation": "Stimulants such as methylphenidate are first-line for ADHD in school-age children. Risperidone, fluoxetine, and lithium are not."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Child & Adolescent Psychiatry Overview",
+  "q": "A 2.5-year-old boy has no speech, avoids eye contact, and has repetitive hand flapping and fixation on spinning objects. What is the most likely diagnosis?",
+  "options": {
+   "A": "Reactive attachment disorder",
+   "B": "Intellectual disability without social deficits",
+   "C": "Selective mutism",
+   "D": "Autism spectrum disorder"
+  },
+  "correct": "D",
+  "explanation": "Deficits in social communication plus restricted, repetitive behaviors in early childhood define autism spectrum disorder. Reactive attachment disorder requires a history of neglect."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Child & Adolescent Psychiatry Overview",
+  "q": "A 10-year-old boy is defiant, argumentative, and vindictive toward authority figures for 8 months but has not harmed others or broken laws. What is the first-line treatment?",
+  "options": {
+   "A": "Parent management training",
+   "B": "Risperidone",
+   "C": "Methylphenidate",
+   "D": "Inpatient admission"
+  },
+  "correct": "A",
+  "explanation": "This is oppositional defiant disorder, for which behavioral parent training is first-line. Drugs are not first-line."
+ }
+]

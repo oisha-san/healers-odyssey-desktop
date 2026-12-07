@@ -1,0 +1,626 @@
+[
+ {
+  "specialty": "General Surgery",
+  "topic": "Preoperative Assessment & Risk Stratification",
+  "q": "A 68-year-old man with hypertension is scheduled for elective open colectomy. He has no cardiac symptoms and can climb two flights of stairs without difficulty (greater than 4 METs). What is the most appropriate preoperative cardiac step?",
+  "options": {
+   "A": "Proceed to surgery without further cardiac testing",
+   "B": "Pharmacologic stress echocardiography",
+   "C": "Coronary angiography",
+   "D": "Start amiodarone prophylaxis"
+  },
+  "correct": "A",
+  "explanation": "Patients with good functional capacity (>=4 METs) can proceed to surgery without further cardiac testing. Stress testing is reserved for poor or unknown capacity when results would change management."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Preoperative Assessment & Risk Stratification",
+  "q": "A 72-year-old woman has a history of diabetes on insulin, prior stroke, and creatinine of 2.3 mg/dL. She is scheduled for elective major vascular surgery. Which items are components of the Revised Cardiac Risk Index in her case?",
+  "options": {
+   "A": "Age over 70, diabetes, and stroke only",
+   "B": "Insulin-treated diabetes, cerebrovascular disease, creatinine above 2 mg/dL, and high-risk surgery",
+   "C": "Hypertension, obesity, and smoking",
+   "D": "Anemia, hypoalbuminemia, and age"
+  },
+  "correct": "B",
+  "explanation": "The RCRI includes high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, and creatinine above 2 mg/dL. Age itself is not an RCRI component."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Preoperative Assessment & Risk Stratification",
+  "q": "A 55-year-old man with a 40 pack-year smoking history and COPD is scheduled for elective hernia repair. Which intervention best reduces his risk of postoperative pulmonary complications?",
+  "options": {
+   "A": "Prophylactic antibiotics for 7 days",
+   "B": "Smoking cessation and lung expansion maneuvers such as incentive spirometry",
+   "C": "Preoperative chest physiotherapy alone on the morning of surgery",
+   "D": "Routine preoperative pulmonary artery catheterization"
+  },
+  "correct": "B",
+  "explanation": "Smoking cessation, optimization of COPD, and postoperative lung expansion (incentive spirometry, early mobilization) reduce pulmonary complications. Prolonged antibiotics and invasive monitoring do not help."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Surgical Asepsis & Sterile Technique",
+  "q": "During a laparotomy, the scrub nurse notes that the sterile gown of a surgeon has been touched by an unsterile object at the sleeve cuff. What is the correct action?",
+  "options": {
+   "A": "Cover the area with a sterile towel and continue",
+   "B": "Wipe the area with alcohol",
+   "C": "Change the gown and gloves",
+   "D": "Continue as the area is below the elbow"
+  },
+  "correct": "C",
+  "explanation": "A contaminated sterile gown or glove must be replaced. Covering or wiping does not restore sterility."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Surgical Asepsis & Sterile Technique",
+  "q": "Which part of a sterile gown is considered sterile once the surgeon is gowned and gloved?",
+  "options": {
+   "A": "The front from chest to level of the sterile field, and the sleeves to 2 inches above the elbow",
+   "B": "The entire gown including the back and axillae",
+   "C": "Only the sleeves",
+   "D": "The area from the neck to the knees"
+  },
+  "correct": "A",
+  "explanation": "The sterile zone of the gown is the front from chest to table level and sleeves to a few inches above the elbow. The back, axillae, neckline and area below the table level are non-sterile."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Surgical Asepsis & Sterile Technique",
+  "q": "Which method of sterilization is most appropriate for heat- and moisture-sensitive surgical instruments such as flexible endoscopes' accessories?",
+  "options": {
+   "A": "Steam autoclave at 121 C",
+   "B": "Dry heat oven",
+   "C": "Ethylene oxide gas",
+   "D": "Boiling in water for 10 minutes"
+  },
+  "correct": "C",
+  "explanation": "Ethylene oxide (and low-temperature hydrogen peroxide plasma) sterilizes heat- and moisture-sensitive items. Autoclaving and dry heat would damage them, and boiling does not achieve sterilization."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Suturing Techniques & Wound Closure",
+  "q": "A surgeon needs to close the fascia after a midline laparotomy. Which suture is most appropriate?",
+  "options": {
+   "A": "Fine absorbable monofilament such as 5-0 poliglecaprone",
+   "B": "Running 3-0 silk",
+   "C": "Looped long-lasting monofilament such as PDS or nylon",
+   "D": "Plain catgut"
+  },
+  "correct": "C",
+  "explanation": "Fascia requires a strong, slowly absorbable or nonabsorbable monofilament (e.g., looped PDS) to hold for weeks until healing. Plain catgut and fine rapidly absorbing sutures lose strength too soon."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Suturing Techniques & Wound Closure",
+  "q": "Which feature best describes monofilament sutures compared with braided sutures?",
+  "options": {
+   "A": "Higher tensile strength and better knot security",
+   "B": "Lower tissue drag and lower risk of harboring bacteria",
+   "C": "Greater capillarity",
+   "D": "Easier handling with excellent knot security"
+  },
+  "correct": "B",
+  "explanation": "Monofilament sutures have a smooth surface with less tissue drag and less bacterial harboring, but poorer handling and knot security. Braided sutures have capillarity and can harbor bacteria."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Suturing Techniques & Wound Closure",
+  "q": "A 25-year-old man has a clean, 3-cm laceration of the forearm 4 hours after injury with minimal contamination. What is the most appropriate closure?",
+  "options": {
+   "A": "Delayed primary closure at day 4",
+   "B": "Healing by secondary intention",
+   "C": "Primary closure after irrigation",
+   "D": "Skin graft"
+  },
+  "correct": "C",
+  "explanation": "A clean laceration presenting early can be closed primarily after irrigation and debridement. Delayed closure is reserved for contaminated wounds."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Wound Healing: Primary, Secondary & Tertiary Intention",
+  "q": "A heavily contaminated traumatic wound is debrided, left open, and sutured closed 4 days later after no infection develops. This is healing by which mechanism?",
+  "options": {
+   "A": "Primary intention",
+   "B": "Secondary intention",
+   "C": "Tertiary intention (delayed primary closure)",
+   "D": "Regeneration"
+  },
+  "correct": "C",
+  "explanation": "Tertiary intention is delayed primary closure after a period of observation and wound care, used for contaminated wounds. Secondary intention means the wound heals by granulation and contraction without closure."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Wound Healing: Primary, Secondary & Tertiary Intention",
+  "q": "Which cell type predominates in the wound during the proliferative phase and is responsible for collagen synthesis?",
+  "options": {
+   "A": "Neutrophils",
+   "B": "Fibroblasts",
+   "C": "Eosinophils",
+   "D": "Plasma cells"
+  },
+  "correct": "B",
+  "explanation": "Fibroblasts predominate in the proliferative phase and synthesize collagen (type III initially, later replaced by type I). Neutrophils dominate the early inflammatory phase."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Wound Healing: Primary, Secondary & Tertiary Intention",
+  "q": "A malnourished patient with poor wound healing is found to have a deficiency of a cofactor required for hydroxylation of proline and lysine in collagen. Which deficiency is this?",
+  "options": {
+   "A": "Vitamin K",
+   "B": "Vitamin C",
+   "C": "Vitamin B12",
+   "D": "Vitamin D"
+  },
+  "correct": "B",
+  "explanation": "Vitamin C is required for prolyl and lysyl hydroxylation in collagen synthesis. Deficiency causes weak collagen and impaired healing (scurvy)."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Surgical Site Infections: Prevention, Classification & Management",
+  "q": "A patient undergoes elective colectomy. Which measure has the strongest evidence for reducing surgical site infection?",
+  "options": {
+   "A": "Shaving the incision site the night before",
+   "B": "Prophylactic antibiotic given within 60 minutes before incision",
+   "C": "Continuing antibiotics for 5 days postoperatively",
+   "D": "Placing a drain in all patients"
+  },
+  "correct": "B",
+  "explanation": "Prophylactic antibiotics within 60 minutes before incision are a key SSI prevention measure. Shaving increases SSI risk, and prolonged postoperative antibiotics are not beneficial."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Surgical Site Infections: Prevention, Classification & Management",
+  "q": "A patient undergoes appendectomy for perforated appendicitis with purulent peritonitis. According to CDC wound classification, this is which class?",
+  "options": {
+   "A": "Class I (clean)",
+   "B": "Class II (clean-contaminated)",
+   "C": "Class III (contaminated)",
+   "D": "Class IV (dirty/infected)"
+  },
+  "correct": "D",
+  "explanation": "Operations in the presence of established infection or perforated viscera with pus are class IV (dirty). Class III covers acute nonpurulent inflammation or major spillage."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Surgical Site Infections: Prevention, Classification & Management",
+  "q": "A patient develops a red, warm, purulent incision 7 days after hernia repair with no systemic toxicity. What is the primary treatment?",
+  "options": {
+   "A": "Open the incision, drain the pus, and pack the wound",
+   "B": "IV vancomycin alone with the incision closed",
+   "C": "Oral antibiotics alone",
+   "D": "Reoperation to remove mesh"
+  },
+  "correct": "A",
+  "explanation": "Superficial SSI with purulence is treated primarily by opening the incision and draining. Antibiotics are added only for significant surrounding cellulitis or systemic signs."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Postoperative Complications: Fever, DVT, Ileus, Anastomotic Leak",
+  "q": "A patient has fever of 39 C on postoperative day 1 after abdominal surgery, with clear lungs and a clean wound. What is the most likely cause?",
+  "options": {
+   "A": "Atelectasis or the inflammatory response to surgery",
+   "B": "Anastomotic leak",
+   "C": "Surgical site infection",
+   "D": "Deep vein thrombosis"
+  },
+  "correct": "A",
+  "explanation": "Fever on POD 1 is usually due to the inflammatory response or atelectasis and rarely infectious. Wound infection typically appears around POD 5-7."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Postoperative Complications: Fever, DVT, Ileus, Anastomotic Leak",
+  "q": "A patient on POD 5 after low anterior resection develops fever, tachycardia, and worsening abdominal pain with leukocytosis. CT shows extraluminal air and fluid near the anastomosis. What is the most likely diagnosis?",
+  "options": {
+   "A": "Postoperative ileus",
+   "B": "Anastomotic leak",
+   "C": "Wound dehiscence",
+   "D": "Urinary tract infection"
+  },
+  "correct": "B",
+  "explanation": "Fever, tachycardia, and pain around POD 5-7 with extraluminal air and fluid near the anastomosis indicate an anastomotic leak. Ileus would not cause fever and focal collection."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Postoperative Complications: Fever, DVT, Ileus, Anastomotic Leak",
+  "q": "A patient on POD 3 after total hip arthroplasty develops unilateral calf swelling and pain. Duplex ultrasound confirms proximal DVT. What is the most appropriate initial treatment?",
+  "options": {
+   "A": "Aspirin only",
+   "B": "Therapeutic anticoagulation",
+   "C": "Compression stockings alone",
+   "D": "Immediate IVC filter in all cases"
+  },
+  "correct": "B",
+  "explanation": "Proximal DVT requires therapeutic anticoagulation. IVC filters are reserved for contraindications to anticoagulation."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Postoperative Pain Management",
+  "q": "A patient has severe postoperative pain after laparotomy. Which approach to analgesia is recommended to reduce opioid requirements?",
+  "options": {
+   "A": "Opioid monotherapy",
+   "B": "Multimodal analgesia combining acetaminophen, NSAIDs, and regional techniques",
+   "C": "Benzodiazepines alone",
+   "D": "Avoiding all analgesia to prevent ileus"
+  },
+  "correct": "B",
+  "explanation": "Multimodal analgesia (acetaminophen, NSAIDs, regional/epidural blocks) reduces opioid use and opioid-related side effects. This is a core ERAS principle."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Postoperative Pain Management",
+  "q": "Which adverse effect of opioid use is most relevant in the postoperative patient who also needs early return of bowel function?",
+  "options": {
+   "A": "Diarrhea",
+   "B": "Ileus and constipation",
+   "C": "Hypertension",
+   "D": "Urinary incontinence"
+  },
+  "correct": "B",
+  "explanation": "Opioids reduce GI motility, causing ileus and constipation. This is why opioid-sparing strategies are favored."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Postoperative Pain Management",
+  "q": "A patient on patient-controlled analgesia with morphine becomes difficult to arouse with a respiratory rate of 6 per minute. What is the next best step?",
+  "options": {
+   "A": "Administer naloxone and support ventilation",
+   "B": "Give flumazenil",
+   "C": "Observe and recheck in 1 hour",
+   "D": "Increase the PCA dose"
+  },
+  "correct": "A",
+  "explanation": "Opioid-induced respiratory depression is treated by stopping the opioid, supporting ventilation, and giving naloxone. Flumazenil reverses benzodiazepines."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Fluid & Electrolyte Management in Surgical Patients",
+  "q": "A postoperative patient needs maintenance IV fluids. Which is the daily maintenance requirement for a 70-kg adult using the 4-2-1 rule?",
+  "options": {
+   "A": "About 110 mL/hour",
+   "B": "About 40 mL/hour",
+   "C": "About 200 mL/hour",
+   "D": "About 20 mL/hour"
+  },
+  "correct": "A",
+  "explanation": "By the 4-2-1 rule, 40 mL/h for the first 10 kg, 20 mL/h for the next 10 kg, and 1 mL/kg/h for the rest: 40+20+50 = 110 mL/h."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Fluid & Electrolyte Management in Surgical Patients",
+  "q": "A patient with a high-output small bowel fistula has a metabolic profile of hypokalemia and non-gap metabolic acidosis. What is the cause of the acidosis?",
+  "options": {
+   "A": "Loss of bicarbonate-rich intestinal secretions",
+   "B": "Lactic acid production",
+   "C": "Ketoacid accumulation",
+   "D": "Vomiting of gastric acid"
+  },
+  "correct": "A",
+  "explanation": "Small bowel and pancreatic fluids are rich in bicarbonate, so their loss causes non-anion-gap metabolic acidosis. Gastric losses cause metabolic alkalosis."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Fluid & Electrolyte Management in Surgical Patients",
+  "q": "A patient with persistent vomiting from pyloric outlet obstruction is evaluated. Which laboratory pattern is expected?",
+  "options": {
+   "A": "Hyperkalemic metabolic acidosis",
+   "B": "Hypochloremic, hypokalemic metabolic alkalosis",
+   "C": "Hyponatremic respiratory acidosis",
+   "D": "Hypercalcemic metabolic acidosis"
+  },
+  "correct": "B",
+  "explanation": "Loss of gastric HCl leads to hypochloremic hypokalemic metabolic alkalosis, with volume depletion promoting renal potassium wasting. Treatment is saline with potassium."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Nutritional Support: Enteral vs Parenteral Nutrition",
+  "q": "A stable patient with a functioning gastrointestinal tract needs nutritional support after major surgery. Which route is preferred?",
+  "options": {
+   "A": "Total parenteral nutrition",
+   "B": "Enteral nutrition",
+   "C": "Peripheral parenteral nutrition",
+   "D": "No nutrition for 2 weeks"
+  },
+  "correct": "B",
+  "explanation": "Enteral nutrition is preferred when the gut works because it maintains mucosal integrity and has fewer infectious complications than TPN."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Nutritional Support: Enteral vs Parenteral Nutrition",
+  "q": "A patient on TPN develops hyperglycemia, fatty liver, and cholestasis after several weeks. Which strategy best reduces these complications?",
+  "options": {
+   "A": "Increase dextrose load",
+   "B": "Transition to enteral feeding as soon as possible",
+   "C": "Stop all lipids permanently",
+   "D": "Add more amino acids"
+  },
+  "correct": "B",
+  "explanation": "Prolonged TPN causes steatosis, cholestasis, and gallbladder sludge; moving to enteral feeding is the most effective approach. Excess dextrose worsens hepatic steatosis."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Nutritional Support: Enteral vs Parenteral Nutrition",
+  "q": "A malnourished patient begins aggressive refeeding and develops weakness, arrhythmias, and respiratory failure. Which lab abnormality is characteristic?",
+  "options": {
+   "A": "Hypophosphatemia",
+   "B": "Hypercalcemia",
+   "C": "Hypernatremia",
+   "D": "Hyperphosphatemia"
+  },
+  "correct": "A",
+  "explanation": "Refeeding syndrome causes intracellular shift of phosphate, potassium, and magnesium with insulin release, resulting in hypophosphatemia and its complications."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Blood Transfusion: Indications, Types & Reactions",
+  "q": "A hemodynamically stable hospitalized patient without cardiovascular disease has a hemoglobin of 7.5 g/dL. According to restrictive transfusion guidelines, what is the appropriate action?",
+  "options": {
+   "A": "Transfuse 1 unit of PRBCs at threshold of 7 g/dL, individualized to symptoms",
+   "B": "Transfuse 2 units immediately",
+   "C": "Observe because the threshold is 5 g/dL",
+   "D": "Give iron dextran and never transfuse"
+  },
+  "correct": "A",
+  "explanation": "Restrictive strategy uses a threshold around 7 g/dL for stable patients (8 g/dL for cardiovascular disease or orthopedic surgery), transfusing one unit at a time. Here 7.5 is borderline, and the patient should be assessed for symptoms."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Blood Transfusion: Indications, Types & Reactions",
+  "q": "A patient receiving a transfusion develops fever, chills, and flank pain within minutes, followed by hypotension and hemoglobinuria. What is the mechanism?",
+  "options": {
+   "A": "IgE-mediated reaction",
+   "B": "ABO incompatibility with complement-mediated intravascular hemolysis",
+   "C": "Donor antibodies against recipient leukocytes",
+   "D": "Recipient cytokines against donor leukocytes"
+  },
+  "correct": "B",
+  "explanation": "Acute hemolytic transfusion reaction is due to ABO mismatch (usually clerical error) with preformed antibodies causing intravascular hemolysis. Stop the transfusion immediately."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Blood Transfusion: Indications, Types & Reactions",
+  "q": "A patient with IgA deficiency develops anaphylaxis during transfusion. Which blood product modification prevents this?",
+  "options": {
+   "A": "Leukoreduced PRBCs",
+   "B": "Washed products or products from IgA-deficient donors",
+   "C": "Irradiated products",
+   "D": "CMV-negative products"
+  },
+  "correct": "B",
+  "explanation": "Anti-IgA antibodies in IgA-deficient recipients cause anaphylaxis; washed cells or IgA-deficient donor products prevent it. Irradiation prevents graft-versus-host disease."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Acute Appendicitis: Diagnosis, Alvarado Score & Laparoscopic Appendectomy",
+  "q": "A 22-year-old man has periumbilical pain migrating to the right lower quadrant, anorexia, and nausea. Alvarado score is 9. What is the most appropriate management?",
+  "options": {
+   "A": "Appendectomy after antibiotic therapy and surgical consultation",
+   "B": "Discharge with analgesics",
+   "C": "Colonoscopy",
+   "D": "Observation for 2 weeks"
+  },
+  "correct": "A",
+  "explanation": "An Alvarado score of 7 or more is highly suggestive of appendicitis and favors surgery (laparoscopic appendectomy)."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Cholecystitis & Cholelithiasis: Diagnosis & Laparoscopic Cholecystectomy",
+  "q": "A 40-year-old woman has right upper quadrant pain, fever, and a positive Murphy sign. Ultrasound shows gallstones, wall thickening, and pericholecystic fluid. What is the best management?",
+  "options": {
+   "A": "Early laparoscopic cholecystectomy with antibiotics",
+   "B": "Ursodeoxycholic acid alone",
+   "C": "ERCP in all cases",
+   "D": "Observation until symptoms resolve and elective surgery in 6 months"
+  },
+  "correct": "A",
+  "explanation": "Acute calculous cholecystitis is treated with IV antibiotics and early laparoscopic cholecystectomy, ideally within 72 hours to 7 days of onset."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Cholecystitis & Cholelithiasis: Diagnosis & Laparoscopic Cholecystectomy",
+  "q": "A 45-year-old woman has episodes of postprandial right upper quadrant pain lasting 2 hours, resolving spontaneously. Ultrasound shows gallstones with a normal gallbladder wall and no fever. What is the diagnosis?",
+  "options": {
+   "A": "Biliary colic (symptomatic cholelithiasis)",
+   "B": "Acute cholecystitis",
+   "C": "Cholangitis",
+   "D": "Choledocholithiasis"
+  },
+  "correct": "A",
+  "explanation": "Short, self-limited postprandial pain with stones and no inflammation is biliary colic. Elective cholecystectomy is recommended."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Cholecystitis & Cholelithiasis: Diagnosis & Laparoscopic Cholecystectomy",
+  "q": "During laparoscopic cholecystectomy, which step helps prevent bile duct injury?",
+  "options": {
+   "A": "Dividing structures before identifying them",
+   "B": "Obtaining the critical view of safety",
+   "C": "Using electrocautery near Calot triangle freely",
+   "D": "Retracting the infundibulum in line with the common bile duct"
+  },
+  "correct": "B",
+  "explanation": "The critical view of safety (two structures entering the gallbladder, clearing the hepatocystic triangle) prevents misidentification. Retraction in line with the CBD promotes injury."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Choledocholithiasis & Cholangitis: ERCP Indications",
+  "q": "A 60-year-old woman has fever, jaundice, and right upper quadrant pain, and is hypotensive and confused. Ultrasound shows a dilated CBD. What is the best next step?",
+  "options": {
+   "A": "Immediate ERCP with biliary drainage after resuscitation and antibiotics",
+   "B": "Elective cholecystectomy",
+   "C": "Oral antibiotics and outpatient follow-up",
+   "D": "HIDA scan"
+  },
+  "correct": "A",
+  "explanation": "Severe cholangitis (Reynolds pentad) needs resuscitation, IV antibiotics, and urgent biliary decompression by ERCP."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Choledocholithiasis & Cholangitis: ERCP Indications",
+  "q": "A patient with gallstones has a total bilirubin of 4 mg/dL, a dilated CBD of 9 mm, and a stone seen in the CBD on ultrasound without cholangitis. What is the preferred next step?",
+  "options": {
+   "A": "ERCP with stone extraction",
+   "B": "Observation",
+   "C": "MRI of the brain",
+   "D": "Splenectomy"
+  },
+  "correct": "A",
+  "explanation": "A visualized CBD stone with jaundice and ductal dilation is a high-risk feature for choledocholithiasis, so ERCP with stone extraction is indicated."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Acute Pancreatitis: Ranson & Revised Atlanta Classification",
+  "q": "A 50-year-old man with alcohol use has epigastric pain radiating to the back and lipase 5 times normal. Which statement best defines severe acute pancreatitis by the Revised Atlanta Classification?",
+  "options": {
+   "A": "Persistent organ failure lasting more than 48 hours",
+   "B": "Presence of an amylase above 1000",
+   "C": "Ranson score above 1",
+   "D": "Any pancreatic necrosis"
+  },
+  "correct": "A",
+  "explanation": "Severe acute pancreatitis is defined by persistent organ failure (>48 hours). Moderate has transient organ failure or local complications."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Acute Pancreatitis: Ranson & Revised Atlanta Classification",
+  "q": "A patient with gallstone pancreatitis is admitted. Which is the most important component of early management?",
+  "options": {
+   "A": "Aggressive early IV fluid resuscitation with lactated Ringer and analgesia",
+   "B": "Prophylactic antibiotics",
+   "C": "Early ERCP in all cases",
+   "D": "NPO for 2 weeks"
+  },
+  "correct": "A",
+  "explanation": "Early goal-directed fluid resuscitation (LR) and analgesia are the basis of care. Prophylactic antibiotics and routine ERCP are not indicated without cholangitis."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Chronic Pancreatitis: Alcohol, Pain Management & Exocrine Insufficiency",
+  "q": "A 48-year-old man with chronic alcohol use has chronic pancreatitis with steatorrhea and weight loss. What is the appropriate treatment for the steatorrhea?",
+  "options": {
+   "A": "Pancreatic enzyme replacement with meals",
+   "B": "Loperamide",
+   "C": "Octreotide",
+   "D": "High-dose proton pump inhibitor alone"
+  },
+  "correct": "A",
+  "explanation": "Exocrine insufficiency is treated with pancreatic enzyme replacement taken with meals, often with a PPI to improve efficacy."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Chronic Pancreatitis: Alcohol, Pain Management & Exocrine Insufficiency",
+  "q": "A patient with chronic pancreatitis has intractable pain, and imaging shows a dilated main pancreatic duct (10 mm) with multiple strictures and stones. Which operation is best?",
+  "options": {
+   "A": "Lateral pancreaticojejunostomy (Puestow)",
+   "B": "Splenectomy",
+   "C": "Cholecystectomy",
+   "D": "Distal gastrectomy"
+  },
+  "correct": "A",
+  "explanation": "A dilated main pancreatic duct with obstruction is treated by a drainage procedure such as lateral pancreaticojejunostomy (Puestow)."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Chronic Pancreatitis: Alcohol, Pain Management & Exocrine Insufficiency",
+  "q": "What is the most important lifestyle intervention for a patient with alcohol-related chronic pancreatitis to slow progression and reduce pain?",
+  "options": {
+   "A": "Alcohol and smoking cessation",
+   "B": "Low-fiber diet",
+   "C": "Increased fat intake",
+   "D": "Daily high-dose NSAIDs"
+  },
+  "correct": "A",
+  "explanation": "Abstinence from alcohol and tobacco is the cornerstone of management and can reduce pain and slow disease progression."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Pancreatic Cancer: Whipple Procedure (Pancreaticoduodenectomy)",
+  "q": "A 65-year-old man has painless jaundice, weight loss, and a palpable nontender gallbladder. What is this sign called?",
+  "options": {
+   "A": "Courvoisier sign",
+   "B": "Murphy sign",
+   "C": "Charcot triad",
+   "D": "Trousseau sign"
+  },
+  "correct": "A",
+  "explanation": "A palpable nontender gallbladder with jaundice suggests malignant biliary obstruction, such as pancreatic head cancer (Courvoisier sign)."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Pancreatic Cancer: Whipple Procedure (Pancreaticoduodenectomy)",
+  "q": "Which structures are resected in a classic Whipple procedure (pancreaticoduodenectomy)?",
+  "options": {
+   "A": "Pancreatic head, duodenum, gallbladder, distal CBD, and often distal stomach",
+   "B": "Pancreatic tail and spleen",
+   "C": "Entire pancreas and colon",
+   "D": "Left lobe of liver and pancreatic body"
+  },
+  "correct": "A",
+  "explanation": "The Whipple removes the pancreatic head, duodenum, gallbladder, distal common bile duct, with or without the distal stomach, followed by reconstruction."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Pancreatic Cancer: Whipple Procedure (Pancreaticoduodenectomy)",
+  "q": "Which is the most common early complication after Whipple procedure?",
+  "options": {
+   "A": "Delayed gastric emptying and pancreatic fistula",
+   "B": "Hearing loss",
+   "C": "Pulmonary fibrosis",
+   "D": "Hypertension"
+  },
+  "correct": "A",
+  "explanation": "Pancreatic fistula and delayed gastric emptying are the most common significant complications after pancreaticoduodenectomy."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Peptic Ulcer Disease: Perforation & Surgical Repair",
+  "q": "A 58-year-old man with NSAID use has sudden severe epigastric pain with a rigid abdomen. Upright chest film shows free subdiaphragmatic air. What is the next step?",
+  "options": {
+   "A": "Resuscitation, antibiotics, and emergency laparotomy or laparoscopy",
+   "B": "Endoscopy for biopsy",
+   "C": "Discharge on PPI",
+   "D": "Barium swallow"
+  },
+  "correct": "A",
+  "explanation": "Free air with peritonitis indicates perforated peptic ulcer requiring emergency surgical repair after resuscitation."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Peptic Ulcer Disease: Perforation & Surgical Repair",
+  "q": "What is the standard operation for a perforated duodenal ulcer in a hemodynamically unstable patient?",
+  "options": {
+   "A": "Omental patch repair (Graham patch)",
+   "B": "Whipple procedure",
+   "C": "Total gastrectomy",
+   "D": "Vagotomy and antrectomy"
+  },
+  "correct": "A",
+  "explanation": "Simple closure with an omental (Graham) patch is the standard approach. Biopsy is indicated for gastric ulcers to exclude malignancy."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Small Bowel Obstruction: Adhesions, Hernia & Conservative vs Surgical",
+  "q": "A patient with prior abdominal surgery presents with colicky pain, vomiting, distension, and obstipation. CT shows a transition point with no strangulation signs. What is the initial management?",
+  "options": {
+   "A": "NPO, nasogastric decompression, IV fluids, and observation",
+   "B": "Immediate laparotomy",
+   "C": "Oral laxatives",
+   "D": "Colonoscopy"
+  },
+  "correct": "A",
+  "explanation": "Uncomplicated adhesive SBO is managed nonoperatively initially with decompression and fluids. Surgery is for strangulation or failure to resolve."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Small Bowel Obstruction: Adhesions, Hernia & Conservative vs Surgical",
+  "q": "Which finding in a patient with small bowel obstruction mandates urgent surgery?",
+  "options": {
+   "A": "Fever, peritonitis, leukocytosis, and lactic acidosis suggesting strangulation",
+   "B": "Mild distension",
+   "C": "Partial obstruction improving on day 2",
+   "D": "Nausea alone"
+  },
+  "correct": "A",
+  "explanation": "Signs of strangulation or ischemia, such as peritonitis, fever, leukocytosis, or lactic acidosis, require urgent operative intervention."
+ }
+]

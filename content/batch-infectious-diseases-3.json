@@ -1,0 +1,587 @@
+[
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Malaria: Species Differentiation, Chloroquine vs ACT & Severe Malaria",
+  "q": "A 30-year-old man returns from India with fever every 48 hours. A blood smear shows enlarged red cells with Schuffner dots and ameboid trophozoites. He is treated for the acute infection. Which additional drug is needed to prevent relapse?",
+  "options": {
+   "A": "Primaquine (after G6PD testing)",
+   "B": "Doxycycline",
+   "C": "Atovaquone-proguanil",
+   "D": "Mefloquine"
+  },
+  "correct": "A",
+  "explanation": "P. vivax and P. ovale form hypnozoites in the liver, which only primaquine (or tafenoquine) eradicates after G6PD testing. The other agents act on blood stages and do not prevent relapse."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Malaria: Species Differentiation, Chloroquine vs ACT & Severe Malaria",
+  "q": "A 35-year-old man returns from Nigeria with 4 days of fever, confusion, jaundice, glucose 38 mg/dL, and P. falciparum parasitemia of 8%. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral chloroquine",
+   "B": "IV artesunate",
+   "C": "Oral artemether-lumefantrine",
+   "D": "Oral atovaquone-proguanil"
+  },
+  "correct": "B",
+  "explanation": "He has severe malaria (cerebral features, hypoglycemia, hyperparasitemia) requiring parenteral IV artesunate. Oral regimens, including ACTs, are for uncomplicated disease, and chloroquine is ineffective against most falciparum."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Dengue Fever: Warning Signs & Fluid Management",
+  "q": "A 22-year-old woman returns from Thailand with 3 days of high fever, retro-orbital pain, myalgias, and a positive tourniquet test. Platelets are 90,000/uL. Which test is most useful on illness day 3?",
+  "options": {
+   "A": "Dengue IgG titer",
+   "B": "Blood culture",
+   "C": "NS1 antigen or RT-PCR",
+   "D": "Weil-Felix test"
+  },
+  "correct": "C",
+  "explanation": "In the first 5 days viremia is high, so NS1 antigen or RT-PCR is the best test. IgM appears later, and IgG alone cannot establish acute infection."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Dengue Fever: Warning Signs & Fluid Management",
+  "q": "A 16-year-old with dengue, febrile for 5 days, defervesces but develops severe abdominal pain, persistent vomiting, hematocrit rising 25% from baseline, and platelets falling to 40,000/uL. BP is normal. What is the best next step?",
+  "options": {
+   "A": "Prophylactic platelet transfusion",
+   "B": "Aspirin",
+   "C": "IV dexamethasone",
+   "D": "IV isotonic crystalloid with close hematocrit and vital sign monitoring"
+  },
+  "correct": "D",
+  "explanation": "These warning signs indicate plasma leakage in the critical phase, managed with careful isotonic crystalloid titrated to hematocrit and hemodynamics. Prophylactic platelets and steroids are not beneficial, and aspirin worsens bleeding risk."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Dengue Fever: Warning Signs & Fluid Management",
+  "q": "A 28-year-old man with confirmed dengue has fever, headache, and severe myalgias. Which antipyretic/analgesic is most appropriate?",
+  "options": {
+   "A": "Acetaminophen",
+   "B": "Ibuprofen",
+   "C": "Aspirin",
+   "D": "Naproxen"
+  },
+  "correct": "A",
+  "explanation": "Acetaminophen is preferred in dengue. NSAIDs and aspirin impair platelet function and raise the risk of hemorrhage and gastritis in a patient with thrombocytopenia."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Typhoid Fever: Blood/Bone Marrow Culture, Rose Spots & Fluoroquinolones",
+  "q": "A 25-year-old man has had 10 days of stepwise rising fever, relative bradycardia, and faint salmon-colored truncal macules. He took ciprofloxacin for 3 days, and two blood cultures are negative. Which test has the highest remaining sensitivity?",
+  "options": {
+   "A": "Widal test",
+   "B": "Bone marrow culture",
+   "C": "Urine culture",
+   "D": "Stool Gram stain"
+  },
+  "correct": "B",
+  "explanation": "Bone marrow culture remains positive in most cases of enteric fever even after antibiotic exposure. Widal is nonspecific and unreliable."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Typhoid Fever: Blood/Bone Marrow Culture, Rose Spots & Fluoroquinolones",
+  "q": "A 24-year-old with untreated typhoid fever in its third week develops sudden severe abdominal pain, guarding, and free air under the diaphragm. What is the most likely cause?",
+  "options": {
+   "A": "Acute appendicitis",
+   "B": "Toxic megacolon",
+   "C": "Ileal perforation at Peyer patches",
+   "D": "Acute cholecystitis"
+  },
+  "correct": "C",
+  "explanation": "Salmonella Typhi invades Peyer patches, and necrosis in weeks 2-3 can cause ileal perforation and hemorrhage. Free subdiaphragmatic air indicates a perforated viscus."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Leishmaniasis: Visceral (Kala-Azar) vs Cutaneous",
+  "q": "An 8-year-old boy from Bihar, India has 4 months of fever, weight loss, massive splenomegaly, pancytopenia, and hypergammaglobulinemia. Which finding confirms the diagnosis?",
+  "options": {
+   "A": "Trypomastigotes on peripheral blood smear",
+   "B": "Ova in stool",
+   "C": "Rod-shaped organisms in skin snip",
+   "D": "Amastigotes in splenic or bone marrow aspirate"
+  },
+  "correct": "D",
+  "explanation": "Visceral leishmaniasis (kala-azar) is confirmed by Leishman-Donovan bodies (amastigotes) in tissue aspirates. Trypomastigotes characterize trypanosomiasis."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Leishmaniasis: Visceral (Kala-Azar) vs Cutaneous",
+  "q": "A patient in Bihar is diagnosed with visceral leishmaniasis (L. donovani). Which is the preferred treatment?",
+  "options": {
+   "A": "Liposomal amphotericin B",
+   "B": "Oral chloroquine",
+   "C": "Metronidazole",
+   "D": "Ivermectin"
+  },
+  "correct": "A",
+  "explanation": "Liposomal amphotericin B is the preferred, highly effective therapy for visceral leishmaniasis in South Asia. Chloroquine, metronidazole, and ivermectin are not active against Leishmania."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Trypanosomiasis: African (CNS Stage) vs American (Cardiac/GI)",
+  "q": "A 35-year-old man returned from Tanzania with fever, cervical lymphadenopathy, daytime somnolence, and insomnia at night. He recalls painful fly bites. Which vector transmitted the infection?",
+  "options": {
+   "A": "Reduviid (kissing) bug",
+   "B": "Tsetse fly",
+   "C": "Phlebotomine sandfly",
+   "D": "Anopheles mosquito"
+  },
+  "correct": "B",
+  "explanation": "The sleep disturbance of African trypanosomiasis is transmitted by tsetse flies. Reduviid bugs transmit Chagas disease and sandflies transmit Leishmania."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Trypanosomiasis: African (CNS Stage) vs American (Cardiac/GI)",
+  "q": "A 45-year-old man from rural Brazil has heart failure, an apical aneurysm, right bundle branch block, and megaesophagus. Which test best confirms the diagnosis?",
+  "options": {
+   "A": "Thick blood smear for trypomastigotes",
+   "B": "CSF analysis",
+   "C": "IgG serology for T. cruzi",
+   "D": "Skin snip biopsy"
+  },
+  "correct": "C",
+  "explanation": "In chronic Chagas disease parasitemia is low, so diagnosis relies on IgG serology (two assays). Blood smear is useful in the acute phase."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Trypanosomiasis: African (CNS Stage) vs American (Cardiac/GI)",
+  "q": "A 6-year-old in Bolivia has fever, unilateral periorbital swelling with conjunctivitis (Romana sign), and hepatosplenomegaly. Which drug is first-line?",
+  "options": {
+   "A": "Suramin",
+   "B": "Melarsoprol",
+   "C": "Miltefosine",
+   "D": "Benznidazole"
+  },
+  "correct": "D",
+  "explanation": "This is acute Chagas disease, treated with benznidazole (or nifurtimox). Suramin and melarsoprol are used for African trypanosomiasis."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Fungal Infections: Candida, Aspergillus, Cryptococcus, Endemic Fungi",
+  "q": "A 34-year-old man with HIV (CD4 40/uL) has 2 weeks of headache, opening pressure 40 cm H2O, and encapsulated yeast on India ink. What is the preferred induction therapy?",
+  "options": {
+   "A": "Liposomal amphotericin B plus flucytosine",
+   "B": "Fluconazole alone",
+   "C": "Caspofungin",
+   "D": "Voriconazole"
+  },
+  "correct": "A",
+  "explanation": "Cryptococcal meningitis induction is amphotericin B plus flucytosine, followed by fluconazole. Echinocandins have no activity against Cryptococcus."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Fungal Infections: Candida, Aspergillus, Cryptococcus, Endemic Fungi",
+  "q": "A man with AML has persistent fever despite 7 days of broad-spectrum antibiotics and ANC 100/uL. CT shows nodules with a halo sign and serum galactomannan is positive. What is the preferred therapy?",
+  "options": {
+   "A": "Fluconazole",
+   "B": "Voriconazole",
+   "C": "Trimethoprim-sulfamethoxazole",
+   "D": "Clindamycin"
+  },
+  "correct": "B",
+  "explanation": "Findings indicate invasive aspergillosis, for which voriconazole is first-line. Fluconazole has no mold activity."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Fungal Infections: Candida, Aspergillus, Cryptococcus, Endemic Fungi",
+  "q": "A 40-year-old man from Wisconsin has verrucous skin lesions and pneumonia. Biopsy shows large yeast with broad-based budding. What is the most likely organism?",
+  "options": {
+   "A": "Histoplasma capsulatum",
+   "B": "Coccidioides immitis",
+   "C": "Blastomyces dermatitidis",
+   "D": "Sporothrix schenckii"
+  },
+  "correct": "C",
+  "explanation": "Broad-based budding yeast with skin and lung disease in the Great Lakes/Ohio region is Blastomyces. Histoplasma is a small intracellular yeast in macrophages."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Viral Hepatitis: Acute vs Chronic Management & Screening",
+  "q": "A 30-year-old has jaundice. Labs show HBsAg negative, anti-HBs negative, anti-HBc IgM positive. What is the interpretation?",
+  "options": {
+   "A": "Resolved past infection",
+   "B": "Vaccine-induced immunity",
+   "C": "Chronic HBV infection",
+   "D": "Acute HBV in the window period"
+  },
+  "correct": "D",
+  "explanation": "IgM anti-HBc may be the only marker between HBsAg clearance and anti-HBs appearance. Immunity from vaccination shows isolated anti-HBs."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Viral Hepatitis: Acute vs Chronic Management & Screening",
+  "q": "A 45-year-old man has chronic HCV genotype 1, no cirrhosis, and is treatment-naive. What is the most appropriate therapy?",
+  "options": {
+   "A": "Sofosbuvir-velpatasvir",
+   "B": "Peginterferon plus ribavirin",
+   "C": "Entecavir",
+   "D": "Tenofovir"
+  },
+  "correct": "A",
+  "explanation": "Direct-acting antiviral regimens such as sofosbuvir-velpatasvir give sustained virologic response in over 95%. Entecavir and tenofovir treat HBV, and interferon is obsolete."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Viral Hepatitis: Acute vs Chronic Management & Screening",
+  "q": "An unvaccinated nurse sustains a needlestick from a patient who is HBsAg-positive. What is the best management?",
+  "options": {
+   "A": "HBV vaccine alone",
+   "B": "HBIG plus start HBV vaccine series",
+   "C": "HBIG alone",
+   "D": "Entecavir"
+  },
+  "correct": "B",
+  "explanation": "Unvaccinated exposed persons receive passive immunization with HBIG plus active vaccination. Vaccine alone is slower, and HBIG alone gives no lasting immunity."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "CMV Disease: Retinitis, GI & Pneumonitis in Transplant/Immunocompromised",
+  "q": "A man with AIDS (CD4 30/uL) has floaters and painless vision loss. Fundoscopy shows perivascular hemorrhages and white exudates. What is the treatment?",
+  "options": {
+   "A": "Acyclovir",
+   "B": "Pyrimethamine-sulfadiazine",
+   "C": "Ganciclovir",
+   "D": "Trimethoprim-sulfamethoxazole"
+  },
+  "correct": "C",
+  "explanation": "This is CMV retinitis, treated with ganciclovir or valganciclovir plus ART. Acyclovir lacks adequate CMV activity, and pyrimethamine treats toxoplasmosis."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "CMV Disease: Retinitis, GI & Pneumonitis in Transplant/Immunocompromised",
+  "q": "A kidney transplant recipient 2 months after surgery has diarrhea and odynophagia. Colonoscopy shows ulcers. Which finding confirms tissue-invasive CMV?",
+  "options": {
+   "A": "Positive CMV IgG serology",
+   "B": "Positive urine CMV culture",
+   "C": "Negri bodies",
+   "D": "Owl's-eye intranuclear inclusions on biopsy"
+  },
+  "correct": "D",
+  "explanation": "Tissue-invasive CMV is confirmed by histology showing cytomegalic cells with owl's-eye inclusions. IgG shows past exposure and viruria is nonspecific."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "CMV Disease: Retinitis, GI & Pneumonitis in Transplant/Immunocompromised",
+  "q": "A stem cell transplant recipient with CMV pneumonitis worsens on ganciclovir and has a UL97 mutation. Which drug is the best next choice?",
+  "options": {
+   "A": "Foscarnet",
+   "B": "Acyclovir",
+   "C": "Oseltamivir",
+   "D": "Valacyclovir"
+  },
+  "correct": "A",
+  "explanation": "Ganciclovir needs UL97 kinase phosphorylation, so UL97 mutations cause resistance. Foscarnet directly inhibits viral DNA polymerase without activation."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "EBV: Mononucleosis, PTLD & Splenic Rupture Risk",
+  "q": "A 19-year-old woman has sore throat, posterior cervical lymphadenopathy, fatigue, and splenomegaly. Smear shows many atypical lymphocytes. What are these cells?",
+  "options": {
+   "A": "EBV-infected B cells",
+   "B": "Reactive CD8+ T cells",
+   "C": "NK cells",
+   "D": "Plasma cells"
+  },
+  "correct": "B",
+  "explanation": "Atypical lymphocytes in EBV mononucleosis are activated cytotoxic CD8+ T cells responding to infected B cells."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "EBV: Mononucleosis, PTLD & Splenic Rupture Risk",
+  "q": "A 21-year-old with mononucleosis for 2 weeks has abrupt left upper quadrant pain radiating to the left shoulder after minor trauma. BP is 85/50 mmHg and HR 128/min. What is the next step?",
+  "options": {
+   "A": "Observation with serial exams",
+   "B": "IV acyclovir",
+   "C": "Resuscitation and emergent surgery",
+   "D": "Corticosteroids"
+  },
+  "correct": "C",
+  "explanation": "This is splenic rupture with hemodynamic instability, which needs resuscitation and emergent splenectomy. Acyclovir has no role."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "EBV: Mononucleosis, PTLD & Splenic Rupture Risk",
+  "q": "A 9-year-old liver transplant recipient, EBV-seronegative before transplant, develops rapidly enlarging cervical nodes. Biopsy shows EBV-positive B-cell proliferation. What is the first step in management?",
+  "options": {
+   "A": "Start acyclovir",
+   "B": "Increase tacrolimus dose",
+   "C": "Splenectomy",
+   "D": "Reduce immunosuppression"
+  },
+  "correct": "D",
+  "explanation": "PTLD arises from impaired T-cell control of EBV-infected B cells. Reducing immunosuppression is first-line, with rituximab if needed. Antivirals do not help."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Zoonotic Infections: Brucellosis, Q Fever, Tularemia, Psittacosis",
+  "q": "A farmer who drinks unpasteurized goat milk has undulating fever, night sweats, and sacroiliitis. Cultures grow small gram-negative coccobacilli. What is the treatment?",
+  "options": {
+   "A": "Doxycycline plus rifampin",
+   "B": "Ciprofloxacin alone",
+   "C": "Ceftriaxone alone",
+   "D": "Azithromycin alone"
+  },
+  "correct": "A",
+  "explanation": "Brucellosis requires combination therapy, typically doxycycline plus rifampin, to reduce relapse. Monotherapy has high relapse rates."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Zoonotic Infections: Brucellosis, Q Fever, Tularemia, Psittacosis",
+  "q": "A 50-year-old man with a damaged aortic valve who works on a sheep farm has chronic fever and culture-negative endocarditis. Phase I IgG titers are markedly elevated. What is the cause?",
+  "options": {
+   "A": "Bartonella henselae",
+   "B": "Coxiella burnetii",
+   "C": "Francisella tularensis",
+   "D": "Chlamydia psittaci"
+  },
+  "correct": "B",
+  "explanation": "High phase I IgG indicates chronic Q fever, a classic cause of culture-negative endocarditis in patients with valve disease and livestock exposure."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Zoonotic Infections: Brucellosis, Q Fever, Tularemia, Psittacosis",
+  "q": "A parrot owner has high fever, headache, dry cough, splenomegaly, and a lobar infiltrate. Which treatment is best?",
+  "options": {
+   "A": "Penicillin G",
+   "B": "Ceftriaxone",
+   "C": "Doxycycline",
+   "D": "Trimethoprim-sulfamethoxazole"
+  },
+  "correct": "C",
+  "explanation": "This is psittacosis from Chlamydia psittaci, treated with doxycycline. Beta-lactams are ineffective against intracellular chlamydiae."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Bite Wounds: Dog, Cat, Human — Pasteurella, Capnocytophaga & Rabies Risk",
+  "q": "A 35-year-old woman has a cat bite on the hand. 12 hours later the wound is erythematous with purulent drainage. What is the best antibiotic?",
+  "options": {
+   "A": "Cephalexin",
+   "B": "Dicloxacillin",
+   "C": "Clindamycin",
+   "D": "Amoxicillin-clavulanate"
+  },
+  "correct": "D",
+  "explanation": "Early infection after a cat bite is most often Pasteurella multocida, covered by amoxicillin-clavulanate. Cephalexin and dicloxacillin have poor Pasteurella activity."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Bite Wounds: Dog, Cat, Human — Pasteurella, Capnocytophaga & Rabies Risk",
+  "q": "A 58-year-old asplenic alcoholic man develops fever, purpura, DIC, and septic shock 2 days after a dog bite. What is the most likely organism?",
+  "options": {
+   "A": "Capnocytophaga canimorsus",
+   "B": "Pasteurella multocida",
+   "C": "Eikenella corrodens",
+   "D": "Staphylococcus aureus"
+  },
+  "correct": "A",
+  "explanation": "Fulminant sepsis after a dog bite in an asplenic or alcoholic patient is classic for Capnocytophaga canimorsus. Pasteurella usually causes rapid local cellulitis."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Bite Wounds: Dog, Cat, Human — Pasteurella, Capnocytophaga & Rabies Risk",
+  "q": "An unvaccinated 30-year-old is bitten on the leg by a stray dog in the Philippines. The dog ran away. What is the best management?",
+  "options": {
+   "A": "Observe the dog for 10 days",
+   "B": "Wound washing, rabies immune globulin, and rabies vaccine",
+   "C": "Rabies vaccine alone",
+   "D": "Wound cleaning only"
+  },
+  "correct": "B",
+  "explanation": "Because the dog is unavailable in a rabies-endemic area, full post-exposure prophylaxis is indicated. Observation requires a capturable animal."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Travel Medicine: Pre-travel Vaccines, Malaria Prophylaxis & Post-travel Fever",
+  "q": "A 33-year-old man with a seizure disorder and anxiety is traveling to sub-Saharan Africa, where chloroquine resistance is widespread. Which prophylaxis is most appropriate?",
+  "options": {
+   "A": "Mefloquine",
+   "B": "Chloroquine",
+   "C": "Atovaquone-proguanil",
+   "D": "Proguanil alone"
+  },
+  "correct": "C",
+  "explanation": "Atovaquone-proguanil is effective and avoids neuropsychiatric risks. Mefloquine is contraindicated with seizures and psychiatric illness, and chloroquine fails against resistant falciparum."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Travel Medicine: Pre-travel Vaccines, Malaria Prophylaxis & Post-travel Fever",
+  "q": "A 40-year-old man with HIV (CD4 80/uL) is planning travel before a trip abroad. Which vaccine should be avoided?",
+  "options": {
+   "A": "Hepatitis A",
+   "B": "Inactivated typhoid (Vi)",
+   "C": "Inactivated polio",
+   "D": "Yellow fever"
+  },
+  "correct": "D",
+  "explanation": "Yellow fever vaccine is live-attenuated and contraindicated in severely immunocompromised patients. The other listed vaccines are inactivated."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Travel Medicine: Pre-travel Vaccines, Malaria Prophylaxis & Post-travel Fever",
+  "q": "A 32-year-old man returned from Nigeria 10 days ago with fever and chills. What is the most important initial test?",
+  "options": {
+   "A": "Thick and thin blood smears for malaria",
+   "B": "Widal test",
+   "C": "Stool ova and parasites",
+   "D": "Dengue IgG"
+  },
+  "correct": "A",
+  "explanation": "Fever after travel to sub-Saharan Africa needs urgent exclusion of falciparum malaria with thick and thin smears, repeated if negative."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Tropical Infections: Schistosomiasis, Filariasis, Onchocerciasis",
+  "q": "A 30-year-old man from Egypt, who swam in the Nile, has painless terminal hematuria and bladder wall calcifications. What is the most likely long-term complication?",
+  "options": {
+   "A": "Transitional cell carcinoma",
+   "B": "Squamous cell carcinoma of the bladder",
+   "C": "Bladder adenocarcinoma",
+   "D": "Renal cell carcinoma"
+  },
+  "correct": "B",
+  "explanation": "S. haematobium causes chronic bladder inflammation and fibrosis, leading to squamous cell carcinoma."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Tropical Infections: Schistosomiasis, Filariasis, Onchocerciasis",
+  "q": "A 40-year-old man from Samoa has scrotal hydrocele and leg lymphedema. Wuchereria bancrofti is suspected. When should blood be drawn to find microfilariae?",
+  "options": {
+   "A": "Early morning",
+   "B": "Midday",
+   "C": "Around midnight",
+   "D": "Anytime; no periodicity"
+  },
+  "correct": "C",
+  "explanation": "W. bancrofti microfilariae show nocturnal periodicity, peaking around midnight. Daytime samples may miss them."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Tropical Infections: Schistosomiasis, Filariasis, Onchocerciasis",
+  "q": "A 35-year-old man from Ghana has intense pruritus, subcutaneous nodules, and decreased vision. Skin snips show microfilariae. Which is the treatment?",
+  "options": {
+   "A": "Diethylcarbamazine",
+   "B": "Praziquantel",
+   "C": "Albendazole alone",
+   "D": "Ivermectin"
+  },
+  "correct": "D",
+  "explanation": "This is onchocerciasis, treated with ivermectin. DEC is avoided because it can cause severe reactions and ocular damage."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Bioterrorism Agents: Anthrax, Plague, Smallpox & Botulinum Toxin",
+  "q": "A postal worker has fever and cough, then dyspnea. Chest x-ray shows widened mediastinum, and blood grows large gram-positive bacilli. What is the diagnosis?",
+  "options": {
+   "A": "Inhalational anthrax",
+   "B": "Pneumonic plague",
+   "C": "Histoplasmosis",
+   "D": "Influenza"
+  },
+  "correct": "A",
+  "explanation": "Hemorrhagic mediastinitis with gram-positive spore-forming bacilli indicates inhalational anthrax. Plague is gram-negative."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Bioterrorism Agents: Anthrax, Plague, Smallpox & Botulinum Toxin",
+  "q": "A patient has fever, hemoptysis, and gram-negative rods with bipolar 'safety-pin' staining in sputum after exposure to infected fleas and cats. Which treatment is preferred?",
+  "options": {
+   "A": "Ceftriaxone",
+   "B": "Gentamicin",
+   "C": "Clindamycin",
+   "D": "Metronidazole"
+  },
+  "correct": "B",
+  "explanation": "This is pneumonic plague from Yersinia pestis, treated with an aminoglycoside (gentamicin or streptomycin) or alternatives such as doxycycline."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Bioterrorism Agents: Anthrax, Plague, Smallpox & Botulinum Toxin",
+  "q": "A group of patients develops diplopia, dilated pupils, dysphagia, and descending flaccid paralysis with clear sensorium after eating home-canned vegetables. What is the best treatment?",
+  "options": {
+   "A": "Edrophonium",
+   "B": "IVIG",
+   "C": "Heptavalent botulinum antitoxin",
+   "D": "Plasmapheresis"
+  },
+  "correct": "C",
+  "explanation": "Botulism requires antitoxin to neutralize circulating toxin, plus supportive care. Neurotoxin blocks acetylcholine release."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Infection in Immunocompromised: Solid Organ Transplant, Hematologic Malignancy",
+  "q": "A kidney transplant recipient 4 months post-transplant has dry cough and hypoxia. Chest CT shows bilateral ground-glass opacities, and BAL silver stain shows cysts. What is the best therapy?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Ganciclovir",
+   "C": "Voriconazole",
+   "D": "Trimethoprim-sulfamethoxazole"
+  },
+  "correct": "D",
+  "explanation": "This is Pneumocystis jirovecii pneumonia, treated with TMP-SMX. Steroids are added if PaO2 is below 70 mmHg."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Infection in Immunocompromised: Solid Organ Transplant, Hematologic Malignancy",
+  "q": "A heart transplant patient on tacrolimus has a lung nodule and brain abscess. Sputum shows branching gram-positive, partially acid-fast filaments. What is the likely organism?",
+  "options": {
+   "A": "Nocardia",
+   "B": "Actinomyces",
+   "C": "Aspergillus",
+   "D": "Mycobacterium tuberculosis"
+  },
+  "correct": "A",
+  "explanation": "Branching partially acid-fast gram-positive rods in transplant recipients indicate Nocardia, which commonly spreads to the brain."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Infection in Immunocompromised: Solid Organ Transplant, Hematologic Malignancy",
+  "q": "A patient with leukemia has ANC 200/uL and fever of 38.6 C. What is the best empiric therapy?",
+  "options": {
+   "A": "Oral amoxicillin",
+   "B": "Cefepime",
+   "C": "Vancomycin alone",
+   "D": "Fluconazole"
+  },
+  "correct": "B",
+  "explanation": "Febrile neutropenia needs prompt anti-pseudomonal beta-lactam monotherapy such as cefepime. Vancomycin is added only for specific indications."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Antimicrobial Stewardship: PK/PD Targets, TDM & Combination Therapy",
+  "q": "A critically ill patient with Pseudomonas sepsis is treated with piperacillin-tazobactam by extended infusion. Which PK/PD parameter predicts efficacy for beta-lactams?",
+  "options": {
+   "A": "Peak concentration to MIC ratio",
+   "B": "AUC to MIC ratio",
+   "C": "Time free drug concentration exceeds MIC",
+   "D": "Post-antibiotic effect only"
+  },
+  "correct": "C",
+  "explanation": "Beta-lactams show time-dependent killing, so efficacy correlates with fT>MIC, which extended infusion maximizes."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Antimicrobial Stewardship: PK/PD Targets, TDM & Combination Therapy",
+  "q": "Which monitoring target is recommended for vancomycin in serious MRSA infections?",
+  "options": {
+   "A": "Trough of 5-10 mg/L",
+   "B": "Peak above 40 mg/L",
+   "C": "Cmax/MIC above 10",
+   "D": "AUC24/MIC of 400-600"
+  },
+  "correct": "D",
+  "explanation": "Current guidelines favor AUC-guided dosing with AUC/MIC 400-600, which lowers nephrotoxicity compared with trough-based targets."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Antimicrobial Stewardship: PK/PD Targets, TDM & Combination Therapy",
+  "q": "For which infection is combination therapy primarily used to prevent emergence of resistance?",
+  "options": {
+   "A": "Active tuberculosis",
+   "B": "Uncomplicated cystitis",
+   "C": "Pneumococcal pneumonia",
+   "D": "Streptococcal pharyngitis"
+  },
+  "correct": "A",
+  "explanation": "Mycobacterium tuberculosis rapidly develops resistance under monotherapy, so multidrug regimens are standard. Others are treated with single agents."
+ }
+]

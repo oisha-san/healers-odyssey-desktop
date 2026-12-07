@@ -1,0 +1,665 @@
+[
+ {
+  "specialty": "Microbiology",
+  "topic": "Legionella pneumophila: Legionnaires' Disease via Contaminated Water",
+  "q": "A 62-year-old male smoker staying in a hotel develops fever, headache, watery diarrhea, and a dry cough. Na is 128 mEq/L. Chest x-ray shows lobar consolidation. Gram stain of sputum shows many neutrophils but no organisms. Which culture medium is required to grow the likely pathogen?",
+  "options": {
+   "A": "Thayer-Martin agar",
+   "B": "Charcoal yeast extract agar with iron and cysteine",
+   "C": "Bordet-Gengou agar",
+   "D": "Chocolate agar with factors V and X"
+  },
+  "correct": "B",
+  "explanation": "Legionella pneumophila requires buffered charcoal yeast extract agar supplemented with iron and cysteine. Chocolate agar is for Haemophilus; Bordet-Gengou for Bordetella."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Legionella pneumophila: Legionnaires' Disease via Contaminated Water",
+  "q": "A 58-year-old man on prednisone for 3 months develops pneumonia after an outbreak linked to a hospital's cooling tower. Which test is the most rapid and specific for the suspected organism?",
+  "options": {
+   "A": "Serum heterophile antibody test",
+   "B": "Cold agglutinin titer",
+   "C": "Urinary antigen test",
+   "D": "Sputum acid-fast stain"
+  },
+  "correct": "C",
+  "explanation": "Urinary antigen detects Legionella pneumophila serogroup 1 rapidly. Cold agglutinins suggest Mycoplasma, not Legionella."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Legionella pneumophila: Legionnaires' Disease via Contaminated Water",
+  "q": "A patient with Legionnaires' disease is being treated. Which antibiotic is most appropriate?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Gentamicin",
+   "C": "Ceftriaxone",
+   "D": "Vancomycin"
+  },
+  "correct": "A",
+  "explanation": "Legionella is intracellular and not reliably covered by beta-lactams or aminoglycosides; macrolides (azithromycin) or fluoroquinolones are first-line. Ceftriaxone lacks activity against intracellular organisms."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bordetella pertussis: Whooping Cough Stages & Toxins",
+  "q": "A 4-month-old unvaccinated infant has paroxysms of coughing followed by an inspiratory whoop and post-tussive vomiting. WBC is 32,000/uL with 75% lymphocytes. What best explains the marked lymphocytosis?",
+  "options": {
+   "A": "Adenylate cyclase toxin causing neutrophil death",
+   "B": "Endotoxin-induced marrow suppression",
+   "C": "Pertussis toxin inhibiting lymphocyte extravasation",
+   "D": "Tracheal cytotoxin killing ciliated cells"
+  },
+  "correct": "C",
+  "explanation": "Pertussis toxin ADP-ribosylates Gi, blocking lymphocyte homing into tissue, producing lymphocytosis. Tracheal cytotoxin damages cilia but does not cause lymphocytosis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bordetella pertussis: Whooping Cough Stages & Toxins",
+  "q": "A 3-week-old child with 10 days of mild rhinorrhea, low-grade fever, and mild cough is seen. Which stage of pertussis is this, and when is the patient most infectious?",
+  "options": {
+   "A": "Incubation period; not infectious",
+   "B": "Convalescent stage; most infectious",
+   "C": "Paroxysmal stage; least infectious",
+   "D": "Catarrhal stage; most infectious"
+  },
+  "correct": "D",
+  "explanation": "The catarrhal stage resembles a cold and is the period of greatest communicability. Antibiotics are most effective if started then."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bordetella pertussis: Whooping Cough Stages & Toxins",
+  "q": "Which is the treatment of choice for a 6-week-old infant with confirmed pertussis?",
+  "options": {
+   "A": "Cephalexin",
+   "B": "Penicillin G",
+   "C": "Doxycycline",
+   "D": "Azithromycin"
+  },
+  "correct": "D",
+  "explanation": "Macrolides (azithromycin preferred in young infants) are first-line for pertussis. Doxycycline is avoided in young children; penicillin is ineffective."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Haemophilus influenzae: Type B (Meningitis, Epiglottitis) & NTHi",
+  "q": "A 3-year-old unvaccinated child has sudden high fever, drooling, muffled voice, and sits leaning forward with stridor. Which is the next best step?",
+  "options": {
+   "A": "Obtain throat swab culture",
+   "B": "Secure the airway in a controlled setting",
+   "C": "Start oral amoxicillin and discharge",
+   "D": "Perform direct laryngoscopy with a tongue depressor in clinic"
+  },
+  "correct": "B",
+  "explanation": "Epiglottitis from H. influenzae type B is an airway emergency requiring controlled intubation, followed by ceftriaxone. Manipulating the throat may precipitate complete obstruction."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Haemophilus influenzae: Type B (Meningitis, Epiglottitis) & NTHi",
+  "q": "A 14-month-old unvaccinated child has fever, irritability, and nuchal rigidity. CSF shows low glucose and neutrophils; Gram stain shows small pleomorphic gram-negative coccobacilli. Which virulence factor is most important for invasive disease?",
+  "options": {
+   "A": "Lipooligosaccharide only",
+   "B": "Pertactin",
+   "C": "IgA protease alone",
+   "D": "Polyribitol phosphate capsule"
+  },
+  "correct": "D",
+  "explanation": "The type b polysaccharide capsule (polyribosylribitol phosphate) allows invasive disease and is the target of the conjugate vaccine. Nontypeable strains lack capsule and cause mucosal disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Haemophilus influenzae: Type B (Meningitis, Epiglottitis) & NTHi",
+  "q": "A 60-year-old man with COPD has an exacerbation with increased purulent sputum. The most likely causative bacterium is a nonencapsulated gram-negative coccobacillus. Which organism is this?",
+  "options": {
+   "A": "Haemophilus influenzae type b",
+   "B": "Klebsiella pneumoniae",
+   "C": "Legionella pneumophila",
+   "D": "Nontypeable Haemophilus influenzae"
+  },
+  "correct": "D",
+  "explanation": "Nontypeable H. influenzae is a common cause of COPD exacerbations, otitis media, and sinusitis. Hib is a childhood invasive pathogen prevented by vaccine."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Francisella tularensis: Tularemia Transmission Routes",
+  "q": "A hunter develops fever, a painful ulcer on the hand, and tender regional lymphadenopathy after skinning a rabbit. Which organism is most likely?",
+  "options": {
+   "A": "Yersinia pestis",
+   "B": "Francisella tularensis",
+   "C": "Bartonella henselae",
+   "D": "Pasteurella multocida"
+  },
+  "correct": "B",
+  "explanation": "Skinning rabbits is a classic exposure for ulceroglandular tularemia. Pasteurella follows cat/dog bites with rapid cellulitis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Francisella tularensis: Tularemia Transmission Routes",
+  "q": "Which of the following is a recognized vector for transmission of Francisella tularensis?",
+  "options": {
+   "A": "Aedes mosquito",
+   "B": "Dermacentor tick",
+   "C": "Triatomine bug",
+   "D": "Sandfly only"
+  },
+  "correct": "B",
+  "explanation": "Ticks (Dermacentor, Amblyomma) and deer flies transmit tularemia. Triatomine bugs transmit Chagas disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Francisella tularensis: Tularemia Transmission Routes",
+  "q": "A laboratory worker develops pneumonia after handling cultures of a small gram-negative coccobacillus that grows on cysteine-enriched media. Which statement about this organism is correct?",
+  "options": {
+   "A": "It is highly infectious with an inoculum of about 10 organisms",
+   "B": "It is a gram-positive rod",
+   "C": "It is easily cultured on blood agar",
+   "D": "It requires person-to-person transmission"
+  },
+  "correct": "A",
+  "explanation": "F. tularensis has an extremely low infectious dose and is a lab hazard and bioterror agent. It needs cysteine-enriched media and does not spread person to person."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Yersinia pestis: Bubonic, Septicemic & Pneumonic Plague",
+  "q": "A man from New Mexico has fever and a swollen, extremely tender inguinal lymph node (bubo) after a flea bite. Gram stain of aspirate shows bipolar-staining (safety pin) rods. What is the most likely organism?",
+  "options": {
+   "A": "Bartonella henselae",
+   "B": "Yersinia pestis",
+   "C": "Brucella melitensis",
+   "D": "Francisella tularensis"
+  },
+  "correct": "B",
+  "explanation": "Bipolar safety-pin appearance with a bubo after a flea bite is classic for bubonic plague. Rodents are the reservoir."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Yersinia pestis: Bubonic, Septicemic & Pneumonic Plague",
+  "q": "A patient with pneumonic plague is admitted. Which is the most appropriate infection-control measure?",
+  "options": {
+   "A": "Respiratory droplet isolation",
+   "B": "No isolation required",
+   "C": "Negative-pressure only for the first week",
+   "D": "Contact isolation only"
+  },
+  "correct": "A",
+  "explanation": "Pneumonic plague spreads by respiratory droplets person to person and requires droplet precautions. Treatment is streptomycin or gentamicin (alternatives doxycycline, fluoroquinolones)."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Yersinia pestis: Bubonic, Septicemic & Pneumonic Plague",
+  "q": "Which of the following is the first-line treatment for plague?",
+  "options": {
+   "A": "Ceftriaxone",
+   "B": "Metronidazole",
+   "C": "Penicillin G",
+   "D": "Streptomycin or gentamicin"
+  },
+  "correct": "D",
+  "explanation": "Aminoglycosides (streptomycin, gentamicin) are first-line therapy for plague. Penicillins are not effective."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Brucella species: Brucellosis & Undulant Fever",
+  "q": "A veterinarian with weeks of undulating fever, night sweats, back pain, and arthralgias has hepatosplenomegaly. Which exposure is the most likely source?",
+  "options": {
+   "A": "Unpasteurized goat cheese or infected livestock",
+   "B": "Flea bite from prairie dogs",
+   "C": "Rabbit skinning",
+   "D": "Tick bite"
+  },
+  "correct": "A",
+  "explanation": "Brucellosis is acquired from infected livestock products or contact with animal fluids. Ticks relate to Lyme or tularemia."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Brucella species: Brucellosis & Undulant Fever",
+  "q": "Which regimen is recommended for treating brucellosis?",
+  "options": {
+   "A": "Vancomycin plus gentamicin",
+   "B": "Ceftriaxone monotherapy",
+   "C": "Penicillin G",
+   "D": "Doxycycline plus rifampin"
+  },
+  "correct": "D",
+  "explanation": "Doxycycline plus rifampin (or streptomycin or gentamicin) is standard; monotherapy risks relapse."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Brucella species: Brucellosis & Undulant Fever",
+  "q": "Brucella is best characterized as which of the following?",
+  "options": {
+   "A": "Obligate intracellular spirochete",
+   "B": "Facultative intracellular gram-negative coccobacillus",
+   "C": "Extracellular gram-positive rod",
+   "D": "Acid-fast bacillus"
+  },
+  "correct": "B",
+  "explanation": "Brucella survives within macrophages as a facultative intracellular gram-negative coccobacillus, which explains chronic relapsing disease and the need for combination therapy."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rickettsia rickettsii: Rocky Mountain Spotted Fever",
+  "q": "A 9-year-old boy who hiked in North Carolina has 4 days of fever, headache, and a rash that began on the wrists and ankles and spread centrally, including palms and soles. What is the most appropriate treatment?",
+  "options": {
+   "A": "Doxycycline",
+   "B": "Amoxicillin",
+   "C": "Ceftriaxone",
+   "D": "Chloramphenicol first-line"
+  },
+  "correct": "A",
+  "explanation": "Doxycycline is the treatment of choice for RMSF in all ages; delay increases mortality. Beta-lactams are ineffective against Rickettsia."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rickettsia rickettsii: Rocky Mountain Spotted Fever",
+  "q": "Which of the following best explains the pathophysiology of Rocky Mountain spotted fever?",
+  "options": {
+   "A": "Exotoxin-mediated skin sloughing",
+   "B": "Rickettsial infection of vascular endothelial cells causing vasculitis",
+   "C": "Immune complex deposition in glomeruli only",
+   "D": "Bacterial invasion of neurons"
+  },
+  "correct": "B",
+  "explanation": "R. rickettsii infects endothelial cells, causing vasculitis, rash, and increased vascular permeability."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rickettsia rickettsii: Rocky Mountain Spotted Fever",
+  "q": "What is the vector for Rickettsia rickettsii in the southeastern United States?",
+  "options": {
+   "A": "Pediculus humanus",
+   "B": "Ixodes scapularis",
+   "C": "Dermacentor variabilis (American dog tick)",
+   "D": "Xenopsylla cheopis"
+  },
+  "correct": "C",
+  "explanation": "Dermacentor variabilis (dog tick) and D. andersoni transmit RMSF. Ixodes transmits Lyme disease; fleas transmit R. typhi."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rickettsia typhi: Murine Typhus",
+  "q": "A man in Texas has fever, headache, and a truncal macular rash that spares the palms and soles after exposure to rats in his garage. Which is the most likely pathogen?",
+  "options": {
+   "A": "Rickettsia rickettsii",
+   "B": "Rickettsia typhi",
+   "C": "Orientia tsutsugamushi",
+   "D": "Coxiella burnetii"
+  },
+  "correct": "B",
+  "explanation": "Murine typhus is caused by R. typhi, transmitted by rat flea feces; rash is mild and spares palms/soles, unlike RMSF."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rickettsia typhi: Murine Typhus",
+  "q": "What is the vector and reservoir for murine typhus?",
+  "options": {
+   "A": "Rat flea (Xenopsylla cheopis); rodents",
+   "B": "Human body louse; humans",
+   "C": "Chigger; rodents",
+   "D": "Ixodes tick; mice"
+  },
+  "correct": "A",
+  "explanation": "R. typhi is spread by Xenopsylla cheopis rat fleas. The body louse transmits R. prowazekii (epidemic typhus)."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rickettsia typhi: Murine Typhus",
+  "q": "Which treatment is appropriate for murine typhus?",
+  "options": {
+   "A": "Gentamicin",
+   "B": "Fluconazole",
+   "C": "Penicillin",
+   "D": "Doxycycline"
+  },
+  "correct": "D",
+  "explanation": "Doxycycline is the treatment for rickettsial infections. Beta-lactams lack efficacy."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coxiella burnetii: Q Fever",
+  "q": "A sheep farmer has fever, headache, and atypical pneumonia with elevated liver enzymes. No rash is present. Which organism is likely?",
+  "options": {
+   "A": "Coxiella burnetii",
+   "B": "Bordetella pertussis",
+   "C": "Legionella pneumophila",
+   "D": "Rickettsia rickettsii"
+  },
+  "correct": "A",
+  "explanation": "Q fever causes pneumonia and hepatitis without rash, acquired by inhaling aerosols from livestock birth products."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coxiella burnetii: Q Fever",
+  "q": "Which feature distinguishes Coxiella burnetii transmission from other rickettsial diseases?",
+  "options": {
+   "A": "Mosquito bite",
+   "B": "Aerosol inhalation rather than an arthropod vector",
+   "C": "Louse bite",
+   "D": "Flea feces"
+  },
+  "correct": "B",
+  "explanation": "Coxiella is typically transmitted by inhalation of spore-like organisms from animals; ticks are not the main route."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coxiella burnetii: Q Fever",
+  "q": "A patient with prior valvular heart disease develops culture-negative endocarditis months after Q fever. Which is the best antibiotic regimen?",
+  "options": {
+   "A": "Vancomycin alone",
+   "B": "Penicillin alone",
+   "C": "Doxycycline plus hydroxychloroquine",
+   "D": "Ceftriaxone alone"
+  },
+  "correct": "C",
+  "explanation": "Chronic Q fever endocarditis requires prolonged doxycycline plus hydroxychloroquine. Standard endocarditis regimens miss this intracellular pathogen."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Chlamydia trachomatis: STI, Neonatal Conjunctivitis & Trachoma",
+  "q": "A 20-year-old sexually active woman has mucopurulent cervicitis and dysuria with sterile pyuria. Which is the best first-line treatment?",
+  "options": {
+   "A": "Ceftriaxone alone",
+   "B": "Doxycycline",
+   "C": "Metronidazole",
+   "D": "Acyclovir"
+  },
+  "correct": "B",
+  "explanation": "Doxycycline is first-line for chlamydia. Ceftriaxone alone treats gonorrhea but not Chlamydia."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Chlamydia trachomatis: STI, Neonatal Conjunctivitis & Trachoma",
+  "q": "A 10-day-old infant has conjunctivitis with watery then mucopurulent discharge. Which form of chlamydial organism is infectious?",
+  "options": {
+   "A": "Spore",
+   "B": "Elementary body",
+   "C": "Inclusion body",
+   "D": "Reticulate body"
+  },
+  "correct": "B",
+  "explanation": "Elementary bodies are the infectious, extracellular form; reticulate bodies are the metabolically active intracellular form."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Chlamydia trachomatis: STI, Neonatal Conjunctivitis & Trachoma",
+  "q": "Chronic repeated conjunctival infection with Chlamydia trachomatis serovars A-C in a child in sub-Saharan Africa leads to which complication?",
+  "options": {
+   "A": "Lymphogranuloma venereum",
+   "B": "Pelvic inflammatory disease",
+   "C": "Pneumonia only",
+   "D": "Blindness from corneal scarring"
+  },
+  "correct": "D",
+  "explanation": "Trachoma leads to conjunctival scarring, trichiasis, and corneal opacities. LGV arises from serovars L1-L3."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Chlamydophila pneumoniae: Atypical Pneumonia",
+  "q": "A 19-year-old college student has 2 weeks of hoarseness, sore throat, and dry cough with low-grade fever. Chest x-ray shows patchy infiltrates. Which pathogen is most likely?",
+  "options": {
+   "A": "Chlamydophila pneumoniae",
+   "B": "Streptococcus pneumoniae",
+   "C": "Legionella pneumophila",
+   "D": "Staphylococcus aureus"
+  },
+  "correct": "A",
+  "explanation": "C. pneumoniae causes mild atypical pneumonia in young adults, often with pharyngitis and hoarseness."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Chlamydophila pneumoniae: Atypical Pneumonia",
+  "q": "Why are beta-lactam antibiotics ineffective for Chlamydophila pneumoniae?",
+  "options": {
+   "A": "It lacks a peptidoglycan cell wall typical of other bacteria",
+   "B": "It is an extracellular organism",
+   "C": "It has an outer polysaccharide capsule",
+   "D": "It produces beta-lactamase"
+  },
+  "correct": "A",
+  "explanation": "Chlamydiae lack conventional peptidoglycan and are obligate intracellular, so beta-lactams are ineffective; macrolides or doxycycline are used."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Chlamydophila pneumoniae: Atypical Pneumonia",
+  "q": "Which is a first-line therapy for atypical pneumonia due to Chlamydophila pneumoniae?",
+  "options": {
+   "A": "Cefazolin",
+   "B": "Vancomycin",
+   "C": "Amoxicillin",
+   "D": "Azithromycin"
+  },
+  "correct": "D",
+  "explanation": "Macrolides or doxycycline are first-line for atypical pneumonia pathogens. Beta-lactams do not work."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mycoplasma pneumoniae: Walking Pneumonia & Cold Agglutinins",
+  "q": "A 21-year-old has 2 weeks of dry cough, malaise, and low-grade fever. Chest x-ray shows patchy interstitial infiltrates. Hemoglobin is low with a positive Coombs test. Which antibody mediates this process?",
+  "options": {
+   "A": "IgE",
+   "B": "IgM cold agglutinins",
+   "C": "IgA",
+   "D": "IgG warm autoantibodies"
+  },
+  "correct": "B",
+  "explanation": "Mycoplasma induces IgM cold agglutinins causing autoimmune hemolysis. Warm AIHA is IgG."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mycoplasma pneumoniae: Walking Pneumonia & Cold Agglutinins",
+  "q": "Why is penicillin ineffective against Mycoplasma pneumoniae?",
+  "options": {
+   "A": "It lives only in vacuoles",
+   "B": "It lacks a cell wall",
+   "C": "It produces beta-lactamase",
+   "D": "It has an LPS capsule"
+  },
+  "correct": "B",
+  "explanation": "Mycoplasma lacks a cell wall and its membrane contains sterols. Treatment is a macrolide or doxycycline."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Treponema pallidum: Syphilis Stages & Treatment",
+  "q": "A 28-year-old man has a painless indurated genital ulcer with nontender inguinal lymphadenopathy. What is the best test for rapid diagnosis from the lesion?",
+  "options": {
+   "A": "Dark-field microscopy",
+   "B": "Tzanck smear",
+   "C": "Gram stain",
+   "D": "Culture on Thayer-Martin agar"
+  },
+  "correct": "A",
+  "explanation": "Dark-field microscopy visualizes spirochetes in primary syphilis lesions. Tzanck smear is for herpes."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Treponema pallidum: Syphilis Stages & Treatment",
+  "q": "A pregnant woman with latent syphilis is allergic to penicillin. What is the best management?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Desensitize and treat with penicillin G",
+   "C": "Doxycycline",
+   "D": "Ceftriaxone only"
+  },
+  "correct": "B",
+  "explanation": "Penicillin is the only recommended agent in pregnancy, so allergic patients are desensitized. Doxycycline is contraindicated in pregnancy."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Borrelia burgdorferi: Lyme Disease Stages & Treatment",
+  "q": "A hiker in Connecticut has an expanding annular erythematous patch with central clearing on the thigh and mild fever. Which is the best treatment?",
+  "options": {
+   "A": "Metronidazole",
+   "B": "Doxycycline",
+   "C": "Ceftriaxone IV",
+   "D": "Vancomycin"
+  },
+  "correct": "B",
+  "explanation": "Early localized Lyme (erythema migrans) is treated with oral doxycycline, amoxicillin, or cefuroxime. IV ceftriaxone is for neurologic or advanced cardiac disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Borrelia burgdorferi: Lyme Disease Stages & Treatment",
+  "q": "A patient with Lyme disease develops third-degree AV block. Which stage is this, and what is the typical treatment?",
+  "options": {
+   "A": "Primary; observation",
+   "B": "Early disseminated; IV ceftriaxone",
+   "C": "Late; surgery",
+   "D": "Early localized; oral doxycycline"
+  },
+  "correct": "B",
+  "explanation": "Carditis with AV block is early disseminated Lyme, treated with IV ceftriaxone. Late disease features arthritis and chronic neurologic findings."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Leptospira interrogans: Weil Disease",
+  "q": "A farmer who waded in floodwater has fever, conjunctival suffusion, jaundice, and acute kidney injury. Which organism is the likely cause?",
+  "options": {
+   "A": "Treponema pallidum",
+   "B": "Rickettsia typhi",
+   "C": "Leptospira interrogans",
+   "D": "Borrelia burgdorferi"
+  },
+  "correct": "C",
+  "explanation": "Weil disease is severe leptospirosis with jaundice, renal failure, and hemorrhage after contact with water contaminated by animal urine."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Leptospira interrogans: Weil Disease",
+  "q": "A person develops biphasic illness: initial fever and myalgia, then aseptic meningitis after a short remission. Which is the correct explanation?",
+  "options": {
+   "A": "Chronic Lyme disease",
+   "B": "Murine typhus",
+   "C": "Tertiary syphilis",
+   "D": "Immune phase of leptospirosis"
+  },
+  "correct": "D",
+  "explanation": "Leptospirosis has a septicemic phase followed by an immune phase with IgM and meningitis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Leptospira interrogans: Weil Disease",
+  "q": "Which treatment is used for severe leptospirosis?",
+  "options": {
+   "A": "Fluconazole",
+   "B": "Oral metronidazole",
+   "C": "Azithromycin only for severe disease",
+   "D": "IV penicillin G"
+  },
+  "correct": "D",
+  "explanation": "IV penicillin G or ceftriaxone is used for severe leptospirosis; doxycycline for mild cases. Jarisch-Herxheimer reactions can occur."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Herpes Simplex Virus (HSV-1 & HSV-2): Oral, Genital & Encephalitis",
+  "q": "A 45-year-old has fever, confusion, and seizures. MRI shows temporal lobe hemorrhagic changes. CSF has lymphocytes and red cells. What is the next best step?",
+  "options": {
+   "A": "Dexamethasone alone",
+   "B": "Ceftriaxone only",
+   "C": "Oral valacyclovir",
+   "D": "IV acyclovir"
+  },
+  "correct": "D",
+  "explanation": "HSV-1 encephalitis requires prompt IV acyclovir pending PCR confirmation. Oral therapy is insufficient."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Herpes Simplex Virus (HSV-1 & HSV-2): Oral, Genital & Encephalitis",
+  "q": "A 22-year-old has recurrent painful grouped vesicles on the genitals. A Tzanck smear would show which finding?",
+  "options": {
+   "A": "Clue cells",
+   "B": "Donovan bodies",
+   "C": "Multinucleated giant cells",
+   "D": "Koilocytes"
+  },
+  "correct": "C",
+  "explanation": "HSV causes multinucleated giant cells on Tzanck smear. Koilocytes indicate HPV."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Herpes Simplex Virus (HSV-1 & HSV-2): Oral, Genital & Encephalitis",
+  "q": "After primary orolabial infection, where does HSV-1 establish latency?",
+  "options": {
+   "A": "Spinal cord",
+   "B": "Trigeminal ganglia",
+   "C": "Dorsal root ganglia of lumbosacral nerves",
+   "D": "B lymphocytes"
+  },
+  "correct": "B",
+  "explanation": "HSV-1 latency is in trigeminal ganglia; HSV-2 usually in sacral ganglia."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Varicella-Zoster Virus (VZV): Chickenpox & Shingles",
+  "q": "A 70-year-old has unilateral burning pain followed by a vesicular rash in a T6 dermatomal distribution. What is the pathogenesis?",
+  "options": {
+   "A": "HSV-2 reactivation",
+   "B": "Coxsackievirus infection",
+   "C": "Reactivation of latent VZV in dorsal root ganglia",
+   "D": "Primary infection with VZV"
+  },
+  "correct": "C",
+  "explanation": "Shingles results from reactivation of latent VZV in sensory ganglia."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Varicella-Zoster Virus (VZV): Chickenpox & Shingles",
+  "q": "A pregnant woman not immune to varicella is exposed to chickenpox. What is the best intervention?",
+  "options": {
+   "A": "Varicella-zoster immune globulin",
+   "B": "No intervention",
+   "C": "Acyclovir prophylaxis alone",
+   "D": "Varicella vaccine"
+  },
+  "correct": "A",
+  "explanation": "VZIG is given to susceptible pregnant women; live varicella vaccine is contraindicated in pregnancy."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Varicella-Zoster Virus (VZV): Chickenpox & Shingles",
+  "q": "A child with chickenpox receives aspirin for fever and develops vomiting, confusion, and elevated liver enzymes. Which condition is this?",
+  "options": {
+   "A": "Reye syndrome",
+   "B": "Hepatitis A",
+   "C": "Kawasaki disease",
+   "D": "Guillain-Barre syndrome"
+  },
+  "correct": "A",
+  "explanation": "Aspirin use during varicella or influenza is associated with Reye syndrome (hepatic steatosis and encephalopathy)."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Cytomegalovirus (CMV): Congenital CMV & Immunocompromised Host",
+  "q": "A newborn has microcephaly, periventricular calcifications, hepatosplenomegaly, and sensorineural hearing loss. Which pathogen is most likely?",
+  "options": {
+   "A": "Rubella virus",
+   "B": "Cytomegalovirus",
+   "C": "Toxoplasma gondii",
+   "D": "HSV-2"
+  },
+  "correct": "B",
+  "explanation": "Periventricular calcifications suggest CMV; Toxoplasma classically shows diffuse intracranial calcifications."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Cytomegalovirus (CMV): Congenital CMV & Immunocompromised Host",
+  "q": "A transplant recipient develops fever, leukopenia, and colitis. Biopsy shows large cells with intranuclear owl's-eye inclusions. What is the best treatment?",
+  "options": {
+   "A": "Fluconazole",
+   "B": "Oseltamivir",
+   "C": "Acyclovir",
+   "D": "Ganciclovir"
+  },
+  "correct": "D",
+  "explanation": "Ganciclovir treats CMV disease; acyclovir is not sufficiently active against CMV."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Cytomegalovirus (CMV): Congenital CMV & Immunocompromised Host",
+  "q": "An AIDS patient with CD4 count of 30/uL has painless vision loss and a pizza-pie fundus appearance. What is the diagnosis?",
+  "options": {
+   "A": "Candida endophthalmitis",
+   "B": "CMV retinitis",
+   "C": "Toxoplasma chorioretinitis",
+   "D": "HSV keratitis"
+  },
+  "correct": "B",
+  "explanation": "CMV retinitis occurs with CD4 below 50 and has a hemorrhagic, necrotic fundus appearance."
+ }
+]

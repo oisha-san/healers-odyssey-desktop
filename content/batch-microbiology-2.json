@@ -1,0 +1,691 @@
+[
+ {
+  "specialty": "Microbiology",
+  "topic": "Corynebacterium diphtheriae: Diphtheritic Membrane & Toxin",
+  "q": "A 6-year-old unvaccinated boy has sore throat, low-grade fever, and marked cervical lymphadenopathy with neck swelling. Examination shows a gray, adherent pharyngeal pseudomembrane that bleeds when scraped. Which culture medium is most useful for isolating the causative organism?",
+  "options": {
+   "A": "Thayer-Martin agar",
+   "B": "Potassium tellurite agar",
+   "C": "Bordet-Gengou agar",
+   "D": "Charcoal yeast extract agar"
+  },
+  "correct": "B",
+  "explanation": "Corynebacterium diphtheriae grows as black colonies on tellurite agar (also Loeffler medium). Thayer-Martin is for Neisseria, Bordet-Gengou for Bordetella, and charcoal yeast extract for Legionella."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Corynebacterium diphtheriae: Diphtheritic Membrane & Toxin",
+  "q": "Diphtheria toxin is encoded by a lysogenic beta-phage and causes tissue necrosis and myocarditis. Which molecular action best describes its mechanism?",
+  "options": {
+   "A": "ADP-ribosylation of elongation factor 2 inhibiting protein synthesis",
+   "B": "Removal of an adenine from 28S rRNA of the 60S ribosomal subunit",
+   "C": "ADP-ribosylation of the Gs protein increasing cAMP",
+   "D": "Cleavage of SNARE proteins blocking acetylcholine release"
+  },
+  "correct": "A",
+  "explanation": "Diphtheria toxin ADP-ribosylates EF-2, halting host protein synthesis. Shiga toxin cleaves 28S rRNA, cholera toxin modifies Gs, and botulinum toxin cleaves SNARE proteins."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Corynebacterium diphtheriae: Diphtheritic Membrane & Toxin",
+  "q": "A 5-year-old unimmunized child recently arrived from an endemic region has a bull neck and a gray pharyngeal membrane. Which is the most appropriate immediate management?",
+  "options": {
+   "A": "Penicillin alone, started only after culture confirmation",
+   "B": "Diphtheria toxoid booster alone",
+   "C": "Corticosteroids alone to reduce airway edema",
+   "D": "Diphtheria antitoxin plus penicillin or erythromycin, without waiting for culture"
+  },
+  "correct": "D",
+  "explanation": "Suspected respiratory diphtheria is treated at once with antitoxin (neutralizes unbound toxin) plus an antibiotic to eradicate the organism. Toxoid does not neutralize circulating toxin and antibiotics alone do not."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Listeria monocytogenes: Neonatal Meningitis & Immunocompromised Host",
+  "q": "A 5-day-old neonate has fever, lethargy, and a bulging fontanelle. The mother had a flu-like illness before delivery after eating unpasteurized soft cheese. CSF Gram stain shows gram-positive rods. Which feature characterizes the causative organism?",
+  "options": {
+   "A": "Metachromatic granules on Loeffler medium",
+   "B": "Spore formation and aerobic growth",
+   "C": "Beta-hemolysis with tumbling motility at room temperature",
+   "D": "Acid-fastness with a waxy cell wall"
+  },
+  "correct": "C",
+  "explanation": "Listeria monocytogenes is a beta-hemolytic, non-spore-forming gram-positive rod with tumbling motility at 25 C. Metachromatic granules suggest Corynebacterium and acid-fastness suggests mycobacteria."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Listeria monocytogenes: Neonatal Meningitis & Immunocompromised Host",
+  "q": "A 68-year-old man receiving prednisone and chemotherapy develops fever and neck stiffness. CSF shows neutrophilic pleocytosis and gram-positive rods. Which antibiotic should be added to the standard empiric regimen of ceftriaxone and vancomycin?",
+  "options": {
+   "A": "Cefepime",
+   "B": "Ampicillin",
+   "C": "Azithromycin",
+   "D": "Ciprofloxacin"
+  },
+  "correct": "B",
+  "explanation": "Listeria is intrinsically resistant to cephalosporins; ampicillin (with or without gentamicin) is the drug of choice and is added in the elderly and immunocompromised."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Listeria monocytogenes: Neonatal Meningitis & Immunocompromised Host",
+  "q": "Listeria monocytogenes can spread from cell to cell without re-exposure to extracellular antibodies. Which mechanism accounts for this?",
+  "options": {
+   "A": "ActA-mediated actin polymerization propelling bacteria into adjacent cells",
+   "B": "A polysaccharide capsule that blocks phagocytosis",
+   "C": "Secretion of IgA protease",
+   "D": "Inhibition of elongation factor 2 by an exotoxin"
+  },
+  "correct": "A",
+  "explanation": "After escaping the phagosome via listeriolysin O, Listeria uses ActA to assemble actin tails and spread directly between cells, which is why cell-mediated immunity is key for control."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mycobacterium tuberculosis: Primary & Reactivation TB",
+  "q": "A 55-year-old man has 2 months of cough, hemoptysis, night sweats, and weight loss. Chest x-ray shows a cavitary lesion in the right upper lobe apex. Which factor best explains the location of reactivation disease?",
+  "options": {
+   "A": "Dependent pulmonary blood flow",
+   "B": "Rich lymphatic drainage of the apex",
+   "C": "Poor mucociliary clearance in the upper lobe",
+   "D": "High regional oxygen tension"
+  },
+  "correct": "D",
+  "explanation": "M. tuberculosis is an obligate aerobe, so reactivation (Simon foci) favors the apices where oxygen tension is highest."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mycobacterium tuberculosis: Primary & Reactivation TB",
+  "q": "A 30-year-old healthcare worker from a low-incidence country has a positive interferon-gamma release assay. He is asymptomatic, HIV-negative, and has a normal chest x-ray. Which is the most appropriate management?",
+  "options": {
+   "A": "Isoniazid, rifampin, pyrazinamide, and ethambutol for 2 months then continuation therapy",
+   "B": "Observation with annual chest x-ray only",
+   "C": "Rifampin daily for 4 months",
+   "D": "BCG vaccination"
+  },
+  "correct": "C",
+  "explanation": "This is latent TB infection; treatment (for example rifampin for 4 months) prevents progression. Four-drug therapy is for active disease and BCG is not used for treatment."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mycobacterium tuberculosis: Primary & Reactivation TB",
+  "q": "A 45-year-old woman with rheumatoid arthritis starts infliximab and 4 months later develops reactivation pulmonary TB. Which mechanism best explains this?",
+  "options": {
+   "A": "Depletion of B cells and antibody production",
+   "B": "Loss of TNF-alpha needed to maintain granuloma integrity",
+   "C": "Inhibition of the classical complement pathway",
+   "D": "Deficiency of secretory IgA"
+  },
+  "correct": "B",
+  "explanation": "TNF-alpha is required for formation and maintenance of granulomas that wall off M. tuberculosis; anti-TNF therapy predisposes to reactivation."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mycobacterium leprae: Tuberculoid vs Lepromatous Leprosy",
+  "q": "A 38-year-old man has a few well-demarcated, hypopigmented, anesthetic plaques with thickened regional nerves. Skin biopsy shows granulomas with very few acid-fast bacilli, and the lepromin skin test is positive. Which immune response characterizes this form of leprosy?",
+  "options": {
+   "A": "Strong Th1 response with IL-2 and IFN-gamma",
+   "B": "Predominant Th2 response with IL-4 and IL-10",
+   "C": "Predominant antibody response with immune complex deposition",
+   "D": "Absent T-cell response due to HIV infection"
+  },
+  "correct": "A",
+  "explanation": "Tuberculoid leprosy reflects a strong Th1 cell-mediated response that contains the bacilli; lepromatous disease has a Th2 response and anergy."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mycobacterium leprae: Tuberculoid vs Lepromatous Leprosy",
+  "q": "A 45-year-old man has diffuse nodular skin thickening, loss of lateral eyebrows, and a leonine facies. Skin smears show abundant acid-fast bacilli. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Dapsone alone",
+   "B": "Isoniazid and ethambutol",
+   "C": "Rifampin alone",
+   "D": "Rifampin, dapsone, and clofazimine"
+  },
+  "correct": "D",
+  "explanation": "Multibacillary (lepromatous) leprosy requires multidrug therapy with rifampin, dapsone, and clofazimine to prevent resistance."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mycobacterium leprae: Tuberculoid vs Lepromatous Leprosy",
+  "q": "A 40-year-old immigrant has hypoesthetic skin patches on the ears, nose, and distal extremities, with sparing of the warm axillae and groin. Which property of Mycobacterium leprae best explains this distribution?",
+  "options": {
+   "A": "Tropism for T lymphocytes",
+   "B": "Production of a neurotoxin",
+   "C": "Optimal growth at cooler temperatures",
+   "D": "Intracellular growth only in hepatocytes"
+  },
+  "correct": "C",
+  "explanation": "M. leprae grows best at about 30-33 C, so it favors cooler body sites such as skin, superficial nerves, and the upper respiratory tract."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Nontuberculous Mycobacteria (NTM): MAC, M. marinum, M. kansasii",
+  "q": "A 34-year-old man with advanced HIV (CD4 count 20/mm3) has fever, night sweats, diarrhea, hepatosplenomegaly, and anemia. Blood cultures grow acid-fast bacilli. Which regimen is most appropriate?",
+  "options": {
+   "A": "Isoniazid plus pyridoxine",
+   "B": "Clarithromycin plus ethambutol",
+   "C": "Trimethoprim-sulfamethoxazole",
+   "D": "Fluconazole plus flucytosine"
+  },
+  "correct": "B",
+  "explanation": "Disseminated Mycobacterium avium complex is treated with a macrolide plus ethambutol (with or without rifabutin) alongside ART."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Nontuberculous Mycobacteria (NTM): MAC, M. marinum, M. kansasii",
+  "q": "A 35-year-old woman who cleans her home aquarium develops violaceous nodules ascending along her forearm after a hand abrasion. Biopsy shows granulomas with acid-fast bacilli. Which organism is most likely?",
+  "options": {
+   "A": "Mycobacterium marinum",
+   "B": "Mycobacterium kansasii",
+   "C": "Mycobacterium avium complex",
+   "D": "Mycobacterium leprae"
+  },
+  "correct": "A",
+  "explanation": "M. marinum causes 'fish tank granuloma' after skin trauma in water, growing best at cooler temperatures with nodular lymphangitic spread."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Nontuberculous Mycobacteria (NTM): MAC, M. marinum, M. kansasii",
+  "q": "A 55-year-old man with COPD has chronic cough and an upper-lobe cavity resembling tuberculosis on imaging. Sputum shows acid-fast bacilli whose colonies turn yellow only after light exposure. Which organism is most likely?",
+  "options": {
+   "A": "Mycobacterium avium complex",
+   "B": "Mycobacterium fortuitum",
+   "C": "Mycobacterium tuberculosis",
+   "D": "Mycobacterium kansasii"
+  },
+  "correct": "D",
+  "explanation": "M. kansasii is a photochromogen that causes TB-like cavitary lung disease in patients with underlying lung disease. M. tuberculosis colonies are non-pigmented."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Neisseria meningitidis: Bacterial Meningitis & Waterhouse-Friderichsen",
+  "q": "A 17-year-old has fever, petechial-purpuric rash, and hypotension, and dies within hours; autopsy shows bilateral adrenal hemorrhage. Which bacterial component is most responsible for the shock and DIC?",
+  "options": {
+   "A": "IgA protease",
+   "B": "Pili mediating attachment",
+   "C": "Lipooligosaccharide endotoxin",
+   "D": "Exotoxin inhibiting EF-2"
+  },
+  "correct": "C",
+  "explanation": "Meningococcal LOS endotoxin triggers massive cytokine release causing septic shock, DIC, and adrenal hemorrhage (Waterhouse-Friderichsen syndrome)."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Neisseria meningitidis: Bacterial Meningitis & Waterhouse-Friderichsen",
+  "q": "A college freshman is hospitalized with meningococcal meningitis. His roommate is well. Which is the best step for the roommate?",
+  "options": {
+   "A": "Prophylactic oral penicillin V",
+   "B": "Prophylactic rifampin",
+   "C": "Doxycycline",
+   "D": "Vancomycin"
+  },
+  "correct": "B",
+  "explanation": "Close contacts receive chemoprophylaxis (rifampin, ciprofloxacin, or ceftriaxone). Penicillin does not reliably eradicate nasopharyngeal carriage."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Neisseria meningitidis: Bacterial Meningitis & Waterhouse-Friderichsen",
+  "q": "A 19-year-old has his second episode of meningococcal meningitis. Which immune deficiency is most likely?",
+  "options": {
+   "A": "Terminal complement component (C5-C9) deficiency",
+   "B": "C1 esterase inhibitor deficiency",
+   "C": "Decay-accelerating factor deficiency",
+   "D": "Selective IgA deficiency"
+  },
+  "correct": "A",
+  "explanation": "Deficiency of C5-C9 (membrane attack complex) causes recurrent Neisseria infections. C1 esterase inhibitor deficiency causes hereditary angioedema and DAF deficiency causes PNH."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Neisseria gonorrhoeae: Urethritis, Cervicitis & Disseminated Infection",
+  "q": "A 22-year-old man has dysuria and purulent urethral discharge. Gram stain shows intracellular gram-negative diplococci. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Ciprofloxacin orally",
+   "B": "Penicillin G intramuscularly",
+   "C": "Azithromycin alone",
+   "D": "Ceftriaxone intramuscularly"
+  },
+  "correct": "D",
+  "explanation": "Ceftriaxone IM is the recommended treatment for gonorrhea given widespread resistance to fluoroquinolones and penicillin."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Neisseria gonorrhoeae: Urethritis, Cervicitis & Disseminated Infection",
+  "q": "A 24-year-old sexually active woman has migratory polyarthralgia, tenosynovitis of the wrist, and a few vesiculopustular skin lesions with low-grade fever. Which diagnosis is most likely?",
+  "options": {
+   "A": "Acute rheumatic fever",
+   "B": "Reactive arthritis",
+   "C": "Disseminated gonococcal infection",
+   "D": "Lyme arthritis"
+  },
+  "correct": "C",
+  "explanation": "The arthritis-dermatitis syndrome of tenosynovitis, migratory arthralgia, and pustular skin lesions is typical of disseminated gonococcal infection."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Neisseria gonorrhoeae: Urethritis, Cervicitis & Disseminated Infection",
+  "q": "Why has no effective vaccine against Neisseria gonorrhoeae been developed?",
+  "options": {
+   "A": "A polysaccharide capsule that is poorly immunogenic",
+   "B": "Antigenic variation of pilin and Opa proteins",
+   "C": "Absence of surface antigens",
+   "D": "Exclusively intracellular life without extracellular phase"
+  },
+  "correct": "B",
+  "explanation": "Gonococci undergo extensive antigenic variation of pili and Opa proteins, and reinfection does not confer lasting immunity."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Escherichia coli: ETEC, EPEC, EHEC (O157:H7), EIEC Pathotypes",
+  "q": "A 5-year-old has bloody diarrhea without fever after eating an undercooked hamburger. Which stool culture finding identifies the likely pathogen?",
+  "options": {
+   "A": "Colorless colonies on sorbitol-MacConkey agar",
+   "B": "Pink colonies on sorbitol-MacConkey agar",
+   "C": "Black colonies on tellurite agar",
+   "D": "Yellow colonies on TCBS agar"
+  },
+  "correct": "A",
+  "explanation": "EHEC O157:H7 does not ferment sorbitol and forms colorless colonies on sorbitol-MacConkey agar."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Escherichia coli: ETEC, EPEC, EHEC (O157:H7), EIEC Pathotypes",
+  "q": "A 4-year-old with EHEC infection has bloody diarrhea for 1 day and is hemodynamically stable. Which is the best management?",
+  "options": {
+   "A": "Ciprofloxacin",
+   "B": "Loperamide",
+   "C": "Trimethoprim-sulfamethoxazole",
+   "D": "Supportive care with hydration"
+  },
+  "correct": "D",
+  "explanation": "Antibiotics and antimotility agents increase the risk of hemolytic uremic syndrome in EHEC infection. Management is supportive."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Escherichia coli: ETEC, EPEC, EHEC (O157:H7), EIEC Pathotypes",
+  "q": "A traveler to Mexico develops profuse watery diarrhea without blood or fever. Which toxin action is responsible?",
+  "options": {
+   "A": "Inactivation of elongation factor 2",
+   "B": "Removal of adenine from 28S rRNA",
+   "C": "ADP-ribosylation of Gs protein raising cAMP",
+   "D": "Cleavage of SNARE proteins"
+  },
+  "correct": "C",
+  "explanation": "ETEC heat-labile toxin activates adenylate cyclase through Gs ADP-ribosylation (heat-stable toxin raises cGMP). The other mechanisms are diphtheria, Shiga, and botulinum toxins."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Shigella species: Dysentery & Invasive Colitis",
+  "q": "A 3-year-old in daycare has fever, tenesmus, and small-volume bloody mucoid stools with fecal leukocytes. Which laboratory features describe the likely organism?",
+  "options": {
+   "A": "Lactose fermenter, indole positive",
+   "B": "Non-lactose fermenter, non-motile, H2S negative",
+   "C": "Non-lactose fermenter, motile, H2S positive",
+   "D": "Oxidase-positive curved rod growing at 42 C"
+  },
+  "correct": "B",
+  "explanation": "Shigella is a non-lactose-fermenting, non-motile, H2S-negative organism; Salmonella is motile and H2S positive."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Shigella species: Dysentery & Invasive Colitis",
+  "q": "A 28-year-old HLA-B27-positive man develops urethritis, conjunctivitis, and asymmetric arthritis 3 weeks after an episode of bloody diarrhea from Shigella. Which diagnosis is most likely?",
+  "options": {
+   "A": "Reactive arthritis",
+   "B": "Guillain-Barre syndrome",
+   "C": "Disseminated gonococcal infection",
+   "D": "Acute rheumatic fever"
+  },
+  "correct": "A",
+  "explanation": "Reactive arthritis (urethritis, uveitis/conjunctivitis, arthritis) follows enteric infections such as Shigella and is associated with HLA-B27."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Shigella species: Dysentery & Invasive Colitis",
+  "q": "A 30-year-old man has severe shigellosis with fever and bloody diarrhea. Which empiric antibiotic is appropriate?",
+  "options": {
+   "A": "Oral vancomycin",
+   "B": "Metronidazole",
+   "C": "Loperamide",
+   "D": "Azithromycin"
+  },
+  "correct": "D",
+  "explanation": "Azithromycin (or a fluoroquinolone or ceftriaxone) is used for severe shigellosis. Vancomycin and metronidazole lack activity, and loperamide is an antimotility agent that is avoided."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Salmonella typhi: Typhoid Fever & Rose Spots",
+  "q": "A traveler returning from India has 10 days of stepwise rising fever, constipation, splenomegaly, faint salmon-colored truncal macules, and a pulse of 66/min despite fever of 40 C. Which organism is most likely?",
+  "options": {
+   "A": "Shigella sonnei",
+   "B": "Campylobacter jejuni",
+   "C": "Salmonella enterica serotype Typhi",
+   "D": "Yersinia enterocolitica"
+  },
+  "correct": "C",
+  "explanation": "Typhoid fever features relative bradycardia, rose spots, and constipation; the cause is Salmonella Typhi."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Salmonella typhi: Typhoid Fever & Rose Spots",
+  "q": "After recovering from typhoid fever, a food handler continues to shed Salmonella Typhi in stool for a year. Where does chronic carriage most likely occur?",
+  "options": {
+   "A": "Spleen",
+   "B": "Gallbladder",
+   "C": "Colonic crypts",
+   "D": "Appendix"
+  },
+  "correct": "B",
+  "explanation": "S. Typhi can persist in the gallbladder (especially with gallstones), causing chronic carriage."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Salmonella typhi: Typhoid Fever & Rose Spots",
+  "q": "In the third week of untreated typhoid fever, a patient develops sudden severe abdominal pain with a rigid abdomen and free air on x-ray. Which is the most likely cause?",
+  "options": {
+   "A": "Perforation of necrotic Peyer patches in the terminal ileum",
+   "B": "Perforated duodenal ulcer from H. pylori",
+   "C": "Toxic megacolon",
+   "D": "Appendiceal rupture"
+  },
+  "correct": "A",
+  "explanation": "Salmonella Typhi invades and necroses Peyer patches in the terminal ileum, leading to hemorrhage or perforation in the late phase."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Salmonella non-typhi: Gastroenteritis & Bacteremia",
+  "q": "A 25-year-old otherwise healthy man has fever and diarrhea starting 12 hours after eating undercooked eggs. Stool culture grows Salmonella enteritidis. Which is the best management?",
+  "options": {
+   "A": "Ciprofloxacin for 14 days",
+   "B": "Ceftriaxone intravenously",
+   "C": "Loperamide and observation",
+   "D": "Oral rehydration and supportive care"
+  },
+  "correct": "D",
+  "explanation": "Uncomplicated non-typhoidal Salmonella gastroenteritis is self-limited; antibiotics can prolong carriage and are reserved for the very young, elderly, or immunocompromised."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Salmonella non-typhi: Gastroenteritis & Bacteremia",
+  "q": "A 3-year-old with watery diarrhea and fever has a pet turtle at home. Stool culture shows a motile gram-negative rod. Which laboratory feature is most consistent with the organism?",
+  "options": {
+   "A": "Lactose fermenter producing a metallic sheen",
+   "B": "Non-motile, no H2S",
+   "C": "Non-lactose fermenter producing H2S",
+   "D": "Oxidase positive with grape-like odor"
+  },
+  "correct": "C",
+  "explanation": "Salmonella is a motile non-lactose fermenter producing H2S, associated with reptile exposure, poultry, and eggs."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Salmonella non-typhi: Gastroenteritis & Bacteremia",
+  "q": "A 72-year-old man with a known abdominal aortic aneurysm has Salmonella bacteremia after gastroenteritis. Which complication is most worrisome?",
+  "options": {
+   "A": "Hemolytic uremic syndrome",
+   "B": "Infected (mycotic) aortic aneurysm",
+   "C": "Toxic megacolon",
+   "D": "Reactive hepatitis"
+  },
+  "correct": "B",
+  "explanation": "Salmonella bacteremia can seed atherosclerotic plaques and aneurysms, causing endovascular infection that needs surgical and prolonged antibiotic therapy."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Vibrio cholerae: Rice-Water Stools & Cholera Toxin",
+  "q": "A 30-year-old survivor of a flood has profuse painless rice-water stools (several liters/day), sunken eyes, and hypotension. Which is the most important initial management?",
+  "options": {
+   "A": "Aggressive fluid and electrolyte replacement",
+   "B": "Doxycycline alone",
+   "C": "Loperamide",
+   "D": "Ciprofloxacin alone"
+  },
+  "correct": "A",
+  "explanation": "Cholera mortality results from volume depletion; rapid rehydration is the cornerstone, and antibiotics are only adjunctive."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Vibrio cholerae: Rice-Water Stools & Cholera Toxin",
+  "q": "Stool from a patient with suspected cholera is plated. Which medium selects for the organism and yields yellow colonies?",
+  "options": {
+   "A": "Thayer-Martin agar",
+   "B": "Eaton agar",
+   "C": "Bordet-Gengou agar",
+   "D": "TCBS agar"
+  },
+  "correct": "D",
+  "explanation": "Vibrio cholerae grows on thiosulfate-citrate-bile salts-sucrose agar as yellow sucrose-fermenting colonies."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Campylobacter jejuni: Diarrhea & Guillain-Barré Association",
+  "q": "A 25-year-old has bloody diarrhea after eating undercooked chicken. Which culture conditions best isolate the likely organism?",
+  "options": {
+   "A": "Strict anaerobic conditions at 37 C",
+   "B": "Aerobic conditions at 25 C",
+   "C": "Microaerophilic atmosphere at 42 C",
+   "D": "Increased CO2 on chocolate agar at 37 C"
+  },
+  "correct": "C",
+  "explanation": "Campylobacter jejuni is a curved, oxidase-positive rod that is microaerophilic and grows best at 42 C."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Campylobacter jejuni: Diarrhea & Guillain-Barré Association",
+  "q": "A 30-year-old develops ascending symmetric weakness and areflexia 2 weeks after a diarrheal illness from Campylobacter jejuni. Which mechanism underlies this complication?",
+  "options": {
+   "A": "Direct invasion of motor neurons",
+   "B": "Molecular mimicry between bacterial lipooligosaccharide and neural gangliosides",
+   "C": "Immune complex deposition in glomeruli",
+   "D": "Superantigen-mediated T cell activation"
+  },
+  "correct": "B",
+  "explanation": "Antibodies against C. jejuni LOS cross-react with peripheral nerve gangliosides (molecular mimicry), causing Guillain-Barre syndrome."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Campylobacter jejuni: Diarrhea & Guillain-Barré Association",
+  "q": "A 35-year-old has had fever and bloody diarrhea from culture-proven Campylobacter jejuni for 9 days, with worsening symptoms. Which antibiotic is the most appropriate choice?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Ampicillin",
+   "C": "Oral vancomycin",
+   "D": "Ciprofloxacin"
+  },
+  "correct": "A",
+  "explanation": "Macrolides are preferred for severe or prolonged campylobacteriosis; fluoroquinolone resistance is common."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Helicobacter pylori: Peptic Ulcer Disease & MALT Lymphoma",
+  "q": "A 45-year-old man has epigastric pain that improves with meals. Which noninvasive test best confirms active H. pylori infection before treatment?",
+  "options": {
+   "A": "Serum IgG antibody titer",
+   "B": "Serum gastrin level",
+   "C": "Barium swallow",
+   "D": "Urea breath test"
+  },
+  "correct": "D",
+  "explanation": "The urea breath test (or stool antigen) detects active infection by urease activity. Serum antibodies cannot distinguish active from past infection."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Helicobacter pylori: Peptic Ulcer Disease & MALT Lymphoma",
+  "q": "A 50-year-old with biopsy-proven H. pylori-associated duodenal ulcer is treatment-naive. Which regimen is most appropriate?",
+  "options": {
+   "A": "PPI alone for 8 weeks",
+   "B": "Amoxicillin alone for 14 days",
+   "C": "PPI, bismuth, tetracycline, and metronidazole for 14 days",
+   "D": "H2-blocker plus sucralfate"
+  },
+  "correct": "C",
+  "explanation": "Bismuth quadruple therapy is a recommended first-line regimen. Acid suppression alone does not eradicate the organism and monotherapy fails."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Helicobacter pylori: Peptic Ulcer Disease & MALT Lymphoma",
+  "q": "A 60-year-old with chronic H. pylori gastritis has a low-grade gastric marginal zone B-cell lymphoma (MALT) confined to the mucosa. Which is the best initial management?",
+  "options": {
+   "A": "R-CHOP chemotherapy",
+   "B": "H. pylori eradication therapy",
+   "C": "Total gastrectomy",
+   "D": "Abdominal radiation first"
+  },
+  "correct": "B",
+  "explanation": "Early-stage H. pylori-positive gastric MALT lymphoma often regresses with eradication therapy alone."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Pseudomonas aeruginosa: Hospital-Acquired Infections & Cystic Fibrosis",
+  "q": "A 20-year-old with cystic fibrosis has chronic cough. Sputum culture shows mucoid colonies of an oxidase-positive gram-negative rod with blue-green pigment. Which factor produces the mucoid phenotype?",
+  "options": {
+   "A": "Alginate",
+   "B": "Exotoxin A",
+   "C": "Pyocyanin",
+   "D": "Lipopolysaccharide"
+  },
+  "correct": "A",
+  "explanation": "Pseudomonas in CF overproduces alginate, forming a mucoid biofilm that resists phagocytosis and antibiotics."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Pseudomonas aeruginosa: Hospital-Acquired Infections & Cystic Fibrosis",
+  "q": "A burn patient has a wound with blue-green pus and a sweet grape-like odor. Cultures grow Pseudomonas aeruginosa. Which antibiotic is appropriate?",
+  "options": {
+   "A": "Ceftriaxone",
+   "B": "Ampicillin",
+   "C": "Vancomycin",
+   "D": "Piperacillin-tazobactam"
+  },
+  "correct": "D",
+  "explanation": "Piperacillin-tazobactam has antipseudomonal activity. Ceftriaxone and ampicillin lack reliable activity and vancomycin covers gram-positives only."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Pseudomonas aeruginosa: Hospital-Acquired Infections & Cystic Fibrosis",
+  "q": "A 55-year-old with neutropenia from leukemia has fever and a painless black necrotic skin lesion with surrounding erythema. Blood cultures grow an oxidase-positive gram-negative rod. Which diagnosis fits?",
+  "options": {
+   "A": "Cutaneous anthrax",
+   "B": "Erysipelas due to group A streptococcus",
+   "C": "Ecthyma gangrenosum due to Pseudomonas aeruginosa",
+   "D": "Cellulitis due to Staphylococcus aureus"
+  },
+  "correct": "C",
+  "explanation": "Ecthyma gangrenosum is a vasculitic necrotic lesion typical of Pseudomonas bacteremia in neutropenic patients."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Klebsiella pneumoniae: Currant Jelly Sputum & ESBL/CRE Strains",
+  "q": "A 58-year-old alcoholic man has fever and thick, bloody sputum with an upper-lobe consolidation and cavitation. Sputum culture grows large mucoid lactose-fermenting colonies. Which virulence factor accounts for the mucoid appearance?",
+  "options": {
+   "A": "Exotoxin A",
+   "B": "Polysaccharide capsule",
+   "C": "Urease",
+   "D": "Protein A"
+  },
+  "correct": "B",
+  "explanation": "Klebsiella pneumoniae has a large polysaccharide capsule that gives mucoid colonies and 'currant jelly' sputum."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Klebsiella pneumoniae: Currant Jelly Sputum & ESBL/CRE Strains",
+  "q": "A 70-year-old woman has urosepsis; urine culture grows Klebsiella pneumoniae producing an extended-spectrum beta-lactamase (ESBL). Which antibiotic is the best treatment?",
+  "options": {
+   "A": "Meropenem",
+   "B": "Ceftriaxone",
+   "C": "Cefepime",
+   "D": "Ampicillin-sulbactam"
+  },
+  "correct": "A",
+  "explanation": "ESBL producers hydrolyze most cephalosporins; carbapenems are the treatment of choice for serious infection."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Klebsiella pneumoniae: Currant Jelly Sputum & ESBL/CRE Strains",
+  "q": "An ICU patient has Klebsiella bacteremia resistant to all beta-lactams including meropenem. Which mechanism is most likely?",
+  "options": {
+   "A": "Altered penicillin-binding protein PBP2a",
+   "B": "D-alanyl-D-lactate peptidoglycan precursors",
+   "C": "Ribosomal methylation by erm genes",
+   "D": "KPC carbapenemase production"
+  },
+  "correct": "D",
+  "explanation": "KPC carbapenemase hydrolyzes carbapenems in CRE. PBP2a causes MRSA and D-Ala-D-Lac causes VRE."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterobacter, Serratia & Proteus: Nosocomial Pathogens",
+  "q": "A 62-year-old man has recurrent urinary tract infections, staghorn calculi, and urine pH of 8.2. Culture shows a swarming motile gram-negative rod. Which organism is most likely?",
+  "options": {
+   "A": "Escherichia coli",
+   "B": "Klebsiella pneumoniae",
+   "C": "Proteus mirabilis",
+   "D": "Pseudomonas aeruginosa"
+  },
+  "correct": "C",
+  "explanation": "Proteus produces urease, alkalinizing urine and promoting struvite stones; it also shows swarming motility."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterobacter, Serratia & Proteus: Nosocomial Pathogens",
+  "q": "A hospitalized patient on a ventilator has pneumonia. Cultures from contaminated respiratory equipment grow gram-negative rods with red-pigmented colonies. Which organism is most likely?",
+  "options": {
+   "A": "Proteus vulgaris",
+   "B": "Serratia marcescens",
+   "C": "Klebsiella pneumoniae",
+   "D": "Escherichia coli"
+  },
+  "correct": "B",
+  "explanation": "Serratia marcescens produces a red pigment (prodigiosin) and is a nosocomial pathogen of the respiratory and urinary tracts."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterobacter, Serratia & Proteus: Nosocomial Pathogens",
+  "q": "A patient with Enterobacter cloacae bacteremia improves on ceftriaxone but relapses with resistance on therapy. Which antibiotic is the best alternative?",
+  "options": {
+   "A": "Cefepime",
+   "B": "Ceftriaxone",
+   "C": "Cefazolin",
+   "D": "Ampicillin"
+  },
+  "correct": "A",
+  "explanation": "Enterobacter has inducible chromosomal AmpC beta-lactamase that can be derepressed during third-generation cephalosporin therapy; cefepime is stable to AmpC."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacteroides fragilis: Polymicrobial Abscesses",
+  "q": "A 40-year-old develops a liver abscess after colon perforation. Pus Gram stain shows gram-negative bacilli, but aerobic cultures are sterile. Which organism is most likely?",
+  "options": {
+   "A": "Pseudomonas aeruginosa",
+   "B": "Escherichia coli",
+   "C": "Klebsiella pneumoniae",
+   "D": "Bacteroides fragilis"
+  },
+  "correct": "D",
+  "explanation": "B. fragilis is an obligate anaerobe and the most common anaerobe of colonic flora, explaining no aerobic growth."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacteroides fragilis: Polymicrobial Abscesses",
+  "q": "Which virulence factor of Bacteroides fragilis is most important for abscess formation?",
+  "options": {
+   "A": "Exotoxin A",
+   "B": "Spore formation",
+   "C": "Polysaccharide capsule",
+   "D": "Urease"
+  },
+  "correct": "C",
+  "explanation": "The B. fragilis capsule promotes abscess formation and resists phagocytosis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Bacteroides fragilis: Polymicrobial Abscesses",
+  "q": "A patient with a post-appendectomy intra-abdominal abscess receives gentamicin and ceftriaxone but fails to improve. Which agent should be added to cover the likely resistant anaerobe?",
+  "options": {
+   "A": "Trimethoprim-sulfamethoxazole",
+   "B": "Metronidazole",
+   "C": "Ciprofloxacin",
+   "D": "Vancomycin"
+  },
+  "correct": "B",
+  "explanation": "Metronidazole covers B. fragilis. Aminoglycosides need oxygen-dependent uptake and are ineffective against anaerobes."
+ }
+]

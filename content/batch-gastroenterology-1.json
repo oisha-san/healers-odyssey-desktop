@@ -1,0 +1,730 @@
+[
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Motility: Achalasia, Diffuse Spasm & Ineffective Motility",
+  "q": "A 35-year-old woman has 8 months of progressive dysphagia to both solids and liquids, regurgitation of undigested food, and 6 kg weight loss. Barium swallow shows a dilated esophagus with a bird's beak narrowing. Which esophageal manometry finding is expected?",
+  "options": {
+   "A": "Incomplete LES relaxation with absent peristalsis",
+   "B": "Normal LES relaxation with intermittent simultaneous contractions",
+   "C": "Low LES resting pressure with preserved distal peristalsis",
+   "D": "Normal LES pressure with isolated high-amplitude peristaltic contractions"
+  },
+  "correct": "A",
+  "explanation": "Achalasia is defined manometrically by incomplete LES relaxation with aperistalsis of the esophageal body. Simultaneous contractions with normal LES relaxation suggest diffuse spasm."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Motility: Achalasia, Diffuse Spasm & Ineffective Motility",
+  "q": "Primary achalasia results from degeneration of which of the following structures?",
+  "options": {
+   "A": "Excitatory cholinergic neurons of the myenteric plexus",
+   "B": "Ganglion cells of the submucosal plexus",
+   "C": "Interstitial cells of Cajal in the gastric antrum",
+   "D": "Inhibitory neurons (nitric oxide and VIP) of the myenteric plexus"
+  },
+  "correct": "D",
+  "explanation": "Loss of inhibitory myenteric neurons that release NO and VIP prevents LES relaxation and distal peristalsis. Absent submucosal ganglion cells characterize Hirschsprung disease, not achalasia."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Motility: Achalasia, Diffuse Spasm & Ineffective Motility",
+  "q": "A 55-year-old woman has episodic chest pain and dysphagia to both solids and liquids, often triggered by very hot or cold drinks. Cardiac evaluation is normal. Barium swallow shows a corkscrew esophagus. Which medication is most appropriate?",
+  "options": {
+   "A": "Metoprolol",
+   "B": "Sucralfate",
+   "C": "Diltiazem",
+   "D": "Ondansetron"
+  },
+  "correct": "C",
+  "explanation": "Diffuse esophageal spasm is treated with smooth muscle relaxants such as calcium channel blockers (or nitrates). Beta-blockers do not relax esophageal smooth muscle and sucralfate and ondansetron have no role."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "GERD: Los Angeles Classification & Refractory Management",
+  "q": "A 44-year-old man undergoes EGD for heartburn. A 8-mm mucosal break is seen on the crest of one fold, and it does not extend between the tops of two mucosal folds. What is the Los Angeles grade?",
+  "options": {
+   "A": "Grade A",
+   "B": "Grade B",
+   "C": "Grade C",
+   "D": "Grade D"
+  },
+  "correct": "B",
+  "explanation": "LA grade A breaks are 5 mm or less; grade B breaks are longer than 5 mm but do not extend between the tops of two folds. Grade C breaks are continuous between two or more folds involving less than 75% of the circumference."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "GERD: Los Angeles Classification & Refractory Management",
+  "q": "A 45-year-old man has persistent heartburn despite 8 weeks of twice-daily PPI taken correctly before meals. He has no alarm symptoms and EGD is normal. What is the most appropriate next step?",
+  "options": {
+   "A": "Ambulatory pH-impedance monitoring off PPI",
+   "B": "Laparoscopic Nissen fundoplication",
+   "C": "Add a bedtime H2 blocker and continue observing",
+   "D": "Repeat EGD with random biopsies in 6 months"
+  },
+  "correct": "A",
+  "explanation": "Refractory symptoms with a normal EGD require objective reflux testing to confirm GERD before escalating therapy or surgery. Antireflux surgery should follow only documented pathologic reflux."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "GERD: Los Angeles Classification & Refractory Management",
+  "q": "A 52-year-old man has LA grade C esophagitis on his first EGD and is started on a PPI. What should be done after 8 weeks of therapy?",
+  "options": {
+   "A": "No further endoscopy is needed if symptoms resolve",
+   "B": "Perform 24-hour pH monitoring",
+   "C": "Start prophylactic fundoplication",
+   "D": "Repeat EGD to confirm healing and exclude Barrett's esophagus"
+  },
+  "correct": "D",
+  "explanation": "Severe (LA grade C/D) esophagitis can obscure underlying Barrett's esophagus, so repeat EGD after healing on PPI is recommended. Symptom resolution alone does not exclude it."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Barrett's Esophagus: Surveillance Protocol & Ablation",
+  "q": "A 58-year-old white man with long-standing GERD has a 6-cm segment of nondysplastic Barrett's esophagus confirmed by biopsy. What is the recommended surveillance interval for EGD?",
+  "options": {
+   "A": "Every 6 months",
+   "B": "Every year",
+   "C": "Every 3 years",
+   "D": "Every 10 years"
+  },
+  "correct": "C",
+  "explanation": "ACG guidance suggests surveillance every 3 years for nondysplastic segments of 3 cm or longer and every 5 years for shorter segments. More frequent intervals are reserved for dysplasia."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Barrett's Esophagus: Surveillance Protocol & Ablation",
+  "q": "A 60-year-old man with Barrett's esophagus has low-grade dysplasia confirmed by two expert GI pathologists. Which is the preferred management?",
+  "options": {
+   "A": "Esophagectomy",
+   "B": "Endoscopic eradication therapy with radiofrequency ablation",
+   "C": "Repeat surveillance EGD in 3 years",
+   "D": "Laparoscopic fundoplication alone"
+  },
+  "correct": "B",
+  "explanation": "Confirmed low-grade dysplasia is treated with endoscopic eradication, usually radiofrequency ablation, which lowers progression to cancer. Esophagectomy is excessive for this stage and fundoplication does not treat metaplasia."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Barrett's Esophagus: Surveillance Protocol & Ablation",
+  "q": "A patient undergoes radiofrequency ablation for Barrett's esophagus with high-grade dysplasia. Weeks later he develops progressive dysphagia to solids. What is the most likely cause?",
+  "options": {
+   "A": "Esophageal stricture",
+   "B": "Esophageal perforation",
+   "C": "Achalasia",
+   "D": "Esophageal candidiasis"
+  },
+  "correct": "A",
+  "explanation": "Stricture is the most common adverse event after ablation and is treated with endoscopic dilation. Perforation is rare and would present acutely with pain and sepsis."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Cancer: SCC vs Adenocarcinoma, Staging & Endoscopic Resection",
+  "q": "A 62-year-old man with heavy tobacco and alcohol use has 3 months of dysphagia and weight loss. EGD shows a mid-esophageal mass. Which histologic type is most likely?",
+  "options": {
+   "A": "Adenocarcinoma",
+   "B": "Small cell carcinoma",
+   "C": "Leiomyosarcoma",
+   "D": "Squamous cell carcinoma"
+  },
+  "correct": "D",
+  "explanation": "Tobacco and alcohol are the main risk factors for squamous cell carcinoma, which predominates in the proximal and mid esophagus. Adenocarcinoma arises in the distal esophagus from Barrett's esophagus."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Cancer: SCC vs Adenocarcinoma, Staging & Endoscopic Resection",
+  "q": "A patient has biopsy-proven esophageal adenocarcinoma. Which test is best for assessing depth of tumor invasion and regional lymph node involvement?",
+  "options": {
+   "A": "Barium esophagram",
+   "B": "Contrast-enhanced chest radiography",
+   "C": "Endoscopic ultrasound",
+   "D": "Abdominal ultrasound"
+  },
+  "correct": "C",
+  "explanation": "EUS is the most accurate modality for T and N staging. PET-CT and CT are used mainly for distant metastases."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Cancer: SCC vs Adenocarcinoma, Staging & Endoscopic Resection",
+  "q": "A 60-year-old man with Barrett's esophagus has a 1.5-cm well-differentiated adenocarcinoma confined to the mucosa without lymphovascular invasion. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Ivor Lewis esophagectomy",
+   "B": "Endoscopic mucosal resection with ablation of residual Barrett's",
+   "C": "Definitive chemoradiation",
+   "D": "Esophageal stent placement"
+  },
+  "correct": "B",
+  "explanation": "Intramucosal (T1a) lesions with favorable histology have a very low risk of nodal spread and are treated endoscopically. Esophagectomy is reserved for deeper invasion or unfavorable features."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Eosinophilic Esophagitis: Rings, Furrows & Steroid Treatment",
+  "q": "A 24-year-old man with asthma and eczema has recurrent solid-food impaction. EGD shows concentric rings and linear furrows. Which biopsy finding confirms the diagnosis?",
+  "options": {
+   "A": "15 or more eosinophils per high-power field",
+   "B": "Intraepithelial neutrophils with ulceration",
+   "C": "Multinucleated giant cells with intranuclear inclusions",
+   "D": "Intestinal metaplasia with goblet cells"
+  },
+  "correct": "A",
+  "explanation": "Eosinophilic esophagitis requires symptoms plus 15 or more eosinophils per hpf on biopsy. Goblet cell metaplasia indicates Barrett's esophagus."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Eosinophilic Esophagitis: Rings, Furrows & Steroid Treatment",
+  "q": "A 30-year-old man with eosinophilic esophagitis still has 40 eosinophils/hpf after 8 weeks of PPI therapy. Which is the most appropriate next treatment?",
+  "options": {
+   "A": "Long-term oral prednisone",
+   "B": "Laparoscopic fundoplication",
+   "C": "Botulinum toxin injection",
+   "D": "Swallowed topical fluticasone or budesonide"
+  },
+  "correct": "D",
+  "explanation": "Swallowed topical corticosteroids are effective first-line therapy for eosinophilic esophagitis with minimal systemic effects. Long-term systemic steroids are avoided because of toxicity."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Eosinophilic Esophagitis: Rings, Furrows & Steroid Treatment",
+  "q": "A man with eosinophilic esophagitis taking swallowed fluticasone develops odynophagia, and EGD shows white adherent plaques. What is the most likely cause?",
+  "options": {
+   "A": "Herpes simplex esophagitis",
+   "B": "Pill esophagitis",
+   "C": "Candida esophagitis",
+   "D": "Esophageal squamous cell carcinoma"
+  },
+  "correct": "C",
+  "explanation": "Topical steroids commonly cause Candida esophagitis, seen as white plaques, and it is treated with fluconazole. HSV causes punched-out ulcers."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Mallory-Weiss Tear & Boerhaave Syndrome",
+  "q": "A 40-year-old man with a weekend alcohol binge has repeated retching followed by hematemesis. He is hemodynamically stable with no chest pain. What is the most likely diagnosis?",
+  "options": {
+   "A": "Boerhaave syndrome",
+   "B": "Mallory-Weiss tear",
+   "C": "Esophageal varices",
+   "D": "Zenker diverticulum"
+  },
+  "correct": "B",
+  "explanation": "Hematemesis after forceful retching points to a mucosal laceration at the gastroesophageal junction, a Mallory-Weiss tear. Boerhaave syndrome presents with severe chest pain and shock."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Mallory-Weiss Tear & Boerhaave Syndrome",
+  "q": "A 55-year-old man develops severe retrosternal pain and subcutaneous emphysema in the neck after violent vomiting. Chest radiograph shows a left pleural effusion. Which test is most appropriate to confirm the diagnosis?",
+  "options": {
+   "A": "Water-soluble contrast esophagram",
+   "B": "Urgent upper endoscopy with insufflation",
+   "C": "12-lead ECG",
+   "D": "Barium swallow"
+  },
+  "correct": "A",
+  "explanation": "Suspected esophageal perforation is confirmed with a water-soluble contrast study or CT with oral contrast. Barium causes mediastinal inflammation, and endoscopic insufflation can worsen the leak."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Mallory-Weiss Tear & Boerhaave Syndrome",
+  "q": "In Boerhaave syndrome, where does the perforation most typically occur?",
+  "options": {
+   "A": "Right lateral wall of the cervical esophagus",
+   "B": "Anterior wall of the mid esophagus",
+   "C": "Gastric cardia lesser curvature",
+   "D": "Left posterolateral wall of the distal esophagus"
+  },
+  "correct": "D",
+  "explanation": "Boerhaave rupture is a transmural tear of the left posterolateral distal esophagus caused by a sudden rise in intraesophageal pressure. A mucosal-only tear at the GE junction is Mallory-Weiss."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Varices: Prophylactic Beta-Blockers & Band Ligation",
+  "q": "A 52-year-old man with compensated cirrhosis and large esophageal varices without red wale signs has never bled. Which is an appropriate agent for primary prophylaxis?",
+  "options": {
+   "A": "Atenolol",
+   "B": "Isosorbide mononitrate alone",
+   "C": "Carvedilol",
+   "D": "Sclerotherapy"
+  },
+  "correct": "C",
+  "explanation": "Nonselective beta-blockers (propranolol, nadolol, carvedilol) or band ligation reduce first bleeding in high-risk varices. Atenolol is beta-1 selective and does not lower portal pressure adequately."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Varices: Prophylactic Beta-Blockers & Band Ligation",
+  "q": "A cirrhotic patient with acute variceal hemorrhage is resuscitated and started on octreotide. Which additional intervention reduces mortality?",
+  "options": {
+   "A": "Fresh frozen plasma to normalize the INR",
+   "B": "Intravenous ceftriaxone",
+   "C": "Tranexamic acid",
+   "D": "Intravenous vitamin K only"
+  },
+  "correct": "B",
+  "explanation": "Short-term antibiotic prophylaxis (ceftriaxone) lowers infection, rebleeding, and mortality in variceal bleeding, alongside vasoactive therapy and endoscopic band ligation. Aggressive plasma correction can raise portal pressure."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Esophageal Varices: Prophylactic Beta-Blockers & Band Ligation",
+  "q": "A patient survived a first episode of variceal bleeding treated with band ligation. Which regimen best prevents rebleeding?",
+  "options": {
+   "A": "Nonselective beta-blocker plus repeated band ligation",
+   "B": "Band ligation alone",
+   "C": "Endoscopic sclerotherapy alone",
+   "D": "Octreotide infusion at home"
+  },
+  "correct": "A",
+  "explanation": "Secondary prophylaxis combines nonselective beta-blocker with serial EVL until varices are eradicated. Combination therapy is more effective than either alone."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Peptic Ulcer Disease: H. pylori Testing & Eradication Regimens",
+  "q": "A 50-year-old man completed treatment for H. pylori but continues daily PPI. He wants to confirm eradication. What is the best approach?",
+  "options": {
+   "A": "Urea breath test now while on PPI",
+   "B": "Serum H. pylori IgG",
+   "C": "Repeat treatment without testing",
+   "D": "Hold PPI for 2 weeks, then perform urea breath test"
+  },
+  "correct": "D",
+  "explanation": "PPIs cause false-negative breath and stool antigen tests, so hold them for 2 weeks before testing at least 4 weeks after therapy. Serology stays positive after cure."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Peptic Ulcer Disease: H. pylori Testing & Eradication Regimens",
+  "q": "A 48-year-old woman with a penicillin allergy has an H. pylori-positive duodenal ulcer. Which is the best first-line regimen?",
+  "options": {
+   "A": "PPI, clarithromycin, and amoxicillin for 14 days",
+   "B": "PPI and amoxicillin for 7 days",
+   "C": "PPI, bismuth, tetracycline, and metronidazole for 14 days",
+   "D": "PPI alone for 8 weeks"
+  },
+  "correct": "C",
+  "explanation": "Bismuth quadruple therapy contains no penicillin and is a recommended first-line option. Triple therapy with amoxicillin is contraindicated by the allergy."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Peptic Ulcer Disease: H. pylori Testing & Eradication Regimens",
+  "q": "A 55-year-old man has localized low-grade gastric MALT lymphoma and a positive H. pylori test. What is the initial treatment?",
+  "options": {
+   "A": "Total gastrectomy",
+   "B": "H. pylori eradication therapy",
+   "C": "R-CHOP chemotherapy",
+   "D": "Gastric radiofrequency ablation"
+  },
+  "correct": "B",
+  "explanation": "Early-stage H. pylori-associated MALT lymphoma often regresses with eradication alone. Chemotherapy or surgery is reserved for persistent or advanced disease."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Zollinger-Ellison Syndrome: Gastrinoma & Multiple PUD",
+  "q": "A 40-year-old man has recurrent ulcers in the distal duodenum and jejunum, diarrhea, and steatorrhea. Which test is the best initial step for suspected gastrinoma?",
+  "options": {
+   "A": "Fasting serum gastrin level",
+   "B": "Secretin stimulation test",
+   "C": "Abdominal MRI",
+   "D": "Urea breath test"
+  },
+  "correct": "A",
+  "explanation": "A fasting serum gastrin level is the initial screening test for Zollinger-Ellison syndrome. The secretin test is used for confirmation when gastrin is elevated but nondiagnostic."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Zollinger-Ellison Syndrome: Gastrinoma & Multiple PUD",
+  "q": "A patient has fasting serum gastrin modestly elevated with acidic gastric pH. Which result on secretin stimulation confirms gastrinoma?",
+  "options": {
+   "A": "Fall in serum gastrin",
+   "B": "No change in serum gastrin",
+   "C": "Rise in serum somatostatin",
+   "D": "Marked paradoxical rise in serum gastrin"
+  },
+  "correct": "D",
+  "explanation": "Secretin paradoxically stimulates gastrin release from gastrinoma cells, whereas it does not in other hypergastrinemic states. A fall in gastrin is the normal response."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Zollinger-Ellison Syndrome: Gastrinoma & Multiple PUD",
+  "q": "A 38-year-old with Zollinger-Ellison syndrome also has hypercalcemia with elevated PTH and a prolactinoma. Which syndrome is most likely?",
+  "options": {
+   "A": "MEN 2A",
+   "B": "MEN 2B",
+   "C": "MEN 1",
+   "D": "Von Hippel-Lindau disease"
+  },
+  "correct": "C",
+  "explanation": "The triad of parathyroid, pancreatic or duodenal, and pituitary tumors defines MEN 1 caused by MEN1 mutations. MEN 2A involves medullary thyroid carcinoma and pheochromocytoma."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Gastritis: H. pylori, Autoimmune (Pernicious Anemia) & NSAID",
+  "q": "A 52-year-old woman has macrocytic anemia and loss of vibration sense. Endoscopy shows atrophy of the gastric body and fundus with antral sparing. Which serum finding is expected?",
+  "options": {
+   "A": "Decreased gastrin",
+   "B": "Elevated gastrin",
+   "C": "Elevated pepsinogen I",
+   "D": "Elevated gastric acid secretion"
+  },
+  "correct": "B",
+  "explanation": "Autoimmune gastritis destroys parietal cells causing achlorhydria, which leads to G-cell hyperplasia and high gastrin, plus low intrinsic factor and B12 deficiency. H. pylori gastritis is antral predominant."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Gastritis: H. pylori, Autoimmune (Pernicious Anemia) & NSAID",
+  "q": "Which tumor is a recognized complication of chronic autoimmune atrophic gastritis because of sustained hypergastrinemia?",
+  "options": {
+   "A": "Gastric neuroendocrine tumor from ECL cells",
+   "B": "Gastric MALT lymphoma",
+   "C": "Gastrointestinal stromal tumor",
+   "D": "Gastric lymphoma of T-cell type"
+  },
+  "correct": "A",
+  "explanation": "Hypergastrinemia stimulates ECL cell hyperplasia, leading to type 1 gastric neuroendocrine tumors. MALT lymphoma is associated with H. pylori."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Gastritis: H. pylori, Autoimmune (Pernicious Anemia) & NSAID",
+  "q": "A 70-year-old man on chronic naproxen has epigastric pain and gastric erosions. What is the underlying mechanism of mucosal injury?",
+  "options": {
+   "A": "Increased gastrin secretion",
+   "B": "Direct toxin production by H. pylori",
+   "C": "Excess histamine release from mast cells",
+   "D": "Reduced prostaglandin synthesis from COX-1 inhibition"
+  },
+  "correct": "D",
+  "explanation": "NSAIDs inhibit COX-1, lowering prostaglandin-mediated mucus, bicarbonate, and mucosal blood flow. Misoprostol, a prostaglandin E1 analog, can protect the mucosa."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Gastroparesis: Diabetic Cause, Scintigraphy & Metoclopramide",
+  "q": "A 38-year-old woman with type 1 diabetes for 20 years has early satiety and postprandial vomiting of undigested food. EGD shows no obstruction. Which is the best diagnostic test?",
+  "options": {
+   "A": "HIDA scan",
+   "B": "Antroduodenal manometry",
+   "C": "Solid-phase gastric emptying scintigraphy",
+   "D": "CT enterography"
+  },
+  "correct": "C",
+  "explanation": "Gastric emptying scintigraphy of a solid meal is the standard test for gastroparesis once obstruction is excluded. Manometry is reserved for unclear cases."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Gastroparesis: Diabetic Cause, Scintigraphy & Metoclopramide",
+  "q": "A diabetic patient with gastroparesis takes metoclopramide for several months. Which adverse effect is of greatest concern with long-term use?",
+  "options": {
+   "A": "QT prolongation with torsades",
+   "B": "Tardive dyskinesia",
+   "C": "Hepatic failure",
+   "D": "Pancreatitis"
+  },
+  "correct": "B",
+  "explanation": "Metoclopramide, a D2 antagonist and 5-HT4 agonist, carries a boxed warning for tardive dyskinesia. Use should be limited to 12 weeks or less."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Gastroparesis: Diabetic Cause, Scintigraphy & Metoclopramide",
+  "q": "A 50-year-old with mild diabetic gastroparesis has an HbA1c of 9.5% and no weight loss. Which is the most appropriate initial management?",
+  "options": {
+   "A": "Small frequent low-fat, low-fiber meals with improved glycemic control",
+   "B": "Gastric electrical stimulator placement",
+   "C": "Feeding jejunostomy",
+   "D": "Pyloromyotomy"
+  },
+  "correct": "A",
+  "explanation": "First-line therapy is dietary modification and glycemic optimization, with prokinetics added for persistent symptoms. Devices and surgery are for refractory disease."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Celiac Disease: Anti-TTG IgA, Duodenal Biopsy & Gluten-Free Diet",
+  "q": "A 30-year-old woman has iron deficiency anemia, chronic diarrhea, and bloating on a normal diet. Which is the best initial test?",
+  "options": {
+   "A": "IgG anti-gliadin antibody",
+   "B": "HLA-DQ2/DQ8 typing",
+   "C": "Small bowel capsule endoscopy",
+   "D": "Serum IgA anti-tissue transglutaminase"
+  },
+  "correct": "D",
+  "explanation": "IgA anti-tTG while on gluten is the best initial test for celiac disease. HLA typing has high negative predictive value but poor specificity."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Celiac Disease: Anti-TTG IgA, Duodenal Biopsy & Gluten-Free Diet",
+  "q": "Duodenal biopsies in a patient with positive anti-tTG would most likely show which finding?",
+  "options": {
+   "A": "PAS-positive foamy macrophages in the lamina propria",
+   "B": "Noncaseating granulomas",
+   "C": "Villous blunting, crypt hyperplasia, and increased intraepithelial lymphocytes",
+   "D": "Giardia trophozoites on the surface"
+  },
+  "correct": "C",
+  "explanation": "Celiac disease causes villous atrophy, crypt hyperplasia, and intraepithelial lymphocytosis. PAS-positive macrophages indicate Whipple disease."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Celiac Disease: Anti-TTG IgA, Duodenal Biopsy & Gluten-Free Diet",
+  "q": "A 58-year-old man with long-standing poorly controlled celiac disease has new abdominal pain, weight loss, and small bowel perforation. Which malignancy is most likely?",
+  "options": {
+   "A": "Gastric MALT lymphoma",
+   "B": "Enteropathy-associated T-cell lymphoma",
+   "C": "Colonic adenocarcinoma",
+   "D": "Gastrointestinal stromal tumor"
+  },
+  "correct": "B",
+  "explanation": "Celiac disease predisposes to enteropathy-associated T-cell lymphoma, usually in the jejunum, often after refractory disease. MALT lymphoma is linked to H. pylori."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Crohn's Disease: Transmural, Skip Lesions, Cobblestone & Fistulas",
+  "q": "A 25-year-old woman has RLQ pain, diarrhea, and weight loss. Colonoscopy shows skip lesions with cobblestoning. Which histologic finding is most characteristic?",
+  "options": {
+   "A": "Transmural inflammation with noncaseating granulomas",
+   "B": "Crypt abscesses limited to the mucosa and submucosa",
+   "C": "Subepithelial collagen band thickening",
+   "D": "Pseudomembranes of fibrin and neutrophils"
+  },
+  "correct": "A",
+  "explanation": "Crohn disease is transmural and may contain noncaseating granulomas. Crypt abscesses confined to the mucosa suggest ulcerative colitis."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Crohn's Disease: Transmural, Skip Lesions, Cobblestone & Fistulas",
+  "q": "A 32-year-old man with Crohn disease has recurrent urinary tract infections, pneumaturia, and fecaluria. What is the most likely cause?",
+  "options": {
+   "A": "Calcium oxalate nephrolithiasis",
+   "B": "Toxic megacolon",
+   "C": "Ureteral stricture from radiation",
+   "D": "Enterovesical fistula"
+  },
+  "correct": "D",
+  "explanation": "Transmural inflammation leads to fistulas, and pneumaturia or fecaluria indicates an enterovesical fistula. Oxalate stones do not cause gas in the urine."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Crohn's Disease: Transmural, Skip Lesions, Cobblestone & Fistulas",
+  "q": "A 28-year-old man with Crohn disease has a complex perianal fistula and no abscess on MRI. Which is the most effective therapy?",
+  "options": {
+   "A": "Mesalamine",
+   "B": "Oral budesonide",
+   "C": "Infliximab",
+   "D": "Loperamide"
+  },
+  "correct": "C",
+  "explanation": "Anti-TNF therapy, such as infliximab, is the most effective treatment for fistulizing Crohn disease. Mesalamine has minimal efficacy in Crohn disease."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Ulcerative Colitis: Mucosal, Continuous from Rectum & Toxic Megacolon",
+  "q": "A 30-year-old man with ulcerative colitis has fever, tachycardia, and bloody diarrhea. Abdominal radiograph shows transverse colon dilated to 7 cm. Which is the most appropriate initial management?",
+  "options": {
+   "A": "Colonoscopy with decompression",
+   "B": "Bowel rest, IV fluids, IV corticosteroids, broad-spectrum antibiotics, and surgical consultation",
+   "C": "Loperamide and oral mesalamine",
+   "D": "Barium enema to assess extent"
+  },
+  "correct": "B",
+  "explanation": "Toxic megacolon needs aggressive medical therapy with early surgical involvement. Antimotility drugs, colonoscopy, and barium enema risk perforation."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Ulcerative Colitis: Mucosal, Continuous from Rectum & Toxic Megacolon",
+  "q": "A 32-year-old woman is diagnosed with extensive ulcerative colitis. When should she begin surveillance colonoscopy for dysplasia?",
+  "options": {
+   "A": "8 years after disease onset",
+   "B": "At the time of diagnosis only",
+   "C": "20 years after disease onset",
+   "D": "At age 50 regardless of disease duration"
+  },
+  "correct": "A",
+  "explanation": "Colorectal cancer surveillance in extensive colitis begins about 8 years after symptom onset. Patients with concurrent PSC start at diagnosis."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "IBD Extraintestinal Manifestations: Eye, Skin, Joint & Liver",
+  "q": "A 35-year-old man with ulcerative colitis has a painful red eye, photophobia, and blurred vision. What is the most appropriate next step?",
+  "options": {
+   "A": "Reassurance and artificial tears",
+   "B": "Topical antibiotic drops",
+   "C": "Urgent ophthalmology evaluation with slit-lamp examination",
+   "D": "Observation until the colitis flare resolves"
+  },
+  "correct": "C",
+  "explanation": "Photophobia and decreased vision suggest anterior uveitis, requiring urgent slit-lamp examination and often topical steroids. Episcleritis is milder and does not affect vision."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "IBD Extraintestinal Manifestations: Eye, Skin, Joint & Liver",
+  "q": "A woman with ulcerative colitis develops a rapidly enlarging painful leg ulcer with a violaceous undermined border after minor trauma. What is the most likely diagnosis?",
+  "options": {
+   "A": "Erythema nodosum",
+   "B": "Pyoderma gangrenosum",
+   "C": "Venous stasis ulcer",
+   "D": "Necrotizing fasciitis"
+  },
+  "correct": "B",
+  "explanation": "Pyoderma gangrenosum, with pathergy and a violaceous undermined border, is associated with IBD. Erythema nodosum appears as tender shin nodules without ulceration."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "IBD Extraintestinal Manifestations: Eye, Skin, Joint & Liver",
+  "q": "A 30-year-old man with ulcerative colitis has elevated alkaline phosphatase. MRCP shows multifocal strictures and dilatations of the bile ducts. What is the most likely diagnosis?",
+  "options": {
+   "A": "Primary sclerosing cholangitis",
+   "B": "Primary biliary cholangitis",
+   "C": "Autoimmune hepatitis",
+   "D": "Choledocholithiasis"
+  },
+  "correct": "A",
+  "explanation": "Beaded intra- and extrahepatic ducts in a man with IBD indicate PSC, which raises cholangiocarcinoma risk. PBC affects middle-aged women with positive antimitochondrial antibodies."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Microscopic Colitis: Collagenous & Lymphocytic",
+  "q": "A 62-year-old woman who takes an NSAID, a PPI, and sertraline has 3 months of chronic watery nonbloody diarrhea. Colonoscopy mucosa appears normal. What is the best next step?",
+  "options": {
+   "A": "CT enterography",
+   "B": "Fecal calprotectin only",
+   "C": "Capsule endoscopy",
+   "D": "Random colonic biopsies"
+  },
+  "correct": "D",
+  "explanation": "Microscopic colitis has normal-appearing mucosa and requires biopsy for diagnosis. Biopsies from both right and left colon should be taken."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Microscopic Colitis: Collagenous & Lymphocytic",
+  "q": "Colon biopsies show a thickened subepithelial collagen band. What is the diagnosis?",
+  "options": {
+   "A": "Lymphocytic colitis",
+   "B": "Ulcerative colitis",
+   "C": "Collagenous colitis",
+   "D": "Ischemic colitis"
+  },
+  "correct": "C",
+  "explanation": "A thickened subepithelial collagen band defines collagenous colitis, whereas lymphocytic colitis shows increased intraepithelial lymphocytes without a band."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Microscopic Colitis: Collagenous & Lymphocytic",
+  "q": "A patient with biopsy-proven microscopic colitis stops her NSAID but continues to have moderate watery diarrhea. Which is the preferred drug?",
+  "options": {
+   "A": "Infliximab",
+   "B": "Budesonide",
+   "C": "Ciprofloxacin",
+   "D": "Total colectomy"
+  },
+  "correct": "B",
+  "explanation": "Budesonide is the first-line therapy for symptomatic microscopic colitis. Biologics and surgery are reserved for refractory cases."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Irritable Bowel Syndrome: ROME IV Criteria & Management",
+  "q": "Which feature is required by ROME IV criteria to diagnose irritable bowel syndrome?",
+  "options": {
+   "A": "Recurrent abdominal pain at least 1 day per week related to defecation or stool changes",
+   "B": "Painless bloating alone",
+   "C": "Nocturnal diarrhea",
+   "D": "Rectal bleeding"
+  },
+  "correct": "A",
+  "explanation": "ROME IV requires recurrent abdominal pain at least weekly for 3 months with two or more of: relation to defecation, change in stool frequency, or change in stool form. Nocturnal diarrhea and bleeding are alarm features."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Irritable Bowel Syndrome: ROME IV Criteria & Management",
+  "q": "A 34-year-old woman with IBS-C has not improved with fiber and polyethylene glycol. Which agent should be added?",
+  "options": {
+   "A": "Alosetron",
+   "B": "Loperamide",
+   "C": "Rifaximin",
+   "D": "Linaclotide"
+  },
+  "correct": "D",
+  "explanation": "Linaclotide, a guanylate cyclase-C agonist, helps IBS-C. Alosetron and loperamide treat diarrhea."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Irritable Bowel Syndrome: ROME IV Criteria & Management",
+  "q": "A 58-year-old man has a 3-month change in bowel habits, 5-kg weight loss, and iron deficiency anemia. What is the best next step?",
+  "options": {
+   "A": "Empiric trial of dicyclomine",
+   "B": "Increase dietary fiber",
+   "C": "Colonoscopy",
+   "D": "Reassurance with Rome IV criteria"
+  },
+  "correct": "C",
+  "explanation": "Alarm features such as weight loss, anemia, and new symptoms after age 50 require colonoscopy to exclude malignancy before diagnosing IBS."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Functional Dyspepsia",
+  "q": "A 32-year-old man has 3 months of epigastric burning with no alarm features. Which is the best initial approach?",
+  "options": {
+   "A": "Immediate EGD",
+   "B": "Noninvasive H. pylori test-and-treat",
+   "C": "Gastric emptying scintigraphy",
+   "D": "Abdominal CT"
+  },
+  "correct": "B",
+  "explanation": "In patients under 60 without alarm features, test-and-treat for H. pylori is recommended, followed by PPI if negative."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Functional Dyspepsia",
+  "q": "A 64-year-old man has new-onset dyspepsia for 2 months. What is the best next step?",
+  "options": {
+   "A": "Upper endoscopy",
+   "B": "Empiric PPI without further evaluation",
+   "C": "Hydrogen breath testing",
+   "D": "Stool ova and parasites"
+  },
+  "correct": "A",
+  "explanation": "New dyspepsia in patients 60 or older warrants EGD to exclude malignancy or ulcer. Empiric therapy is for younger patients without alarm features."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Functional Dyspepsia",
+  "q": "A 30-year-old woman with functional dyspepsia has no relief after H. pylori testing and an 8-week PPI trial. Which treatment is next?",
+  "options": {
+   "A": "Metronidazole",
+   "B": "Laparoscopic fundoplication",
+   "C": "Octreotide",
+   "D": "Low-dose amitriptyline"
+  },
+  "correct": "D",
+  "explanation": "Tricyclic antidepressants are the preferred second-line therapy for functional dyspepsia after PPI failure. Surgery has no role."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Small Bowel Malabsorption: Celiac, Tropical Sprue, Whipple Disease",
+  "q": "A 50-year-old man has chronic diarrhea, arthralgias, weight loss, and lymphadenopathy. Duodenal biopsy shows PAS-positive foamy macrophages in the lamina propria. What is the diagnosis?",
+  "options": {
+   "A": "Celiac disease",
+   "B": "Tropical sprue",
+   "C": "Whipple disease",
+   "D": "Crohn disease"
+  },
+  "correct": "C",
+  "explanation": "Tropheryma whipplei causes Whipple disease, with PAS-positive foamy macrophages on biopsy. Celiac disease shows villous atrophy with lymphocytosis."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Small Bowel Malabsorption: Celiac, Tropical Sprue, Whipple Disease",
+  "q": "Which is the recommended treatment for Whipple disease?",
+  "options": {
+   "A": "Gluten-free diet",
+   "B": "IV ceftriaxone followed by prolonged trimethoprim-sulfamethoxazole",
+   "C": "Tetracycline with folic acid",
+   "D": "Oral metronidazole for 7 days"
+  },
+  "correct": "B",
+  "explanation": "Whipple disease is treated with ceftriaxone for 2 weeks and then about a year of TMP-SMX, which penetrates the CNS. Tetracycline plus folate treats tropical sprue."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Small Bowel Malabsorption: Celiac, Tropical Sprue, Whipple Disease",
+  "q": "A man lived in southern India for 6 months and now has chronic diarrhea, steatorrhea, and low folate and B12. Anti-tTG is negative, and biopsy shows villous blunting. What is the best treatment?",
+  "options": {
+   "A": "Tetracycline plus folic acid",
+   "B": "Gluten-free diet",
+   "C": "Ceftriaxone",
+   "D": "Mesalamine"
+  },
+  "correct": "A",
+  "explanation": "Tropical sprue is treated with tetracycline and folate. A gluten-free diet applies to celiac disease, which is excluded by negative serology."
+ }
+]

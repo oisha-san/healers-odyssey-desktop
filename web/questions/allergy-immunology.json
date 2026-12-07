@@ -1,0 +1,697 @@
+{
+ "specialty": "Allergy & Immunology",
+ "questions": [
+  {
+   "id": "q_bd2ea76c",
+   "topics": [
+    "Urticaria & Angioedema: Acute vs Chronic Spontaneous"
+   ],
+   "q": "A 28-year-old woman develops urticaria, angioedema, and hypotension 10 minutes after her second dose of amoxicillin. She had similar hives with penicillin as a child. What mediates this reaction?",
+   "options": {
+    "A": "Type II cytotoxic reaction",
+    "B": "Type I IgE-mediated hypersensitivity",
+    "C": "Type III immune complex",
+    "D": "Type IV delayed hypersensitivity"
+   },
+   "correct": "B",
+   "explanation": "Type I (IgE-mediated): IgE cross-linking by antigen on mast cells and basophils → degranulation → histamine, tryptase, leukotrienes → urticaria, angioedema, bronchospasm, hypotension. Rapid onset (minutes). Prior sensitisation required. Treatment: IM epinephrine first-line. Penicillin allergy is the classic teaching case.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_511d5e48",
+   "topics": [
+    "Common Variable Immunodeficiency (CVID): IVIG & Autoimmune Complications"
+   ],
+   "q": "A 6-year-old boy has recurrent sinopulmonary infections since infancy, including two episodes of pneumonia and recurrent otitis media. Serum immunoglobulins show very low IgG, IgA, and IgM. Flow cytometry shows absent B cells. Diagnosis?",
+   "options": {
+    "A": "Common variable immunodeficiency (CVID)",
+    "B": "X-linked agammaglobulinaemia (XLA)",
+    "C": "Selective IgA deficiency",
+    "D": "DiGeorge syndrome"
+   },
+   "correct": "B",
+   "explanation": "XLA (Bruton's): X-linked BTK gene mutation → failure of B-cell maturation → absent/severely reduced B cells and all immunoglobulins. Boys affected after 6 months (maternal IgG wanes). Recurrent encapsulated bacterial infections. Treatment: IVIG. CVID occurs in adults with normal B-cell numbers but impaired Ig production.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_fb20fa4f",
+   "topics": [
+    "Eosinophilia: Causes, Work-Up & Hypereosinophilic Syndrome"
+   ],
+   "q": "A 35-year-old has a 5-year history of wheezing, dyspnoea, and eosinophilia despite high-dose ICS/LABA. Spirometry shows FEV1/FVC 0.62, bronchodilator reversibility +18%. Serum IgE is 450 IU/mL and skin prick test is positive to house dust mite. What add-on therapy is most appropriate?",
+   "options": {
+    "A": "Long-term oral prednisolone",
+    "B": "Omalizumab (anti-IgE monoclonal antibody)",
+    "C": "Mepolizumab (anti-IL-5)",
+    "D": "Azithromycin"
+   },
+   "correct": "B",
+   "explanation": "Severe allergic asthma uncontrolled on step 4: omalizumab (anti-IgE) targets free IgE, reducing mast cell activation. Indicated when: positive skin test/specific IgE to perennial allergen, serum IgE 30-1500 IU/mL, ≥2 exacerbations/year on high-dose ICS. Mepolizumab is for eosinophilic asthma (eosinophils >300/μL) regardless of IgE.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_531fb3ed",
+   "topics": [
+    "Anaphylaxis: Mechanisms, Epinephrine Dosing & Biphasic Reactions"
+   ],
+   "q": "A 32-year-old has anaphylaxis 5 minutes after IV ampicillin. Tryptase is 45 mcg/L. Mediator mechanism?",
+   "options": {
+    "A": "IgG immune complex deposition",
+    "B": "IgE-mediated mast cell degranulation",
+    "C": "Direct complement activation",
+    "D": "T-cell cytotoxicity"
+   },
+   "correct": "B",
+   "explanation": "Type I hypersensitivity: prior sensitisation generates IgE on mast cells; re-exposure causes cross-linking → degranulation → histamine, tryptase, leukotrienes. Elevated tryptase (>11.5) confirms mast cell degranulation. Treatment: IM epinephrine 0.5 mg.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a240f6b9",
+   "topics": [
+    "Severe Combined Immunodeficiency (SCID): T & B Cell Defects, BMT"
+   ],
+   "q": "A 6-year-old boy has recurrent sinopulmonary infections, PCP, failure to thrive. Flow cytometry: absent CD4+, CD8+, NK, and B cells. Diagnosis?",
+   "options": {
+    "A": "X-linked agammaglobulinaemia",
+    "B": "SCID",
+    "C": "DiGeorge syndrome",
+    "D": "CVID"
+   },
+   "correct": "B",
+   "explanation": "SCID: absence of T, B, and NK cells (T-B-NK- type). Presents with severe recurrent infections including opportunistic pathogens. Curable with HSCT. XLA: absent B cells only. DiGeorge: T-cell deficiency with absent thymus.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_6d365a04",
+   "topics": [
+    "Urticaria & Angioedema: Acute vs Chronic Spontaneous",
+    "Hereditary Angioedema (C1-INH Deficiency): Types I, II & III"
+   ],
+   "q": "A 25-year-old woman has recurrent angioedema without urticaria. Mother had same. C4 consistently low, C1q normal, C1-inhibitor level and function both low. Diagnosis?",
+   "options": {
+    "A": "Allergic angioedema",
+    "B": "ACE-inhibitor angioedema",
+    "C": "Hereditary angioedema type I",
+    "D": "Acquired angioedema from lymphoma"
+   },
+   "correct": "C",
+   "explanation": "HAE type I: autosomal dominant C1-inhibitor deficiency (low level AND function). C4 chronically low. C1q normal (distinguishes from acquired C1-INH deficiency). Acute treatment: icatibant or C1-INH concentrate. Prophylaxis: lanadelumab, tranexamic acid.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_14b0b8da",
+   "topics": [
+    "Allergic Rhinitis: Sensitization, Allergen Testing & Immunotherapy"
+   ],
+   "q": "A 10-year-old girl has year-round allergic rhinitis. Skin prick test: 10 mm wheal to house dust mite. First-line pharmacological management?",
+   "options": {
+    "A": "Intranasal corticosteroids (e.g. fluticasone)",
+    "B": "Oral loratadine only",
+    "C": "Subcutaneous immunotherapy immediately",
+    "D": "Oral prednisolone"
+   },
+   "correct": "A",
+   "explanation": "Intranasal corticosteroids are the most effective single agent for both nasal and ocular symptoms — superior to antihistamines alone. Allergen immunotherapy is the only disease-modifying treatment, used when pharmacotherapy is inadequate.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_7aeb7dd3",
+   "topics": [
+    "Latex Allergy: Fruit-Latex Syndrome"
+   ],
+   "q": "A nurse with IgE-mediated latex allergy requires elective surgery. Most important precaution?",
+   "options": {
+    "A": "Oral antihistamine premedication only",
+    "B": "Latex-free environment throughout the procedure",
+    "C": "No specific precautions needed",
+    "D": "IV hydrocortisone prophylaxis alone"
+   },
+   "correct": "B",
+   "explanation": "Latex allergy: healthcare workers and spina bifida patients are high-risk. A latex-free environment (gloves, equipment, tubing) is mandatory. Premedication is secondary. Cross-reactivity with avocado, banana, kiwi.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_82d2d77d",
+   "topics": [
+    "Common Variable Immunodeficiency (CVID): IVIG & Autoimmune Complications"
+   ],
+   "q": "A 20-year-old man has recurrent pneumococcal pneumonias. IgG 1.8 g/L, IgA 0.1, IgM 0.3. B cells present but low. Developed normally in childhood. Diagnosis?",
+   "options": {
+    "A": "X-linked agammaglobulinaemia",
+    "B": "Selective IgA deficiency",
+    "C": "Common variable immunodeficiency (CVID)",
+    "D": "Transient hypogammaglobulinaemia of infancy"
+   },
+   "correct": "C",
+   "explanation": "CVID: most common symptomatic primary antibody deficiency, onset 2nd-3rd decade. Pan-hypogammaglobulinaemia + poor vaccine response + B cells present. Treatment: immunoglobulin replacement (IVIg or SCIg).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_6ec6d6f5",
+   "topics": [],
+   "q": "A 15-year-old girl has eczema, recurrent cold staphylococcal abscesses, IgE >2,000 IU/mL, and retained primary dentition. Diagnosis?",
+   "options": {
+    "A": "Atopic dermatitis",
+    "B": "Wiskott-Aldrich syndrome",
+    "C": "Hyper-IgE syndrome (Job syndrome)",
+    "D": "IPEX syndrome"
+   },
+   "correct": "C",
+   "explanation": "Hyper-IgE syndrome (STAT3-AD): FATED — Facies (coarse), Abscesses (cold staphylococcal), Teeth (retained), Eczema, Elevated IgE. Defective Th17 response impairs neutrophil recruitment."
+  },
+  {
+   "id": "q_97ccc910",
+   "topics": [
+    "Immunotherapy: Allergen-Specific SCIT & SLIT",
+    "Anaphylaxis: Mechanisms, Epinephrine Dosing & Biphasic Reactions"
+   ],
+   "q": "A pregnant woman (32 weeks) already on maintenance venom immunotherapy (VIT) for bee sting anaphylaxis. Recommendation?",
+   "options": {
+    "A": "VIT is absolutely contraindicated in pregnancy",
+    "B": "Continue maintenance VIT; do not start de novo during pregnancy",
+    "C": "Start emergency VIT for protection",
+    "D": "VIT is safe to start at any point in pregnancy"
+   },
+   "correct": "B",
+   "explanation": "If already on maintenance VIT, continue (benefit outweighs risk). Starting de novo is contraindicated (risk of systemic reactions during build-up phase). Carry adrenaline auto-injector. Start after delivery.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_43a50a6b",
+   "topics": [
+    "Urticaria & Angioedema: Acute vs Chronic Spontaneous"
+   ],
+   "q": "A 12-year-old boy is prescribed penicillin for a dental infection. He develops urticaria, angioedema, and bronchospasm 20 minutes after the first dose. He has no prior penicillin exposure. Most likely mechanism?",
+   "options": {
+    "A": "IgG immune complex disease (Type III hypersensitivity)",
+    "B": "IgE-mediated immediate hypersensitivity — however, true penicillin allergy is confirmed in <20% of patients who report allergy by skin testing",
+    "C": "Cytotoxic (Type II) reaction",
+    "D": "T-cell delayed hypersensitivity"
+   },
+   "correct": "B",
+   "explanation": "Immediate drug hypersensitivity (Type I): IgE-mediated, requires prior sensitisation. The apparent first exposure may follow unrecognised prior exposure. Penicillin allergy: ~10% of patients report allergy; only 10-20% are confirmed by skin test/provocation. False penicillin allergy label leads to use of broader-spectrum/less effective antibiotics. De-labelling via skin prick + intradermal testing ± oral provocation is recommended when safe.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_46ae2280",
+   "topics": [
+    "Immunotherapy: Allergen-Specific SCIT & SLIT",
+    "Anaphylaxis: Mechanisms, Epinephrine Dosing & Biphasic Reactions"
+   ],
+   "q": "A 30-year-old woman has a positive RAST (specific IgE) test to peanuts and a history of anaphylaxis requiring epinephrine. She asks about peanut oral immunotherapy (OIT). What should she be told?",
+   "options": {
+    "A": "OIT completely cures peanut allergy",
+    "B": "OIT (e.g. Palforzia) desensitises to peanuts (raises reaction threshold) — reduces risk of severe reaction from accidental exposure, but ongoing daily maintenance dosing is required and reactions during treatment are common",
+    "C": "OIT is contraindicated with peanut allergy",
+    "D": "OIT is only for children under 5"
+   },
+   "correct": "B",
+   "explanation": "Peanut OIT (Palforzia — FDA/EMA approved): daily escalating doses build tolerance. PALISADE trial: ~67% tolerated 600 mg peanut protein (vs 4% placebo) after 12 months. Benefits: protects against accidental ingestion. Limitations: not a cure, requires daily maintenance, reaction risk during up-dosing, anxiety associated with daily dosing. Epinephrine must always be available. Not suitable for all patients (severe asthma, unstable atopic disease).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_4d21810a",
+   "topics": [],
+   "q": "A 25-year-old asthmatic woman has severe, treatment-refractory asthma (step 5 therapy: MART regime plus oral prednisolone 10 mg daily). Her serum IgE is 980 IU/mL and blood eosinophils are 0.6 × 10⁹/L. Which biologic agent targets IgE and is licensed for severe allergic asthma?",
+   "options": {
+    "A": "Benralizumab (anti-IL-5Rα)",
+    "B": "Omalizumab (anti-IgE)",
+    "C": "Dupilumab (anti-IL-4Rα)",
+    "D": "Secukinumab (anti-IL-17A)"
+   },
+   "correct": "B",
+   "explanation": "Omalizumab (Xolair): anti-IgE monoclonal antibody, binds free IgE → reduces FcεRI expression on mast cells and basophils → reduces allergic response. Licensed for: severe persistent allergic asthma (positive skin prick/RAST + total IgE 30-1500 IU/mL) poorly controlled on step 4-5. Also: chronic spontaneous urticaria, nasal polyps. Given SC every 2-4 weeks (dose based on IgE + weight). Reduces exacerbation rate by ~50%, reduces oral corticosteroid use."
+  },
+  {
+   "id": "q_12a24712",
+   "topics": [
+    "Urticaria & Angioedema: Acute vs Chronic Spontaneous"
+   ],
+   "q": "A 12-year-old boy receives amoxicillin for a dental infection and develops urticaria, angioedema, and bronchospasm within 20 minutes. He has had amoxicillin before without problems. Most likely mechanism?",
+   "options": {
+    "A": "IgG immune complex deposition (Type III hypersensitivity)",
+    "B": "IgE-mediated immediate hypersensitivity (Type I) — prior sensitisation generates IgE on mast cells; re-exposure causes cross-linking and degranulation. True penicillin allergy is confirmed in fewer than 20% of patients labelled as allergic on formal skin testing",
+    "C": "T-cell-mediated delayed hypersensitivity (Type IV)",
+    "D": "Direct complement activation (Type II cytotoxic)"
+   },
+   "correct": "B",
+   "explanation": "Immediate drug hypersensitivity (Type I): IgE-mediated, requires prior sensitisation. The apparent first exposure may follow unrecognised prior exposure (e.g. penicillin in food or environment). ~10% of patients report penicillin allergy; only 10-20% confirmed by skin testing. De-labelling via allergy testing is recommended when safe — false allergy labels lead to use of broader-spectrum and less effective antibiotics.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_fa1c6057",
+   "topics": [
+    "Allergic Rhinitis: Sensitization, Allergen Testing & Immunotherapy"
+   ],
+   "q": "A 10-year-old girl has year-round sneezing, nasal congestion, and watery eyes. Skin prick testing shows a 10 mm wheal to house dust mite. What is the only disease-modifying treatment for allergic rhinitis?",
+   "options": {
+    "A": "Intranasal corticosteroids provide the most symptomatic relief",
+    "B": "Allergen immunotherapy (AIT) — subcutaneous (SCIT) or sublingual (SLIT) over 3-5 years induces immune tolerance (Treg cells, increased IgG4, reduced IgE) and is the only treatment that modifies the underlying disease. Intranasal CS are the most effective symptomatic treatment",
+    "C": "Systemic antihistamines are more effective than immunotherapy",
+    "D": "Nasal decongestants provide disease modification"
+   },
+   "correct": "B",
+   "explanation": "AIT is the only disease-modifying treatment for IgE-mediated allergic disease. Mechanism: regulatory T cells (Tregs), increased IgG4 (blocking antibody), mast cell desensitisation. SCIT (injections) or SLIT (drops/tablets — e.g. Grazax for grass pollen, Acarizax for HDM). Evidence: reduces rhinitis symptoms, reduces asthma exacerbations, prevents new sensitisations, reduces risk of developing asthma. Benefits persist 3+ years after stopping.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_fc278b62",
+   "topics": [
+    "Urticaria & Angioedema: Acute vs Chronic Spontaneous",
+    "Hereditary Angioedema (C1-INH Deficiency): Types I, II & III"
+   ],
+   "q": "A 35-year-old woman has recurrent angioedema without urticaria. Her mother had the same condition. C4 is persistently low between attacks. C1q is normal. C1-inhibitor level and function are both reduced. Diagnosis?",
+   "options": {
+    "A": "Allergic angioedema — IgE-mediated",
+    "B": "Hereditary angioedema (HAE) type I — autosomal dominant C1-inhibitor deficiency; low C1-INH level AND function; C4 chronically low. Acute treatment: icatibant or C1-INH concentrate. Prophylaxis: lanadelumab",
+    "C": "ACE-inhibitor-induced angioedema",
+    "D": "Acquired C1-INH deficiency from B-cell lymphoma — C1q would also be low"
+   },
+   "correct": "B",
+   "explanation": "HAE type I: autosomal dominant C1-inhibitor (SERPING1) deficiency — low C1-INH level AND function. C4 chronically consumed (low between attacks). C1q normal (distinguishes from acquired C1-INH deficiency where C1q is also low due to underlying lymphoma or autoimmune disease). Bradykinin-mediated (not histamine): antihistamines and adrenaline are ineffective. Acute: icatibant (bradykinin B2 antagonist) or C1-INH concentrate.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_2a95564f",
+   "topics": [
+    "Severe Combined Immunodeficiency (SCID): T & B Cell Defects, BMT"
+   ],
+   "q": "A 6-year-old boy has recurrent severe bacterial infections since infancy including Pneumocystis pneumonia, failure to thrive, and persistent oral candidiasis. Flow cytometry shows absent CD4+ T cells, absent CD8+ T cells, absent NK cells, and absent B cells. Diagnosis?",
+   "options": {
+    "A": "X-linked agammaglobulinaemia — absent B cells only, T cells present",
+    "B": "Severe combined immunodeficiency (SCID) — absent T, B, and NK cells (T-B-NK- type, e.g. adenosine deaminase deficiency). Curative treatment: haematopoietic stem cell transplantation",
+    "C": "DiGeorge syndrome — T-cell deficiency, absent thymus, hypocalcaemia, cardiac defects",
+    "D": "Common variable immunodeficiency — B cells present but dysfunctional, later onset"
+   },
+   "correct": "B",
+   "explanation": "SCID: T-B-NK- type (e.g. ADA deficiency) or T-B+ NK- type (e.g. RAG1/2 mutation). Presents in early life with recurrent severe infections including opportunistic pathogens (PCP, Candida, CMV). HSCT is curative (best outcomes if performed pre-symptomatically via newborn screening). Gene therapy (ADA-SCID): approved in some centres.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_48d8c0e8",
+   "topics": [],
+   "q": "A 15-year-old girl has eczema, recurrent cold staphylococcal skin abscesses with minimal surrounding erythema, IgE above 2000 IU/mL, and retained primary dentition. Diagnosis?",
+   "options": {
+    "A": "Severe atopic dermatitis",
+    "B": "Hyper-IgE syndrome (Job syndrome) — STAT3-AD mutation causing impaired Th17 response and defective neutrophil recruitment. FATED: coarse Facies, Abscesses (cold staphylococcal), Teeth (retained primary), Eczema, elevated IgE",
+    "C": "Wiskott-Aldrich syndrome — thrombocytopenia, eczema, recurrent infections",
+    "D": "IPEX syndrome — immune dysregulation, polyendocrinopathy, enteropathy, X-linked"
+   },
+   "correct": "B",
+   "explanation": "Hyper-IgE syndrome (STAT3-AD, autosomal dominant): STAT3 mutation → impaired Th17 responses → defective neutrophil recruitment to sites of infection → 'cold' abscesses (no classical signs of inflammation). Features: coarse facial features, pneumatoceles (post-pneumonia), pathological fractures, scoliosis. Very high IgE (often >2000). Retained primary teeth is a distinctive feature."
+  },
+  {
+   "id": "q_48e57f69",
+   "topics": [
+    "Latex Allergy: Fruit-Latex Syndrome"
+   ],
+   "q": "A 28-year-old nurse with IgE-mediated latex allergy is listed for elective surgery. What is the mandatory precaution?",
+   "options": {
+    "A": "Pre-operative oral antihistamine only",
+    "B": "Latex-free operating environment throughout the procedure — latex-free gloves, all equipment, IV tubing, monitoring leads; allergic reactions from latex in theatre have been fatal",
+    "C": "No specific precautions are needed as reactions are rare in controlled settings",
+    "D": "IV hydrocortisone prophylaxis alone is sufficient"
+   },
+   "correct": "B",
+   "explanation": "Latex allergy: healthcare workers and patients with spina bifida are the highest-risk groups. IgE-mediated (Type I) reactions can cause life-threatening anaphylaxis intraoperatively. A completely latex-free environment is mandatory. Premedication with steroids and antihistamines is secondary and does not replace environmental control. Cross-reactivity with avocado, banana, kiwi (latex-fruit syndrome).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_163f6f46",
+   "topics": [
+    "Common Variable Immunodeficiency (CVID): IVIG & Autoimmune Complications"
+   ],
+   "q": "A 20-year-old man has recurrent encapsulated bacterial pneumonias (Streptococcus pneumoniae, Haemophilus influenzae). Pan-hypogammaglobulinaemia (IgG 1.8, IgA 0.1, IgM 0.3 g/L), B cells are present but reduced in number. He was well in childhood. Diagnosis?",
+   "options": {
+    "A": "X-linked agammaglobulinaemia — absent B cells, presents in infancy",
+    "B": "Common variable immunodeficiency (CVID) — most common symptomatic primary antibody deficiency, onset in 2nd-3rd decade, pan-hypogammaglobulinaemia, poor vaccine response, B cells present. Treatment: immunoglobulin replacement (IVIg or SCIg)",
+    "C": "Selective IgA deficiency — only IgA is low, other immunoglobulins normal",
+    "D": "Transient hypogammaglobulinaemia of infancy — self-resolves by age 3"
+   },
+   "correct": "B",
+   "explanation": "CVID: most common symptomatic primary antibody deficiency. Onset 2nd-3rd decade. Criteria: pan-hypogammaglobulinaemia (IgG <7 g/L plus low IgA and/or IgM), poor response to vaccines, B cells present. Complications: recurrent encapsulated bacterial infections, autoimmunity (20%), granulomas, lymphoma risk (10-fold). Treatment: regular Ig replacement (IVIg or SCIg).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_2a78a4e3",
+   "topics": [
+    "Immunotherapy: Allergen-Specific SCIT & SLIT"
+   ],
+   "q": "A 30-year-old woman on peanut oral immunotherapy (OIT) asks about the realistic goals. What should she be told?",
+   "options": {
+    "A": "OIT permanently and completely cures peanut allergy in all patients",
+    "B": "OIT (e.g. Palforzia) desensitises to peanuts, raising the threshold for reaction and protecting against accidental exposure — ongoing daily maintenance dosing is required and it does not eliminate the underlying allergy",
+    "C": "OIT is contraindicated for peanut allergy due to the risk of severe reactions",
+    "D": "OIT is only licensed for children under 4 years of age"
+   },
+   "correct": "B",
+   "explanation": "Peanut OIT (Palforzia — FDA/EMA approved): daily escalating doses build desensitisation. PALISADE trial: ~67% tolerated 600 mg peanut protein (vs 4% placebo). Benefits: protects against accidental ingestion. Limitations: not a cure, requires daily maintenance dosing, reaction risk during up-dosing, anxiety associated with treatment. Epinephrine auto-injector must always be available.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_78877fca",
+   "topics": [
+    "Immune System Overview: Innate vs Adaptive, Humoral vs Cell-Mediated"
+   ],
+   "q": "A 6-year-old boy has recurrent otitis media and sinusitis. Serum IgG, IgA and IgM are low, and flow cytometry shows no CD19+ cells. Which arm of the immune response is primarily defective?",
+   "options": {
+    "A": "Phagocytic innate immunity",
+    "B": "Complement-mediated innate immunity",
+    "C": "Humoral immunity",
+    "D": "Cell-mediated immunity"
+   },
+   "correct": "C",
+   "explanation": "Absent B cells (CD19+) and low immunoglobulins indicate a humoral (antibody-mediated) defect. Cell-mediated, complement and phagocyte function are normal in this picture."
+  },
+  {
+   "id": "q_1fdbae9f",
+   "topics": [
+    "Hypersensitivity Reactions: Type I (IgE), II (Cytotoxic), III (Immune Complex), IV (Delayed)"
+   ],
+   "q": "A 25-year-old man develops a pruritic, indurated erythematous patch 48 hours after a tuberculin skin test. Which mechanism best explains this reaction?",
+   "options": {
+    "A": "Sensitized CD4+ T cell and macrophage activation",
+    "B": "IgG-antigen immune complex deposition",
+    "C": "IgE-mediated mast cell degranulation",
+    "D": "Antibody-dependent complement lysis"
+   },
+   "correct": "A",
+   "explanation": "The tuberculin reaction is a type IV delayed hypersensitivity mediated by sensitized Th1 cells and macrophages. IgE-mediated reactions (type I) occur within minutes."
+  },
+  {
+   "id": "q_32e24ddf",
+   "topics": [
+    "Asthma: Atopic Mechanisms, Allergen Avoidance & Biologic Therapy"
+   ],
+   "q": "A 9-year-old boy with allergic rhinitis has recurrent wheezing triggered by dust mite exposure. Which is the most appropriate allergen-avoidance measure?",
+   "options": {
+    "A": "Encase mattress and pillows in allergen-impermeable covers",
+    "B": "Wash bedding weekly in cold water",
+    "C": "Daily use of oral antihistamines to prevent mite sensitization",
+    "D": "Use of ionizing air filters as the sole intervention"
+   },
+   "correct": "A",
+   "explanation": "Impermeable mattress and pillow encasings are a core dust mite avoidance measure. Oral antihistamines do not prevent sensitization, and air filters alone are not effective."
+  },
+  {
+   "id": "q_be4812e2",
+   "topics": [
+    "Food Allergy: IgE-Mediated vs Non-IgE-Mediated, OFC Protocol"
+   ],
+   "q": "A 2-year-old develops vomiting and diffuse urticaria 10 minutes after first eating scrambled egg. Which is the diagnostic standard for confirming food allergy when history and testing are equivocal?",
+   "options": {
+    "A": "Elimination diet alone for 2 weeks",
+    "B": "Serum IgG4 panel to foods",
+    "C": "Atopy patch testing",
+    "D": "Supervised oral food challenge"
+   },
+   "correct": "D",
+   "explanation": "A physician-supervised oral food challenge is the gold standard for diagnosing food allergy. Food-specific IgG4 testing is not validated and indicates exposure, not allergy."
+  },
+  {
+   "id": "q_488566ce",
+   "topics": [
+    "Peanut Allergy: Oral Immunotherapy (Palforzia) & Epicutaneous Patch"
+   ],
+   "q": "A 9-year-old boy with peanut allergy is started on oral immunotherapy with Palforzia. Which statement is correct about this therapy?",
+   "options": {
+    "A": "It aims to raise the reaction threshold, not to permit free peanut consumption",
+    "B": "It eliminates the need for epinephrine auto-injectors",
+    "C": "It is approved only for initiation in adults",
+    "D": "It is a cure that allows unrestricted peanut intake"
+   },
+   "correct": "A",
+   "explanation": "Palforzia desensitizes patients to accidental exposure, but patients must continue peanut avoidance and carry epinephrine. It is not a cure."
+  },
+  {
+   "id": "q_3aab67da",
+   "topics": [
+    "Nut, Shellfish & Fish Allergy Management"
+   ],
+   "q": "A 24-year-old woman has an anaphylactic reaction to shrimp. Which allergen is the major cause of cross-reactivity among crustaceans?",
+   "options": {
+    "A": "Ara h 2",
+    "B": "Tropomyosin",
+    "C": "Ovomucoid",
+    "D": "Parvalbumin"
+   },
+   "correct": "B",
+   "explanation": "Tropomyosin is the major cross-reactive crustacean (and mollusc/dust mite) allergen. Parvalbumin is the fish allergen, ovomucoid is in egg, and Ara h 2 is a peanut allergen."
+  },
+  {
+   "id": "q_f7499c1a",
+   "topics": [
+    "Drug Allergy: Penicillin Allergy Testing & De-labeling"
+   ],
+   "q": "A 30-year-old woman reports a childhood rash after amoxicillin 20 years ago. She has had no reaction since and needs a drug for a skin infection. What is the most appropriate step to de-label her?",
+   "options": {
+    "A": "Prophylactic diphenhydramine and avoidance of cephalosporins",
+    "B": "Serum penicillin-specific IgG measurement",
+    "C": "Lifelong avoidance of all beta-lactams",
+    "D": "Direct oral amoxicillin challenge or penicillin skin testing followed by challenge"
+   },
+   "correct": "D",
+   "explanation": "Most patients with remote, low-risk histories are not truly allergic; supervised testing and/or oral amoxicillin challenge can de-label them. Serum IgG testing is not useful."
+  },
+  {
+   "id": "q_45d95b22",
+   "topics": [
+    "Drug Hypersensitivity Syndrome (DRESS) & Serum Sickness"
+   ],
+   "q": "A 40-year-old man develops fever, facial edema, diffuse morbilliform rash, eosinophilia and hepatitis 4 weeks after starting allopurinol. What is the most likely diagnosis?",
+   "options": {
+    "A": "Acute generalized exanthematous pustulosis",
+    "B": "Stevens-Johnson syndrome",
+    "C": "DRESS syndrome",
+    "D": "Serum sickness"
+   },
+   "correct": "C",
+   "explanation": "DRESS presents weeks after starting the drug with rash, fever, facial edema, eosinophilia and organ involvement such as hepatitis. SJS involves mucosal erosions and epidermal detachment, and AGEP presents with sterile pustules within days."
+  },
+  {
+   "id": "q_4e230553",
+   "topics": [
+    "Insect Sting Allergy: Venom Immunotherapy"
+   ],
+   "q": "A 35-year-old beekeeper had a systemic reaction with hypotension and urticaria after a honeybee sting. Venom-specific IgE is positive. What is the most appropriate long-term management?",
+   "options": {
+    "A": "Oral prednisone before outdoor activity",
+    "B": "Venom immunotherapy",
+    "C": "Allergen avoidance alone without epinephrine",
+    "D": "Daily antihistamine prophylaxis"
+   },
+   "correct": "B",
+   "explanation": "Venom immunotherapy greatly reduces the risk of future systemic reactions in patients with a systemic reaction and positive venom-specific IgE. Antihistamines and steroids do not prevent anaphylaxis."
+  },
+  {
+   "id": "q_2ba68996",
+   "topics": [
+    "Chronic Urticaria: H1 Antihistamine & Omalizumab"
+   ],
+   "q": "A 38-year-old woman has daily pruritic wheals for 3 months, each resolving within 24 hours, without angioedema triggers. Symptoms persist on standard-dose cetirizine. What is the next best step?",
+   "options": {
+    "A": "Start long-term oral prednisone",
+    "B": "Start omalizumab immediately in place of antihistamines",
+    "C": "Begin cyclophosphamide",
+    "D": "Increase the H1 antihistamine dose up to four times the standard dose"
+   },
+   "correct": "D",
+   "explanation": "Guidelines recommend up-dosing second-generation H1 antihistamines up to four-fold before adding omalizumab. Long-term systemic steroids are discouraged."
+  },
+  {
+   "id": "q_b635011e",
+   "topics": [
+    "Atopic Dermatitis: Epicutaneous Sensitization & Dupilumab"
+   ],
+   "q": "A 4-month-old infant has an itchy eczematous rash on the cheeks and extensor surfaces. Which hypothesis best explains the link between eczema and later food allergy?",
+   "options": {
+    "A": "Immune complex deposition in skin",
+    "B": "Allergen sensitization through a disrupted skin barrier",
+    "C": "Primary IgA deficiency",
+    "D": "Excess early oral allergen exposure"
+   },
+   "correct": "B",
+   "explanation": "Dual-allergen exposure hypothesis: sensitization occurs through a defective skin barrier (e.g., filaggrin loss), while early oral exposure promotes tolerance."
+  },
+  {
+   "id": "q_e10fa2b2",
+   "topics": [
+    "Allergic Bronchopulmonary Aspergillosis (ABPA): IgE, Bronchiectasis & Steroids"
+   ],
+   "q": "A 22-year-old man with cystic fibrosis has worsening wheezing, brown mucus plugs, peripheral eosinophilia, markedly elevated total IgE and central bronchiectasis. What is the best initial treatment?",
+   "options": {
+    "A": "Inhaled ceftazidime",
+    "B": "Surgical lobectomy",
+    "C": "Oral glucocorticoids",
+    "D": "Omalizumab alone"
+   },
+   "correct": "C",
+   "explanation": "This is ABPA, a type I/III hypersensitivity to Aspergillus; oral glucocorticoids are first-line, with itraconazole as an adjunct. Antibiotics do not treat the allergic process."
+  },
+  {
+   "id": "q_3e1f72f7",
+   "topics": [
+    "Eosinophilic Esophagitis: Trigger Foods & Swallowed Fluticasone"
+   ],
+   "q": "A 17-year-old boy with asthma has dysphagia and food impaction. Endoscopy shows linear furrows and white exudates, and biopsy shows 25 eosinophils per high-power field. Which therapy is appropriate first-line medical treatment?",
+   "options": {
+    "A": "Swallowed topical fluticasone",
+    "B": "Oral antifungal therapy",
+    "C": "Long-term H2 blockers",
+    "D": "Antireflux surgery (fundoplication)"
+   },
+   "correct": "A",
+   "explanation": "In eosinophilic esophagitis, PPIs, swallowed topical corticosteroids (fluticasone/budesonide), dupilumab or elimination diets are first-line options. Antifungals are not indicated."
+  },
+  {
+   "id": "q_86e7db6e",
+   "topics": [
+    "Primary Immunodeficiency Diseases Overview"
+   ],
+   "q": "A 14-month-old boy has had pneumonia, two episodes of sinusitis and chronic diarrhea with Giardia. Which pattern of immunodeficiency is most likely when infections are recurrent, sinopulmonary and encapsulated-organism based?",
+   "options": {
+    "A": "Severe combined immunodeficiency",
+    "B": "Antibody (B cell) deficiency",
+    "C": "Phagocyte oxidative burst defect",
+    "D": "Complement C3 deficiency only"
+   },
+   "correct": "B",
+   "explanation": "Recurrent sinopulmonary infections with encapsulated bacteria and Giardia suggest antibody deficiency. Phagocyte defects cause catalase-positive infections, and SCID presents earlier with opportunistic infections."
+  },
+  {
+   "id": "q_db8fa311",
+   "topics": [
+    "X-Linked Agammaglobulinemia (Bruton's): No B Cells, IVIG"
+   ],
+   "q": "A 1-year-old boy has recurrent bacterial infections beginning at 6 months. Exam shows absent tonsils. Which gene defect is most likely?",
+   "options": {
+    "A": "BTK",
+    "B": "ADA",
+    "C": "NADPH oxidase",
+    "D": "CD40 ligand"
+   },
+   "correct": "A",
+   "explanation": "Bruton's agammaglobulinemia is caused by BTK mutation, causing arrest of B cell maturation, absent tonsils and low immunoglobulins. Treatment is IVIG replacement."
+  },
+  {
+   "id": "q_1c23eabe",
+   "topics": [
+    "IgA Deficiency: Most Common Primary ID & Anaphylaxis Risk with Blood Products"
+   ],
+   "q": "A 28-year-old woman with known selective IgA deficiency needs a transfusion for postpartum hemorrhage. Which is the most appropriate blood product precaution?",
+   "options": {
+    "A": "Leukoreduced products only",
+    "B": "Pre-treatment with IVIG",
+    "C": "Irradiated cells only",
+    "D": "Washed red cells or products from IgA-deficient donors"
+   },
+   "correct": "D",
+   "explanation": "Patients with IgA deficiency who have anti-IgA antibodies can have anaphylaxis from IgA in plasma. Washed cells or IgA-deficient donor blood reduce the risk; irradiation and leukoreduction do not remove plasma IgA."
+  },
+  {
+   "id": "q_9edb0daf",
+   "topics": [
+    "DiGeorge Syndrome: 22q11.2 Deletion, T Cell Deficiency & Hypocalcemia"
+   ],
+   "q": "A newborn has seizures at day 3. Exam shows a cleft palate and cardiac murmur. Labs show calcium 6.0 mg/dL and a low T cell count. Which test confirms the diagnosis?",
+   "options": {
+    "A": "Dihydrorhodamine flow cytometry",
+    "B": "CH50 level",
+    "C": "FISH or microarray for 22q11.2 deletion",
+    "D": "BTK gene sequencing"
+   },
+   "correct": "C",
+   "explanation": "DiGeorge syndrome (22q11.2 deletion) causes thymic hypoplasia, hypoparathyroidism with hypocalcemia, and conotruncal cardiac defects. It is confirmed by FISH or chromosomal microarray."
+  },
+  {
+   "id": "q_97290897",
+   "topics": [
+    "Wiskott-Aldrich Syndrome: Thrombocytopenia, Eczema, Immune Deficiency"
+   ],
+   "q": "A 6-month-old boy has bloody stools, eczema and recurrent otitis media. Platelets are 20,000/uL with reduced platelet size. Which treatment is definitive?",
+   "options": {
+    "A": "Lifelong IVIG alone",
+    "B": "Gene therapy for NADPH oxidase",
+    "C": "Splenectomy alone",
+    "D": "Hematopoietic stem cell transplantation"
+   },
+   "correct": "D",
+   "explanation": "Wiskott-Aldrich syndrome (WAS gene, X-linked) with microthrombocytopenia, eczema and infections is cured by HSCT. Splenectomy only improves platelets."
+  },
+  {
+   "id": "q_762304cb",
+   "topics": [
+    "Complement Deficiencies: C5–C9 Deficiency & Neisseria Susceptibility"
+   ],
+   "q": "A 19-year-old college student has a second episode of meningococcal meningitis. Which immune deficiency should be suspected?",
+   "options": {
+    "A": "Chronic granulomatous disease",
+    "B": "Terminal complement component (C5-C9) deficiency",
+    "C": "C1 esterase inhibitor deficiency",
+    "D": "Selective IgA deficiency"
+   },
+   "correct": "B",
+   "explanation": "Deficiency of terminal complement components (C5-C9) impairs the membrane attack complex and predisposes to recurrent Neisseria infections. CH50 is low."
+  },
+  {
+   "id": "q_9fd8a25d",
+   "topics": [
+    "Phagocyte Disorders: Chronic Granulomatous Disease (DHR Test)"
+   ],
+   "q": "A 5-year-old boy has recurrent abscesses and lymphadenitis from Staphylococcus aureus and Aspergillus. Nitroblue tetrazolium test is negative. Which is the best confirmatory test?",
+   "options": {
+    "A": "Serum immunoglobulin levels",
+    "B": "CD19 count",
+    "C": "Chromosomal microarray",
+    "D": "Dihydrorhodamine flow cytometry"
+   },
+   "correct": "D",
+   "explanation": "Chronic granulomatous disease is due to NADPH oxidase deficiency; DHR flow cytometry is the preferred test. It is treated with TMP-SMX and itraconazole prophylaxis."
+  },
+  {
+   "id": "q_806e8afd",
+   "topics": [
+    "Hereditary Periodic Fever Syndromes: FMF, TRAPS, CAPS"
+   ],
+   "q": "A 10-year-old Armenian boy has recurrent 2-day episodes of fever, abdominal pain and pleuritis. Which is the most appropriate treatment to prevent amyloidosis?",
+   "options": {
+    "A": "Colchicine",
+    "B": "Azathioprine",
+    "C": "Methotrexate",
+    "D": "Prednisone"
+   },
+   "correct": "A",
+   "explanation": "This is familial Mediterranean fever (MEFV mutation, pyrin); daily colchicine prevents attacks and AA amyloidosis. Steroids do not prevent amyloidosis."
+  },
+  {
+   "id": "q_e4d49ce9",
+   "topics": [
+    "Secondary Immunodeficiencies: HIV, Chemotherapy, Steroids"
+   ],
+   "q": "A 35-year-old HIV-positive man with a CD4 count of 80/uL is asymptomatic. Which prophylaxis is indicated for his CD4 level?",
+   "options": {
+    "A": "Fluconazole",
+    "B": "Trimethoprim-sulfamethoxazole",
+    "C": "Itraconazole",
+    "D": "Acyclovir"
+   },
+   "correct": "B",
+   "explanation": "Pneumocystis jirovecii prophylaxis with TMP-SMX is indicated when CD4 is below 200/uL. TMP-SMX also covers toxoplasma if CD4 is below 100 and IgG-positive."
+  },
+  {
+   "id": "q_7997a078",
+   "topics": [
+    "Biological Agents in Allergy: Anti-IgE, Anti-IL-4/13, Anti-IL-5"
+   ],
+   "q": "A 45-year-old woman with severe eosinophilic asthma has persistent eosinophil counts of 700/uL. Which agent targets IL-5 and reduces exacerbations?",
+   "options": {
+    "A": "Rituximab",
+    "B": "Dupilumab",
+    "C": "Mepolizumab",
+    "D": "Omalizumab"
+   },
+   "correct": "C",
+   "explanation": "Mepolizumab is an anti-IL-5 antibody for severe eosinophilic asthma. Omalizumab targets IgE, dupilumab targets the IL-4 receptor alpha, and rituximab targets CD20."
+  }
+ ]
+}

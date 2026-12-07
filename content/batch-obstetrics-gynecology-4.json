@@ -1,0 +1,535 @@
+[
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, Herpes, HPV",
+  "q": "A 22-year-old woman has mucopurulent cervical discharge and dysuria. Gram stain of the discharge shows gram-negative intracellular diplococci. Which is the most appropriate treatment for gonorrhea?",
+  "options": {
+   "A": "Azithromycin 1 g PO alone",
+   "B": "Ceftriaxone 500 mg IM single dose",
+   "C": "Ciprofloxacin 500 mg PO single dose",
+   "D": "Doxycycline 100 mg PO twice daily alone"
+  },
+  "correct": "B",
+  "explanation": "Ceftriaxone IM is the recommended treatment for uncomplicated gonorrhea because of widespread resistance to fluoroquinolones and azithromycin monotherapy. Doxycycline is added only if chlamydia is not excluded."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, Herpes, HPV",
+  "q": "A 26-year-old woman has a single painless, indurated genital ulcer with a clean base and nontender inguinal lymphadenopathy. Dark-field microscopy shows motile spirochetes. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral valacyclovir for 7-10 days",
+   "B": "Azithromycin 1 g PO once",
+   "C": "Benzathine penicillin G 2.4 million units IM once",
+   "D": "Ceftriaxone 500 mg IM once"
+  },
+  "correct": "C",
+  "explanation": "This is primary syphilis (Treponema pallidum), treated with a single dose of benzathine penicillin G. Valacyclovir treats HSV, which causes painful vesicular ulcers."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, Herpes, HPV",
+  "q": "A 24-year-old woman has multiple soft, flesh-colored, cauliflower-like papules on the vulva. Which HPV types are most likely responsible?",
+  "options": {
+   "A": "HPV 16 and 18",
+   "B": "HPV 31 and 33",
+   "C": "HPV 45 and 52",
+   "D": "HPV 6 and 11"
+  },
+  "correct": "D",
+  "explanation": "Genital warts (condylomata acuminata) are caused by low-risk HPV types 6 and 11. HPV 16 and 18 are high-risk oncogenic types causing most cervical cancers."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Cancer Screening: Pap Smear, HPV Testing & Colposcopy",
+  "q": "A healthy 24-year-old woman presents for her first cervical cancer screening. Which is the recommended screening strategy?",
+  "options": {
+   "A": "Cervical cytology (Pap smear) every 3 years",
+   "B": "Co-testing with Pap and HPV every 5 years",
+   "C": "Primary HPV testing every 5 years",
+   "D": "No screening until age 30"
+  },
+  "correct": "A",
+  "explanation": "Screening starts at age 21 with cytology alone every 3 years for ages 21-29. HPV testing is not used for primary screening in this age group because of high transient infection rates."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Cancer Screening: Pap Smear, HPV Testing & Colposcopy",
+  "q": "A 32-year-old woman has a Pap smear showing atypical squamous cells of undetermined significance (ASC-US). What is the best next step?",
+  "options": {
+   "A": "Immediate LEEP",
+   "B": "Reflex HPV testing",
+   "C": "Repeat Pap smear in 3 years",
+   "D": "Hysterectomy"
+  },
+  "correct": "B",
+  "explanation": "Reflex HPV testing triages ASC-US: positive results lead to colposcopy, negative results return to routine screening. LEEP is not appropriate without histologic confirmation."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Cancer Screening: Pap Smear, HPV Testing & Colposcopy",
+  "q": "A 46-year-old woman had a total hysterectomy for symptomatic fibroids. Pathology showed no cervical abnormality and she has no history of CIN 2 or worse. What is the recommendation for cervical cancer screening?",
+  "options": {
+   "A": "Pap smear every 3 years",
+   "B": "Co-testing every 5 years",
+   "C": "Discontinue screening",
+   "D": "Annual Pap smear"
+  },
+  "correct": "C",
+  "explanation": "Women who have had a total hysterectomy for benign disease with no history of CIN 2+ should stop screening, since no cervix remains at risk."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Dysplasia (CIN): Bethesda Classification & LEEP",
+  "q": "A 32-year-old non-pregnant woman has a Pap smear reporting high-grade squamous intraepithelial lesion (HSIL). What is the best next step?",
+  "options": {
+   "A": "Repeat Pap smear in 12 months",
+   "B": "Hysterectomy",
+   "C": "HPV vaccination only",
+   "D": "Colposcopy with directed biopsy"
+  },
+  "correct": "D",
+  "explanation": "HSIL on cytology requires colposcopy with biopsy (or immediate excisional treatment in selected women) because of the high risk of CIN 2+. Repeat cytology would delay diagnosis."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Dysplasia (CIN): Bethesda Classification & LEEP",
+  "q": "A 30-year-old woman has biopsy-proven CIN 3 with an adequate colposcopy and the squamocolumnar junction fully visualized. Which is the most appropriate management?",
+  "options": {
+   "A": "Excision with LEEP",
+   "B": "Repeat colposcopy in 6 months",
+   "C": "Radical hysterectomy",
+   "D": "Chemoradiation"
+  },
+  "correct": "A",
+  "explanation": "CIN 2/3 is treated with excision (LEEP or cold-knife conization) or ablation when colposcopy is adequate. Hysterectomy is excessive for CIN, and observation risks progression."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Dysplasia (CIN): Bethesda Classification & LEEP",
+  "q": "A 28-year-old woman who underwent LEEP for CIN 3 two years ago is now pregnant. For which obstetric complication is she at increased risk?",
+  "options": {
+   "A": "Cervical insufficiency and preterm birth",
+   "B": "Placenta previa from a low implantation",
+   "C": "Neural tube defect in the fetus",
+   "D": "Gestational diabetes mellitus"
+  },
+  "correct": "A",
+  "explanation": "Excisional procedures like LEEP remove cervical tissue and are associated with cervical insufficiency, preterm delivery and PPROM. They do not cause neural tube defects or gestational diabetes."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Cancer: FIGO Staging & Treatment",
+  "q": "A 48-year-old woman has cervical carcinoma extending to the pelvic sidewall with unilateral hydronephrosis on CT. What is the FIGO stage?",
+  "options": {
+   "A": "IB3",
+   "B": "IIA",
+   "C": "IIB",
+   "D": "IIIB"
+  },
+  "correct": "D",
+  "explanation": "Extension to the pelvic wall and/or hydronephrosis or a nonfunctioning kidney is stage IIIB. Stage IIB involves parametrial invasion not reaching the pelvic wall."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Cancer: FIGO Staging & Treatment",
+  "q": "A 52-year-old woman has stage IIB cervical cancer with parametrial invasion not reaching the pelvic wall. What is the most appropriate primary treatment?",
+  "options": {
+   "A": "Radical hysterectomy with lymphadenectomy",
+   "B": "Concurrent cisplatin-based chemoradiation",
+   "C": "Simple hysterectomy",
+   "D": "Neoadjuvant chemotherapy alone"
+  },
+  "correct": "B",
+  "explanation": "Locally advanced cervical cancer (IB3-IVA) is treated with concurrent platinum-based chemoradiation. Radical hysterectomy is reserved for early-stage disease (up to IB2/IIA1)."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cervical Cancer: FIGO Staging & Treatment",
+  "q": "A 55-year-old woman with untreated advanced cervical cancer develops anuria, rising creatinine and bilateral hydronephrosis. What is the most common cause of death in advanced cervical cancer?",
+  "options": {
+   "A": "Renal failure from ureteral obstruction",
+   "B": "Pulmonary embolism",
+   "C": "Hepatic failure from liver metastases",
+   "D": "Hemorrhage from vesicovaginal fistula"
+  },
+  "correct": "A",
+  "explanation": "Local extension to the parametria obstructs the ureters, leading to postrenal failure and uremia, the classic cause of death in untreated cervical cancer. Distant liver metastases are uncommon."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Endometrial Cancer: Type I & II, Diagnosis & Management",
+  "q": "A 70-year-old thin woman has postmenopausal bleeding and biopsy shows uterine serous carcinoma. Which genetic alteration is most characteristic of this tumor type?",
+  "options": {
+   "A": "TP53 mutation",
+   "B": "PTEN mutation",
+   "C": "Microsatellite instability from MLH1 methylation",
+   "D": "PIK3CA mutation"
+  },
+  "correct": "A",
+  "explanation": "Type II (serous) endometrial cancer arises from atrophic endometrium and is characterized by TP53 mutations. PTEN, PIK3CA and microsatellite instability are features of estrogen-driven type I endometrioid tumors."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Endometrial Cancer: Type I & II, Diagnosis & Management",
+  "q": "A 55-year-old obese woman has a grade 1 endometrioid adenocarcinoma confined to the uterus on imaging and biopsy. What is the most appropriate management?",
+  "options": {
+   "A": "High-dose progestin therapy alone",
+   "B": "Total hysterectomy with bilateral salpingo-oophorectomy",
+   "C": "Pelvic radiation alone",
+   "D": "Carboplatin and paclitaxel"
+  },
+  "correct": "B",
+  "explanation": "Early-stage endometrial cancer is treated surgically with hysterectomy and BSO with staging. Progestin therapy is only for selected women desiring fertility preservation."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Cancer: BRCA Mutations, CA-125 & Debulking Surgery",
+  "q": "A 40-year-old woman who has completed childbearing carries a BRCA1 mutation. Which is the most effective risk-reduction strategy for ovarian cancer?",
+  "options": {
+   "A": "Annual CA-125 and transvaginal ultrasound",
+   "B": "Combined oral contraceptives alone",
+   "C": "Risk-reducing salpingo-oophorectomy",
+   "D": "Hysterectomy with ovarian conservation"
+  },
+  "correct": "C",
+  "explanation": "Risk-reducing bilateral salpingo-oophorectomy is recommended for BRCA1 carriers around age 35-40 after childbearing. Screening with CA-125 and ultrasound has not been shown to reduce mortality."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Cancer: BRCA Mutations, CA-125 & Debulking Surgery",
+  "q": "A 58-year-old woman has abdominal distension, ascites, omental caking and a CA-125 of 1,200 U/mL. Biopsy shows high-grade serous carcinoma. What is the standard primary treatment?",
+  "options": {
+   "A": "Radiation therapy to the pelvis",
+   "B": "Hormone therapy with tamoxifen alone",
+   "C": "Observation with serial CA-125",
+   "D": "Cytoreductive surgery followed by carboplatin and paclitaxel"
+  },
+  "correct": "D",
+  "explanation": "Advanced epithelial ovarian cancer is treated with maximal cytoreduction (debulking) and platinum/taxane chemotherapy; residual disease size is a key prognostic factor. Radiation has no primary role."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Cancer: BRCA Mutations, CA-125 & Debulking Surgery",
+  "q": "A woman with a BRCA-mutated high-grade serous ovarian cancer responds to platinum chemotherapy. Which maintenance therapy exploits her tumor's defect in homologous recombination repair?",
+  "options": {
+   "A": "PARP inhibitor (olaparib)",
+   "B": "Tamoxifen",
+   "C": "Methotrexate",
+   "D": "Gonadotropin-releasing hormone agonist"
+  },
+  "correct": "A",
+  "explanation": "BRCA-deficient cells cannot repair double-strand breaks by homologous recombination, so PARP inhibition causes synthetic lethality. Tamoxifen and GnRH agonists do not target this defect."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Vulvar Cancer & Lichen Sclerosus",
+  "q": "A 62-year-old woman has intense vulvar pruritus. Examination shows white, thin, parchment-like atrophic skin in a figure-of-eight pattern around the vulva and anus. What is the best treatment?",
+  "options": {
+   "A": "High-potency topical corticosteroid (clobetasol)",
+   "B": "Topical estrogen cream",
+   "C": "Imiquimod cream",
+   "D": "Oral fluconazole"
+  },
+  "correct": "A",
+  "explanation": "This is lichen sclerosus, treated first line with ultrapotent topical corticosteroids. Estrogen does not treat it."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Vulvar Cancer & Lichen Sclerosus",
+  "q": "A 66-year-old woman with long-standing lichen sclerosus now has a 2-cm firm ulcerated nodule on the labium majus that has not healed with clobetasol. What is the most appropriate next step?",
+  "options": {
+   "A": "Increase clobetasol frequency and reassess in 3 months",
+   "B": "Punch biopsy of the lesion",
+   "C": "Topical imiquimod",
+   "D": "Topical estrogen cream"
+  },
+  "correct": "B",
+  "explanation": "A persistent ulcerated or nodular lesion in lichen sclerosus must be biopsied to exclude squamous cell carcinoma, a recognized HPV-independent complication. Delaying risks missed cancer."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Infertility: Female & Male Factors, IVF Indications",
+  "q": "A 30-year-old woman has been unable to conceive for 2 years. She has regular ovulatory cycles, her partner's semen analysis is normal, and HSG shows bilateral tubal occlusion. What is the most appropriate treatment?",
+  "options": {
+   "A": "Clomiphene citrate",
+   "B": "Intrauterine insemination",
+   "C": "In vitro fertilization",
+   "D": "Letrozole"
+  },
+  "correct": "C",
+  "explanation": "Bilateral tubal obstruction is a primary indication for IVF, which bypasses the tubes. Ovulation induction and IUI require at least one patent tube."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Vaginal Cancer",
+  "q": "A 20-year-old woman has vaginal bleeding. Her mother took diethylstilbestrol during pregnancy. Biopsy of a vaginal lesion is most likely to show which tumor?",
+  "options": {
+   "A": "Clear cell adenocarcinoma",
+   "B": "Squamous cell carcinoma",
+   "C": "Sarcoma botryoides",
+   "D": "Melanoma"
+  },
+  "correct": "A",
+  "explanation": "In utero DES exposure is associated with vaginal clear cell adenocarcinoma, typically in adolescents and young women. Sarcoma botryoides occurs in infants and young girls."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Vaginal Cancer",
+  "q": "A 68-year-old woman has postcoital bleeding. Examination reveals an ulcerated mass on the upper posterior vaginal wall, and biopsy shows squamous cell carcinoma. Which factor is most strongly associated with this cancer?",
+  "options": {
+   "A": "Prenatal DES exposure",
+   "B": "Persistent high-risk HPV infection",
+   "C": "Prolonged unopposed estrogen",
+   "D": "Nulliparity"
+  },
+  "correct": "B",
+  "explanation": "Most vaginal squamous cell carcinomas are linked to persistent high-risk HPV infection, similar to cervical cancer. DES exposure is associated with clear cell adenocarcinoma instead."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Vaginal Cancer",
+  "q": "A 72-year-old woman has stage III squamous cell carcinoma of the vagina. What is the most appropriate treatment?",
+  "options": {
+   "A": "Chemoradiation",
+   "B": "Total vaginectomy alone",
+   "C": "Hormonal therapy",
+   "D": "Observation"
+  },
+  "correct": "A",
+  "explanation": "Radiation-based therapy is the mainstay for vaginal cancer, with concurrent chemotherapy for advanced stages. Surgery is limited to very early or selected lesions because of the proximity of bladder and rectum."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menopause: Symptoms, HRT Risks & Benefits",
+  "q": "A 51-year-old woman who had a hysterectomy has severe daily hot flashes. She has no contraindications to hormone therapy. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Systemic estrogen alone",
+   "B": "Estrogen plus progestin",
+   "C": "Vaginal estrogen ring only",
+   "D": "Oral bisphosphonate"
+  },
+  "correct": "A",
+  "explanation": "Systemic estrogen is the most effective treatment for vasomotor symptoms, and women without a uterus do not need a progestin since endometrial protection is unnecessary."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menopause: Symptoms, HRT Risks & Benefits",
+  "q": "According to the Women's Health Initiative, which outcome was increased with combined estrogen-progestin therapy?",
+  "options": {
+   "A": "Colorectal cancer",
+   "B": "Hip fracture",
+   "C": "Endometrial cancer",
+   "D": "Breast cancer"
+  },
+  "correct": "D",
+  "explanation": "Combined estrogen-progestin therapy increased breast cancer, stroke, VTE and coronary events, while reducing colorectal cancer and fractures. The progestin protects against endometrial cancer."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menopause: Symptoms, HRT Risks & Benefits",
+  "q": "A 58-year-old postmenopausal woman has vaginal dryness and dyspareunia with no hot flashes. Examination shows pale, thin vaginal mucosa. What is the best treatment?",
+  "options": {
+   "A": "Systemic estrogen plus progestin",
+   "B": "Low-dose vaginal estrogen",
+   "C": "Clomiphene citrate",
+   "D": "Oral medroxyprogesterone alone"
+  },
+  "correct": "B",
+  "explanation": "This is genitourinary syndrome of menopause, best treated with low-dose local vaginal estrogen, which has minimal systemic absorption."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Pelvic Organ Prolapse: Cystocele, Rectocele & Uterovaginal",
+  "q": "A 62-year-old multiparous woman reports vaginal pressure. On Valsalva, the anterior vaginal wall bulges toward the introitus. Which structure is herniating?",
+  "options": {
+   "A": "Bladder",
+   "B": "Rectum",
+   "C": "Small bowel",
+   "D": "Uterus"
+  },
+  "correct": "A",
+  "explanation": "An anterior vaginal wall bulge represents a cystocele, with bladder descent due to weakness of the pubocervical fascia. Rectocele involves the posterior wall."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Pelvic Organ Prolapse: Cystocele, Rectocele & Uterovaginal",
+  "q": "A 78-year-old woman with symptomatic uterine prolapse is a poor surgical candidate because of cardiac disease. What is the most appropriate management?",
+  "options": {
+   "A": "Sacrocolpopexy",
+   "B": "Radical hysterectomy",
+   "C": "Vaginal pessary",
+   "D": "Anticholinergic therapy"
+  },
+  "correct": "C",
+  "explanation": "A pessary is an effective nonsurgical option for prolapse in women who decline or cannot undergo surgery. Sacrocolpopexy is a major operation."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Pelvic Organ Prolapse: Cystocele, Rectocele & Uterovaginal",
+  "q": "Which factor is the most important risk factor for pelvic organ prolapse?",
+  "options": {
+   "A": "Vaginal childbirth",
+   "B": "Nulliparity",
+   "C": "Early menarche",
+   "D": "Hypothyroidism"
+  },
+  "correct": "A",
+  "explanation": "Vaginal delivery, with pelvic floor and fascial injury, is the most important risk factor, along with age, obesity and chronic straining. Nulliparity is protective."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Urinary Incontinence: Stress vs Urge & Management",
+  "q": "A 45-year-old woman leaks small amounts of urine when she coughs, sneezes or lifts heavy items. Urinalysis and post-void residual are normal. What is the best initial management?",
+  "options": {
+   "A": "Pelvic floor muscle (Kegel) exercises",
+   "B": "Oxybutynin",
+   "C": "Bethanechol",
+   "D": "Indwelling catheter"
+  },
+  "correct": "A",
+  "explanation": "This is stress incontinence from urethral hypermobility, treated first with pelvic floor exercises and lifestyle measures. Anticholinergics treat urge incontinence."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Urinary Incontinence: Stress vs Urge & Management",
+  "q": "A 60-year-old woman has sudden urgency with large-volume leakage and nocturia. Behavioral therapy was unsuccessful. Which medication is appropriate?",
+  "options": {
+   "A": "Oxybutynin",
+   "B": "Bethanechol",
+   "C": "Pseudoephedrine",
+   "D": "Midodrine"
+  },
+  "correct": "A",
+  "explanation": "Urge incontinence from detrusor overactivity is treated with antimuscarinics such as oxybutynin or a beta-3 agonist. Cholinergics and alpha agonists would worsen urgency or retention."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Urinary Incontinence: Stress vs Urge & Management",
+  "q": "A 58-year-old woman with diabetic neuropathy has constant dribbling, a palpable suprapubic mass and a post-void residual of 500 mL. What is the most appropriate management?",
+  "options": {
+   "A": "Oxybutynin",
+   "B": "Intermittent self-catheterization",
+   "C": "Midurethral sling",
+   "D": "Kegel exercises alone"
+  },
+  "correct": "B",
+  "explanation": "This is overflow incontinence from an atonic bladder, treated by bladder emptying with intermittent catheterization. Anticholinergics would worsen retention."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Contraception: Combined OCP, Progestin-Only, IUD, Implant & Sterilization",
+  "q": "A 30-year-old woman with migraine with aura requests contraception. Which method is most appropriate?",
+  "options": {
+   "A": "Copper IUD",
+   "B": "Combined oral contraceptive pill",
+   "C": "Transdermal estrogen-progestin patch",
+   "D": "Vaginal ring"
+  },
+  "correct": "A",
+  "explanation": "Migraine with aura is a contraindication to estrogen-containing contraceptives because of the increased stroke risk. The copper IUD contains no hormones."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Contraception: Combined OCP, Progestin-Only, IUD, Implant & Sterilization",
+  "q": "A 22-year-old woman has had an etonogestrel implant for 3 months and reports unscheduled spotting. What is the most common adverse effect that leads to discontinuation?",
+  "options": {
+   "A": "Irregular bleeding",
+   "B": "Weight loss",
+   "C": "Ovarian cysts",
+   "D": "Loss of bone density"
+  },
+  "correct": "A",
+  "explanation": "Unpredictable bleeding patterns are the most common reason for implant removal. The counseling should emphasize that this is not harmful."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Contraception: Combined OCP, Progestin-Only, IUD, Implant & Sterilization",
+  "q": "A 28-year-old woman with a copper IUD in place has a positive pregnancy test. Ultrasound confirms an intrauterine pregnancy at 6 weeks and the IUD strings are visible. What is the best management?",
+  "options": {
+   "A": "Remove the IUD",
+   "B": "Leave the IUD in place",
+   "C": "Perform dilation and curettage",
+   "D": "Give methotrexate"
+  },
+  "correct": "A",
+  "explanation": "With an IUD and an intrauterine pregnancy, removal is recommended when strings are visible, to reduce the risk of miscarriage, infection and preterm birth. Methotrexate treats ectopic pregnancy."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Emergency Contraception: Levonorgestrel & Cu-IUD",
+  "q": "A 24-year-old woman had unprotected intercourse 3 days ago and wants the most effective emergency contraception. Which method is best?",
+  "options": {
+   "A": "Levonorgestrel 1.5 mg PO",
+   "B": "Ulipristal acetate 30 mg PO",
+   "C": "Copper IUD insertion",
+   "D": "Combined oral contraceptive pills (Yuzpe)"
+  },
+  "correct": "C",
+  "explanation": "The copper IUD is the most effective emergency contraception and can be placed up to 5 days after intercourse. Oral options are less effective."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Emergency Contraception: Levonorgestrel & Cu-IUD",
+  "q": "What is the primary mechanism by which levonorgestrel emergency contraception prevents pregnancy?",
+  "options": {
+   "A": "Delaying or inhibiting ovulation",
+   "B": "Interrupting an implanted pregnancy",
+   "C": "Blocking sperm motility via copper ions",
+   "D": "Causing luteolysis"
+  },
+  "correct": "A",
+  "explanation": "Levonorgestrel works mainly by delaying or inhibiting ovulation. It is not effective after ovulation and does not terminate an established pregnancy."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Emergency Contraception: Levonorgestrel & Cu-IUD",
+  "q": "A woman took levonorgestrel emergency contraception 2 weeks ago, and her next menses is now 10 days late. What is the next best step?",
+  "options": {
+   "A": "Repeat levonorgestrel dose",
+   "B": "Urine pregnancy test",
+   "C": "Reassurance only",
+   "D": "Methotrexate"
+  },
+  "correct": "B",
+  "explanation": "Emergency contraception can fail and can alter cycle timing, so delayed menses by more than a week warrants a pregnancy test. Repeat dosing is not appropriate."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Female Sexual Dysfunction",
+  "q": "A 26-year-old woman cannot tolerate vaginal penetration because of involuntary contraction of the pelvic floor muscles. Pelvic exam is normal otherwise. What is the best treatment?",
+  "options": {
+   "A": "Pelvic floor physical therapy with graded vaginal dilators",
+   "B": "Flibanserin",
+   "C": "Testosterone gel",
+   "D": "Topical estrogen"
+  },
+  "correct": "A",
+  "explanation": "This is vaginismus (genito-pelvic pain/penetration disorder), treated with pelvic floor therapy, dilators and cognitive behavioral approaches."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Female Sexual Dysfunction",
+  "q": "A 35-year-old woman taking sertraline for depression reports new anorgasmia. Her depression is well controlled. What is the best management?",
+  "options": {
+   "A": "Switch to bupropion",
+   "B": "Increase the sertraline dose",
+   "C": "Switch to paroxetine",
+   "D": "Add a benzodiazepine"
+  },
+  "correct": "A",
+  "explanation": "SSRIs commonly cause sexual dysfunction. Switching to bupropion, which lacks serotonergic sexual side effects, is a standard strategy. Paroxetine has a particularly high risk."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Female Sexual Dysfunction",
+  "q": "A 29-year-old woman has never been able to achieve orgasm despite adequate stimulation. She takes no medications and her exam is normal. What is the most appropriate initial management?",
+  "options": {
+   "A": "Testosterone supplementation",
+   "B": "Sildenafil",
+   "C": "Sex therapy with education and directed masturbation",
+   "D": "Estrogen cream"
+  },
+  "correct": "C",
+  "explanation": "Primary anorgasmia is first treated with sex therapy, education and directed self-stimulation. Hormonal and PDE5 therapies lack proven benefit."
+ }
+]

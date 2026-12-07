@@ -1,0 +1,613 @@
+[
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Normal Pregnancy: Physiologic Changes by Trimester",
+  "q": "A healthy 28-week pregnant woman has routine labs. Compared with her nonpregnant values, which finding is expected?",
+  "options": {
+   "A": "Increased hematocrit",
+   "B": "Decreased serum creatinine",
+   "C": "Increased serum albumin",
+   "D": "Decreased fibrinogen"
+  },
+  "correct": "B",
+  "explanation": "Plasma volume rises more than red cell mass (dilutional anemia) and GFR increases about 50%, so creatinine falls (about 0.4-0.8 mg/dL). Albumin falls and fibrinogen rises."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Normal Pregnancy: Physiologic Changes by Trimester",
+  "q": "A 30-year-old woman at 32 weeks has a blood gas drawn for unrelated reasons: pH 7.44, PaCO2 30 mmHg, HCO3 20 mEq/L. She is asymptomatic. What explains this?",
+  "options": {
+   "A": "Early pulmonary embolism",
+   "B": "Progesterone-driven increased minute ventilation",
+   "C": "Salicylate toxicity",
+   "D": "Decreased functional residual capacity causing hypoxemia"
+  },
+  "correct": "B",
+  "explanation": "Progesterone stimulates the respiratory center, raising tidal volume and causing a compensated respiratory alkalosis (PaCO2 about 28-32). This is normal in pregnancy; FRC actually decreases but does not explain low PaCO2."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Normal Pregnancy: Physiologic Changes by Trimester",
+  "q": "A 26-year-old woman at 24 weeks has BP 100/60 mmHg, lower than her prepregnancy 120/76. She feels well. Which hemodynamic change accounts for this?",
+  "options": {
+   "A": "Decreased cardiac output",
+   "B": "Decreased systemic vascular resistance",
+   "C": "Decreased blood volume",
+   "D": "Increased venous return only"
+  },
+  "correct": "B",
+  "explanation": "Systemic vascular resistance falls due to progesterone and vasodilators, lowering BP in the second trimester despite a 30-50% rise in cardiac output and expanded blood volume."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Prenatal Care: Schedule, Labs & Ultrasound Timing",
+  "q": "A 29-year-old G1P0 woman presents at 10 weeks for her first prenatal visit. Which set of labs is part of routine initial screening?",
+  "options": {
+   "A": "Blood type/Rh, antibody screen, CBC, rubella immunity, HBsAg, HIV, syphilis",
+   "B": "Glucose challenge test and Group B streptococcus culture",
+   "C": "Quad screen and alpha-fetoprotein",
+   "D": "TSH and vitamin D level in all patients"
+  },
+  "correct": "A",
+  "explanation": "Routine initial labs include ABO/Rh, antibody screen, CBC, rubella and varicella status, HBsAg, HIV, syphilis, urine culture and chlamydia/gonorrhea. GCT and GBS are done later; quad screen is at 15-22 weeks."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Prenatal Care: Schedule, Labs & Ultrasound Timing",
+  "q": "At what gestational age is routine screening for gestational diabetes with a 50-g glucose challenge test typically performed in a low-risk woman?",
+  "options": {
+   "A": "8-10 weeks",
+   "B": "16-18 weeks",
+   "C": "24-28 weeks",
+   "D": "35-37 weeks"
+  },
+  "correct": "C",
+  "explanation": "Universal GDM screening is done at 24-28 weeks, when placental diabetogenic hormones peak. Earlier screening is reserved for high-risk women; 35-37 weeks is for GBS culture."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Prenatal Care: Schedule, Labs & Ultrasound Timing",
+  "q": "An Rh-negative, antibody-negative woman is at 28 weeks. Her partner is Rh-positive. What is the most appropriate management?",
+  "options": {
+   "A": "Administer Rh immune globulin",
+   "B": "Repeat antibody screen at 36 weeks only",
+   "C": "Administer Rh immune globulin only after delivery",
+   "D": "Perform amniocentesis for fetal blood type"
+  },
+  "correct": "A",
+  "explanation": "Unsensitized Rh-negative women receive RhIG at 28 weeks and again within 72 hours of delivery if the neonate is Rh-positive. Waiting until delivery misses antepartum sensitization risk."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "First Trimester Screening: NIPT, Nuchal Translucency",
+  "q": "A 38-year-old woman at 11 weeks has a nuchal translucency of 4 mm. Which is the best next step?",
+  "options": {
+   "A": "Reassure, as this is a normal measurement",
+   "B": "Offer genetic counseling and diagnostic testing (CVS or amniocentesis) with fetal echocardiography",
+   "C": "Repeat the ultrasound at 36 weeks",
+   "D": "Start low-dose aspirin"
+  },
+  "correct": "B",
+  "explanation": "NT of 3 mm or more is enlarged and is associated with aneuploidy, cardiac defects and other anomalies. Diagnostic testing and detailed cardiac evaluation are indicated."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "First Trimester Screening: NIPT, Nuchal Translucency",
+  "q": "A woman asks about cell-free DNA screening at 10 weeks. Which statement is accurate?",
+  "options": {
+   "A": "It is a diagnostic test that replaces amniocentesis",
+   "B": "It has high sensitivity for trisomy 21 but a positive result requires confirmatory diagnostic testing",
+   "C": "It reliably detects neural tube defects",
+   "D": "It cannot be performed before 20 weeks"
+  },
+  "correct": "B",
+  "explanation": "cfDNA from placental trophoblasts screens for trisomy 21, 18 and 13 with high sensitivity but is a screening test; positives need CVS or amniocentesis. It does not screen for neural tube defects (use AFP)."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "First Trimester Screening: NIPT, Nuchal Translucency",
+  "q": "In first-trimester combined screening, which pattern is most typical for trisomy 21?",
+  "options": {
+   "A": "Low free beta-hCG and high PAPP-A",
+   "B": "High free beta-hCG and low PAPP-A",
+   "C": "Low free beta-hCG and low PAPP-A",
+   "D": "High free beta-hCG and high PAPP-A"
+  },
+  "correct": "B",
+  "explanation": "Down syndrome shows increased free beta-hCG, decreased PAPP-A and increased nuchal translucency. Trisomy 18 shows low levels of both."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Second Trimester Anomaly Scan & Quad Screen",
+  "q": "A 27-year-old woman at 17 weeks has a quad screen with elevated maternal serum AFP. Dating by ultrasound is correct. What is the most appropriate next step?",
+  "options": {
+   "A": "Targeted ultrasound",
+   "B": "Immediate amniocentesis for karyotype",
+   "C": "Reassurance",
+   "D": "Repeat the quad screen at 28 weeks"
+  },
+  "correct": "A",
+  "explanation": "Elevated AFP suggests neural tube defect, abdominal wall defect, multiple gestation or incorrect dating. After confirming dates, a detailed ultrasound is the next step; amniotic AFP/acetylcholinesterase follows if needed."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Second Trimester Anomaly Scan & Quad Screen",
+  "q": "A quad screen shows low AFP, low estriol, high hCG and high inhibin A. Which condition is most likely?",
+  "options": {
+   "A": "Trisomy 18",
+   "B": "Trisomy 21",
+   "C": "Neural tube defect",
+   "D": "Turner syndrome"
+  },
+  "correct": "B",
+  "explanation": "The quad screen pattern for Down syndrome is low AFP, low unconjugated estriol, high hCG and high inhibin A. Trisomy 18 shows all markers low."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Second Trimester Anomaly Scan & Quad Screen",
+  "q": "The detailed anatomy scan is optimally performed at which gestational age?",
+  "options": {
+   "A": "8-10 weeks",
+   "B": "12-14 weeks",
+   "C": "18-22 weeks",
+   "D": "30-32 weeks"
+  },
+  "correct": "C",
+  "explanation": "The standard fetal anatomic survey is performed at 18-22 weeks, when structures are well visualized and anomalies can be detected."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Nausea & Vomiting of Pregnancy vs Hyperemesis Gravidarum",
+  "q": "A 25-year-old woman at 9 weeks has persistent vomiting, 6% weight loss, ketonuria and orthostasis. Which is the most appropriate initial management?",
+  "options": {
+   "A": "Outpatient doxylamine-pyridoxine only",
+   "B": "IV fluids with dextrose and thiamine, antiemetics",
+   "C": "Immediate termination of pregnancy",
+   "D": "Oral iron supplementation"
+  },
+  "correct": "B",
+  "explanation": "Hyperemesis gravidarum with dehydration and ketonuria requires IV hydration, thiamine (to prevent Wernicke encephalopathy) before dextrose, and IV antiemetics."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Nausea & Vomiting of Pregnancy vs Hyperemesis Gravidarum",
+  "q": "What is the first-line pharmacologic treatment for mild-to-moderate nausea and vomiting of pregnancy?",
+  "options": {
+   "A": "Ondansetron",
+   "B": "Metoclopramide",
+   "C": "Doxylamine plus pyridoxine (vitamin B6)",
+   "D": "Promethazine"
+  },
+  "correct": "C",
+  "explanation": "Pyridoxine with doxylamine is first-line pharmacotherapy per ACOG. Other antiemetics are used if this fails."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Nausea & Vomiting of Pregnancy vs Hyperemesis Gravidarum",
+  "q": "A woman at 10 weeks with severe vomiting has a TSH of 0.1 mIU/L and elevated free T4, with no goiter or ophthalmopathy. What is the most likely explanation?",
+  "options": {
+   "A": "Graves disease",
+   "B": "Gestational transient thyrotoxicosis due to high hCG",
+   "C": "Toxic adenoma",
+   "D": "Thyroiditis"
+  },
+  "correct": "B",
+  "explanation": "High hCG weakly stimulates the TSH receptor, causing transient biochemical hyperthyroidism in hyperemesis; it resolves without antithyroid drugs."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Gestational Diabetes: Screening (GCT), OGTT & Management",
+  "q": "A 50-g GCT at 26 weeks yields a 1-hour glucose of 150 mg/dL (threshold 140). What is the next step?",
+  "options": {
+   "A": "Diagnose GDM and start insulin",
+   "B": "100-g 3-hour OGTT",
+   "C": "Repeat GCT in 4 weeks",
+   "D": "Begin metformin"
+  },
+  "correct": "B",
+  "explanation": "A positive screen requires a diagnostic 3-hour 100-g OGTT in the two-step approach. GDM is diagnosed if two or more values meet or exceed thresholds."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Gestational Diabetes: Screening (GCT), OGTT & Management",
+  "q": "A woman with GDM follows diet and exercise but fasting glucose values remain 100-110 mg/dL. What is the preferred next therapy?",
+  "options": {
+   "A": "Insulin",
+   "B": "Glyburide only",
+   "C": "Sulfonylurea plus acarbose",
+   "D": "Observation until delivery"
+  },
+  "correct": "A",
+  "explanation": "If diet fails to reach targets (fasting under 95 mg/dL), pharmacotherapy is needed; insulin is the preferred standard agent, with metformin an acceptable alternative."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Gestational Diabetes: Screening (GCT), OGTT & Management",
+  "q": "Which neonatal complication is most associated with poorly controlled maternal gestational diabetes?",
+  "options": {
+   "A": "Neonatal hypoglycemia and macrosomia",
+   "B": "Neonatal hypercalcemia",
+   "C": "Caudal regression syndrome",
+   "D": "Microcephaly"
+  },
+  "correct": "A",
+  "explanation": "Maternal hyperglycemia causes fetal hyperinsulinemia, leading to macrosomia, shoulder dystocia and neonatal hypoglycemia. Caudal regression is linked to pregestational diabetes in the first trimester."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Preeclampsia: Diagnostic Criteria & Antihypertensive Therapy",
+  "q": "A 24-year-old primigravida at 35 weeks has BP 152/98 mmHg on two readings 6 hours apart. Urine protein/creatinine ratio is 0.4. Her BP was normal before 20 weeks. Diagnosis?",
+  "options": {
+   "A": "Chronic hypertension",
+   "B": "Gestational hypertension",
+   "C": "Preeclampsia",
+   "D": "Eclampsia"
+  },
+  "correct": "C",
+  "explanation": "New hypertension after 20 weeks (140/90 or more twice, 4 hours apart) with proteinuria (P/C ratio 0.3 or more) is preeclampsia. Chronic hypertension predates 20 weeks."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Preeclampsia: Diagnostic Criteria & Antihypertensive Therapy",
+  "q": "Which antihypertensive is contraindicated in pregnancy because of fetal renal toxicity?",
+  "options": {
+   "A": "Labetalol",
+   "B": "Nifedipine",
+   "C": "Lisinopril",
+   "D": "Methyldopa"
+  },
+  "correct": "C",
+  "explanation": "ACE inhibitors cause fetal oligohydramnios, renal failure and pulmonary hypoplasia. Labetalol, nifedipine and methyldopa are safe."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Preeclampsia: Diagnostic Criteria & Antihypertensive Therapy",
+  "q": "Which of the following is a severe feature of preeclampsia?",
+  "options": {
+   "A": "BP 142/92 mmHg",
+   "B": "Platelet count 80,000/microL",
+   "C": "Trace pedal edema",
+   "D": "Proteinuria of 0.5 g/24 h"
+  },
+  "correct": "B",
+  "explanation": "Thrombocytopenia under 100,000 is a severe feature, alongside BP of 160/110 or more, creatinine over 1.1, doubled transaminases, pulmonary edema or neurologic symptoms. Edema and mild BP elevation are not severe."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Severe Preeclampsia & Eclampsia: Magnesium Sulfate Protocol",
+  "q": "A woman with severe preeclampsia receiving magnesium sulfate has absent patellar reflexes and respiratory rate 8/min. What is the immediate treatment?",
+  "options": {
+   "A": "Calcium gluconate IV",
+   "B": "Naloxone",
+   "C": "Hydralazine",
+   "D": "Repeat magnesium bolus"
+  },
+  "correct": "A",
+  "explanation": "Loss of deep tendon reflexes then respiratory depression indicate magnesium toxicity; calcium gluconate is the antidote, along with stopping the infusion."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Severe Preeclampsia & Eclampsia: Magnesium Sulfate Protocol",
+  "q": "A woman at 36 weeks with preeclampsia has a generalized tonic-clonic seizure. Best first-line drug to treat and prevent recurrence?",
+  "options": {
+   "A": "Phenytoin",
+   "B": "Diazepam",
+   "C": "Magnesium sulfate",
+   "D": "Levetiracetam"
+  },
+  "correct": "C",
+  "explanation": "Magnesium sulfate is first-line for eclamptic seizures and prophylaxis and is superior to phenytoin or diazepam. Airway and maternal stabilization come alongside."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Severe Preeclampsia & Eclampsia: Magnesium Sulfate Protocol",
+  "q": "Which monitoring parameter is essential for a patient on a magnesium sulfate infusion?",
+  "options": {
+   "A": "Urine output, reflexes, and respiratory rate",
+   "B": "Serum potassium hourly",
+   "C": "Serum calcium hourly",
+   "D": "Fetal fibronectin"
+  },
+  "correct": "A",
+  "explanation": "Magnesium is renally excreted; oliguria raises toxicity risk. Monitor urine output (at least 30 mL/h), patellar reflexes and respiratory rate."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "HELLP Syndrome: Lab Criteria & Delivery Indications",
+  "q": "Which lab findings define HELLP syndrome?",
+  "options": {
+   "A": "Hemolysis, elevated liver enzymes, low platelets",
+   "B": "Hypertension, elevated lipase, low potassium",
+   "C": "Hypoglycemia, elevated lactate, low albumin",
+   "D": "Hemoconcentration, elevated LDH, leukocytosis"
+  },
+  "correct": "A",
+  "explanation": "HELLP is Hemolysis (schistocytes, elevated LDH), Elevated Liver enzymes and Low Platelets, a severe variant of preeclampsia."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "HELLP Syndrome: Lab Criteria & Delivery Indications",
+  "q": "A 33-year-old woman at 35 weeks has RUQ pain, platelets 60,000/microL, AST 250 U/L, and LDH 900 U/L. What is the most appropriate management?",
+  "options": {
+   "A": "Expectant management until 37 weeks",
+   "B": "Stabilize and deliver",
+   "C": "Cholecystectomy",
+   "D": "Plasmapheresis"
+  },
+  "correct": "B",
+  "explanation": "HELLP at 34 weeks or more warrants delivery after maternal stabilization with magnesium and BP control. Delay risks hepatic rupture, abruption and DIC."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Chronic Hypertension in Pregnancy",
+  "q": "A 32-year-old woman on lisinopril for hypertension is planning pregnancy. What is the best advice?",
+  "options": {
+   "A": "Continue lisinopril throughout",
+   "B": "Switch to labetalol or nifedipine before conception",
+   "C": "Stop all antihypertensives",
+   "D": "Change to losartan"
+  },
+  "correct": "B",
+  "explanation": "ACE inhibitors and ARBs are teratogenic; switch to labetalol, nifedipine or methyldopa."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Chronic Hypertension in Pregnancy",
+  "q": "A woman with chronic hypertension has a BP of 170/112 mmHg at 30 weeks. Which is the preferred acute treatment?",
+  "options": {
+   "A": "IV labetalol",
+   "B": "Sodium nitroprusside",
+   "C": "IV enalapril",
+   "D": "Oral spironolactone"
+  },
+  "correct": "A",
+  "explanation": "Severe-range BP requires prompt treatment; IV labetalol, IV hydralazine or oral immediate-release nifedipine are first line. ACE inhibitors are contraindicated."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Chronic Hypertension in Pregnancy",
+  "q": "A woman with chronic hypertension develops new proteinuria and a platelet count of 70,000 at 33 weeks. Diagnosis?",
+  "options": {
+   "A": "Chronic hypertension alone",
+   "B": "Superimposed preeclampsia with severe features",
+   "C": "Gestational hypertension",
+   "D": "Idiopathic thrombocytopenic purpura only"
+  },
+  "correct": "B",
+  "explanation": "New proteinuria or severe features such as thrombocytopenia in a woman with chronic hypertension define superimposed preeclampsia with severe features."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Preterm Labor: Definition, Risk Factors & Tocolytics",
+  "q": "Which finding is the strongest risk factor for spontaneous preterm birth?",
+  "options": {
+   "A": "Prior spontaneous preterm birth",
+   "B": "Nulliparity",
+   "C": "Maternal age 25",
+   "D": "Female fetus"
+  },
+  "correct": "A",
+  "explanation": "A history of spontaneous preterm birth is the strongest predictor. Short cervix, multiple gestation and infection are other risk factors."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Preterm Labor: Definition, Risk Factors & Tocolytics",
+  "q": "A 28-year-old at 30 weeks with preterm contractions and cervical dilation of 3 cm. Which drug is given to reduce neonatal intraventricular hemorrhage and neuroprotection?",
+  "options": {
+   "A": "Magnesium sulfate",
+   "B": "Terbutaline",
+   "C": "Indomethacin",
+   "D": "Nifedipine"
+  },
+  "correct": "A",
+  "explanation": "Magnesium sulfate before anticipated delivery under 32 weeks provides fetal neuroprotection, reducing cerebral palsy. Tocolytics only prolong labor briefly for steroids."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Preterm Labor: Definition, Risk Factors & Tocolytics",
+  "q": "Which tocolytic is contraindicated in a patient with a heart condition and may cause maternal tachycardia and hyperglycemia?",
+  "options": {
+   "A": "Nifedipine",
+   "B": "Terbutaline",
+   "C": "Indomethacin",
+   "D": "Magnesium"
+  },
+  "correct": "B",
+  "explanation": "Beta-agonists such as terbutaline cause tachycardia, pulmonary edema, hyperglycemia and hypokalemia; avoid in cardiac disease and diabetes."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Premature Rupture of Membranes (PROM) & Preterm PROM",
+  "q": "Which test confirms rupture of membranes showing fluid pooling, alkaline pH and ferning?",
+  "options": {
+   "A": "Nitrazine positive and ferning on microscopy",
+   "B": "Fetal fibronectin",
+   "C": "Wet mount with KOH",
+   "D": "Gram stain"
+  },
+  "correct": "A",
+  "explanation": "Amniotic fluid is alkaline (nitrazine turns blue) and shows ferning when dried. Vaginal pH is normally acidic."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Premature Rupture of Membranes (PROM) & Preterm PROM",
+  "q": "A woman at 32 weeks with confirmed PPROM has no contractions, fever or fetal distress. Which regimen is appropriate?",
+  "options": {
+   "A": "Immediate delivery",
+   "B": "Antenatal corticosteroids and latency antibiotics",
+   "C": "Tocolysis with terbutaline for 1 week",
+   "D": "Cerclage placement"
+  },
+  "correct": "B",
+  "explanation": "Expectant management with corticosteroids, latency antibiotics (ampicillin plus erythromycin/azithromycin) and GBS prophylaxis is standard before 34 weeks."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Premature Rupture of Membranes (PROM) & Preterm PROM",
+  "q": "A woman with PROM at 38 weeks develops fever, uterine tenderness, and fetal tachycardia. Most likely diagnosis?",
+  "options": {
+   "A": "Chorioamnionitis",
+   "B": "Abruption",
+   "C": "Pyelonephritis",
+   "D": "Endometritis"
+  },
+  "correct": "A",
+  "explanation": "Maternal fever with uterine tenderness and fetal tachycardia after membrane rupture indicates chorioamnionitis; treat with broad antibiotics and deliver."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Intrauterine Growth Restriction (IUGR) & Doppler Assessment",
+  "q": "What is the definition of fetal growth restriction by ultrasound?",
+  "options": {
+   "A": "Estimated fetal weight below the 10th percentile",
+   "B": "Estimated fetal weight below the 50th percentile",
+   "C": "Abdominal circumference above 90th percentile",
+   "D": "Birth weight over 4000 g"
+  },
+  "correct": "A",
+  "explanation": "FGR is estimated fetal weight or abdominal circumference below the 10th percentile for gestational age."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Intrauterine Growth Restriction (IUGR) & Doppler Assessment",
+  "q": "On umbilical artery Doppler in a growth-restricted fetus, which finding is most ominous?",
+  "options": {
+   "A": "Normal diastolic flow",
+   "B": "Reversed end-diastolic flow",
+   "C": "Increased end-diastolic flow",
+   "D": "Low S/D ratio"
+  },
+  "correct": "B",
+  "explanation": "Absent then reversed end-diastolic flow reflects severe placental insufficiency and impending fetal compromise; delivery is usually indicated."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Intrauterine Growth Restriction (IUGR) & Doppler Assessment",
+  "q": "Which is a common cause of asymmetric growth restriction?",
+  "options": {
+   "A": "Uteroplacental insufficiency",
+   "B": "Trisomy 18",
+   "C": "Congenital CMV",
+   "D": "Fetal alcohol syndrome"
+  },
+  "correct": "A",
+  "explanation": "Placental insufficiency (e.g. hypertension) spares the head, producing asymmetric growth restriction. Intrinsic fetal causes tend to cause symmetric restriction."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Post-Term Pregnancy: Complications & Induction",
+  "q": "Post-term pregnancy is defined as pregnancy extending to or beyond how many weeks?",
+  "options": {
+   "A": "40 weeks",
+   "B": "41 weeks",
+   "C": "42 weeks",
+   "D": "44 weeks"
+  },
+  "correct": "C",
+  "explanation": "Post-term is 42 weeks 0 days or beyond. Late term is 41 0/7 to 41 6/7 weeks."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Post-Term Pregnancy: Complications & Induction",
+  "q": "Which complication is increased in post-term pregnancy?",
+  "options": {
+   "A": "Meconium aspiration and oligohydramnios",
+   "B": "Polyhydramnios",
+   "C": "Placenta previa",
+   "D": "Neural tube defects"
+  },
+  "correct": "A",
+  "explanation": "Post-term fetuses are at risk of uteroplacental insufficiency, oligohydramnios, meconium aspiration, macrosomia and stillbirth."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Post-Term Pregnancy: Complications & Induction",
+  "q": "A 41-week nulliparous woman with a Bishop score of 3 requires induction. What is the best method?",
+  "options": {
+   "A": "Oxytocin alone immediately",
+   "B": "Cervical ripening with misoprostol or a Foley balloon",
+   "C": "Amniotomy alone",
+   "D": "Wait another week"
+  },
+  "correct": "B",
+  "explanation": "An unfavorable cervix (Bishop 6 or less) needs ripening with prostaglandins or a mechanical balloon before oxytocin."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placenta Previa: Types & Antepartum Bleeding",
+  "q": "A 33-year-old at 32 weeks has painless bright red vaginal bleeding. Fetal heart rate is normal. What should be done first?",
+  "options": {
+   "A": "Digital cervical examination",
+   "B": "Transabdominal ultrasound",
+   "C": "Amniotomy",
+   "D": "Induction of labor"
+  },
+  "correct": "B",
+  "explanation": "Painless third-trimester bleeding suggests previa; ultrasound localizes the placenta. Digital exam can provoke massive hemorrhage."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placenta Previa: Types & Antepartum Bleeding",
+  "q": "Which is a risk factor for placenta previa?",
+  "options": {
+   "A": "Prior cesarean delivery",
+   "B": "Cocaine use",
+   "C": "Hypertension",
+   "D": "Trauma"
+  },
+  "correct": "A",
+  "explanation": "Prior cesarean, multiparity, advanced age, smoking and prior previa increase risk. Cocaine and hypertension predispose to abruption."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placenta Previa: Types & Antepartum Bleeding",
+  "q": "A complete placenta previa at term is best managed by?",
+  "options": {
+   "A": "Vaginal delivery",
+   "B": "Cesarean delivery",
+   "C": "Forceps delivery",
+   "D": "Oxytocin induction"
+  },
+  "correct": "B",
+  "explanation": "Complete previa covering the os requires cesarean at 36 0/7 to 37 6/7 weeks."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placental Abruption: Concealed vs Revealed Hemorrhage",
+  "q": "A 30-year-old woman at 34 weeks has sudden painful vaginal bleeding, a tender rigid uterus and fetal distress. She uses cocaine. Diagnosis?",
+  "options": {
+   "A": "Placental abruption",
+   "B": "Placenta previa",
+   "C": "Vasa previa",
+   "D": "Uterine rupture"
+  },
+  "correct": "A",
+  "explanation": "Painful bleeding with a tense tender uterus and risk factors like cocaine or hypertension indicates abruption. Previa is painless."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placental Abruption: Concealed vs Revealed Hemorrhage",
+  "q": "A concealed abruption most commonly leads to which complication?",
+  "options": {
+   "A": "Disseminated intravascular coagulation",
+   "B": "Hypercoagulable-free state",
+   "C": "Polycythemia",
+   "D": "Hypoglycemia"
+  },
+  "correct": "A",
+  "explanation": "Retroplacental hemorrhage releases thromboplastin, causing consumptive coagulopathy (DIC). Concealed bleeding underestimates blood loss."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placental Abruption: Concealed vs Revealed Hemorrhage",
+  "q": "Which uterine finding is seen when blood penetrates the myometrium in severe abruption?",
+  "options": {
+   "A": "Couvelaire uterus",
+   "B": "Bandl ring",
+   "C": "Chadwick sign",
+   "D": "Hegar sign"
+  },
+  "correct": "A",
+  "explanation": "Couvelaire uterus is blood infiltrating the myometrium, giving a purple ecchymotic appearance; it may cause atony."
+ }
+]

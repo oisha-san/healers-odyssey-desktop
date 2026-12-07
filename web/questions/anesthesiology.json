@@ -1,0 +1,751 @@
+{
+ "specialty": "Anesthesiology",
+ "questions": [
+  {
+   "id": "q_52e7d602",
+   "topics": [],
+   "q": "A 45-year-old man (85 kg) is intubated. You calculate ideal body weight at 70 kg. What tidal volume should you set for lung-protective ventilation?",
+   "options": {
+    "A": "850 mL (10 mL/kg actual weight)",
+    "B": "420 mL (6 mL/kg ideal body weight)",
+    "C": "700 mL (10 mL/kg IBW)",
+    "D": "600 mL (8 mL/kg IBW)"
+   },
+   "correct": "B",
+   "explanation": "Lung-protective ventilation (ARDSnet): tidal volume 6 mL/kg of IDEAL body weight (height-based), not actual weight. In an obese patient using actual weight causes barotrauma/volutrauma. IBW for males: 50 + 2.3 × (height in inches above 60). Plateau pressure target ≤30 cmH2O."
+  },
+  {
+   "id": "q_1146b90c",
+   "topics": [
+    "Malignant Hyperthermia: Triggering Agents, Dantrolene & MH Protocol"
+   ],
+   "q": "A patient receives succinylcholine for rapid sequence intubation. Three minutes later, he develops masseter spasm, hyperthermia (41°C), and muscle rigidity. The MOST important immediate intervention is:",
+   "options": {
+    "A": "IV dantrolene 2.5 mg/kg",
+    "B": "IV propofol to deepen anaesthesia",
+    "C": "Continue monitoring and cool",
+    "D": "IV rocuronium to relax muscles"
+   },
+   "correct": "A",
+   "explanation": "Malignant hyperthermia: triggered by volatile agents and succinylcholine in susceptible patients (RYR1 mutation). Signs: masseter spasm (early), hypercapnia, hyperthermia, rigidity, tachycardia. STOP trigger → 100% O2 → IV dantrolene (2.5 mg/kg, repeat to 10 mg/kg max) → cooling. Rhabdomyolysis and cardiac arrest follow if untreated.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ec9ffbc8",
+   "topics": [],
+   "q": "Before an elective laparoscopic cholecystectomy, a patient mentions she takes warfarin for AF. INR is 2.8. What is the preferred bridge anticoagulation strategy for a moderate-thromboembolism-risk patient?",
+   "options": {
+    "A": "Stop warfarin 5 days pre-op; bridge with therapeutic LMWH; stop LMWH 24h pre-op",
+    "B": "Stop warfarin 2 days pre-op with no bridging",
+    "C": "Continue warfarin at full dose throughout",
+    "D": "Switch to aspirin for 1 week"
+   },
+   "correct": "A",
+   "explanation": "Perioperative anticoagulation: for moderate-risk AF (CHADS2 2-4), stop warfarin 5 days before surgery and bridge with therapeutic-dose LMWH. Stop LMWH 24h before surgery. Restart warfarin post-op when haemostasis confirmed. High-risk (CHADS2 ≥5, mechanical valve): always bridge."
+  },
+  {
+   "id": "q_71e6f9b5",
+   "topics": [
+    "Recovery Room (PACU): Aldrete Score & Discharge Criteria"
+   ],
+   "q": "A post-operative patient in PACU has SpO2 88%, RR 6, pinpoint pupils, and responds only to sternal rub. He received morphine intraoperatively. Next step?",
+   "options": {
+    "A": "Supplemental O2 and observation",
+    "B": "IV naloxone 0.4 mg titrated",
+    "C": "Immediate intubation",
+    "D": "IV flumazenil"
+   },
+   "correct": "B",
+   "explanation": "Opioid-induced respiratory depression: miosis, bradypnoea, decreased consciousness. Reverse with IV naloxone (0.1-0.4 mg titrated — avoid precipitating acute pain/hypertension). Duration of naloxone shorter than most opioids — may need repeat doses or infusion. Flumazenil reverses benzodiazepines, not opioids.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_d9cd89c8",
+   "topics": [],
+   "q": "A 65-year-old man has a preoperative assessment for elective hip replacement. He is ASA III (well-controlled type 2 diabetes and hypertension). His cardiovascular risk for major adverse cardiac events (MACE) is 2.5% calculated by RCRI. What additional test, if any, is indicated?",
+   "options": {
+    "A": "Routine coronary angiography",
+    "B": "No additional cardiac testing for low-risk surgery with RCRI <4 — functional capacity assessment sufficient",
+    "C": "Stress echo for all ASA III patients",
+    "D": "Troponin measurement preoperatively in all"
+   },
+   "correct": "B",
+   "explanation": "Preoperative cardiac assessment (ESC/ACC guidelines): calculate RCRI and assess functional capacity (≥4 METs = adequate). If RCRI <4 AND adequate functional capacity: no further cardiac testing for low-intermediate risk surgery. Additional testing (stress imaging) reserved for high-risk surgery + poor functional capacity + would change management."
+  },
+  {
+   "id": "q_7f7a602b",
+   "topics": [],
+   "q": "A 35-year-old woman is intubated for laparoscopic cholecystectomy. Post-operatively she develops stridor and biphasic breathing difficulty on extubation. She is afebrile. Most likely cause?",
+   "options": {
+    "A": "Pulmonary embolism",
+    "B": "Laryngospasm or post-extubation laryngeal oedema",
+    "C": "Anaphylaxis",
+    "D": "Haemothorax"
+   },
+   "correct": "B",
+   "explanation": "Post-extubation stridor: most common cause is laryngeal oedema (from prolonged intubation or traumatic intubation) or laryngospasm (incomplete awakening). Management: nebulised adrenaline, IV dexamethasone, humidified oxygen. Heliox for partial obstruction. Re-intubate if not improving. Anaphylaxis: urticaria, bronchospasm, hypotension."
+  },
+  {
+   "id": "q_a4688190",
+   "topics": [],
+   "q": "A 25-year-old with acute appendicitis requires a rapid sequence induction (RSI). Which combination is most commonly used?",
+   "options": {
+    "A": "Propofol + vecuronium",
+    "B": "Thiopentone or propofol + suxamethonium (RSI agent of choice) or rocuronium with sugammadex reversal",
+    "C": "Ketamine + midazolam",
+    "D": "Isoflurane inhalation induction"
+   },
+   "correct": "B",
+   "explanation": "RSI: rapid loss of consciousness + rapid onset of neuromuscular blockade to minimise aspiration risk. Induction: propofol (1.5-2.5 mg/kg) or thiopentone. NMB: suxamethonium 1.5 mg/kg (fastest onset, 60s — gold standard) OR high-dose rocuronium 1.2 mg/kg if suxamethonium contraindicated (must have sugammadex 200 mg available for reversal). Cricoid pressure (Sellick's manoeuvre) applied throughout."
+  },
+  {
+   "id": "q_c8d8e263",
+   "topics": [],
+   "q": "A 70-year-old man with COPD develops CO2 retention on standard oxygen therapy. What oxygen prescription is most appropriate during acute exacerbation?",
+   "options": {
+    "A": "15L O2 via non-rebreather mask",
+    "B": "Controlled oxygen targeting SpO2 88-92% (typically 24-28% via Venturi mask)",
+    "C": "No supplemental oxygen",
+    "D": "CPAP for all COPD patients"
+   },
+   "correct": "B",
+   "explanation": "COPD acute exacerbation: controlled low-flow oxygen targeting SpO2 88-92% (BTS guidelines). High-flow O2 can suppress hypoxic drive in CO2 retainers → worsening hypercapnia and respiratory acidosis. Venturi mask (24-28%) is precise. ABG mandatory to monitor pH/pCO2. NIV (BiPAP) if pCO2 rising and pH <7.35."
+  },
+  {
+   "id": "q_187bfe09",
+   "topics": [
+    "Malignant Hyperthermia: Triggering Agents, Dantrolene & MH Protocol"
+   ],
+   "q": "A patient receives suxamethonium and develops jaw rigidity, rising temperature (39.5°C → 41°C), rising ETCO2, and muscle rigidity despite deepening anaesthesia. Diagnosis and treatment?",
+   "options": {
+    "A": "Neuroleptic malignant syndrome — bromocriptine",
+    "B": "Malignant hyperthermia (MH) — stop volatile anaesthetic/suxamethonium, give IV dantrolene 2.5 mg/kg, active cooling",
+    "C": "Anaphylaxis — epinephrine",
+    "D": "Thyroid storm — propranolol + PTU"
+   },
+   "correct": "B",
+   "explanation": "Malignant hyperthermia: pharmacogenetic disorder (RYR1 mutation in 70%), triggered by volatile anaesthetics (halothane, sevoflurane, desflurane) and suxamethonium. Uncontrolled skeletal muscle Ca2+ release → hypermetabolism. Features: rising ETCO2 (earliest sign), hyperthermia, rigidity, acidosis, hyperkalaemia, rhabdomyolysis. Treatment: dantrolene (RYR1 antagonist, 2.5 mg/kg IV bolus, repeat to total 10 mg/kg), stop trigger, active cooling, bicarbonate, treat hyperkalaemia.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_e8d6ad93",
+   "topics": [],
+   "q": "A 25-year-old woman requires emergency intubation. She has a mouth opening of 2 cm, Mallampati class IV, and a short thyromental distance. This is a predicted difficult airway. After failed intubation on first attempt, she desaturates to 88%. Immediate next step?",
+   "options": {
+    "A": "Repeat direct laryngoscopy immediately",
+    "B": "Call for help, optimise preoxygenation, use video laryngoscope or laryngeal mask airway (LMA) as bridging device — follow Difficult Airway Society (DAS) guidelines",
+    "C": "Emergency tracheostomy immediately without further attempts",
+    "D": "Continue attempts at direct laryngoscopy indefinitely"
+   },
+   "correct": "B",
+   "explanation": "Difficult Airway Society (DAS) 2015 guidelines: after failed intubation, priority is oxygenation, not further intubation attempts. Insert LMA (supraglottic airway) as bridging device. After 3 failed intubation attempts: declare 'can't intubate, can't oxygenate' (CICO) → emergency front of neck airway (scalpel cricothyroidotomy). Video laryngoscope (GlideScope, McGrath) improves grade of view in difficult airways."
+  },
+  {
+   "id": "q_ab1e519b",
+   "topics": [
+    "Recovery Room (PACU): Aldrete Score & Discharge Criteria"
+   ],
+   "q": "A patient's SpO2 is 72% in the recovery room after a laparoscopic procedure. She is minimally responsive and has a respiratory rate of 6/min with small tidal volumes. The anaesthetist suspects opioid toxicity. Treatment?",
+   "options": {
+    "A": "Flumazenil IV (benzodiazepine antagonist)",
+    "B": "Naloxone 0.1-0.4 mg IV (opioid antagonist) titrated to adequate respiratory rate",
+    "C": "Neostigmine IV",
+    "D": "Sugammadex IV"
+   },
+   "correct": "B",
+   "explanation": "Opioid-induced respiratory depression: hypoventilation, miosis, reduced GCS. Naloxone (opioid receptor antagonist): 0.1-0.4 mg IV titrated; may need repeat dosing (short half-life ~60-90 min vs opioids). Caution: precipitates acute withdrawal and severe pain + hypertension in opioid-dependent patients. Flumazenil reverses benzodiazepines. Sugammadex reverses rocuronium/vecuronium. Neostigmine reverses non-depolarising NMB.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ceb3057c",
+   "topics": [],
+   "q": "Regional anaesthesia: which nerve block provides anaesthesia for the entire hand?",
+   "options": {
+    "A": "Median nerve block at the wrist",
+    "B": "Brachial plexus block (axillary, supraclavicular, or infraclavicular approach)",
+    "C": "Radial nerve block only",
+    "D": "Ulnar nerve block only"
+   },
+   "correct": "B",
+   "explanation": "Brachial plexus block (C5-T1): provides complete anaesthesia to the arm and hand. Approaches: axillary (most distal, safe, good for hand/forearm), infraclavicular, supraclavicular ('block of the brachial plexus' — risk of pneumothorax), interscalene (shoulder/upper arm, spares ulnar). Ultrasound guidance increases success and reduces complications. A single nerve block at the wrist only covers its specific distribution."
+  },
+  {
+   "id": "q_7edd28df",
+   "topics": [],
+   "q": "A 70-year-old woman is undergoing a 5-hour pelvic operation in the lithotomy position. Post-operatively she has bilateral calf pain, weakness, and loss of sensation below the knees. Diagnosis?",
+   "options": {
+    "A": "DVT — anticoagulation",
+    "B": "Compartment syndrome of the lower legs from prolonged lithotomy position compressing the anterior and posterior compartments — elevated compartment pressures; treat with emergency fasciotomy of all lower limb compartments",
+    "C": "Peripheral nerve injury",
+    "D": "Spinal cord injury"
+   },
+   "correct": "B",
+   "explanation": "Lithotomy position compartment syndrome: prolonged elevation of legs with compression of calf compartments → reduced perfusion → ischaemia → oedema on lowering → compartment syndrome. Hallmark: compartment pressure >30 mmHg (or within 30 mmHg of diastolic). Emergency fasciotomy of all lower limb compartments (4-compartment fasciotomy of the leg). Prevention: limit lithotomy time (<4 hours), sequential compression stockings, lower leg height periodically."
+  },
+  {
+   "id": "q_19ab7714",
+   "topics": [
+    "Local Anesthetic Systemic Toxicity (LAST): Lipid Emulsion Rescue"
+   ],
+   "q": "A 50-year-old man has local anaesthetic toxicity (bupivacaine) from a femoral nerve block. He develops confusion, seizures, and then cardiovascular collapse with broad complex tachycardia. First specific treatment?",
+   "options": {
+    "A": "IV sodium bicarbonate",
+    "B": "IV 20% lipid emulsion (Intralipid) — lipid sink mechanism: traps lipophilic bupivacaine in the aqueous/lipid boundary, reducing free drug concentration available to bind cardiac Na+ channels. Dose: 1.5 mL/kg bolus then 0.25 mL/kg/min infusion. Plus full ACLS/ALS",
+    "C": "IV atropine alone",
+    "D": "IV calcium gluconate"
+   },
+   "correct": "B",
+   "explanation": "LAST (local anaesthetic systemic toxicity): bupivacaine most cardiotoxic (long-dissociation from Na+ channels). Features: CNS (tingling, tinnitus, seizures) followed by CVS (broad complex arrhythmias, cardiac arrest). IV 20% lipid emulsion (Intralipid): specific treatment. AAGBI/ASRA guidelines: 1.5 mL/kg IV bolus, then 0.25 mL/kg/min. Repeat bolus if cardiac arrest. Avoid propofol as substitute (contains lipid but not equivalent and causes cardiovascular depression). ACLS runs concurrently.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_6e44a068",
+   "topics": [],
+   "q": "A 45-year-old woman has a total spinal block after epidural analgesia in labour. She becomes apnoeic and hypotensive. Diagnosis and management?",
+   "options": {
+    "A": "Reduce epidural drug infusion rate only",
+    "B": "Total spinal anaesthesia — high level of LA spread to cervical/brainstem level causing apnoea and cardiovascular collapse. Management: immediate left lateral tilt (aortocaval decompression), 100% O2, intubate and ventilate, IV ephedrine/phenylephrine, aggressive IV fluid resuscitation, neonatal resuscitation team",
+    "C": "Anaphylaxis — epinephrine only",
+    "D": "Aspiration — head-down tilt"
+   },
+   "correct": "B",
+   "explanation": "Total spinal block: epidural catheter inadvertently in intrathecal space → excessive LA spread. Onset: rapid (minutes). Features: rapidly ascending block → bilateral arm weakness → apnoea → cardiovascular collapse. Management: immediate RSI (intubation and ventilation), left lateral tilt (aortocaval decompression in pregnancy), vasopressors (ephedrine + phenylephrine), IV fluids, fetal monitoring and prepare for emergency delivery if needed."
+  },
+  {
+   "id": "q_91d669ad",
+   "topics": [],
+   "q": "A 65-year-old man has a chronic subdural haematoma requiring burr hole drainage under local anaesthesia with sedation. He is on clopidogrel for a coronary stent. Reversal options?",
+   "options": {
+    "A": "Clopidogrel reversal with protamine",
+    "B": "No pharmacological reversal agent is available for clopidogrel — platelet transfusion may partially restore platelet function; desmopressin (DDAVP) reduces platelet dysfunction; discuss with haematology and neurosurgery regarding timing and platelet transfusion strategy",
+    "C": "Vitamin K IV",
+    "D": "Fresh frozen plasma alone reverses clopidogrel"
+   },
+   "correct": "B",
+   "explanation": "Clopidogrel reversal: clopidogrel irreversibly binds P2Y12 receptor on platelets — no pharmacological reversal agent. Options: 1) platelet transfusion (may partially restore function — new platelets are unaffected); 2) DDAVP 0.3 mcg/kg IV (releases stored vWF, augments platelet adhesion); 3) if time allows: stop clopidogrel 5-7 days before elective procedure (new platelets generated). Cangrelor (IV reversible P2Y12 inhibitor): used for bridging in some cases."
+  },
+  {
+   "id": "q_d7a19017",
+   "topics": [
+    "Spinal Anesthesia: Baricity, Spread & Complications (PDPH, High Spinal)"
+   ],
+   "q": "A 30-year-old woman at 28 weeks gestation requires emergency appendicectomy. The anaesthetist is considering neuraxial versus general anaesthesia. What is the approximate level of sensory block required for this procedure and the concern with high spinal blocks in pregnancy?",
+   "options": {
+    "A": "T10 block is sufficient — no concerns with high block",
+    "B": "Spinal anaesthesia requires T4-T6 sensory block for abdominal surgery — the concern with high spinal in pregnancy is rapid development of maternal hypotension (due to aortocaval compression from the gravid uterus + sympathetic blockade) and potential high thoracic/cervical spread causing respiratory paralysis",
+    "C": "Epidural is safer than spinal in all cases",
+    "D": "General anaesthesia is always contraindicated in pregnancy"
+   },
+   "correct": "B",
+   "explanation": "High spinal in pregnancy: pregnancy increases spinal anaesthetic spread (progesterone softens ligamentum flavum, reduced epidural space from IVC compression, raised intra-abdominal pressure). Risk: hypotension (from sympathectomy + aortocaval compression) can cause fetal compromise. Management: left lateral tilt (15°), IV ephedrine or phenylephrine prophylaxis, IV preload. For abdominal surgery: T4 level needed. RSI + GA: alternative if spinal fails or contraindicated.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_995ab4bf",
+   "topics": [
+    "Spinal Anesthesia: Baricity, Spread & Complications (PDPH, High Spinal)"
+   ],
+   "q": "A 55-year-old man is having a knee arthroscopy. Spinal anaesthesia is performed with heavy bupivacaine 0.5% 2.5 mL (12.5 mg). Post-operatively at 6 hours he complains of a severe positional headache (worse sitting up, better lying flat). Diagnosis and management?",
+   "options": {
+    "A": "Migraine — triptan",
+    "B": "Post-dural puncture headache (PDPH) — conservative management: bed rest, adequate hydration, regular paracetamol and NSAIDs. If not resolving in 24-48h: epidural blood patch (EBP) — 15-20 mL autologous blood injected into the epidural space at the same level; 90% relief after first EBP",
+    "C": "Meningitis — LP urgently",
+    "D": "Subdural haematoma — CT head"
+   },
+   "correct": "B",
+   "explanation": "PDPH: occurs after dural puncture (spinal anaesthesia or inadvertent dural puncture with epidural). Mechanism: CSF leak → traction on meninges when upright. Features: bilateral/occipital, positional (worse upright, relieved by lying flat), onset 12-48h post-procedure, associated with tinnitus, diplopia. Risk higher with larger needle (cutting vs pencil-point). EBP: the definitive treatment — autologous blood forms a clot over the dural puncture site. Success rate >90% with 1 or 2 patches.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_3ca9a509",
+   "topics": [],
+   "q": "A 60-year-old man has right-sided chest pain and dyspnoea 2 days after a right upper lobectomy for NSCLC. CXR shows a new right-sided pleural effusion. Drain output over the last 24 hours is 1.2 L of milky fluid. Triglyceride level in the fluid is 4.2 mmol/L. Diagnosis?",
+   "options": {
+    "A": "Empyema — IV antibiotics and drain",
+    "B": "Chylothorax — injury to the thoracic duct during lobectomy; milky appearance + triglycerides >1.1 mmol/L confirms chyle. Conservative: low-fat diet with medium-chain triglycerides (MCT diet) or TPN to reduce chyle flow; octreotide. Surgical: thoracic duct ligation (thoracoscopic) or pleurodesis if conservative management fails after 2 weeks",
+    "C": "Haemothorax — urgent re-exploration",
+    "D": "Pleural transudation from cardiac failure"
+   },
+   "correct": "B",
+   "explanation": "Chylothorax: thoracic duct injury during thoracic surgery (right upper/middle lobectomy) or mediastinal dissection. Diagnosis: triglycerides >1.1 mmol/L or chylomicrons on lipoprotein analysis. Conservative management: reduced lymph flow via low-fat diet (MCT-based) or TPN + octreotide infusion (reduces thoracic duct flow). Chest drain for symptom control. Surgical ligation (thoracoscopic): after 1-2 weeks of failed conservative management or output >1.5 L/day."
+  },
+  {
+   "id": "q_ca351017",
+   "topics": [],
+   "q": "A 70-year-old man is having a right total knee replacement under spinal anaesthesia (heavy bupivacaine 0.5%, 3 mL). During surgery his BP drops from 135/80 to 78/45. HR is 55. SpO2 is 98% on oxygen. What is the first-line vasopressor in this setting?",
+   "options": {
+    "A": "Epinephrine (adrenaline) 1 mg IV",
+    "B": "Phenylephrine (alpha-1 agonist, 50-100 mcg IV boluses) or ephedrine (mixed alpha/beta, 3-6 mg IV boluses) — first-line for spinal anaesthesia-induced hypotension in non-obstetric patients; phenylephrine preferred if HR is normal or elevated; ephedrine preferred if bradycardia present (as in this case — HR 55)",
+    "C": "IV fluid bolus only — vasopressors are never first-line",
+    "D": "Noradrenaline infusion as first-line"
+   },
+   "correct": "B",
+   "explanation": "Spinal hypotension: sympathetic blockade → reduced SVR and venous return → hypotension. Phenylephrine (pure alpha-1): increases SVR without tachycardia — first-line if HR is normal or elevated. Ephedrine (mixed alpha+beta): increases HR and SVR — preferred if bradycardia (HR <60) as in this patient. Atropine 300-600 mcg IV for significant bradycardia. Prevention: left lateral tilt (obstetric patients), IV fluid co-loading (crystalloid 500 mL), prophylactic vasopressor infusion."
+  },
+  {
+   "id": "q_409facfd",
+   "topics": [
+    "Pre-anesthetic Assessment: ASA Classification & Risk Stratification"
+   ],
+   "q": "A 58-year-old man with poorly controlled type 2 diabetes (HbA1c 9.5%) and hypertension, BMI 36, is scheduled for elective laparoscopic cholecystectomy. He has no angina or heart failure and is otherwise active. What is his ASA physical status class?",
+   "options": {
+    "A": "ASA III",
+    "B": "ASA IV",
+    "C": "ASA I",
+    "D": "ASA II"
+   },
+   "correct": "A",
+   "explanation": "Poorly controlled diabetes or hypertension is a severe systemic disease, which is ASA III. ASA II covers mild, well-controlled disease or obesity with BMI 30-40; ASA IV is a constant threat to life."
+  },
+  {
+   "id": "q_c5bd44eb",
+   "topics": [
+    "Airway Assessment: Mallampati Score, Thyromental Distance & LEMON"
+   ],
+   "q": "Before elective surgery, a patient sits upright, opens the mouth maximally and protrudes the tongue without phonation. Only the soft palate and the base of the uvula are visible. What is the Mallampati class?",
+   "options": {
+    "A": "Class I",
+    "B": "Class IV",
+    "C": "Class III",
+    "D": "Class II"
+   },
+   "correct": "C",
+   "explanation": "Class III shows the soft palate and base of the uvula only. Class II also shows the full uvula and fauces; class IV shows only the hard palate."
+  },
+  {
+   "id": "q_c194481c",
+   "topics": [
+    "Difficult Airway Management Algorithm: Awake Intubation & LMA"
+   ],
+   "q": "A 60-year-old man with a large oropharyngeal tumor, trismus and stridor-free breathing needs intubation for resection. He is cooperative and hemodynamically stable. Which is the most appropriate airway plan?",
+   "options": {
+    "A": "Awake fiberoptic intubation after topical airway anesthesia",
+    "B": "Propofol and rocuronium induction followed by video laryngoscopy",
+    "C": "Induction with propofol followed by LMA placement",
+    "D": "Rapid sequence induction with succinylcholine and direct laryngoscopy"
+   },
+   "correct": "A",
+   "explanation": "An anticipated difficult airway in a cooperative patient is best managed by awake intubation, preserving spontaneous ventilation and airway tone. Induction and paralysis risk a cannot-intubate, cannot-ventilate situation."
+  },
+  {
+   "id": "q_2ce2ccaf",
+   "topics": [
+    "Fasting Guidelines (NPO): Clear Liquids, Solids & ASA Rules"
+   ],
+   "q": "A healthy 30-year-old woman is scheduled for elective surgery. She ate toast and drank tea with milk for breakfast. According to ASA fasting guidelines, what is the minimum fasting period after this light meal before general anesthesia?",
+   "options": {
+    "A": "4 hours",
+    "B": "6 hours",
+    "C": "2 hours",
+    "D": "8 hours"
+   },
+   "correct": "B",
+   "explanation": "ASA guidelines require at least 6 hours after a light meal (toast and clear liquid); clear liquids need 2 hours and fatty or fried meals 8 hours. Milk in tea counts as non-human milk, which also requires 6 hours."
+  },
+  {
+   "id": "q_c6a5cc61",
+   "topics": [
+    "Pharmacology of Inhaled Anesthetics: MAC, Blood-Gas Coefficient & Emergence"
+   ],
+   "q": "Inhaled anesthetic potency is expressed as minimum alveolar concentration (MAC). Which physical property of an agent correlates best with its potency (inversely with MAC)?",
+   "options": {
+    "A": "Blood:gas partition coefficient",
+    "B": "Vapor pressure",
+    "C": "Molecular weight",
+    "D": "Oil:gas (lipid) partition coefficient"
+   },
+   "correct": "D",
+   "explanation": "Potency follows the Meyer-Overton rule: higher lipid solubility means lower MAC. Blood:gas coefficient determines speed of induction and emergence, not potency."
+  },
+  {
+   "id": "q_6c3ae8ca",
+   "topics": [
+    "Sevoflurane, Desflurane & Isoflurane Comparison"
+   ],
+   "q": "A 4-year-old child without IV access requires mask induction for dental surgery. Which inhaled agent is the most suitable for this induction?",
+   "options": {
+    "A": "Desflurane",
+    "B": "Sevoflurane",
+    "C": "Nitrous oxide alone",
+    "D": "Isoflurane"
+   },
+   "correct": "B",
+   "explanation": "Sevoflurane is non-pungent, smooth and rapid, making it the agent of choice for inhalation induction. Desflurane and isoflurane are pungent and cause cough and laryngospasm; nitrous oxide alone is too weak (high MAC)."
+  },
+  {
+   "id": "q_9d1552ad",
+   "topics": [
+    "Total Intravenous Anesthesia (TIVA): Propofol & Remifentanil"
+   ],
+   "q": "A 45-year-old head-injured patient has been sedated with a high-dose propofol infusion for 4 days. He develops new bradyarrhythmia, severe metabolic acidosis, hyperkalemia, rhabdomyolysis and elevated triglycerides. What is the most likely diagnosis?",
+   "options": {
+    "A": "Neuroleptic malignant syndrome",
+    "B": "Serotonin syndrome",
+    "C": "Propofol infusion syndrome",
+    "D": "Malignant hyperthermia"
+   },
+   "correct": "C",
+   "explanation": "Propofol infusion syndrome follows prolonged high-dose infusion and causes lactic acidosis, rhabdomyolysis, hyperkalemia and cardiac failure; the infusion must be stopped. Malignant hyperthermia is triggered by volatile agents and succinylcholine, not propofol."
+  },
+  {
+   "id": "q_56c4eb05",
+   "topics": [
+    "Induction Agents: Propofol, Etomidate, Ketamine & Thiopental"
+   ],
+   "q": "A 68-year-old man with ischemic cardiomyopathy (EF 20%) and BP 90/55 mmHg needs emergency laparotomy. Which induction agent is the best choice to preserve hemodynamic stability?",
+   "options": {
+    "A": "Thiopental",
+    "B": "Ketamine",
+    "C": "Propofol",
+    "D": "Etomidate"
+   },
+   "correct": "D",
+   "explanation": "Etomidate causes minimal changes in heart rate, contractility and blood pressure. Propofol and thiopental cause vasodilation and myocardial depression; ketamine raises myocardial oxygen demand and can depress a catecholamine-depleted heart."
+  },
+  {
+   "id": "q_c95f46ef",
+   "topics": [
+    "Neuromuscular Blocking Agents: Succinylcholine (Fasciculations) vs Rocuronium"
+   ],
+   "q": "A 25-year-old man, 10 days after a 40% total body surface area burn, needs urgent intubation for a debridement. Which neuromuscular blocker is most appropriate for rapid sequence induction?",
+   "options": {
+    "A": "Rocuronium",
+    "B": "Succinylcholine",
+    "C": "Atracurium",
+    "D": "Vecuronium"
+   },
+   "correct": "A",
+   "explanation": "After burns, upregulated extrajunctional acetylcholine receptors make succinylcholine cause life-threatening hyperkalemia. High-dose rocuronium gives rapid intubating conditions; vecuronium and atracurium have slower onset."
+  },
+  {
+   "id": "q_42175b3b",
+   "topics": [
+    "Reversal Agents: Neostigmine + Glycopyrrolate & Sugammadex"
+   ],
+   "q": "Which statement correctly describes the mechanism of sugammadex?",
+   "options": {
+    "A": "It enhances presynaptic acetylcholine release",
+    "B": "It competitively activates postsynaptic nicotinic receptors",
+    "C": "It encapsulates free steroidal neuromuscular blockers such as rocuronium",
+    "D": "It inhibits acetylcholinesterase at the neuromuscular junction"
+   },
+   "correct": "C",
+   "explanation": "Sugammadex is a modified cyclodextrin that forms a tight 1:1 complex with rocuronium and vecuronium, removing them from the neuromuscular junction. Neostigmine works by acetylcholinesterase inhibition and needs glycopyrrolate to block muscarinic effects."
+  },
+  {
+   "id": "q_97367a9a",
+   "topics": [
+    "Opioids in Anesthesia: Fentanyl, Sufentanil & Remifentanil"
+   ],
+   "q": "A patient undergoing a remifentanil-based TIVA wakes up in severe pain minutes after the infusion is stopped. Which property of remifentanil best explains this?",
+   "options": {
+    "A": "Renal excretion of unchanged drug",
+    "B": "Redistribution into fat stores",
+    "C": "Hepatic CYP3A4 metabolism with active metabolites",
+    "D": "Rapid hydrolysis by nonspecific plasma and tissue esterases"
+   },
+   "correct": "D",
+   "explanation": "Remifentanil is hydrolyzed by nonspecific esterases and has a very short, context-insensitive half-life, so analgesia vanishes within minutes. A longer-acting analgesic should be given before emergence."
+  },
+  {
+   "id": "q_e82b0eac",
+   "topics": [
+    "Regional Anesthesia: Spinal (Intrathecal) vs Epidural Technique"
+   ],
+   "q": "A 40-year-old man undergoing inguinal hernia repair under spinal anesthesia to a T10 level develops BP 80/45 mmHg and HR 55 bpm 10 minutes after injection. Which mechanism most likely explains the hypotension?",
+   "options": {
+    "A": "Systemic local anesthetic toxicity",
+    "B": "Preganglionic sympathetic blockade causing vasodilation and venous pooling",
+    "C": "Anaphylaxis to local anesthetic",
+    "D": "Direct myocardial depression by bupivacaine"
+   },
+   "correct": "B",
+   "explanation": "Neuraxial block interrupts sympathetic outflow, causing arterial and venous dilation and reduced preload; treatment is fluids and a vasopressor such as phenylephrine or ephedrine. Systemic toxicity presents with CNS symptoms and arrhythmias."
+  },
+  {
+   "id": "q_f5f0b83b",
+   "topics": [
+    "Epidural Anesthesia: Catheter Placement, Test Dose & Infusion"
+   ],
+   "q": "During epidural catheter placement in a surgical patient, a test dose of lidocaine with epinephrine is given. Within 30 seconds the heart rate rises from 78 to 110 bpm with palpitations and BP increase. What does this indicate?",
+   "options": {
+    "A": "Intrathecal catheter placement",
+    "B": "Correct epidural placement",
+    "C": "Subdural catheter placement",
+    "D": "Intravascular catheter placement"
+   },
+   "correct": "D",
+   "explanation": "A rapid tachycardia after test dose epinephrine signals intravascular injection; the catheter should be withdrawn and replaced. Intrathecal placement would produce rapid dense sensory and motor block."
+  },
+  {
+   "id": "q_afa3f0de",
+   "topics": [
+    "Combined Spinal-Epidural (CSE) for Labor Analgesia"
+   ],
+   "q": "A 26-year-old primigravida in active labor receives combined spinal-epidural analgesia with intrathecal fentanyl and bupivacaine. Ten minutes later she reports intense itching of the face and nose without rash, wheeze or hypotension. What is the most likely cause?",
+   "options": {
+    "A": "Latex allergy",
+    "B": "Anaphylaxis to bupivacaine",
+    "C": "Total spinal anesthesia",
+    "D": "Intrathecal opioid-induced pruritus"
+   },
+   "correct": "D",
+   "explanation": "Pruritus is the most common side effect of intrathecal opioids and is mu-receptor mediated rather than histamine mediated. Anaphylaxis would cause hypotension, urticaria or bronchospasm."
+  },
+  {
+   "id": "q_9dd0cacd",
+   "topics": [
+    "Peripheral Nerve Blocks: Brachial Plexus, Femoral, Sciatic & TAP Block"
+   ],
+   "q": "A 55-year-old man undergoes shoulder arthroscopy under an interscalene brachial plexus block. He develops dyspnea with diminished right-sided breath movement, ptosis and miosis on the right. What is the most likely cause of the dyspnea?",
+   "options": {
+    "A": "Local anesthetic systemic toxicity",
+    "B": "Anaphylaxis",
+    "C": "Ipsilateral phrenic nerve blockade",
+    "D": "Pulmonary embolism"
+   },
+   "correct": "C",
+   "explanation": "Interscalene block almost always spreads to the phrenic nerve, causing hemidiaphragmatic paresis, and often to the cervical sympathetic chain, causing Horner syndrome. It should be used cautiously in patients with limited respiratory reserve."
+  },
+  {
+   "id": "q_cf712888",
+   "topics": [
+    "General vs Regional Anesthesia Decision Making"
+   ],
+   "q": "A 68-year-old woman with a hip fracture received therapeutic-dose enoxaparin 8 hours ago and is scheduled for hemiarthroplasty. Which anesthetic technique is most appropriate for now?",
+   "options": {
+    "A": "General anesthesia",
+    "B": "Lumbar epidural anesthesia",
+    "C": "Single-shot spinal anesthesia",
+    "D": "Combined spinal-epidural anesthesia"
+   },
+   "correct": "A",
+   "explanation": "Neuraxial techniques should be delayed at least 24 hours after therapeutic LMWH because of the risk of spinal epidural hematoma. General anesthesia (with peripheral blocks for analgesia) avoids this risk."
+  },
+  {
+   "id": "q_a5a285a2",
+   "topics": [
+    "Intraoperative Monitoring: ECG, SpO2, ETCO2, Temperature & NMT"
+   ],
+   "q": "During recovery from general anesthesia, a clinician wants to confirm adequate reversal of neuromuscular blockade before extubation using quantitative train-of-four monitoring. Which TOF ratio indicates adequate recovery?",
+   "options": {
+    "A": "0.5",
+    "B": "0.7",
+    "C": "0.9 or greater",
+    "D": "0.4"
+   },
+   "correct": "C",
+   "explanation": "Current standards require a TOF ratio of at least 0.9 to ensure airway protection and pharyngeal function. Lower ratios are associated with residual weakness, aspiration and hypoxemia."
+  },
+  {
+   "id": "q_8e8c902b",
+   "topics": [
+    "Anesthesia Machine: Circuit, Ventilator, Vaporizer & Gas Supply"
+   ],
+   "q": "During a long case using low-flow sevoflurane with a circle system, the surgeon asks about nephrotoxic degradation products. Which compound is produced by sevoflurane reacting with CO2 absorbent?",
+   "options": {
+    "A": "Trifluoroacetylated hepatic proteins",
+    "B": "Compound A",
+    "C": "Methanol",
+    "D": "Carbon monoxide"
+   },
+   "correct": "B",
+   "explanation": "Sevoflurane degrades in soda lime to compound A, which is nephrotoxic in rats, particularly at low fresh gas flows. Carbon monoxide arises from desflurane or isoflurane with desiccated absorbent."
+  },
+  {
+   "id": "q_7f1c13aa",
+   "topics": [
+    "Anaphylaxis Under Anesthesia: Muscle Relaxants & Latex"
+   ],
+   "q": "Five minutes after induction with propofol and rocuronium, a 35-year-old woman develops BP 60/30 mmHg, HR 140 bpm, urticaria and markedly increased airway pressures with wheezing. What is the most appropriate next step?",
+   "options": {
+    "A": "IV epinephrine",
+    "B": "IV hydrocortisone",
+    "C": "IV diphenhydramine",
+    "D": "Inhaled albuterol"
+   },
+   "correct": "A",
+   "explanation": "This is perioperative anaphylaxis, most often caused by neuromuscular blockers; epinephrine is the first-line treatment together with stopping the trigger and giving fluids. Antihistamines and steroids are adjuncts."
+  },
+  {
+   "id": "q_c0114f58",
+   "topics": [
+    "Aspiration Pneumonitis: Mendelson Syndrome & Rapid Sequence Induction"
+   ],
+   "q": "During laryngoscopy for an emergency appendectomy, gastric contents are seen in the oropharynx of a 30-year-old woman, and SpO2 falls to 88% after intubation. What is the most appropriate next step?",
+   "options": {
+    "A": "Suction the airway via the endotracheal tube before further positive pressure ventilation",
+    "B": "Prophylactic IV broad-spectrum antibiotics",
+    "C": "IV corticosteroids",
+    "D": "Immediate bronchoalveolar lavage with saline"
+   },
+   "correct": "A",
+   "explanation": "Management of witnessed aspiration is securing the airway, suctioning, and supportive care with oxygen and PEEP. Prophylactic antibiotics and steroids do not improve outcomes, and routine saline lavage is not recommended."
+  },
+  {
+   "id": "q_e16df9df",
+   "topics": [
+    "Postoperative Nausea & Vomiting (PONV): Apfel Score & Multimodal Prophylaxis"
+   ],
+   "q": "A 32-year-old nonsmoking woman with a history of motion sickness is scheduled for laparoscopic gynecologic surgery with expected postoperative opioid use. What is her approximate risk of PONV by the simplified Apfel score?",
+   "options": {
+    "A": "40%",
+    "B": "20%",
+    "C": "80%",
+    "D": "10%"
+   },
+   "correct": "C",
+   "explanation": "She has four Apfel risk factors (female, nonsmoker, history of PONV or motion sickness, postoperative opioids), giving about an 80% risk. Prophylaxis with two or three agents from different classes is warranted."
+  },
+  {
+   "id": "q_ac96a41f",
+   "topics": [
+    "Pain Management: Multimodal Analgesia, Opioid-Sparing Strategies & NSAIDs"
+   ],
+   "q": "A 65-year-old man with eGFR 28 mL/min and a history of peptic ulcer disease is planned for multimodal analgesia after open laparotomy. Which component should be avoided?",
+   "options": {
+    "A": "Ketorolac",
+    "B": "Transversus abdominis plane block",
+    "C": "Scheduled acetaminophen",
+    "D": "Renally adjusted gabapentin"
+   },
+   "correct": "A",
+   "explanation": "NSAIDs such as ketorolac are contraindicated with significant renal impairment and peptic ulcer disease because of nephrotoxicity and GI bleeding. Acetaminophen and regional blocks are safe opioid-sparing options."
+  },
+  {
+   "id": "q_fa149263",
+   "topics": [
+    "Patient-Controlled Analgesia (PCA): Dosing & Monitoring"
+   ],
+   "q": "A 45-year-old opioid-naive man is started on morphine PCA after colectomy. Which is the most reliable early sign of opioid-induced respiratory depression that should be monitored?",
+   "options": {
+    "A": "Pupillary dilation",
+    "B": "Fever",
+    "C": "Increasing sedation",
+    "D": "Tachycardia"
+   },
+   "correct": "C",
+   "explanation": "Rising sedation precedes a fall in respiratory rate and is the best early warning; supplemental oxygen can mask desaturation. Opioids cause miosis, not dilation. Basal infusions should be avoided in opioid-naive adults."
+  },
+  {
+   "id": "q_57a94ca9",
+   "topics": [
+    "Acute Postoperative Pain Pathways & Chronic Post-surgical Pain"
+   ],
+   "q": "After a knee arthroplasty, a patient describes dull, burning, poorly localized pain that persists after the initial sharp pain subsides. Which nerve fibers mediate this type of pain?",
+   "options": {
+    "A": "C fibers",
+    "B": "A-beta fibers",
+    "C": "A-delta fibers",
+    "D": "A-alpha fibers"
+   },
+   "correct": "A",
+   "explanation": "Unmyelinated C fibers carry slow, dull, burning pain, whereas thinly myelinated A-delta fibers carry fast, sharp pain. A-beta fibers carry touch and A-alpha fibers carry proprioception."
+  },
+  {
+   "id": "q_06a54fa2",
+   "topics": [
+    "Pediatric Anesthesia: Anatomic Differences, ETT Selection & Inhalation Induction"
+   ],
+   "q": "An 8-year-old girl is scheduled for tonsillectomy. Using the standard age-based formula, which cuffed endotracheal tube internal diameter is most appropriate?",
+   "options": {
+    "A": "5.5 mm",
+    "B": "5.0 mm",
+    "C": "4.5 mm",
+    "D": "7.0 mm"
+   },
+   "correct": "A",
+   "explanation": "The cuffed-tube formula is age/4 + 3.5, which gives 5.5 mm for an 8-year-old. Uncuffed tubes use age/4 + 4, and an adult-sized tube would risk subglottic injury."
+  },
+  {
+   "id": "q_aad50b69",
+   "topics": [
+    "Obstetric Anesthesia: Physiologic Changes, Labor Epidural & Emergency C-section"
+   ],
+   "q": "A 34-week pregnant woman undergoes emergency cesarean delivery under general anesthesia. During preoxygenated apnea at induction, her SpO2 falls much faster than in a nonpregnant patient. What best explains this?",
+   "options": {
+    "A": "Reduced cardiac output",
+    "B": "Decreased minute ventilation",
+    "C": "Increased hemoglobin concentration",
+    "D": "Decreased functional residual capacity with increased oxygen consumption"
+   },
+   "correct": "D",
+   "explanation": "Pregnancy reduces FRC (the oxygen reservoir) and increases oxygen consumption, so desaturation is rapid. Minute ventilation actually rises, and hemoglobin is diluted."
+  },
+  {
+   "id": "q_7f21e4f9",
+   "topics": [
+    "Cardiac Anesthesia: CPB, Heparinization & Off-pump CABG"
+   ],
+   "q": "A 62-year-old man with unstable angina on a heparin infusion is undergoing CABG with cardiopulmonary bypass. ACT remains 320 seconds despite two additional heparin boluses, and platelet count is normal. What is the most likely cause?",
+   "options": {
+    "A": "Factor V Leiden",
+    "B": "Heparin-induced thrombocytopenia",
+    "C": "Protamine excess",
+    "D": "Acquired antithrombin deficiency from preoperative heparin"
+   },
+   "correct": "D",
+   "explanation": "Heparin resistance is commonly due to reduced antithrombin after prolonged heparin therapy; it is treated with antithrombin concentrate or fresh frozen plasma. HIT would show thrombocytopenia."
+  },
+  {
+   "id": "q_f29028f5",
+   "topics": [
+    "Neuroanesthesia: Cerebral Blood Flow, ICP Management & Wake-up Test"
+   ],
+   "q": "A patient with a traumatic brain injury develops signs of impending herniation during craniotomy. Which intraoperative maneuver rapidly but temporarily lowers ICP?",
+   "options": {
+    "A": "Increasing inspired volatile anesthetic concentration",
+    "B": "Placing the patient head-down",
+    "C": "Adding nitrous oxide",
+    "D": "Hyperventilation to mild hypocapnia"
+   },
+   "correct": "D",
+   "explanation": "Hypocapnia causes cerebral vasoconstriction, reducing cerebral blood volume and ICP within minutes, but only as a temporary bridge. Volatile agents and nitrous oxide increase cerebral blood flow."
+  },
+  {
+   "id": "q_662dfb61",
+   "topics": [
+    "Thoracic Anesthesia: One-Lung Ventilation & Double-Lumen ETT"
+   ],
+   "q": "During one-lung ventilation with a left double-lumen tube for lobectomy, SpO2 falls from 98% to 85%. What is the most appropriate first step?",
+   "options": {
+    "A": "Give IV furosemide",
+    "B": "Switch the anesthetic to nitrous oxide",
+    "C": "Confirm tube position with fiberoptic bronchoscopy and increase FiO2 to 1.0",
+    "D": "Decrease FiO2 to reduce absorption atelectasis"
+   },
+   "correct": "C",
+   "explanation": "Malposition of the double-lumen tube is the most common cause of hypoxemia during OLV, so check position and give 100% oxygen first. CPAP to the nondependent lung is a later step."
+  },
+  {
+   "id": "q_f0c46eea",
+   "topics": [
+    "Postoperative Respiratory Complications: Atelectasis, Hypoxia & Reintubation"
+   ],
+   "q": "On postoperative day 1 after upper abdominal surgery, a 60-year-old smoker has SpO2 91% on room air, low-grade fever and decreased breath sounds at both bases. Chest radiograph shows bibasilar linear opacities. What is the most appropriate management?",
+   "options": {
+    "A": "Broad-spectrum IV antibiotics",
+    "B": "IV diuresis",
+    "C": "CT pulmonary angiography",
+    "D": "Incentive spirometry, deep breathing and early mobilization"
+   },
+   "correct": "D",
+   "explanation": "This picture suggests atelectasis, the commonest cause of early postoperative hypoxemia, treated with lung expansion maneuvers. Antibiotics are unnecessary without evidence of pneumonia."
+  },
+  {
+   "id": "q_f8ff47c1",
+   "topics": [
+    "Awareness Under Anesthesia: BIS Monitoring & Medicolegal Issues"
+   ],
+   "q": "A 29-year-old woman who had a cesarean under general anesthesia reports she was awake, paralyzed and heard voices during surgery, and is now anxious and sleepless. What is the most appropriate management?",
+   "options": {
+    "A": "Reassure her it was a dream",
+    "B": "Acknowledge the event, take a structured history, apologize and offer psychological support",
+    "C": "Avoid discussing it to prevent distress",
+    "D": "Prescribe a benzodiazepine and discharge"
+   },
+   "correct": "B",
+   "explanation": "Awareness requires prompt empathetic acknowledgement, structured interview and counseling referral because of the risk of PTSD. Dismissing the report worsens outcomes and medicolegal risk."
+  }
+ ]
+}

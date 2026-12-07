@@ -1,0 +1,2230 @@
+{
+ "specialty": "Pulmonology",
+ "questions": [
+  {
+   "id": "q_6e21c545",
+   "topics": [],
+   "q": "A 55-year-old ex-miner presents with progressive dyspnoea and bilateral upper lobe fibrosis. CXR shows 'eggshell calcification' of hilar lymph nodes. PFTs show a restrictive pattern. What is the most serious complication?",
+   "options": {
+    "A": "Lung cancer",
+    "B": "Progressive massive fibrosis",
+    "C": "Caplan syndrome",
+    "D": "Tuberculosis"
+   },
+   "correct": "B",
+   "explanation": "Silicosis: exposure to crystalline silica. Upper lobe fibrosis + eggshell calcification of LN. Progressive massive fibrosis (PMF) = conglomerate masses >1 cm, causes severe disability. Silicosis also increases TB risk (silicotuberculosis). Caplan = silicosis + rheumatoid nodules."
+  },
+  {
+   "id": "q_56ad12e8",
+   "topics": [],
+   "q": "A 60-year-old woman with an 80 pack-year smoking history has FEV1/FVC of 0.55, FEV1 45% predicted, severe dyspnoea, and 2 exacerbations in the last year. What GOLD stage and maintenance therapy is most appropriate?",
+   "options": {
+    "A": "GOLD 2 — LABA alone",
+    "B": "GOLD 3 — LAMA alone",
+    "C": "GOLD 3 — LABA + LAMA + inhaled steroid",
+    "D": "GOLD 4 — oral steroids"
+   },
+   "correct": "C",
+   "explanation": "GOLD Stage 3 (severe, FEV1 30-50%) with frequent exacerbations: triple therapy (LABA + LAMA + ICS) reduces exacerbations. Oral steroids are not long-term maintenance due to side effects. Pulmonary rehab, smoking cessation, and vaccination are essential."
+  },
+  {
+   "id": "q_557c5944",
+   "topics": [],
+   "q": "A 65-year-old male smoker has FEV1/FVC 0.58, FEV1 48% predicted post-bronchodilator, 2 exacerbations/year requiring antibiotics. On LAMA alone. Per GOLD 2024, what should be added?",
+   "options": {
+    "A": "Oral theophylline",
+    "B": "LABA + ICS triple therapy",
+    "C": "LABA + LAMA dual bronchodilator; consider adding ICS if eosinophils ≥300",
+    "D": "Oral prednisolone maintenance"
+   },
+   "correct": "C",
+   "explanation": "GOLD Group E (≥2 exacerbations): initial dual bronchodilator LABA+LAMA. Add ICS if blood eosinophils ≥300/μL. Triple therapy (LABA+LAMA+ICS) reduces exacerbations further. Oral steroids not recommended long-term."
+  },
+  {
+   "id": "q_d590c0b7",
+   "topics": [],
+   "q": "A 45-year-old woman has pleuritic chest pain, dyspnoea, haemoptysis after a long-haul flight. SpO2 93%, Wells score 7. CT-PA: segmental right lower lobe filling defect. Initial treatment?",
+   "options": {
+    "A": "Await V/Q scan before treating",
+    "B": "Full anticoagulation (DOAC) without delay",
+    "C": "D-dimer only",
+    "D": "Thrombolysis for all PE"
+   },
+   "correct": "B",
+   "explanation": "High-probability PE confirmed on CT-PA: start anticoagulation immediately. NICE NG158: DOACs (apixaban 10 mg BD × 7 days, then 5 mg BD) are first-line for haemodynamically stable PE. Thrombolysis only for massive PE (haemodynamic instability)."
+  },
+  {
+   "id": "q_36ce65c8",
+   "topics": [
+    "Idiopathic Pulmonary Fibrosis (IPF): UIP Pattern & Antifibrotics",
+    "Bronchiectasis: CF vs Non-CF, Imaging & Airway Clearance"
+   ],
+   "q": "A 50-year-old woman has progressive dyspnoea. CT thorax: bilateral basal honeycombing and traction bronchiectasis. PFTs: restrictive pattern, DLCO 48%. Surgical biopsy: UIP pattern. Diagnosis?",
+   "options": {
+    "A": "Hypersensitivity pneumonitis",
+    "B": "Idiopathic pulmonary fibrosis (IPF)",
+    "C": "Sarcoidosis",
+    "D": "Cryptogenic organising pneumonia"
+   },
+   "correct": "B",
+   "explanation": "IPF: UIP pattern on CT (bilateral basal/subpleural honeycombing ± reticulation) + exclusion of other causes. Restrictive PFTs + reduced DLCO. Treatment: antifibrotic therapy (nintedanib or pirfenidone) slows FVC decline.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ec51bd21",
+   "topics": [],
+   "q": "A 70-year-old man has AHI 42 on home sleep study (severe OSA), Epworth 16, and is a truck driver. First-line treatment?",
+   "options": {
+    "A": "Weight loss alone",
+    "B": "CPAP",
+    "C": "Mandibular advancement device alone",
+    "D": "Surgery"
+   },
+   "correct": "B",
+   "explanation": "Moderate-severe OSA: CPAP is first-line — proven to reduce AHI, improve daytime sleepiness, and reduce cardiovascular events. For a truck driver: DVLA requires reporting and must not drive until adequately treated. MAD is alternative for mild-moderate or CPAP intolerance."
+  },
+  {
+   "id": "q_21a2cd0f",
+   "topics": [],
+   "q": "A 35-year-old Black woman has bilateral hilar lymphadenopathy, erythema nodosum, and ankle arthritis. Serum ACE elevated. Diagnosis and prognosis?",
+   "options": {
+    "A": "Lymphoma — urgent biopsy",
+    "B": "Löfgren syndrome (acute sarcoidosis) — excellent prognosis, usually self-limiting",
+    "C": "Tuberculosis — start anti-TB",
+    "D": "Primary biliary cholangitis"
+   },
+   "correct": "B",
+   "explanation": "Löfgren syndrome: BHL + erythema nodosum + arthritis. 80-90% resolve spontaneously within 2 years. NSAIDs for joint pain. No steroids unless hypercalcaemia, ocular, cardiac, or neurological involvement."
+  },
+  {
+   "id": "q_16014785",
+   "topics": [
+    "Multidrug-Resistant TB (MDR-TB) & Extensively Drug-Resistant TB"
+   ],
+   "q": "A 55-year-old man with known HIV (CD4 18) has a right upper lobe cavitating lesion. AFB smear positive. Most critical additional test before starting TB treatment?",
+   "options": {
+    "A": "Sputum culture only",
+    "B": "GeneXpert MTB/RIF for rifampicin resistance",
+    "C": "D-dimer",
+    "D": "IGRA test"
+   },
+   "correct": "B",
+   "explanation": "TB + severe immunocompromise: GeneXpert MTB/RIF detects MTB and rifampicin resistance (proxy for MDR-TB) within 2 hours. WHO recommends as first diagnostic test. Drug-drug interactions between rifampicin and ART are also critical.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_f57717e4",
+   "topics": [
+    "Tuberculosis: Primary, Reactivation, Miliary & LTBI"
+   ],
+   "q": "A 40-year-old man on biological therapy (infliximab) for Crohn's disease develops fever, weight loss, and night sweats. CXR shows bilateral upper lobe infiltrates. Mantoux test is positive (25 mm). Sputum culture grows Mycobacterium tuberculosis. He had a negative IGRA and LTBI screen before starting infliximab. What happened?",
+   "options": {
+    "A": "Re-infection with a new strain",
+    "B": "Reactivation of latent TB (LTBT) — anti-TNF agents (especially infliximab) suppress granuloma integrity → reactivation of dormant mycobacteria",
+    "C": "De novo infection only possible, not reactivation",
+    "D": "The Mantoux result is a false positive"
+   },
+   "correct": "B",
+   "explanation": "Anti-TNF agents and TB: TNF-alpha is critical for granuloma formation and maintenance. Biologics (especially monoclonal anti-TNFs: infliximab > adalimumab > etanercept) significantly increase TB reactivation risk (5-25x). NICE guidance: screen for LTBI before starting biologics (IGRA ± Mantoux ± CXR). A negative screen can become positive if exposure occurs post-screening. Management: treat active TB with standard HRZE before restarting biologics (or switch to abatacept/ustekinumab — lower TB risk).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_73e01514",
+   "topics": [
+    "Hypersensitivity Pneumonitis: Acute, Subacute & Chronic"
+   ],
+   "q": "A 55-year-old non-smoking woman has progressive dyspnoea and a dry cough for 8 months. She lives in a house with old water damage. CXR shows bilateral upper lobe predominant infiltrates. HRCT shows extensive mosaic attenuation, ground glass, air trapping, and profuse centrilobular micronodules. BAL: lymphocytosis (CD4:CD8 <1). Diagnosis?",
+   "options": {
+    "A": "IPF (UIP pattern) — nintedanib",
+    "B": "Subacute hypersensitivity pneumonitis (HP) from mould/fungal antigen exposure",
+    "C": "Sarcoidosis — steroids",
+    "D": "Cryptogenic organising pneumonia"
+   },
+   "correct": "B",
+   "explanation": "Hypersensitivity pneumonitis (extrinsic allergic alveolitis): immune-mediated lung disease from repeated antigen exposure (mould, bird feathers, farmer's lung — Aspergillus/Thermoactinomyces). Subacute HP: upper lobe predominant mosaic pattern, centrilobular nodules, air trapping on HRCT. BAL: lymphocytosis with reduced CD4:CD8 ratio (in chronic HP, elevated CD4:CD8 may occur). Exposure avoidance is the cornerstone of treatment. Steroids for symptomatic relief. Progressive fibrotic HP: antifibrotic therapy.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_5ba14e37",
+   "topics": [
+    "Obesity Hypoventilation Syndrome: CPAP vs BiPAP"
+   ],
+   "q": "A 45-year-old man is on home NIV (BiPAP) for hypoventilation syndrome (obesity hypoventilation — OHS). His BMI is 48. Daytime pCO2 on air is 7.8 kPa. He asks what else can improve his condition. Evidence-based answer?",
+   "options": {
+    "A": "Weight loss is the only proven treatment",
+    "B": "NIV is the main treatment; bariatric surgery (if eligible) can resolve OHS by achieving sustained weight loss; weight loss of >15% often resolves hypoventilation",
+    "C": "CPAP alone is always sufficient",
+    "D": "OHS is irreversible"
+   },
+   "correct": "B",
+   "explanation": "Obesity hypoventilation syndrome (OHS): BMI ≥30 + daytime hypercapnia (pCO2 >6 kPa) + no other cause of hypoventilation. Treatment: NIV (BiPAP — superior to CPAP for OHS) + weight loss. Bariatric surgery (gastric sleeve, bypass) can achieve remission of OHS when BMI decreases significantly. Weight loss of 10-20% substantially reduces pCO2 and may allow NIV weaning. Concurrent OSA (>90% of OHS): CPAP may be sufficient if predominant OSA drives hypercapnia.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_047d3c3d",
+   "topics": [
+    "Pleural Effusion: Light's Criteria — Exudate vs Transudate",
+    "Thoracentesis: Technique, LDH/Protein Criteria"
+   ],
+   "q": "A 70-year-old man with COPD has a right-sided pleural effusion. Thoracentesis shows exudate with pH 7.35, LDH 280, protein 4.1. No malignant cells. Pleural fluid ADA is elevated. Diagnosis?",
+   "options": {
+    "A": "Transudative effusion",
+    "B": "Tuberculous pleuritis — elevated ADA (adenosine deaminase >40 U/L is highly sensitive/specific for TB pleuritis in low-prevalence countries; <40 in immunocompromised); treat with HRZE if clinical picture consistent",
+    "C": "Empyema — chest drain",
+    "D": "Heart failure"
+   },
+   "correct": "B",
+   "explanation": "Tuberculous pleuritis: exudate (protein >3.0), lymphocytic predominance, low glucose, elevated ADA (>40 U/L — sensitivity 93%, specificity 90%). Caused by delayed hypersensitivity reaction to M. tuberculosis antigens in the pleural space. Culture positive in only 30% of pleural fluid. Treatment: standard HRZE × 6 months. Corticosteroids may reduce fibrothorax risk but no survival benefit.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_323ce111",
+   "topics": [],
+   "q": "A 35-year-old non-smoker has a chronic productive cough, recurrent chest infections, and CT shows dilated, thickened bronchi in multiple lobes. Sweat chloride is 12 mmol/L. What investigation confirms the underlying diagnosis?",
+   "options": {
+    "A": "Spirometry only",
+    "B": "Nasal nitric oxide measurement (low in primary ciliary dyskinesia) + ciliary biopsy with electron microscopy (EM) + ciliary motility analysis — PCD causes bronchiectasis through defective mucociliary clearance",
+    "C": "Bronchoscopy with BAL",
+    "D": "CT pulmonary angiography"
+   },
+   "correct": "B",
+   "explanation": "Primary ciliary dyskinesia (PCD): autosomal recessive, defect in ciliary structure/function → impaired mucociliary clearance → recurrent sinopulmonary infections → bronchiectasis. Associated: situs inversus (Kartagener's if PCD + situs inversus + bronchiectasis). Diagnosis: low nasal NO (<77 nL/min) as screening, confirmed by ciliary biopsy (EM showing ultrastructural defects) + high-speed video microscopy (ciliary motility analysis)."
+  },
+  {
+   "id": "q_893016fa",
+   "topics": [],
+   "q": "A 60-year-old man with COPD has an acute exacerbation not responding to maximum medical treatment (salbutamol + ipratropium nebulisers, prednisolone, antibiotics) and controlled O2. pH is 7.30, pCO2 8.2, pO2 7.1 on 28% oxygen. Next step?",
+   "options": {
+    "A": "Increase O2 to 100% via non-rebreather mask",
+    "B": "Non-invasive ventilation (BiPAP) — type 2 acidotic respiratory failure (pH <7.35, pCO2 >6 kPa): NIV is class 1A evidence in AECOPD. Settings: IPAP 12-20 cmH2O, EPAP 4-8 cmH2O, FiO2 titrated to SpO2 88-92%",
+    "C": "Immediate intubation",
+    "D": "Continue current management"
+   },
+   "correct": "B",
+   "explanation": "NIV in AECOPD: type 2 acidotic respiratory failure (pH 7.25-7.35: strong evidence; pH <7.25: consider if NIV not available or trial). Reduces intubation by ~50% and mortality. BTS/NICE guidelines. NIV failure criteria: worsening pH despite 1-4 hours NIV, haemodynamic instability, unable to protect airway, excessive secretions → intubation."
+  },
+  {
+   "id": "q_0cf5c5d0",
+   "topics": [],
+   "q": "A 25-year-old woman has a second spontaneous left pneumothorax within 3 months. She is a tall, thin non-smoker. CXR shows 2.5 cm rim of air. After aspiration and resolution, she asks about preventing future episodes. What should be offered?",
+   "options": {
+    "A": "Discharge with outpatient follow-up only",
+    "B": "Chemical or surgical pleurodesis — after a second ipsilateral PSP, definitive pleurodesis (video-assisted thoracoscopic surgery with parietal pleurectomy or talc pleurodesis) should be offered to prevent recurrence (>80% effective)",
+    "C": "Prophylactic antibiotics",
+    "D": "Long-term oxygen therapy"
+   },
+   "correct": "B",
+   "explanation": "Recurrent PSP: after a second ipsilateral episode, or first if high-risk occupation (pilot, diver) → offer pleurodesis. VATS pleurodesis (pleurectomy + abrasion): most effective (>90% prevention), preferred in young patients. Medical pleurodesis (talc or tetracycline): alternative if high surgical risk. BTS 2023 guidelines: discuss pleurodesis after second ipsilateral PSP."
+  },
+  {
+   "id": "q_c044ad15",
+   "topics": [
+    "Mechanical Ventilation: Volume vs Pressure Control, Weaning",
+    "Idiopathic Pulmonary Fibrosis (IPF): UIP Pattern & Antifibrotics"
+   ],
+   "q": "A 50-year-old woman with IPF has a sudden severe worsening of dyspnoea. She was previously on room air but now requires 4L O2. CXR shows new bilateral infiltrates. She has no fever or evidence of infection. What is the likely diagnosis?",
+   "options": {
+    "A": "New community-acquired pneumonia",
+    "B": "Acute exacerbation of IPF (AE-IPF) — high mortality (>50%); treat with high-dose IV corticosteroids (though evidence is limited); consider ICU admission; palliation discussion is appropriate as prognosis is very poor",
+    "C": "Pulmonary embolism",
+    "D": "Pleural effusion"
+   },
+   "correct": "B",
+   "explanation": "Acute exacerbation of IPF (AE-IPF): sudden, clinically significant worsening in a patient with pre-existing IPF over ≤1 month. New bilateral infiltrates on CT. Exclusion of: infection, heart failure, PE. Aetiology: unknown (possible micro-aspiration, viral infection, occult pulmonary infection). Mortality: >50% in hospital. Treatment: empirical IV methylprednisolone (limited evidence); mechanical ventilation generally futile in AE-IPF.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_b3026a33",
+   "topics": [],
+   "q": "A 40-year-old woman has a 3-year history of wheezing, nocturnal cough, and exertional dyspnoea. She has had 3 courses of oral prednisolone in the past year. Spirometry: FEV1/FVC 0.62 with 15% and 300 mL improvement post-bronchodilator. She is on high-dose ICS/LABA. What biological therapy should be considered?",
+   "options": {
+    "A": "Add montelukast (leukotriene receptor antagonist) — first-line biologic",
+    "B": "Check blood eosinophil count and exhaled nitric oxide (FeNO) to guide biologic choice: eosinophil count ≥300/μL and/or FeNO ≥25 ppb → mepolizumab, benralizumab, or dupilumab (anti-IL-4Rα/IL-13); for allergic phenotype with elevated IgE: omalizumab (anti-IgE)",
+    "C": "Switch to oral corticosteroids indefinitely",
+    "D": "Add theophylline"
+   },
+   "correct": "B",
+   "explanation": "Severe uncontrolled asthma (≥3 OCS courses/year or maintenance OCS): refer to severe asthma service. Phenotype-directed biologic therapy: eosinophilic (T2 high) — anti-IL-5 (mepolizumab/benralizumab/reslizumab) if eosinophils ≥300/μL; dupilumab (anti-IL-4Rα) if eosinophils ≥150 + FeNO ≥25; omalizumab (anti-IgE) for allergic phenotype (elevated total IgE, sensitisation to perennial allergen). T2 low asthma: bronchial thermoplasty."
+  },
+  {
+   "id": "q_04397d34",
+   "topics": [
+    "Pulmonary Embolism: Risk Stratification, Catheter-Directed Therapy"
+   ],
+   "q": "A 65-year-old man has an acute pulmonary embolism (CT-PA confirmed). He is haemodynamically stable. His Wells score pre-test probability was 7 (high). PESI score is 98. Troponin is mildly elevated and RV dysfunction is shown on echo. What risk category and treatment?",
+   "options": {
+    "A": "Low-risk PE — DOAC and discharge from ED",
+    "B": "Intermediate-high risk (submassive) PE — admit, anticoagulate with DOAC (or UFH initially), close monitoring for haemodynamic deterioration; consider systemic thrombolysis or catheter-directed therapy if haemodynamic compromise occurs; NOT routinely thrombolysed if stable",
+    "C": "High-risk (massive) PE — immediate thrombolysis",
+    "D": "Unprovoked PE — warfarin for 3 months only"
+   },
+   "correct": "B",
+   "explanation": "PE risk stratification (ESC 2019): high-risk = haemodynamic instability → systemic thrombolysis immediately. Intermediate-high risk = stable haemodynamics + RV dysfunction (echo/CT-RV:LV ratio) + elevated troponin → admit, anticoagulate, monitor, rescue thrombolysis if deteriorates. Intermediate-low = stable + one of RV dysfunction or elevated biomarker → anticoagulate. Low risk (PESI I-II, no shock, no RV dysfunction) → early discharge with DOAC.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_dbba7eb6",
+   "topics": [],
+   "q": "A 55-year-old man has been diagnosed with obstructive sleep apnoea (AHI 42/hour) and is prescribed CPAP. At his 6-week follow-up, his compliance data shows he is using CPAP only 2 hours per night. He reports it is uncomfortable and his Epworth Sleepiness Score has barely improved. What should be done?",
+   "options": {
+    "A": "Stop CPAP — he is non-compliant",
+    "B": "Optimise CPAP: check mask fit and type (nasal, full-face, nasal pillows — try different interfaces), adjust pressures (auto-titrating CPAP adjusts pressure range; fixed pressure may need reprogramming), add heated humidification (reduces dryness and nasal congestion), address claustrophobia (desensitisation, CBT-i for anxiety around CPAP); consider mandibular advancement device (MAD) as alternative if CPAP truly not tolerated",
+    "C": "Increase CPAP pressure to maximum",
+    "D": "Prescribe modafinil for sleepiness instead"
+   },
+   "correct": "B",
+   "explanation": "CPAP non-adherence (<4 hours/night = non-compliant per AASM definition): the most common reason for treatment failure. Systematic optimisation: 1) Interface (mask type and fit — commonest fixable issue); 2) Pressure titration (auto-CPAP, ramp settings); 3) Humidification (reduces nasal irritation); 4) CBT/desensitisation for claustrophobia; 5) Follow-up support. MAD: effective for mild-moderate OSA or as an alternative to CPAP — achieves AHI reduction of 50-60% on average. Positional therapy: if predominantly supine-dependent OSA."
+  },
+  {
+   "id": "q_8789b443",
+   "topics": [
+    "Lymphangioleiomyomatosis (LAM): TSC Association & Sirolimus"
+   ],
+   "q": "A 30-year-old woman has recurrent pneumothoraces (3 episodes). She has no smoking history. CT chest shows bilateral small cystic lesions and nodules throughout the lung parenchyma. She is premenopausal. Diagnosis?",
+   "options": {
+    "A": "COPD — smoking history is required",
+    "B": "Lymphangioleiomyomatosis (LAM) — proliferation of smooth muscle-like LAM cells around airways, vessels and lymphatics → progressive airflow obstruction, chylous pleural effusions, bilateral pneumothoraces; associated with tuberous sclerosis complex (TSC); treat with sirolimus (mTOR inhibitor)",
+    "C": "Primary spontaneous pneumothorax — pleurodesis",
+    "D": "Pulmonary Langerhans cell histiocytosis — smoking-related"
+   },
+   "correct": "B",
+   "explanation": "LAM: rare, affects almost exclusively premenopausal women. TSC gene mutations (TSC1/TSC2) activate mTOR pathway → abnormal smooth muscle-like cell proliferation. Pulmonary function: obstructive + reduced DLCO. CT: bilateral thin-walled cysts throughout lungs. VEGF-D (serum): elevated in LAM. Renal angiomyolipomas (60%). Treatment: sirolimus (mTOR inhibitor, MILES trial) — reduces FEV1 decline and improves quality of life. Lung transplant for end-stage disease.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_2a609128",
+   "topics": [
+    "Pulmonary Function Tests: Spirometry, DLCO & Interpretation"
+   ],
+   "q": "A 58-year-old man with a 40 pack-year smoking history has dyspnea. Spirometry: FEV1/FVC 0.58, FEV1 55% predicted. Body plethysmography: TLC 130% predicted, DLCO 40% predicted. What is the most likely diagnosis?",
+   "options": {
+    "A": "Idiopathic pulmonary fibrosis",
+    "B": "Chronic bronchitis without emphysema",
+    "C": "Asthma",
+    "D": "Emphysema"
+   },
+   "correct": "D",
+   "explanation": "Obstruction with hyperinflation and a reduced DLCO reflects alveolar wall destruction (emphysema). In chronic bronchitis and asthma DLCO is typically normal or increased; IPF is restrictive."
+  },
+  {
+   "id": "q_ec949bbf",
+   "topics": [
+    "Pulmonary Function Tests: Spirometry, DLCO & Interpretation"
+   ],
+   "q": "A 42-year-old man with a BMI of 44 kg/m2 has exertional dyspnea. PFTs: FEV1/FVC 0.84, FVC 68% predicted, TLC 72% predicted, DLCO normal. Which is the most likely cause of this restrictive pattern?",
+   "options": {
+    "A": "Emphysema",
+    "B": "Pulmonary sarcoidosis, stage IV",
+    "C": "Interstitial lung disease from asbestos exposure",
+    "D": "Extraparenchymal restriction from obesity"
+   },
+   "correct": "D",
+   "explanation": "Restriction with a normal DLCO points to an extraparenchymal cause such as chest wall loading from obesity. Parenchymal restriction (asbestosis, sarcoidosis) lowers DLCO, and emphysema is obstructive."
+  },
+  {
+   "id": "q_64d0eb20",
+   "topics": [
+    "Pulmonary Function Tests: Spirometry, DLCO & Interpretation"
+   ],
+   "q": "A 24-year-old man presents with hemoptysis, hematuria and anemia. Anti-GBM antibodies are positive. Which DLCO finding is most expected with active alveolar hemorrhage?",
+   "options": {
+    "A": "Increased DLCO",
+    "B": "DLCO cannot be measured in anemia",
+    "C": "Normal DLCO",
+    "D": "Decreased DLCO"
+   },
+   "correct": "A",
+   "explanation": "Intra-alveolar red cells bind inhaled CO avidly, so DLCO rises during active alveolar hemorrhage (e.g., Goodpasture syndrome, GPA). Anemia alone would lower DLCO."
+  },
+  {
+   "id": "q_91cfe72f",
+   "topics": [
+    "ABG Interpretation: Acid-Base Disorders & Oxygenation"
+   ],
+   "q": "A 22-year-old woman with type 1 diabetes has vomiting and abdominal pain. ABG: pH 7.22, PaCO2 26 mmHg, HCO3 12 mEq/L. Na 138, Cl 100. Which best describes her acid-base status?",
+   "options": {
+    "A": "High anion gap metabolic acidosis with concurrent respiratory acidosis",
+    "B": "High anion gap metabolic acidosis with appropriate respiratory compensation",
+    "C": "Normal anion gap metabolic acidosis",
+    "D": "High anion gap metabolic acidosis with concurrent respiratory alkalosis"
+   },
+   "correct": "B",
+   "explanation": "Anion gap is 138-(100+12)=26. Winter formula: expected PaCO2 = 1.5(12)+8 = 26 +/-2, so compensation is appropriate; a lower or higher PaCO2 would signal an additional respiratory disorder."
+  },
+  {
+   "id": "q_0a8fe4e6",
+   "topics": [
+    "ABG Interpretation: Acid-Base Disorders & Oxygenation"
+   ],
+   "q": "A 30-year-old man is found unresponsive with a respiratory rate of 5/min and pinpoint pupils. ABG on room air: PaO2 55 mmHg, PaCO2 70 mmHg. The A-a gradient is normal. What is the mechanism of his hypoxemia?",
+   "options": {
+    "A": "Hypoventilation",
+    "B": "Diffusion limitation",
+    "C": "Right-to-left shunt",
+    "D": "Ventilation-perfusion mismatch"
+   },
+   "correct": "A",
+   "explanation": "Hypoxemia with hypercapnia and a normal A-a gradient indicates pure hypoventilation (here, opioid overdose). The other mechanisms widen the A-a gradient."
+  },
+  {
+   "id": "q_3e0586f1",
+   "topics": [
+    "ABG Interpretation: Acid-Base Disorders & Oxygenation"
+   ],
+   "q": "A 45-year-old man with lobar pneumonia is hypoxemic. PaO2 is 58 mmHg on room air and only 90 mmHg after 15 minutes of 100% oxygen. Which mechanism best explains this?",
+   "options": {
+    "A": "Intrapulmonary shunt",
+    "B": "Diffusion limitation",
+    "C": "Ventilation-perfusion mismatch with low V/Q units",
+    "D": "Hypoventilation"
+   },
+   "correct": "A",
+   "explanation": "Perfusion of completely consolidated, unventilated alveoli is a shunt, which is refractory to supplemental oxygen. V/Q mismatch, hypoventilation and diffusion limitation typically correct substantially with 100% oxygen."
+  },
+  {
+   "id": "q_c1a6fb11",
+   "topics": [
+    "COPD: GOLD Staging, Phenotypes & Escalating Therapy"
+   ],
+   "q": "A 64-year-old man with COPD has FEV1 45% predicted and 2 hospitalizations for exacerbations in the past year. Blood eosinophils are 100/uL. According to GOLD, what is the most appropriate initial maintenance therapy?",
+   "options": {
+    "A": "Triple therapy (LABA, LAMA, ICS)",
+    "B": "LAMA monotherapy",
+    "C": "LABA plus LAMA",
+    "D": "LABA plus ICS"
+   },
+   "correct": "C",
+   "explanation": "He is GOLD group E (exacerbation risk). Initial therapy is LABA+LAMA; ICS is added initially only if eosinophils are >=300/uL. ICS/LABA is not preferred in COPD."
+  },
+  {
+   "id": "q_111cfd98",
+   "topics": [
+    "COPD: GOLD Staging, Phenotypes & Escalating Therapy"
+   ],
+   "q": "A 68-year-old woman with COPD has two moderate exacerbations a year despite adherence to LABA plus LAMA with good technique. Blood eosinophils are 350/uL. What is the most appropriate next step?",
+   "options": {
+    "A": "Add scheduled oral theophylline",
+    "B": "Switch to LAMA monotherapy",
+    "C": "Escalate to LABA + LAMA + ICS",
+    "D": "Add roflumilast"
+   },
+   "correct": "C",
+   "explanation": "In patients with exacerbations on LABA+LAMA and eosinophils >=100/uL (especially >=300), GOLD recommends adding an ICS. Roflumilast is reserved for FEV1 <50% with chronic bronchitis, and theophylline is not preferred."
+  },
+  {
+   "id": "q_611ac35e",
+   "topics": [
+    "COPD: GOLD Staging, Phenotypes & Escalating Therapy"
+   ],
+   "q": "A 70-year-old man with stable severe COPD has a resting PaO2 of 52 mmHg on two occasions. Which intervention in this patient has been shown to improve survival?",
+   "options": {
+    "A": "Tiotropium",
+    "B": "Inhaled fluticasone",
+    "C": "Oral theophylline",
+    "D": "Long-term oxygen therapy for at least 15 hours per day"
+   },
+   "correct": "D",
+   "explanation": "Long-term oxygen for chronic resting hypoxemia (PaO2 <=55 mmHg) reduces mortality (NOTT/MRC trials), along with smoking cessation. Inhaled bronchodilators and ICS reduce symptoms and exacerbations but not mortality in this setting."
+  },
+  {
+   "id": "q_242c4518",
+   "topics": [
+    "COPD Exacerbation: Antibiotic Criteria & NIV"
+   ],
+   "q": "A 66-year-old man with COPD has increased dyspnea, increased sputum volume and purulent sputum for 3 days. He has received nebulized bronchodilators and oral prednisone. Which additional treatment is most appropriate?",
+   "options": {
+    "A": "CT pulmonary angiography before further therapy",
+    "B": "High-dose IV methylprednisolone for 14 days",
+    "C": "A 5-day course of an oral antibiotic",
+    "D": "IV theophylline"
+   },
+   "correct": "C",
+   "explanation": "Antibiotics are indicated when all three cardinal symptoms are present (or two including purulence, or mechanical ventilation). Steroids are given for about 5 days, not 14."
+  },
+  {
+   "id": "q_a865bff8",
+   "topics": [
+    "COPD Exacerbation: Antibiotic Criteria & NIV"
+   ],
+   "q": "A 72-year-old woman with COPD exacerbation remains tachypneic (RR 32) with accessory muscle use after initial bronchodilators and steroids. ABG: pH 7.28, PaCO2 68 mmHg. She is alert. What is the best next step?",
+   "options": {
+    "A": "Non-rebreather mask with 100% oxygen",
+    "B": "Continue current therapy and recheck ABG in 12 hours",
+    "C": "Noninvasive positive pressure ventilation",
+    "D": "Immediate endotracheal intubation"
+   },
+   "correct": "C",
+   "explanation": "Acute hypercapnic acidosis (pH <7.35, PaCO2 >45) with respiratory distress in an alert patient is the main indication for NIV, which lowers intubation and mortality. High FiO2 would risk worsening hypercapnia."
+  },
+  {
+   "id": "q_be541aa6",
+   "topics": [
+    "COPD Exacerbation: Antibiotic Criteria & NIV"
+   ],
+   "q": "A 69-year-old man with severe COPD exacerbation is being given supplemental oxygen. What is the recommended target oxygen saturation?",
+   "options": {
+    "A": "88% to 92%",
+    "B": "98% to 100%",
+    "C": "93% to 96%",
+    "D": "80% to 84%"
+   },
+   "correct": "A",
+   "explanation": "In COPD exacerbation the goal is SpO2 88-92%. Higher targets risk worsening hypercapnia through V/Q mismatch and the Haldane effect."
+  },
+  {
+   "id": "q_b51636b6",
+   "topics": [
+    "Asthma: Step Therapy, Severe Asthma & Biologic Agents"
+   ],
+   "q": "A 28-year-old woman has asthma symptoms about twice a week and no night waking. She uses no controller therapy. According to current GINA recommendations, what is the preferred treatment?",
+   "options": {
+    "A": "Daily high-dose ICS",
+    "B": "As-needed SABA alone",
+    "C": "As-needed low-dose ICS-formoterol",
+    "D": "Daily montelukast"
+   },
+   "correct": "C",
+   "explanation": "GINA prefers as-needed low-dose ICS-formoterol for steps 1-2, treating inflammation while relieving symptoms. SABA-only treatment is no longer recommended."
+  },
+  {
+   "id": "q_cc641e7c",
+   "topics": [
+    "Asthma: Step Therapy, Severe Asthma & Biologic Agents"
+   ],
+   "q": "A 41-year-old man with severe asthma has 3 exacerbations a year on high-dose ICS-LABA. Blood eosinophils 600/uL, nasal polyps, total IgE 40 IU/mL, no aeroallergen sensitization. Which biologic is most appropriate?",
+   "options": {
+    "A": "Omalizumab",
+    "B": "Roflumilast",
+    "C": "Theophylline",
+    "D": "Mepolizumab"
+   },
+   "correct": "D",
+   "explanation": "Severe eosinophilic asthma responds to anti-IL-5 therapy such as mepolizumab. Omalizumab requires allergic (IgE-mediated) asthma with sensitization and suitable IgE; roflumilast and theophylline are not asthma biologics."
+  },
+  {
+   "id": "q_00b9f7c0",
+   "topics": [
+    "Asthma: Step Therapy, Severe Asthma & Biologic Agents"
+   ],
+   "q": "A 35-year-old woman has persistent symptoms and an exacerbation despite high-dose ICS-LABA. What should be done first before escalating to a biologic?",
+   "options": {
+    "A": "Stop the ICS and start a LTRA",
+    "B": "Start oral prednisone daily indefinitely",
+    "C": "Perform bronchial thermoplasty",
+    "D": "Assess inhaler technique, adherence and comorbidities"
+   },
+   "correct": "D",
+   "explanation": "Poor technique, nonadherence, triggers and comorbidities (rhinitis, GERD, obesity) are the commonest causes of apparent severe asthma and must be addressed first. Maintenance oral steroids and thermoplasty are last-line."
+  },
+  {
+   "id": "q_1dc3063d",
+   "topics": [
+    "Exercise-Induced Bronchoconstriction"
+   ],
+   "q": "A 15-year-old boy develops cough and wheeze 10 minutes into running that resolve 30 minutes after stopping. Resting spirometry is normal. Which test best confirms the diagnosis?",
+   "options": {
+    "A": "Chest CT",
+    "B": "Exercise challenge testing showing a >=10% fall in FEV1",
+    "C": "Echocardiography",
+    "D": "Resting DLCO"
+   },
+   "correct": "B",
+   "explanation": "Exercise-induced bronchoconstriction is confirmed by a fall in FEV1 of 10% or more after standardized exercise (or eucapnic voluntary hyperventilation). Resting tests are normal."
+  },
+  {
+   "id": "q_c450cdab",
+   "topics": [
+    "Exercise-Induced Bronchoconstriction"
+   ],
+   "q": "A 17-year-old athlete with no daytime symptoms has exercise-induced bronchoconstriction only during sports. What is the most appropriate prophylaxis?",
+   "options": {
+    "A": "Inhaled albuterol 15 minutes before exercise",
+    "B": "Oral theophylline daily",
+    "C": "Oral prednisone before each practice",
+    "D": "Daily salmeterol monotherapy"
+   },
+   "correct": "A",
+   "explanation": "Pre-exercise SABA is first-line for infrequent EIB. Daily LABA monotherapy causes tolerance and is unsafe without ICS, and oral steroids are inappropriate."
+  },
+  {
+   "id": "q_023d5a63",
+   "topics": [
+    "Exercise-Induced Bronchoconstriction"
+   ],
+   "q": "Which mechanism best explains exercise-induced bronchoconstriction?",
+   "options": {
+    "A": "Airway water loss and hyperosmolarity triggering mast cell mediator release",
+    "B": "IgE cross-linking by inhaled aeroallergens",
+    "C": "Vagally mediated bradycardia",
+    "D": "Irreversible airway fibrosis"
+   },
+   "correct": "A",
+   "explanation": "Hyperventilation of cool dry air dehydrates the airway surface, causing osmotic mast cell and eosinophil release of leukotrienes and histamine. It is not primarily an allergen-driven reaction."
+  },
+  {
+   "id": "q_62db5b7e",
+   "topics": [
+    "Bronchiectasis: CF vs Non-CF, Imaging & Airway Clearance"
+   ],
+   "q": "A 55-year-old woman has daily purulent sputum for years. HRCT of the chest is obtained. Which finding is most characteristic of bronchiectasis?",
+   "options": {
+    "A": "Bronchoarterial ratio greater than 1 (signet ring sign)",
+    "B": "Tree-in-bud nodules without bronchial dilation",
+    "C": "Hyperlucent lungs with flattened diaphragms",
+    "D": "Honeycombing in the subpleural bases"
+   },
+   "correct": "A",
+   "explanation": "Bronchial dilation with a signet ring appearance and lack of bronchial tapering on HRCT is diagnostic. Honeycombing suggests fibrosis and hyperlucency suggests emphysema."
+  },
+  {
+   "id": "q_1c92dbc9",
+   "topics": [
+    "Bronchiectasis: CF vs Non-CF, Imaging & Airway Clearance"
+   ],
+   "q": "A 50-year-old woman with non-CF bronchiectasis and daily sputum production does airway clearance with oscillatory PEP. Which adjunct should be avoided?",
+   "options": {
+    "A": "Nebulized hypertonic saline",
+    "B": "Pulmonary rehabilitation",
+    "C": "Nebulized dornase alfa",
+    "D": "Long-term azithromycin for frequent exacerbations"
+   },
+   "correct": "C",
+   "explanation": "Dornase alfa benefits CF but increased exacerbations and lung function decline in non-CF bronchiectasis (RESPIRE-type trials). Other options are accepted adjuncts."
+  },
+  {
+   "id": "q_ede6cbb0",
+   "topics": [
+    "Cystic Fibrosis: CFTR Modulators (Ivacaftor, Elexacaftor-Tezacaftor)"
+   ],
+   "q": "An 8-year-old boy with cystic fibrosis has a G551D gating mutation. Which drug targets this defect?",
+   "options": {
+    "A": "Ivacaftor",
+    "B": "Dornase alfa",
+    "C": "Lumacaftor-ivacaftor",
+    "D": "Inhaled tobramycin"
+   },
+   "correct": "A",
+   "explanation": "Ivacaftor is a CFTR potentiator that increases channel open probability for gating mutations such as G551D. Lumacaftor-ivacaftor is for F508del homozygotes; dornase and tobramycin are not CFTR modulators."
+  },
+  {
+   "id": "q_6a10aa1d",
+   "topics": [
+    "Cystic Fibrosis: CFTR Modulators (Ivacaftor, Elexacaftor-Tezacaftor)"
+   ],
+   "q": "What is the mechanism of action of tezacaftor and elexacaftor in cystic fibrosis?",
+   "options": {
+    "A": "Correct F508del CFTR misfolding and increase trafficking to the cell surface",
+    "B": "Inhibit epithelial sodium channels",
+    "C": "Increase the open probability of CFTR channels at the surface",
+    "D": "Cleave extracellular DNA in sputum"
+   },
+   "correct": "A",
+   "explanation": "Correctors improve folding and delivery of F508del CFTR to the cell surface. Ivacaftor is the potentiator that holds the channel open."
+  },
+  {
+   "id": "q_42d8025f",
+   "topics": [
+    "Cystic Fibrosis: CFTR Modulators (Ivacaftor, Elexacaftor-Tezacaftor)"
+   ],
+   "q": "A 19-year-old with cystic fibrosis begins elexacaftor-tezacaftor-ivacaftor. Which monitoring is most appropriate?",
+   "options": {
+    "A": "Periodic liver function tests",
+    "B": "Monthly serum lipase",
+    "C": "Serial audiograms",
+    "D": "Weekly ECG for QTc"
+   },
+   "correct": "A",
+   "explanation": "Triple modulator therapy can cause transaminase elevation, so LFTs are checked at baseline and periodically. Audiograms relate to aminoglycosides."
+  },
+  {
+   "id": "q_5251a4a9",
+   "topics": [
+    "Pulmonary Embolism: Risk Stratification, Catheter-Directed Therapy"
+   ],
+   "q": "A 60-year-old woman with acute PE has BP 118/74 mmHg and HR 108/min. Echocardiography shows RV dilation and troponin is elevated. What is the best management?",
+   "options": {
+    "A": "Inferior vena cava filter alone",
+    "B": "Surgical embolectomy",
+    "C": "Immediate systemic alteplase",
+    "D": "Parenteral anticoagulation with close monitoring and rescue reperfusion if she deteriorates"
+   },
+   "correct": "D",
+   "explanation": "This is intermediate-high risk PE. Anticoagulation with monitoring is standard; routine thrombolysis (PEITHO) reduced decompensation but increased major bleeding and stroke."
+  },
+  {
+   "id": "q_813b14e3",
+   "topics": [
+    "Pulmonary Embolism: Risk Stratification, Catheter-Directed Therapy"
+   ],
+   "q": "A 70-year-old man has massive PE with BP 70/40 mmHg. He had neurosurgery 5 days ago. What is the most appropriate treatment?",
+   "options": {
+    "A": "Catheter-directed therapy or surgical embolectomy",
+    "B": "Systemic alteplase",
+    "C": "Oral DOAC alone",
+    "D": "Observation with fluids only"
+   },
+   "correct": "A",
+   "explanation": "High-risk PE needs reperfusion, but recent neurosurgery is an absolute contraindication to systemic lysis. Catheter-directed or surgical removal is preferred."
+  },
+  {
+   "id": "q_0bc87cbd",
+   "topics": [
+    "Chronic Thromboembolic Pulmonary Hypertension (CTEPH)"
+   ],
+   "q": "A 55-year-old woman has persistent dyspnea 6 months after PE despite anticoagulation. Echocardiography suggests pulmonary hypertension. What is the best next test?",
+   "options": {
+    "A": "CT pulmonary angiography",
+    "B": "Lung biopsy",
+    "C": "Bronchoscopy",
+    "D": "Ventilation-perfusion scan"
+   },
+   "correct": "D",
+   "explanation": "V/Q scanning is the preferred screening test for CTEPH because it is more sensitive than CTPA; a normal V/Q essentially excludes CTEPH."
+  },
+  {
+   "id": "q_2cfe8d9b",
+   "topics": [
+    "Chronic Thromboembolic Pulmonary Hypertension (CTEPH)"
+   ],
+   "q": "A 50-year-old man has CTEPH confirmed on pulmonary angiography with proximal, surgically accessible thrombi. What is the treatment of choice?",
+   "options": {
+    "A": "Pulmonary thromboendarterectomy",
+    "B": "Balloon pulmonary angioplasty",
+    "C": "Lung transplantation",
+    "D": "Riociguat"
+   },
+   "correct": "A",
+   "explanation": "Pulmonary thromboendarterectomy is potentially curative and first-line for operable CTEPH. Riociguat and balloon angioplasty are for inoperable or residual disease."
+  },
+  {
+   "id": "q_5865934c",
+   "topics": [
+    "Chronic Thromboembolic Pulmonary Hypertension (CTEPH)"
+   ],
+   "q": "A 62-year-old man has inoperable CTEPH and is on lifelong anticoagulation. Which drug is approved for him?",
+   "options": {
+    "A": "Sildenafil",
+    "B": "Bosentan",
+    "C": "Riociguat",
+    "D": "Amlodipine"
+   },
+   "correct": "C",
+   "explanation": "Riociguat, a soluble guanylate cyclase stimulator, is the only drug approved for inoperable CTEPH (CHEST-1). Calcium channel blockers are only for vasoreactive PAH."
+  },
+  {
+   "id": "q_7a8f676a",
+   "topics": [
+    "Pulmonary Arterial Hypertension: ERA, PDE5 Inhibitors & Prostacyclins"
+   ],
+   "q": "A 38-year-old woman has PAH, WHO functional class IV with rapid progression and right heart failure. What is the most appropriate therapy?",
+   "options": {
+    "A": "Oral amlodipine",
+    "B": "Oral sildenafil alone",
+    "C": "Intravenous epoprostenol",
+    "D": "Inhaled albuterol"
+   },
+   "correct": "C",
+   "explanation": "Parenteral prostacyclin (epoprostenol or treprostinil) is indicated for high-risk PAH with FC IV disease."
+  },
+  {
+   "id": "q_20933bd5",
+   "topics": [
+    "Pulmonary Arterial Hypertension: ERA, PDE5 Inhibitors & Prostacyclins"
+   ],
+   "q": "A 32-year-old woman with PAH is started on bosentan. Which counseling and monitoring is most appropriate?",
+   "options": {
+    "A": "Monthly liver tests and pregnancy tests",
+    "B": "Monthly TSH",
+    "C": "Annual audiometry only",
+    "D": "Weekly INR"
+   },
+   "correct": "A",
+   "explanation": "Bosentan causes dose-dependent hepatotoxicity and is teratogenic, so monthly LFTs and pregnancy tests are required."
+  },
+  {
+   "id": "q_f53eff3e",
+   "topics": [
+    "Pulmonary Arterial Hypertension: ERA, PDE5 Inhibitors & Prostacyclins"
+   ],
+   "q": "A man with PAH is taking sildenafil. Which drug should be avoided?",
+   "options": {
+    "A": "Warfarin",
+    "B": "Oxygen",
+    "C": "Sublingual nitroglycerin",
+    "D": "Furosemide"
+   },
+   "correct": "C",
+   "explanation": "PDE5 inhibitors potentiate cGMP-mediated vasodilation, so concurrent nitrates can cause severe hypotension."
+  },
+  {
+   "id": "q_ca81335d",
+   "topics": [
+    "ARDS: Berlin Definition, Ventilator Strategy & Prone Positioning"
+   ],
+   "q": "A 50-year-old man with sepsis is mechanically ventilated for acute bilateral infiltrates without heart failure. On FiO2 0.8 and PEEP 10 cm H2O his PaO2 is 72 mmHg. Per the Berlin definition, how is this classified?",
+   "options": {
+    "A": "Cardiogenic pulmonary edema",
+    "B": "Mild ARDS",
+    "C": "Severe ARDS",
+    "D": "Moderate ARDS"
+   },
+   "correct": "C",
+   "explanation": "The PaO2/FiO2 ratio is 72/0.8 = 90, which is at or below 100 with PEEP >=5, defining severe ARDS."
+  },
+  {
+   "id": "q_9d76bf67",
+   "topics": [
+    "ARDS: Berlin Definition, Ventilator Strategy & Prone Positioning"
+   ],
+   "q": "A 175 cm tall man (weight 110 kg) is intubated for ARDS. Predicted body weight is about 70 kg. Which initial tidal volume is most appropriate?",
+   "options": {
+    "A": "1050 mL",
+    "B": "850 mL",
+    "C": "420 mL",
+    "D": "660 mL"
+   },
+   "correct": "C",
+   "explanation": "Lung-protective ventilation uses about 6 mL/kg of predicted (not actual) body weight (about 420 mL) with plateau pressure under 30 cm H2O."
+  },
+  {
+   "id": "q_b1bbb3b4",
+   "topics": [
+    "ARDS: Berlin Definition, Ventilator Strategy & Prone Positioning"
+   ],
+   "q": "A patient with ARDS has PaO2/FiO2 110 on PEEP 12 and FiO2 0.7 after optimization. Which intervention has a proven mortality benefit?",
+   "options": {
+    "A": "Routine neuromuscular blockade",
+    "B": "High-frequency oscillatory ventilation",
+    "C": "Inhaled nitric oxide",
+    "D": "Prone positioning for at least 12-16 hours daily"
+   },
+   "correct": "D",
+   "explanation": "PROSEVA showed lower mortality with early prolonged proning in severe ARDS. HFOV increased mortality and inhaled NO did not improve survival."
+  },
+  {
+   "id": "q_80daa330",
+   "topics": [
+    "Community-Acquired Pneumonia: PSI/PORT Score & CURB-65"
+   ],
+   "q": "A 68-year-old man with pneumonia is confused. BUN is 28 mg/dL, RR 22/min, BP 110/70 mmHg. What is his CURB-65 score?",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "3",
+    "D": "1"
+   },
+   "correct": "C",
+   "explanation": "Confusion, urea >19 mg/dL and age >=65 each score one. RR >=30 and BP <90/60 are not met, giving 3."
+  },
+  {
+   "id": "q_7f6feeaa",
+   "topics": [
+    "Community-Acquired Pneumonia: PSI/PORT Score & CURB-65"
+   ],
+   "q": "A 35-year-old healthy woman has mild CAP, PSI class I, with normal vital signs and no comorbidities. What is the best treatment?",
+   "options": {
+    "A": "Outpatient high-dose amoxicillin",
+    "B": "Intravenous vancomycin plus piperacillin-tazobactam",
+    "C": "Inpatient ceftriaxone plus azithromycin",
+    "D": "ICU admission"
+   },
+   "correct": "A",
+   "explanation": "Low-risk patients without comorbidities are treated as outpatients with amoxicillin (or doxycycline)."
+  },
+  {
+   "id": "q_a10cae93",
+   "topics": [
+    "Community-Acquired Pneumonia: PSI/PORT Score & CURB-65"
+   ],
+   "q": "A 62-year-old man in the ICU needs vasopressors for septic shock from CAP. He has no MRSA or Pseudomonas risk factors. Which empiric regimen is best?",
+   "options": {
+    "A": "Vancomycin plus piperacillin-tazobactam",
+    "B": "Ceftriaxone plus azithromycin",
+    "C": "Levofloxacin monotherapy",
+    "D": "Amoxicillin alone"
+   },
+   "correct": "B",
+   "explanation": "Severe CAP requires a beta-lactam plus a macrolide (or respiratory fluoroquinolone). Broader coverage is unnecessary without risk factors."
+  },
+  {
+   "id": "q_0d2388fc",
+   "topics": [
+    "Hospital-Acquired & Ventilator-Associated Pneumonia"
+   ],
+   "q": "A 60-year-old man on day 6 of mechanical ventilation develops fever, purulent secretions and a new infiltrate. He received IV antibiotics last month. Which empiric regimen is best?",
+   "options": {
+    "A": "Azithromycin alone",
+    "B": "Ceftriaxone alone",
+    "C": "Vancomycin plus piperacillin-tazobactam",
+    "D": "Ampicillin-sulbactam"
+   },
+   "correct": "C",
+   "explanation": "VAP with recent antibiotics requires coverage of MRSA and Pseudomonas."
+  },
+  {
+   "id": "q_26c349a6",
+   "topics": [
+    "Hospital-Acquired & Ventilator-Associated Pneumonia"
+   ],
+   "q": "Which measure most effectively reduces ventilator-associated pneumonia?",
+   "options": {
+    "A": "Routine ventilator circuit changes",
+    "B": "Universal proton pump inhibitor use",
+    "C": "Elevating the head of the bed 30-45 degrees",
+    "D": "Routine prophylactic antibiotics"
+   },
+   "correct": "C",
+   "explanation": "Semirecumbent positioning reduces aspiration of secretions. Routine circuit changes do not help and acid suppression may increase VAP risk."
+  },
+  {
+   "id": "q_2795034e",
+   "topics": [
+    "Hospital-Acquired & Ventilator-Associated Pneumonia"
+   ],
+   "q": "A patient with VAP improves by day 3 and cultures grow only MSSA. What is the recommended total duration of therapy?",
+   "options": {
+    "A": "21 days",
+    "B": "14 days",
+    "C": "3 days",
+    "D": "7 days"
+   },
+   "correct": "D",
+   "explanation": "Guidelines recommend 7 days for HAP/VAP with de-escalation to a narrow agent such as cefazolin."
+  },
+  {
+   "id": "q_c8c2f4cb",
+   "topics": [
+    "Aspiration Pneumonia & Pneumonitis"
+   ],
+   "q": "A 25-year-old man vomits during a seizure and within hours has hypoxia and a right lower lobe infiltrate. He is afebrile. What is the best initial management?",
+   "options": {
+    "A": "Supportive care without antibiotics",
+    "B": "Clindamycin",
+    "C": "Ampicillin-sulbactam",
+    "D": "Systemic corticosteroids"
+   },
+   "correct": "A",
+   "explanation": "This is chemical pneumonitis. Antibiotics are reserved for failure to improve within 48 hours."
+  },
+  {
+   "id": "q_5904b323",
+   "topics": [
+    "Aspiration Pneumonia & Pneumonitis"
+   ],
+   "q": "A 58-year-old man with alcohol use disorder and poor dentition has a subacute cough with putrid sputum and a cavitary infiltrate. What is the best antibiotic?",
+   "options": {
+    "A": "Metronidazole alone",
+    "B": "TMP-SMX",
+    "C": "Gentamicin",
+    "D": "Ampicillin-sulbactam"
+   },
+   "correct": "D",
+   "explanation": "Aspiration pneumonia and lung abscess involve oral anaerobes and streptococci; ampicillin-sulbactam covers both, whereas metronidazole lacks streptococcal coverage."
+  },
+  {
+   "id": "q_f2ed7fec",
+   "topics": [
+    "Aspiration Pneumonia & Pneumonitis"
+   ],
+   "q": "A bedridden patient aspirated while lying supine. Which location is the infiltrate most likely to be in?",
+   "options": {
+    "A": "Posterior segment of the right upper lobe",
+    "B": "Right middle lobe",
+    "C": "Left lingula",
+    "D": "Anterior basal segment of the left lower lobe"
+   },
+   "correct": "A",
+   "explanation": "Supine aspiration favors posterior upper lobe segments and superior lower lobe segments."
+  },
+  {
+   "id": "q_dc35e33d",
+   "topics": [
+    "Pneumocystis Pneumonia (PCP): BAL Diagnosis & TMP-SMX"
+   ],
+   "q": "A 34-year-old man with HIV (CD4 80/uL, not on prophylaxis) has dry cough, exertional dyspnea, elevated LDH and bilateral interstitial infiltrates. Which is the most definitive test?",
+   "options": {
+    "A": "Chest radiograph",
+    "B": "Blood cultures",
+    "C": "Bronchoalveolar lavage with silver stain or PCR",
+    "D": "Sputum bacterial culture"
+   },
+   "correct": "C",
+   "explanation": "BAL or induced sputum with silver stain, DFA or PCR identifies Pneumocystis. Beta-D-glucan is supportive but nonspecific."
+  },
+  {
+   "id": "q_dab61173",
+   "topics": [
+    "Pneumocystis Pneumonia (PCP): BAL Diagnosis & TMP-SMX"
+   ],
+   "q": "A man with HIV PCP has room air PaO2 of 58 mmHg. In addition to TMP-SMX, which treatment is indicated?",
+   "options": {
+    "A": "Azithromycin",
+    "B": "Adjunctive prednisone",
+    "C": "Fluconazole",
+    "D": "Ganciclovir"
+   },
+   "correct": "B",
+   "explanation": "Corticosteroids reduce mortality when PaO2 <70 mmHg or A-a gradient >=35, and are started within 72 hours."
+  },
+  {
+   "id": "q_da90d2f6",
+   "topics": [
+    "Pneumocystis Pneumonia (PCP): BAL Diagnosis & TMP-SMX"
+   ],
+   "q": "A patient with HIV and CD4 150/uL is not on prophylaxis. Which prophylaxis is most appropriate?",
+   "options": {
+    "A": "Isoniazid",
+    "B": "Weekly azithromycin",
+    "C": "Fluconazole",
+    "D": "TMP-SMX daily"
+   },
+   "correct": "D",
+   "explanation": "PCP prophylaxis is indicated at CD4 <200/uL, and TMP-SMX also protects against toxoplasmosis."
+  },
+  {
+   "id": "q_827aba00",
+   "topics": [
+    "Tuberculosis: Primary, Reactivation, Miliary & LTBI"
+   ],
+   "q": "A 28-year-old healthcare worker has a positive interferon-gamma release assay on routine screening. He is asymptomatic, HIV-negative, and has a normal chest radiograph. Which is the most appropriate management?",
+   "options": {
+    "A": "Rifampin daily for 4 months",
+    "B": "Observation with annual chest radiograph",
+    "C": "Isoniazid, rifampin, pyrazinamide, and ethambutol for 2 months",
+    "D": "Repeat IGRA in 6 months before any treatment"
+   },
+   "correct": "A",
+   "explanation": "This is latent TB infection (positive IGRA, no symptoms, normal imaging). Short rifamycin-based regimens (4 months rifampin, 3HP, or 3 months isoniazid-rifampin) are preferred; four-drug therapy is for active disease."
+  },
+  {
+   "id": "q_57d54135",
+   "topics": [
+    "Tuberculosis: Primary, Reactivation, Miliary & LTBI"
+   ],
+   "q": "A 62-year-old man taking long-term prednisone has 3 weeks of fever, weight loss, and dyspnea. Chest radiograph shows innumerable 1-2 mm nodules diffusely, and he has pancytopenia. Which finding on further examination is most likely?",
+   "options": {
+    "A": "Roth spots on funduscopy",
+    "B": "Hollenhorst plaques in retinal arterioles",
+    "C": "Choroidal tubercles on funduscopy",
+    "D": "Cotton-wool spots with perivascular hemorrhage"
+   },
+   "correct": "C",
+   "explanation": "This is miliary TB from hematogenous dissemination; choroidal tubercles are a characteristic finding. Roth spots occur in endocarditis and do not explain the miliary pattern."
+  },
+  {
+   "id": "q_f8939a82",
+   "topics": [
+    "Multidrug-Resistant TB (MDR-TB) & Extensively Drug-Resistant TB"
+   ],
+   "q": "A patient with pulmonary TB has a sputum isolate resistant to both isoniazid and rifampin by molecular testing; fluoroquinolone susceptibility is preserved. Which regimen is preferred by current WHO guidance?",
+   "options": {
+    "A": "Continue standard isoniazid-rifampin-pyrazinamide-ethambutol for 9 months",
+    "B": "Streptomycin monotherapy until culture conversion",
+    "C": "Bedaquiline, pretomanid, linezolid, and moxifloxacin for 6 months",
+    "D": "Isoniazid and ethambutol for 12 months"
+   },
+   "correct": "C",
+   "explanation": "Resistance to isoniazid and rifampin defines MDR-TB, for which the all-oral 6-month BPaLM regimen is recommended. Standard first-line therapy is ineffective without isoniazid and rifampin."
+  },
+  {
+   "id": "q_2c4434db",
+   "topics": [
+    "Multidrug-Resistant TB (MDR-TB) & Extensively Drug-Resistant TB"
+   ],
+   "q": "A TB isolate is resistant to isoniazid, rifampin, levofloxacin, and bedaquiline. According to current WHO definitions, how is this classified?",
+   "options": {
+    "A": "Pre-extensively drug-resistant TB",
+    "B": "Extensively drug-resistant TB",
+    "C": "Multidrug-resistant TB only",
+    "D": "Rifampin mono-resistant TB"
+   },
+   "correct": "B",
+   "explanation": "Current WHO definitions: MDR/RR-TB plus fluoroquinolone resistance is pre-XDR, and additional resistance to bedaquiline or linezolid makes it XDR-TB."
+  },
+  {
+   "id": "q_31381cfe",
+   "topics": [
+    "Nontuberculous Mycobacteria: MAC, M. abscessus"
+   ],
+   "q": "A 68-year-old thin, tall woman with scoliosis and pectus excavatum has chronic cough. CT shows bronchiectasis with tree-in-bud nodules in the right middle lobe and lingula. Sputum cultures grow acid-fast bacilli. Which organism is most likely?",
+   "options": {
+    "A": "Mycobacterium avium complex",
+    "B": "Mycobacterium marinum",
+    "C": "Mycobacterium kansasii",
+    "D": "Mycobacterium tuberculosis"
+   },
+   "correct": "A",
+   "explanation": "Right middle lobe and lingular nodular bronchiectasis in an older thin woman is the classic Lady Windermere pattern of MAC disease. M. kansasii typically causes upper-lobe cavitary disease in smokers with COPD."
+  },
+  {
+   "id": "q_0f052d9d",
+   "topics": [
+    "Nontuberculous Mycobacteria: MAC, M. abscessus"
+   ],
+   "q": "A patient with nodular bronchiectatic MAC pulmonary disease meets clinical, radiographic, and microbiologic criteria for treatment. Which regimen is recommended?",
+   "options": {
+    "A": "Azithromycin, ethambutol, and rifampin",
+    "B": "Isoniazid, rifampin, and pyrazinamide",
+    "C": "Azithromycin monotherapy",
+    "D": "Levofloxacin monotherapy"
+   },
+   "correct": "A",
+   "explanation": "Guidelines recommend a macrolide-based three-drug regimen (azithromycin, ethambutol, rifampin). Macrolide monotherapy selects for macrolide resistance and should be avoided."
+  },
+  {
+   "id": "q_1319cc78",
+   "topics": [
+    "Nontuberculous Mycobacteria: MAC, M. abscessus"
+   ],
+   "q": "A 25-year-old with cystic fibrosis grows Mycobacterium abscessus subsp. abscessus, initially macrolide-susceptible in vitro. Which feature most complicates macrolide therapy?",
+   "options": {
+    "A": "Inducible erm(41) gene conferring macrolide resistance",
+    "B": "Loss of katG function",
+    "C": "rpoB mutation causing rifampin resistance",
+    "D": "Absence of a cell wall"
+   },
+   "correct": "A",
+   "explanation": "M. abscessus subsp. abscessus carries an inducible erm(41) methylase that causes clinical macrolide resistance despite apparent early susceptibility, so extended incubation or genotyping is needed. katG mutations cause isoniazid resistance in M. tuberculosis."
+  },
+  {
+   "id": "q_ef6c03a3",
+   "topics": [
+    "Histoplasmosis, Coccidioidomycosis & Blastomycosis"
+   ],
+   "q": "A 41-year-old man with AIDS (CD4 count 40/uL) from the Ohio River Valley has fever, weight loss, hepatosplenomegaly, and pancytopenia. Which is the most rapid diagnostic test?",
+   "options": {
+    "A": "Tuberculin skin test",
+    "B": "Serum cryptococcal antigen",
+    "C": "Sputum KOH preparation",
+    "D": "Urine Histoplasma antigen"
+   },
+   "correct": "D",
+   "explanation": "Disseminated histoplasmosis is common in advanced HIV in endemic areas; urine and serum Histoplasma antigen is rapid and highly sensitive. Cryptococcal antigen would not identify this organism."
+  },
+  {
+   "id": "q_5207fe85",
+   "topics": [
+    "Histoplasmosis, Coccidioidomycosis & Blastomycosis"
+   ],
+   "q": "A 28-year-old woman who recently moved to Phoenix has fever, cough, arthralgias, and tender red nodules on her shins. Tissue from a lung biopsy would most likely show which finding?",
+   "options": {
+    "A": "Large spherules containing endospores",
+    "B": "Narrow-based budding yeast within macrophages",
+    "C": "Pseudohyphae with budding yeast",
+    "D": "Broad-based budding yeast"
+   },
+   "correct": "A",
+   "explanation": "This is coccidioidomycosis (Southwest desert, erythema nodosum, 'desert rheumatism'); tissue shows spherules with endospores. Narrow-based yeast inside macrophages characterizes histoplasmosis."
+  },
+  {
+   "id": "q_668ac4a8",
+   "topics": [
+    "Histoplasmosis, Coccidioidomycosis & Blastomycosis"
+   ],
+   "q": "A 45-year-old hunter from Wisconsin develops acute respiratory failure with diffuse infiltrates and a verrucous skin lesion; biopsy shows broad-based budding yeast. Which initial therapy is most appropriate?",
+   "options": {
+    "A": "Fluconazole alone",
+    "B": "Caspofungin",
+    "C": "Liposomal amphotericin B followed by itraconazole",
+    "D": "Itraconazole alone"
+   },
+   "correct": "C",
+   "explanation": "Severe or disseminated blastomycosis requires amphotericin B initially, then step-down itraconazole for at least 6-12 months. Itraconazole alone is reserved for mild to moderate disease; echinocandins are ineffective."
+  },
+  {
+   "id": "q_f6517a59",
+   "topics": [
+    "Invasive Aspergillosis: Halo Sign & Voriconazole"
+   ],
+   "q": "A 52-year-old man with AML is neutropenic on day 12 of chemotherapy and has persistent fever despite broad-spectrum antibiotics. CT chest shows multiple nodules surrounded by ground-glass attenuation. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Pneumocystis jirovecii pneumonia",
+    "B": "Bacterial lobar pneumonia",
+    "C": "Invasive pulmonary aspergillosis",
+    "D": "Cryptogenic organizing pneumonia"
+   },
+   "correct": "C",
+   "explanation": "Prolonged neutropenia with persistent fever and nodules with a halo sign (hemorrhage surrounding angioinvasive hyphae) indicates invasive aspergillosis. PJP typically causes diffuse ground-glass opacities."
+  },
+  {
+   "id": "q_a0468ce9",
+   "topics": [
+    "Invasive Aspergillosis: Halo Sign & Voriconazole"
+   ],
+   "q": "A patient with proven invasive pulmonary aspergillosis after a stem cell transplant is ready to begin therapy. Which is the preferred first-line agent?",
+   "options": {
+    "A": "Fluconazole",
+    "B": "Caspofungin monotherapy",
+    "C": "Voriconazole",
+    "D": "Nystatin"
+   },
+   "correct": "C",
+   "explanation": "Voriconazole is the first-line treatment for invasive aspergillosis based on improved survival versus amphotericin B. Fluconazole has no reliable activity against Aspergillus."
+  },
+  {
+   "id": "q_aa9b3e4e",
+   "topics": [
+    "Invasive Aspergillosis: Halo Sign & Voriconazole"
+   ],
+   "q": "A patient with invasive aspergillosis is treated with voriconazole. What is the mechanism of action of this drug?",
+   "options": {
+    "A": "Inhibition of beta-1,3-D-glucan synthase",
+    "B": "Binding to ergosterol to form membrane pores",
+    "C": "Inhibition of lanosterol 14-alpha-demethylase",
+    "D": "Inhibition of squalene epoxidase"
+   },
+   "correct": "C",
+   "explanation": "Voriconazole, an azole, blocks fungal CYP51 (14-alpha-demethylase), depleting ergosterol. Echinocandins inhibit glucan synthase, and amphotericin binds ergosterol."
+  },
+  {
+   "id": "q_f29c485c",
+   "topics": [
+    "Idiopathic Pulmonary Fibrosis (IPF): UIP Pattern & Antifibrotics"
+   ],
+   "q": "A 68-year-old man starts an antifibrotic for IPF and develops a rash on sun-exposed skin with nausea and anorexia. Which drug is the most likely cause?",
+   "options": {
+    "A": "Pirfenidone",
+    "B": "Azathioprine",
+    "C": "N-acetylcysteine",
+    "D": "Nintedanib"
+   },
+   "correct": "A",
+   "explanation": "Pirfenidone commonly causes photosensitivity rash and gastrointestinal upset; nintedanib typically causes diarrhea and elevated liver enzymes. Azathioprine plus prednisone is harmful in IPF."
+  },
+  {
+   "id": "q_5a252290",
+   "topics": [
+    "Nonspecific Interstitial Pneumonia (NSIP): CTD-ILD"
+   ],
+   "q": "A 45-year-old woman with Raynaud phenomenon, sclerodactyly, and anti-Scl-70 antibodies has progressive dyspnea. HRCT shows bilateral basal ground-glass opacities with subpleural sparing. Which pattern is most likely?",
+   "options": {
+    "A": "Cryptogenic organizing pneumonia",
+    "B": "Usual interstitial pneumonia",
+    "C": "Nonspecific interstitial pneumonia",
+    "D": "Desquamative interstitial pneumonia"
+   },
+   "correct": "C",
+   "explanation": "Systemic sclerosis-associated ILD most often shows an NSIP pattern, with basal ground-glass opacity and subpleural sparing. UIP would show honeycombing and traction bronchiectasis."
+  },
+  {
+   "id": "q_91bf59f2",
+   "topics": [
+    "Nonspecific Interstitial Pneumonia (NSIP): CTD-ILD"
+   ],
+   "q": "A woman with systemic sclerosis and progressive NSIP-pattern ILD with declining FVC needs immunosuppression. Which is the most appropriate agent?",
+   "options": {
+    "A": "Inhaled budesonide",
+    "B": "Mycophenolate mofetil",
+    "C": "Hydroxychloroquine",
+    "D": "Methotrexate"
+   },
+   "correct": "B",
+   "explanation": "Mycophenolate mofetil is first-line for SSc-ILD; cyclophosphamide is an alternative. Inhaled steroids and hydroxychloroquine are ineffective for ILD."
+  },
+  {
+   "id": "q_cc79e58d",
+   "topics": [
+    "Nonspecific Interstitial Pneumonia (NSIP): CTD-ILD"
+   ],
+   "q": "A lung biopsy from a patient with a connective tissue disease shows uniform interstitial inflammation and fibrosis with preserved alveolar architecture. Which finding favors NSIP over UIP?",
+   "options": {
+    "A": "Patchy subpleural honeycombing",
+    "B": "Prominent fibroblastic foci",
+    "C": "Temporal homogeneity of the lesions",
+    "D": "Temporal heterogeneity"
+   },
+   "correct": "C",
+   "explanation": "NSIP shows uniform, temporally homogeneous involvement; UIP shows patchy fibrosis, fibroblastic foci, and honeycombing with temporal heterogeneity."
+  },
+  {
+   "id": "q_dd422f14",
+   "topics": [
+    "Hypersensitivity Pneumonitis: Acute, Subacute & Chronic"
+   ],
+   "q": "A 42-year-old pigeon breeder has fever, chills, cough, and dyspnea 6 hours after cleaning the loft; symptoms resolve over 2 days. Which is the most appropriate initial management?",
+   "options": {
+    "A": "Avoidance of the inciting antigen",
+    "B": "Whole lung lavage",
+    "C": "Long-term nintedanib",
+    "D": "Empiric antituberculous therapy"
+   },
+   "correct": "A",
+   "explanation": "This is acute hypersensitivity pneumonitis (types III and IV reactions to avian antigens); antigen avoidance is the cornerstone, with steroids reserved for severe or persistent disease."
+  },
+  {
+   "id": "q_62caabbb",
+   "topics": [
+    "Hypersensitivity Pneumonitis: Acute, Subacute & Chronic"
+   ],
+   "q": "A farmer exposed to moldy hay has subacute cough and dyspnea. HRCT shows poorly defined centrilobular nodules and mosaic attenuation with air trapping on expiration. What would bronchoalveolar lavage most likely show?",
+   "options": {
+    "A": "Neutrophil predominance",
+    "B": "Eosinophils above 25%",
+    "C": "Lymphocytosis with low CD4/CD8 ratio",
+    "D": "Milky fluid with PAS-positive material"
+   },
+   "correct": "C",
+   "explanation": "Subacute HP shows BAL lymphocytosis, often with CD8 predominance. Eosinophilia suggests eosinophilic pneumonia; milky PAS-positive fluid suggests alveolar proteinosis."
+  },
+  {
+   "id": "q_d11a1e2c",
+   "topics": [
+    "Cryptogenic Organizing Pneumonia (COP)"
+   ],
+   "q": "A 52-year-old man has a 6-week history of fever, cough, and dyspnea unresponsive to amoxicillin and azithromycin. Imaging shows migratory peripheral consolidations with a reversed halo sign, and peripheral eosinophils are normal. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Hypersensitivity pneumonitis",
+    "B": "Chronic eosinophilic pneumonia",
+    "C": "Usual interstitial pneumonia",
+    "D": "Cryptogenic organizing pneumonia"
+   },
+   "correct": "D",
+   "explanation": "Subacute illness unresponsive to antibiotics with peripheral or peribronchial migratory consolidations and a reversed halo sign suggests COP. Normal eosinophils argue against chronic eosinophilic pneumonia."
+  },
+  {
+   "id": "q_9aac9636",
+   "topics": [
+    "Cryptogenic Organizing Pneumonia (COP)"
+   ],
+   "q": "Lung biopsy in a patient with suspected COP would most likely show which finding?",
+   "options": {
+    "A": "Temporally heterogeneous fibrosis with fibroblastic foci",
+    "B": "Noncaseating granulomas",
+    "C": "Eosinophilic infiltrates with necrotizing vasculitis",
+    "D": "Intraluminal plugs of granulation tissue in bronchioles and alveolar ducts"
+   },
+   "correct": "D",
+   "explanation": "COP shows Masson bodies (granulation tissue plugs) in distal airways with preserved lung architecture. Fibroblastic foci with heterogeneous fibrosis characterize UIP."
+  },
+  {
+   "id": "q_f968bc70",
+   "topics": [
+    "Cryptogenic Organizing Pneumonia (COP)"
+   ],
+   "q": "A patient with biopsy-proven COP and hypoxemia needs treatment. Which is the most appropriate therapy?",
+   "options": {
+    "A": "Prolonged broad-spectrum antibiotics",
+    "B": "Nintedanib",
+    "C": "Whole lung lavage",
+    "D": "Systemic corticosteroids with a prolonged taper"
+   },
+   "correct": "D",
+   "explanation": "COP responds well to corticosteroids, tapered over 6-12 months because relapse on tapering is common. Antifibrotics are for progressive fibrosing ILD."
+  },
+  {
+   "id": "q_a4c65baf",
+   "topics": [
+    "Sarcoidosis: Pulmonary Staging & Steroid Indications"
+   ],
+   "q": "A 30-year-old Black man has cough, dyspnea, and erythema nodosum. Chest radiograph shows bilateral hilar lymphadenopathy with reticulonodular parenchymal infiltrates. Which radiographic stage of sarcoidosis is this?",
+   "options": {
+    "A": "Stage II",
+    "B": "Stage III",
+    "C": "Stage I",
+    "D": "Stage IV"
+   },
+   "correct": "A",
+   "explanation": "Stage II is hilar lymphadenopathy plus parenchymal infiltrates; stage I is adenopathy alone, stage III infiltrates without adenopathy, and stage IV fibrosis."
+  },
+  {
+   "id": "q_46903db3",
+   "topics": [
+    "Sarcoidosis: Pulmonary Staging & Steroid Indications"
+   ],
+   "q": "Which patient with sarcoidosis is the best candidate for systemic corticosteroid therapy?",
+   "options": {
+    "A": "Asymptomatic stage I with normal spirometry",
+    "B": "Lofgren syndrome with ankle arthralgia only",
+    "C": "Stage II disease with progressive dyspnea and declining FVC",
+    "D": "Asymptomatic stage II with stable pulmonary function"
+   },
+   "correct": "C",
+   "explanation": "Steroids are indicated for symptomatic progressive pulmonary disease or organ-threatening involvement (cardiac, neurologic, ocular, hypercalcemia). Asymptomatic or stable patients are observed, and Lofgren syndrome usually resolves with NSAIDs."
+  },
+  {
+   "id": "q_33312659",
+   "topics": [
+    "Sarcoidosis: Pulmonary Staging & Steroid Indications"
+   ],
+   "q": "A patient with sarcoidosis develops hypercalcemia with suppressed PTH. What is the underlying mechanism?",
+   "options": {
+    "A": "Macrophage 1-alpha-hydroxylase activity producing 1,25-dihydroxyvitamin D",
+    "B": "Increased PTH-related peptide secretion",
+    "C": "Osteolytic bone metastases",
+    "D": "Parathyroid hyperplasia"
+   },
+   "correct": "A",
+   "explanation": "Granuloma macrophages convert 25-OH vitamin D to calcitriol independent of PTH regulation, raising calcium absorption. PTH is suppressed, not elevated."
+  },
+  {
+   "id": "q_5966c6c4",
+   "topics": [
+    "Pulmonary Langerhans Cell Histiocytosis"
+   ],
+   "q": "A 30-year-old male smoker has cough, dyspnea, and a spontaneous pneumothorax. CT shows upper-lobe predominant nodules and bizarre-shaped cysts sparing the costophrenic angles. What is the most likely diagnosis?",
+   "options": {
+    "A": "Lymphocytic interstitial pneumonia",
+    "B": "Lymphangioleiomyomatosis",
+    "C": "Pulmonary Langerhans cell histiocytosis",
+    "D": "Centrilobular emphysema"
+   },
+   "correct": "C",
+   "explanation": "Young smoker with upper-lobe nodules and cysts sparing the bases is typical of PLCH. LAM occurs in women and causes diffuse uniform thin-walled cysts."
+  },
+  {
+   "id": "q_98adf4b5",
+   "topics": [
+    "Pulmonary Langerhans Cell Histiocytosis"
+   ],
+   "q": "Electron microscopy of lung tissue from a patient with PLCH would most likely demonstrate which finding?",
+   "options": {
+    "A": "Birbeck granules in CD1a-positive cells",
+    "B": "Lamellar bodies in type II pneumocytes",
+    "C": "Schaumann bodies",
+    "D": "Asbestos bodies"
+   },
+   "correct": "A",
+   "explanation": "Langerhans cells are CD1a, S100, and langerin positive and contain tennis-racket-shaped Birbeck granules. Schaumann bodies are seen in sarcoid granulomas."
+  },
+  {
+   "id": "q_277b9cf2",
+   "topics": [
+    "Pulmonary Langerhans Cell Histiocytosis"
+   ],
+   "q": "A 28-year-old smoker is diagnosed with PLCH confined to the lungs with mild symptoms. Which is the most important first step in management?",
+   "options": {
+    "A": "Lung transplantation",
+    "B": "Cladribine",
+    "C": "High-dose methotrexate",
+    "D": "Smoking cessation"
+   },
+   "correct": "D",
+   "explanation": "Smoking cessation is the cornerstone and can lead to regression of disease. Chemotherapy is reserved for progressive or multisystem disease."
+  },
+  {
+   "id": "q_5d8712db",
+   "topics": [
+    "Lymphangioleiomyomatosis (LAM): TSC Association & Sirolimus"
+   ],
+   "q": "A 32-year-old woman has dyspnea, recurrent pneumothorax, and a chylous pleural effusion. CT shows diffuse thin-walled cysts, and renal imaging shows angiomyolipomas. Which best explains the pathogenesis?",
+   "options": {
+    "A": "Loss of TSC1/TSC2 function with unrestrained mTOR signaling",
+    "B": "Loss of VHL leading to HIF accumulation",
+    "C": "BCR-ABL fusion with constitutive tyrosine kinase activity",
+    "D": "Activating KRAS mutation"
+   },
+   "correct": "A",
+   "explanation": "LAM, which occurs sporadically or with tuberous sclerosis, involves smooth-muscle-like cells with TSC1/2 inactivation and mTORC1 activation, with renal angiomyolipomas."
+  },
+  {
+   "id": "q_fa30560b",
+   "topics": [
+    "Lymphangioleiomyomatosis (LAM): TSC Association & Sirolimus"
+   ],
+   "q": "A woman with LAM has progressive decline in FEV1. Which medication has been shown to stabilize lung function?",
+   "options": {
+    "A": "Prednisone",
+    "B": "Sirolimus",
+    "C": "Pirfenidone",
+    "D": "Cyclophosphamide"
+   },
+   "correct": "B",
+   "explanation": "The MILES trial showed that sirolimus, an mTOR inhibitor, stabilizes FEV1 in LAM. Corticosteroids and cytotoxics are ineffective."
+  },
+  {
+   "id": "q_21777f9f",
+   "topics": [
+    "Pulmonary Alveolar Proteinosis: Whole Lung Lavage"
+   ],
+   "q": "A 40-year-old male smoker has progressive dyspnea without fever. HRCT shows crazy-paving, and BAL returns milky fluid with PAS-positive, diastase-resistant material. What is the most likely diagnosis?",
+   "options": {
+    "A": "Hypersensitivity pneumonitis",
+    "B": "Pneumocystis jirovecii pneumonia",
+    "C": "Pulmonary alveolar proteinosis",
+    "D": "Sarcoidosis"
+   },
+   "correct": "C",
+   "explanation": "Crazy-paving with milky BAL and PAS-positive lipoproteinaceous material defines PAP. PJP is an infection with fever and silver-stain-positive cysts."
+  },
+  {
+   "id": "q_9a227816",
+   "topics": [
+    "Pulmonary Alveolar Proteinosis: Whole Lung Lavage"
+   ],
+   "q": "What is the most common underlying cause of pulmonary alveolar proteinosis?",
+   "options": {
+    "A": "Mutation in the CFTR gene",
+    "B": "Antibodies against basement membrane collagen",
+    "C": "Autoantibodies against GM-CSF",
+    "D": "Deficiency of alpha-1 antitrypsin"
+   },
+   "correct": "C",
+   "explanation": "Autoimmune PAP (about 90% of cases) results from anti-GM-CSF antibodies that impair alveolar macrophage clearance of surfactant."
+  },
+  {
+   "id": "q_0776d975",
+   "topics": [
+    "Pulmonary Alveolar Proteinosis: Whole Lung Lavage"
+   ],
+   "q": "A patient with PAP has progressive hypoxemia with PaO2 of 52 mmHg on room air. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Long-term azithromycin",
+    "B": "Lung volume reduction surgery",
+    "C": "Whole lung lavage",
+    "D": "Systemic corticosteroids"
+   },
+   "correct": "C",
+   "explanation": "Whole lung lavage is the standard therapy for symptomatic hypoxemic PAP. Corticosteroids are ineffective and may increase infection risk."
+  },
+  {
+   "id": "q_b0bd3418",
+   "topics": [
+    "Eosinophilic Lung Diseases: Loeffler, CEP, AEP"
+   ],
+   "q": "An 8-year-old child from a rural area has cough, wheeze, and eosinophilia of 18%. A chest radiograph shows transient migrating infiltrates that resolve in 2 weeks. Stool later shows large ova with a mammillated coat. Which organism is responsible?",
+   "options": {
+    "A": "Trichuris trichiura",
+    "B": "Enterobius vermicularis",
+    "C": "Taenia saginata",
+    "D": "Ascaris lumbricoides"
+   },
+   "correct": "D",
+   "explanation": "Loffler syndrome results from larval migration through the lungs, classically Ascaris. Enterobius and Trichuris lack a pulmonary phase."
+  },
+  {
+   "id": "q_64443f62",
+   "topics": [
+    "Eosinophilic Lung Diseases: Loeffler, CEP, AEP"
+   ],
+   "q": "A 45-year-old woman with asthma has 4 weeks of fever, night sweats, weight loss, and peripheral eosinophilia. Chest radiograph shows bilateral peripheral upper-lobe opacities. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Antituberculous therapy",
+    "B": "Broad-spectrum antibiotics",
+    "C": "Whole lung lavage",
+    "D": "Oral corticosteroids"
+   },
+   "correct": "D",
+   "explanation": "This is chronic eosinophilic pneumonia, which responds dramatically to corticosteroids, though relapse is common."
+  },
+  {
+   "id": "q_f378cf65",
+   "topics": [
+    "Eosinophilic Lung Diseases: Loeffler, CEP, AEP"
+   ],
+   "q": "A 19-year-old man who recently began smoking has 5 days of fever, dyspnea, and hypoxemia with diffuse infiltrates unresponsive to antibiotics. Peripheral eosinophils are normal. Which finding confirms the diagnosis?",
+   "options": {
+    "A": "BAL eosinophils above 25%",
+    "B": "Silver-stain-positive cysts on BAL",
+    "C": "Elevated serum IgE with positive Aspergillus skin test",
+    "D": "Positive serum ANCA"
+   },
+   "correct": "A",
+   "explanation": "This is acute eosinophilic pneumonia, which is confirmed by BAL eosinophilia (>25%) despite initially normal peripheral eosinophils."
+  },
+  {
+   "id": "q_a4a7b445",
+   "topics": [
+    "Occupational Lung Diseases: Asbestosis, Silicosis, Berylliosis"
+   ],
+   "q": "A 70-year-old retired shipyard worker has progressive dyspnea, calcified pleural plaques, and basal fibrosis on HRCT. Which finding is characteristic on lung tissue or sputum?",
+   "options": {
+    "A": "Birbeck granules",
+    "B": "Ferruginous bodies",
+    "C": "Eggshell calcified granulomas",
+    "D": "Non-necrotizing granulomas"
+   },
+   "correct": "B",
+   "explanation": "Asbestosis shows asbestos (ferruginous) bodies: iron-coated fibers that stain with Prussian blue. Pleural plaques indicate exposure but not malignancy."
+  },
+  {
+   "id": "q_11b6f4bf",
+   "topics": [
+    "Occupational Lung Diseases: Asbestosis, Silicosis, Berylliosis"
+   ],
+   "q": "A 50-year-old sandblaster has upper-lobe nodules and eggshell calcification of hilar lymph nodes. Which complication is he at particularly increased risk for?",
+   "options": {
+    "A": "Malignant mesothelioma",
+    "B": "Hypersensitivity pneumonitis",
+    "C": "Hepatic angiosarcoma",
+    "D": "Tuberculosis"
+   },
+   "correct": "D",
+   "explanation": "Chronic silicosis impairs macrophage function and increases susceptibility to TB. Mesothelioma is linked to asbestos."
+  },
+  {
+   "id": "q_2a75dc3d",
+   "topics": [
+    "Occupational Lung Diseases: Asbestosis, Silicosis, Berylliosis"
+   ],
+   "q": "A 38-year-old aerospace worker has dyspnea and noncaseating granulomas on transbronchial biopsy. Which test best identifies the cause?",
+   "options": {
+    "A": "Beryllium lymphocyte proliferation test",
+    "B": "Quantiferon-TB Gold",
+    "C": "Serum precipitins to avian antigens",
+    "D": "Serum angiotensin-converting enzyme level"
+   },
+   "correct": "A",
+   "explanation": "Chronic beryllium disease mimics sarcoidosis; sensitization is demonstrated by the beryllium lymphocyte proliferation test (BeLPT). ACE elevation is nonspecific."
+  },
+  {
+   "id": "q_cb515982",
+   "topics": [
+    "Pleural Effusion: Light's Criteria — Exudate vs Transudate"
+   ],
+   "q": "A patient has an effusion with pleural protein 4.2 g/dL (serum 6.4 g/dL) and a pleural LDH below two-thirds of the upper limit of normal serum LDH, with pleural-to-serum LDH ratio of 0.4. How is this effusion classified?",
+   "options": {
+    "A": "Transudate, because the LDH ratio is below 0.6",
+    "B": "Indeterminate, requiring repeat thoracentesis",
+    "C": "Transudate, because pleural LDH is below two-thirds of the upper limit",
+    "D": "Exudate, because pleural-to-serum protein ratio exceeds 0.5"
+   },
+   "correct": "D",
+   "explanation": "Meeting any one Light criterion defines an exudate. The protein ratio is 0.66, which is greater than 0.5."
+  },
+  {
+   "id": "q_a996f414",
+   "topics": [
+    "Pleural Effusion: Light's Criteria — Exudate vs Transudate"
+   ],
+   "q": "A 70-year-old man with decompensated heart failure on aggressive diuresis has an effusion that marginally meets Light criteria. Which test best identifies this as a pseudoexudate?",
+   "options": {
+    "A": "Pleural fluid cytology",
+    "B": "Serum-to-pleural fluid albumin gradient above 1.2 g/dL",
+    "C": "Thoracoscopic biopsy",
+    "D": "Pleural fluid adenosine deaminase"
+   },
+   "correct": "B",
+   "explanation": "Diuresis concentrates pleural protein, producing misclassification by Light criteria; a serum-effusion albumin gradient above 1.2 g/dL indicates a transudate."
+  },
+  {
+   "id": "q_8ca5a789",
+   "topics": [
+    "Pleural Empyema: Drainage Indications & Fibrinolysis"
+   ],
+   "q": "A 58-year-old man has fever and cough for 10 days despite antibiotics for pneumonia. Chest imaging shows a large free-flowing right effusion. Pleural fluid analysis: pH 6.9, glucose 30 mg/dL, LDH 1500 U/L. Gram stain is negative. What is the next best step?",
+   "options": {
+    "A": "Chest tube drainage of the pleural space",
+    "B": "Start diuretic therapy",
+    "C": "Repeat diagnostic thoracentesis in 48 hours",
+    "D": "Continue antibiotics alone and reassess in 1 week"
+   },
+   "correct": "A",
+   "explanation": "Pleural fluid pH <7.2 or glucose <40 mg/dL indicates a complicated effusion/empyema that needs drainage; antibiotics alone fail because the infected fluid is not cleared."
+  },
+  {
+   "id": "q_c70aadf4",
+   "topics": [
+    "Pleural Empyema: Drainage Indications & Fibrinolysis"
+   ],
+   "q": "A 65-year-old man with empyema has a chest tube in place, but CT shows multiple loculations and drainage is poor. He has no contraindication to fibrinolytics. Which intrapleural therapy is best?",
+   "options": {
+    "A": "Saline irrigation alone",
+    "B": "DNase alone",
+    "C": "Streptokinase alone",
+    "D": "Alteplase (tPA) plus dornase alfa (DNase)"
+   },
+   "correct": "D",
+   "explanation": "MIST-2 showed that tPA combined with DNase improves drainage and reduces surgical referral, while either agent alone did not; streptokinase was ineffective in MIST-1."
+  },
+  {
+   "id": "q_cf6962bd",
+   "topics": [
+    "Pleural Empyema: Drainage Indications & Fibrinolysis"
+   ],
+   "q": "A 50-year-old woman with empyema has had a chest tube and intrapleural tPA/DNase for 7 days. She remains febrile with persistent loculated collection and elevated CRP. What is the next best step?",
+   "options": {
+    "A": "Extend the same fibrinolytic course for another 4 weeks",
+    "B": "Perform repeat daily needle thoracentesis",
+    "C": "Switch to oral antibiotics and discharge",
+    "D": "Referral for VATS decortication"
+   },
+   "correct": "D",
+   "explanation": "Failure of drainage plus fibrinolytics with ongoing sepsis warrants surgical drainage and decortication, typically by VATS."
+  },
+  {
+   "id": "q_d117397f",
+   "topics": [
+    "Malignant Pleural Effusion & Mesothelioma"
+   ],
+   "q": "A 62-year-old shipyard worker, exposed to asbestos 30 years ago, has dyspnea, chest pain and a unilateral exudative effusion with nodular pleural thickening. Pleural biopsy shows epithelioid cells positive for calretinin and WT-1 and negative for CEA. What is the diagnosis?",
+   "options": {
+    "A": "Benign asbestos-related pleural effusion",
+    "B": "Asbestosis",
+    "C": "Metastatic lung adenocarcinoma",
+    "D": "Malignant pleural mesothelioma"
+   },
+   "correct": "D",
+   "explanation": "Calretinin and WT-1 positivity with CEA negativity favors mesothelioma; adenocarcinoma stains for CEA and TTF-1."
+  },
+  {
+   "id": "q_19aabb7a",
+   "topics": [
+    "Malignant Pleural Effusion & Mesothelioma"
+   ],
+   "q": "A 60-year-old woman with metastatic breast cancer has a recurrent symptomatic malignant effusion. After therapeutic thoracentesis, imaging shows the lung does not re-expand (trapped lung). What is the best management?",
+   "options": {
+    "A": "Talc pleurodesis",
+    "B": "Observation without drainage",
+    "C": "Tunneled indwelling pleural catheter",
+    "D": "Repeat thoracentesis only when asymptomatic"
+   },
+   "correct": "C",
+   "explanation": "Pleurodesis requires pleural apposition and fails with trapped lung; an indwelling pleural catheter allows home drainage."
+  },
+  {
+   "id": "q_5119376f",
+   "topics": [
+    "Malignant Pleural Effusion & Mesothelioma"
+   ],
+   "q": "A 70-year-old man with known lung cancer has an incidental small right pleural effusion on CT. He has no dyspnea or other symptoms. What is the best management of the effusion?",
+   "options": {
+    "A": "Indwelling pleural catheter",
+    "B": "Talc pleurodesis",
+    "C": "Chest tube drainage",
+    "D": "Observation without pleural intervention"
+   },
+   "correct": "D",
+   "explanation": "Asymptomatic malignant effusions do not require drainage; intervention is for symptom relief."
+  },
+  {
+   "id": "q_fd0217dc",
+   "topics": [
+    "Spontaneous Pneumothorax: Primary vs Secondary, PSP Guidelines"
+   ],
+   "q": "A tall, thin 19-year-old male smoker has mild right pleuritic chest pain. He is stable with SpO2 98% on room air. Chest radiograph shows a rim of air under 2 cm at the hilum level. What is the best management?",
+   "options": {
+    "A": "Immediate chest tube",
+    "B": "VATS pleurodesis",
+    "C": "Needle decompression",
+    "D": "Observation with outpatient follow-up"
+   },
+   "correct": "D",
+   "explanation": "Small, minimally symptomatic primary spontaneous pneumothorax in a stable patient is managed conservatively with follow-up; the air reabsorbs."
+  },
+  {
+   "id": "q_9d688350",
+   "topics": [
+    "Spontaneous Pneumothorax: Primary vs Secondary, PSP Guidelines"
+   ],
+   "q": "A 65-year-old man with COPD (FEV1 35% predicted) has sudden dyspnea. Chest radiograph shows a 3 cm right pneumothorax, RR 28, SpO2 89%. What is the best management?",
+   "options": {
+    "A": "Outpatient observation with oxygen",
+    "B": "Admission and small-bore chest tube drainage",
+    "C": "Reassurance and repeat radiograph in 1 week",
+    "D": "Immediate VATS bullectomy"
+   },
+   "correct": "B",
+   "explanation": "Secondary spontaneous pneumothorax with a large size and symptoms in poor reserve needs admission and drainage; observation is unsafe."
+  },
+  {
+   "id": "q_e38d0f25",
+   "topics": [
+    "Spontaneous Pneumothorax: Primary vs Secondary, PSP Guidelines"
+   ],
+   "q": "A 24-year-old man has a second ipsilateral spontaneous pneumothorax within 6 months. What is the best next step to prevent recurrence?",
+   "options": {
+    "A": "Long-term home oxygen",
+    "B": "VATS with bullectomy and pleurodesis",
+    "C": "Smoking cessation alone",
+    "D": "Oral corticosteroids"
+   },
+   "correct": "B",
+   "explanation": "A recurrent pneumothorax is an indication for definitive surgical management, typically VATS blebectomy with pleurodesis."
+  },
+  {
+   "id": "q_45aa9178",
+   "topics": [
+    "Obstructive Sleep Apnea: AHI, CPAP Titration & Cardiovascular Risk"
+   ],
+   "q": "Polysomnography in a 48-year-old man shows 22 apneas and hypopneas per hour of sleep. How is the OSA severity classified?",
+   "options": {
+    "A": "Severe",
+    "B": "Moderate",
+    "C": "Normal",
+    "D": "Mild"
+   },
+   "correct": "B",
+   "explanation": "AHI 5-15 is mild, 15-30 moderate, and >30 severe."
+  },
+  {
+   "id": "q_4edec5d5",
+   "topics": [
+    "Obstructive Sleep Apnea: AHI, CPAP Titration & Cardiovascular Risk"
+   ],
+   "q": "During CPAP titration polysomnography for a patient with severe OSA, what is the goal of pressure adjustment?",
+   "options": {
+    "A": "Pressure that normalizes daytime PaCO2",
+    "B": "Pressure that keeps awake SpO2 above 98%",
+    "C": "Highest tolerated pressure regardless of events",
+    "D": "Lowest pressure that abolishes apneas, hypopneas, snoring and arousals, including REM supine sleep"
+   },
+   "correct": "D",
+   "explanation": "Titration aims at the minimal effective pressure that eliminates obstructive events in all stages and positions, worst typically in REM supine."
+  },
+  {
+   "id": "q_2a6ce200",
+   "topics": [
+    "Obstructive Sleep Apnea: AHI, CPAP Titration & Cardiovascular Risk"
+   ],
+   "q": "A 55-year-old man with BMI 36 has hypertension resistant to 3 drugs and untreated severe OSA. Which mechanism most directly contributes to his hypertension?",
+   "options": {
+    "A": "Increased atrial natriuretic peptide release",
+    "B": "Sympathetic activation from recurrent nocturnal hypoxemia and arousals",
+    "C": "Enhanced vagal tone during sleep",
+    "D": "Decreased renin-angiotensin activity"
+   },
+   "correct": "B",
+   "explanation": "Intermittent hypoxia and arousals raise sympathetic output, causing non-dipping and resistant hypertension; CPAP modestly lowers BP."
+  },
+  {
+   "id": "q_5e0e7bdf",
+   "topics": [
+    "Obesity Hypoventilation Syndrome: CPAP vs BiPAP"
+   ],
+   "q": "A 45-year-old woman with BMI 46 has daytime somnolence. ABG on room air shows PaCO2 52 mmHg, serum bicarbonate 34 mEq/L, and spirometry is normal. What is the most likely diagnosis?",
+   "options": {
+    "A": "COPD",
+    "B": "Central sleep apnea",
+    "C": "Neuromuscular hypoventilation",
+    "D": "Obesity hypoventilation syndrome"
+   },
+   "correct": "D",
+   "explanation": "BMI >=30, awake hypercapnia (PaCO2 >45) and sleep-disordered breathing without other causes define OHS; normal spirometry excludes COPD."
+  },
+  {
+   "id": "q_bbf90cc5",
+   "topics": [
+    "Obesity Hypoventilation Syndrome: CPAP vs BiPAP"
+   ],
+   "q": "A stable outpatient with obesity hypoventilation syndrome and severe coexisting OSA (AHI 55) has no severe sustained hypoxemia. What is the best initial therapy?",
+   "options": {
+    "A": "Bilevel PAP with backup rate",
+    "B": "CPAP with weight loss counseling",
+    "C": "Acetazolamide alone",
+    "D": "Supplemental oxygen alone"
+   },
+   "correct": "B",
+   "explanation": "Most OHS patients with severe OSA respond to CPAP; BiPAP is reserved for persistent hypoventilation or hypoxemia despite CPAP."
+  },
+  {
+   "id": "q_c5b43e21",
+   "topics": [
+    "Central Sleep Apnea & Cheyne-Stokes Respiration"
+   ],
+   "q": "A 70-year-old man with HFrEF (EF 25%) has waxing and waning breathing with apneic pauses at night. Polysomnography shows crescendo-decrescendo tidal volumes and no respiratory effort during apneas. What is the diagnosis?",
+   "options": {
+    "A": "Kussmaul breathing",
+    "B": "Obesity hypoventilation syndrome",
+    "C": "Obstructive sleep apnea",
+    "D": "Cheyne-Stokes respiration (central sleep apnea)"
+   },
+   "correct": "D",
+   "explanation": "Absence of effort during apneas with a crescendo-decrescendo pattern in heart failure is Cheyne-Stokes central sleep apnea."
+  },
+  {
+   "id": "q_1cab5278",
+   "topics": [
+    "Central Sleep Apnea & Cheyne-Stokes Respiration"
+   ],
+   "q": "What is the key mechanism of Cheyne-Stokes respiration in heart failure?",
+   "options": {
+    "A": "Hyperventilation driving PaCO2 below the apneic threshold",
+    "B": "Blunted central chemosensitivity to CO2 from chronic hypercapnia",
+    "C": "Diaphragm weakness from phrenic nerve injury",
+    "D": "Collapse of the pharyngeal airway"
+   },
+   "correct": "A",
+   "explanation": "Increased chemosensitivity and prolonged circulatory delay cause overshoot hyperventilation, hypocapnia and then central apnea."
+  },
+  {
+   "id": "q_ccf91c49",
+   "topics": [
+    "Central Sleep Apnea & Cheyne-Stokes Respiration"
+   ],
+   "q": "A patient with HFrEF (EF 30%) and predominantly central sleep apnea is considered for therapy. Which therapy should be avoided because of increased cardiovascular mortality?",
+   "options": {
+    "A": "Nocturnal supplemental oxygen",
+    "B": "CPAP",
+    "C": "Optimized guideline-directed heart failure therapy",
+    "D": "Adaptive servo-ventilation"
+   },
+   "correct": "D",
+   "explanation": "SERVE-HF showed higher cardiovascular mortality with ASV in HFrEF (EF <=45%) with predominant CSA."
+  },
+  {
+   "id": "q_af4bf8a6",
+   "topics": [
+    "Lung Cancer: Small Cell vs Non-Small Cell, Staging & Treatment"
+   ],
+   "q": "A 62-year-old smoker has lung adenocarcinoma with a malignant pleural effusion confirmed by cytology and no other metastases. What is the stage?",
+   "options": {
+    "A": "Stage IIB",
+    "B": "Stage IV (M1a)",
+    "C": "Stage IIIB",
+    "D": "Stage IIIA"
+   },
+   "correct": "B",
+   "explanation": "Malignant pleural or pericardial effusion is M1a disease, which is stage IV."
+  },
+  {
+   "id": "q_8d4086dd",
+   "topics": [
+    "Lung Cancer: Small Cell vs Non-Small Cell, Staging & Treatment"
+   ],
+   "q": "A 66-year-old smoker has extensive-stage small cell lung cancer with liver metastases. What is the standard first-line treatment?",
+   "options": {
+    "A": "EGFR tyrosine kinase inhibitor",
+    "B": "Platinum plus etoposide with an immune checkpoint inhibitor",
+    "C": "Lobectomy with adjuvant chemotherapy",
+    "D": "Concurrent chemoradiation with curative intent"
+   },
+   "correct": "B",
+   "explanation": "Extensive-stage SCLC is treated with systemic chemotherapy plus atezolizumab or durvalumab; surgery is for very early stage disease."
+  },
+  {
+   "id": "q_8c2738da",
+   "topics": [
+    "Lung Cancer: Small Cell vs Non-Small Cell, Staging & Treatment"
+   ],
+   "q": "A 58-year-old never-smoker has stage IV lung adenocarcinoma with an EGFR exon 19 deletion. What is the best first-line therapy?",
+   "options": {
+    "A": "Cisplatin and etoposide",
+    "B": "Pembrolizumab alone",
+    "C": "Osimertinib",
+    "D": "Crizotinib"
+   },
+   "correct": "C",
+   "explanation": "EGFR-mutant NSCLC is treated first-line with an EGFR TKI such as osimertinib; crizotinib targets ALK/ROS1."
+  },
+  {
+   "id": "q_4e919255",
+   "topics": [
+    "Lung Nodule Work-Up: Fleischner Guidelines & PET/CT"
+   ],
+   "q": "A 50-year-old nonsmoking woman has an incidental 4 mm solid pulmonary nodule on CT with no risk factors for lung cancer. What is recommended per Fleischner guidelines?",
+   "options": {
+    "A": "CT-guided biopsy",
+    "B": "No routine follow-up",
+    "C": "PET/CT",
+    "D": "CT in 3 months"
+   },
+   "correct": "B",
+   "explanation": "A solid nodule <6 mm in a low-risk patient needs no routine follow-up."
+  },
+  {
+   "id": "q_02287ed9",
+   "topics": [
+    "Lung Nodule Work-Up: Fleischner Guidelines & PET/CT"
+   ],
+   "q": "A 65-year-old smoker has a 12 mm spiculated solid nodule in the right upper lobe with an estimated intermediate probability of malignancy. What is the best next step?",
+   "options": {
+    "A": "Chest radiograph in 6 months",
+    "B": "PET/CT",
+    "C": "CT in 12 months",
+    "D": "Sputum cytology"
+   },
+   "correct": "B",
+   "explanation": "For solid nodules >8 mm with intermediate probability, PET/CT helps stratify malignancy and guide biopsy or staging."
+  },
+  {
+   "id": "q_d9b7dd98",
+   "topics": [
+    "Lung Nodule Work-Up: Fleischner Guidelines & PET/CT"
+   ],
+   "q": "Which lesion is most likely to give a false-negative PET/CT result?",
+   "options": {
+    "A": "Large cell carcinoma 4 cm",
+    "B": "Squamous cell carcinoma 3 cm",
+    "C": "Histoplasmoma",
+    "D": "Adenocarcinoma in situ presenting as a ground-glass nodule"
+   },
+   "correct": "D",
+   "explanation": "Lesions with low metabolic activity, such as AIS/lepidic tumors and carcinoid, can be PET-negative; granulomas cause false positives."
+  },
+  {
+   "id": "q_c8086d4d",
+   "topics": [
+    "Bronchoscopy: Diagnostic & Therapeutic Indications"
+   ],
+   "q": "A 3-year-old child has sudden choking while eating peanuts, followed by wheeze and decreased breath sounds on the right. What is the best method to remove the foreign body?",
+   "options": {
+    "A": "Rigid bronchoscopy",
+    "B": "Flexible bronchoscopy at bedside",
+    "C": "Chest physiotherapy and bronchodilators",
+    "D": "Observation"
+   },
+   "correct": "A",
+   "explanation": "Rigid bronchoscopy secures the airway and allows removal of foreign bodies, especially in children."
+  },
+  {
+   "id": "q_47465268",
+   "topics": [
+    "Bronchoscopy: Diagnostic & Therapeutic Indications"
+   ],
+   "q": "A 38-year-old man with HIV, CD4 40/uL, has fever, dry cough and diffuse interstitial infiltrates. Induced sputum is negative for Pneumocystis. What is the best next step?",
+   "options": {
+    "A": "Pleural biopsy",
+    "B": "Repeat chest radiograph in 4 weeks",
+    "C": "Bronchoalveolar lavage via bronchoscopy",
+    "D": "Empiric therapy only with no further testing"
+   },
+   "correct": "C",
+   "explanation": "BAL has high yield for PCP when sputum induction is negative."
+  },
+  {
+   "id": "q_41b6db6a",
+   "topics": [
+    "Bronchoscopy: Diagnostic & Therapeutic Indications"
+   ],
+   "q": "A 68-year-old smoker has hemoptysis and a visible endobronchial mass in the right main bronchus on flexible bronchoscopy. What sampling provides best diagnostic yield?",
+   "options": {
+    "A": "Transbronchial needle aspiration only",
+    "B": "Sputum cytology",
+    "C": "Bronchial washings alone",
+    "D": "Forceps endobronchial biopsy"
+   },
+   "correct": "D",
+   "explanation": "Visible endobronchial lesions are best diagnosed by direct forceps biopsy, with higher yield than washings or brushings."
+  },
+  {
+   "id": "q_f0cd02a3",
+   "topics": [
+    "EBUS & Navigational Bronchoscopy for Staging"
+   ],
+   "q": "A patient with lung cancer needs mediastinal staging. Which node station cannot be reached by standard EBUS-TBNA?",
+   "options": {
+    "A": "Station 4R (lower paratracheal)",
+    "B": "Station 11 (interlobar)",
+    "C": "Station 5 (aortopulmonary window)",
+    "D": "Station 7 (subcarinal)"
+   },
+   "correct": "C",
+   "explanation": "EBUS reaches stations 2, 4, 7, 10, 11; the aortopulmonary stations 5 and 6 need mediastinotomy."
+  },
+  {
+   "id": "q_929a75b7",
+   "topics": [
+    "EBUS & Navigational Bronchoscopy for Staging"
+   ],
+   "q": "A 64-year-old with a central right lung mass has a PET-avid subcarinal node on CT. What is the preferred minimally invasive test to confirm mediastinal staging?",
+   "options": {
+    "A": "EBUS-TBNA",
+    "B": "Mediastinoscopy as first test",
+    "C": "Thoracentesis",
+    "D": "Sputum cytology"
+   },
+   "correct": "A",
+   "explanation": "EBUS-TBNA is the preferred first minimally invasive staging test for mediastinal nodes, with high sensitivity."
+  },
+  {
+   "id": "q_4fef2166",
+   "topics": [
+    "EBUS & Navigational Bronchoscopy for Staging"
+   ],
+   "q": "A 70-year-old with severe emphysema has a 1.8 cm peripheral nodule in the outer third of the lung. Which sampling approach is most appropriate to limit pneumothorax risk?",
+   "options": {
+    "A": "CT-guided transthoracic needle biopsy",
+    "B": "Standard bronchoscopy with washing",
+    "C": "Thoracentesis",
+    "D": "Electromagnetic navigational bronchoscopy"
+   },
+   "correct": "D",
+   "explanation": "Transthoracic biopsy has high pneumothorax risk in emphysema; navigational bronchoscopy samples peripheral nodules through the airways."
+  },
+  {
+   "id": "q_1c7a5d22",
+   "topics": [
+    "Thoracentesis: Technique, LDH/Protein Criteria"
+   ],
+   "q": "A 70-year-old man on diuretics for heart failure has a pleural effusion whose protein and LDH meet Light criteria for an exudate. Which finding supports a transudate despite this?",
+   "options": {
+    "A": "Serum-effusion albumin gradient >1.2 g/dL",
+    "B": "Pleural/serum protein ratio >0.5",
+    "C": "Pleural fluid pH of 7.1",
+    "D": "Pleural LDH more than 2/3 the upper limit of normal serum"
+   },
+   "correct": "A",
+   "explanation": "Diuresis can falsely produce exudative criteria; an albumin gradient >1.2 g/dL indicates a transudate."
+  },
+  {
+   "id": "q_49aaf78f",
+   "topics": [
+    "Thoracentesis: Technique, LDH/Protein Criteria"
+   ],
+   "q": "During ultrasound-guided thoracentesis, where should the needle be inserted relative to the rib?",
+   "options": {
+    "A": "At the center of the rib",
+    "B": "Just below the inferior border of the rib",
+    "C": "Midway through the intercostal space with no rib reference",
+    "D": "Just above the superior border of the rib"
+   },
+   "correct": "D",
+   "explanation": "The neurovascular bundle runs along the inferior rib border, so the needle passes over the top of the rib."
+  },
+  {
+   "id": "q_4048895e",
+   "topics": [
+    "Chest Tube: Indications, Types & Management"
+   ],
+   "q": "Where is the chest tube usually inserted for a pneumothorax in the 'triangle of safety'?",
+   "options": {
+    "A": "6th intercostal space, lateral to the spine",
+    "B": "4th-5th intercostal space, anterior to the midaxillary line",
+    "C": "8th intercostal space, posterior axillary line",
+    "D": "2nd intercostal space, midclavicular line"
+   },
+   "correct": "B",
+   "explanation": "The triangle of safety is bounded by pectoralis major, latissimus dorsi and the 5th intercostal space."
+  },
+  {
+   "id": "q_217ff7b1",
+   "topics": [
+    "Chest Tube: Indications, Types & Management"
+   ],
+   "q": "A patient with a chest tube for pneumothorax has continuous bubbling in the water-seal chamber. What does this indicate?",
+   "options": {
+    "A": "Tube obstruction by clot",
+    "B": "Persistent air leak or system leak",
+    "C": "Normal lung re-expansion",
+    "D": "Tube dislodged into the abdomen"
+   },
+   "correct": "B",
+   "explanation": "Continuous bubbling in the water seal means air is continuously entering the system, from a bronchopleural fistula or a leak in the circuit; tidaling alone is normal."
+  },
+  {
+   "id": "q_46a6fdab",
+   "topics": [
+    "Chest Tube: Indications, Types & Management"
+   ],
+   "q": "A 28-year-old man with a stab wound to the chest has immediate drainage of 1500 mL of blood on chest tube placement. What is the next step?",
+   "options": {
+    "A": "Insert a second chest tube and observe",
+    "B": "Intrapleural tPA",
+    "C": "Clamp the chest tube",
+    "D": "Emergency thoracotomy"
+   },
+   "correct": "D",
+   "explanation": "Initial output >=1500 mL, or >200 mL/hour over 2-4 hours, indicates ongoing hemorrhage requiring thoracotomy."
+  },
+  {
+   "id": "q_ceffe3a2",
+   "topics": [
+    "Mechanical Ventilation: Volume vs Pressure Control, Weaning"
+   ],
+   "q": "A patient with ARDS is placed on volume-control ventilation. What tidal volume is recommended for lung protection?",
+   "options": {
+    "A": "6 mL/kg predicted body weight",
+    "B": "8-10 mL/kg predicted body weight with plateau pressure 40",
+    "C": "10 mL/kg actual body weight",
+    "D": "12 mL/kg predicted body weight"
+   },
+   "correct": "A",
+   "explanation": "The ARDSNet strategy uses 6 mL/kg PBW with plateau pressure <=30 cmH2O to reduce mortality."
+  },
+  {
+   "id": "q_f3277349",
+   "topics": [
+    "Mechanical Ventilation: Volume vs Pressure Control, Weaning"
+   ],
+   "q": "Which finding best predicts successful extubation during a weaning trial?",
+   "options": {
+    "A": "Minute ventilation of 18 L/min",
+    "B": "Rapid shallow breathing index of 80",
+    "C": "PaO2/FiO2 of 120 on PEEP 10",
+    "D": "Negative inspiratory force of -10 cmH2O"
+   },
+   "correct": "B",
+   "explanation": "RSBI (RR/tidal volume in L) <105 predicts success; weak NIF, high minute ventilation and poor oxygenation predict failure."
+  },
+  {
+   "id": "q_9f7563f8",
+   "topics": [
+    "Non-Invasive Ventilation: CPAP, BiPAP & HFNC"
+   ],
+   "q": "A 66-year-old with COPD exacerbation is alert, RR 30, ABG pH 7.28, PaCO2 70 mmHg. What is the best initial ventilatory support?",
+   "options": {
+    "A": "BiPAP (noninvasive ventilation)",
+    "B": "Immediate intubation",
+    "C": "CPAP only",
+    "D": "High-flow oxygen by non-rebreather mask alone"
+   },
+   "correct": "A",
+   "explanation": "NIV reduces intubation and mortality in COPD exacerbation with acute respiratory acidosis in a cooperative patient."
+  },
+  {
+   "id": "q_8d3f971c",
+   "topics": [
+    "Non-Invasive Ventilation: CPAP, BiPAP & HFNC"
+   ],
+   "q": "A COPD patient in acute hypercapnic failure is obtunded (GCS 8) and vomiting. What is the best next step?",
+   "options": {
+    "A": "High-flow nasal cannula",
+    "B": "Trial of BiPAP",
+    "C": "Endotracheal intubation",
+    "D": "CPAP"
+   },
+   "correct": "C",
+   "explanation": "Altered consciousness and inability to protect the airway are contraindications to NIV."
+  },
+  {
+   "id": "q_1a69cfb9",
+   "topics": [
+    "Non-Invasive Ventilation: CPAP, BiPAP & HFNC"
+   ],
+   "q": "Which mechanism contributes to the benefit of high-flow nasal cannula in hypoxemic respiratory failure?",
+   "options": {
+    "A": "Washout of nasopharyngeal dead space with low-level positive airway pressure",
+    "B": "Fixed inspiratory pressure support of 10 cmH2O",
+    "C": "Backup mandatory respiratory rate",
+    "D": "Reduction in alveolar surface tension"
+   },
+   "correct": "A",
+   "explanation": "HFNC delivers heated, humidified gas at high flow, washing out dead space and providing modest PEEP, but no pressure support."
+  },
+  {
+   "id": "q_1a7e88e0",
+   "topics": [
+    "Pulmonary Rehabilitation: Exercise Prescription & Outcomes"
+   ],
+   "q": "A 68-year-old man was hospitalized for a COPD exacerbation. When is pulmonary rehabilitation best started?",
+   "options": {
+    "A": "Only after FEV1 exceeds 50% predicted",
+    "B": "Within 4 weeks of hospital discharge",
+    "C": "After 6 months of clinical stability",
+    "D": "Only during the hospital stay"
+   },
+   "correct": "B",
+   "explanation": "GOLD recommends starting pulmonary rehabilitation within 4 weeks after discharge; it reduces readmission."
+  },
+  {
+   "id": "q_44af2582",
+   "topics": [
+    "Pulmonary Rehabilitation: Exercise Prescription & Outcomes"
+   ],
+   "q": "After an 8-week pulmonary rehabilitation program, which outcome is most expected in a patient with COPD?",
+   "options": {
+    "A": "Improved 6-minute walk distance and quality of life without a change in FEV1",
+    "B": "Elimination of the need for inhalers",
+    "C": "FEV1 increase of more than 300 mL",
+    "D": "Reversal of emphysema on CT"
+   },
+   "correct": "A",
+   "explanation": "Rehabilitation improves exercise capacity, dyspnea and health status, but not the underlying airflow obstruction."
+  },
+  {
+   "id": "q_d8bc247c",
+   "topics": [
+    "Pulmonary Rehabilitation: Exercise Prescription & Outcomes"
+   ],
+   "q": "Which exercise prescription is recommended in a pulmonary rehabilitation program?",
+   "options": {
+    "A": "Supervised aerobic plus resistance training with education, 2-3 sessions weekly for 6-12 weeks",
+    "B": "Upper-limb exercise only",
+    "C": "Maximal-intensity training 7 days per week",
+    "D": "Bed rest until symptoms resolve"
+   },
+   "correct": "A",
+   "explanation": "Programs combine endurance and strength training, self-management education and supervision for at least 6-8 weeks."
+  }
+ ]
+}

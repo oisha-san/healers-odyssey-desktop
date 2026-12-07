@@ -1,0 +1,3016 @@
+{
+ "specialty": "Obstetrics & Gynecology",
+ "questions": [
+  {
+   "id": "q_da74eea5",
+   "topics": [
+    "HELLP Syndrome: Lab Criteria & Delivery Indications"
+   ],
+   "q": "A 30-year-old woman at 34 weeks gestation presents with sudden onset severe epigastric pain, headache, and visual changes. BP is 165/110. Investigations show: platelets 78,000, AST 220 U/L, LDH 650 U/L. What is the diagnosis?",
+   "options": {
+    "A": "Acute fatty liver of pregnancy",
+    "B": "HELLP syndrome",
+    "C": "Cholestasis of pregnancy",
+    "D": "Pre-eclampsia without severe features"
+   },
+   "correct": "B",
+   "explanation": "HELLP syndrome: Haemolysis, Elevated Liver enzymes, Low Platelets. A severe variant of pre-eclampsia. RUQ/epigastric pain from hepatic oedema/haemorrhage. Management: stabilise, deliver (at 34+ weeks regardless). Risk of DIC, hepatic rupture, abruption.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_10f3285f",
+   "topics": [
+    "Ectopic Pregnancy: Diagnosis, Medical (Methotrexate) vs Surgical"
+   ],
+   "q": "A 25-year-old woman presents with 6 weeks amenorrhoea, pelvic pain, and minimal vaginal bleeding. On exam she has cervical motion tenderness. β-hCG is 1800 mIU/mL. Transvaginal ultrasound shows no intrauterine pregnancy. What is the next step?",
+   "options": {
+    "A": "Wait 48h and repeat β-hCG",
+    "B": "Immediate laparoscopy",
+    "C": "Methotrexate",
+    "D": "Dilation and curettage"
+   },
+   "correct": "A",
+   "explanation": "Ectopic pregnancy: no IUP at β-hCG >2000 (discriminatory zone) is highly suspicious. At 1800 (below discriminatory zone) with haemodynamic stability, repeat β-hCG in 48h. Failing to rise 53% (or fall) suggests ectopic. Methotrexate requires confirmed stable ectopic. Laparoscopy if haemodynamically unstable.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_006b2229",
+   "topics": [],
+   "q": "A 32-week primigravida has BP 160/108, proteinuria 3+, headache, visual changes. Platelets 85k, AST 210, creatinine 1.4. Definitive management?",
+   "options": {
+    "A": "IV labetalol, continue to 37 weeks",
+    "B": "IV MgSO4 seizure prophylaxis + delivery",
+    "C": "Oral nifedipine, outpatient monitoring",
+    "D": "Steroids × 48h then elective CS"
+   },
+   "correct": "B",
+   "explanation": "Pre-eclampsia with severe features (BP ≥160/110, platelets <100k, transaminases 2× ULN, creatinine >1.1, cerebral symptoms): MgSO4 + delivery. At 32 weeks: betamethasone × 48h for lung maturation, then deliver. Delay delivery only if haemodynamically stable after steroids."
+  },
+  {
+   "id": "q_a5f75889",
+   "topics": [],
+   "q": "A 26-year-old primigravida at 34 weeks has BP 158/102 on two readings 6 hours apart, headache, and 2+ proteinuria. Platelets 88, ALT 280. Diagnosis?",
+   "options": {
+    "A": "Gestational hypertension",
+    "B": "HELLP syndrome (severe pre-eclampsia variant)",
+    "C": "Chronic hypertension",
+    "D": "Appendicitis"
+   },
+   "correct": "B",
+   "explanation": "HELLP: Haemolysis, Elevated Liver enzymes, Low Platelets — severe pre-eclampsia variant. Criteria: platelets <100, ALT >70, LDH >600. Management: IV magnesium sulphate (seizure prophylaxis), IV labetalol/hydralazine, and delivery (definitive treatment). Corticosteroids if <34 weeks."
+  },
+  {
+   "id": "q_3f238397",
+   "topics": [],
+   "q": "A 25-year-old woman has intermenstrual and post-coital bleeding. Cervical ectropion is noted. NAAT for STI returns: Chlamydia trachomatis positive. Treatment?",
+   "options": {
+    "A": "Azithromycin 1g stat",
+    "B": "Doxycycline 100 mg BD × 7 days (first-line BASHH/NICE)",
+    "C": "Ceftriaxone 500 mg IM",
+    "D": "Metronidazole 400 mg TDS × 7 days"
+   },
+   "correct": "B",
+   "explanation": "Chlamydia trachomatis: doxycycline 100 mg BD × 7 days is first-line (superior efficacy over azithromycin 1g stat for genital chlamydia — BASHH 2018). Partner notification essential. Screen for other STIs. Test of cure not routinely needed."
+  },
+  {
+   "id": "q_36a29c02",
+   "topics": [],
+   "q": "A 35-year-old woman has heavy menstrual bleeding (HMB), dysmenorrhoea, and deep dyspareunia. CA125 is 45. Pelvic MRI shows junctional zone >12 mm, chocolate cysts bilaterally. Diagnosis?",
+   "options": {
+    "A": "PCOS",
+    "B": "Endometriosis with adenomyosis",
+    "C": "Uterine fibroid",
+    "D": "Ovarian torsion"
+   },
+   "correct": "B",
+   "explanation": "Endometriosis: ectopic endometrial tissue. Deep dyspareunia, dysmenorrhoea, chronic pelvic pain. Adenomyosis: endometrial glands in myometrium (junctional zone >12 mm on MRI). Bilateral chocolate cysts = endometriomas. Treatment: hormonal (COCP, progestogens, GnRH analogues), laparoscopic excision for severe disease."
+  },
+  {
+   "id": "q_9189b696",
+   "topics": [],
+   "q": "A 28-year-old woman at 30 weeks gestation has a Kleihauer-Betke test showing 2% fetal cells. She is Rhesus D negative. Management?",
+   "options": {
+    "A": "No treatment needed",
+    "B": "Anti-D immunoglobulin — dose calculated based on volume of FMH + standard 500 IU",
+    "C": "Anti-D 250 IU regardless",
+    "D": "Blood transfusion for the mother"
+   },
+   "correct": "B",
+   "explanation": "Rhesus disease prevention: significant fetomaternal haemorrhage (>4 mL FH) requires additional anti-D beyond the standard dose. KB test quantifies FMH in Rh-negative mothers. Standard dose 500 IU covers up to 4 mL FH. Additional 125 IU per mL above 4 mL."
+  },
+  {
+   "id": "q_51ef1e00",
+   "topics": [],
+   "q": "A 38-year-old is at 41+3 weeks. CTG shows repetitive late decelerations. She is contracting regularly. Fetal scalp pH is 7.17. Management?",
+   "options": {
+    "A": "Continue monitoring and reassess in 1 hour",
+    "B": "Emergency caesarean section for fetal distress/metabolic acidosis",
+    "C": "Amnioinfusion only",
+    "D": "Instrumental delivery only if fully dilated"
+   },
+   "correct": "B",
+   "explanation": "Fetal scalp pH <7.20 = acidosis (normal >7.25; borderline 7.20-7.25). Combined with repetitive late decelerations and post-dates: immediate delivery. Emergency caesarean section or instrumental delivery if fully dilated. NICE: if pH <7.20 → deliver urgently."
+  },
+  {
+   "id": "q_444ff81f",
+   "topics": [
+    "Endometrial Cancer: Type I & II, Diagnosis & Management"
+   ],
+   "q": "A 50-year-old woman has postmenopausal bleeding. Endometrial biopsy shows grade 1 endometrioid adenocarcinoma. MRI: disease confined to endometrium (Stage IA). Treatment?",
+   "options": {
+    "A": "Hysterectomy alone",
+    "B": "Total laparoscopic hysterectomy + bilateral salpingo-oophorectomy + peritoneal washings",
+    "C": "Radiotherapy alone",
+    "D": "Progesterone therapy alone"
+   },
+   "correct": "B",
+   "explanation": "Stage IA endometrial cancer (Grade 1, confined to endometrium): total hysterectomy + BSO + peritoneal washings is curative (>95% 5-year survival). Laparoscopic approach preferred. Lymphadenectomy for higher-grade/deeper invasion. Radiotherapy if unfit for surgery.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_88368aaf",
+   "topics": [],
+   "q": "A 28-year-old woman at 12 weeks gestation has her first booking bloods. She is found to be hepatitis B sAg positive. What action is required at delivery?",
+   "options": {
+    "A": "No specific action needed",
+    "B": "Hepatitis B immunoglobulin (HBIG) + hepatitis B vaccine for the neonate within 24 hours of birth; continue the vaccine course at 1 and 2 months",
+    "C": "Emergency caesarean section",
+    "D": "Antiviral therapy for the neonate postnatally"
+   },
+   "correct": "B",
+   "explanation": "HBsAg-positive mother: risk of vertical transmission (perinatal) is 70-90% if HBeAg positive. Prevention: HBIG 200 IU IM + HBV vaccine IM within 24h of birth; complete vaccine course at 1 and 2 months; check serology at 12 months. If mother has high viral load (>200,000 IU/mL): maternal antiviral therapy (tenofovir) in third trimester. Breastfeeding is NOT contraindicated if neonate is vaccinated."
+  },
+  {
+   "id": "q_9ca6d618",
+   "topics": [],
+   "q": "A 30-year-old woman has secondary amenorrhoea for 8 months after stopping the OCP. Pregnancy test is negative. FSH is 65 IU/L, LH is 48 IU/L, oestradiol is low. Diagnosis?",
+   "options": {
+    "A": "Hypothalamic amenorrhoea",
+    "B": "Premature ovarian insufficiency (POI) — FSH >25 IU/L on two occasions ≥4 weeks apart",
+    "C": "Hyperprolactinaemia",
+    "D": "PCOS"
+   },
+   "correct": "B",
+   "explanation": "POI (formerly premature ovarian failure): loss of normal ovarian function before age 40. Diagnostic criteria: FSH >25 IU/L × 2 (≥4 weeks apart) in a woman <40 with oligomenorrhoea/amenorrhoea. Causes: idiopathic (90%), Turner syndrome, fragile X premutation, autoimmune, iatrogenic (chemotherapy, radiotherapy). Management: HRT until average age of menopause (51 years) — reduces CVD, osteoporosis, and sexual dysfunction risk. Fertility: donor oocyte IVF."
+  },
+  {
+   "id": "q_506f2f52",
+   "topics": [],
+   "q": "A 32-year-old woman undergoes amniocentesis at 16 weeks. She is anxious about the procedure risk. What is the approximate procedure-related miscarriage risk of amniocentesis?",
+   "options": {
+    "A": "1 in 10 (10%)",
+    "B": "1 in 200-300 (0.3-0.5%) for amniocentesis; CVS carries ~1 in 100",
+    "C": "1 in 1000 (0.1%)",
+    "D": "No risk"
+   },
+   "correct": "B",
+   "explanation": "Amniocentesis (mid-trimester): procedure-related miscarriage rate ~0.3-0.5% (1 in 200-300) — RCOG 2022. CVS (chorionic villus sampling, 11-13 weeks): ~1% miscarriage risk. Benefits: definitive karyotype/microarray, can be performed earlier (CVS). Both are offered when high-risk screening (NIPT, combined test) indicates ≥1 in 150 risk of T21/T18/T13."
+  },
+  {
+   "id": "q_cbe9f7b4",
+   "topics": [],
+   "q": "A 30-year-old woman at 36 weeks gestation has a painless antepartum haemorrhage (APH). Ultrasound shows a low-lying placenta covering the internal os. Diagnosis and management?",
+   "options": {
+    "A": "Placental abruption — emergency LSCS",
+    "B": "Placenta praevia — major (central/complete) praevia: planned LSCS at 36-38 weeks; no vaginal examination; admit if bleeding; steroids if <34 weeks; cross-match blood; senior obstetric and anaesthetic team involvement",
+    "C": "Vasa praevia — emergency delivery",
+    "D": "Cervical ectropion — reassurance"
+   },
+   "correct": "B",
+   "explanation": "Placenta praevia: placenta overlying or within 20 mm of the internal os. Major praevia (complete): LSCS mandatory (risk of catastrophic haemorrhage with VD). Management: admit if significant bleeding, IV access, cross-match, steroids if <36 weeks. Planned LSCS at 36-37 weeks (RCOG). Risk: postpartum haemorrhage (abnormally invasive placenta — morbid adherence — in 10-25% of praevia with previous LSCS)."
+  },
+  {
+   "id": "q_f5c38dd7",
+   "topics": [
+    "Ectopic Pregnancy: Diagnosis, Medical (Methotrexate) vs Surgical"
+   ],
+   "q": "A 25-year-old woman has severe left iliac fossa pain, vaginal bleeding, and a serum β-hCG of 2,800 IU/L. Transvaginal USS shows no intrauterine pregnancy and a 2.5 cm left adnexal mass with free fluid in the Pouch of Douglas. Diagnosis?",
+   "options": {
+    "A": "Threatened miscarriage — bed rest and reassurance",
+    "B": "Ectopic pregnancy — emergency laparoscopy and salpingectomy (or salpingotomy if contralateral tube damaged and future fertility essential); methotrexate if stable, unruptured, small (<3.5 cm), low β-hCG (<3000 IU/L) and no fetal cardiac activity",
+    "C": "Ovarian cyst rupture — conservative management",
+    "D": "Pelvic inflammatory disease — IV antibiotics"
+   },
+   "correct": "B",
+   "explanation": "Ectopic pregnancy: 1-2% of pregnancies, most common in the Fallopian tube (95%). TVUSS + β-hCG: discriminatory zone 1500-2000 IU/L (IUP should be visible above this). No IUP + adnexal mass + free fluid = ectopic until proven otherwise. Haemodynamically unstable: immediate surgery. Stable: laparoscopy preferred (vs open). Medical (methotrexate): β-hCG <3000, unruptured, <3.5 cm, compliant patient.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_b1b36c1f",
+   "topics": [],
+   "q": "A 35-year-old woman at 32 weeks develops sudden generalised tonic-clonic seizures. BP is 165/110. Proteinuria 3+. She has no prior epilepsy history. Diagnosis and immediate management?",
+   "options": {
+    "A": "Epilepsy — IV lorazepam and neurology review",
+    "B": "Eclampsia — IV MgSO4 4g loading over 15-20 min then 1g/hour; antihypertensives (IV labetalol or hydralazine); urgent delivery after maternal stabilisation; corticosteroids for fetal lung maturity",
+    "C": "Hysterical seizure",
+    "D": "Meningitis — IV ceftriaxone"
+   },
+   "correct": "B",
+   "explanation": "Eclampsia: convulsions in a woman with pre-eclampsia (or occurring up to 4 weeks post-delivery). MgSO4 is the anticonvulsant of choice (Magpie trial — superior to phenytoin/diazepam). MgSO4 monitoring: absent patellar reflexes (first sign of toxicity), RR, urine output. Antidote: calcium gluconate 1g IV. Delivery is the definitive treatment — timing depends on severity and gestation."
+  },
+  {
+   "id": "q_c8bad140",
+   "topics": [
+    "Infertility: Female & Male Factors, IVF Indications"
+   ],
+   "q": "A 40-year-old woman has a 1 cm endometrial polyp found incidentally during infertility investigations. She has heavy menstrual bleeding. Management?",
+   "options": {
+    "A": "Annual surveillance USS only",
+    "B": "Hysteroscopic polypectomy — outpatient hysteroscopic removal is the gold standard; treats HMB and improves fertility outcomes (polyps impair implantation); histological examination is mandatory to exclude endometrial pathology",
+    "C": "Hysterectomy",
+    "D": "Mirena IUS only"
+   },
+   "correct": "B",
+   "explanation": "Endometrial polyps: hysteroscopic polypectomy is the treatment of choice — outpatient procedure (see and treat or office hysteroscopy), removes polyp under direct vision, provides tissue for histological analysis to exclude endometrial hyperplasia or carcinoma. Polyps >1 cm have a higher risk of malignancy. Removal improves fertility in women undergoing IVF/ICSI. HMB resolves in ~75%.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_8902384b",
+   "topics": [
+    "Infertility: Female & Male Factors, IVF Indications"
+   ],
+   "q": "A 30-year-old woman has primary infertility for 2 years with regular cycles. Semen analysis is normal. AMH is 12 pmol/L (low). Her partner's sperm count is 45 million with normal morphology. Day 21 progesterone is 28 nmol/L (>30 confirms ovulation). Management?",
+   "options": {
+    "A": "Clomifene citrate for ovulation induction — she is anovulatory",
+    "B": "Investigate further — low AMH suggests reduced ovarian reserve (poor response to stimulation); consider IVF sooner rather than later; assess fallopian tube patency (HyCoSy or laparoscopy); explain that low AMH predicts poor IVF response but not natural fertility directly",
+    "C": "Timed intercourse alone — normal progesterone confirms ovulation",
+    "D": "Progesterone supplementation only"
+   },
+   "correct": "B",
+   "explanation": "Low AMH (ovarian reserve marker): AMH <5.4 pmol/L = low; 5.4-25 = adequate. Low AMH predicts poor response to IVF stimulation (fewer oocytes) but is NOT a marker of natural fertility. Day 21 progesterone 28 nmol/L is borderline (ovulation confirmed >30 nmol/L in a 28-day cycle). Full fertility investigation: semen analysis (done), tubal patency test (HyCoSy/laparoscopy/dye test), thyroid function, prolactin. Expedite IVF given reduced ovarian reserve.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_e906a9c1",
+   "topics": [],
+   "q": "A 28-year-old woman is 6 weeks pregnant with her first pregnancy. She has a history of recurrent miscarriage (3 consecutive first-trimester losses). Antiphospholipid antibodies are positive on two occasions. Diagnosis and management?",
+   "options": {
+    "A": "No treatment — first viable pregnancy",
+    "B": "Obstetric antiphospholipid syndrome — low-molecular-weight heparin (LMWH) + low-dose aspirin from positive pregnancy test throughout pregnancy and 6 weeks postnatally (ALIFE and SPIN trials); reduces miscarriage risk from ~50% to ~25%",
+    "C": "Hydroxychloroquine only",
+    "D": "Warfarin throughout pregnancy"
+   },
+   "correct": "B",
+   "explanation": "Obstetric APS: ≥3 consecutive miscarriages or ≥1 fetal loss after 10 weeks or ≥1 premature birth <34 weeks from severe pre-eclampsia/placental insufficiency, PLUS positive antiphospholipid antibodies × 2 (12 weeks apart). Treatment: LMWH + aspirin significantly reduces miscarriage rate. Warfarin: teratogenic in T1, replaced by LMWH. Hydroxychloroquine: can be added for refractory cases."
+  },
+  {
+   "id": "q_6630793a",
+   "topics": [
+    "Vulvar Cancer & Lichen Sclerosus"
+   ],
+   "q": "A 55-year-old woman presents with vulval itching and a white plaque on the left labium majus. Biopsy shows hyperkeratosis, lichen sclerosus changes, and squamous cell hyperplasia without atypia. Management?",
+   "options": {
+    "A": "Topical oestrogen cream",
+    "B": "Potent topical corticosteroid (clobetasol propionate 0.05%) — first-line for lichen sclerosus; applied nightly × 1 month, then every other night × 1 month, then twice weekly long-term; surveillance for malignant transformation (4-5% lifetime risk of vulval SCC)",
+    "C": "Antifungal cream (clotrimazole)",
+    "D": "Vulvectomy"
+   },
+   "correct": "B",
+   "explanation": "Lichen sclerosus: chronic inflammatory dermatosis of the anogenital region. Features: figure-of-eight pattern of involvement around vulva and perianal area, white parchment-like skin, architectural distortion (loss of labia minora). Treatment: clobetasol propionate 0.05% — the ISSVD/RCOG recommended regimen. Surveillance: annual review for vulval SCC (4-5% lifetime risk — white hyperkeratotic plaques, new ulceration, or bleeding warrant biopsy).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_3d819e74",
+   "topics": [],
+   "q": "A 32-year-old woman at 38 weeks has her Group B Streptococcus (GBS) swab reported as positive. She is in early labour. What intrapartum management is required?",
+   "options": {
+    "A": "No treatment needed — GBS colonisation is harmless",
+    "B": "IV benzylpenicillin prophylaxis in labour (2.4g loading dose then 1.2g every 4 hours until delivery) — reduces risk of early-onset GBS neonatal disease (EOGBSD) from ~1 in 400 to ~1 in 4000",
+    "C": "Elective LSCS to avoid neonatal GBS exposure",
+    "D": "Oral amoxicillin 500 mg QDS during pregnancy"
+   },
+   "correct": "B",
+   "explanation": "GBS intrapartum antibiotic prophylaxis (IAP): UK RCOG Green Top 36: IAP with IV benzylpenicillin is offered to women with GBS identified in current pregnancy, previous baby with GBS disease, GBS bacteriuria in current pregnancy, or intrapartum fever >38°C. IV benzylpenicillin is most effective — reduces EOGBSD by 80%. Clindamycin if penicillin allergy. Oral antibiotics antenatally do NOT eradicate GBS colonisation."
+  },
+  {
+   "id": "q_67005ad5",
+   "topics": [
+    "Normal Pregnancy: Physiologic Changes by Trimester"
+   ],
+   "q": "A healthy 28-week pregnant woman has routine labs. Compared with her nonpregnant values, which finding is expected?",
+   "options": {
+    "A": "Increased hematocrit",
+    "B": "Decreased serum creatinine",
+    "C": "Increased serum albumin",
+    "D": "Decreased fibrinogen"
+   },
+   "correct": "B",
+   "explanation": "Plasma volume rises more than red cell mass (dilutional anemia) and GFR increases about 50%, so creatinine falls (about 0.4-0.8 mg/dL). Albumin falls and fibrinogen rises."
+  },
+  {
+   "id": "q_23edce7d",
+   "topics": [
+    "Normal Pregnancy: Physiologic Changes by Trimester"
+   ],
+   "q": "A 30-year-old woman at 32 weeks has a blood gas drawn for unrelated reasons: pH 7.44, PaCO2 30 mmHg, HCO3 20 mEq/L. She is asymptomatic. What explains this?",
+   "options": {
+    "A": "Salicylate toxicity",
+    "B": "Early pulmonary embolism",
+    "C": "Progesterone-driven increased minute ventilation",
+    "D": "Decreased functional residual capacity causing hypoxemia"
+   },
+   "correct": "C",
+   "explanation": "Progesterone stimulates the respiratory center, raising tidal volume and causing a compensated respiratory alkalosis (PaCO2 about 28-32). This is normal in pregnancy; FRC actually decreases but does not explain low PaCO2."
+  },
+  {
+   "id": "q_aa556fe6",
+   "topics": [
+    "Normal Pregnancy: Physiologic Changes by Trimester"
+   ],
+   "q": "A 26-year-old woman at 24 weeks has BP 100/60 mmHg, lower than her prepregnancy 120/76. She feels well. Which hemodynamic change accounts for this?",
+   "options": {
+    "A": "Increased venous return only",
+    "B": "Decreased blood volume",
+    "C": "Decreased systemic vascular resistance",
+    "D": "Decreased cardiac output"
+   },
+   "correct": "C",
+   "explanation": "Systemic vascular resistance falls due to progesterone and vasodilators, lowering BP in the second trimester despite a 30-50% rise in cardiac output and expanded blood volume."
+  },
+  {
+   "id": "q_1f853393",
+   "topics": [
+    "Prenatal Care: Schedule, Labs & Ultrasound Timing"
+   ],
+   "q": "A 29-year-old G1P0 woman presents at 10 weeks for her first prenatal visit. Which set of labs is part of routine initial screening?",
+   "options": {
+    "A": "Blood type/Rh, antibody screen, CBC, rubella immunity, HBsAg, HIV, syphilis",
+    "B": "Glucose challenge test and Group B streptococcus culture",
+    "C": "Quad screen and alpha-fetoprotein",
+    "D": "TSH and vitamin D level in all patients"
+   },
+   "correct": "A",
+   "explanation": "Routine initial labs include ABO/Rh, antibody screen, CBC, rubella and varicella status, HBsAg, HIV, syphilis, urine culture and chlamydia/gonorrhea. GCT and GBS are done later; quad screen is at 15-22 weeks."
+  },
+  {
+   "id": "q_3f2fdf45",
+   "topics": [
+    "Prenatal Care: Schedule, Labs & Ultrasound Timing"
+   ],
+   "q": "At what gestational age is routine screening for gestational diabetes with a 50-g glucose challenge test typically performed in a low-risk woman?",
+   "options": {
+    "A": "24-28 weeks",
+    "B": "8-10 weeks",
+    "C": "35-37 weeks",
+    "D": "16-18 weeks"
+   },
+   "correct": "A",
+   "explanation": "Universal GDM screening is done at 24-28 weeks, when placental diabetogenic hormones peak. Earlier screening is reserved for high-risk women; 35-37 weeks is for GBS culture."
+  },
+  {
+   "id": "q_87ca736e",
+   "topics": [
+    "Prenatal Care: Schedule, Labs & Ultrasound Timing"
+   ],
+   "q": "An Rh-negative, antibody-negative woman is at 28 weeks. Her partner is Rh-positive. What is the most appropriate management?",
+   "options": {
+    "A": "Administer Rh immune globulin only after delivery",
+    "B": "Administer Rh immune globulin",
+    "C": "Repeat antibody screen at 36 weeks only",
+    "D": "Perform amniocentesis for fetal blood type"
+   },
+   "correct": "B",
+   "explanation": "Unsensitized Rh-negative women receive RhIG at 28 weeks and again within 72 hours of delivery if the neonate is Rh-positive. Waiting until delivery misses antepartum sensitization risk."
+  },
+  {
+   "id": "q_088572c1",
+   "topics": [
+    "First Trimester Screening: NIPT, Nuchal Translucency"
+   ],
+   "q": "A 38-year-old woman at 11 weeks has a nuchal translucency of 4 mm. Which is the best next step?",
+   "options": {
+    "A": "Start low-dose aspirin",
+    "B": "Reassure, as this is a normal measurement",
+    "C": "Offer genetic counseling and diagnostic testing (CVS or amniocentesis) with fetal echocardiography",
+    "D": "Repeat the ultrasound at 36 weeks"
+   },
+   "correct": "C",
+   "explanation": "NT of 3 mm or more is enlarged and is associated with aneuploidy, cardiac defects and other anomalies. Diagnostic testing and detailed cardiac evaluation are indicated."
+  },
+  {
+   "id": "q_50185f3b",
+   "topics": [
+    "First Trimester Screening: NIPT, Nuchal Translucency"
+   ],
+   "q": "A woman asks about cell-free DNA screening at 10 weeks. Which statement is accurate?",
+   "options": {
+    "A": "It has high sensitivity for trisomy 21 but a positive result requires confirmatory diagnostic testing",
+    "B": "It is a diagnostic test that replaces amniocentesis",
+    "C": "It reliably detects neural tube defects",
+    "D": "It cannot be performed before 20 weeks"
+   },
+   "correct": "A",
+   "explanation": "cfDNA from placental trophoblasts screens for trisomy 21, 18 and 13 with high sensitivity but is a screening test; positives need CVS or amniocentesis. It does not screen for neural tube defects (use AFP)."
+  },
+  {
+   "id": "q_90ca3f8f",
+   "topics": [
+    "First Trimester Screening: NIPT, Nuchal Translucency"
+   ],
+   "q": "In first-trimester combined screening, which pattern is most typical for trisomy 21?",
+   "options": {
+    "A": "High free beta-hCG and high PAPP-A",
+    "B": "Low free beta-hCG and high PAPP-A",
+    "C": "High free beta-hCG and low PAPP-A",
+    "D": "Low free beta-hCG and low PAPP-A"
+   },
+   "correct": "C",
+   "explanation": "Down syndrome shows increased free beta-hCG, decreased PAPP-A and increased nuchal translucency. Trisomy 18 shows low levels of both."
+  },
+  {
+   "id": "q_07a559a4",
+   "topics": [
+    "Second Trimester Anomaly Scan & Quad Screen"
+   ],
+   "q": "A 27-year-old woman at 17 weeks has a quad screen with elevated maternal serum AFP. Dating by ultrasound is correct. What is the most appropriate next step?",
+   "options": {
+    "A": "Targeted ultrasound",
+    "B": "Repeat the quad screen at 28 weeks",
+    "C": "Immediate amniocentesis for karyotype",
+    "D": "Reassurance"
+   },
+   "correct": "A",
+   "explanation": "Elevated AFP suggests neural tube defect, abdominal wall defect, multiple gestation or incorrect dating. After confirming dates, a detailed ultrasound is the next step; amniotic AFP/acetylcholinesterase follows if needed."
+  },
+  {
+   "id": "q_ccc6c6d4",
+   "topics": [
+    "Second Trimester Anomaly Scan & Quad Screen"
+   ],
+   "q": "A quad screen shows low AFP, low estriol, high hCG and high inhibin A. Which condition is most likely?",
+   "options": {
+    "A": "Neural tube defect",
+    "B": "Trisomy 21",
+    "C": "Turner syndrome",
+    "D": "Trisomy 18"
+   },
+   "correct": "B",
+   "explanation": "The quad screen pattern for Down syndrome is low AFP, low unconjugated estriol, high hCG and high inhibin A. Trisomy 18 shows all markers low."
+  },
+  {
+   "id": "q_144d0c7c",
+   "topics": [
+    "Second Trimester Anomaly Scan & Quad Screen"
+   ],
+   "q": "The detailed anatomy scan is optimally performed at which gestational age?",
+   "options": {
+    "A": "30-32 weeks",
+    "B": "8-10 weeks",
+    "C": "12-14 weeks",
+    "D": "18-22 weeks"
+   },
+   "correct": "D",
+   "explanation": "The standard fetal anatomic survey is performed at 18-22 weeks, when structures are well visualized and anomalies can be detected."
+  },
+  {
+   "id": "q_5fd91f2e",
+   "topics": [
+    "Nausea & Vomiting of Pregnancy vs Hyperemesis Gravidarum"
+   ],
+   "q": "A 25-year-old woman at 9 weeks has persistent vomiting, 6% weight loss, ketonuria and orthostasis. Which is the most appropriate initial management?",
+   "options": {
+    "A": "Outpatient doxylamine-pyridoxine only",
+    "B": "Oral iron supplementation",
+    "C": "Immediate termination of pregnancy",
+    "D": "IV fluids with dextrose and thiamine, antiemetics"
+   },
+   "correct": "D",
+   "explanation": "Hyperemesis gravidarum with dehydration and ketonuria requires IV hydration, thiamine (to prevent Wernicke encephalopathy) before dextrose, and IV antiemetics."
+  },
+  {
+   "id": "q_e6214a78",
+   "topics": [
+    "Nausea & Vomiting of Pregnancy vs Hyperemesis Gravidarum"
+   ],
+   "q": "What is the first-line pharmacologic treatment for mild-to-moderate nausea and vomiting of pregnancy?",
+   "options": {
+    "A": "Ondansetron",
+    "B": "Metoclopramide",
+    "C": "Doxylamine plus pyridoxine (vitamin B6)",
+    "D": "Promethazine"
+   },
+   "correct": "C",
+   "explanation": "Pyridoxine with doxylamine is first-line pharmacotherapy per ACOG. Other antiemetics are used if this fails."
+  },
+  {
+   "id": "q_162506e9",
+   "topics": [
+    "Nausea & Vomiting of Pregnancy vs Hyperemesis Gravidarum"
+   ],
+   "q": "A woman at 10 weeks with severe vomiting has a TSH of 0.1 mIU/L and elevated free T4, with no goiter or ophthalmopathy. What is the most likely explanation?",
+   "options": {
+    "A": "Thyroiditis",
+    "B": "Gestational transient thyrotoxicosis due to high hCG",
+    "C": "Toxic adenoma",
+    "D": "Graves disease"
+   },
+   "correct": "B",
+   "explanation": "High hCG weakly stimulates the TSH receptor, causing transient biochemical hyperthyroidism in hyperemesis; it resolves without antithyroid drugs."
+  },
+  {
+   "id": "q_18166507",
+   "topics": [
+    "Gestational Diabetes: Screening (GCT), OGTT & Management"
+   ],
+   "q": "A 50-g GCT at 26 weeks yields a 1-hour glucose of 150 mg/dL (threshold 140). What is the next step?",
+   "options": {
+    "A": "Begin metformin",
+    "B": "Repeat GCT in 4 weeks",
+    "C": "100-g 3-hour OGTT",
+    "D": "Diagnose GDM and start insulin"
+   },
+   "correct": "C",
+   "explanation": "A positive screen requires a diagnostic 3-hour 100-g OGTT in the two-step approach. GDM is diagnosed if two or more values meet or exceed thresholds."
+  },
+  {
+   "id": "q_bf7eb286",
+   "topics": [
+    "Gestational Diabetes: Screening (GCT), OGTT & Management"
+   ],
+   "q": "A woman with GDM follows diet and exercise but fasting glucose values remain 100-110 mg/dL. What is the preferred next therapy?",
+   "options": {
+    "A": "Glyburide only",
+    "B": "Observation until delivery",
+    "C": "Sulfonylurea plus acarbose",
+    "D": "Insulin"
+   },
+   "correct": "D",
+   "explanation": "If diet fails to reach targets (fasting under 95 mg/dL), pharmacotherapy is needed; insulin is the preferred standard agent, with metformin an acceptable alternative."
+  },
+  {
+   "id": "q_c0c4c48b",
+   "topics": [
+    "Gestational Diabetes: Screening (GCT), OGTT & Management"
+   ],
+   "q": "Which neonatal complication is most associated with poorly controlled maternal gestational diabetes?",
+   "options": {
+    "A": "Caudal regression syndrome",
+    "B": "Neonatal hypoglycemia and macrosomia",
+    "C": "Neonatal hypercalcemia",
+    "D": "Microcephaly"
+   },
+   "correct": "B",
+   "explanation": "Maternal hyperglycemia causes fetal hyperinsulinemia, leading to macrosomia, shoulder dystocia and neonatal hypoglycemia. Caudal regression is linked to pregestational diabetes in the first trimester."
+  },
+  {
+   "id": "q_0a02a860",
+   "topics": [
+    "Preeclampsia: Diagnostic Criteria & Antihypertensive Therapy"
+   ],
+   "q": "A 24-year-old primigravida at 35 weeks has BP 152/98 mmHg on two readings 6 hours apart. Urine protein/creatinine ratio is 0.4. Her BP was normal before 20 weeks. Diagnosis?",
+   "options": {
+    "A": "Preeclampsia",
+    "B": "Eclampsia",
+    "C": "Chronic hypertension",
+    "D": "Gestational hypertension"
+   },
+   "correct": "A",
+   "explanation": "New hypertension after 20 weeks (140/90 or more twice, 4 hours apart) with proteinuria (P/C ratio 0.3 or more) is preeclampsia. Chronic hypertension predates 20 weeks."
+  },
+  {
+   "id": "q_9eb10242",
+   "topics": [
+    "Preeclampsia: Diagnostic Criteria & Antihypertensive Therapy"
+   ],
+   "q": "Which antihypertensive is contraindicated in pregnancy because of fetal renal toxicity?",
+   "options": {
+    "A": "Labetalol",
+    "B": "Nifedipine",
+    "C": "Lisinopril",
+    "D": "Methyldopa"
+   },
+   "correct": "C",
+   "explanation": "ACE inhibitors cause fetal oligohydramnios, renal failure and pulmonary hypoplasia. Labetalol, nifedipine and methyldopa are safe."
+  },
+  {
+   "id": "q_0c11c83a",
+   "topics": [
+    "Preeclampsia: Diagnostic Criteria & Antihypertensive Therapy"
+   ],
+   "q": "Which of the following is a severe feature of preeclampsia?",
+   "options": {
+    "A": "BP 142/92 mmHg",
+    "B": "Trace pedal edema",
+    "C": "Proteinuria of 0.5 g/24 h",
+    "D": "Platelet count 80,000/microL"
+   },
+   "correct": "D",
+   "explanation": "Thrombocytopenia under 100,000 is a severe feature, alongside BP of 160/110 or more, creatinine over 1.1, doubled transaminases, pulmonary edema or neurologic symptoms. Edema and mild BP elevation are not severe."
+  },
+  {
+   "id": "q_7b573f7b",
+   "topics": [
+    "Severe Preeclampsia & Eclampsia: Magnesium Sulfate Protocol"
+   ],
+   "q": "A woman with severe preeclampsia receiving magnesium sulfate has absent patellar reflexes and respiratory rate 8/min. What is the immediate treatment?",
+   "options": {
+    "A": "Repeat magnesium bolus",
+    "B": "Calcium gluconate IV",
+    "C": "Naloxone",
+    "D": "Hydralazine"
+   },
+   "correct": "B",
+   "explanation": "Loss of deep tendon reflexes then respiratory depression indicate magnesium toxicity; calcium gluconate is the antidote, along with stopping the infusion."
+  },
+  {
+   "id": "q_2a701707",
+   "topics": [
+    "Severe Preeclampsia & Eclampsia: Magnesium Sulfate Protocol"
+   ],
+   "q": "A woman at 36 weeks with preeclampsia has a generalized tonic-clonic seizure. Best first-line drug to treat and prevent recurrence?",
+   "options": {
+    "A": "Diazepam",
+    "B": "Phenytoin",
+    "C": "Levetiracetam",
+    "D": "Magnesium sulfate"
+   },
+   "correct": "D",
+   "explanation": "Magnesium sulfate is first-line for eclamptic seizures and prophylaxis and is superior to phenytoin or diazepam. Airway and maternal stabilization come alongside."
+  },
+  {
+   "id": "q_4fa95512",
+   "topics": [
+    "Severe Preeclampsia & Eclampsia: Magnesium Sulfate Protocol"
+   ],
+   "q": "Which monitoring parameter is essential for a patient on a magnesium sulfate infusion?",
+   "options": {
+    "A": "Serum potassium hourly",
+    "B": "Urine output, reflexes, and respiratory rate",
+    "C": "Serum calcium hourly",
+    "D": "Fetal fibronectin"
+   },
+   "correct": "B",
+   "explanation": "Magnesium is renally excreted; oliguria raises toxicity risk. Monitor urine output (at least 30 mL/h), patellar reflexes and respiratory rate."
+  },
+  {
+   "id": "q_ef2282a3",
+   "topics": [
+    "HELLP Syndrome: Lab Criteria & Delivery Indications"
+   ],
+   "q": "Which lab findings define HELLP syndrome?",
+   "options": {
+    "A": "Hemoconcentration, elevated LDH, leukocytosis",
+    "B": "Hypertension, elevated lipase, low potassium",
+    "C": "Hemolysis, elevated liver enzymes, low platelets",
+    "D": "Hypoglycemia, elevated lactate, low albumin"
+   },
+   "correct": "C",
+   "explanation": "HELLP is Hemolysis (schistocytes, elevated LDH), Elevated Liver enzymes and Low Platelets, a severe variant of preeclampsia."
+  },
+  {
+   "id": "q_b1e6b014",
+   "topics": [
+    "HELLP Syndrome: Lab Criteria & Delivery Indications"
+   ],
+   "q": "A 33-year-old woman at 35 weeks has RUQ pain, platelets 60,000/microL, AST 250 U/L, and LDH 900 U/L. What is the most appropriate management?",
+   "options": {
+    "A": "Plasmapheresis",
+    "B": "Cholecystectomy",
+    "C": "Expectant management until 37 weeks",
+    "D": "Stabilize and deliver"
+   },
+   "correct": "D",
+   "explanation": "HELLP at 34 weeks or more warrants delivery after maternal stabilization with magnesium and BP control. Delay risks hepatic rupture, abruption and DIC."
+  },
+  {
+   "id": "q_098590e6",
+   "topics": [
+    "Chronic Hypertension in Pregnancy"
+   ],
+   "q": "A 32-year-old woman on lisinopril for hypertension is planning pregnancy. What is the best advice?",
+   "options": {
+    "A": "Stop all antihypertensives",
+    "B": "Switch to labetalol or nifedipine before conception",
+    "C": "Change to losartan",
+    "D": "Continue lisinopril throughout"
+   },
+   "correct": "B",
+   "explanation": "ACE inhibitors and ARBs are teratogenic; switch to labetalol, nifedipine or methyldopa."
+  },
+  {
+   "id": "q_f7c120ae",
+   "topics": [
+    "Chronic Hypertension in Pregnancy"
+   ],
+   "q": "A woman with chronic hypertension has a BP of 170/112 mmHg at 30 weeks. Which is the preferred acute treatment?",
+   "options": {
+    "A": "IV enalapril",
+    "B": "IV labetalol",
+    "C": "Oral spironolactone",
+    "D": "Sodium nitroprusside"
+   },
+   "correct": "B",
+   "explanation": "Severe-range BP requires prompt treatment; IV labetalol, IV hydralazine or oral immediate-release nifedipine are first line. ACE inhibitors are contraindicated."
+  },
+  {
+   "id": "q_6429d0a7",
+   "topics": [
+    "Chronic Hypertension in Pregnancy"
+   ],
+   "q": "A woman with chronic hypertension develops new proteinuria and a platelet count of 70,000 at 33 weeks. Diagnosis?",
+   "options": {
+    "A": "Gestational hypertension",
+    "B": "Idiopathic thrombocytopenic purpura only",
+    "C": "Chronic hypertension alone",
+    "D": "Superimposed preeclampsia with severe features"
+   },
+   "correct": "D",
+   "explanation": "New proteinuria or severe features such as thrombocytopenia in a woman with chronic hypertension define superimposed preeclampsia with severe features."
+  },
+  {
+   "id": "q_5c6810b6",
+   "topics": [
+    "Preterm Labor: Definition, Risk Factors & Tocolytics"
+   ],
+   "q": "Which finding is the strongest risk factor for spontaneous preterm birth?",
+   "options": {
+    "A": "Female fetus",
+    "B": "Prior spontaneous preterm birth",
+    "C": "Nulliparity",
+    "D": "Maternal age 25"
+   },
+   "correct": "B",
+   "explanation": "A history of spontaneous preterm birth is the strongest predictor. Short cervix, multiple gestation and infection are other risk factors."
+  },
+  {
+   "id": "q_124b9d5b",
+   "topics": [
+    "Preterm Labor: Definition, Risk Factors & Tocolytics"
+   ],
+   "q": "A 28-year-old at 30 weeks with preterm contractions and cervical dilation of 3 cm. Which drug is given to reduce neonatal intraventricular hemorrhage and neuroprotection?",
+   "options": {
+    "A": "Magnesium sulfate",
+    "B": "Terbutaline",
+    "C": "Nifedipine",
+    "D": "Indomethacin"
+   },
+   "correct": "A",
+   "explanation": "Magnesium sulfate before anticipated delivery under 32 weeks provides fetal neuroprotection, reducing cerebral palsy. Tocolytics only prolong labor briefly for steroids."
+  },
+  {
+   "id": "q_456347b2",
+   "topics": [
+    "Preterm Labor: Definition, Risk Factors & Tocolytics"
+   ],
+   "q": "Which tocolytic is contraindicated in a patient with a heart condition and may cause maternal tachycardia and hyperglycemia?",
+   "options": {
+    "A": "Terbutaline",
+    "B": "Nifedipine",
+    "C": "Indomethacin",
+    "D": "Magnesium"
+   },
+   "correct": "A",
+   "explanation": "Beta-agonists such as terbutaline cause tachycardia, pulmonary edema, hyperglycemia and hypokalemia; avoid in cardiac disease and diabetes."
+  },
+  {
+   "id": "q_34f61b46",
+   "topics": [
+    "Premature Rupture of Membranes (PROM) & Preterm PROM"
+   ],
+   "q": "Which test confirms rupture of membranes showing fluid pooling, alkaline pH and ferning?",
+   "options": {
+    "A": "Wet mount with KOH",
+    "B": "Fetal fibronectin",
+    "C": "Gram stain",
+    "D": "Nitrazine positive and ferning on microscopy"
+   },
+   "correct": "D",
+   "explanation": "Amniotic fluid is alkaline (nitrazine turns blue) and shows ferning when dried. Vaginal pH is normally acidic."
+  },
+  {
+   "id": "q_f7d518a2",
+   "topics": [
+    "Premature Rupture of Membranes (PROM) & Preterm PROM"
+   ],
+   "q": "A woman at 32 weeks with confirmed PPROM has no contractions, fever or fetal distress. Which regimen is appropriate?",
+   "options": {
+    "A": "Tocolysis with terbutaline for 1 week",
+    "B": "Immediate delivery",
+    "C": "Antenatal corticosteroids and latency antibiotics",
+    "D": "Cerclage placement"
+   },
+   "correct": "C",
+   "explanation": "Expectant management with corticosteroids, latency antibiotics (ampicillin plus erythromycin/azithromycin) and GBS prophylaxis is standard before 34 weeks."
+  },
+  {
+   "id": "q_04e3987f",
+   "topics": [
+    "Premature Rupture of Membranes (PROM) & Preterm PROM"
+   ],
+   "q": "A woman with PROM at 38 weeks develops fever, uterine tenderness, and fetal tachycardia. Most likely diagnosis?",
+   "options": {
+    "A": "Abruption",
+    "B": "Pyelonephritis",
+    "C": "Chorioamnionitis",
+    "D": "Endometritis"
+   },
+   "correct": "C",
+   "explanation": "Maternal fever with uterine tenderness and fetal tachycardia after membrane rupture indicates chorioamnionitis; treat with broad antibiotics and deliver."
+  },
+  {
+   "id": "q_ca1ba6fa",
+   "topics": [
+    "Intrauterine Growth Restriction (IUGR) & Doppler Assessment"
+   ],
+   "q": "What is the definition of fetal growth restriction by ultrasound?",
+   "options": {
+    "A": "Estimated fetal weight below the 50th percentile",
+    "B": "Estimated fetal weight below the 10th percentile",
+    "C": "Birth weight over 4000 g",
+    "D": "Abdominal circumference above 90th percentile"
+   },
+   "correct": "B",
+   "explanation": "FGR is estimated fetal weight or abdominal circumference below the 10th percentile for gestational age."
+  },
+  {
+   "id": "q_c1384135",
+   "topics": [
+    "Intrauterine Growth Restriction (IUGR) & Doppler Assessment"
+   ],
+   "q": "On umbilical artery Doppler in a growth-restricted fetus, which finding is most ominous?",
+   "options": {
+    "A": "Increased end-diastolic flow",
+    "B": "Normal diastolic flow",
+    "C": "Low S/D ratio",
+    "D": "Reversed end-diastolic flow"
+   },
+   "correct": "D",
+   "explanation": "Absent then reversed end-diastolic flow reflects severe placental insufficiency and impending fetal compromise; delivery is usually indicated."
+  },
+  {
+   "id": "q_4c0c73ad",
+   "topics": [
+    "Intrauterine Growth Restriction (IUGR) & Doppler Assessment"
+   ],
+   "q": "Which is a common cause of asymmetric growth restriction?",
+   "options": {
+    "A": "Fetal alcohol syndrome",
+    "B": "Congenital CMV",
+    "C": "Trisomy 18",
+    "D": "Uteroplacental insufficiency"
+   },
+   "correct": "D",
+   "explanation": "Placental insufficiency (e.g. hypertension) spares the head, producing asymmetric growth restriction. Intrinsic fetal causes tend to cause symmetric restriction."
+  },
+  {
+   "id": "q_c239ea45",
+   "topics": [
+    "Post-Term Pregnancy: Complications & Induction"
+   ],
+   "q": "Post-term pregnancy is defined as pregnancy extending to or beyond how many weeks?",
+   "options": {
+    "A": "44 weeks",
+    "B": "40 weeks",
+    "C": "41 weeks",
+    "D": "42 weeks"
+   },
+   "correct": "D",
+   "explanation": "Post-term is 42 weeks 0 days or beyond. Late term is 41 0/7 to 41 6/7 weeks."
+  },
+  {
+   "id": "q_890c8254",
+   "topics": [
+    "Post-Term Pregnancy: Complications & Induction"
+   ],
+   "q": "Which complication is increased in post-term pregnancy?",
+   "options": {
+    "A": "Placenta previa",
+    "B": "Meconium aspiration and oligohydramnios",
+    "C": "Neural tube defects",
+    "D": "Polyhydramnios"
+   },
+   "correct": "B",
+   "explanation": "Post-term fetuses are at risk of uteroplacental insufficiency, oligohydramnios, meconium aspiration, macrosomia and stillbirth."
+  },
+  {
+   "id": "q_7a49cd9e",
+   "topics": [
+    "Post-Term Pregnancy: Complications & Induction"
+   ],
+   "q": "A 41-week nulliparous woman with a Bishop score of 3 requires induction. What is the best method?",
+   "options": {
+    "A": "Oxytocin alone immediately",
+    "B": "Wait another week",
+    "C": "Cervical ripening with misoprostol or a Foley balloon",
+    "D": "Amniotomy alone"
+   },
+   "correct": "C",
+   "explanation": "An unfavorable cervix (Bishop 6 or less) needs ripening with prostaglandins or a mechanical balloon before oxytocin."
+  },
+  {
+   "id": "q_34efea99",
+   "topics": [
+    "Placenta Previa: Types & Antepartum Bleeding"
+   ],
+   "q": "A 33-year-old at 32 weeks has painless bright red vaginal bleeding. Fetal heart rate is normal. What should be done first?",
+   "options": {
+    "A": "Induction of labor",
+    "B": "Amniotomy",
+    "C": "Digital cervical examination",
+    "D": "Transabdominal ultrasound"
+   },
+   "correct": "D",
+   "explanation": "Painless third-trimester bleeding suggests previa; ultrasound localizes the placenta. Digital exam can provoke massive hemorrhage."
+  },
+  {
+   "id": "q_d32c310f",
+   "topics": [
+    "Placenta Previa: Types & Antepartum Bleeding"
+   ],
+   "q": "Which is a risk factor for placenta previa?",
+   "options": {
+    "A": "Cocaine use",
+    "B": "Trauma",
+    "C": "Prior cesarean delivery",
+    "D": "Hypertension"
+   },
+   "correct": "C",
+   "explanation": "Prior cesarean, multiparity, advanced age, smoking and prior previa increase risk. Cocaine and hypertension predispose to abruption."
+  },
+  {
+   "id": "q_b79ace23",
+   "topics": [
+    "Placenta Previa: Types & Antepartum Bleeding"
+   ],
+   "q": "A complete placenta previa at term is best managed by?",
+   "options": {
+    "A": "Forceps delivery",
+    "B": "Oxytocin induction",
+    "C": "Cesarean delivery",
+    "D": "Vaginal delivery"
+   },
+   "correct": "C",
+   "explanation": "Complete previa covering the os requires cesarean at 36 0/7 to 37 6/7 weeks."
+  },
+  {
+   "id": "q_b97e977b",
+   "topics": [
+    "Placental Abruption: Concealed vs Revealed Hemorrhage"
+   ],
+   "q": "A 30-year-old woman at 34 weeks has sudden painful vaginal bleeding, a tender rigid uterus and fetal distress. She uses cocaine. Diagnosis?",
+   "options": {
+    "A": "Placenta previa",
+    "B": "Vasa previa",
+    "C": "Placental abruption",
+    "D": "Uterine rupture"
+   },
+   "correct": "C",
+   "explanation": "Painful bleeding with a tense tender uterus and risk factors like cocaine or hypertension indicates abruption. Previa is painless."
+  },
+  {
+   "id": "q_dc839f08",
+   "topics": [
+    "Placental Abruption: Concealed vs Revealed Hemorrhage"
+   ],
+   "q": "A concealed abruption most commonly leads to which complication?",
+   "options": {
+    "A": "Polycythemia",
+    "B": "Disseminated intravascular coagulation",
+    "C": "Hypercoagulable-free state",
+    "D": "Hypoglycemia"
+   },
+   "correct": "B",
+   "explanation": "Retroplacental hemorrhage releases thromboplastin, causing consumptive coagulopathy (DIC). Concealed bleeding underestimates blood loss."
+  },
+  {
+   "id": "q_e0423c10",
+   "topics": [
+    "Placental Abruption: Concealed vs Revealed Hemorrhage"
+   ],
+   "q": "Which uterine finding is seen when blood penetrates the myometrium in severe abruption?",
+   "options": {
+    "A": "Bandl ring",
+    "B": "Chadwick sign",
+    "C": "Hegar sign",
+    "D": "Couvelaire uterus"
+   },
+   "correct": "D",
+   "explanation": "Couvelaire uterus is blood infiltrating the myometrium, giving a purple ecchymotic appearance; it may cause atony."
+  },
+  {
+   "id": "q_2845a4de",
+   "topics": [
+    "Placenta Accreta Spectrum: Accreta, Increta & Percreta"
+   ],
+   "q": "A 36-year-old G4P3 at 32 weeks with three prior cesarean deliveries and a known anterior placenta previa presents with painless vaginal bleeding. Ultrasound shows loss of the retroplacental clear zone and multiple vascular lacunae. What is the most likely diagnosis?",
+   "options": {
+    "A": "Placenta accreta spectrum",
+    "B": "Uterine rupture",
+    "C": "Placental abruption",
+    "D": "Vasa previa"
+   },
+   "correct": "A",
+   "explanation": "Placenta previa overlying a prior cesarean scar plus loss of the clear zone and lacunae indicates placenta accreta spectrum. Abruption presents with painful bleeding and a normal-appearing placental interface."
+  },
+  {
+   "id": "q_dbed5638",
+   "topics": [
+    "Placenta Accreta Spectrum: Accreta, Increta & Percreta"
+   ],
+   "q": "A 38-year-old woman with two prior cesarean deliveries has a placenta previa and a prenatal diagnosis of placenta percreta with bladder involvement. Which is the best plan for delivery?",
+   "options": {
+    "A": "Vaginal delivery with oxytocin and uterine massage",
+    "B": "Induction of labor at 39 weeks with manual removal of placenta",
+    "C": "Cesarean at 39 weeks with attempted placental removal and uterine-sparing repair",
+    "D": "Planned cesarean hysterectomy at 34-36 weeks at a center with multidisciplinary expertise"
+   },
+   "correct": "D",
+   "explanation": "Suspected PAS is best managed with scheduled preterm cesarean hysterectomy, leaving the placenta in situ, at a specialized center, typically at 34-36 weeks. Attempting to remove the placenta risks massive hemorrhage."
+  },
+  {
+   "id": "q_c38fb9c8",
+   "topics": [
+    "Placenta Accreta Spectrum: Accreta, Increta & Percreta"
+   ],
+   "q": "Which of the following is the strongest risk factor for placenta accreta?",
+   "options": {
+    "A": "Placenta previa with prior cesarean delivery",
+    "B": "Gestational diabetes",
+    "C": "Nulliparity",
+    "D": "Advanced paternal age"
+   },
+   "correct": "A",
+   "explanation": "Placenta previa overlying a uterine scar from prior cesareans is the strongest risk factor, since defective decidua basalis allows abnormal villous adherence. Risk rises with the number of prior cesareans."
+  },
+  {
+   "id": "q_24d86f15",
+   "topics": [
+    "Ectopic Pregnancy: Diagnosis, Medical (Methotrexate) vs Surgical"
+   ],
+   "q": "A 28-year-old woman with 7 weeks of amenorrhea and mild lower abdominal pain is hemodynamically stable. Beta-hCG is 2,500 mIU/mL, there is no intrauterine pregnancy, and a 2 cm unruptured adnexal mass is seen. She is reliable for follow-up with normal liver and renal function and no fetal cardiac activity. What is the best management?",
+   "options": {
+    "A": "Expectant management with weekly CBC",
+    "B": "Emergency laparotomy with salpingectomy",
+    "C": "Dilation and curettage",
+    "D": "Methotrexate intramuscularly"
+   },
+   "correct": "D",
+   "explanation": "She is stable with an unruptured small mass, no cardiac activity, and a low hCG, making her a good candidate for methotrexate. Surgery is reserved for instability, rupture, or contraindications to methotrexate."
+  },
+  {
+   "id": "q_df0ed798",
+   "topics": [
+    "Spontaneous Abortion: Threatened, Inevitable, Incomplete, Complete & Missed"
+   ],
+   "q": "A 26-year-old woman at 9 weeks has light vaginal bleeding and mild cramping. Speculum exam shows a closed cervical os, and ultrasound shows a viable intrauterine pregnancy with cardiac activity. What is the diagnosis?",
+   "options": {
+    "A": "Inevitable abortion",
+    "B": "Complete abortion",
+    "C": "Threatened abortion",
+    "D": "Missed abortion"
+   },
+   "correct": "C",
+   "explanation": "Bleeding with a closed os and a viable fetus is a threatened abortion. In an inevitable abortion the os is dilated, and in a missed abortion the embryo is nonviable."
+  },
+  {
+   "id": "q_e25affeb",
+   "topics": [
+    "Spontaneous Abortion: Threatened, Inevitable, Incomplete, Complete & Missed"
+   ],
+   "q": "A 31-year-old woman at 10 weeks has heavy vaginal bleeding with passage of some tissue. Exam shows a dilated cervical os with tissue at the os. Ultrasound shows retained products in the uterus. She is hemodynamically stable. What is the diagnosis?",
+   "options": {
+    "A": "Complete abortion",
+    "B": "Threatened abortion",
+    "C": "Missed abortion",
+    "D": "Incomplete abortion"
+   },
+   "correct": "D",
+   "explanation": "Passage of some, but not all, products of conception with an open os and retained tissue is an incomplete abortion. A complete abortion would show an empty uterus with a closed os."
+  },
+  {
+   "id": "q_88f3eb8e",
+   "topics": [
+    "Spontaneous Abortion: Threatened, Inevitable, Incomplete, Complete & Missed"
+   ],
+   "q": "A 29-year-old woman at 11 weeks by dates has had no bleeding or pain but lost her nausea and breast tenderness. Ultrasound shows a crown-rump length of 8 mm with no cardiac activity and a closed cervical os. What is the diagnosis?",
+   "options": {
+    "A": "Ectopic pregnancy",
+    "B": "Missed abortion",
+    "C": "Threatened abortion",
+    "D": "Inevitable abortion"
+   },
+   "correct": "B",
+   "explanation": "A crown-rump length of 7 mm or more without cardiac activity confirms embryonic demise; with a closed os and no expulsion, this is a missed abortion. Threatened abortion requires a viable fetus."
+  },
+  {
+   "id": "q_f5052261",
+   "topics": [
+    "Recurrent Pregnancy Loss: Evaluation & Causes"
+   ],
+   "q": "A 34-year-old woman has had three consecutive first-trimester losses. Which initial test best evaluates for a treatable cause that requires anticoagulation therapy?",
+   "options": {
+    "A": "Serum progesterone level",
+    "B": "Antinuclear antibody titer alone",
+    "C": "Factor V Leiden genotype only",
+    "D": "Antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti-beta-2 glycoprotein I)"
+   },
+   "correct": "D",
+   "explanation": "Antiphospholipid syndrome is the most important treatable cause of recurrent loss, managed with low-dose aspirin plus heparin. Progesterone levels are not useful for diagnosing a cause."
+  },
+  {
+   "id": "q_c00ccf19",
+   "topics": [
+    "Recurrent Pregnancy Loss: Evaluation & Causes"
+   ],
+   "q": "A couple with recurrent first-trimester losses undergoes karyotyping. What is the most common parental chromosomal abnormality associated with recurrent pregnancy loss?",
+   "options": {
+    "A": "Balanced translocation",
+    "B": "Turner syndrome",
+    "C": "Trisomy 21 mosaicism",
+    "D": "Paracentric inversion"
+   },
+   "correct": "A",
+   "explanation": "Balanced reciprocal or Robertsonian translocations in a parent are the most common parental cause, producing unbalanced gametes. Most sporadic losses are due to fetal aneuploidy, not parental karyotype."
+  },
+  {
+   "id": "q_033b7d3d",
+   "topics": [
+    "Recurrent Pregnancy Loss: Evaluation & Causes"
+   ],
+   "q": "A 33-year-old woman has had two second-trimester losses, each preceded by painless cervical dilation and expulsion of a normal fetus. Which is the most appropriate management in her next pregnancy?",
+   "options": {
+    "A": "Prophylactic methotrexate",
+    "B": "Cervical cerclage",
+    "C": "Low-dose aspirin",
+    "D": "Bed rest at 12 weeks"
+   },
+   "correct": "B",
+   "explanation": "Painless second-trimester dilation suggests cervical insufficiency, and history-indicated cerclage at 12-14 weeks is recommended. Aspirin addresses antiphospholipid syndrome, not cervical insufficiency."
+  },
+  {
+   "id": "q_42d3ff92",
+   "topics": [
+    "Gestational Trophoblastic Disease: Hydatidiform Mole & Choriocarcinoma"
+   ],
+   "q": "A 24-year-old woman at 10 weeks has vaginal bleeding, hyperemesis, and a uterus larger than dates. Beta-hCG is 250,000 mIU/mL, and ultrasound shows a 'snowstorm' pattern with no fetal parts. What is the most likely karyotype?",
+   "options": {
+    "A": "69,XXY",
+    "B": "45,X",
+    "C": "46,XX of paternal origin",
+    "D": "46,XY maternal origin"
+   },
+   "correct": "C",
+   "explanation": "A complete mole is typically 46,XX with all chromosomes paternal, from fertilization of an empty ovum by a haploid sperm that duplicates. Partial moles are triploid, such as 69,XXY."
+  },
+  {
+   "id": "q_2adafeeb",
+   "topics": [
+    "Gestational Trophoblastic Disease: Hydatidiform Mole & Choriocarcinoma"
+   ],
+   "q": "A 27-year-old woman has a suction curettage for a complete hydatidiform mole. What is the best follow-up?",
+   "options": {
+    "A": "Repeat ultrasound at 6 months only",
+    "B": "Hysterectomy for all patients",
+    "C": "Serial beta-hCG levels until normalized, then monitoring, with reliable contraception",
+    "D": "Prophylactic methotrexate for all patients"
+   },
+   "correct": "C",
+   "explanation": "Serial hCG surveillance is needed to detect persistent gestational trophoblastic neoplasia, and pregnancy must be avoided during follow-up to keep hCG interpretable. Prophylactic chemotherapy is not routine."
+  },
+  {
+   "id": "q_ebff47b5",
+   "topics": [
+    "Gestational Trophoblastic Disease: Hydatidiform Mole & Choriocarcinoma"
+   ],
+   "q": "A 30-year-old woman has persistent bleeding and a rising hCG 6 weeks after a normal term delivery. Chest x-ray shows multiple cannonball lesions. Uterine curettage shows sheets of cytotrophoblasts and syncytiotrophoblasts without chorionic villi. What is the diagnosis?",
+   "options": {
+    "A": "Invasive mole",
+    "B": "Partial mole",
+    "C": "Choriocarcinoma",
+    "D": "Placental site trophoblastic tumor"
+   },
+   "correct": "C",
+   "explanation": "Absence of villi with biphasic trophoblastic proliferation and hematogenous lung metastases indicates choriocarcinoma. Invasive moles retain villi, and PSTT has intermediate trophoblasts with low hCG."
+  },
+  {
+   "id": "q_261ede67",
+   "topics": [
+    "Multiple Gestations: Twin Types, Complications & Management"
+   ],
+   "q": "Monochorionic-diamniotic twins are diagnosed. If the zygote splits after which time period does this most commonly occur?",
+   "options": {
+    "A": "After day 13",
+    "B": "Days 4-8 after fertilization",
+    "C": "Days 9-12 after fertilization",
+    "D": "Within 72 hours of fertilization"
+   },
+   "correct": "B",
+   "explanation": "Division at days 4-8 (blastocyst stage) yields a monochorionic-diamniotic pair, the most common monozygotic type. Division within 72 hours yields dichorionic-diamniotic twins."
+  },
+  {
+   "id": "q_06ecf41b",
+   "topics": [
+    "Multiple Gestations: Twin Types, Complications & Management"
+   ],
+   "q": "A 30-year-old woman with monochorionic-diamniotic twins has one twin with a large bladder and polyhydramnios, while the other has an empty bladder and oligohydramnios with a 'stuck' appearance. What is the most likely diagnosis?",
+   "options": {
+    "A": "Twin-twin transfusion syndrome",
+    "B": "Twin anemia polycythemia sequence",
+    "C": "Selective fetal growth restriction",
+    "D": "Twin reversed arterial perfusion sequence"
+   },
+   "correct": "A",
+   "explanation": "Oligohydramnios-polyhydramnios discordance in a monochorionic pair indicates twin-twin transfusion syndrome from unbalanced placental vascular anastomoses. First-line treatment is fetoscopic laser ablation for appropriate stages."
+  },
+  {
+   "id": "q_0068f1de",
+   "topics": [
+    "Multiple Gestations: Twin Types, Complications & Management"
+   ],
+   "q": "What is the recommended mode of delivery for a dichorionic-diamniotic twin pregnancy at 37 weeks with twin A cephalic and twin B breech and no other complications?",
+   "options": {
+    "A": "Cesarean delivery mandatory",
+    "B": "Induction at 34 weeks",
+    "C": "Vaginal delivery is reasonable",
+    "D": "Vaginal delivery only if twin B is cephalic"
+   },
+   "correct": "C",
+   "explanation": "When twin A is cephalic, vaginal delivery is a reasonable option regardless of twin B presentation, given appropriate operator expertise. Cesarean is typically recommended when twin A is non-cephalic."
+  },
+  {
+   "id": "q_b394eedd",
+   "topics": [
+    "Oligohydramnios & Polyhydramnios"
+   ],
+   "q": "A 32-year-old woman at 34 weeks has a fundal height of 28 cm and an amniotic fluid index of 3 cm. Fetal growth is below the 5th percentile. What is the most likely underlying cause?",
+   "options": {
+    "A": "Esophageal atresia",
+    "B": "Uteroplacental insufficiency",
+    "C": "Fetal anemia",
+    "D": "Maternal diabetes"
+   },
+   "correct": "B",
+   "explanation": "Oligohydramnios with growth restriction is most consistent with uteroplacental insufficiency causing reduced fetal renal perfusion and urine output. Diabetes, esophageal atresia, and anemia are associated with polyhydramnios."
+  },
+  {
+   "id": "q_367c6675",
+   "topics": [
+    "Oligohydramnios & Polyhydramnios"
+   ],
+   "q": "A newborn has Potter sequence with pulmonary hypoplasia, flattened facies, and limb deformities. Which maternal-fetal condition caused this?",
+   "options": {
+    "A": "Bilateral renal agenesis causing oligohydramnios",
+    "B": "Maternal diabetes",
+    "C": "Fetal hydrops",
+    "D": "Duodenal atresia causing polyhydramnios"
+   },
+   "correct": "A",
+   "explanation": "Bilateral renal agenesis eliminates fetal urine, causing severe oligohydramnios, which leads to compression deformities and pulmonary hypoplasia. Polyhydramnios does not cause this sequence."
+  },
+  {
+   "id": "q_c41dc181",
+   "topics": [
+    "Oligohydramnios & Polyhydramnios"
+   ],
+   "q": "A 28-year-old woman with poorly controlled type 1 diabetes at 33 weeks has a fundal height of 38 cm and an amniotic fluid index of 28 cm. Which is the most likely mechanism of polyhydramnios here?",
+   "options": {
+    "A": "Premature rupture of membranes",
+    "B": "Fetal hyperglycemia causing osmotic diuresis and polyuria",
+    "C": "Placental insufficiency",
+    "D": "Fetal renal agenesis"
+   },
+   "correct": "B",
+   "explanation": "Maternal hyperglycemia leads to fetal hyperglycemia and osmotic polyuria, increasing amniotic fluid. Renal agenesis and PPROM cause oligohydramnios."
+  },
+  {
+   "id": "q_0f7474af",
+   "topics": [
+    "Fetal Monitoring: Non-Stress Test & Biophysical Profile"
+   ],
+   "q": "A 38-year-old woman at 37 weeks with chronic hypertension has a non-stress test. In 20 minutes, there are two accelerations of 15 bpm lasting 15 seconds above baseline. How is this test interpreted?",
+   "options": {
+    "A": "Abnormal requiring immediate delivery",
+    "B": "Reactive",
+    "C": "Equivocal",
+    "D": "Nonreactive"
+   },
+   "correct": "B",
+   "explanation": "At 32 weeks or more, a reactive NST has at least two accelerations of 15 bpm lasting 15 seconds within 20 minutes. Nonreactive tests lack these."
+  },
+  {
+   "id": "q_44f57307",
+   "topics": [
+    "Fetal Monitoring: Non-Stress Test & Biophysical Profile"
+   ],
+   "q": "Which of the following is included in the biophysical profile with ultrasound?",
+   "options": {
+    "A": "Fetal breathing movements",
+    "B": "Placental location",
+    "C": "Umbilical vein pH",
+    "D": "Cervical length"
+   },
+   "correct": "A",
+   "explanation": "The BPP includes fetal breathing, gross body movement, tone, and amniotic fluid volume, plus the NST. Each component scores 2 points for a maximum of 10."
+  },
+  {
+   "id": "q_d1338050",
+   "topics": [
+    "Fetal Monitoring: Non-Stress Test & Biophysical Profile"
+   ],
+   "q": "A 33-year-old woman at 36 weeks has a nonreactive NST. A biophysical profile shows a score of 4/10 with absent breathing and tone and an amniotic fluid pocket of 0.8 cm. What is the best next step?",
+   "options": {
+    "A": "Daily kick counts",
+    "B": "Repeat NST in 24 hours",
+    "C": "Repeat in one week",
+    "D": "Deliver"
+   },
+   "correct": "D",
+   "explanation": "A BPP of 4 or less with oligohydramnios at term suggests fetal compromise and warrants delivery. Repeat testing would delay needed intervention."
+  },
+  {
+   "id": "q_e35fb06f",
+   "topics": [
+    "Intrapartum Fetal Heart Rate Interpretation: Categories I–III"
+   ],
+   "q": "During labor, the fetal heart rate tracing shows a baseline of 140 bpm, moderate variability, accelerations, and no decelerations. How is this categorized?",
+   "options": {
+    "A": "Category III",
+    "B": "Category 0",
+    "C": "Category II",
+    "D": "Category I"
+   },
+   "correct": "D",
+   "explanation": "Category I includes baseline 110-160, moderate variability, no late or variable decelerations, with or without accelerations. It is normal and predictive of normal acid-base status."
+  },
+  {
+   "id": "q_2e21c385",
+   "topics": [
+    "Intrapartum Fetal Heart Rate Interpretation: Categories I–III"
+   ],
+   "q": "A laboring patient has a fetal heart rate tracing with absent baseline variability and recurrent late decelerations. What is the most appropriate immediate action?",
+   "options": {
+    "A": "Increase oxytocin rate",
+    "B": "Continue oxytocin",
+    "C": "Intrauterine resuscitation and prepare for expedited delivery",
+    "D": "Observe for 2 hours"
+   },
+   "correct": "C",
+   "explanation": "Absent variability with recurrent late decelerations is Category III, which is abnormal and requires immediate resuscitation measures and delivery if not promptly resolved. Oxytocin should be stopped."
+  },
+  {
+   "id": "q_bf8c3baa",
+   "topics": [
+    "Intrapartum Fetal Heart Rate Interpretation: Categories I–III"
+   ],
+   "q": "A fetal heart rate tracing during second-stage labor shows an abrupt decrease of 40 bpm below baseline lasting 45 seconds with onset of each contraction. What is the most likely cause?",
+   "options": {
+    "A": "Uteroplacental insufficiency",
+    "B": "Fetal head compression",
+    "C": "Umbilical cord compression",
+    "D": "Fetal anemia"
+   },
+   "correct": "C",
+   "explanation": "Abrupt variable decelerations are caused by cord compression. Early decelerations from head compression are gradual and mirror contractions, while late decelerations indicate uteroplacental insufficiency."
+  },
+  {
+   "id": "q_a4b8b727",
+   "topics": [
+    "Normal Labor: Stages & Active Management"
+   ],
+   "q": "A nulliparous woman at term is 7 cm dilated and 100% effaced with regular contractions. Which stage of labor is she in?",
+   "options": {
+    "A": "Latent phase of the first stage",
+    "B": "Second stage",
+    "C": "Active phase of the first stage",
+    "D": "Third stage"
+   },
+   "correct": "C",
+   "explanation": "The active phase of the first stage begins around 6 cm by current ACOG guidance, so 7 cm places her in the active phase. Second stage starts at full dilation."
+  },
+  {
+   "id": "q_40565cfb",
+   "topics": [
+    "Normal Labor: Stages & Active Management"
+   ],
+   "q": "Which cardinal movement of labor occurs immediately after delivery of the fetal head?",
+   "options": {
+    "A": "Flexion",
+    "B": "Restitution",
+    "C": "Engagement",
+    "D": "Descent"
+   },
+   "correct": "B",
+   "explanation": "After the head delivers by extension, restitution realigns the head with the shoulders. External rotation follows as the shoulders rotate."
+  },
+  {
+   "id": "q_23e00d10",
+   "topics": [
+    "Normal Labor: Stages & Active Management"
+   ],
+   "q": "Which of the following is a sign of placental separation during the third stage of labor?",
+   "options": {
+    "A": "Sudden cessation of contractions",
+    "B": "Fetal head crowning",
+    "C": "Rupture of membranes",
+    "D": "A gush of blood, lengthening of the umbilical cord, and uterine fundus rising"
+   },
+   "correct": "D",
+   "explanation": "Signs of separation include a gush of blood, cord lengthening, and the uterus becoming globular and firm. Do not pull on the cord before these signs appear."
+  },
+  {
+   "id": "q_42d664d6",
+   "topics": [
+    "Dystocia: Causes & Oxytocin Augmentation"
+   ],
+   "q": "A nulliparous woman at 39 weeks has been at 7 cm for 5 hours with adequate contractions (more than 200 Montevideo units) and no cervical change. Fetal status is reassuring. What is the best next step?",
+   "options": {
+    "A": "Cesarean delivery",
+    "B": "Forceps delivery",
+    "C": "Oxytocin augmentation",
+    "D": "Expectant management for 6 more hours"
+   },
+   "correct": "A",
+   "explanation": "Arrest of active labor is defined as no change at 6 cm or more for 4 hours with adequate contractions or 6 hours with inadequate contractions; with adequate contractions already, cesarean is indicated. Oxytocin would be used if contractions were inadequate."
+  },
+  {
+   "id": "q_5ed5b3ce",
+   "topics": [
+    "Dystocia: Causes & Oxytocin Augmentation"
+   ],
+   "q": "A multiparous woman in active labor has contractions every 5 minutes with weak intensity. The cervix is 6 cm and unchanged for 4 hours. Pelvis is adequate and fetal heart rate is reassuring. What is the best management?",
+   "options": {
+    "A": "Oxytocin augmentation",
+    "B": "Immediate cesarean",
+    "C": "Tocolysis",
+    "D": "Vacuum extraction"
+   },
+   "correct": "A",
+   "explanation": "Inadequate contractions (hypotonic dysfunction) with the 'power' as the issue is treated with oxytocin after confirming no cephalopelvic disproportion. Oxytocin augments contractions."
+  },
+  {
+   "id": "q_4eefb01b",
+   "topics": [
+    "Dystocia: Causes & Oxytocin Augmentation"
+   ],
+   "q": "Which of the 'three Ps' of dystocia refers to maternal pelvic size and shape?",
+   "options": {
+    "A": "Position",
+    "B": "Passage",
+    "C": "Passenger",
+    "D": "Power"
+   },
+   "correct": "B",
+   "explanation": "The three Ps are powers (contractions and pushing), passenger (fetus), and passage (maternal pelvis). Pelvic size and shape is the passage."
+  },
+  {
+   "id": "q_0fde7bda",
+   "topics": [
+    "Shoulder Dystocia: McRoberts & HELPERR Maneuvers"
+   ],
+   "q": "Immediately after delivery of the fetal head, the head retracts against the perineum ('turtle sign'), and the anterior shoulder does not deliver with gentle traction. What is the first-line maneuver?",
+   "options": {
+    "A": "McRoberts maneuver with suprapubic pressure",
+    "B": "Fundal pressure",
+    "C": "Zavanelli maneuver",
+    "D": "Cleidotomy"
+   },
+   "correct": "A",
+   "explanation": "McRoberts (hyperflexion of the thighs) with suprapubic pressure is first line. Fundal pressure worsens impaction and is contraindicated."
+  },
+  {
+   "id": "q_4ece8b41",
+   "topics": [
+    "Shoulder Dystocia: McRoberts & HELPERR Maneuvers"
+   ],
+   "q": "Which factor is the strongest risk factor for shoulder dystocia?",
+   "options": {
+    "A": "Nulliparity",
+    "B": "Previous shoulder dystocia",
+    "C": "Maternal age over 35",
+    "D": "Maternal hypothyroidism"
+   },
+   "correct": "B",
+   "explanation": "A history of prior shoulder dystocia is the strongest risk factor, followed by fetal macrosomia and maternal diabetes. Most cases occur without risk factors."
+  },
+  {
+   "id": "q_fb775243",
+   "topics": [
+    "Shoulder Dystocia: McRoberts & HELPERR Maneuvers"
+   ],
+   "q": "After McRoberts and suprapubic pressure fail to relieve shoulder dystocia, which maneuver involves delivering the posterior arm?",
+   "options": {
+    "A": "Zavanelli maneuver",
+    "B": "Delivery of the posterior arm",
+    "C": "Rubin maneuver",
+    "D": "Woods screw maneuver"
+   },
+   "correct": "B",
+   "explanation": "Delivery of the posterior arm reduces the bisacromial diameter and is a recommended second-line maneuver, along with rotational maneuvers (Rubin, Woods). Zavanelli (cephalic replacement) is a last resort."
+  },
+  {
+   "id": "q_4b919802",
+   "topics": [
+    "Umbilical Cord Prolapse"
+   ],
+   "q": "A woman at 38 weeks has spontaneous rupture of membranes, followed by sudden fetal bradycardia. On vaginal exam, a pulsating loop of cord is felt in the vagina. What is the most appropriate immediate management?",
+   "options": {
+    "A": "Continue labor with oxytocin",
+    "B": "Manually elevate the presenting part off the cord and prepare for emergency cesarean",
+    "C": "Tocolysis and observation",
+    "D": "Attempt to push the cord back into the uterus"
+   },
+   "correct": "B",
+   "explanation": "The examiner's hand should elevate the presenting part to relieve cord compression while preparing for emergent cesarean delivery. Replacing the cord is not recommended."
+  },
+  {
+   "id": "q_bd89d0b7",
+   "topics": [
+    "Umbilical Cord Prolapse"
+   ],
+   "q": "Which of the following is a risk factor for umbilical cord prolapse?",
+   "options": {
+    "A": "Oligohydramnios",
+    "B": "Prolonged gestation",
+    "C": "Fetal malpresentation such as footling breech",
+    "D": "Nulliparity with cephalic presentation"
+   },
+   "correct": "C",
+   "explanation": "Conditions in which the presenting part does not fill the pelvis, such as breech, transverse lie, prematurity, and polyhydramnios, increase risk. Oligohydramnios causes cord compression, not prolapse."
+  },
+  {
+   "id": "q_da22f2b2",
+   "topics": [
+    "Umbilical Cord Prolapse"
+   ],
+   "q": "While waiting for cesarean for cord prolapse, which patient position helps relieve cord compression?",
+   "options": {
+    "A": "Supine with legs flat",
+    "B": "Knee-chest or Trendelenburg position",
+    "C": "Sitting upright",
+    "D": "Left lateral decubitus with legs flat"
+   },
+   "correct": "B",
+   "explanation": "Knee-chest or steep Trendelenburg uses gravity to move the presenting part away from the cord. Supine flat does not relieve compression."
+  },
+  {
+   "id": "q_a9b635e1",
+   "topics": [
+    "Cesarean Delivery: Indications, Types & Complications"
+   ],
+   "q": "Which of the following is an absolute indication for cesarean delivery?",
+   "options": {
+    "A": "Gestational diabetes",
+    "B": "Complete placenta previa",
+    "C": "Previous vaginal delivery",
+    "D": "Twin gestation with cephalic first twin"
+   },
+   "correct": "B",
+   "explanation": "Complete placenta previa obstructs the cervical os and requires cesarean to avoid hemorrhage. Gestational diabetes alone and cephalic twin A are not indications."
+  },
+  {
+   "id": "q_5f100dcb",
+   "topics": [
+    "Cesarean Delivery: Indications, Types & Complications"
+   ],
+   "q": "A woman who had a cesarean delivery 5 days ago has fever, uterine tenderness, and foul-smelling lochia. What is the best treatment?",
+   "options": {
+    "A": "Observation",
+    "B": "Hysterectomy",
+    "C": "IV clindamycin plus gentamicin",
+    "D": "Oral amoxicillin"
+   },
+   "correct": "C",
+   "explanation": "This is postpartum endometritis, and clindamycin plus gentamicin is the standard regimen. Cesarean delivery is the strongest risk factor."
+  },
+  {
+   "id": "q_e1a5337f",
+   "topics": [
+    "Cesarean Delivery: Indications, Types & Complications"
+   ],
+   "q": "What type of uterine incision is associated with the lowest risk of uterine rupture in subsequent labor?",
+   "options": {
+    "A": "Low vertical",
+    "B": "Low transverse",
+    "C": "Classical vertical",
+    "D": "T-shaped"
+   },
+   "correct": "B",
+   "explanation": "Low transverse incisions through the lower uterine segment have a rupture risk of under 1%. Classical incisions carry a much higher risk, so repeat cesarean is recommended."
+  },
+  {
+   "id": "q_d3f20603",
+   "topics": [
+    "VBAC (Vaginal Birth After Cesarean): Eligibility & Risks"
+   ],
+   "q": "A 30-year-old G2P1 at 39 weeks had one prior low transverse cesarean. She wishes to labor. Which is the most serious risk of trial of labor after cesarean?",
+   "options": {
+    "A": "Uterine rupture",
+    "B": "Gestational hypertension",
+    "C": "Postpartum depression",
+    "D": "Cervical laceration"
+   },
+   "correct": "A",
+   "explanation": "Uterine rupture is the major risk of TOLAC, about 0.5-1% after one low transverse incision. It can cause fetal hypoxia and maternal hemorrhage."
+  },
+  {
+   "id": "q_b767ca35",
+   "topics": [
+    "VBAC (Vaginal Birth After Cesarean): Eligibility & Risks"
+   ],
+   "q": "Which patient is the best candidate for TOLAC?",
+   "options": {
+    "A": "Prior myomectomy entering the uterine cavity",
+    "B": "Prior classical cesarean",
+    "C": "Prior uterine rupture",
+    "D": "One prior low transverse cesarean, singleton cephalic pregnancy"
+   },
+   "correct": "D",
+   "explanation": "One prior low transverse cesarean in a patient without contraindications is a good candidate. Prior classical incision or uterine rupture contraindicates TOLAC."
+  },
+  {
+   "id": "q_cc15eef0",
+   "topics": [
+    "VBAC (Vaginal Birth After Cesarean): Eligibility & Risks"
+   ],
+   "q": "A woman attempting TOLAC develops sudden fetal bradycardia, loss of fetal station, and severe abdominal pain with vaginal bleeding. What is the most likely diagnosis?",
+   "options": {
+    "A": "Placenta previa",
+    "B": "Uterine rupture",
+    "C": "Vasa previa",
+    "D": "Normal labor"
+   },
+   "correct": "B",
+   "explanation": "Sudden fetal heart rate abnormalities, loss of station, pain, and bleeding during TOLAC suggest uterine rupture. Treatment is emergent laparotomy."
+  },
+  {
+   "id": "q_b295d282",
+   "topics": [
+    "Assisted Vaginal Delivery: Forceps & Vacuum"
+   ],
+   "q": "Which of the following is a prerequisite for operative vaginal delivery?",
+   "options": {
+    "A": "Floating station",
+    "B": "Fully dilated cervix with ruptured membranes and engaged fetal head",
+    "C": "Unknown fetal position",
+    "D": "Cervix 8 cm dilated"
+   },
+   "correct": "B",
+   "explanation": "Prerequisites include a fully dilated cervix, ruptured membranes, engaged head, known position, adequate anesthesia, and empty bladder. Unknown position and unengaged head are contraindications."
+  },
+  {
+   "id": "q_a597ddb6",
+   "topics": [
+    "Assisted Vaginal Delivery: Forceps & Vacuum"
+   ],
+   "q": "Which complication is more common with vacuum extraction than with forceps delivery?",
+   "options": {
+    "A": "Maternal vaginal lacerations",
+    "B": "Cephalohematoma and neonatal retinal hemorrhage",
+    "C": "Facial nerve palsy",
+    "D": "Third-degree perineal tears"
+   },
+   "correct": "B",
+   "explanation": "Vacuum is associated with cephalohematoma, subgaleal hemorrhage, and retinal hemorrhage, while forceps cause more maternal lacerations and facial nerve palsy."
+  },
+  {
+   "id": "q_df7a2f27",
+   "topics": [
+    "Assisted Vaginal Delivery: Forceps & Vacuum"
+   ],
+   "q": "Vacuum extraction is contraindicated in which situation?",
+   "options": {
+    "A": "Occiput anterior position at +2 station",
+    "B": "Gestational age under 34 weeks",
+    "C": "Maternal exhaustion in second stage",
+    "D": "Epidural anesthesia"
+   },
+   "correct": "B",
+   "explanation": "Vacuum is avoided before 34 weeks because of the risk of intracranial hemorrhage. Exhaustion and +2 station with epidural are acceptable indications."
+  },
+  {
+   "id": "q_c1e005ce",
+   "topics": [
+    "Postpartum Hemorrhage: TONE Causes & Uterotonic Agents"
+   ],
+   "q": "A 30-year-old G2P1 has a vaginal delivery of a 4.2 kg infant. The placenta is delivered intact. Thirty minutes later she has brisk vaginal bleeding and the uterus is soft and boggy above the umbilicus. After fundal massage, which medication should be given first?",
+   "options": {
+    "A": "Intramuscular carboprost",
+    "B": "Rectal misoprostol",
+    "C": "Intramuscular methylergonovine",
+    "D": "Intravenous oxytocin"
+   },
+   "correct": "D",
+   "explanation": "Oxytocin is the first-line uterotonic for atony (tone is the most common cause of PPH). Carboprost, methylergonovine and misoprostol are second-line agents used if oxytocin fails."
+  },
+  {
+   "id": "q_0ad9185f",
+   "topics": [
+    "Postpartum Hemorrhage: TONE Causes & Uterotonic Agents"
+   ],
+   "q": "A 33-year-old woman with severe preeclampsia (BP 168/112 mmHg) delivers vaginally and has postpartum hemorrhage from uterine atony that persists despite oxytocin. Which uterotonic should be avoided?",
+   "options": {
+    "A": "Carboprost",
+    "B": "Oxytocin",
+    "C": "Misoprostol",
+    "D": "Methylergonovine"
+   },
+   "correct": "D",
+   "explanation": "Methylergonovine is an ergot alkaloid causing vasoconstriction and is contraindicated in hypertension and preeclampsia. Misoprostol and carboprost are acceptable here (carboprost is avoided in asthma)."
+  },
+  {
+   "id": "q_aa329417",
+   "topics": [
+    "Postpartum Hemorrhage: TONE Causes & Uterotonic Agents"
+   ],
+   "q": "A 26-year-old woman has continuous bright red vaginal bleeding after a forceps-assisted vaginal delivery. The uterus is firm and well contracted at the level of the umbilicus and the placenta was delivered intact. What is the most likely cause of bleeding?",
+   "options": {
+    "A": "Retained placental fragments",
+    "B": "Coagulopathy",
+    "C": "Genital tract laceration",
+    "D": "Uterine atony"
+   },
+   "correct": "C",
+   "explanation": "Persistent bleeding with a firm contracted uterus after operative delivery suggests trauma (cervical or vaginal laceration). Atony would give a boggy uterus; retained tissue usually also prevents firm contraction."
+  },
+  {
+   "id": "q_e7c15261",
+   "topics": [
+    "Uterine Atony: Risk Factors & Bimanual Massage"
+   ],
+   "q": "A 29-year-old woman has a boggy uterus and heavy bleeding after delivery. Which of the following in her history most likely predisposed her to uterine atony?",
+   "options": {
+    "A": "Polyhydramnios",
+    "B": "Fetal growth restriction",
+    "C": "Oligohydramnios",
+    "D": "Cervical insufficiency"
+   },
+   "correct": "A",
+   "explanation": "Uterine overdistension (polyhydramnios, multiple gestation, macrosomia) is a classic risk factor for atony. Oligohydramnios and growth restriction involve smaller uterine volume."
+  },
+  {
+   "id": "q_4445b06a",
+   "topics": [
+    "Uterine Atony: Risk Factors & Bimanual Massage"
+   ],
+   "q": "A 31-year-old woman has heavy bleeding and a soft, enlarged uterus 20 minutes after delivery of the placenta. Which is the most appropriate immediate management?",
+   "options": {
+    "A": "B-Lynch compression suture",
+    "B": "Uterine balloon tamponade",
+    "C": "Emergency hysterectomy",
+    "D": "Bimanual uterine massage with IV oxytocin"
+   },
+   "correct": "D",
+   "explanation": "Initial management of atony is mechanical and medical: bimanual massage plus uterotonics. Balloon tamponade, compression sutures and hysterectomy are escalations if these fail."
+  },
+  {
+   "id": "q_5401764f",
+   "topics": [
+    "Uterine Atony: Risk Factors & Bimanual Massage"
+   ],
+   "q": "Which mechanism is primarily responsible for physiologic hemostasis at the placental site after delivery?",
+   "options": {
+    "A": "Activation of the extrinsic coagulation cascade within the decidua",
+    "B": "Contraction of interlacing myometrial fibers compressing spiral arteries",
+    "C": "Spasm of the uterine veins by circulating estrogen",
+    "D": "Prostaglandin-induced platelet aggregation in the endometrium"
+   },
+   "correct": "B",
+   "explanation": "Myometrial contraction acts as 'living ligatures' that compress the spiral arteries at the placental bed. Clotting contributes but is secondary, which is why atony causes massive bleeding."
+  },
+  {
+   "id": "q_e749f1cf",
+   "topics": [
+    "Postpartum Infections: Endometritis, Wound Infection, Mastitis"
+   ],
+   "q": "A 28-year-old woman has a temperature of 38.9 C, uterine tenderness and foul-smelling lochia on postoperative day 3 after a cesarean delivery following prolonged labor with ruptured membranes. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Intravenous vancomycin alone",
+    "B": "Oral fluconazole",
+    "C": "Oral amoxicillin",
+    "D": "Intravenous clindamycin plus gentamicin"
+   },
+   "correct": "D",
+   "explanation": "Postpartum endometritis is polymicrobial and is treated with IV clindamycin plus gentamicin until afebrile for 24-48 hours. Single narrow agents or oral therapy are inadequate."
+  },
+  {
+   "id": "q_e323fcc9",
+   "topics": [
+    "Postpartum Infections: Endometritis, Wound Infection, Mastitis"
+   ],
+   "q": "A 35-year-old woman, 6 days after cesarean, has erythema, induration and purulent drainage at the incision. She is afebrile and hemodynamically stable. What is the most appropriate next step?",
+   "options": {
+    "A": "Open the incision, drain and debride",
+    "B": "Oral fluconazole",
+    "C": "Observation without intervention",
+    "D": "Repeat cesarean for wound revision in the operating room under general anesthesia"
+   },
+   "correct": "A",
+   "explanation": "Superficial surgical site infection with purulent collection requires opening and drainage of the wound; antibiotics are added if there is significant cellulitis or systemic signs."
+  },
+  {
+   "id": "q_02b23704",
+   "topics": [
+    "Postpartum Infections: Endometritis, Wound Infection, Mastitis"
+   ],
+   "q": "A 27-year-old breastfeeding woman 3 weeks postpartum has a painful, wedge-shaped erythematous area of the right breast with fever, without a fluctuant mass. What is the best management?",
+   "options": {
+    "A": "Immediate incision and drainage",
+    "B": "Continue breastfeeding and start dicloxacillin or cephalexin",
+    "C": "Start fluconazole",
+    "D": "Stop breastfeeding and bind the breasts"
+   },
+   "correct": "B",
+   "explanation": "Lactational mastitis is most often caused by Staphylococcus aureus; continue frequent milk removal and give anti-staphylococcal antibiotics. Drainage is for abscess, and stopping breastfeeding is not required."
+  },
+  {
+   "id": "q_49821146",
+   "topics": [
+    "Postpartum Depression & Psychosis"
+   ],
+   "q": "A 24-year-old primiparous woman, 4 days postpartum, is tearful, anxious and irritable but is eating, caring for her baby and denies suicidal thoughts. What is the most appropriate management?",
+   "options": {
+    "A": "Start lithium",
+    "B": "Start sertraline",
+    "C": "Reassurance and support",
+    "D": "Admit for antipsychotic therapy"
+   },
+   "correct": "C",
+   "explanation": "Postpartum blues affect up to 80% of mothers, peak at days 3-5 and resolve within 2 weeks without drug therapy. Persistent symptoms beyond 2 weeks suggest postpartum depression."
+  },
+  {
+   "id": "q_954029d7",
+   "topics": [
+    "Postpartum Depression & Psychosis"
+   ],
+   "q": "A 29-year-old woman 6 weeks postpartum reports low mood, anhedonia, insomnia and poor concentration for the past month. She has no psychotic features or suicidal ideation. She is breastfeeding. What is the best first-line pharmacotherapy?",
+   "options": {
+    "A": "Lorazepam",
+    "B": "Sertraline",
+    "C": "Haloperidol",
+    "D": "Lithium"
+   },
+   "correct": "B",
+   "explanation": "Postpartum depression is treated with psychotherapy and/or SSRIs; sertraline has low infant exposure and is compatible with breastfeeding. Antipsychotics are for psychosis and lithium is not first-line."
+  },
+  {
+   "id": "q_4406c04c",
+   "topics": [
+    "Postpartum Depression & Psychosis"
+   ],
+   "q": "A 26-year-old woman with a history of bipolar disorder, 10 days postpartum, is agitated, sleepless and believes her baby is possessed by the devil. What is the most appropriate management?",
+   "options": {
+    "A": "Hospitalization with antipsychotic therapy",
+    "B": "Outpatient cognitive behavioral therapy",
+    "C": "Sertraline monotherapy",
+    "D": "Reassurance and follow-up in 2 weeks"
+   },
+   "correct": "A",
+   "explanation": "Postpartum psychosis is a psychiatric emergency with risk of infanticide and suicide, requiring hospitalization and antipsychotic (with or without mood stabilizer) treatment. SSRI monotherapy may worsen mania."
+  },
+  {
+   "id": "q_45a27620",
+   "topics": [
+    "Breastfeeding: Benefits, Technique & Common Problems"
+   ],
+   "q": "Which of the following is a recognized maternal benefit of breastfeeding?",
+   "options": {
+    "A": "Increased risk of type 2 diabetes",
+    "B": "Reduced risk of ovarian cancer",
+    "C": "Increased risk of postmenopausal osteoporosis",
+    "D": "Increased risk of endometrial cancer"
+   },
+   "correct": "B",
+   "explanation": "Breastfeeding lowers maternal risk of ovarian and breast cancer, and of type 2 diabetes. It does not increase long-term osteoporosis or endometrial cancer risk."
+  },
+  {
+   "id": "q_5fa06ffc",
+   "topics": [
+    "Breastfeeding: Benefits, Technique & Common Problems"
+   ],
+   "q": "A 5-day-old breastfed newborn has vomiting, jaundice, hepatomegaly and E. coli sepsis. Urine tests positive for reducing substances but negative for glucose oxidase. What is the most appropriate feeding recommendation?",
+   "options": {
+    "A": "Continue exclusive breastfeeding",
+    "B": "Switch to a protein hydrolysate only with continued breastfeeding",
+    "C": "Supplement breast milk with cow-milk formula",
+    "D": "Stop breastfeeding and use a lactose-free formula"
+   },
+   "correct": "D",
+   "explanation": "This is classic galactosemia (GALT deficiency), an absolute contraindication to breastfeeding because of lactose (galactose). A lactose-free (soy-based) formula is required."
+  },
+  {
+   "id": "q_8adeccc9",
+   "topics": [
+    "Breastfeeding: Benefits, Technique & Common Problems"
+   ],
+   "q": "A 25-year-old primiparous woman has severe pain and cracked nipples 4 days after delivery. Which is the most likely cause?",
+   "options": {
+    "A": "Breast engorgement from pituitary dysfunction",
+    "B": "Candida infection of the ductal system",
+    "C": "Galactocele",
+    "D": "Poor infant latch"
+   },
+   "correct": "D",
+   "explanation": "Nipple pain and trauma in the first days are most commonly due to improper latch and positioning. Management is observation of a feed and correcting technique."
+  },
+  {
+   "id": "q_242595a2",
+   "topics": [
+    "Menstrual Cycle: Follicular, Ovulation & Luteal Phases"
+   ],
+   "q": "Which event directly triggers the LH surge that precipitates ovulation?",
+   "options": {
+    "A": "Decline in inhibin B",
+    "B": "A rise in progesterone from the corpus luteum",
+    "C": "Positive feedback from sustained high estradiol",
+    "D": "Negative feedback from FSH"
+   },
+   "correct": "C",
+   "explanation": "Sustained high estradiol from the dominant follicle switches to positive feedback at the pituitary, producing the LH surge; ovulation follows about 34-36 hours later."
+  },
+  {
+   "id": "q_0340f446",
+   "topics": [
+    "Menstrual Cycle: Follicular, Ovulation & Luteal Phases"
+   ],
+   "q": "A woman charts her basal body temperature across a normal 28-day cycle. Which hormone is responsible for the sustained temperature rise after ovulation?",
+   "options": {
+    "A": "hCG",
+    "B": "FSH",
+    "C": "Estradiol",
+    "D": "Progesterone"
+   },
+   "correct": "D",
+   "explanation": "Progesterone secreted by the corpus luteum raises the hypothalamic thermoregulatory set point, causing a 0.3-0.6 C rise in the luteal phase."
+  },
+  {
+   "id": "q_395d3496",
+   "topics": [
+    "Menstrual Cycle: Follicular, Ovulation & Luteal Phases"
+   ],
+   "q": "During the follicular phase, FSH stimulates which cells to convert androgens to estradiol via aromatase?",
+   "options": {
+    "A": "Stromal cells of the ovarian medulla",
+    "B": "Corpus luteum cells",
+    "C": "Theca interna cells",
+    "D": "Granulosa cells"
+   },
+   "correct": "D",
+   "explanation": "In the two-cell model, LH stimulates theca cells to make androgens, which diffuse to granulosa cells where FSH induces aromatase to produce estradiol."
+  },
+  {
+   "id": "q_b4b36b87",
+   "topics": [
+    "Dysmenorrhea: Primary vs Secondary (Endometriosis)"
+   ],
+   "q": "A 16-year-old girl has lower abdominal cramping beginning just before menses and lasting 2 days, missing school each month. Pelvic examination is normal. What is the best initial treatment?",
+   "options": {
+    "A": "NSAIDs",
+    "B": "GnRH agonist",
+    "C": "Laparoscopy",
+    "D": "Hysterectomy"
+   },
+   "correct": "A",
+   "explanation": "Primary dysmenorrhea is prostaglandin-mediated and NSAIDs are first-line. Hormonal contraception is the next option if NSAIDs fail."
+  },
+  {
+   "id": "q_3df2d31f",
+   "topics": [
+    "Dysmenorrhea: Primary vs Secondary (Endometriosis)"
+   ],
+   "q": "Primary dysmenorrhea typically begins 6-12 months after menarche rather than at the first period. What is the best explanation?",
+   "options": {
+    "A": "Ovulatory cycles are needed so that progesterone withdrawal triggers prostaglandin release",
+    "B": "Anovulatory cycles raise prostaglandin F2-alpha",
+    "C": "Uterine fibroids enlarge in adolescence",
+    "D": "Endometrial hyperplasia develops only after ovulatory estrogen exposure"
+   },
+   "correct": "A",
+   "explanation": "Pain follows ovulatory cycles, where progesterone withdrawal increases endometrial prostaglandin F2-alpha and uterine contractions. Early anovulatory cycles are usually painless."
+  },
+  {
+   "id": "q_371a8100",
+   "topics": [
+    "Dysmenorrhea: Primary vs Secondary (Endometriosis)"
+   ],
+   "q": "A 29-year-old woman has progressively worsening pelvic pain beginning before and lasting throughout menses, dyspareunia and infertility for 2 years. Exam shows a fixed retroverted uterus and tender uterosacral nodularity. What is the most likely diagnosis?",
+   "options": {
+    "A": "Pelvic inflammatory disease",
+    "B": "Endometriosis",
+    "C": "Primary dysmenorrhea",
+    "D": "Adenomyosis"
+   },
+   "correct": "B",
+   "explanation": "Progressive pain, dyspareunia, infertility and uterosacral nodularity with a fixed uterus point to endometriosis. Adenomyosis gives a globular, tender, uniformly enlarged uterus in older parous women."
+  },
+  {
+   "id": "q_870ef56f",
+   "topics": [
+    "Abnormal Uterine Bleeding: PALM-COEIN Classification"
+   ],
+   "q": "A 44-year-old multiparous woman has heavy, painful menses. Exam shows a uniformly enlarged, globular, tender uterus. Hemoglobin is low and hCG is negative. Which PALM-COEIN category is most likely?",
+   "options": {
+    "A": "Adenomyosis",
+    "B": "Malignancy and hyperplasia",
+    "C": "Polyp",
+    "D": "Coagulopathy"
+   },
+   "correct": "A",
+   "explanation": "A diffusely enlarged boggy tender uterus with menorrhagia and dysmenorrhea indicates adenomyosis (A). Polyps cause intermenstrual bleeding with a normal-sized uterus."
+  },
+  {
+   "id": "q_ae0c15ed",
+   "topics": [
+    "Abnormal Uterine Bleeding: PALM-COEIN Classification"
+   ],
+   "q": "A 24-year-old woman with BMI 34 has menses every 2-3 months with unpredictable heavy bleeding, hirsutism and acne. Pregnancy test is negative. Which PALM-COEIN category best explains her bleeding?",
+   "options": {
+    "A": "Iatrogenic",
+    "B": "Leiomyoma",
+    "C": "Ovulatory dysfunction",
+    "D": "Endometrial"
+   },
+   "correct": "C",
+   "explanation": "Chronic anovulation as in PCOS (O) causes unopposed estrogen and irregular heavy bleeding. Leiomyoma would show an enlarged irregular uterus."
+  },
+  {
+   "id": "q_b9af9fc7",
+   "topics": [
+    "Abnormal Uterine Bleeding: PALM-COEIN Classification"
+   ],
+   "q": "A 14-year-old girl has heavy menses since menarche, frequent epistaxis and easy bruising. Her mother has similar problems. Which is the most likely underlying cause?",
+   "options": {
+    "A": "Endometrial hyperplasia",
+    "B": "Polycystic ovary syndrome",
+    "C": "von Willebrand disease",
+    "D": "Adenomyosis"
+   },
+   "correct": "C",
+   "explanation": "Heavy menses from menarche with mucocutaneous bleeding suggests an inherited bleeding disorder (coagulopathy, C), most commonly von Willebrand disease."
+  },
+  {
+   "id": "q_960d39fa",
+   "topics": [
+    "Menorrhagia: Evaluation & Treatment"
+   ],
+   "q": "A 32-year-old woman has 6 months of heavy menses soaking a pad hourly. Pelvic exam is normal. What is the most appropriate first step in evaluation?",
+   "options": {
+    "A": "Endometrial ablation",
+    "B": "Urine or serum hCG",
+    "C": "Laparoscopy",
+    "D": "Hysterectomy"
+   },
+   "correct": "B",
+   "explanation": "Pregnancy must be excluded first in any reproductive-age woman with abnormal bleeding, followed by CBC and other targeted testing."
+  },
+  {
+   "id": "q_09b7cdab",
+   "topics": [
+    "Menorrhagia: Evaluation & Treatment"
+   ],
+   "q": "A 38-year-old woman with heavy menstrual bleeding and a normal pelvic ultrasound requests effective contraception. Which is the best treatment?",
+   "options": {
+    "A": "Levonorgestrel intrauterine system",
+    "B": "Endometrial ablation",
+    "C": "Mefenamic acid alone",
+    "D": "Tranexamic acid alone"
+   },
+   "correct": "A",
+   "explanation": "The LNG-IUD reduces menstrual blood loss substantially and provides contraception. Tranexamic acid and NSAIDs are non-contraceptive and ablation is not a contraceptive."
+  },
+  {
+   "id": "q_ff2718d0",
+   "topics": [
+    "Menorrhagia: Evaluation & Treatment"
+   ],
+   "q": "A 47-year-old obese woman has 8 months of irregular heavy menses. Pregnancy test is negative and pelvic ultrasound is normal. What is the next best step?",
+   "options": {
+    "A": "Repeat ultrasound in 1 year",
+    "B": "Oral contraceptive trial without evaluation",
+    "C": "Endometrial biopsy",
+    "D": "Hysterectomy"
+   },
+   "correct": "C",
+   "explanation": "Women aged 45 or older, or younger with risk factors such as obesity and unopposed estrogen, need endometrial sampling to exclude hyperplasia or cancer before empiric medical treatment."
+  },
+  {
+   "id": "q_48ee784c",
+   "topics": [
+    "Polycystic Ovary Syndrome (PCOS): Rotterdam Criteria & Management"
+   ],
+   "q": "A 23-year-old woman has oligomenorrhea, hirsutism and acne. Ovarian ultrasound is normal. TSH, prolactin and 17-hydroxyprogesterone are normal. What is the most likely diagnosis?",
+   "options": {
+    "A": "PCOS",
+    "B": "Congenital adrenal hyperplasia",
+    "C": "Cushing syndrome",
+    "D": "Hypothyroidism"
+   },
+   "correct": "A",
+   "explanation": "Rotterdam criteria require two of three: oligo/anovulation, clinical or biochemical hyperandrogenism, polycystic ovaries on ultrasound, after exclusion of mimics. She meets two."
+  },
+  {
+   "id": "q_089a2527",
+   "topics": [
+    "Polycystic Ovary Syndrome (PCOS): Rotterdam Criteria & Management"
+   ],
+   "q": "A 27-year-old woman with PCOS and BMI 32 wants to conceive. Which is the preferred first-line drug for ovulation induction?",
+   "options": {
+    "A": "Metformin alone",
+    "B": "Clomiphene citrate",
+    "C": "Combined oral contraceptive",
+    "D": "Letrozole"
+   },
+   "correct": "D",
+   "explanation": "Letrozole, an aromatase inhibitor, has higher live-birth rates than clomiphene in PCOS and is now first-line. Combined OCPs prevent ovulation."
+  },
+  {
+   "id": "q_3fd481d2",
+   "topics": [
+    "Polycystic Ovary Syndrome (PCOS): Rotterdam Criteria & Management"
+   ],
+   "q": "A 25-year-old woman with PCOS has had amenorrhea for 5 months and does not desire pregnancy. What is the most important long-term complication that menstrual regulation aims to prevent?",
+   "options": {
+    "A": "Vulvar cancer",
+    "B": "Cervical cancer",
+    "C": "Breast cancer",
+    "D": "Endometrial cancer"
+   },
+   "correct": "D",
+   "explanation": "Chronic anovulation exposes the endometrium to unopposed estrogen, raising the risk of hyperplasia and endometrial cancer. Combined OCPs or progestins provide protection."
+  },
+  {
+   "id": "q_e013e775",
+   "topics": [
+    "Endometriosis: Diagnosis by Laparoscopy & Treatment"
+   ],
+   "q": "A 31-year-old woman has chronic pelvic pain, dysmenorrhea and infertility. Which test provides definitive diagnosis of endometriosis?",
+   "options": {
+    "A": "Hysterosalpingography",
+    "B": "Pelvic ultrasound",
+    "C": "Serum CA-125",
+    "D": "Laparoscopy with histologic confirmation"
+   },
+   "correct": "D",
+   "explanation": "Direct visualization of lesions at laparoscopy with biopsy showing endometrial glands and stroma is the gold standard. CA-125 is nonspecific."
+  },
+  {
+   "id": "q_311d534a",
+   "topics": [
+    "Endometriosis: Diagnosis by Laparoscopy & Treatment"
+   ],
+   "q": "A 26-year-old woman with suspected endometriosis has moderate cyclic pelvic pain and does not desire pregnancy now. What is the most appropriate initial therapy?",
+   "options": {
+    "A": "Danazol as first-line",
+    "B": "NSAIDs plus continuous combined hormonal contraceptive",
+    "C": "Long-term GnRH agonist without add-back",
+    "D": "Total abdominal hysterectomy"
+   },
+   "correct": "B",
+   "explanation": "NSAIDs plus hormonal suppression (combined OCP or progestin) are first-line. GnRH agonists are second-line, and surgery is reserved for refractory cases."
+  },
+  {
+   "id": "q_6a77862e",
+   "topics": [
+    "Endometriosis: Diagnosis by Laparoscopy & Treatment"
+   ],
+   "q": "A 30-year-old woman with endometriosis is treated with leuprolide. Which adverse effect is she at risk of with prolonged therapy, and what mitigates it?",
+   "options": {
+    "A": "Hyperglycemia, mitigated by metformin",
+    "B": "Venous thrombosis, mitigated by aspirin",
+    "C": "Bone loss, mitigated by add-back norethindrone",
+    "D": "Hirsutism, mitigated by spironolactone"
+   },
+   "correct": "C",
+   "explanation": "GnRH agonists produce hypoestrogenism causing hot flashes and bone loss; add-back low-dose progestin or estrogen-progestin reduces these effects."
+  },
+  {
+   "id": "q_8dc34ccc",
+   "topics": [
+    "Uterine Fibroids: Symptoms, Imaging & Management Options"
+   ],
+   "q": "A 42-year-old Black woman has heavy menses and pelvic pressure. Examination shows an enlarged irregular uterus and hCG is negative. Which is the best initial imaging study?",
+   "options": {
+    "A": "CT of the abdomen and pelvis",
+    "B": "PET scan",
+    "C": "Hysterosalpingography",
+    "D": "Pelvic ultrasound"
+   },
+   "correct": "D",
+   "explanation": "Ultrasound is the first-line imaging for suspected leiomyomas. MRI is used for surgical planning in complex cases."
+  },
+  {
+   "id": "q_fe866568",
+   "topics": [
+    "Uterine Fibroids: Symptoms, Imaging & Management Options"
+   ],
+   "q": "A 33-year-old woman desiring future pregnancy has heavy menses from a 3 cm submucosal fibroid distorting the endometrial cavity. Which is the best treatment?",
+   "options": {
+    "A": "Total hysterectomy",
+    "B": "Observation only",
+    "C": "Hysteroscopic myomectomy",
+    "D": "Uterine artery embolization"
+   },
+   "correct": "C",
+   "explanation": "Hysteroscopic myomectomy treats submucosal fibroids and preserves fertility. Hysterectomy ends fertility, and embolization is generally not preferred when pregnancy is desired."
+  },
+  {
+   "id": "q_4f6b8d2f",
+   "topics": [
+    "Uterine Fibroids: Symptoms, Imaging & Management Options"
+   ],
+   "q": "A 30-year-old woman at 18 weeks gestation with known fibroids has acute focal uterine pain, low-grade fever and mild leukocytosis. Ultrasound shows a 7 cm fibroid with heterogeneous echogenicity. What is the most appropriate management?",
+   "options": {
+    "A": "Conservative management with analgesia",
+    "B": "Emergency myomectomy",
+    "C": "Termination of pregnancy",
+    "D": "Immediate hysterectomy"
+   },
+   "correct": "A",
+   "explanation": "Red (carneous) degeneration from ischemic infarction is self-limited and treated with rest, hydration and analgesia. Surgery is rarely needed."
+  },
+  {
+   "id": "q_f964712e",
+   "topics": [
+    "Ovarian Cysts: Functional vs Pathologic, ADNEX Model"
+   ],
+   "q": "A 22-year-old woman has an incidental 4 cm simple unilocular ovarian cyst on ultrasound. She is asymptomatic and premenopausal. What is the best management?",
+   "options": {
+    "A": "No follow-up needed",
+    "B": "Oophorectomy",
+    "C": "CA-125 and repeat ultrasound in 1 week",
+    "D": "Laparoscopic cystectomy"
+   },
+   "correct": "A",
+   "explanation": "Simple cysts under 5 cm in premenopausal women are nearly always functional and benign and require no follow-up."
+  },
+  {
+   "id": "q_8a69b984",
+   "topics": [
+    "Ovarian Cysts: Functional vs Pathologic, ADNEX Model"
+   ],
+   "q": "What does the IOTA ADNEX model estimate?",
+   "options": {
+    "A": "The probability that an adnexal mass is benign or of a specific malignant subtype",
+    "B": "The risk of future ovarian cyst recurrence",
+    "C": "The probability of torsion in an adnexal mass",
+    "D": "The probability of ovarian reserve decline"
+   },
+   "correct": "A",
+   "explanation": "ADNEX combines clinical data (age, CA-125) and ultrasound features to estimate the risk of benign, borderline, stage I, stage II-IV and metastatic tumors."
+  },
+  {
+   "id": "q_3dd5bb01",
+   "topics": [
+    "Ovarian Cysts: Functional vs Pathologic, ADNEX Model"
+   ],
+   "q": "A 21-year-old woman with a molar pregnancy (hCG 180,000 mIU/mL) has bilateral enlarged multilocular ovaries on ultrasound. What is the most likely nature of these cysts?",
+   "options": {
+    "A": "Theca lutein cysts",
+    "B": "Serous cystadenomas",
+    "C": "Dermoid cysts",
+    "D": "Endometriomas"
+   },
+   "correct": "A",
+   "explanation": "High hCG overstimulates the ovaries and produces bilateral theca lutein cysts, which regress after treatment of the molar pregnancy."
+  },
+  {
+   "id": "q_b9db5d22",
+   "topics": [
+    "Ovarian Torsion: Diagnosis & Surgical Management"
+   ],
+   "q": "A 24-year-old woman presents with sudden-onset severe right lower quadrant pain with nausea and vomiting. Ultrasound shows a 6 cm right ovarian mass. Which is the best next step?",
+   "options": {
+    "A": "Methotrexate",
+    "B": "Oral analgesics and discharge",
+    "C": "Culdocentesis",
+    "D": "Pelvic ultrasound with Doppler"
+   },
+   "correct": "D",
+   "explanation": "Suspected torsion needs urgent evaluation; ultrasound with Doppler assesses ovarian enlargement and flow, though normal flow does not exclude torsion, and laparoscopy remains definitive."
+  },
+  {
+   "id": "q_63f17204",
+   "topics": [
+    "Ovarian Torsion: Diagnosis & Surgical Management"
+   ],
+   "q": "At laparoscopy for ovarian torsion, the twisted ovary appears blue-black and dusky. Which is the most appropriate surgical management in a 20-year-old woman?",
+   "options": {
+    "A": "Salpingo-oophorectomy",
+    "B": "Detorsion with ovarian conservation",
+    "C": "Ovarian cystectomy followed by hysterectomy",
+    "D": "Oophoropexy only without detorsion"
+   },
+   "correct": "B",
+   "explanation": "Even a dusky-appearing ovary often recovers after detorsion, so preservation is recommended especially in young women."
+  },
+  {
+   "id": "q_5c70a29f",
+   "topics": [
+    "Ovarian Torsion: Diagnosis & Surgical Management"
+   ],
+   "q": "Which adnexal lesion is most commonly associated with ovarian torsion?",
+   "options": {
+    "A": "Brenner tumor",
+    "B": "Serous cystadenocarcinoma",
+    "C": "Mature cystic teratoma",
+    "D": "Fibroma"
+   },
+   "correct": "C",
+   "explanation": "Mobile, mid-sized (5-10 cm) benign masses such as mature cystic teratomas are the usual lead points. Malignant tumors are often fixed by adhesions."
+  },
+  {
+   "id": "q_d0790c04",
+   "topics": [
+    "Pelvic Inflammatory Disease (PID): Criteria & Antibiotic Regimens"
+   ],
+   "q": "A 20-year-old sexually active woman has lower abdominal pain. She has cervical motion tenderness on bimanual exam and negative hCG. Which statement is correct?",
+   "options": {
+    "A": "Culture results must be awaited",
+    "B": "Laparoscopy is required before treatment",
+    "C": "Fever above 38.3 C is mandatory for diagnosis",
+    "D": "Empiric PID treatment is indicated based on these findings"
+   },
+   "correct": "D",
+   "explanation": "CDC minimum criteria are pelvic or lower abdominal pain plus cervical motion, uterine or adnexal tenderness with no other cause; treat empirically."
+  },
+  {
+   "id": "q_2e63cb86",
+   "topics": [
+    "Pelvic Inflammatory Disease (PID): Criteria & Antibiotic Regimens"
+   ],
+   "q": "A 22-year-old woman with mild PID is treated as an outpatient. Which regimen is recommended?",
+   "options": {
+    "A": "Ciprofloxacin alone",
+    "B": "Ceftriaxone IM plus doxycycline plus metronidazole",
+    "C": "Amoxicillin plus clavulanate",
+    "D": "Azithromycin 1 g single dose"
+   },
+   "correct": "B",
+   "explanation": "CDC outpatient regimen: ceftriaxone 500 mg IM once plus doxycycline 100 mg BID and metronidazole 500 mg BID for 14 days, covering gonorrhea, chlamydia and anaerobes."
+  },
+  {
+   "id": "q_46d67190",
+   "topics": [
+    "Pelvic Inflammatory Disease (PID): Criteria & Antibiotic Regimens"
+   ],
+   "q": "A 24-year-old woman recently treated for PID has right upper quadrant pleuritic pain, normal liver enzymes and no gallstones. Laparoscopy would likely show which finding?",
+   "options": {
+    "A": "Biliary obstruction",
+    "B": "Hepatic abscess",
+    "C": "Violin-string adhesions between the liver capsule and diaphragm",
+    "D": "Pancreatic necrosis"
+   },
+   "correct": "C",
+   "explanation": "Fitz-Hugh-Curtis syndrome is perihepatitis from PID, producing RUQ pain and violin-string adhesions."
+  },
+  {
+   "id": "q_5fff7d8d",
+   "topics": [
+    "Vaginitis: Bacterial Vaginosis, Candidiasis & Trichomoniasis"
+   ],
+   "q": "A 26-year-old woman has thin gray-white malodorous discharge. Vaginal pH is 5.2 and wet mount shows clue cells with a positive whiff test. What is the treatment?",
+   "options": {
+    "A": "Oral azithromycin",
+    "B": "Topical nystatin",
+    "C": "Oral metronidazole",
+    "D": "Oral fluconazole"
+   },
+   "correct": "C",
+   "explanation": "This is bacterial vaginosis, treated with metronidazole (oral 7 days or vaginal gel) or clindamycin. Fluconazole treats candidiasis."
+  },
+  {
+   "id": "q_0735ec9f",
+   "topics": [
+    "Vaginitis: Bacterial Vaginosis, Candidiasis & Trichomoniasis"
+   ],
+   "q": "A 28-year-old woman has vulvar itching and thick white cottage-cheese discharge. Vaginal pH is 4.2 and KOH prep shows pseudohyphae. Which is the best treatment?",
+   "options": {
+    "A": "Clindamycin cream",
+    "B": "Metronidazole",
+    "C": "Ceftriaxone",
+    "D": "Single-dose oral fluconazole"
+   },
+   "correct": "D",
+   "explanation": "Uncomplicated vulvovaginal candidiasis is treated with topical azoles or single-dose oral fluconazole 150 mg."
+  },
+  {
+   "id": "q_ae63958b",
+   "topics": [
+    "Vaginitis: Bacterial Vaginosis, Candidiasis & Trichomoniasis"
+   ],
+   "q": "A 30-year-old woman has frothy yellow-green discharge, dysuria and punctate cervical hemorrhages. Wet mount shows motile flagellated organisms. In addition to treating her, what else is recommended?",
+   "options": {
+    "A": "Treat her sexual partner",
+    "B": "Vaginal douching",
+    "C": "Hysteroscopy",
+    "D": "Antifungal prophylaxis"
+   },
+   "correct": "A",
+   "explanation": "Trichomoniasis is an STI; partners should be treated simultaneously to prevent reinfection, and the patient should abstain until therapy is complete."
+  },
+  {
+   "id": "q_f31fac7e",
+   "topics": [
+    "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, Herpes, HPV"
+   ],
+   "q": "A 22-year-old woman has mucopurulent cervical discharge and dysuria. Gram stain of the discharge shows gram-negative intracellular diplococci. Which is the most appropriate treatment for gonorrhea?",
+   "options": {
+    "A": "Ceftriaxone 500 mg IM single dose",
+    "B": "Ciprofloxacin 500 mg PO single dose",
+    "C": "Azithromycin 1 g PO alone",
+    "D": "Doxycycline 100 mg PO twice daily alone"
+   },
+   "correct": "A",
+   "explanation": "Ceftriaxone IM is the recommended treatment for uncomplicated gonorrhea because of widespread resistance to fluoroquinolones and azithromycin monotherapy. Doxycycline is added only if chlamydia is not excluded."
+  },
+  {
+   "id": "q_817eaf61",
+   "topics": [
+    "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, Herpes, HPV"
+   ],
+   "q": "A 26-year-old woman has a single painless, indurated genital ulcer with a clean base and nontender inguinal lymphadenopathy. Dark-field microscopy shows motile spirochetes. What is the most appropriate treatment?",
+   "options": {
+    "A": "Ceftriaxone 500 mg IM once",
+    "B": "Benzathine penicillin G 2.4 million units IM once",
+    "C": "Azithromycin 1 g PO once",
+    "D": "Oral valacyclovir for 7-10 days"
+   },
+   "correct": "B",
+   "explanation": "This is primary syphilis (Treponema pallidum), treated with a single dose of benzathine penicillin G. Valacyclovir treats HSV, which causes painful vesicular ulcers."
+  },
+  {
+   "id": "q_4f8f9ffb",
+   "topics": [
+    "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, Herpes, HPV"
+   ],
+   "q": "A 24-year-old woman has multiple soft, flesh-colored, cauliflower-like papules on the vulva. Which HPV types are most likely responsible?",
+   "options": {
+    "A": "HPV 16 and 18",
+    "B": "HPV 31 and 33",
+    "C": "HPV 45 and 52",
+    "D": "HPV 6 and 11"
+   },
+   "correct": "D",
+   "explanation": "Genital warts (condylomata acuminata) are caused by low-risk HPV types 6 and 11. HPV 16 and 18 are high-risk oncogenic types causing most cervical cancers."
+  },
+  {
+   "id": "q_1e96dcad",
+   "topics": [
+    "Cervical Cancer Screening: Pap Smear, HPV Testing & Colposcopy"
+   ],
+   "q": "A healthy 24-year-old woman presents for her first cervical cancer screening. Which is the recommended screening strategy?",
+   "options": {
+    "A": "Primary HPV testing every 5 years",
+    "B": "Cervical cytology (Pap smear) every 3 years",
+    "C": "No screening until age 30",
+    "D": "Co-testing with Pap and HPV every 5 years"
+   },
+   "correct": "B",
+   "explanation": "Screening starts at age 21 with cytology alone every 3 years for ages 21-29. HPV testing is not used for primary screening in this age group because of high transient infection rates."
+  },
+  {
+   "id": "q_41499f01",
+   "topics": [
+    "Cervical Cancer Screening: Pap Smear, HPV Testing & Colposcopy"
+   ],
+   "q": "A 32-year-old woman has a Pap smear showing atypical squamous cells of undetermined significance (ASC-US). What is the best next step?",
+   "options": {
+    "A": "Hysterectomy",
+    "B": "Immediate LEEP",
+    "C": "Reflex HPV testing",
+    "D": "Repeat Pap smear in 3 years"
+   },
+   "correct": "C",
+   "explanation": "Reflex HPV testing triages ASC-US: positive results lead to colposcopy, negative results return to routine screening. LEEP is not appropriate without histologic confirmation."
+  },
+  {
+   "id": "q_3092079f",
+   "topics": [
+    "Cervical Cancer Screening: Pap Smear, HPV Testing & Colposcopy"
+   ],
+   "q": "A 46-year-old woman had a total hysterectomy for symptomatic fibroids. Pathology showed no cervical abnormality and she has no history of CIN 2 or worse. What is the recommendation for cervical cancer screening?",
+   "options": {
+    "A": "Discontinue screening",
+    "B": "Pap smear every 3 years",
+    "C": "Annual Pap smear",
+    "D": "Co-testing every 5 years"
+   },
+   "correct": "A",
+   "explanation": "Women who have had a total hysterectomy for benign disease with no history of CIN 2+ should stop screening, since no cervix remains at risk."
+  },
+  {
+   "id": "q_7cfffe89",
+   "topics": [
+    "Cervical Dysplasia (CIN): Bethesda Classification & LEEP"
+   ],
+   "q": "A 32-year-old non-pregnant woman has a Pap smear reporting high-grade squamous intraepithelial lesion (HSIL). What is the best next step?",
+   "options": {
+    "A": "Repeat Pap smear in 12 months",
+    "B": "Hysterectomy",
+    "C": "Colposcopy with directed biopsy",
+    "D": "HPV vaccination only"
+   },
+   "correct": "C",
+   "explanation": "HSIL on cytology requires colposcopy with biopsy (or immediate excisional treatment in selected women) because of the high risk of CIN 2+. Repeat cytology would delay diagnosis."
+  },
+  {
+   "id": "q_38fd6cb3",
+   "topics": [
+    "Cervical Dysplasia (CIN): Bethesda Classification & LEEP"
+   ],
+   "q": "A 30-year-old woman has biopsy-proven CIN 3 with an adequate colposcopy and the squamocolumnar junction fully visualized. Which is the most appropriate management?",
+   "options": {
+    "A": "Chemoradiation",
+    "B": "Radical hysterectomy",
+    "C": "Repeat colposcopy in 6 months",
+    "D": "Excision with LEEP"
+   },
+   "correct": "D",
+   "explanation": "CIN 2/3 is treated with excision (LEEP or cold-knife conization) or ablation when colposcopy is adequate. Hysterectomy is excessive for CIN, and observation risks progression."
+  },
+  {
+   "id": "q_f2be0337",
+   "topics": [
+    "Cervical Dysplasia (CIN): Bethesda Classification & LEEP"
+   ],
+   "q": "A 28-year-old woman who underwent LEEP for CIN 3 two years ago is now pregnant. For which obstetric complication is she at increased risk?",
+   "options": {
+    "A": "Neural tube defect in the fetus",
+    "B": "Gestational diabetes mellitus",
+    "C": "Placenta previa from a low implantation",
+    "D": "Cervical insufficiency and preterm birth"
+   },
+   "correct": "D",
+   "explanation": "Excisional procedures like LEEP remove cervical tissue and are associated with cervical insufficiency, preterm delivery and PPROM. They do not cause neural tube defects or gestational diabetes."
+  },
+  {
+   "id": "q_5e928c80",
+   "topics": [
+    "Cervical Cancer: FIGO Staging & Treatment"
+   ],
+   "q": "A 48-year-old woman has cervical carcinoma extending to the pelvic sidewall with unilateral hydronephrosis on CT. What is the FIGO stage?",
+   "options": {
+    "A": "IIB",
+    "B": "IIA",
+    "C": "IIIB",
+    "D": "IB3"
+   },
+   "correct": "C",
+   "explanation": "Extension to the pelvic wall and/or hydronephrosis or a nonfunctioning kidney is stage IIIB. Stage IIB involves parametrial invasion not reaching the pelvic wall."
+  },
+  {
+   "id": "q_b63cce22",
+   "topics": [
+    "Cervical Cancer: FIGO Staging & Treatment"
+   ],
+   "q": "A 52-year-old woman has stage IIB cervical cancer with parametrial invasion not reaching the pelvic wall. What is the most appropriate primary treatment?",
+   "options": {
+    "A": "Radical hysterectomy with lymphadenectomy",
+    "B": "Simple hysterectomy",
+    "C": "Concurrent cisplatin-based chemoradiation",
+    "D": "Neoadjuvant chemotherapy alone"
+   },
+   "correct": "C",
+   "explanation": "Locally advanced cervical cancer (IB3-IVA) is treated with concurrent platinum-based chemoradiation. Radical hysterectomy is reserved for early-stage disease (up to IB2/IIA1)."
+  },
+  {
+   "id": "q_2f13bb96",
+   "topics": [
+    "Cervical Cancer: FIGO Staging & Treatment"
+   ],
+   "q": "A 55-year-old woman with untreated advanced cervical cancer develops anuria, rising creatinine and bilateral hydronephrosis. What is the most common cause of death in advanced cervical cancer?",
+   "options": {
+    "A": "Hemorrhage from vesicovaginal fistula",
+    "B": "Hepatic failure from liver metastases",
+    "C": "Renal failure from ureteral obstruction",
+    "D": "Pulmonary embolism"
+   },
+   "correct": "C",
+   "explanation": "Local extension to the parametria obstructs the ureters, leading to postrenal failure and uremia, the classic cause of death in untreated cervical cancer. Distant liver metastases are uncommon."
+  },
+  {
+   "id": "q_d8b1516f",
+   "topics": [
+    "Endometrial Cancer: Type I & II, Diagnosis & Management"
+   ],
+   "q": "A 70-year-old thin woman has postmenopausal bleeding and biopsy shows uterine serous carcinoma. Which genetic alteration is most characteristic of this tumor type?",
+   "options": {
+    "A": "PIK3CA mutation",
+    "B": "PTEN mutation",
+    "C": "TP53 mutation",
+    "D": "Microsatellite instability from MLH1 methylation"
+   },
+   "correct": "C",
+   "explanation": "Type II (serous) endometrial cancer arises from atrophic endometrium and is characterized by TP53 mutations. PTEN, PIK3CA and microsatellite instability are features of estrogen-driven type I endometrioid tumors."
+  },
+  {
+   "id": "q_2ec4c0e9",
+   "topics": [
+    "Endometrial Cancer: Type I & II, Diagnosis & Management"
+   ],
+   "q": "A 55-year-old obese woman has a grade 1 endometrioid adenocarcinoma confined to the uterus on imaging and biopsy. What is the most appropriate management?",
+   "options": {
+    "A": "Carboplatin and paclitaxel",
+    "B": "Pelvic radiation alone",
+    "C": "High-dose progestin therapy alone",
+    "D": "Total hysterectomy with bilateral salpingo-oophorectomy"
+   },
+   "correct": "D",
+   "explanation": "Early-stage endometrial cancer is treated surgically with hysterectomy and BSO with staging. Progestin therapy is only for selected women desiring fertility preservation."
+  },
+  {
+   "id": "q_81085ae5",
+   "topics": [
+    "Ovarian Cancer: BRCA Mutations, CA-125 & Debulking Surgery"
+   ],
+   "q": "A 40-year-old woman who has completed childbearing carries a BRCA1 mutation. Which is the most effective risk-reduction strategy for ovarian cancer?",
+   "options": {
+    "A": "Combined oral contraceptives alone",
+    "B": "Annual CA-125 and transvaginal ultrasound",
+    "C": "Hysterectomy with ovarian conservation",
+    "D": "Risk-reducing salpingo-oophorectomy"
+   },
+   "correct": "D",
+   "explanation": "Risk-reducing bilateral salpingo-oophorectomy is recommended for BRCA1 carriers around age 35-40 after childbearing. Screening with CA-125 and ultrasound has not been shown to reduce mortality."
+  },
+  {
+   "id": "q_8b2de488",
+   "topics": [
+    "Ovarian Cancer: BRCA Mutations, CA-125 & Debulking Surgery"
+   ],
+   "q": "A 58-year-old woman has abdominal distension, ascites, omental caking and a CA-125 of 1,200 U/mL. Biopsy shows high-grade serous carcinoma. What is the standard primary treatment?",
+   "options": {
+    "A": "Hormone therapy with tamoxifen alone",
+    "B": "Radiation therapy to the pelvis",
+    "C": "Observation with serial CA-125",
+    "D": "Cytoreductive surgery followed by carboplatin and paclitaxel"
+   },
+   "correct": "D",
+   "explanation": "Advanced epithelial ovarian cancer is treated with maximal cytoreduction (debulking) and platinum/taxane chemotherapy; residual disease size is a key prognostic factor. Radiation has no primary role."
+  },
+  {
+   "id": "q_6e2006d3",
+   "topics": [
+    "Ovarian Cancer: BRCA Mutations, CA-125 & Debulking Surgery"
+   ],
+   "q": "A woman with a BRCA-mutated high-grade serous ovarian cancer responds to platinum chemotherapy. Which maintenance therapy exploits her tumor's defect in homologous recombination repair?",
+   "options": {
+    "A": "Methotrexate",
+    "B": "Gonadotropin-releasing hormone agonist",
+    "C": "Tamoxifen",
+    "D": "PARP inhibitor (olaparib)"
+   },
+   "correct": "D",
+   "explanation": "BRCA-deficient cells cannot repair double-strand breaks by homologous recombination, so PARP inhibition causes synthetic lethality. Tamoxifen and GnRH agonists do not target this defect."
+  },
+  {
+   "id": "q_c42e485c",
+   "topics": [
+    "Vulvar Cancer & Lichen Sclerosus"
+   ],
+   "q": "A 62-year-old woman has intense vulvar pruritus. Examination shows white, thin, parchment-like atrophic skin in a figure-of-eight pattern around the vulva and anus. What is the best treatment?",
+   "options": {
+    "A": "Topical estrogen cream",
+    "B": "High-potency topical corticosteroid (clobetasol)",
+    "C": "Imiquimod cream",
+    "D": "Oral fluconazole"
+   },
+   "correct": "B",
+   "explanation": "This is lichen sclerosus, treated first line with ultrapotent topical corticosteroids. Estrogen does not treat it."
+  },
+  {
+   "id": "q_036a46c9",
+   "topics": [
+    "Vulvar Cancer & Lichen Sclerosus"
+   ],
+   "q": "A 66-year-old woman with long-standing lichen sclerosus now has a 2-cm firm ulcerated nodule on the labium majus that has not healed with clobetasol. What is the most appropriate next step?",
+   "options": {
+    "A": "Increase clobetasol frequency and reassess in 3 months",
+    "B": "Topical imiquimod",
+    "C": "Topical estrogen cream",
+    "D": "Punch biopsy of the lesion"
+   },
+   "correct": "D",
+   "explanation": "A persistent ulcerated or nodular lesion in lichen sclerosus must be biopsied to exclude squamous cell carcinoma, a recognized HPV-independent complication. Delaying risks missed cancer."
+  },
+  {
+   "id": "q_5fffab10",
+   "topics": [
+    "Infertility: Female & Male Factors, IVF Indications"
+   ],
+   "q": "A 30-year-old woman has been unable to conceive for 2 years. She has regular ovulatory cycles, her partner's semen analysis is normal, and HSG shows bilateral tubal occlusion. What is the most appropriate treatment?",
+   "options": {
+    "A": "In vitro fertilization",
+    "B": "Letrozole",
+    "C": "Clomiphene citrate",
+    "D": "Intrauterine insemination"
+   },
+   "correct": "A",
+   "explanation": "Bilateral tubal obstruction is a primary indication for IVF, which bypasses the tubes. Ovulation induction and IUI require at least one patent tube."
+  },
+  {
+   "id": "q_9399f006",
+   "topics": [
+    "Vaginal Cancer"
+   ],
+   "q": "A 20-year-old woman has vaginal bleeding. Her mother took diethylstilbestrol during pregnancy. Biopsy of a vaginal lesion is most likely to show which tumor?",
+   "options": {
+    "A": "Sarcoma botryoides",
+    "B": "Melanoma",
+    "C": "Clear cell adenocarcinoma",
+    "D": "Squamous cell carcinoma"
+   },
+   "correct": "C",
+   "explanation": "In utero DES exposure is associated with vaginal clear cell adenocarcinoma, typically in adolescents and young women. Sarcoma botryoides occurs in infants and young girls."
+  },
+  {
+   "id": "q_18426e5f",
+   "topics": [
+    "Vaginal Cancer"
+   ],
+   "q": "A 68-year-old woman has postcoital bleeding. Examination reveals an ulcerated mass on the upper posterior vaginal wall, and biopsy shows squamous cell carcinoma. Which factor is most strongly associated with this cancer?",
+   "options": {
+    "A": "Nulliparity",
+    "B": "Prolonged unopposed estrogen",
+    "C": "Persistent high-risk HPV infection",
+    "D": "Prenatal DES exposure"
+   },
+   "correct": "C",
+   "explanation": "Most vaginal squamous cell carcinomas are linked to persistent high-risk HPV infection, similar to cervical cancer. DES exposure is associated with clear cell adenocarcinoma instead."
+  },
+  {
+   "id": "q_d40bf44b",
+   "topics": [
+    "Vaginal Cancer"
+   ],
+   "q": "A 72-year-old woman has stage III squamous cell carcinoma of the vagina. What is the most appropriate treatment?",
+   "options": {
+    "A": "Total vaginectomy alone",
+    "B": "Chemoradiation",
+    "C": "Hormonal therapy",
+    "D": "Observation"
+   },
+   "correct": "B",
+   "explanation": "Radiation-based therapy is the mainstay for vaginal cancer, with concurrent chemotherapy for advanced stages. Surgery is limited to very early or selected lesions because of the proximity of bladder and rectum."
+  },
+  {
+   "id": "q_f59bf912",
+   "topics": [
+    "Menopause: Symptoms, HRT Risks & Benefits"
+   ],
+   "q": "A 51-year-old woman who had a hysterectomy has severe daily hot flashes. She has no contraindications to hormone therapy. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Vaginal estrogen ring only",
+    "B": "Oral bisphosphonate",
+    "C": "Systemic estrogen alone",
+    "D": "Estrogen plus progestin"
+   },
+   "correct": "C",
+   "explanation": "Systemic estrogen is the most effective treatment for vasomotor symptoms, and women without a uterus do not need a progestin since endometrial protection is unnecessary."
+  },
+  {
+   "id": "q_334ae5d7",
+   "topics": [
+    "Menopause: Symptoms, HRT Risks & Benefits"
+   ],
+   "q": "According to the Women's Health Initiative, which outcome was increased with combined estrogen-progestin therapy?",
+   "options": {
+    "A": "Colorectal cancer",
+    "B": "Breast cancer",
+    "C": "Hip fracture",
+    "D": "Endometrial cancer"
+   },
+   "correct": "B",
+   "explanation": "Combined estrogen-progestin therapy increased breast cancer, stroke, VTE and coronary events, while reducing colorectal cancer and fractures. The progestin protects against endometrial cancer."
+  },
+  {
+   "id": "q_0dceffc6",
+   "topics": [
+    "Menopause: Symptoms, HRT Risks & Benefits"
+   ],
+   "q": "A 58-year-old postmenopausal woman has vaginal dryness and dyspareunia with no hot flashes. Examination shows pale, thin vaginal mucosa. What is the best treatment?",
+   "options": {
+    "A": "Clomiphene citrate",
+    "B": "Oral medroxyprogesterone alone",
+    "C": "Low-dose vaginal estrogen",
+    "D": "Systemic estrogen plus progestin"
+   },
+   "correct": "C",
+   "explanation": "This is genitourinary syndrome of menopause, best treated with low-dose local vaginal estrogen, which has minimal systemic absorption."
+  },
+  {
+   "id": "q_dc73155c",
+   "topics": [
+    "Pelvic Organ Prolapse: Cystocele, Rectocele & Uterovaginal"
+   ],
+   "q": "A 62-year-old multiparous woman reports vaginal pressure. On Valsalva, the anterior vaginal wall bulges toward the introitus. Which structure is herniating?",
+   "options": {
+    "A": "Uterus",
+    "B": "Small bowel",
+    "C": "Bladder",
+    "D": "Rectum"
+   },
+   "correct": "C",
+   "explanation": "An anterior vaginal wall bulge represents a cystocele, with bladder descent due to weakness of the pubocervical fascia. Rectocele involves the posterior wall."
+  },
+  {
+   "id": "q_247a70d1",
+   "topics": [
+    "Pelvic Organ Prolapse: Cystocele, Rectocele & Uterovaginal"
+   ],
+   "q": "A 78-year-old woman with symptomatic uterine prolapse is a poor surgical candidate because of cardiac disease. What is the most appropriate management?",
+   "options": {
+    "A": "Sacrocolpopexy",
+    "B": "Anticholinergic therapy",
+    "C": "Radical hysterectomy",
+    "D": "Vaginal pessary"
+   },
+   "correct": "D",
+   "explanation": "A pessary is an effective nonsurgical option for prolapse in women who decline or cannot undergo surgery. Sacrocolpopexy is a major operation."
+  },
+  {
+   "id": "q_f6af92aa",
+   "topics": [
+    "Pelvic Organ Prolapse: Cystocele, Rectocele & Uterovaginal"
+   ],
+   "q": "Which factor is the most important risk factor for pelvic organ prolapse?",
+   "options": {
+    "A": "Vaginal childbirth",
+    "B": "Early menarche",
+    "C": "Hypothyroidism",
+    "D": "Nulliparity"
+   },
+   "correct": "A",
+   "explanation": "Vaginal delivery, with pelvic floor and fascial injury, is the most important risk factor, along with age, obesity and chronic straining. Nulliparity is protective."
+  },
+  {
+   "id": "q_09912274",
+   "topics": [
+    "Urinary Incontinence: Stress vs Urge & Management"
+   ],
+   "q": "A 45-year-old woman leaks small amounts of urine when she coughs, sneezes or lifts heavy items. Urinalysis and post-void residual are normal. What is the best initial management?",
+   "options": {
+    "A": "Pelvic floor muscle (Kegel) exercises",
+    "B": "Bethanechol",
+    "C": "Oxybutynin",
+    "D": "Indwelling catheter"
+   },
+   "correct": "A",
+   "explanation": "This is stress incontinence from urethral hypermobility, treated first with pelvic floor exercises and lifestyle measures. Anticholinergics treat urge incontinence."
+  },
+  {
+   "id": "q_6149acdf",
+   "topics": [
+    "Urinary Incontinence: Stress vs Urge & Management"
+   ],
+   "q": "A 60-year-old woman has sudden urgency with large-volume leakage and nocturia. Behavioral therapy was unsuccessful. Which medication is appropriate?",
+   "options": {
+    "A": "Midodrine",
+    "B": "Bethanechol",
+    "C": "Oxybutynin",
+    "D": "Pseudoephedrine"
+   },
+   "correct": "C",
+   "explanation": "Urge incontinence from detrusor overactivity is treated with antimuscarinics such as oxybutynin or a beta-3 agonist. Cholinergics and alpha agonists would worsen urgency or retention."
+  },
+  {
+   "id": "q_d7dcdfb3",
+   "topics": [
+    "Urinary Incontinence: Stress vs Urge & Management"
+   ],
+   "q": "A 58-year-old woman with diabetic neuropathy has constant dribbling, a palpable suprapubic mass and a post-void residual of 500 mL. What is the most appropriate management?",
+   "options": {
+    "A": "Kegel exercises alone",
+    "B": "Intermittent self-catheterization",
+    "C": "Oxybutynin",
+    "D": "Midurethral sling"
+   },
+   "correct": "B",
+   "explanation": "This is overflow incontinence from an atonic bladder, treated by bladder emptying with intermittent catheterization. Anticholinergics would worsen retention."
+  },
+  {
+   "id": "q_58bf38c0",
+   "topics": [
+    "Contraception: Combined OCP, Progestin-Only, IUD, Implant & Sterilization"
+   ],
+   "q": "A 30-year-old woman with migraine with aura requests contraception. Which method is most appropriate?",
+   "options": {
+    "A": "Transdermal estrogen-progestin patch",
+    "B": "Vaginal ring",
+    "C": "Combined oral contraceptive pill",
+    "D": "Copper IUD"
+   },
+   "correct": "D",
+   "explanation": "Migraine with aura is a contraindication to estrogen-containing contraceptives because of the increased stroke risk. The copper IUD contains no hormones."
+  },
+  {
+   "id": "q_d2668556",
+   "topics": [
+    "Contraception: Combined OCP, Progestin-Only, IUD, Implant & Sterilization"
+   ],
+   "q": "A 22-year-old woman has had an etonogestrel implant for 3 months and reports unscheduled spotting. What is the most common adverse effect that leads to discontinuation?",
+   "options": {
+    "A": "Loss of bone density",
+    "B": "Ovarian cysts",
+    "C": "Weight loss",
+    "D": "Irregular bleeding"
+   },
+   "correct": "D",
+   "explanation": "Unpredictable bleeding patterns are the most common reason for implant removal. The counseling should emphasize that this is not harmful."
+  },
+  {
+   "id": "q_72ca27fa",
+   "topics": [
+    "Contraception: Combined OCP, Progestin-Only, IUD, Implant & Sterilization"
+   ],
+   "q": "A 28-year-old woman with a copper IUD in place has a positive pregnancy test. Ultrasound confirms an intrauterine pregnancy at 6 weeks and the IUD strings are visible. What is the best management?",
+   "options": {
+    "A": "Leave the IUD in place",
+    "B": "Give methotrexate",
+    "C": "Perform dilation and curettage",
+    "D": "Remove the IUD"
+   },
+   "correct": "D",
+   "explanation": "With an IUD and an intrauterine pregnancy, removal is recommended when strings are visible, to reduce the risk of miscarriage, infection and preterm birth. Methotrexate treats ectopic pregnancy."
+  },
+  {
+   "id": "q_886c4eb1",
+   "topics": [
+    "Emergency Contraception: Levonorgestrel & Cu-IUD"
+   ],
+   "q": "A 24-year-old woman had unprotected intercourse 3 days ago and wants the most effective emergency contraception. Which method is best?",
+   "options": {
+    "A": "Copper IUD insertion",
+    "B": "Combined oral contraceptive pills (Yuzpe)",
+    "C": "Ulipristal acetate 30 mg PO",
+    "D": "Levonorgestrel 1.5 mg PO"
+   },
+   "correct": "A",
+   "explanation": "The copper IUD is the most effective emergency contraception and can be placed up to 5 days after intercourse. Oral options are less effective."
+  },
+  {
+   "id": "q_6001bf1e",
+   "topics": [
+    "Emergency Contraception: Levonorgestrel & Cu-IUD"
+   ],
+   "q": "What is the primary mechanism by which levonorgestrel emergency contraception prevents pregnancy?",
+   "options": {
+    "A": "Causing luteolysis",
+    "B": "Blocking sperm motility via copper ions",
+    "C": "Interrupting an implanted pregnancy",
+    "D": "Delaying or inhibiting ovulation"
+   },
+   "correct": "D",
+   "explanation": "Levonorgestrel works mainly by delaying or inhibiting ovulation. It is not effective after ovulation and does not terminate an established pregnancy."
+  },
+  {
+   "id": "q_92a4c6b2",
+   "topics": [
+    "Emergency Contraception: Levonorgestrel & Cu-IUD"
+   ],
+   "q": "A woman took levonorgestrel emergency contraception 2 weeks ago, and her next menses is now 10 days late. What is the next best step?",
+   "options": {
+    "A": "Reassurance only",
+    "B": "Methotrexate",
+    "C": "Urine pregnancy test",
+    "D": "Repeat levonorgestrel dose"
+   },
+   "correct": "C",
+   "explanation": "Emergency contraception can fail and can alter cycle timing, so delayed menses by more than a week warrants a pregnancy test. Repeat dosing is not appropriate."
+  },
+  {
+   "id": "q_509562c3",
+   "topics": [
+    "Female Sexual Dysfunction"
+   ],
+   "q": "A 26-year-old woman cannot tolerate vaginal penetration because of involuntary contraction of the pelvic floor muscles. Pelvic exam is normal otherwise. What is the best treatment?",
+   "options": {
+    "A": "Flibanserin",
+    "B": "Pelvic floor physical therapy with graded vaginal dilators",
+    "C": "Topical estrogen",
+    "D": "Testosterone gel"
+   },
+   "correct": "B",
+   "explanation": "This is vaginismus (genito-pelvic pain/penetration disorder), treated with pelvic floor therapy, dilators and cognitive behavioral approaches."
+  },
+  {
+   "id": "q_c14fb4df",
+   "topics": [
+    "Female Sexual Dysfunction"
+   ],
+   "q": "A 35-year-old woman taking sertraline for depression reports new anorgasmia. Her depression is well controlled. What is the best management?",
+   "options": {
+    "A": "Add a benzodiazepine",
+    "B": "Switch to bupropion",
+    "C": "Increase the sertraline dose",
+    "D": "Switch to paroxetine"
+   },
+   "correct": "B",
+   "explanation": "SSRIs commonly cause sexual dysfunction. Switching to bupropion, which lacks serotonergic sexual side effects, is a standard strategy. Paroxetine has a particularly high risk."
+  },
+  {
+   "id": "q_9ebc70f7",
+   "topics": [
+    "Female Sexual Dysfunction"
+   ],
+   "q": "A 29-year-old woman has never been able to achieve orgasm despite adequate stimulation. She takes no medications and her exam is normal. What is the most appropriate initial management?",
+   "options": {
+    "A": "Sildenafil",
+    "B": "Estrogen cream",
+    "C": "Testosterone supplementation",
+    "D": "Sex therapy with education and directed masturbation"
+   },
+   "correct": "D",
+   "explanation": "Primary anorgasmia is first treated with sex therapy, education and directed self-stimulation. Hormonal and PDE5 therapies lack proven benefit."
+  }
+ ]
+}

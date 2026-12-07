@@ -1,0 +1,691 @@
+[
+ {
+  "specialty": "Microbiology",
+  "topic": "Norovirus: Cruise Ship Outbreaks & Vomiting",
+  "q": "Forty passengers on a cruise ship develop abrupt-onset vomiting, watery nonbloody diarrhea, abdominal cramps, and low-grade fever 36 hours after boarding. Symptoms resolve within 2 days. Stool cultures are negative. Which is the most likely causative agent?",
+  "options": {
+   "A": "Staphylococcus aureus enterotoxin",
+   "B": "Norovirus",
+   "C": "Enterotoxigenic Escherichia coli",
+   "D": "Giardia lamblia"
+  },
+  "correct": "B",
+  "explanation": "Norovirus causes explosive outbreaks in closed settings with 12-48 hour incubation and self-limited vomiting and diarrhea. S. aureus preformed toxin causes vomiting within 1-6 hours without fever or prolonged course."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Norovirus: Cruise Ship Outbreaks & Vomiting",
+  "q": "During a norovirus outbreak on a cruise ship, which infection-control measure is most effective at limiting spread?",
+  "options": {
+   "A": "Alcohol-based hand sanitizer alone",
+   "B": "Prophylactic ciprofloxacin for all passengers",
+   "C": "Vaccination of passengers with the norovirus vaccine",
+   "D": "Handwashing with soap and water and surface cleaning with chlorine-based agents"
+  },
+  "correct": "D",
+  "explanation": "Norovirus is a nonenveloped virus that resists alcohol, so soap-and-water handwashing and chlorine disinfection are key. Antibiotics do not work against viruses and no norovirus vaccine is currently licensed."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Norovirus: Cruise Ship Outbreaks & Vomiting",
+  "q": "Which of the following best describes the virus that causes outbreaks of acute gastroenteritis on cruise ships?",
+  "options": {
+   "A": "Nonenveloped, positive-sense single-stranded RNA virus (Caliciviridae)",
+   "B": "Enveloped, negative-sense single-stranded RNA virus",
+   "C": "Nonenveloped, segmented double-stranded RNA virus",
+   "D": "Enveloped, double-stranded DNA virus"
+  },
+  "correct": "A",
+  "explanation": "Norovirus is a calicivirus with a nonenveloped +ssRNA genome. The segmented dsRNA genome describes rotavirus, a different gastroenteritis virus."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rotavirus: Leading Cause of Pediatric Diarrhea",
+  "q": "A 9-month-old unvaccinated boy in daycare presents in winter with 2 days of vomiting followed by profuse watery diarrhea and fever. He has dry mucous membranes. Stool has no blood or leukocytes. What is the primary mechanism of the diarrhea?",
+  "options": {
+   "A": "Enterotoxin-mediated activation of adenylate cyclase",
+   "B": "Invasion and ulceration of colonic mucosa",
+   "C": "Destruction of villus tip enterocytes causing malabsorption and osmotic diarrhea",
+   "D": "Shiga toxin-mediated inhibition of the 60S ribosome"
+  },
+  "correct": "C",
+  "explanation": "Rotavirus infects mature small-intestine enterocytes, causing villous blunting, malabsorption of disaccharides, and osmotic diarrhea. Toxin-mediated or invasive mechanisms would suggest cholera/ETEC or Shigella."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rotavirus: Leading Cause of Pediatric Diarrhea",
+  "q": "Live oral rotavirus vaccines have been associated with a small increased risk of which adverse event?",
+  "options": {
+   "A": "Intussusception",
+   "B": "Guillain-Barre syndrome",
+   "C": "Reye syndrome",
+   "D": "Bell palsy"
+  },
+  "correct": "A",
+  "explanation": "Oral rotavirus vaccines carry a small risk of intussusception, usually in the first week after the first or second dose. Guillain-Barre is linked to influenza vaccine and Reye syndrome to aspirin."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rotavirus: Leading Cause of Pediatric Diarrhea",
+  "q": "An 11-month-old with rotavirus gastroenteritis has mild to moderate dehydration, is alert, and is tolerating small sips. What is the most appropriate management?",
+  "options": {
+   "A": "Ciprofloxacin",
+   "B": "Loperamide",
+   "C": "Intravenous ceftriaxone",
+   "D": "Oral rehydration solution"
+  },
+  "correct": "D",
+  "explanation": "Rotavirus diarrhea is viral and self-limited, so treatment is rehydration, with oral solution first-line for mild-moderate dehydration. Antibiotics are ineffective and antimotility agents are avoided in young children."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Human Papillomavirus (HPV): Warts, Cervical Cancer & Vaccines",
+  "q": "A 24-year-old woman has multiple soft, flesh-colored, cauliflower-like papules on the vulva that turn white after application of acetic acid. Which HPV types most commonly cause these lesions?",
+  "options": {
+   "A": "16 and 18",
+   "B": "6 and 11",
+   "C": "1 and 2",
+   "D": "31 and 33"
+  },
+  "correct": "B",
+  "explanation": "Condylomata acuminata are caused by low-risk HPV types 6 and 11. Types 16 and 18 are high-risk types that cause cervical cancer; types 1 and 2 cause common skin and plantar warts."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Human Papillomavirus (HPV): Warts, Cervical Cancer & Vaccines",
+  "q": "Which mechanism explains the oncogenic potential of high-risk HPV types in cervical carcinoma?",
+  "options": {
+   "A": "E6 promotes degradation of p53 and E7 inactivates Rb",
+   "B": "E6 inactivates Rb and E7 promotes degradation of p53",
+   "C": "E6 inhibits BCL-2 and E7 activates MYC",
+   "D": "E6 inhibits BRCA1 and E7 activates EGFR"
+  },
+  "correct": "A",
+  "explanation": "HPV E6 binds p53 and E7 binds Rb, removing cell-cycle and apoptosis control. The reversed assignment is a common error."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Human Papillomavirus (HPV): Warts, Cervical Cancer & Vaccines",
+  "q": "A parent asks about the HPV vaccine for her 11-year-old daughter. Which statement about the vaccine is correct?",
+  "options": {
+   "A": "It is a live attenuated virus vaccine",
+   "B": "It contains the E6 and E7 oncoproteins",
+   "C": "It contains virus-like particles made of recombinant L1 major capsid protein",
+   "D": "It is made of inactivated whole virions"
+  },
+  "correct": "C",
+  "explanation": "The HPV vaccines are noninfectious VLPs of recombinant L1 capsid protein, so they cannot cause infection. They prevent infection with covered types but do not treat existing disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rabies Virus: Transmission, Negri Bodies & Post-Exposure Prophylaxis",
+  "q": "A 45-year-old man dies 3 days after developing agitation, hydrophobia, and pharyngeal spasms. He had a bat bite 6 weeks ago that he ignored. Which finding is expected on brain autopsy?",
+  "options": {
+   "A": "Intranuclear Cowdry A inclusions in temporal lobe neurons",
+   "B": "Intranuclear owl's-eye inclusions in neurons and glia",
+   "C": "Spongiform vacuolation without inflammation",
+   "D": "Eosinophilic cytoplasmic inclusions in hippocampal and cerebellar Purkinje neurons"
+  },
+  "correct": "D",
+  "explanation": "Negri bodies are eosinophilic cytoplasmic inclusions pathognomonic of rabies. Cowdry A bodies suggest HSV, owl's-eye inclusions CMV, and spongiform change prion disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rabies Virus: Transmission, Negri Bodies & Post-Exposure Prophylaxis",
+  "q": "A 30-year-old unvaccinated man is bitten on the arm by a stray dog that escaped and cannot be located. The wound is thoroughly washed with soap and water. What is the most appropriate next step?",
+  "options": {
+   "A": "Rabies vaccine series alone",
+   "B": "Rabies immune globulin infiltrated around the wound plus rabies vaccine series",
+   "C": "Observe the patient for 10 days",
+   "D": "Wound suturing and oral amoxicillin-clavulanate only"
+  },
+  "correct": "B",
+  "explanation": "An unobservable animal bite in an unvaccinated patient requires both passive immunization (RIG at the wound) and active immunization. Ten-day observation applies only to healthy dogs, cats, and ferrets that can be watched."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rabies Virus: Transmission, Negri Bodies & Post-Exposure Prophylaxis",
+  "q": "After a bite from a rabid animal, how does rabies virus reach the central nervous system?",
+  "options": {
+   "A": "Direct hematogenous spread across the blood-brain barrier",
+   "B": "Anterograde transport from the olfactory epithelium",
+   "C": "Retrograde axonal transport along peripheral nerves",
+   "D": "Transport within infected circulating monocytes"
+  },
+  "correct": "C",
+  "explanation": "The virus replicates locally in muscle, enters peripheral nerves, and travels by retrograde axonal transport to the CNS, explaining the long and variable incubation period. Hematogenous spread is not the main route."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Arboviruses: Dengue, Zika, West Nile, Chikungunya, Yellow Fever",
+  "q": "A 7-year-old child living in a dengue-endemic area was infected 2 years ago. Now he has a second dengue infection with fever, hemorrhagic manifestations, plasma leakage, and hypotension. Which mechanism best explains the severe disease?",
+  "options": {
+   "A": "Antibody-dependent enhancement from non-neutralizing antibodies to a different serotype",
+   "B": "Superantigen-mediated T-cell activation",
+   "C": "Direct viral cytolysis of hepatocytes",
+   "D": "Reassortment of the viral genome"
+  },
+  "correct": "A",
+  "explanation": "Preexisting heterotypic antibodies bind the new serotype without neutralizing, enhancing uptake into Fc-receptor bearing cells and increasing viral load and cytokine release. Severe dengue occurs more often with secondary infection."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Arboviruses: Dengue, Zika, West Nile, Chikungunya, Yellow Fever",
+  "q": "A 75-year-old man in August presents with fever, headache, and acute asymmetric flaccid weakness of the left leg. CSF shows lymphocytic pleocytosis. Dead crows were found in his neighborhood. Which is the most likely cause?",
+  "options": {
+   "A": "Rabies virus",
+   "B": "Dengue virus",
+   "C": "West Nile virus",
+   "D": "Chikungunya virus"
+  },
+  "correct": "C",
+  "explanation": "West Nile virus is transmitted by Culex mosquitoes from birds and causes neuroinvasive disease including acute flaccid paralysis in older adults, with summer-fall seasonality. Dengue and chikungunya do not typically cause flaccid paralysis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Arboviruses: Dengue, Zika, West Nile, Chikungunya, Yellow Fever",
+  "q": "A pregnant woman returns from Brazil after a febrile illness with rash, conjunctivitis, and arthralgia. Her infant is later found to have microcephaly and intracranial calcifications. Which virus is the most likely cause?",
+  "options": {
+   "A": "Chikungunya virus",
+   "B": "Yellow fever virus",
+   "C": "Dengue virus",
+   "D": "Zika virus"
+  },
+  "correct": "D",
+  "explanation": "Zika, an Aedes-transmitted flavivirus, causes congenital Zika syndrome with microcephaly and brain calcifications. Chikungunya is dominated by severe arthralgia and the others are not associated with this fetal syndrome."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Ebola Virus Disease: Filovirus, Hemorrhagic Fever",
+  "q": "A 34-year-old man returns from West Africa after attending a funeral and develops fever, vomiting, diarrhea, and epistaxis. Electron microscopy of his blood shows long filamentous 'shepherd's crook' virions. Which virus is responsible?",
+  "options": {
+   "A": "Lassa virus",
+   "B": "Ebola virus",
+   "C": "Hantavirus",
+   "D": "Rabies virus"
+  },
+  "correct": "B",
+  "explanation": "Ebola is a filovirus with filamentous enveloped negative-sense RNA virions and is transmitted by contact with body fluids, including from corpses. Lassa and hantavirus are spherical and rabies is bullet-shaped."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Ebola Virus Disease: Filovirus, Hemorrhagic Fever",
+  "q": "A patient with fever, vomiting, and bleeding gums who returned from an Ebola-affected region presents to the emergency department. What is the most appropriate immediate step?",
+  "options": {
+   "A": "Isolate the patient with full personal protective equipment and notify public health authorities",
+   "B": "Place the patient in the waiting room and obtain blood cultures",
+   "C": "Start oral ribavirin and discharge with home isolation",
+   "D": "Perform lumbar puncture before any isolation measures"
+  },
+  "correct": "A",
+  "explanation": "Suspected Ebola requires immediate isolation, appropriate PPE, and notification of public health. Ribavirin has no proven benefit for filoviruses."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Ebola Virus Disease: Filovirus, Hemorrhagic Fever",
+  "q": "Which therapy has been shown to reduce mortality in confirmed Zaire ebolavirus disease?",
+  "options": {
+   "A": "Oral ribavirin",
+   "B": "Oseltamivir",
+   "C": "Monoclonal antibodies targeting the viral glycoprotein",
+   "D": "Intravenous acyclovir"
+  },
+  "correct": "C",
+  "explanation": "Anti-glycoprotein monoclonal antibodies (e.g., ansuvimab, atoltivimab-maftivimab-odesivimab) reduce mortality in Zaire ebolavirus infection, alongside supportive care. Ribavirin, oseltamivir, and acyclovir lack activity."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Candida species: Thrush, Vaginitis & Invasive Candidiasis",
+  "q": "A 55-year-old man using inhaled fluticasone for asthma has white plaques on the tongue and buccal mucosa that scrape off, leaving a red base. A KOH preparation of the scraping would most likely show which finding?",
+  "options": {
+   "A": "Broad-based budding yeast",
+   "B": "Septate hyphae branching at acute angles",
+   "C": "Narrow-based budding encapsulated yeast",
+   "D": "Budding yeast with pseudohyphae"
+  },
+  "correct": "D",
+  "explanation": "Oral thrush is caused by Candida albicans, seen as budding yeast and pseudohyphae. Inhaled steroids predispose to it. Acute-angle septate hyphae indicate Aspergillus."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Candida species: Thrush, Vaginitis & Invasive Candidiasis",
+  "q": "A 28-year-old woman recently treated with antibiotics has vulvar pruritus and thick white 'cottage cheese' discharge. Vaginal pH is 4.2. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral fluconazole",
+   "B": "Oral metronidazole",
+   "C": "Oral azithromycin",
+   "D": "Topical clindamycin cream"
+  },
+  "correct": "A",
+  "explanation": "Normal pH with curdy discharge and pruritus indicates vulvovaginal candidiasis, treated with single-dose oral fluconazole or topical azoles. Metronidazole and clindamycin treat bacterial vaginosis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Candida species: Thrush, Vaginitis & Invasive Candidiasis",
+  "q": "A 58-year-old man in the ICU with a central venous catheter and total parenteral nutrition has persistent fever despite broad-spectrum antibiotics. Blood cultures grow yeast. Which is the most appropriate initial therapy?",
+  "options": {
+   "A": "Oral terbinafine",
+   "B": "Micafungin and removal of the central line",
+   "C": "Oral griseofulvin",
+   "D": "Oral nystatin suspension"
+  },
+  "correct": "B",
+  "explanation": "Candidemia is treated with an echinocandin and catheter removal. Terbinafine and griseofulvin are for dermatophytes and nystatin is not absorbed, so it is only for mucosal disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Aspergillus species: Allergic, Invasive & Aspergilloma Forms",
+  "q": "A 30-year-old man with asthma has recurrent wheezing, productive cough with brown mucus plugs, peripheral eosinophilia, markedly elevated serum IgE, and central bronchiectasis. What is the best initial treatment?",
+  "options": {
+   "A": "Intravenous amphotericin B",
+   "B": "Lobectomy",
+   "C": "Oral glucocorticoids",
+   "D": "Oral fluconazole"
+  },
+  "correct": "C",
+  "explanation": "This is allergic bronchopulmonary aspergillosis, a type I and III hypersensitivity reaction treated with glucocorticoids, with itraconazole sometimes added. It is not tissue invasion, so amphotericin or surgery is not needed."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Aspergillus species: Allergic, Invasive & Aspergilloma Forms",
+  "q": "A 60-year-old man with a prior tuberculous cavity has recurrent hemoptysis. Chest CT shows a mobile rounded mass within the cavity with an air crescent. What is the most likely diagnosis?",
+  "options": {
+   "A": "Reactivation pulmonary tuberculosis",
+   "B": "Squamous cell carcinoma of the lung",
+   "C": "Anaerobic lung abscess",
+   "D": "Aspergilloma"
+  },
+  "correct": "D",
+  "explanation": "A fungus ball (aspergilloma) colonizes preexisting cavities and appears as a mobile mass with an air crescent, causing hemoptysis. TB reactivation would show new infiltrates, not a mobile intracavitary ball."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Aspergillus species: Allergic, Invasive & Aspergilloma Forms",
+  "q": "A 45-year-old man with AML and prolonged neutropenia has fever unresponsive to antibiotics. CT shows nodules with a halo sign and serum galactomannan is positive. Which is the best treatment?",
+  "options": {
+   "A": "Voriconazole",
+   "B": "Fluconazole",
+   "C": "Flucytosine",
+   "D": "Terbinafine"
+  },
+  "correct": "A",
+  "explanation": "This is invasive aspergillosis with acute-angle septate hyphae invading vessels, treated with voriconazole. Fluconazole has no activity against Aspergillus."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Histoplasma capsulatum: Ohio/Mississippi Valley Endemic",
+  "q": "A 38-year-old man who cleaned a bat-infested cave in Ohio has fever, cough, and hilar lymphadenopathy. Lymph node biopsy would most likely show which finding?",
+  "options": {
+   "A": "Large spherules filled with endospores",
+   "B": "Small oval yeast within macrophages",
+   "C": "Broad-based budding yeast with thick wall",
+   "D": "Pseudohyphae and budding yeast"
+  },
+  "correct": "B",
+  "explanation": "Histoplasma capsulatum appears as tiny intracellular yeast in macrophages after inhalation of spores from bird or bat droppings. Spherules indicate Coccidioides and broad-based budding indicates Blastomyces."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Histoplasma capsulatum: Ohio/Mississippi Valley Endemic",
+  "q": "A 35-year-old man with HIV (CD4 count 40/mm3) from Mississippi has fever, weight loss, pancytopenia, hepatosplenomegaly, and oral ulcers. Which is the best rapid diagnostic test?",
+  "options": {
+   "A": "Serum cryptococcal antigen",
+   "B": "Urine Legionella antigen",
+   "C": "Serum Coccidioides complement fixation",
+   "D": "Urine Histoplasma antigen"
+  },
+  "correct": "D",
+  "explanation": "Disseminated histoplasmosis in AIDS is rapidly diagnosed by Histoplasma antigen detection in urine or serum. Cryptococcal antigen would diagnose cryptococcosis, which does not typically present this way."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Histoplasma capsulatum: Ohio/Mississippi Valley Endemic",
+  "q": "A patient with HIV and severe disseminated histoplasmosis requiring hospitalization needs initial therapy. Which is most appropriate?",
+  "options": {
+   "A": "Liposomal amphotericin B followed by itraconazole",
+   "B": "Fluconazole alone",
+   "C": "Caspofungin alone",
+   "D": "Trimethoprim-sulfamethoxazole"
+  },
+  "correct": "A",
+  "explanation": "Moderately severe to severe disseminated histoplasmosis is treated with liposomal amphotericin B induction followed by itraconazole step-down. Fluconazole and echinocandins are inferior."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Blastomyces dermatitidis: Broad-Based Budding Yeast",
+  "q": "A 40-year-old hunter from Wisconsin has chronic pneumonia and verrucous skin lesions on the face. Biopsy shows broad-based budding yeast with a thick double-contour wall. What is the diagnosis?",
+  "options": {
+   "A": "Histoplasmosis",
+   "B": "Coccidioidomycosis",
+   "C": "Blastomycosis",
+   "D": "Sporotrichosis"
+  },
+  "correct": "C",
+  "explanation": "Broad-based budding yeast in the Ohio and Mississippi river valleys and Great Lakes region is Blastomyces dermatitidis. Histoplasma is small and intracellular, and Coccidioides forms spherules."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Blastomyces dermatitidis: Broad-Based Budding Yeast",
+  "q": "A 50-year-old immunocompetent man has mild to moderate pulmonary blastomycosis. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral nystatin",
+   "B": "Itraconazole",
+   "C": "Oral griseofulvin",
+   "D": "Caspofungin"
+  },
+  "correct": "B",
+  "explanation": "Mild to moderate blastomycosis is treated with itraconazole for 6-12 months, while severe disease needs amphotericin B first. Nystatin and griseofulvin lack systemic activity against this fungus."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Blastomyces dermatitidis: Broad-Based Budding Yeast",
+  "q": "After the lungs, which site is most commonly involved in disseminated blastomycosis?",
+  "options": {
+   "A": "Adrenal glands",
+   "B": "Retina",
+   "C": "Parotid gland",
+   "D": "Skin"
+  },
+  "correct": "D",
+  "explanation": "Skin lesions (verrucous or ulcerative) are the most common extrapulmonary manifestation, followed by bone and the genitourinary tract. Adrenal involvement is more typical of histoplasmosis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coccidioides immitis: Spherules in Soil, San Joaquin Valley Fever",
+  "q": "A farm worker from California's San Joaquin Valley has fever, cough, arthralgias, and erythema nodosum. A sputum specimen would most likely show which finding?",
+  "options": {
+   "A": "Large spherules containing endospores",
+   "B": "Small intracellular yeast in macrophages",
+   "C": "Broad-based budding yeast",
+   "D": "Budding yeast with pseudohyphae"
+  },
+  "correct": "A",
+  "explanation": "Coccidioides immitis forms spherules with endospores in tissue and causes 'valley fever' with erythema nodosum. Small intracellular yeast describes Histoplasma."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coccidioides immitis: Spherules in Soil, San Joaquin Valley Fever",
+  "q": "A 32-year-old man in Arizona with disseminated coccidioidomycosis develops headache, fever, and a lymphocytic CSF pleocytosis with low glucose. Which is the preferred treatment?",
+  "options": {
+   "A": "Caspofungin",
+   "B": "Oral terbinafine",
+   "C": "Fluconazole",
+   "D": "Ceftriaxone"
+  },
+  "correct": "C",
+  "explanation": "Coccidioidal meningitis is treated with high-dose fluconazole, usually lifelong because relapse is common. Echinocandins and terbinafine lack reliable CNS activity."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coccidioides immitis: Spherules in Soil, San Joaquin Valley Fever",
+  "q": "In the soil of the southwestern United States, which form of Coccidioides is infectious to humans when inhaled?",
+  "options": {
+   "A": "Spherules",
+   "B": "Arthroconidia",
+   "C": "Endospores",
+   "D": "Narrow-based budding yeast"
+  },
+  "correct": "B",
+  "explanation": "Soil mold fragments into airborne arthroconidia, which convert to spherules in the lung. Spherules and endospores are tissue forms, not the inhaled infectious form."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Pneumocystis jirovecii: PCP in HIV (CD4 <200)",
+  "q": "A 35-year-old man with HIV (CD4 count 80/mm3) not on prophylaxis has 3 weeks of dry cough and exertional dyspnea. SpO2 is 86%, LDH is elevated, and chest X-ray shows bilateral interstitial infiltrates. What is the best next diagnostic step?",
+  "options": {
+   "A": "Bronchoalveolar lavage with silver stain or immunofluorescence",
+   "B": "Serum cryptococcal antigen",
+   "C": "Urine Legionella antigen",
+   "D": "Blood cultures for fungi"
+  },
+  "correct": "A",
+  "explanation": "This presentation suggests Pneumocystis pneumonia, confirmed by identifying the organism in BAL or induced sputum with silver stain, immunofluorescence, or PCR."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Pneumocystis jirovecii: PCP in HIV (CD4 <200)",
+  "q": "A patient with HIV and PCP is started on trimethoprim-sulfamethoxazole. Room-air PaO2 is 55 mm Hg. Which adjunctive therapy reduces mortality?",
+  "options": {
+   "A": "Fluconazole",
+   "B": "Inhaled pentamidine",
+   "C": "Azithromycin",
+   "D": "Prednisone"
+  },
+  "correct": "D",
+  "explanation": "Adjunctive corticosteroids reduce respiratory failure and mortality when PaO2 is below 70 mm Hg or the A-a gradient is 35 or more. Fluconazole and azithromycin do not treat PCP."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Pneumocystis jirovecii: PCP in HIV (CD4 <200)",
+  "q": "A 40-year-old man with HIV has a CD4 count of 150/mm3 and no prior opportunistic infections. Which prophylaxis is indicated?",
+  "options": {
+   "A": "Fluconazole",
+   "B": "Trimethoprim-sulfamethoxazole",
+   "C": "Azithromycin",
+   "D": "Isoniazid"
+  },
+  "correct": "B",
+  "explanation": "PCP prophylaxis with TMP-SMX is indicated when CD4 count is below 200/mm3. Fluconazole and isoniazid are not standard prophylaxis here."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Dermatophytes: Tinea Infections (Corporis, Pedis, Capitis, Unguium)",
+  "q": "A wrestler has an annular scaly erythematous plaque with central clearing on his shoulder. A KOH preparation of skin scrapings would most likely show which finding?",
+  "options": {
+   "A": "Budding yeast with pseudohyphae",
+   "B": "Short hyphae and yeast ('spaghetti and meatballs')",
+   "C": "Branching septate hyphae",
+   "D": "Broad-based budding yeast"
+  },
+  "correct": "C",
+  "explanation": "Tinea corporis (ringworm) shows septate hyphae in keratinized skin on KOH. Spaghetti and meatballs is Malassezia, which causes tinea versicolor."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Dermatophytes: Tinea Infections (Corporis, Pedis, Capitis, Unguium)",
+  "q": "A 60-year-old man has thickened, yellow, brittle toenails with subungual debris. Nail clippings show hyphae. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral terbinafine",
+   "B": "Topical nystatin",
+   "C": "Selenium sulfide shampoo",
+   "D": "Topical clotrimazole cream alone"
+  },
+  "correct": "A",
+  "explanation": "Onychomycosis (tinea unguium) requires systemic therapy, typically oral terbinafine, because topical agents penetrate the nail poorly. Nystatin is active only against Candida."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Dermatophytes: Tinea Infections (Corporis, Pedis, Capitis, Unguium)",
+  "q": "A 6-year-old boy has scaly patches of hair loss with broken hairs and posterior cervical lymphadenopathy. Which treatment is most appropriate?",
+  "options": {
+   "A": "Topical clotrimazole cream",
+   "B": "Oral nystatin",
+   "C": "Topical selenium sulfide alone",
+   "D": "Oral griseofulvin"
+  },
+  "correct": "D",
+  "explanation": "Tinea capitis involves the hair shaft and needs oral antifungal therapy such as griseofulvin. Topical agents do not penetrate the hair follicle."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Plasmodium species: Malaria Life Cycle, Species Differences & Treatment",
+  "q": "A traveler returns from sub-Saharan Africa with fever, rigors, and hemolytic anemia. A blood smear shows multiple ring forms within single red cells, some cells with several parasites, and banana-shaped gametocytes. Which is the infecting species?",
+  "options": {
+   "A": "Plasmodium vivax",
+   "B": "Plasmodium falciparum",
+   "C": "Plasmodium malariae",
+   "D": "Plasmodium ovale"
+  },
+  "correct": "B",
+  "explanation": "Multiple rings per RBC and crescent-shaped gametocytes are characteristic of P. falciparum, which infects RBCs of all ages and causes high parasitemia."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Plasmodium species: Malaria Life Cycle, Species Differences & Treatment",
+  "q": "A 22-year-old woman returns from Nigeria with fever, confusion, and 8% parasitemia of P. falciparum, with lactate elevation. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral chloroquine",
+   "B": "Oral atovaquone-proguanil",
+   "C": "Intravenous artesunate",
+   "D": "Intravenous ceftriaxone"
+  },
+  "correct": "C",
+  "explanation": "Severe malaria is treated with IV artesunate. Chloroquine resistance is widespread in P. falciparum, and oral drugs are inadequate for severe disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Plasmodium species: Malaria Life Cycle, Species Differences & Treatment",
+  "q": "A man treated with chloroquine for P. vivax malaria in India has a relapse 4 months later. Which drug eradicates the dormant liver stage and requires G6PD testing before use?",
+  "options": {
+   "A": "Primaquine",
+   "B": "Chloroquine",
+   "C": "Atovaquone-proguanil",
+   "D": "Doxycycline"
+  },
+  "correct": "A",
+  "explanation": "P. vivax and P. ovale form hypnozoites in the liver, which are eradicated by primaquine. It can cause hemolysis in G6PD deficiency, so test first."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Toxoplasma gondii: Brain Abscess in HIV & Congenital Infection",
+  "q": "A 32-year-old man with HIV (CD4 count 50/mm3) has headache, left hemiparesis, and seizures. MRI shows multiple ring-enhancing lesions, and Toxoplasma IgG is positive. What is the best next step?",
+  "options": {
+   "A": "Stereotactic brain biopsy",
+   "B": "Whole-brain radiation therapy",
+   "C": "Intravenous amphotericin B",
+   "D": "Empiric pyrimethamine, sulfadiazine, and leucovorin"
+  },
+  "correct": "D",
+  "explanation": "Multiple ring-enhancing lesions with positive Toxoplasma IgG in AIDS are treated empirically, with biopsy reserved for non-response after about 2 weeks."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Toxoplasma gondii: Brain Abscess in HIV & Congenital Infection",
+  "q": "A newborn has hydrocephalus, chorioretinitis, and diffuse intracranial calcifications. The mother gardened and cleaned the cat litter during pregnancy. Which is the most likely cause?",
+  "options": {
+   "A": "Rubella virus",
+   "B": "Toxoplasma gondii",
+   "C": "Treponema pallidum",
+   "D": "Herpes simplex virus"
+  },
+  "correct": "B",
+  "explanation": "Congenital toxoplasmosis presents with hydrocephalus, chorioretinitis, and intracranial calcifications after maternal exposure to cat feces oocysts or undercooked meat."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Toxoplasma gondii: Brain Abscess in HIV & Congenital Infection",
+  "q": "A 38-year-old man with HIV, a CD4 count of 80/mm3, and positive Toxoplasma IgG is asymptomatic. Which prophylaxis is recommended?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Fluconazole",
+   "C": "Trimethoprim-sulfamethoxazole",
+   "D": "Valganciclovir"
+  },
+  "correct": "C",
+  "explanation": "Toxoplasma-seropositive patients with CD4 below 100/mm3 should receive TMP-SMX, which also covers PCP. Azithromycin and fluconazole do not prevent toxoplasmosis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Giardia lamblia: Foul-Smelling Diarrhea & Cyst Form",
+  "q": "A camper who drank untreated stream water has 2 weeks of foul-smelling, greasy diarrhea, bloating, and flatulence. Stool microscopy would show which finding?",
+  "options": {
+   "A": "Pear-shaped binucleate flagellated trophozoites",
+   "B": "Acid-fast oocysts",
+   "C": "Trophozoites with ingested red blood cells",
+   "D": "Rhabditiform larvae"
+  },
+  "correct": "A",
+  "explanation": "Giardia lamblia trophozoites are pear-shaped with two nuclei and four pairs of flagella. Ingested RBCs suggest E. histolytica."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Giardia lamblia: Foul-Smelling Diarrhea & Cyst Form",
+  "q": "Which drug is first-line for giardiasis?",
+  "options": {
+   "A": "Ivermectin",
+   "B": "Praziquantel",
+   "C": "Mebendazole",
+   "D": "Metronidazole"
+  },
+  "correct": "D",
+  "explanation": "Metronidazole (or tinidazole or nitazoxanide) is used for Giardia. Ivermectin, praziquantel, and mebendazole are antihelminthics."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Giardia lamblia: Foul-Smelling Diarrhea & Cyst Form",
+  "q": "A 25-year-old woman with recurrent sinopulmonary infections develops chronic giardiasis. Which underlying immune defect is most likely?",
+  "options": {
+   "A": "Complement C5-C9 deficiency",
+   "B": "Selective IgA deficiency",
+   "C": "Chronic granulomatous disease",
+   "D": "DiGeorge syndrome"
+  },
+  "correct": "B",
+  "explanation": "Secretory IgA protects against Giardia, so IgA deficiency predisposes to persistent infection. C5-C9 deficiency predisposes to Neisseria infections."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Cryptosporidium parvum: Acid-Fast Oocysts & Watery Diarrhea",
+  "q": "A 9-year-old develops profuse watery diarrhea after an outbreak at a community swimming pool despite proper chlorination. Which property of the organism explains the outbreak?",
+  "options": {
+   "A": "Trophozoites survive in chlorinated water",
+   "B": "Hypnozoites persist in the pool",
+   "C": "Oocysts are resistant to chlorine",
+   "D": "Cysts are killed only by ultraviolet light"
+  },
+  "correct": "C",
+  "explanation": "Cryptosporidium oocysts resist standard chlorine levels, making pools and water supplies sources of outbreaks. Hypnozoites are a malaria feature."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Cryptosporidium parvum: Acid-Fast Oocysts & Watery Diarrhea",
+  "q": "A 34-year-old man with HIV (CD4 count 30/mm3) has chronic watery diarrhea and weight loss. Modified acid-fast stain of stool shows 4-6 micrometer oocysts. What is the most important intervention?",
+  "options": {
+   "A": "Metronidazole",
+   "B": "Trimethoprim-sulfamethoxazole",
+   "C": "Ciprofloxacin",
+   "D": "Initiating effective antiretroviral therapy"
+  },
+  "correct": "D",
+  "explanation": "Cryptosporidiosis in AIDS is mainly controlled by immune restoration with ART, as antiparasitic drugs like nitazoxanide have limited efficacy. Metronidazole and TMP-SMX have no activity."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Entamoeba histolytica: Amebic Dysentery & Liver Abscess",
+  "q": "A traveler to Mexico has bloody diarrhea and abdominal pain. Colonoscopic biopsy shows flask-shaped ulcers with trophozoites containing ingested red blood cells. What is the diagnosis?",
+  "options": {
+   "A": "Amebic colitis from Entamoeba histolytica",
+   "B": "Giardiasis",
+   "C": "Cryptosporidiosis",
+   "D": "Shigellosis"
+  },
+  "correct": "A",
+  "explanation": "Flask-shaped colonic ulcers with erythrophagocytic trophozoites are characteristic of E. histolytica. Giardia and Cryptosporidium do not invade colonic mucosa."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Entamoeba histolytica: Amebic Dysentery & Liver Abscess",
+  "q": "A 40-year-old man recently returned from India has fever, right upper quadrant pain, and a solitary right-lobe liver abscess. Aspirate is reddish-brown 'anchovy paste.' Which is the most appropriate initial treatment?",
+  "options": {
+   "A": "Praziquantel",
+   "B": "Metronidazole",
+   "C": "Albendazole",
+   "D": "Ciprofloxacin"
+  },
+  "correct": "B",
+  "explanation": "Amebic liver abscess is treated with metronidazole, which is active against tissue trophozoites. Albendazole treats echinococcal cysts and praziquantel treats flukes."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Entamoeba histolytica: Amebic Dysentery & Liver Abscess",
+  "q": "A patient completes metronidazole for amebic colitis. Which drug should be given afterward to eradicate luminal cysts?",
+  "options": {
+   "A": "Ivermectin",
+   "B": "Praziquantel",
+   "C": "Ceftriaxone",
+   "D": "Paromomycin"
+  },
+  "correct": "D",
+  "explanation": "Metronidazole does not reliably clear luminal cysts, so a luminal amebicide such as paromomycin follows. Ivermectin and praziquantel are antihelminthics."
+ }
+]

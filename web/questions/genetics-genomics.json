@@ -1,0 +1,684 @@
+{
+ "specialty": "Genetics & Genomics",
+ "questions": [
+  {
+   "id": "q_9b398716",
+   "topics": [],
+   "q": "A 32-year-old woman has a family history of BRCA1 mutation (her mother). She tests positive for the same BRCA1 mutation. Approximately what lifetime risk of breast cancer does this confer?",
+   "options": {
+    "A": "15-20% (similar to general population)",
+    "B": "30-40%",
+    "C": "60-80%",
+    "D": "100%"
+   },
+   "correct": "C",
+   "explanation": "BRCA1/2 pathogenic variants: BRCA1 confers ~72% lifetime breast cancer risk (vs ~12% population). BRCA2 ~69%. Risk is not 100% — penetrance is incomplete. Management: enhanced surveillance (annual MRI from age 25), risk-reducing salpingo-oophorectomy (RRSO) by age 40, and discussion of risk-reducing mastectomy. Chemoprevention with tamoxifen reduces risk ~38%."
+  },
+  {
+   "id": "q_40fb866d",
+   "topics": [],
+   "q": "A newborn has hypotonia, poor feeding, small hands and feet, almond-shaped eyes, and hypogonadism. Karyotype is 46,XY. Methylation studies confirm absence of paternal 15q11-13. What is the diagnosis?",
+   "options": {
+    "A": "Down syndrome",
+    "B": "Angelman syndrome",
+    "C": "Prader-Willi syndrome",
+    "D": "Fragile X syndrome"
+   },
+   "correct": "C",
+   "explanation": "Prader-Willi syndrome: loss of paternally expressed genes on 15q11-13 (deletion, maternal uniparental disomy, or imprinting defect). Features: neonatal hypotonia/feeding difficulty → toddler hyperphagia/obesity, intellectual disability, hypogonadism, short stature. Angelman = loss of maternal 15q11-13 = happy demeanour, ataxia, seizures, absent speech."
+  },
+  {
+   "id": "q_75fa1341",
+   "topics": [
+    "Cystic Fibrosis: CFTR Mutations, Classes & Modulator Therapy"
+   ],
+   "q": "A couple has a child with cystic fibrosis (autosomal recessive). Neither parent is affected. Risk to next child?",
+   "options": {
+    "A": "0%",
+    "B": "25%",
+    "C": "50%",
+    "D": "75%"
+   },
+   "correct": "B",
+   "explanation": "Both parents are carriers (Aa × Aa). Punnet square: 25% AA, 50% Aa, 25% aa (affected). Each pregnancy is independent with 25% CF risk.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_d061719c",
+   "topics": [],
+   "q": "A 45-year-old woman has a BRCA2 pathogenic variant. Her 22-year-old daughter asks for testing. Most important counselling principle before testing?",
+   "options": {
+    "A": "Test all first-degree relatives simultaneously",
+    "B": "Ensure informed consent, pre-test counselling about psychological/insurance/family implications, right not to know",
+    "C": "Test immediately — earlier knowledge is always better",
+    "D": "Test only when pregnant"
+   },
+   "correct": "B",
+   "explanation": "Predictive genetic testing for adult-onset conditions requires pre-test genetic counselling. The right NOT to know must be respected. Testing children for adult-onset conditions is deferred until they can consent."
+  },
+  {
+   "id": "q_a7ad2b38",
+   "topics": [],
+   "q": "A 30-year-old man has CTG trinucleotide repeat expansion in DMPK gene (Chr 19q), progressive limb weakness, myotonia, and cataracts. Diagnosis?",
+   "options": {
+    "A": "Duchenne muscular dystrophy",
+    "B": "Myotonic dystrophy type 1 (DM1/Steinert disease)",
+    "C": "Becker muscular dystrophy",
+    "D": "Friedreich's ataxia"
+   },
+   "correct": "B",
+   "explanation": "DM1: autosomal dominant, CTG repeat expansion, DMPK gene. Features: myotonia (grip), distal weakness, cataracts, cardiac conduction defects (ECG mandatory), diabetes. Anticipation: repeat expands each generation."
+  },
+  {
+   "id": "q_c6064209",
+   "topics": [],
+   "q": "A 20-year-old man has marfanoid habitus, DOWNWARD ectopia lentis, high homocysteine, and history of DVT. Diagnosis?",
+   "options": {
+    "A": "Marfan syndrome",
+    "B": "Homocystinuria (CBS deficiency)",
+    "C": "Ehlers-Danlos syndrome",
+    "D": "Loeys-Dietz syndrome"
+   },
+   "correct": "B",
+   "explanation": "Homocystinuria: AR, CBS deficiency. Marfanoid habitus + downward lens dislocation (Marfan = upward) + thromboembolism + intellectual disability. Treatment: pyridoxine (B6) if responsive; methionine-restricted diet + betaine."
+  },
+  {
+   "id": "q_d58700cb",
+   "topics": [],
+   "q": "A 4-year-old boy has coarse facial features, corneal clouding, hepatosplenomegaly, and progressive developmental delay. Urine shows elevated heparan and dermatan sulphate. Diagnosis?",
+   "options": {
+    "A": "Gaucher disease",
+    "B": "Hurler syndrome (MPS I — alpha-L-iduronidase deficiency)",
+    "C": "Niemann-Pick disease",
+    "D": "Phenylketonuria"
+   },
+   "correct": "B",
+   "explanation": "MPS I (Hurler): AR, alpha-L-iduronidase deficiency → GAG accumulation. Features: coarse features, short stature, corneal clouding, hepatosplenomegaly, cardiac, skeletal dysostosis, cognitive decline. Treatment: enzyme replacement therapy + HSCT."
+  },
+  {
+   "id": "q_24004d7d",
+   "topics": [
+    "Lynch Syndrome: MMR Genes, MSI Testing & Surveillance"
+   ],
+   "q": "A 50-year-old woman has colon cancer at 50. Mother and maternal uncle both had colon cancer before 50. Sibling had endometrial cancer at 45. Suggested hereditary syndrome?",
+   "options": {
+    "A": "Familial adenomatous polyposis — APC gene",
+    "B": "Lynch syndrome (HNPCC) — MLH1, MSH2, MSH6, PMS2, or EPCAM",
+    "C": "BRCA2-associated cancer",
+    "D": "Li-Fraumeni syndrome — TP53"
+   },
+   "correct": "B",
+   "explanation": "Lynch syndrome: AD, mismatch repair gene mutations. Amsterdam II criteria met. Lifetime CRC risk 50-80%. Surveillance: colonoscopy every 1-2 years from age 25. IHC/MSI on tumour → if abnormal → germline testing.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_4eb42a0c",
+   "topics": [],
+   "q": "A 30-year-old woman has NF1 (autosomal dominant, Chr 17, NF1 gene). Risk of passing to children?",
+   "options": {
+    "A": "100%",
+    "B": "50% per pregnancy",
+    "C": "25% per pregnancy",
+    "D": "0% if father unaffected"
+   },
+   "correct": "B",
+   "explanation": "NF1 is autosomal dominant — 50% risk per pregnancy. 50% of NF1 cases are de novo mutations. NF1 has near-complete penetrance but highly variable expressivity."
+  },
+  {
+   "id": "q_1af53a07",
+   "topics": [],
+   "q": "A 25-year-old woman is found to have an Xp deletion (46,XX) with very low AMH. Likely diagnosis?",
+   "options": {
+    "A": "Turner syndrome (45,X)",
+    "B": "Premature ovarian insufficiency due to Turner mosaic or Xp deletion",
+    "C": "Androgen insensitivity syndrome",
+    "D": "Swyer syndrome"
+   },
+   "correct": "B",
+   "explanation": "Xp deletions cause premature ovarian insufficiency. ~50% of Turner syndrome is mosaic or has structural X abnormalities. Fertility options: oocyte donation with IVF. Screen for cardiac, renal, and thyroid abnormalities."
+  },
+  {
+   "id": "q_cbc367ec",
+   "topics": [],
+   "q": "A 5-year-old boy is brought to the GP because he cannot keep up at running, has difficulty climbing stairs, and his calves look hypertrophied. CK is 15,000 U/L. Muscle biopsy: absence of dystrophin on immunostaining. Diagnosis?",
+   "options": {
+    "A": "Becker muscular dystrophy",
+    "B": "Duchenne muscular dystrophy (DMD) — frameshift mutation in DMD gene (Xp21), X-linked recessive",
+    "C": "Limb-girdle muscular dystrophy",
+    "D": "Spinal muscular atrophy"
+   },
+   "correct": "B",
+   "explanation": "DMD: most common muscular dystrophy. X-linked recessive (Xp21). Frameshift deletion → absent dystrophin (Becker = in-frame deletion → truncated dystrophin). Features: proximal weakness, Gowers' sign, pseudohypertrophy of calves, CK elevated (often >10,000 U/L). Progression: lose ambulation ~10-12 years, respiratory failure in 20s-30s. Treatment: prednisolone (slows progression), ataluren (for nonsense mutations), exon-skipping therapies (eteplirsen)."
+  },
+  {
+   "id": "q_3ab0f19d",
+   "topics": [],
+   "q": "A 40-year-old man has a family history of sudden cardiac death. His father and paternal uncle both died suddenly at age 42 and 39 respectively. Echo shows asymmetric septal hypertrophy (IVS 22 mm), dynamic LVOT obstruction, and systolic anterior motion of the mitral valve. Diagnosis and gene most commonly affected?",
+   "options": {
+    "A": "DCM — titin (TTN)",
+    "B": "Hypertrophic cardiomyopathy (HCM) — beta-myosin heavy chain (MYH7) or myosin-binding protein C (MYBPC3)",
+    "C": "Arrhythmogenic right ventricular cardiomyopathy — desmoplakin (DSP)",
+    "D": "Marfan syndrome — FBN1"
+   },
+   "correct": "B",
+   "explanation": "HCM: most common inherited heart disease (1:500), autosomal dominant. MYH7 and MYBPC3 mutations account for >50% of cases. Asymmetric septal hypertrophy, LVOT obstruction, SAM of mitral valve, diastolic dysfunction. Most common cause of sudden cardiac death in young athletes. Risk stratification for ICD: sustained VT, family history of SCD, syncope, septal thickness >30 mm, abnormal exercise BP response."
+  },
+  {
+   "id": "q_1861d352",
+   "topics": [
+    "Familial Adenomatous Polyposis (FAP): APC Gene & Prophylactic Colectomy"
+   ],
+   "q": "A 25-year-old man has a positive family history of colon cancer (father at 35, paternal uncle at 38). Colonoscopy reveals hundreds of colorectal polyps throughout his colon. Genetic testing shows an APC gene mutation. Diagnosis and management?",
+   "options": {
+    "A": "Lynch syndrome — surveillance colonoscopy every 1-2 years",
+    "B": "Familial adenomatous polyposis (FAP) — prophylactic colectomy (usually by age 25, or at first polyp development)",
+    "C": "PTEN hamartoma syndrome",
+    "D": "MUTYH-associated polyposis — sulindac"
+   },
+   "correct": "B",
+   "explanation": "FAP: AD, APC gene mutation (chromosome 5q). >100 colorectal adenomas (often thousands). Extracolonic: desmoid tumours, CHRPE (congenital hypertrophy of retinal pigment epithelium), epidermoid cysts, osteomas, upper GI polyps. Without prophylactic colectomy: CRC by age 40 in virtually all. Total/subtotal colectomy is recommended by late teens-20s. Attenuated FAP: fewer polyps, later onset.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_1ce22ea7",
+   "topics": [],
+   "q": "A woman aged 32 has two sons with fragile X syndrome (intellectual disability, macroorchidism, large ears, social anxiety). She is a carrier with a CGG premutation (55-200 repeats) in the FMR1 gene. What is her own risk and her daughters' risk?",
+   "options": {
+    "A": "No risk to herself or daughters",
+    "B": "Premutation carrier risk: FXTAS (fragile X tremor/ataxia syndrome) and FXPOI (premature ovarian insufficiency); daughters: 50% chance of inheriting premutation with risk of expansion to full mutation in her sons",
+    "C": "Full mutation in carrier — same as affected males",
+    "D": "No risk to daughters"
+   },
+   "correct": "B",
+   "explanation": "Fragile X: FMR1 gene, X-linked. Premutation (55-200 CGG repeats): female premutation carriers risk FXPOI (premature ovarian insufficiency, ~20%) and FXTAS in older age (tremor, ataxia, cognitive decline). Full mutation (>200 repeats) in males = fragile X syndrome. Female premutation carriers: 50% risk of passing premutation to each child; premutations can expand to full mutation during maternal meiosis (especially >100 repeats). Daughters who inherit the premutation are also premutation carriers."
+  },
+  {
+   "id": "q_93e5f7ba",
+   "topics": [
+    "Gene Therapy: AAV Vectors, CAR-T & CRISPR Clinical Applications"
+   ],
+   "q": "A 5-year-old boy has proximal muscle weakness, difficulty climbing stairs, hypertrophied calves, and CK of 15,000 U/L. Muscle biopsy shows absent dystrophin on immunostaining. Diagnosis?",
+   "options": {
+    "A": "Becker muscular dystrophy — partial in-frame deletion, truncated dystrophin",
+    "B": "Duchenne muscular dystrophy (DMD) — frameshift deletion in the DMD gene (Xp21), X-linked recessive, absent dystrophin; new treatments include eteplirsen (exon-skipping) and gene therapy trials",
+    "C": "Limb-girdle muscular dystrophy",
+    "D": "Spinal muscular atrophy"
+   },
+   "correct": "B",
+   "explanation": "DMD: most common muscular dystrophy. X-linked recessive, Xp21. Frameshift deletion → absent dystrophin (Becker = in-frame → truncated dystrophin). Features: proximal weakness, Gowers' sign, pseudohypertrophy of calves, cardiomyopathy. Lose ambulation ~10-12 years. Treatment: corticosteroids (deflazacort — slows progression), eteplirsen (exon 51 skipping), gene therapy trials.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_76f6e952",
+   "topics": [
+    "Hereditary Breast & Ovarian Cancer: BRCA1/2, Risk-Reducing Surgery"
+   ],
+   "q": "A 45-year-old woman carries a BRCA2 pathogenic variant and asks about risk reduction options. What should be discussed?",
+   "options": {
+    "A": "No action needed as she is currently healthy",
+    "B": "Annual breast MRI from age 25-30, annual mammography from 40, risk-reducing mastectomy (reduces breast cancer risk by over 90%), risk-reducing bilateral salpingo-oophorectomy (RRSO reduces ovarian cancer risk by 96% and breast cancer risk by 50% if premenopausal), and chemoprevention with tamoxifen or raloxifene",
+    "C": "Only annual CA125 monitoring is needed",
+    "D": "Aspirin alone provides adequate cancer risk reduction"
+   },
+   "correct": "B",
+   "explanation": "BRCA2 pathogenic variant: lifetime breast cancer risk 50-70%, ovarian cancer risk 20-25%. NICE CG164: annual MRI and mammography, risk-reducing surgery options including RRM and RRSO (recommended by 40-45 years for BRCA2). RRSO before menopause reduces breast cancer risk ~50%. HRT after RRSO is acceptable for a few years. Genetic counselling for the whole family.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_e96fe781",
+   "topics": [],
+   "q": "A 30-year-old woman has skin cafe-au-lait macules (8 lesions over 1.5 cm), axillary freckling, and two cutaneous neurofibromas. Diagnosis and gene?",
+   "options": {
+    "A": "Tuberous sclerosis — TSC1 or TSC2 gene",
+    "B": "Neurofibromatosis type 1 (NF1) — NF1 gene (neurofibromin tumour suppressor, chromosome 17q11.2); autosomal dominant with near-complete penetrance but highly variable expressivity",
+    "C": "Neurofibromatosis type 2 — bilateral acoustic neuromas, NF2 gene",
+    "D": "McCune-Albright syndrome — GNAS1 somatic mutation"
+   },
+   "correct": "B",
+   "explanation": "NF1: NIH diagnostic criteria — ≥2 of: ≥6 cafe-au-lait macules, ≥2 neurofibromas or 1 plexiform neurofibroma, axillary or inguinal freckling, Lisch nodules, optic pathway glioma, characteristic bony lesion, affected first-degree relative. Complications: malignant peripheral nerve sheath tumour (MPNST), optic glioma, renal artery stenosis, phaeochromocytoma, scoliosis, cognitive difficulties."
+  },
+  {
+   "id": "q_f71093a9",
+   "topics": [],
+   "q": "A 25-year-old man has marfanoid habitus, downward lens dislocation, high plasma homocysteine, and a history of DVT. Diagnosis?",
+   "options": {
+    "A": "Marfan syndrome — lens dislocates UPWARD, aortic root dilation, no thromboembolism",
+    "B": "Homocystinuria (CBS deficiency, autosomal recessive) — downward lens dislocation, thromboembolism (venous and arterial), marfanoid habitus, intellectual disability",
+    "C": "Ehlers-Danlos syndrome",
+    "D": "Loeys-Dietz syndrome"
+   },
+   "correct": "B",
+   "explanation": "Homocystinuria: AR, cystathionine beta-synthase (CBS) deficiency. Marfanoid habitus + DOWNWARD ectopia lentis (Marfan = upward) + thromboembolism (hyperhomocysteinaemia damages endothelium) + intellectual disability. Treatment: pyridoxine (B6) if responsive; methionine-restricted diet + betaine. Key differential: Marfan syndrome (FBN1 — lens up, aortic root dilation, no thrombotic risk)."
+  },
+  {
+   "id": "q_8e71222d",
+   "topics": [],
+   "q": "A 4-year-old boy has coarse facial features, corneal clouding, hepatosplenomegaly, progressive developmental delay, and elevated urine heparan and dermatan sulphate. Diagnosis?",
+   "options": {
+    "A": "Gaucher disease — glucocerebrosidase deficiency, no corneal clouding",
+    "B": "Hurler syndrome (MPS I, mucopolysaccharidosis type I) — alpha-L-iduronidase deficiency, autosomal recessive; treat with enzyme replacement therapy (laronidase) and HSCT for early severe disease",
+    "C": "Niemann-Pick disease — sphingomyelinase deficiency",
+    "D": "Phenylketonuria — phenylalanine hydroxylase deficiency"
+   },
+   "correct": "B",
+   "explanation": "MPS I (Hurler syndrome): AR, alpha-L-iduronidase deficiency → GAG (heparan and dermatan sulphate) accumulation. Features: coarse facies, short stature, corneal clouding, hepatosplenomegaly, cardiac valvular disease, skeletal dysostosis (gibbus deformity), progressive cognitive decline. Urine MPS screen: elevated dermatan and heparan sulphate. ERT (laronidase) + HSCT in early severe disease."
+  },
+  {
+   "id": "q_dddd11ee",
+   "topics": [],
+   "q": "A 6-month-old girl has progressive hypotonia, absent tendon reflexes, and frog-leg posture. She is alert but has never held her head up. Genetic testing shows homozygous deletion of exons 7 and 8 of the SMN1 gene. Diagnosis and current treatments?",
+   "options": {
+    "A": "Duchenne muscular dystrophy",
+    "B": "Spinal muscular atrophy type 1 (Werdnig-Hoffmann disease) — SMN1 deletion, autosomal recessive; treat with nusinersen (intrathecal antisense oligonucleotide), onasemnogene abeparvovec (gene therapy), or risdiplam (oral)",
+    "C": "Myotonic dystrophy type 1",
+    "D": "Congenital myopathy"
+   },
+   "correct": "B",
+   "explanation": "SMA type 1: SMN1 gene deletion → insufficient SMN protein → lower motor neuron degeneration. Onset <6 months, never achieve sitting, respiratory failure without treatment (median survival 2 years untreated). Treatment revolution: nusinersen (Spinraza), onasemnogene abeparvovec (Zolgensma — single-dose gene replacement), risdiplam (Evrysdi — oral SMN2 splicing modifier). Pre-symptomatic newborn screening treatment dramatically improves outcomes."
+  },
+  {
+   "id": "q_7b1f9f63",
+   "topics": [
+    "Lynch Syndrome: MMR Genes, MSI Testing & Surveillance"
+   ],
+   "q": "A 50-year-old woman has colon cancer at age 50, with a mother and maternal uncle who also had colon cancer before age 50, and a sibling with endometrial cancer at 45. Which hereditary syndrome and gene?",
+   "options": {
+    "A": "Familial adenomatous polyposis — APC gene, hundreds of polyps",
+    "B": "Lynch syndrome (HNPCC) — mismatch repair genes MLH1, MSH2, MSH6, PMS2, or EPCAM; Amsterdam II criteria are met. Screen with IHC and MSI on tumour then germline testing",
+    "C": "BRCA2-associated cancer syndrome",
+    "D": "Li-Fraumeni syndrome — TP53 germline mutation"
+   },
+   "correct": "B",
+   "explanation": "Lynch syndrome: AD, MMR gene mutations (MLH1 and MSH2 most common). Amsterdam II criteria: ≥3 relatives with Lynch-associated cancers (colorectal, endometrial, ovary, stomach, ureter), ≥2 successive generations, ≥1 relative under 50. Lifetime CRC risk 50-80%. Surveillance: colonoscopy every 1-2 years from age 25. Tumour IHC for MMR proteins + MSI testing → if abnormal → germline MMR testing.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_5b70783e",
+   "topics": [],
+   "q": "A 30-year-old woman with a BRCA1 mutation is found to also carry a fragile X premutation (CGG repeats 90). What are the risks of the premutation in females?",
+   "options": {
+    "A": "No risks — the premutation is asymptomatic in all females",
+    "B": "Fragile X tremor and ataxia syndrome (FXTAS) in later life; fragile X-associated premature ovarian insufficiency (FXPOI) in approximately 20%; risk of expansion to full mutation in offspring, especially with higher repeat numbers (over 100)",
+    "C": "Full fragile X syndrome with intellectual disability — same as affected males",
+    "D": "No risk to her own children"
+   },
+   "correct": "B",
+   "explanation": "FMR1 premutation (55-200 CGG repeats) in females: FXPOI (premature ovarian insufficiency, ~20% of female premutation carriers) and FXTAS (tremor, ataxia, cognitive decline in older age). Full mutation (>200 repeats) in males = fragile X syndrome. Premutations can expand to full mutations during maternal meiosis (especially >100 repeats). Daughters inheriting the premutation are also at risk. Pre-conception genetic counselling is essential."
+  },
+  {
+   "id": "q_3b213357",
+   "topics": [
+    "Mendelian Inheritance Patterns: Autosomal Dominant, Recessive, X-linked"
+   ],
+   "q": "A healthy couple has a 5-year-old son with Duchenne muscular dystrophy. His maternal uncle died of the same condition. The mother's creatine kinase is mildly elevated. What is the most likely inheritance pattern?",
+   "options": {
+    "A": "X-linked recessive",
+    "B": "Autosomal dominant",
+    "C": "Mitochondrial",
+    "D": "Autosomal recessive"
+   },
+   "correct": "A",
+   "explanation": "Duchenne is X-linked recessive: affected males, carrier mother, and an affected maternal uncle. Autosomal recessive would not show a maternal-uncle pattern restricted to males, and mitochondrial inheritance would affect both sexes."
+  },
+  {
+   "id": "q_4b724eb9",
+   "topics": [
+    "Mitochondrial Inheritance: Maternal Transmission & Heteroplasmy"
+   ],
+   "q": "A 24-year-old woman has seizures, lactic acidosis and stroke-like episodes. Her mother and maternal aunt have similar milder symptoms; her father is unaffected. Muscle biopsy shows ragged red fibers. Which feature best explains the variable severity among relatives?",
+   "options": {
+    "A": "Incomplete penetrance of a dominant nuclear allele",
+    "B": "Anticipation from trinucleotide expansion",
+    "C": "Heteroplasmy with differing mutant mtDNA loads",
+    "D": "Genomic imprinting"
+   },
+   "correct": "C",
+   "explanation": "Mitochondrial disease (e.g., MELAS) shows maternal transmission with variable severity due to heteroplasmy, where cells carry different proportions of mutant mtDNA. Imprinting and repeat expansion do not produce a strictly maternal pattern with ragged red fibers."
+  },
+  {
+   "id": "q_1a8b922a",
+   "topics": [
+    "Chromosomal Disorders: Trisomy 21, 18, 13, Turner & Klinefelter Syndromes"
+   ],
+   "q": "A 3-day-old neonate has a prominent occiput, clenched hands with overlapping fingers, rocker-bottom feet and a ventricular septal defect. Which karyotype is most likely?",
+   "options": {
+    "A": "47,XX,+13",
+    "B": "47,XX,+21",
+    "C": "47,XX,+18",
+    "D": "45,X"
+   },
+   "correct": "C",
+   "explanation": "Clenched overlapping fingers, rocker-bottom feet, prominent occiput and VSD are typical of trisomy 18 (Edwards syndrome). Trisomy 13 features holoprosencephaly, cleft lip/palate and polydactyly; trisomy 21 features hypotonia and flat facies."
+  },
+  {
+   "id": "q_540e3970",
+   "topics": [
+    "Chromosomal Microarray & Copy Number Variants"
+   ],
+   "q": "A 4-year-old boy has global developmental delay, autism features and dysmorphic facies. Karyotype is normal. What is the best next genetic test?",
+   "options": {
+    "A": "Single-gene sequencing of FMR1 only",
+    "B": "Repeat karyotype with higher band resolution",
+    "C": "Chromosomal microarray",
+    "D": "Mitochondrial DNA sequencing"
+   },
+   "correct": "C",
+   "explanation": "Chromosomal microarray is the recommended first-tier test for unexplained developmental delay, autism or multiple congenital anomalies because it detects submicroscopic copy number variants. A repeat karyotype has lower resolution."
+  },
+  {
+   "id": "q_70892abd",
+   "topics": [
+    "Pedigree Analysis: Risk Calculation & Recurrence Risk"
+   ],
+   "q": "A couple is both known carriers of cystic fibrosis. Their first child is unaffected and not yet tested. What is the probability that this unaffected child is a carrier?",
+   "options": {
+    "A": "1/2",
+    "B": "2/3",
+    "C": "1/4",
+    "D": "3/4"
+   },
+   "correct": "B",
+   "explanation": "Among unaffected offspring of two carriers, the outcomes are 1 homozygous normal and 2 carriers, so the carrier probability is 2/3. 1/2 would apply only if the child's status were not conditioned on being unaffected."
+  },
+  {
+   "id": "q_47c55257",
+   "topics": [
+    "Hardy-Weinberg Equilibrium: Carrier Frequency Calculation"
+   ],
+   "q": "An autosomal recessive disease has an incidence of 1 in 10,000 in a population in Hardy-Weinberg equilibrium. What is the approximate carrier frequency?",
+   "options": {
+    "A": "1 in 50",
+    "B": "1 in 200",
+    "C": "1 in 100",
+    "D": "1 in 10,000"
+   },
+   "correct": "A",
+   "explanation": "q^2 = 1/10,000 so q = 1/100, and carrier frequency 2pq is approximately 2q = 1/50. 1/100 is the allele frequency, not the carrier frequency."
+  },
+  {
+   "id": "q_49cdc9d2",
+   "topics": [
+    "Population Genetics: Founder Effects, Genetic Drift & Consanguinity"
+   ],
+   "q": "A small isolated religious community founded by a few families shows a markedly higher prevalence of an autosomal recessive metabolic disease than the general population. Which mechanism best explains this?",
+   "options": {
+    "A": "Gene flow",
+    "B": "Founder effect",
+    "C": "Balancing selection",
+    "D": "Heterozygote advantage"
+   },
+   "correct": "B",
+   "explanation": "A founder effect occurs when a small group establishes a population and carries a rare allele at high frequency, which becomes common with subsequent isolation and consanguinity. Gene flow would dilute the allele."
+  },
+  {
+   "id": "q_ff35524f",
+   "topics": [
+    "Cancer Genetics: Somatic vs Germline Mutations, Two-Hit Hypothesis"
+   ],
+   "q": "A 2-year-old has a unilateral retinoblastoma with no family history, and genetic testing of blood shows no RB1 mutation. Which explanation is most accurate?",
+   "options": {
+    "A": "A gain-of-function RB1 mutation",
+    "B": "Both RB1 hits occurred somatically in a retinal cell",
+    "C": "A mitochondrial mutation caused the tumor",
+    "D": "A germline RB1 mutation with full penetrance was missed"
+   },
+   "correct": "B",
+   "explanation": "Sporadic unilateral retinoblastoma usually results from two somatic hits in a single retinal cell (Knudson two-hit hypothesis). Germline cases are typically bilateral or multifocal and RB1 is a tumor suppressor, so loss of function is required."
+  },
+  {
+   "id": "q_5b396be0",
+   "topics": [
+    "Hereditary Diffuse Gastric Cancer: CDH1 & Prophylactic Gastrectomy"
+   ],
+   "q": "A 32-year-old woman has a pathogenic CDH1 variant identified after her mother died of diffuse gastric cancer at age 41. Screening endoscopy shows no visible lesions. What is the most appropriate recommendation?",
+   "options": {
+    "A": "Prophylactic total gastrectomy",
+    "B": "Subtotal gastrectomy only if biopsies are positive",
+    "C": "Annual CA 19-9 testing only",
+    "D": "Eradication of H. pylori alone"
+   },
+   "correct": "A",
+   "explanation": "CDH1 carriers have a high lifetime risk of diffuse gastric cancer and endoscopy often misses signet-ring foci, so prophylactic total gastrectomy is recommended, typically in early adulthood. H. pylori eradication does not remove the risk."
+  },
+  {
+   "id": "q_735ca72d",
+   "topics": [
+    "Hereditary Cardiomyopathies: MYBPC3, MYH7 & Genetic Cascade Screening"
+   ],
+   "q": "A 45-year-old man with hypertrophic cardiomyopathy has a pathogenic MYBPC3 variant. His 18-year-old daughter is asymptomatic with a normal echocardiogram. What is the best next step for her?",
+   "options": {
+    "A": "Implantable cardioverter-defibrillator placement",
+    "B": "Targeted testing for the familial variant",
+    "C": "Cardiac MRI with gadolinium only, without genetic testing",
+    "D": "Reassurance and no further testing"
+   },
+   "correct": "B",
+   "explanation": "Cascade screening begins with testing first-degree relatives for the known familial variant; variant-negative relatives need no further surveillance, while carriers need serial clinical screening. An ICD is not indicated without risk markers."
+  },
+  {
+   "id": "q_9a20a02b",
+   "topics": [
+    "Heritable Aortic Disease: FBN1 (Marfan), SMAD3 (Loeys-Dietz), ELN"
+   ],
+   "q": "A 22-year-old tall man with arachnodactyly and ectopia lentis has an aortic root of 4.6 cm. Which gene is most likely mutated?",
+   "options": {
+    "A": "ELN",
+    "B": "COL3A1",
+    "C": "TGFBR2",
+    "D": "FBN1"
+   },
+   "correct": "D",
+   "explanation": "Ectopia lentis with aortic root dilation points to Marfan syndrome caused by FBN1 mutation. Loeys-Dietz (TGFBR/SMAD3) features hypertelorism and bifid uvula with aggressive aneurysms but not typically lens dislocation; COL3A1 causes vascular EDS."
+  },
+  {
+   "id": "q_de04cf6c",
+   "topics": [
+    "Channelopathies: Long QT (SCN5A, KCNQ1), Brugada & CPVT"
+   ],
+   "q": "A 15-year-old girl faints during swimming. ECG shows QTc 520 ms. Her genetic testing is expected to be most commonly positive for a loss-of-function variant in which gene, causing reduced repolarizing current?",
+   "options": {
+    "A": "RYR2",
+    "B": "CASQ2",
+    "C": "SCN5A",
+    "D": "KCNQ1"
+   },
+   "correct": "D",
+   "explanation": "KCNQ1 (LQT1) is the most common cause of long QT syndrome, and swimming is the classic trigger; reduced IKs prolongs repolarization. RYR2 and CASQ2 cause CPVT with a normal baseline QT."
+  },
+  {
+   "id": "q_cc5f9b3d",
+   "topics": [
+    "Neurodegenerative Genetics: APOE4 (Alzheimer's), LRRK2 (Parkinson's), HTT (HD)"
+   ],
+   "q": "A 40-year-old man develops chorea and depression. His father had similar symptoms in his 50s. Genetic testing would show which finding?",
+   "options": {
+    "A": "GAA repeat expansion in FXN",
+    "B": "CAG repeat expansion in HTT",
+    "C": "APOE e4 homozygosity",
+    "D": "CGG repeat expansion in FMR1"
+   },
+   "correct": "B",
+   "explanation": "Huntington disease is an autosomal dominant CAG trinucleotide repeat expansion in HTT, with anticipation especially through paternal transmission. FXN GAA expansion causes Friedreich ataxia."
+  },
+  {
+   "id": "q_7179e5f1",
+   "topics": [
+    "Hemoglobinopathies: HbS, HbE, Alpha & Beta Thalassemia"
+   ],
+   "q": "A 6-year-old boy of Southeast Asian descent has mild microcytic anemia. Hemoglobin electrophoresis in his parent with the same findings shows HbA, HbE and HbF. Which is the most likely diagnosis in the parent?",
+   "options": {
+    "A": "Alpha thalassemia major",
+    "B": "Sickle cell trait",
+    "C": "Hemoglobin C disease",
+    "D": "Hemoglobin E trait"
+   },
+   "correct": "D",
+   "explanation": "HbE results from a beta-globin substitution (codon 26) and is common in Southeast Asia; the trait is mild with microcytosis and an HbE band on electrophoresis. Sickle trait would show HbS."
+  },
+  {
+   "id": "q_563e2949",
+   "topics": [
+    "Pharmacogenomics: CYP2D6, CYP2C19 & TPMT — Clinical Applications"
+   ],
+   "q": "A 7-year-old child with acute lymphoblastic leukemia starts mercaptopurine and develops severe pancytopenia. Which enzyme deficiency most likely explains this?",
+   "options": {
+    "A": "TPMT",
+    "B": "CYP2D6",
+    "C": "G6PD",
+    "D": "CYP2C19"
+   },
+   "correct": "A",
+   "explanation": "TPMT deficiency impairs inactivation of thiopurines, causing excess thioguanine nucleotides and severe myelosuppression; dose reduction is needed in poor metabolizers. CYP2D6 and CYP2C19 affect other drugs."
+  },
+  {
+   "id": "q_e0f3f44c",
+   "topics": [
+    "Next-Generation Sequencing (NGS): WES, WGS & Targeted Panels"
+   ],
+   "q": "A 5-year-old has unexplained epilepsy, developmental regression and no diagnosis after normal MRI and targeted gene panel. The clinician wants the broadest approach that captures coding regions of most genes. Which test is most appropriate?",
+   "options": {
+    "A": "Methylation-specific PCR",
+    "B": "Whole exome sequencing",
+    "C": "FISH for 22q11.2",
+    "D": "Karyotype"
+   },
+   "correct": "B",
+   "explanation": "Whole exome sequencing interrogates the coding regions (about 1-2% of the genome) where most known disease-causing variants occur, appropriate after a nondiagnostic panel. Karyotype and FISH are targeted to large chromosomal abnormalities."
+  },
+  {
+   "id": "q_1f03cf1a",
+   "topics": [
+    "Variant Classification: Pathogenic, Likely Pathogenic, VUS, Benign"
+   ],
+   "q": "A missense variant in a gene is found in a patient. It is absent from population databases, segregates with disease in 3 affected relatives, and functional studies show loss of protein function, but no additional strong evidence is available. How would it most appropriately be classified under ACMG criteria?",
+   "options": {
+    "A": "Benign",
+    "B": "Variant of uncertain significance",
+    "C": "Likely benign",
+    "D": "Likely pathogenic"
+   },
+   "correct": "D",
+   "explanation": "Combined moderate and supporting evidence (absence in controls, segregation, functional impact) reaches likely pathogenic, not a VUS. Benign categories would require high population frequency or contradicting evidence."
+  },
+  {
+   "id": "q_a8062ef4",
+   "topics": [
+    "Incidental Findings & Secondary Findings (ACMG SF List)"
+   ],
+   "q": "A 35-year-old woman undergoes exome sequencing for infertility and a pathogenic BRCA1 variant is identified. This is an unrelated result. According to ACMG recommendations, what should be done?",
+   "options": {
+    "A": "Report it as a secondary finding",
+    "B": "Retest with a different laboratory before telling the patient anything",
+    "C": "Report it only if she has a family history of cancer",
+    "D": "Disregard it because it is unrelated"
+   },
+   "correct": "A",
+   "explanation": "BRCA1/2 are on the ACMG secondary findings list; pathogenic variants in listed genes should be reported regardless of indication, with patient opt-out options per policy. Family history is not required."
+  },
+  {
+   "id": "q_56fa8f1a",
+   "topics": [
+    "Genetic Counseling: Pre & Post-test Counseling Principles"
+   ],
+   "q": "A 30-year-old asymptomatic man asks for predictive testing for Huntington disease because his father was recently diagnosed. Which counseling principle is most important before testing?",
+   "options": {
+    "A": "Test without disclosure of results to him",
+    "B": "Discuss implications and ensure informed, voluntary consent before testing",
+    "C": "Order testing for his 8-year-old daughter at the same time",
+    "D": "Tell his employer about the result"
+   },
+   "correct": "B",
+   "explanation": "Predictive testing for an adult-onset untreatable condition requires pre-test counseling, informed voluntary consent and support, respecting autonomy. Testing minors for adult-onset disease is not recommended, and confidentiality must be protected."
+  },
+  {
+   "id": "q_0d4248fa",
+   "topics": [
+    "Prenatal Genetic Testing: NIPT, Amniocentesis, CVS"
+   ],
+   "q": "A 38-year-old woman at 11 weeks of gestation has a high-risk cell-free DNA screen for trisomy 21. Which is the most appropriate next step?",
+   "options": {
+    "A": "Repeat NIPT in 4 weeks only",
+    "B": "Offer diagnostic testing with CVS or amniocentesis",
+    "C": "No further testing",
+    "D": "Terminate pregnancy based on screening result"
+   },
+   "correct": "B",
+   "explanation": "NIPT is a screening test with false positives; a positive result must be confirmed by invasive diagnostic testing (CVS or amniocentesis) before decisions are made."
+  },
+  {
+   "id": "q_3d8efe2f",
+   "topics": [
+    "Newborn Screening Programs: Tandem Mass Spectrometry & Expanded Panels"
+   ],
+   "q": "A newborn is screened by tandem mass spectrometry, and elevated C8 acylcarnitine is found. Which disorder is most likely?",
+   "options": {
+    "A": "MCAD deficiency",
+    "B": "Congenital hypothyroidism",
+    "C": "Galactosemia",
+    "D": "Phenylketonuria"
+   },
+   "correct": "A",
+   "explanation": "Elevated octanoylcarnitine (C8) on tandem MS indicates medium-chain acyl-CoA dehydrogenase deficiency, a fatty acid oxidation disorder. PKU is detected by elevated phenylalanine and galactosemia by enzyme or galactose assays."
+  },
+  {
+   "id": "q_6c447128",
+   "topics": [
+    "Lysosomal Storage Diseases: Gaucher, Fabry, Pompe & Enzyme Replacement"
+   ],
+   "q": "A 12-year-old boy has episodic burning pain in the hands and feet, hypohidrosis, angiokeratomas and proteinuria. Which enzyme replacement would be appropriate?",
+   "options": {
+    "A": "Agalsidase",
+    "B": "Alglucosidase alfa",
+    "C": "Imiglucerase",
+    "D": "Laronidase"
+   },
+   "correct": "A",
+   "explanation": "Fabry disease (X-linked alpha-galactosidase A deficiency) has this presentation and is treated with agalsidase. Imiglucerase treats Gaucher disease and alglucosidase alfa treats Pompe disease."
+  },
+  {
+   "id": "q_a74710ee",
+   "topics": [
+    "Inborn Errors of Metabolism: Newborn Screening & Dietary Management"
+   ],
+   "q": "A 4-day-old infant has poor feeding, vomiting, lethargy and a maple syrup odor to the urine. Which dietary management is the cornerstone of long-term treatment?",
+   "options": {
+    "A": "Galactose-free formula",
+    "B": "Restriction of branched-chain amino acids",
+    "C": "Fasting avoidance with cornstarch",
+    "D": "Phenylalanine restriction"
+   },
+   "correct": "B",
+   "explanation": "Maple syrup urine disease results from branched-chain alpha-ketoacid dehydrogenase deficiency, so leucine, isoleucine and valine are restricted. Phenylalanine restriction treats PKU and galactose-free formula treats galactosemia."
+  },
+  {
+   "id": "q_c552a724",
+   "topics": [
+    "Connective Tissue Disorders: Marfan, EDS, OI & Pseudoxanthoma Elasticum"
+   ],
+   "q": "A 28-year-old woman has translucent hyperextensible skin, easy bruising and previous uterine rupture. Her mother died of arterial rupture. Which gene is most likely mutated?",
+   "options": {
+    "A": "FBN1",
+    "B": "COL3A1",
+    "C": "ABCC6",
+    "D": "COL1A1"
+   },
+   "correct": "B",
+   "explanation": "Vascular EDS (type IV) from COL3A1 mutations causes thin skin, bruising and arterial or uterine rupture. COL1A1 causes osteogenesis imperfecta and ABCC6 causes pseudoxanthoma elasticum."
+  },
+  {
+   "id": "q_542f2fa3",
+   "topics": [
+    "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis & VHL"
+   ],
+   "q": "A 6-year-old has more than six cafe-au-lait macules, axillary freckling and Lisch nodules. What is the most likely complication?",
+   "options": {
+    "A": "Bilateral vestibular schwannoma",
+    "B": "Retinal hemangioblastoma",
+    "C": "Cardiac rhabdomyoma",
+    "D": "Optic pathway glioma"
+   },
+   "correct": "D",
+   "explanation": "These features indicate NF1 (neurofibromin), with optic pathway gliomas, neurofibromas and pheochromocytoma risk. Bilateral vestibular schwannomas are NF2, rhabdomyomas are tuberous sclerosis and hemangioblastomas are VHL."
+  }
+ ]
+}

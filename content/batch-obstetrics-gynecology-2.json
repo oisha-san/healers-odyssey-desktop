@@ -1,0 +1,600 @@
+[
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placenta Accreta Spectrum: Accreta, Increta & Percreta",
+  "q": "A 36-year-old G4P3 at 32 weeks with three prior cesarean deliveries and a known anterior placenta previa presents with painless vaginal bleeding. Ultrasound shows loss of the retroplacental clear zone and multiple vascular lacunae. What is the most likely diagnosis?",
+  "options": {
+   "A": "Vasa previa",
+   "B": "Placenta accreta spectrum",
+   "C": "Placental abruption",
+   "D": "Uterine rupture"
+  },
+  "correct": "B",
+  "explanation": "Placenta previa overlying a prior cesarean scar plus loss of the clear zone and lacunae indicates placenta accreta spectrum. Abruption presents with painful bleeding and a normal-appearing placental interface."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placenta Accreta Spectrum: Accreta, Increta & Percreta",
+  "q": "A 38-year-old woman with two prior cesarean deliveries has a placenta previa and a prenatal diagnosis of placenta percreta with bladder involvement. Which is the best plan for delivery?",
+  "options": {
+   "A": "Induction of labor at 39 weeks with manual removal of placenta",
+   "B": "Vaginal delivery with oxytocin and uterine massage",
+   "C": "Planned cesarean hysterectomy at 34-36 weeks at a center with multidisciplinary expertise",
+   "D": "Cesarean at 39 weeks with attempted placental removal and uterine-sparing repair"
+  },
+  "correct": "C",
+  "explanation": "Suspected PAS is best managed with scheduled preterm cesarean hysterectomy, leaving the placenta in situ, at a specialized center, typically at 34-36 weeks. Attempting to remove the placenta risks massive hemorrhage."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Placenta Accreta Spectrum: Accreta, Increta & Percreta",
+  "q": "Which of the following is the strongest risk factor for placenta accreta?",
+  "options": {
+   "A": "Advanced paternal age",
+   "B": "Placenta previa with prior cesarean delivery",
+   "C": "Nulliparity",
+   "D": "Gestational diabetes"
+  },
+  "correct": "B",
+  "explanation": "Placenta previa overlying a uterine scar from prior cesareans is the strongest risk factor, since defective decidua basalis allows abnormal villous adherence. Risk rises with the number of prior cesareans."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ectopic Pregnancy: Diagnosis, Medical (Methotrexate) vs Surgical",
+  "q": "A 28-year-old woman with 7 weeks of amenorrhea and mild lower abdominal pain is hemodynamically stable. Beta-hCG is 2,500 mIU/mL, there is no intrauterine pregnancy, and a 2 cm unruptured adnexal mass is seen. She is reliable for follow-up with normal liver and renal function and no fetal cardiac activity. What is the best management?",
+  "options": {
+   "A": "Methotrexate intramuscularly",
+   "B": "Emergency laparotomy with salpingectomy",
+   "C": "Expectant management with weekly CBC",
+   "D": "Dilation and curettage"
+  },
+  "correct": "A",
+  "explanation": "She is stable with an unruptured small mass, no cardiac activity, and a low hCG, making her a good candidate for methotrexate. Surgery is reserved for instability, rupture, or contraindications to methotrexate."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Spontaneous Abortion: Threatened, Inevitable, Incomplete, Complete & Missed",
+  "q": "A 26-year-old woman at 9 weeks has light vaginal bleeding and mild cramping. Speculum exam shows a closed cervical os, and ultrasound shows a viable intrauterine pregnancy with cardiac activity. What is the diagnosis?",
+  "options": {
+   "A": "Threatened abortion",
+   "B": "Inevitable abortion",
+   "C": "Missed abortion",
+   "D": "Complete abortion"
+  },
+  "correct": "A",
+  "explanation": "Bleeding with a closed os and a viable fetus is a threatened abortion. In an inevitable abortion the os is dilated, and in a missed abortion the embryo is nonviable."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Spontaneous Abortion: Threatened, Inevitable, Incomplete, Complete & Missed",
+  "q": "A 31-year-old woman at 10 weeks has heavy vaginal bleeding with passage of some tissue. Exam shows a dilated cervical os with tissue at the os. Ultrasound shows retained products in the uterus. She is hemodynamically stable. What is the diagnosis?",
+  "options": {
+   "A": "Threatened abortion",
+   "B": "Missed abortion",
+   "C": "Incomplete abortion",
+   "D": "Complete abortion"
+  },
+  "correct": "C",
+  "explanation": "Passage of some, but not all, products of conception with an open os and retained tissue is an incomplete abortion. A complete abortion would show an empty uterus with a closed os."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Spontaneous Abortion: Threatened, Inevitable, Incomplete, Complete & Missed",
+  "q": "A 29-year-old woman at 11 weeks by dates has had no bleeding or pain but lost her nausea and breast tenderness. Ultrasound shows a crown-rump length of 8 mm with no cardiac activity and a closed cervical os. What is the diagnosis?",
+  "options": {
+   "A": "Threatened abortion",
+   "B": "Missed abortion",
+   "C": "Inevitable abortion",
+   "D": "Ectopic pregnancy"
+  },
+  "correct": "B",
+  "explanation": "A crown-rump length of 7 mm or more without cardiac activity confirms embryonic demise; with a closed os and no expulsion, this is a missed abortion. Threatened abortion requires a viable fetus."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Recurrent Pregnancy Loss: Evaluation & Causes",
+  "q": "A 34-year-old woman has had three consecutive first-trimester losses. Which initial test best evaluates for a treatable cause that requires anticoagulation therapy?",
+  "options": {
+   "A": "Antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti-beta-2 glycoprotein I)",
+   "B": "Serum progesterone level",
+   "C": "Antinuclear antibody titer alone",
+   "D": "Factor V Leiden genotype only"
+  },
+  "correct": "A",
+  "explanation": "Antiphospholipid syndrome is the most important treatable cause of recurrent loss, managed with low-dose aspirin plus heparin. Progesterone levels are not useful for diagnosing a cause."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Recurrent Pregnancy Loss: Evaluation & Causes",
+  "q": "A couple with recurrent first-trimester losses undergoes karyotyping. What is the most common parental chromosomal abnormality associated with recurrent pregnancy loss?",
+  "options": {
+   "A": "Balanced translocation",
+   "B": "Trisomy 21 mosaicism",
+   "C": "Turner syndrome",
+   "D": "Paracentric inversion"
+  },
+  "correct": "A",
+  "explanation": "Balanced reciprocal or Robertsonian translocations in a parent are the most common parental cause, producing unbalanced gametes. Most sporadic losses are due to fetal aneuploidy, not parental karyotype."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Recurrent Pregnancy Loss: Evaluation & Causes",
+  "q": "A 33-year-old woman has had two second-trimester losses, each preceded by painless cervical dilation and expulsion of a normal fetus. Which is the most appropriate management in her next pregnancy?",
+  "options": {
+   "A": "Low-dose aspirin",
+   "B": "Cervical cerclage",
+   "C": "Prophylactic methotrexate",
+   "D": "Bed rest at 12 weeks"
+  },
+  "correct": "B",
+  "explanation": "Painless second-trimester dilation suggests cervical insufficiency, and history-indicated cerclage at 12-14 weeks is recommended. Aspirin addresses antiphospholipid syndrome, not cervical insufficiency."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Gestational Trophoblastic Disease: Hydatidiform Mole & Choriocarcinoma",
+  "q": "A 24-year-old woman at 10 weeks has vaginal bleeding, hyperemesis, and a uterus larger than dates. Beta-hCG is 250,000 mIU/mL, and ultrasound shows a 'snowstorm' pattern with no fetal parts. What is the most likely karyotype?",
+  "options": {
+   "A": "46,XX of paternal origin",
+   "B": "69,XXY",
+   "C": "46,XY maternal origin",
+   "D": "45,X"
+  },
+  "correct": "A",
+  "explanation": "A complete mole is typically 46,XX with all chromosomes paternal, from fertilization of an empty ovum by a haploid sperm that duplicates. Partial moles are triploid, such as 69,XXY."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Gestational Trophoblastic Disease: Hydatidiform Mole & Choriocarcinoma",
+  "q": "A 27-year-old woman has a suction curettage for a complete hydatidiform mole. What is the best follow-up?",
+  "options": {
+   "A": "Serial beta-hCG levels until normalized, then monitoring, with reliable contraception",
+   "B": "Repeat ultrasound at 6 months only",
+   "C": "Hysterectomy for all patients",
+   "D": "Prophylactic methotrexate for all patients"
+  },
+  "correct": "A",
+  "explanation": "Serial hCG surveillance is needed to detect persistent gestational trophoblastic neoplasia, and pregnancy must be avoided during follow-up to keep hCG interpretable. Prophylactic chemotherapy is not routine."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Gestational Trophoblastic Disease: Hydatidiform Mole & Choriocarcinoma",
+  "q": "A 30-year-old woman has persistent bleeding and a rising hCG 6 weeks after a normal term delivery. Chest x-ray shows multiple cannonball lesions. Uterine curettage shows sheets of cytotrophoblasts and syncytiotrophoblasts without chorionic villi. What is the diagnosis?",
+  "options": {
+   "A": "Partial mole",
+   "B": "Invasive mole",
+   "C": "Choriocarcinoma",
+   "D": "Placental site trophoblastic tumor"
+  },
+  "correct": "C",
+  "explanation": "Absence of villi with biphasic trophoblastic proliferation and hematogenous lung metastases indicates choriocarcinoma. Invasive moles retain villi, and PSTT has intermediate trophoblasts with low hCG."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Multiple Gestations: Twin Types, Complications & Management",
+  "q": "Monochorionic-diamniotic twins are diagnosed. If the zygote splits after which time period does this most commonly occur?",
+  "options": {
+   "A": "Within 72 hours of fertilization",
+   "B": "Days 4-8 after fertilization",
+   "C": "Days 9-12 after fertilization",
+   "D": "After day 13"
+  },
+  "correct": "B",
+  "explanation": "Division at days 4-8 (blastocyst stage) yields a monochorionic-diamniotic pair, the most common monozygotic type. Division within 72 hours yields dichorionic-diamniotic twins."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Multiple Gestations: Twin Types, Complications & Management",
+  "q": "A 30-year-old woman with monochorionic-diamniotic twins has one twin with a large bladder and polyhydramnios, while the other has an empty bladder and oligohydramnios with a 'stuck' appearance. What is the most likely diagnosis?",
+  "options": {
+   "A": "Twin anemia polycythemia sequence",
+   "B": "Selective fetal growth restriction",
+   "C": "Twin-twin transfusion syndrome",
+   "D": "Twin reversed arterial perfusion sequence"
+  },
+  "correct": "C",
+  "explanation": "Oligohydramnios-polyhydramnios discordance in a monochorionic pair indicates twin-twin transfusion syndrome from unbalanced placental vascular anastomoses. First-line treatment is fetoscopic laser ablation for appropriate stages."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Multiple Gestations: Twin Types, Complications & Management",
+  "q": "What is the recommended mode of delivery for a dichorionic-diamniotic twin pregnancy at 37 weeks with twin A cephalic and twin B breech and no other complications?",
+  "options": {
+   "A": "Cesarean delivery mandatory",
+   "B": "Vaginal delivery is reasonable",
+   "C": "Induction at 34 weeks",
+   "D": "Vaginal delivery only if twin B is cephalic"
+  },
+  "correct": "B",
+  "explanation": "When twin A is cephalic, vaginal delivery is a reasonable option regardless of twin B presentation, given appropriate operator expertise. Cesarean is typically recommended when twin A is non-cephalic."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Oligohydramnios & Polyhydramnios",
+  "q": "A 32-year-old woman at 34 weeks has a fundal height of 28 cm and an amniotic fluid index of 3 cm. Fetal growth is below the 5th percentile. What is the most likely underlying cause?",
+  "options": {
+   "A": "Uteroplacental insufficiency",
+   "B": "Maternal diabetes",
+   "C": "Esophageal atresia",
+   "D": "Fetal anemia"
+  },
+  "correct": "A",
+  "explanation": "Oligohydramnios with growth restriction is most consistent with uteroplacental insufficiency causing reduced fetal renal perfusion and urine output. Diabetes, esophageal atresia, and anemia are associated with polyhydramnios."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Oligohydramnios & Polyhydramnios",
+  "q": "A newborn has Potter sequence with pulmonary hypoplasia, flattened facies, and limb deformities. Which maternal-fetal condition caused this?",
+  "options": {
+   "A": "Bilateral renal agenesis causing oligohydramnios",
+   "B": "Duodenal atresia causing polyhydramnios",
+   "C": "Maternal diabetes",
+   "D": "Fetal hydrops"
+  },
+  "correct": "A",
+  "explanation": "Bilateral renal agenesis eliminates fetal urine, causing severe oligohydramnios, which leads to compression deformities and pulmonary hypoplasia. Polyhydramnios does not cause this sequence."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Oligohydramnios & Polyhydramnios",
+  "q": "A 28-year-old woman with poorly controlled type 1 diabetes at 33 weeks has a fundal height of 38 cm and an amniotic fluid index of 28 cm. Which is the most likely mechanism of polyhydramnios here?",
+  "options": {
+   "A": "Fetal hyperglycemia causing osmotic diuresis and polyuria",
+   "B": "Placental insufficiency",
+   "C": "Fetal renal agenesis",
+   "D": "Premature rupture of membranes"
+  },
+  "correct": "A",
+  "explanation": "Maternal hyperglycemia leads to fetal hyperglycemia and osmotic polyuria, increasing amniotic fluid. Renal agenesis and PPROM cause oligohydramnios."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Fetal Monitoring: Non-Stress Test & Biophysical Profile",
+  "q": "A 38-year-old woman at 37 weeks with chronic hypertension has a non-stress test. In 20 minutes, there are two accelerations of 15 bpm lasting 15 seconds above baseline. How is this test interpreted?",
+  "options": {
+   "A": "Reactive",
+   "B": "Nonreactive",
+   "C": "Equivocal",
+   "D": "Abnormal requiring immediate delivery"
+  },
+  "correct": "A",
+  "explanation": "At 32 weeks or more, a reactive NST has at least two accelerations of 15 bpm lasting 15 seconds within 20 minutes. Nonreactive tests lack these."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Fetal Monitoring: Non-Stress Test & Biophysical Profile",
+  "q": "Which of the following is included in the biophysical profile with ultrasound?",
+  "options": {
+   "A": "Fetal breathing movements",
+   "B": "Cervical length",
+   "C": "Placental location",
+   "D": "Umbilical vein pH"
+  },
+  "correct": "A",
+  "explanation": "The BPP includes fetal breathing, gross body movement, tone, and amniotic fluid volume, plus the NST. Each component scores 2 points for a maximum of 10."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Fetal Monitoring: Non-Stress Test & Biophysical Profile",
+  "q": "A 33-year-old woman at 36 weeks has a nonreactive NST. A biophysical profile shows a score of 4/10 with absent breathing and tone and an amniotic fluid pocket of 0.8 cm. What is the best next step?",
+  "options": {
+   "A": "Repeat in one week",
+   "B": "Deliver",
+   "C": "Daily kick counts",
+   "D": "Repeat NST in 24 hours"
+  },
+  "correct": "B",
+  "explanation": "A BPP of 4 or less with oligohydramnios at term suggests fetal compromise and warrants delivery. Repeat testing would delay needed intervention."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Intrapartum Fetal Heart Rate Interpretation: Categories I–III",
+  "q": "During labor, the fetal heart rate tracing shows a baseline of 140 bpm, moderate variability, accelerations, and no decelerations. How is this categorized?",
+  "options": {
+   "A": "Category I",
+   "B": "Category II",
+   "C": "Category III",
+   "D": "Category 0"
+  },
+  "correct": "A",
+  "explanation": "Category I includes baseline 110-160, moderate variability, no late or variable decelerations, with or without accelerations. It is normal and predictive of normal acid-base status."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Intrapartum Fetal Heart Rate Interpretation: Categories I–III",
+  "q": "A laboring patient has a fetal heart rate tracing with absent baseline variability and recurrent late decelerations. What is the most appropriate immediate action?",
+  "options": {
+   "A": "Continue oxytocin",
+   "B": "Intrauterine resuscitation and prepare for expedited delivery",
+   "C": "Observe for 2 hours",
+   "D": "Increase oxytocin rate"
+  },
+  "correct": "B",
+  "explanation": "Absent variability with recurrent late decelerations is Category III, which is abnormal and requires immediate resuscitation measures and delivery if not promptly resolved. Oxytocin should be stopped."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Intrapartum Fetal Heart Rate Interpretation: Categories I–III",
+  "q": "A fetal heart rate tracing during second-stage labor shows an abrupt decrease of 40 bpm below baseline lasting 45 seconds with onset of each contraction. What is the most likely cause?",
+  "options": {
+   "A": "Umbilical cord compression",
+   "B": "Uteroplacental insufficiency",
+   "C": "Fetal head compression",
+   "D": "Fetal anemia"
+  },
+  "correct": "A",
+  "explanation": "Abrupt variable decelerations are caused by cord compression. Early decelerations from head compression are gradual and mirror contractions, while late decelerations indicate uteroplacental insufficiency."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Normal Labor: Stages & Active Management",
+  "q": "A nulliparous woman at term is 7 cm dilated and 100% effaced with regular contractions. Which stage of labor is she in?",
+  "options": {
+   "A": "Latent phase of the first stage",
+   "B": "Active phase of the first stage",
+   "C": "Second stage",
+   "D": "Third stage"
+  },
+  "correct": "B",
+  "explanation": "The active phase of the first stage begins around 6 cm by current ACOG guidance, so 7 cm places her in the active phase. Second stage starts at full dilation."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Normal Labor: Stages & Active Management",
+  "q": "Which cardinal movement of labor occurs immediately after delivery of the fetal head?",
+  "options": {
+   "A": "Engagement",
+   "B": "Flexion",
+   "C": "Restitution",
+   "D": "Descent"
+  },
+  "correct": "C",
+  "explanation": "After the head delivers by extension, restitution realigns the head with the shoulders. External rotation follows as the shoulders rotate."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Normal Labor: Stages & Active Management",
+  "q": "Which of the following is a sign of placental separation during the third stage of labor?",
+  "options": {
+   "A": "A gush of blood, lengthening of the umbilical cord, and uterine fundus rising",
+   "B": "Sudden cessation of contractions",
+   "C": "Rupture of membranes",
+   "D": "Fetal head crowning"
+  },
+  "correct": "A",
+  "explanation": "Signs of separation include a gush of blood, cord lengthening, and the uterus becoming globular and firm. Do not pull on the cord before these signs appear."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Dystocia: Causes & Oxytocin Augmentation",
+  "q": "A nulliparous woman at 39 weeks has been at 7 cm for 5 hours with adequate contractions (more than 200 Montevideo units) and no cervical change. Fetal status is reassuring. What is the best next step?",
+  "options": {
+   "A": "Cesarean delivery",
+   "B": "Oxytocin augmentation",
+   "C": "Forceps delivery",
+   "D": "Expectant management for 6 more hours"
+  },
+  "correct": "A",
+  "explanation": "Arrest of active labor is defined as no change at 6 cm or more for 4 hours with adequate contractions or 6 hours with inadequate contractions; with adequate contractions already, cesarean is indicated. Oxytocin would be used if contractions were inadequate."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Dystocia: Causes & Oxytocin Augmentation",
+  "q": "A multiparous woman in active labor has contractions every 5 minutes with weak intensity. The cervix is 6 cm and unchanged for 4 hours. Pelvis is adequate and fetal heart rate is reassuring. What is the best management?",
+  "options": {
+   "A": "Oxytocin augmentation",
+   "B": "Immediate cesarean",
+   "C": "Tocolysis",
+   "D": "Vacuum extraction"
+  },
+  "correct": "A",
+  "explanation": "Inadequate contractions (hypotonic dysfunction) with the 'power' as the issue is treated with oxytocin after confirming no cephalopelvic disproportion. Oxytocin augments contractions."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Dystocia: Causes & Oxytocin Augmentation",
+  "q": "Which of the 'three Ps' of dystocia refers to maternal pelvic size and shape?",
+  "options": {
+   "A": "Power",
+   "B": "Passenger",
+   "C": "Passage",
+   "D": "Position"
+  },
+  "correct": "C",
+  "explanation": "The three Ps are powers (contractions and pushing), passenger (fetus), and passage (maternal pelvis). Pelvic size and shape is the passage."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Shoulder Dystocia: McRoberts & HELPERR Maneuvers",
+  "q": "Immediately after delivery of the fetal head, the head retracts against the perineum ('turtle sign'), and the anterior shoulder does not deliver with gentle traction. What is the first-line maneuver?",
+  "options": {
+   "A": "McRoberts maneuver with suprapubic pressure",
+   "B": "Fundal pressure",
+   "C": "Zavanelli maneuver",
+   "D": "Cleidotomy"
+  },
+  "correct": "A",
+  "explanation": "McRoberts (hyperflexion of the thighs) with suprapubic pressure is first line. Fundal pressure worsens impaction and is contraindicated."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Shoulder Dystocia: McRoberts & HELPERR Maneuvers",
+  "q": "Which factor is the strongest risk factor for shoulder dystocia?",
+  "options": {
+   "A": "Previous shoulder dystocia",
+   "B": "Maternal age over 35",
+   "C": "Nulliparity",
+   "D": "Maternal hypothyroidism"
+  },
+  "correct": "A",
+  "explanation": "A history of prior shoulder dystocia is the strongest risk factor, followed by fetal macrosomia and maternal diabetes. Most cases occur without risk factors."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Shoulder Dystocia: McRoberts & HELPERR Maneuvers",
+  "q": "After McRoberts and suprapubic pressure fail to relieve shoulder dystocia, which maneuver involves delivering the posterior arm?",
+  "options": {
+   "A": "Rubin maneuver",
+   "B": "Woods screw maneuver",
+   "C": "Delivery of the posterior arm",
+   "D": "Zavanelli maneuver"
+  },
+  "correct": "C",
+  "explanation": "Delivery of the posterior arm reduces the bisacromial diameter and is a recommended second-line maneuver, along with rotational maneuvers (Rubin, Woods). Zavanelli (cephalic replacement) is a last resort."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Umbilical Cord Prolapse",
+  "q": "A woman at 38 weeks has spontaneous rupture of membranes, followed by sudden fetal bradycardia. On vaginal exam, a pulsating loop of cord is felt in the vagina. What is the most appropriate immediate management?",
+  "options": {
+   "A": "Manually elevate the presenting part off the cord and prepare for emergency cesarean",
+   "B": "Attempt to push the cord back into the uterus",
+   "C": "Continue labor with oxytocin",
+   "D": "Tocolysis and observation"
+  },
+  "correct": "A",
+  "explanation": "The examiner's hand should elevate the presenting part to relieve cord compression while preparing for emergent cesarean delivery. Replacing the cord is not recommended."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Umbilical Cord Prolapse",
+  "q": "Which of the following is a risk factor for umbilical cord prolapse?",
+  "options": {
+   "A": "Fetal malpresentation such as footling breech",
+   "B": "Nulliparity with cephalic presentation",
+   "C": "Oligohydramnios",
+   "D": "Prolonged gestation"
+  },
+  "correct": "A",
+  "explanation": "Conditions in which the presenting part does not fill the pelvis, such as breech, transverse lie, prematurity, and polyhydramnios, increase risk. Oligohydramnios causes cord compression, not prolapse."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Umbilical Cord Prolapse",
+  "q": "While waiting for cesarean for cord prolapse, which patient position helps relieve cord compression?",
+  "options": {
+   "A": "Knee-chest or Trendelenburg position",
+   "B": "Supine with legs flat",
+   "C": "Left lateral decubitus with legs flat",
+   "D": "Sitting upright"
+  },
+  "correct": "A",
+  "explanation": "Knee-chest or steep Trendelenburg uses gravity to move the presenting part away from the cord. Supine flat does not relieve compression."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cesarean Delivery: Indications, Types & Complications",
+  "q": "Which of the following is an absolute indication for cesarean delivery?",
+  "options": {
+   "A": "Complete placenta previa",
+   "B": "Gestational diabetes",
+   "C": "Previous vaginal delivery",
+   "D": "Twin gestation with cephalic first twin"
+  },
+  "correct": "A",
+  "explanation": "Complete placenta previa obstructs the cervical os and requires cesarean to avoid hemorrhage. Gestational diabetes alone and cephalic twin A are not indications."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cesarean Delivery: Indications, Types & Complications",
+  "q": "A woman who had a cesarean delivery 5 days ago has fever, uterine tenderness, and foul-smelling lochia. What is the best treatment?",
+  "options": {
+   "A": "Oral amoxicillin",
+   "B": "IV clindamycin plus gentamicin",
+   "C": "Hysterectomy",
+   "D": "Observation"
+  },
+  "correct": "B",
+  "explanation": "This is postpartum endometritis, and clindamycin plus gentamicin is the standard regimen. Cesarean delivery is the strongest risk factor."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Cesarean Delivery: Indications, Types & Complications",
+  "q": "What type of uterine incision is associated with the lowest risk of uterine rupture in subsequent labor?",
+  "options": {
+   "A": "Classical vertical",
+   "B": "Low transverse",
+   "C": "T-shaped",
+   "D": "Low vertical"
+  },
+  "correct": "B",
+  "explanation": "Low transverse incisions through the lower uterine segment have a rupture risk of under 1%. Classical incisions carry a much higher risk, so repeat cesarean is recommended."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "VBAC (Vaginal Birth After Cesarean): Eligibility & Risks",
+  "q": "A 30-year-old G2P1 at 39 weeks had one prior low transverse cesarean. She wishes to labor. Which is the most serious risk of trial of labor after cesarean?",
+  "options": {
+   "A": "Uterine rupture",
+   "B": "Postpartum depression",
+   "C": "Gestational hypertension",
+   "D": "Cervical laceration"
+  },
+  "correct": "A",
+  "explanation": "Uterine rupture is the major risk of TOLAC, about 0.5-1% after one low transverse incision. It can cause fetal hypoxia and maternal hemorrhage."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "VBAC (Vaginal Birth After Cesarean): Eligibility & Risks",
+  "q": "Which patient is the best candidate for TOLAC?",
+  "options": {
+   "A": "One prior low transverse cesarean, singleton cephalic pregnancy",
+   "B": "Prior classical cesarean",
+   "C": "Prior uterine rupture",
+   "D": "Prior myomectomy entering the uterine cavity"
+  },
+  "correct": "A",
+  "explanation": "One prior low transverse cesarean in a patient without contraindications is a good candidate. Prior classical incision or uterine rupture contraindicates TOLAC."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "VBAC (Vaginal Birth After Cesarean): Eligibility & Risks",
+  "q": "A woman attempting TOLAC develops sudden fetal bradycardia, loss of fetal station, and severe abdominal pain with vaginal bleeding. What is the most likely diagnosis?",
+  "options": {
+   "A": "Uterine rupture",
+   "B": "Placenta previa",
+   "C": "Vasa previa",
+   "D": "Normal labor"
+  },
+  "correct": "A",
+  "explanation": "Sudden fetal heart rate abnormalities, loss of station, pain, and bleeding during TOLAC suggest uterine rupture. Treatment is emergent laparotomy."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Assisted Vaginal Delivery: Forceps & Vacuum",
+  "q": "Which of the following is a prerequisite for operative vaginal delivery?",
+  "options": {
+   "A": "Fully dilated cervix with ruptured membranes and engaged fetal head",
+   "B": "Cervix 8 cm dilated",
+   "C": "Unknown fetal position",
+   "D": "Floating station"
+  },
+  "correct": "A",
+  "explanation": "Prerequisites include a fully dilated cervix, ruptured membranes, engaged head, known position, adequate anesthesia, and empty bladder. Unknown position and unengaged head are contraindications."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Assisted Vaginal Delivery: Forceps & Vacuum",
+  "q": "Which complication is more common with vacuum extraction than with forceps delivery?",
+  "options": {
+   "A": "Cephalohematoma and neonatal retinal hemorrhage",
+   "B": "Maternal vaginal lacerations",
+   "C": "Third-degree perineal tears",
+   "D": "Facial nerve palsy"
+  },
+  "correct": "A",
+  "explanation": "Vacuum is associated with cephalohematoma, subgaleal hemorrhage, and retinal hemorrhage, while forceps cause more maternal lacerations and facial nerve palsy."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Assisted Vaginal Delivery: Forceps & Vacuum",
+  "q": "Vacuum extraction is contraindicated in which situation?",
+  "options": {
+   "A": "Gestational age under 34 weeks",
+   "B": "Maternal exhaustion in second stage",
+   "C": "Occiput anterior position at +2 station",
+   "D": "Epidural anesthesia"
+  },
+  "correct": "A",
+  "explanation": "Vacuum is avoided before 34 weeks because of the risk of intracranial hemorrhage. Exhaustion and +2 station with epidural are acceptable indications."
+ }
+]

@@ -1,0 +1,353 @@
+[
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Rehabilitation Assessment: FIM, Barthel Index & Goal Setting",
+  "q": "A 66-year-old man recovering from a stroke dresses himself using only setup and standby supervision from a nurse; no physical contact is needed. On the Functional Independence Measure, what score does this item receive?",
+  "options": {
+   "A": "7",
+   "B": "6",
+   "C": "5",
+   "D": "3"
+  },
+  "correct": "C",
+  "explanation": "FIM scores range from 1 to 7. A score of 5 denotes supervision or setup, whereas 6 denotes modified independence (device or extra time) and 7 complete independence."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Stroke Rehabilitation: Upper & Lower Limb Motor Recovery Principles",
+  "q": "A 58-year-old man is 6 weeks post right MCA stroke. He has left arm weakness but can actively extend the wrist about 20 degrees and extend the fingers. Which intervention is most likely to improve spontaneous use of the affected arm?",
+  "options": {
+   "A": "Sling immobilization of the affected arm",
+   "B": "Constraint-induced movement therapy with intensive task-specific practice",
+   "C": "Passive range of motion only until strength returns",
+   "D": "Training to perform all tasks with the unaffected arm"
+  },
+  "correct": "B",
+  "explanation": "Constraint-induced movement therapy is effective in patients with some preserved wrist and finger extension, forcing repetitive task-specific use of the paretic limb. Compensation with the unaffected arm promotes learned non-use."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Traumatic Brain Injury Rehabilitation: Rancho Scale & Cognitive Retraining",
+  "q": "A 24-year-old man after severe TBI is awake but disoriented, shouting, pulling at his IV, and striking staff. He cannot follow commands consistently or retain new information. Which Rancho Los Amigos level best describes him?",
+  "options": {
+   "A": "Level III (localized response)",
+   "B": "Level IV (confused-agitated)",
+   "C": "Level V (confused-inappropriate, non-agitated)",
+   "D": "Level VI (confused-appropriate)"
+  },
+  "correct": "B",
+  "explanation": "Level IV is characterized by heightened activity, bizarre behavior, agitation, and absent short-term memory. Level V is confused but non-agitated with inappropriate responses."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Spinal Cord Injury Rehabilitation: ASIA Grade & Functional Levels",
+  "q": "A 30-year-old man after a diving injury has a C6 injury. He has preserved light touch at S4-S5 but no voluntary anal contraction and no voluntary motor function below the neurologic level. What is his ASIA Impairment Scale grade?",
+  "options": {
+   "A": "A",
+   "B": "B",
+   "C": "C",
+   "D": "D"
+  },
+  "correct": "B",
+  "explanation": "Grade B is sensory incomplete: sensory but not motor function is preserved below the neurologic level, including the sacral segments. Grade A has no sacral sparing at all."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Neurogenic Bladder & Bowel Management in SCI",
+  "q": "A 28-year-old man with a T6 complete spinal cord injury has detrusor overactivity with detrusor-sphincter dyssynergia, high bladder pressures, and early hydronephrosis. Which management best protects the upper tracts?",
+  "options": {
+   "A": "Credé maneuver with an alpha-agonist",
+   "B": "Long-term indwelling urethral catheter alone",
+   "C": "Timed voiding with no medication",
+   "D": "Clean intermittent catheterization with an antimuscarinic agent"
+  },
+  "correct": "D",
+  "explanation": "Intermittent catheterization plus antimuscarinics lowers detrusor pressure and protects the kidneys. Credé maneuver raises intravesical pressure against a dyssynergic sphincter and is harmful."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Pressure Ulcer Prevention & Management in SCI",
+  "q": "A 35-year-old man with paraplegia has a sacral pressure injury with full-thickness skin loss, visible subcutaneous fat, and slough. No fascia, muscle, or bone is exposed. What is the stage?",
+  "options": {
+   "A": "Stage 1",
+   "B": "Stage 2",
+   "C": "Stage 3",
+   "D": "Stage 4"
+  },
+  "correct": "C",
+  "explanation": "Stage 3 is full-thickness skin loss with visible adipose tissue; slough may be present but fascia, muscle, tendon, and bone are not exposed. Stage 4 involves exposed muscle, tendon, or bone."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Amputee Rehabilitation: Prosthetic Prescription & Gait Training",
+  "q": "A 62-year-old diabetic man is 2 weeks after a transtibial amputation with a healing incision. Which measure is most important now to reduce edema and shape the residual limb for prosthetic fitting?",
+  "options": {
+   "A": "Pillow placed under the knee for comfort",
+   "B": "Immediate full weight bearing on the residual limb",
+   "C": "Elastic compression with a shrinker or bandage",
+   "D": "Dependent positioning of the limb in a wheelchair"
+  },
+  "correct": "C",
+  "explanation": "Compression with a shrinker or elastic wrap controls edema and shapes a conical limb. A pillow under the knee promotes knee flexion contracture, and dependent positioning increases edema."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Lower Limb Prosthetics: Trans-tibial vs Trans-femoral & K-Levels",
+  "q": "A 45-year-old man with a transfemoral amputation walks in the community at variable cadence and can negotiate most environmental barriers, but he does not do high-impact activity. What is his Medicare functional (K) level?",
+  "options": {
+   "A": "K1",
+   "B": "K2",
+   "C": "K3",
+   "D": "K4"
+  },
+  "correct": "C",
+  "explanation": "K3 is the community ambulator with variable cadence who can cross most environmental barriers. K2 is a limited community ambulator, and K4 includes high-impact, athletic, or child activity."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Upper Limb Prosthetics: Body-Powered vs Myoelectric",
+  "q": "A 28-year-old manual laborer with a transradial amputation works in wet, dusty environments and needs a durable, low-cost, low-maintenance prosthesis. Which is the best choice?",
+  "options": {
+   "A": "Myoelectric prosthesis with a battery",
+   "B": "Passive cosmetic hand only",
+   "C": "Pattern-recognition myoelectric hand",
+   "D": "Body-powered prosthesis with a harness and terminal hook"
+  },
+  "correct": "D",
+  "explanation": "Body-powered devices are cable-driven, rugged, inexpensive, and give proprioceptive feedback, suiting hostile work conditions. Myoelectric devices are costlier, heavier, and vulnerable to moisture and dirt."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Orthotic Devices: AFO, KAFO, TLSO & Wrist Splints",
+  "q": "A 60-year-old man with post-polio syndrome has knee buckling from 2/5 quadriceps weakness and weak ankle dorsiflexors, causing foot drop. Which orthosis best stabilizes his gait?",
+  "options": {
+   "A": "Posterior leaf-spring AFO",
+   "B": "KAFO",
+   "C": "TLSO",
+   "D": "Resting wrist splint"
+  },
+  "correct": "B",
+  "explanation": "A KAFO provides knee stability in addition to ankle control for quadriceps weakness with foot drop. An AFO alone cannot prevent knee buckling."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Parkinson's Disease Rehabilitation: LSVT LOUD & BIG",
+  "q": "A 68-year-old man with Parkinson's disease has soft, monotone speech and is often asked to repeat himself. Which therapy is the best evidence-based treatment?",
+  "options": {
+   "A": "Melodic intonation therapy",
+   "B": "Mendelsohn maneuver",
+   "C": "LSVT LOUD",
+   "D": "Constraint-induced language therapy"
+  },
+  "correct": "C",
+  "explanation": "LSVT LOUD is intensive, high-effort speech therapy that increases vocal loudness and treats hypophonia in Parkinson's disease. Melodic intonation therapy is used for nonfluent aphasia, and the Mendelsohn maneuver for dysphagia."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Multiple Sclerosis Rehabilitation: Fatigue Management & Spasticity",
+  "q": "A 38-year-old woman with relapsing-remitting MS reports afternoon fatigue that worsens in hot weather. Which initial approach is most appropriate?",
+  "options": {
+   "A": "High-intensity exercise outdoors in hot weather",
+   "B": "Strict bed rest during the day",
+   "C": "Hot-tub soaks to relax muscles",
+   "D": "Energy conservation and pacing with cooling strategies"
+  },
+  "correct": "D",
+  "explanation": "Energy conservation, pacing, and cooling address heat-sensitive MS fatigue (Uhthoff phenomenon). Heat exposure worsens conduction block and symptoms, and prolonged rest causes deconditioning."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Cerebral Palsy: Gross Motor Function Classification System (GMFCS)",
+  "q": "A 6-year-old child with spastic diplegic cerebral palsy walks indoors with a posterior walker, climbs stairs holding a rail, and uses a manual wheelchair for community distances. What is the GMFCS level?",
+  "options": {
+   "A": "Level I",
+   "B": "Level II",
+   "C": "Level III",
+   "D": "Level V"
+  },
+  "correct": "C",
+  "explanation": "GMFCS III describes walking with a hand-held mobility device indoors and wheelchair use for longer distances. Level II walks without devices in most settings, and Level V is transported in a wheelchair."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Chronic Pain Rehabilitation: Biopsychosocial Model & Interdisciplinary Program",
+  "q": "A 45-year-old woman with 2 years of chronic widespread pain has high fear-avoidance beliefs, depressed mood, and work disability despite normal imaging. Which approach is best?",
+  "options": {
+   "A": "Escalating long-term opioid doses",
+   "B": "Bed rest until pain resolves",
+   "C": "Repeat advanced imaging and surgical referral",
+   "D": "Interdisciplinary program combining graded activity, CBT, and education"
+  },
+  "correct": "D",
+  "explanation": "The biopsychosocial model supports interdisciplinary rehabilitation aimed at function, addressing psychological and social factors. Opioid escalation and rest worsen disability."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Chronic Low Back Pain: McKenzie Method, Pilates & Core Stabilization",
+  "q": "A 35-year-old man has low back pain radiating to the buttock. Repeated prone press-ups centralize the pain, while flexion peripheralizes it. Which exercise is most appropriate?",
+  "options": {
+   "A": "Williams flexion exercises",
+   "B": "Prolonged bed rest in a flexed position",
+   "C": "Repeated forward-bending lifting",
+   "D": "McKenzie extension exercises"
+  },
+  "correct": "D",
+  "explanation": "In the McKenzie method, the directional preference is the movement that centralizes pain, here extension. Flexion peripheralizes the symptoms and would be inappropriate."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Neck Pain & Whiplash: Cervical Collar & Graded Exposure",
+  "q": "A 32-year-old woman has neck pain 3 days after a rear-end collision. She has no neurologic deficit and meets low-risk criteria for no imaging. Which management is best?",
+  "options": {
+   "A": "Rigid collar for 6 weeks",
+   "B": "Bed rest with neck immobilization",
+   "C": "Cervical MRI before any movement",
+   "D": "Reassurance, early active neck motion, and return to usual activity"
+  },
+  "correct": "D",
+  "explanation": "Whiplash-associated disorder grade I-II is managed with education and early mobilization; prolonged collar use delays recovery. Collars are not recommended beyond a very short period."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Shoulder Rehabilitation: Rotator Cuff Exercises & Proprioception",
+  "q": "A 55-year-old man has painful arc and rotator cuff tendinopathy with subacromial impingement, without a full-thickness tear. Which rehabilitation program is most appropriate?",
+  "options": {
+   "A": "Three months of sling immobilization",
+   "B": "Rotator cuff and scapular stabilizer strengthening with posterior capsule stretching",
+   "C": "Heavy overhead lifting to tolerance",
+   "D": "Monthly repeated subacromial steroid injections"
+  },
+  "correct": "B",
+  "explanation": "Strengthening of the rotator cuff and scapular stabilizers restores dynamic humeral head centering and reduces impingement. Prolonged immobilization causes stiffness and atrophy."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Knee Rehabilitation: ACL Reconstruction Return-to-Sport Protocol",
+  "q": "A 22-year-old soccer player is 5 months after ACL reconstruction. He is pain-free and wants to return to competition. Which is the most appropriate recommendation?",
+  "options": {
+   "A": "Return now because he is pain-free",
+   "B": "Return once full range of motion is regained",
+   "C": "Delay return until about 9 months or later and achieve at least 90% limb symmetry on strength and hop testing",
+   "D": "Return at 3 months with a brace"
+  },
+  "correct": "C",
+  "explanation": "Return to sport should be criteria-based (no effusion, full ROM, limb symmetry index at least 90%, psychological readiness) and generally not before 9 months, which lowers reinjury risk."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Lymphedema Management: Complete Decongestive Therapy",
+  "q": "A 55-year-old woman has unilateral arm lymphedema 2 years after breast cancer surgery with axillary dissection. Which treatment is the cornerstone?",
+  "options": {
+   "A": "Long-term loop diuretics",
+   "B": "Complete decongestive therapy with manual lymphatic drainage and multilayer compression bandaging",
+   "C": "Restriction of all arm exercise",
+   "D": "Primary surgical debulking"
+  },
+  "correct": "B",
+  "explanation": "Complete decongestive therapy (manual lymphatic drainage, compression, exercise, and skin care) is first-line. Diuretics are ineffective because lymphedema is protein-rich, not simple fluid overload."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Cardiac Rehabilitation: Phase I–IV & Exercise Prescription",
+  "q": "A 58-year-old man with recent MI is in outpatient cardiac rehabilitation and takes a beta-blocker. Heart rate response is blunted. Which method best guides exercise intensity?",
+  "options": {
+   "A": "Target of 85% of age-predicted maximum heart rate",
+   "B": "Heart rate above 220 minus age",
+   "C": "Pulse oximetry readings",
+   "D": "Borg RPE of about 11 to 14"
+  },
+  "correct": "D",
+  "explanation": "Beta-blockers blunt heart rate, so perceived exertion (RPE 11-14 on the 6-20 Borg scale, moderate intensity) is preferred. Age-predicted heart rate targets are unreliable on beta-blockers."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Cancer Rehabilitation: Fatigue, Neuropathy & Deconditioning",
+  "q": "A 52-year-old woman receiving adjuvant chemotherapy for breast cancer has persistent fatigue. Hemoglobin and TSH are normal. Which intervention has the best evidence?",
+  "options": {
+   "A": "Prolonged bed rest",
+   "B": "Moderate aerobic and resistance exercise program",
+   "C": "Erythropoietin",
+   "D": "Long-term corticosteroids"
+  },
+  "correct": "B",
+  "explanation": "Exercise is the best-supported treatment for cancer-related fatigue. Erythropoietin is only indicated for chemotherapy-induced anemia, and bed rest worsens deconditioning."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Geriatric Rehabilitation: Frailty Phenotype & Fall Prevention",
+  "q": "A 78-year-old woman reports 5 kg unintentional weight loss over the past year and has weak grip strength and slow gait speed. She denies exhaustion and is active. By the Fried phenotype, how is she classified?",
+  "options": {
+   "A": "Robust",
+   "B": "Pre-frail",
+   "C": "Frail",
+   "D": "Sarcopenic obese"
+  },
+  "correct": "C",
+  "explanation": "Fried frailty requires at least 3 of 5 criteria (weight loss, exhaustion, weakness, slowness, low activity); she meets 3 and is frail. Pre-frail means 1 or 2 criteria."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Electrodiagnosis: EMG/NCS in Radiculopathy, Neuropathy & Myopathy",
+  "q": "A 48-year-old man has foot drop. EMG shows fibrillation potentials in tibialis anterior, gluteus medius, and lumbar paraspinal muscles. The superficial peroneal sensory response is normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Common peroneal neuropathy at the fibular head",
+   "B": "L5 radiculopathy",
+   "C": "Sciatic neuropathy",
+   "D": "Lumbosacral plexopathy"
+  },
+  "correct": "B",
+  "explanation": "Paraspinal denervation with a normal SNAP (lesion proximal to the dorsal root ganglion) and gluteus medius involvement point to L5 radiculopathy. A peroneal neuropathy would not affect the gluteus medius or paraspinals."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Musculoskeletal Ultrasound: Guided Injections & Dynamic Assessment",
+  "q": "During musculoskeletal ultrasound of the biceps tendon, a hypoechoic area appears when the probe is tilted but resolves when the beam is perpendicular to the tendon. What is this artifact called?",
+  "options": {
+   "A": "Posterior acoustic enhancement",
+   "B": "Anisotropy",
+   "C": "Reverberation",
+   "D": "Acoustic shadowing"
+  },
+  "correct": "B",
+  "explanation": "Anisotropy makes fibrillar tendons appear falsely hypoechoic when the beam is not perpendicular, mimicking tendinopathy or tear. Adjusting probe angle resolves it."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Trigger Point Injections & Dry Needling",
+  "q": "A 40-year-old woman with myofascial pain has a taut band in the upper trapezius with a local twitch response. Which is the most serious potential complication of a trigger point injection here?",
+  "options": {
+   "A": "Hypercalcemia",
+   "B": "Pneumothorax",
+   "C": "Osteonecrosis",
+   "D": "Compartment syndrome"
+  },
+  "correct": "B",
+  "explanation": "The apex of the lung lies just deep to the upper trapezius, so a deep needle can cause pneumothorax. Needle depth and direction should be controlled."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Occupational Therapy: ADL Assessment & Adaptive Equipment",
+  "q": "A 64-year-old man with left hemiparesis after a stroke is learning one-handed dressing from occupational therapy. Which technique is correct?",
+  "options": {
+   "A": "Dress the unaffected limb first and undress the affected limb first",
+   "B": "Dress and undress the unaffected limb first",
+   "C": "Dress the affected limb first and undress the unaffected limb first",
+   "D": "Dress and undress the affected limb first"
+  },
+  "correct": "C",
+  "explanation": "The paretic limb goes into the garment first when dressing, since the stronger arm has more freedom to finish; undressing starts with the unaffected limb."
+ },
+ {
+  "specialty": "Physical Medicine & Rehabilitation",
+  "topic": "Speech & Language Therapy: Aphasia, Dysphagia & AAC Devices",
+  "q": "A 70-year-old man, 4 days after a left MCA stroke, coughs after drinking thin liquids. Which is the best next step to define aspiration and guide diet modification?",
+  "options": {
+   "A": "Immediate PEG tube placement",
+   "B": "Barium esophagram",
+   "C": "Videofluoroscopic swallow study",
+   "D": "Upper endoscopy"
+  },
+  "correct": "C",
+  "explanation": "A videofluoroscopic (modified barium) swallow study visualizes the oropharyngeal phase and silent aspiration and tests compensatory strategies. PEG is not indicated before swallow evaluation."
+ }
+]

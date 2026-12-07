@@ -1,0 +1,2646 @@
+{
+ "specialty": "General Surgery",
+ "questions": [
+  {
+   "id": "q_bb251092",
+   "topics": [],
+   "q": "A 45-year-old woman presents with RUQ pain radiating to the right shoulder tip, worse 30 min after a fatty meal. Murphy's sign is positive. USS shows a 2cm gallstone and a thickened gallbladder wall. WBC 12,000. Diagnosis and treatment?",
+   "options": {
+    "A": "Biliary colic — low-fat diet",
+    "B": "Acute cholecystitis — IV antibiotics + laparoscopic cholecystectomy within 72h",
+    "C": "Choledocholithiasis — ERCP",
+    "D": "Biliary dyskinesia — cholecystokinin scan"
+   },
+   "correct": "B",
+   "explanation": "Acute cholecystitis: persistent RUQ pain + fever + positive Murphy's sign + wall thickening on USS. Management: IV antibiotics, analgesia, laparoscopic cholecystectomy within 72 hours is optimal. Biliary colic: similar pain but brief, no fever, no wall thickening, self-limiting."
+  },
+  {
+   "id": "q_c3059dc6",
+   "topics": [
+    "Acute Appendicitis: Diagnosis, Alvarado Score & Laparoscopic Appendectomy"
+   ],
+   "q": "A 22-year-old man presents with a 3-day history of worsening periumbilical pain that migrated to the RIF. Temp 38.5°C, WBC 18,000. On examination there is RIF guarding and rebound tenderness. CT confirms acute appendicitis with localised free fluid. What finding would change management to non-operative?",
+   "options": {
+    "A": "High CRP",
+    "B": "Perforation with peritonitis",
+    "C": "Appendix mass (phlegmon) on CT",
+    "D": "Positive Rovsing's sign"
+   },
+   "correct": "C",
+   "explanation": "Appendix mass (phlegmon or abscess on CT): if present for >3-5 days, the appendix is often adherent to surrounding structures and surgery is technically difficult with higher complication rate. Management: IV antibiotics ± percutaneous drainage, then interval appendicectomy 6-8 weeks later. Peritonitis requires emergency surgery.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_7783ae2e",
+   "topics": [
+    "Acute Pancreatitis: Ranson & Revised Atlanta Classification"
+   ],
+   "q": "A 45-year-old man has sudden severe epigastric pain, vomiting, and guarding. Lipase is 1,800 U/L. CT shows peripancreatic fat stranding, no necrosis. Which scoring system best predicts severity of acute pancreatitis?",
+   "options": {
+    "A": "CURB-65",
+    "B": "Revised Atlanta Classification / APACHE II",
+    "C": "Child-Pugh score",
+    "D": "Wells criteria"
+   },
+   "correct": "B",
+   "explanation": "Acute pancreatitis severity is stratified by the Revised Atlanta Classification (mild/moderately severe/severe). APACHE II and BISAP predict severe disease early. Mild = no organ failure, no local complications. Severe = persistent organ failure >48h. CT severity index (Balthazar) assesses necrosis. CURB-65 is for pneumonia.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_3e657a0a",
+   "topics": [
+    "Acute Appendicitis: Diagnosis, Alvarado Score & Laparoscopic Appendectomy"
+   ],
+   "q": "A 70-year-old woman has 6-hour right iliac fossa pain and fever (38.2°C). Alvarado score is 7. CT confirms uncomplicated acute appendicitis. Next best step?",
+   "options": {
+    "A": "IV antibiotics alone (non-operative management)",
+    "B": "Urgent laparoscopic appendicectomy",
+    "C": "Interval appendicectomy in 6 weeks",
+    "D": "CT-guided drainage"
+   },
+   "correct": "B",
+   "explanation": "Alvarado ≥7 has high sensitivity for appendicitis. Laparoscopic appendicectomy is gold standard for uncomplicated acute appendicitis — shorter stay, less pain, lower wound infection rate than open. Non-operative antibiotics alone has higher recurrence (25-30%) and is offered as an option in selected uncomplicated cases but surgery remains standard.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_383f3cbb",
+   "topics": [],
+   "q": "An infra-renal AAA of 5.8 cm is found on CT in a fit 55-year-old man. Indication for repair?",
+   "options": {
+    "A": "Diameter ≥4.0 cm in any patient",
+    "B": "Diameter ≥5.5 cm in men, or symptomatic/rapidly expanding at any size",
+    "C": "Diameter ≥7.0 cm only",
+    "D": "Only if ruptured"
+   },
+   "correct": "B",
+   "explanation": "Elective AAA repair is indicated: diameter ≥5.5 cm in men (≥5.0 cm in women), symptomatic, or expansion >1 cm/year. EVAR is preferred over open repair in suitable anatomy. Ruptured AAA is a surgical emergency with >80% mortality overall."
+  },
+  {
+   "id": "q_aaa7506c",
+   "topics": [],
+   "q": "A patient develops high amylase-rich drain output on day 4 post-Whipple procedure. Diagnosis?",
+   "options": {
+    "A": "Post-operative haemorrhage",
+    "B": "Bile leak",
+    "C": "Postoperative pancreatic fistula (POPF)",
+    "D": "Anastomotic leak at hepaticojejunostomy"
+   },
+   "correct": "C",
+   "explanation": "POPF is defined as drain amylase >3× upper limit of normal on POD3 or beyond. Most common serious complication after Whipple. Grade B/C require octreotide, radiological drainage, or re-operation. Bile leak has bile-stained fluid; haemorrhage presents with blood."
+  },
+  {
+   "id": "q_bb5e0f10",
+   "topics": [],
+   "q": "A thyroid FNA shows Bethesda IV (follicular neoplasm). Next step?",
+   "options": {
+    "A": "Thyroid hormone suppression alone",
+    "B": "Repeat FNA in 6 months",
+    "C": "Diagnostic hemithyroidectomy",
+    "D": "Total thyroidectomy immediately"
+   },
+   "correct": "C",
+   "explanation": "Bethesda IV has 25-40% malignancy risk. FNA cannot distinguish follicular adenoma from carcinoma — capsular/vascular invasion requires histology. Hemithyroidectomy is diagnostic and potentially therapeutic. Completion thyroidectomy follows if malignancy is confirmed and high-risk features are present."
+  },
+  {
+   "id": "q_f1e38ae0",
+   "topics": [],
+   "q": "During right hemicolectomy for caecal cancer, high ligation of the ileocolic vessels near the SMA origin puts which structure at highest risk?",
+   "options": {
+    "A": "Right ureter",
+    "B": "Third part of the duodenum (D3)",
+    "C": "Right gonadal vein",
+    "D": "Inferior mesenteric artery"
+   },
+   "correct": "B",
+   "explanation": "D3 lies horizontally across the retroperitoneum near the SMA root. It is at risk during high vascular ligation. The right ureter is at risk during colon mobilisation, not at the vascular root."
+  },
+  {
+   "id": "q_48852650",
+   "topics": [
+    "Choledocholithiasis & Cholangitis: ERCP Indications"
+   ],
+   "q": "Reynold's pentad (Charcot's triad + confusion + hypotension) in a patient with choledocholithiasis on MRCP. Most urgent intervention?",
+   "options": {
+    "A": "Laparoscopic cholecystectomy within 24h",
+    "B": "Emergency ERCP with sphincterotomy and stone extraction",
+    "C": "IV antibiotics and supportive care for 48h",
+    "D": "Percutaneous transhepatic cholangiography"
+   },
+   "correct": "B",
+   "explanation": "Acute suppurative cholangitis is life-threatening. Urgent biliary decompression via ERCP within hours is life-saving. IV antibiotics and resuscitation are concurrent. Cholecystectomy is deferred until the patient stabilises.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_4f0f3e8b",
+   "topics": [],
+   "q": "A Crohn's patient has an intersphincteric perianal fistula with active sepsis. Most appropriate initial surgical management?",
+   "options": {
+    "A": "Immediate fistulotomy",
+    "B": "Loose seton insertion followed by staged management",
+    "C": "Diverting colostomy alone",
+    "D": "Medical therapy with infliximab alone"
+   },
+   "correct": "B",
+   "explanation": "Perianal fistulae in Crohn's are complex. Seton controls sepsis first; definitive repair follows. Immediate fistulotomy risks incontinence in higher fistulae. Biologics are adjunctive."
+  },
+  {
+   "id": "q_7112f9fd",
+   "topics": [],
+   "q": "A 65-year-old man has an anterior resection for rectal cancer. His anastomosis is 4 cm from the anal verge. On day 5 he develops fever, tachycardia, and profuse leakage of brown fluid from his drain. CRP is 280. Diagnosis?",
+   "options": {
+    "A": "Normal post-operative inflammatory response",
+    "B": "Anastomotic leak — CT with rectal contrast confirms diagnosis; small leak: nil by mouth, antibiotics, drain; large or faecal peritonitis: return to theatre for washout and defunctioning or Hartmann's",
+    "C": "Wound infection only",
+    "D": "Pulmonary embolism"
+   },
+   "correct": "B",
+   "explanation": "Anastomotic leak after anterior resection: peak incidence day 3-7. Risk factors: low anastomosis, male, smoking, steroids, technical factors. CT confirmation. Grade A (no clinical consequence, radiological only): conservative. Grade B (requires active intervention): drainage + antibiotics ± defunctioning stoma. Grade C (peritonitis, haemodynamic instability): re-operation — Hartmann's (divide anastomosis, end colostomy, close rectal stump) or washout + loop stoma. Mortality up to 10%."
+  },
+  {
+   "id": "q_beb6e19a",
+   "topics": [],
+   "q": "A 50-year-old woman has gallstone pancreatitis that has settled. ERCP has cleared the CBD. When should cholecystectomy be performed?",
+   "options": {
+    "A": "6 months after discharge",
+    "B": "During the same admission or within 2 weeks of discharge ('early laparoscopic cholecystectomy') to prevent recurrence",
+    "C": "Only if another attack occurs",
+    "D": "Never — ERCP is the definitive treatment"
+   },
+   "correct": "B",
+   "explanation": "Gallstone pancreatitis: definitive treatment is cholecystectomy. Risk of recurrence without cholecystectomy within 30 days: 25-30%. NICE and BSG guidelines: laparoscopic cholecystectomy during the same admission (mild/moderate pancreatitis) or within 2 weeks of discharge. Delayed cholecystectomy significantly increases risk of readmission for biliary colic, cholecystitis, or further pancreatitis."
+  },
+  {
+   "id": "q_e442f217",
+   "topics": [
+    "Inguinal Hernia: Direct vs Indirect, Open vs Laparoscopic Repair"
+   ],
+   "q": "A 55-year-old man has a 3 cm right inguinal hernia. He requests surgical repair. Laparoscopic repair (TAPP or TEP) vs open Lichtenstein: which statement is most accurate?",
+   "options": {
+    "A": "Open repair is always preferable",
+    "B": "Laparoscopic and open (Lichtenstein mesh) repair have equivalent recurrence rates; laparoscopic has faster return to normal activities and is preferred for bilateral and recurrent hernias",
+    "C": "Laparoscopic repair has much higher recurrence",
+    "D": "Mesh should never be used"
+   },
+   "correct": "B",
+   "explanation": "Inguinal hernia repair: both laparoscopic (TAPP — transabdominal preperitoneal, TEP — totally extraperitoneal) and open Lichtenstein (tension-free mesh) have equivalent long-term recurrence rates (~1-3%). Laparoscopic advantages: faster return to work, less chronic groin pain, preferred for bilateral and recurrent hernias. Open advantages: local anaesthesia option, lower risk of rare but serious laparoscopic complications (vascular, bowel injury). Mesh use: all adults with inguinal hernia.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_188585de",
+   "topics": [
+    "Volvulus: Sigmoid vs Cecal & Endoscopic/Surgical Detorsion"
+   ],
+   "q": "A 70-year-old woman has a sigmoid volvulus. She is haemodynamically stable and not peritonitic. First-line management?",
+   "options": {
+    "A": "Emergency sigmoid colectomy immediately",
+    "B": "Endoscopic decompression (rigid or flexible sigmoidoscopy) — if successful, elective sigmoid resection during the same admission to prevent recurrence",
+    "C": "Rectal tube deflation only — discharge and outpatient follow-up",
+    "D": "IV antibiotics and conservative management indefinitely"
+   },
+   "correct": "B",
+   "explanation": "Sigmoid volvulus: most common colonic volvulus (accounts for ~80%). Elderly, institutionalised, psychiatric patients, constipation, high-fibre diets. Management: haemodynamically stable without peritonitis → endoscopic decompression (sigmoidoscopy/colonoscopy): 80-90% success. Elective sigmoid resection during same admission prevents recurrence (60-80% recurrence without surgery). Emergency laparotomy for: failed decompression, peritonitis, bowel ischaemia.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_4e3ad01d",
+   "topics": [],
+   "q": "A 65-year-old man has a T3N1M0 rectal cancer at 5 cm from the anal verge. MRI confirms it is resectable with threatened circumferential resection margin. MDT recommendation?",
+   "options": {
+    "A": "Immediate LACS (laparoscopic anterior resection)",
+    "B": "Long-course chemoradiotherapy (CRT) — 45-50 Gy + capecitabine over 5 weeks, followed by restaging MRI, then surgery (low anterior resection + TME) 8-12 weeks later — neoadjuvant CRT downstages, improves R0 resection rate and reduces local recurrence",
+    "C": "Chemotherapy alone without surgery",
+    "D": "Palliative stent only"
+   },
+   "correct": "B",
+   "explanation": "Rectal cancer with threatened CRM (circumferential resection margin <1 mm on MRI) or T3/T4 or N+: neoadjuvant long-course CRT (CRUCIBLE, ESMO guidelines). CRT achieves pathological complete response (pCR) in ~15-20%. Restaging MRI at 8-12 weeks: if pCR, watch-and-wait strategy is emerging but surgery remains standard. TME (total mesorectal excision) is the surgical gold standard."
+  },
+  {
+   "id": "q_beb2f069",
+   "topics": [],
+   "q": "A 45-year-old woman has right upper quadrant pain and jaundice. CT shows a low-density 3 cm lesion in segment 5 of the liver with internal septations. Aspiration yields 'anchovy sauce' brown fluid. Amoeba serology is positive. Diagnosis and management?",
+   "options": {
+    "A": "Pyogenic abscess — IV antibiotics + drainage",
+    "B": "Amoebic liver abscess — metronidazole 800 mg TDS × 10 days; aspiration if: diameter >10 cm, no improvement in 72h, left lobe (pericardial rupture risk); follow with diloxanide furoate to eradicate gut colonisation",
+    "C": "Hepatocellular carcinoma — MDT",
+    "D": "Hydatid cyst — PAIR procedure"
+   },
+   "correct": "B",
+   "explanation": "Amoebic liver abscess: E. histolytica, travel to endemic region. 'Anchovy paste/sauce' pus (necrotic hepatocytes + trophozoites). Serology positive in >90%. Treatment: metronidazole 800 mg TDS × 10 days (90%+ respond without drainage). Indications for aspiration: large (>10 cm), left lobe (risk of pericardial rupture), no clinical response at 72h, imminent rupture. Luminal agent (diloxanide furoate) after to eradicate intestinal cysts."
+  },
+  {
+   "id": "q_0f4e3273",
+   "topics": [
+    "Inguinal Hernia: Direct vs Indirect, Open vs Laparoscopic Repair"
+   ],
+   "q": "A 55-year-old man is referred with a 3 cm right inguinal hernia. He recalls having an open repair on the same side 8 years ago. What approach is now preferred for this recurrent inguinal hernia?",
+   "options": {
+    "A": "Repeat open Lichtenstein repair",
+    "B": "Laparoscopic repair (TAPP or TEP) — for recurrent inguinal hernia after previous open mesh repair, laparoscopic approach accesses virgin (unscarred) tissue plane; avoids re-dissecting the scarred inguinal canal; NICE/EAU recommend laparoscopic approach for recurrent hernia after open primary repair",
+    "C": "Watchful waiting — recurrent hernias are not dangerous",
+    "D": "Open repair via new incision only"
+   },
+   "correct": "B",
+   "explanation": "Recurrent inguinal hernia repair: NICE and EAU guidelines recommend laparoscopic repair (TAPP or TEP) for recurrence after previous open repair, as the laparoscopic approach dissects a virgin preperitoneal plane, avoiding the scarred inguinal canal. Conversely: after previous laparoscopic repair, open Lichtenstein is preferred. The key is to use the 'non-traumatised' tissue plane.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_8efd83de",
+   "topics": [],
+   "q": "A 70-year-old woman has an incidentally found 2 cm right hepatic lobe lesion on USS. Contrast MRI shows peripheral nodular arterial enhancement with progressive fill-in on delayed imaging. No primary cancer. AFP normal. Diagnosis?",
+   "options": {
+    "A": "Hepatocellular carcinoma — BCLC staging",
+    "B": "Hepatic haemangioma — peripheral nodular enhancement with centripetal fill-in on delayed MRI is pathognomonic; no biopsy needed; asymptomatic <4 cm: no follow-up required; symptomatic or >4 cm: follow-up every 1-2 years",
+    "C": "Colorectal metastasis",
+    "D": "Liver abscess — drainage"
+   },
+   "correct": "B",
+   "explanation": "Hepatic haemangioma: most common benign hepatic tumour (2-5% prevalence). The centripetal fill-in pattern on contrast MRI is pathognomonic — no biopsy required. Management: asymptomatic <4 cm: discharge. >4 cm or growing: 1-2 yearly MRI surveillance. Symptoms (pain from haemorrhage, Kasabach-Merritt): resection or TACE. Never biopsy a suspected haemangioma — bleeding risk."
+  },
+  {
+   "id": "q_12839eeb",
+   "topics": [
+    "Peptic Ulcer Disease: Perforation & Surgical Repair"
+   ],
+   "q": "A 50-year-old man has an acute abdomen with board-like rigidity and absent bowel sounds. Plain AXR shows free air under the diaphragm. He has a history of peptic ulcer disease. Diagnosis and management?",
+   "options": {
+    "A": "Bowel obstruction — nasogastric tube + conservative",
+    "B": "Perforated peptic ulcer — emergency surgery (laparoscopic or open Graham patch repair + peritoneal lavage); IV antibiotics; resuscitate first; H. pylori eradication and PPI post-operatively",
+    "C": "Diverticular perforation — Hartmann's procedure",
+    "D": "Ruptured AAA — vascular surgery"
+   },
+   "correct": "B",
+   "explanation": "Perforated peptic ulcer: free gas under diaphragm is classic (75% of perforations). Peritonitis: board-like rigidity, absent bowel sounds. Management: IV fluids, NG decompression, IV broad-spectrum antibiotics, analgesia, catheter → emergency surgery. Graham patch repair: viable omentum patch sutured over the perforation (laparoscopic preferred). Post-operative: H. pylori eradication + PPI reduces recurrence.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_0bc3d7d4",
+   "topics": [],
+   "q": "A 35-year-old man has a pilonidal sinus with recurrent abscess formation in the natal cleft. He has had 3 drainage procedures. Definitive management?",
+   "options": {
+    "A": "Further drainage only",
+    "B": "Surgical excision of the pilonidal sinus tract with primary closure or flap repair (Karydakis flap or Bascom's cleft lift) — primary closure: high recurrence (20-40%); flap procedures: lower recurrence (5-10%), heal better in a hair-free environment",
+    "C": "Prolonged antibiotics",
+    "D": "No treatment needed — condition resolves spontaneously"
+   },
+   "correct": "B",
+   "explanation": "Pilonidal sinus: acquired condition — hair and debris enter a sinus in the natal cleft → recurrent abscess. Definitive surgery: wide excision of the entire sinus tract is required. Primary closure: higher recurrence as the deep midline remains a hair-collecting environment. Flap procedures (Karydakis, Bascom's cleft lift): flatten the natal cleft, lateral scar, lower recurrence (<5-10%), preferred for recurrent disease. Post-operative: laser hair removal reduces recurrence."
+  },
+  {
+   "id": "q_c1a0c406",
+   "topics": [
+    "Small Bowel Obstruction: Adhesions, Hernia & Conservative vs Surgical"
+   ],
+   "q": "A 65-year-old woman has an SBO (small bowel obstruction) with abdominal pain, distension, vomiting, and constipation. CT shows a transition point in the mid-ileum with a dilated proximal loop. She had a right hemicolectomy 5 years ago. Most likely cause and initial management?",
+   "options": {
+    "A": "Crohn's stricture — steroids",
+    "B": "Adhesional SBO (most common cause after previous surgery) — nasogastric decompression + IV fluids + bowel rest; most (75%) resolve within 48-72h; surgery for failure to resolve, clinical deterioration, or signs of strangulation (fever, tachycardia, peritonism, escalating pain)",
+    "C": "Large bowel obstruction — contrast enema",
+    "D": "Volvulus — endoscopic decompression"
+   },
+   "correct": "B",
+   "explanation": "Adhesional SBO: most common cause of SBO in the developed world after previous abdominal surgery. Adhesions from previous right hemicolectomy. Conservative management (drip-and-suck): NG decompression + IV fluids + bowel rest; water-soluble contrast follow-through (gastrografin) — diagnostic and possibly therapeutic. Surgery if: no improvement at 48-72h, peritonitis, suspected strangulation (fever, rising WBC, peritonism). Strangulation = 40% mortality if perforation occurs.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a5c59f75",
+   "topics": [
+    "Inguinal Hernia: Direct vs Indirect, Open vs Laparoscopic Repair"
+   ],
+   "q": "A 60-year-old man with a longstanding right inguinal hernia develops sudden severe pain, vomiting, and a tense irreducible hernia. The overlying skin is erythematous. Diagnosis?",
+   "options": {
+    "A": "Incarcerated hernia — can be managed conservatively",
+    "B": "Strangulated inguinal hernia — surgical emergency: the hernia contents (bowel) have become ischaemic; immediate surgery for manual reduction under general anaesthesia or laparoscopic repair; assess bowel viability at surgery",
+    "C": "Infected sebaceous cyst",
+    "D": "Lymph node abscess"
+   },
+   "correct": "B",
+   "explanation": "Strangulated hernia: blood supply to the hernial contents is compromised → ischaemia → necrosis. Signs: tense, tender, irreducible hernia + systemic signs (fever, tachycardia) + overlying skin changes. Emergency surgery: general anaesthesia (do NOT attempt forcible manual reduction — risk of reducing ischaemic/perforated bowel). Assess bowel viability at surgery — resection of non-viable bowel + primary anastomosis or stoma. Femoral hernias: highest strangulation risk.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_dd99d1e9",
+   "topics": [
+    "Preoperative Assessment & Risk Stratification"
+   ],
+   "q": "A 68-year-old man with hypertension is scheduled for elective open colectomy. He has no cardiac symptoms and can climb two flights of stairs without difficulty (greater than 4 METs). What is the most appropriate preoperative cardiac step?",
+   "options": {
+    "A": "Coronary angiography",
+    "B": "Proceed to surgery without further cardiac testing",
+    "C": "Start amiodarone prophylaxis",
+    "D": "Pharmacologic stress echocardiography"
+   },
+   "correct": "B",
+   "explanation": "Patients with good functional capacity (>=4 METs) can proceed to surgery without further cardiac testing. Stress testing is reserved for poor or unknown capacity when results would change management."
+  },
+  {
+   "id": "q_5768449f",
+   "topics": [
+    "Preoperative Assessment & Risk Stratification"
+   ],
+   "q": "A 72-year-old woman has a history of diabetes on insulin, prior stroke, and creatinine of 2.3 mg/dL. She is scheduled for elective major vascular surgery. Which items are components of the Revised Cardiac Risk Index in her case?",
+   "options": {
+    "A": "Age over 70, diabetes, and stroke only",
+    "B": "Anemia, hypoalbuminemia, and age",
+    "C": "Hypertension, obesity, and smoking",
+    "D": "Insulin-treated diabetes, cerebrovascular disease, creatinine above 2 mg/dL, and high-risk surgery"
+   },
+   "correct": "D",
+   "explanation": "The RCRI includes high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, and creatinine above 2 mg/dL. Age itself is not an RCRI component."
+  },
+  {
+   "id": "q_4406b3fa",
+   "topics": [
+    "Preoperative Assessment & Risk Stratification"
+   ],
+   "q": "A 55-year-old man with a 40 pack-year smoking history and COPD is scheduled for elective hernia repair. Which intervention best reduces his risk of postoperative pulmonary complications?",
+   "options": {
+    "A": "Preoperative chest physiotherapy alone on the morning of surgery",
+    "B": "Smoking cessation and lung expansion maneuvers such as incentive spirometry",
+    "C": "Prophylactic antibiotics for 7 days",
+    "D": "Routine preoperative pulmonary artery catheterization"
+   },
+   "correct": "B",
+   "explanation": "Smoking cessation, optimization of COPD, and postoperative lung expansion (incentive spirometry, early mobilization) reduce pulmonary complications. Prolonged antibiotics and invasive monitoring do not help."
+  },
+  {
+   "id": "q_e3040e98",
+   "topics": [
+    "Surgical Asepsis & Sterile Technique"
+   ],
+   "q": "During a laparotomy, the scrub nurse notes that the sterile gown of a surgeon has been touched by an unsterile object at the sleeve cuff. What is the correct action?",
+   "options": {
+    "A": "Continue as the area is below the elbow",
+    "B": "Change the gown and gloves",
+    "C": "Cover the area with a sterile towel and continue",
+    "D": "Wipe the area with alcohol"
+   },
+   "correct": "B",
+   "explanation": "A contaminated sterile gown or glove must be replaced. Covering or wiping does not restore sterility."
+  },
+  {
+   "id": "q_0acfb896",
+   "topics": [
+    "Surgical Asepsis & Sterile Technique"
+   ],
+   "q": "Which part of a sterile gown is considered sterile once the surgeon is gowned and gloved?",
+   "options": {
+    "A": "Only the sleeves",
+    "B": "The front from chest to level of the sterile field, and the sleeves to 2 inches above the elbow",
+    "C": "The area from the neck to the knees",
+    "D": "The entire gown including the back and axillae"
+   },
+   "correct": "B",
+   "explanation": "The sterile zone of the gown is the front from chest to table level and sleeves to a few inches above the elbow. The back, axillae, neckline and area below the table level are non-sterile."
+  },
+  {
+   "id": "q_3fefe1d9",
+   "topics": [
+    "Surgical Asepsis & Sterile Technique"
+   ],
+   "q": "Which method of sterilization is most appropriate for heat- and moisture-sensitive surgical instruments such as flexible endoscopes' accessories?",
+   "options": {
+    "A": "Boiling in water for 10 minutes",
+    "B": "Ethylene oxide gas",
+    "C": "Steam autoclave at 121 C",
+    "D": "Dry heat oven"
+   },
+   "correct": "B",
+   "explanation": "Ethylene oxide (and low-temperature hydrogen peroxide plasma) sterilizes heat- and moisture-sensitive items. Autoclaving and dry heat would damage them, and boiling does not achieve sterilization."
+  },
+  {
+   "id": "q_95fccf79",
+   "topics": [
+    "Suturing Techniques & Wound Closure"
+   ],
+   "q": "A surgeon needs to close the fascia after a midline laparotomy. Which suture is most appropriate?",
+   "options": {
+    "A": "Running 3-0 silk",
+    "B": "Fine absorbable monofilament such as 5-0 poliglecaprone",
+    "C": "Plain catgut",
+    "D": "Looped long-lasting monofilament such as PDS or nylon"
+   },
+   "correct": "D",
+   "explanation": "Fascia requires a strong, slowly absorbable or nonabsorbable monofilament (e.g., looped PDS) to hold for weeks until healing. Plain catgut and fine rapidly absorbing sutures lose strength too soon."
+  },
+  {
+   "id": "q_5b5c3461",
+   "topics": [
+    "Suturing Techniques & Wound Closure"
+   ],
+   "q": "Which feature best describes monofilament sutures compared with braided sutures?",
+   "options": {
+    "A": "Lower tissue drag and lower risk of harboring bacteria",
+    "B": "Greater capillarity",
+    "C": "Easier handling with excellent knot security",
+    "D": "Higher tensile strength and better knot security"
+   },
+   "correct": "A",
+   "explanation": "Monofilament sutures have a smooth surface with less tissue drag and less bacterial harboring, but poorer handling and knot security. Braided sutures have capillarity and can harbor bacteria."
+  },
+  {
+   "id": "q_f61500ef",
+   "topics": [
+    "Suturing Techniques & Wound Closure"
+   ],
+   "q": "A 25-year-old man has a clean, 3-cm laceration of the forearm 4 hours after injury with minimal contamination. What is the most appropriate closure?",
+   "options": {
+    "A": "Primary closure after irrigation",
+    "B": "Delayed primary closure at day 4",
+    "C": "Healing by secondary intention",
+    "D": "Skin graft"
+   },
+   "correct": "A",
+   "explanation": "A clean laceration presenting early can be closed primarily after irrigation and debridement. Delayed closure is reserved for contaminated wounds."
+  },
+  {
+   "id": "q_d25307a0",
+   "topics": [
+    "Wound Healing: Primary, Secondary & Tertiary Intention"
+   ],
+   "q": "A heavily contaminated traumatic wound is debrided, left open, and sutured closed 4 days later after no infection develops. This is healing by which mechanism?",
+   "options": {
+    "A": "Regeneration",
+    "B": "Primary intention",
+    "C": "Secondary intention",
+    "D": "Tertiary intention (delayed primary closure)"
+   },
+   "correct": "D",
+   "explanation": "Tertiary intention is delayed primary closure after a period of observation and wound care, used for contaminated wounds. Secondary intention means the wound heals by granulation and contraction without closure."
+  },
+  {
+   "id": "q_73f72351",
+   "topics": [
+    "Wound Healing: Primary, Secondary & Tertiary Intention"
+   ],
+   "q": "Which cell type predominates in the wound during the proliferative phase and is responsible for collagen synthesis?",
+   "options": {
+    "A": "Plasma cells",
+    "B": "Eosinophils",
+    "C": "Neutrophils",
+    "D": "Fibroblasts"
+   },
+   "correct": "D",
+   "explanation": "Fibroblasts predominate in the proliferative phase and synthesize collagen (type III initially, later replaced by type I). Neutrophils dominate the early inflammatory phase."
+  },
+  {
+   "id": "q_ab71df39",
+   "topics": [
+    "Wound Healing: Primary, Secondary & Tertiary Intention"
+   ],
+   "q": "A malnourished patient with poor wound healing is found to have a deficiency of a cofactor required for hydroxylation of proline and lysine in collagen. Which deficiency is this?",
+   "options": {
+    "A": "Vitamin C",
+    "B": "Vitamin B12",
+    "C": "Vitamin K",
+    "D": "Vitamin D"
+   },
+   "correct": "A",
+   "explanation": "Vitamin C is required for prolyl and lysyl hydroxylation in collagen synthesis. Deficiency causes weak collagen and impaired healing (scurvy)."
+  },
+  {
+   "id": "q_2edf0969",
+   "topics": [
+    "Surgical Site Infections: Prevention, Classification & Management"
+   ],
+   "q": "A patient undergoes elective colectomy. Which measure has the strongest evidence for reducing surgical site infection?",
+   "options": {
+    "A": "Continuing antibiotics for 5 days postoperatively",
+    "B": "Prophylactic antibiotic given within 60 minutes before incision",
+    "C": "Placing a drain in all patients",
+    "D": "Shaving the incision site the night before"
+   },
+   "correct": "B",
+   "explanation": "Prophylactic antibiotics within 60 minutes before incision are a key SSI prevention measure. Shaving increases SSI risk, and prolonged postoperative antibiotics are not beneficial."
+  },
+  {
+   "id": "q_e8f90627",
+   "topics": [
+    "Surgical Site Infections: Prevention, Classification & Management"
+   ],
+   "q": "A patient undergoes appendectomy for perforated appendicitis with purulent peritonitis. According to CDC wound classification, this is which class?",
+   "options": {
+    "A": "Class II (clean-contaminated)",
+    "B": "Class III (contaminated)",
+    "C": "Class IV (dirty/infected)",
+    "D": "Class I (clean)"
+   },
+   "correct": "C",
+   "explanation": "Operations in the presence of established infection or perforated viscera with pus are class IV (dirty). Class III covers acute nonpurulent inflammation or major spillage."
+  },
+  {
+   "id": "q_2c1a998f",
+   "topics": [
+    "Surgical Site Infections: Prevention, Classification & Management"
+   ],
+   "q": "A patient develops a red, warm, purulent incision 7 days after hernia repair with no systemic toxicity. What is the primary treatment?",
+   "options": {
+    "A": "Open the incision, drain the pus, and pack the wound",
+    "B": "Oral antibiotics alone",
+    "C": "Reoperation to remove mesh",
+    "D": "IV vancomycin alone with the incision closed"
+   },
+   "correct": "A",
+   "explanation": "Superficial SSI with purulence is treated primarily by opening the incision and draining. Antibiotics are added only for significant surrounding cellulitis or systemic signs."
+  },
+  {
+   "id": "q_07090cda",
+   "topics": [
+    "Postoperative Complications: Fever, DVT, Ileus, Anastomotic Leak"
+   ],
+   "q": "A patient has fever of 39 C on postoperative day 1 after abdominal surgery, with clear lungs and a clean wound. What is the most likely cause?",
+   "options": {
+    "A": "Deep vein thrombosis",
+    "B": "Anastomotic leak",
+    "C": "Atelectasis or the inflammatory response to surgery",
+    "D": "Surgical site infection"
+   },
+   "correct": "C",
+   "explanation": "Fever on POD 1 is usually due to the inflammatory response or atelectasis and rarely infectious. Wound infection typically appears around POD 5-7."
+  },
+  {
+   "id": "q_e26fbcaa",
+   "topics": [
+    "Postoperative Complications: Fever, DVT, Ileus, Anastomotic Leak"
+   ],
+   "q": "A patient on POD 5 after low anterior resection develops fever, tachycardia, and worsening abdominal pain with leukocytosis. CT shows extraluminal air and fluid near the anastomosis. What is the most likely diagnosis?",
+   "options": {
+    "A": "Urinary tract infection",
+    "B": "Wound dehiscence",
+    "C": "Postoperative ileus",
+    "D": "Anastomotic leak"
+   },
+   "correct": "D",
+   "explanation": "Fever, tachycardia, and pain around POD 5-7 with extraluminal air and fluid near the anastomosis indicate an anastomotic leak. Ileus would not cause fever and focal collection."
+  },
+  {
+   "id": "q_3ee143df",
+   "topics": [
+    "Postoperative Complications: Fever, DVT, Ileus, Anastomotic Leak"
+   ],
+   "q": "A patient on POD 3 after total hip arthroplasty develops unilateral calf swelling and pain. Duplex ultrasound confirms proximal DVT. What is the most appropriate initial treatment?",
+   "options": {
+    "A": "Therapeutic anticoagulation",
+    "B": "Immediate IVC filter in all cases",
+    "C": "Aspirin only",
+    "D": "Compression stockings alone"
+   },
+   "correct": "A",
+   "explanation": "Proximal DVT requires therapeutic anticoagulation. IVC filters are reserved for contraindications to anticoagulation."
+  },
+  {
+   "id": "q_177861bb",
+   "topics": [
+    "Postoperative Pain Management"
+   ],
+   "q": "A patient has severe postoperative pain after laparotomy. Which approach to analgesia is recommended to reduce opioid requirements?",
+   "options": {
+    "A": "Benzodiazepines alone",
+    "B": "Opioid monotherapy",
+    "C": "Avoiding all analgesia to prevent ileus",
+    "D": "Multimodal analgesia combining acetaminophen, NSAIDs, and regional techniques"
+   },
+   "correct": "D",
+   "explanation": "Multimodal analgesia (acetaminophen, NSAIDs, regional/epidural blocks) reduces opioid use and opioid-related side effects. This is a core ERAS principle."
+  },
+  {
+   "id": "q_aff5ceb5",
+   "topics": [
+    "Postoperative Pain Management"
+   ],
+   "q": "Which adverse effect of opioid use is most relevant in the postoperative patient who also needs early return of bowel function?",
+   "options": {
+    "A": "Hypertension",
+    "B": "Diarrhea",
+    "C": "Ileus and constipation",
+    "D": "Urinary incontinence"
+   },
+   "correct": "C",
+   "explanation": "Opioids reduce GI motility, causing ileus and constipation. This is why opioid-sparing strategies are favored."
+  },
+  {
+   "id": "q_a1102a04",
+   "topics": [
+    "Postoperative Pain Management"
+   ],
+   "q": "A patient on patient-controlled analgesia with morphine becomes difficult to arouse with a respiratory rate of 6 per minute. What is the next best step?",
+   "options": {
+    "A": "Give flumazenil",
+    "B": "Administer naloxone and support ventilation",
+    "C": "Observe and recheck in 1 hour",
+    "D": "Increase the PCA dose"
+   },
+   "correct": "B",
+   "explanation": "Opioid-induced respiratory depression is treated by stopping the opioid, supporting ventilation, and giving naloxone. Flumazenil reverses benzodiazepines."
+  },
+  {
+   "id": "q_576d26f7",
+   "topics": [
+    "Fluid & Electrolyte Management in Surgical Patients"
+   ],
+   "q": "A postoperative patient needs maintenance IV fluids. Which is the daily maintenance requirement for a 70-kg adult using the 4-2-1 rule?",
+   "options": {
+    "A": "About 20 mL/hour",
+    "B": "About 40 mL/hour",
+    "C": "About 200 mL/hour",
+    "D": "About 110 mL/hour"
+   },
+   "correct": "D",
+   "explanation": "By the 4-2-1 rule, 40 mL/h for the first 10 kg, 20 mL/h for the next 10 kg, and 1 mL/kg/h for the rest: 40+20+50 = 110 mL/h."
+  },
+  {
+   "id": "q_1f700371",
+   "topics": [
+    "Fluid & Electrolyte Management in Surgical Patients"
+   ],
+   "q": "A patient with a high-output small bowel fistula has a metabolic profile of hypokalemia and non-gap metabolic acidosis. What is the cause of the acidosis?",
+   "options": {
+    "A": "Lactic acid production",
+    "B": "Vomiting of gastric acid",
+    "C": "Ketoacid accumulation",
+    "D": "Loss of bicarbonate-rich intestinal secretions"
+   },
+   "correct": "D",
+   "explanation": "Small bowel and pancreatic fluids are rich in bicarbonate, so their loss causes non-anion-gap metabolic acidosis. Gastric losses cause metabolic alkalosis."
+  },
+  {
+   "id": "q_201c8b55",
+   "topics": [
+    "Fluid & Electrolyte Management in Surgical Patients"
+   ],
+   "q": "A patient with persistent vomiting from pyloric outlet obstruction is evaluated. Which laboratory pattern is expected?",
+   "options": {
+    "A": "Hyperkalemic metabolic acidosis",
+    "B": "Hypercalcemic metabolic acidosis",
+    "C": "Hyponatremic respiratory acidosis",
+    "D": "Hypochloremic, hypokalemic metabolic alkalosis"
+   },
+   "correct": "D",
+   "explanation": "Loss of gastric HCl leads to hypochloremic hypokalemic metabolic alkalosis, with volume depletion promoting renal potassium wasting. Treatment is saline with potassium."
+  },
+  {
+   "id": "q_252c719a",
+   "topics": [
+    "Nutritional Support: Enteral vs Parenteral Nutrition"
+   ],
+   "q": "A stable patient with a functioning gastrointestinal tract needs nutritional support after major surgery. Which route is preferred?",
+   "options": {
+    "A": "No nutrition for 2 weeks",
+    "B": "Total parenteral nutrition",
+    "C": "Enteral nutrition",
+    "D": "Peripheral parenteral nutrition"
+   },
+   "correct": "C",
+   "explanation": "Enteral nutrition is preferred when the gut works because it maintains mucosal integrity and has fewer infectious complications than TPN."
+  },
+  {
+   "id": "q_037a81b0",
+   "topics": [
+    "Nutritional Support: Enteral vs Parenteral Nutrition"
+   ],
+   "q": "A patient on TPN develops hyperglycemia, fatty liver, and cholestasis after several weeks. Which strategy best reduces these complications?",
+   "options": {
+    "A": "Increase dextrose load",
+    "B": "Transition to enteral feeding as soon as possible",
+    "C": "Add more amino acids",
+    "D": "Stop all lipids permanently"
+   },
+   "correct": "B",
+   "explanation": "Prolonged TPN causes steatosis, cholestasis, and gallbladder sludge; moving to enteral feeding is the most effective approach. Excess dextrose worsens hepatic steatosis."
+  },
+  {
+   "id": "q_14770f93",
+   "topics": [
+    "Nutritional Support: Enteral vs Parenteral Nutrition"
+   ],
+   "q": "A malnourished patient begins aggressive refeeding and develops weakness, arrhythmias, and respiratory failure. Which lab abnormality is characteristic?",
+   "options": {
+    "A": "Hypercalcemia",
+    "B": "Hypernatremia",
+    "C": "Hyperphosphatemia",
+    "D": "Hypophosphatemia"
+   },
+   "correct": "D",
+   "explanation": "Refeeding syndrome causes intracellular shift of phosphate, potassium, and magnesium with insulin release, resulting in hypophosphatemia and its complications."
+  },
+  {
+   "id": "q_946d7124",
+   "topics": [
+    "Blood Transfusion: Indications, Types & Reactions"
+   ],
+   "q": "A hemodynamically stable hospitalized patient without cardiovascular disease has a hemoglobin of 7.5 g/dL. According to restrictive transfusion guidelines, what is the appropriate action?",
+   "options": {
+    "A": "Transfuse 1 unit of PRBCs at threshold of 7 g/dL, individualized to symptoms",
+    "B": "Transfuse 2 units immediately",
+    "C": "Give iron dextran and never transfuse",
+    "D": "Observe because the threshold is 5 g/dL"
+   },
+   "correct": "A",
+   "explanation": "Restrictive strategy uses a threshold around 7 g/dL for stable patients (8 g/dL for cardiovascular disease or orthopedic surgery), transfusing one unit at a time. Here 7.5 is borderline, and the patient should be assessed for symptoms."
+  },
+  {
+   "id": "q_f10491d2",
+   "topics": [
+    "Blood Transfusion: Indications, Types & Reactions"
+   ],
+   "q": "A patient receiving a transfusion develops fever, chills, and flank pain within minutes, followed by hypotension and hemoglobinuria. What is the mechanism?",
+   "options": {
+    "A": "IgE-mediated reaction",
+    "B": "Recipient cytokines against donor leukocytes",
+    "C": "Donor antibodies against recipient leukocytes",
+    "D": "ABO incompatibility with complement-mediated intravascular hemolysis"
+   },
+   "correct": "D",
+   "explanation": "Acute hemolytic transfusion reaction is due to ABO mismatch (usually clerical error) with preformed antibodies causing intravascular hemolysis. Stop the transfusion immediately."
+  },
+  {
+   "id": "q_a2bf148b",
+   "topics": [
+    "Blood Transfusion: Indications, Types & Reactions"
+   ],
+   "q": "A patient with IgA deficiency develops anaphylaxis during transfusion. Which blood product modification prevents this?",
+   "options": {
+    "A": "Leukoreduced PRBCs",
+    "B": "Irradiated products",
+    "C": "CMV-negative products",
+    "D": "Washed products or products from IgA-deficient donors"
+   },
+   "correct": "D",
+   "explanation": "Anti-IgA antibodies in IgA-deficient recipients cause anaphylaxis; washed cells or IgA-deficient donor products prevent it. Irradiation prevents graft-versus-host disease."
+  },
+  {
+   "id": "q_18d2570c",
+   "topics": [
+    "Acute Appendicitis: Diagnosis, Alvarado Score & Laparoscopic Appendectomy"
+   ],
+   "q": "A 22-year-old man has periumbilical pain migrating to the right lower quadrant, anorexia, and nausea. Alvarado score is 9. What is the most appropriate management?",
+   "options": {
+    "A": "Observation for 2 weeks",
+    "B": "Discharge with analgesics",
+    "C": "Colonoscopy",
+    "D": "Appendectomy after antibiotic therapy and surgical consultation"
+   },
+   "correct": "D",
+   "explanation": "An Alvarado score of 7 or more is highly suggestive of appendicitis and favors surgery (laparoscopic appendectomy)."
+  },
+  {
+   "id": "q_7b0ffa65",
+   "topics": [
+    "Cholecystitis & Cholelithiasis: Diagnosis & Laparoscopic Cholecystectomy"
+   ],
+   "q": "A 40-year-old woman has right upper quadrant pain, fever, and a positive Murphy sign. Ultrasound shows gallstones, wall thickening, and pericholecystic fluid. What is the best management?",
+   "options": {
+    "A": "ERCP in all cases",
+    "B": "Ursodeoxycholic acid alone",
+    "C": "Early laparoscopic cholecystectomy with antibiotics",
+    "D": "Observation until symptoms resolve and elective surgery in 6 months"
+   },
+   "correct": "C",
+   "explanation": "Acute calculous cholecystitis is treated with IV antibiotics and early laparoscopic cholecystectomy, ideally within 72 hours to 7 days of onset."
+  },
+  {
+   "id": "q_c7e001de",
+   "topics": [
+    "Cholecystitis & Cholelithiasis: Diagnosis & Laparoscopic Cholecystectomy"
+   ],
+   "q": "A 45-year-old woman has episodes of postprandial right upper quadrant pain lasting 2 hours, resolving spontaneously. Ultrasound shows gallstones with a normal gallbladder wall and no fever. What is the diagnosis?",
+   "options": {
+    "A": "Acute cholecystitis",
+    "B": "Choledocholithiasis",
+    "C": "Cholangitis",
+    "D": "Biliary colic (symptomatic cholelithiasis)"
+   },
+   "correct": "D",
+   "explanation": "Short, self-limited postprandial pain with stones and no inflammation is biliary colic. Elective cholecystectomy is recommended."
+  },
+  {
+   "id": "q_0a992495",
+   "topics": [
+    "Cholecystitis & Cholelithiasis: Diagnosis & Laparoscopic Cholecystectomy"
+   ],
+   "q": "During laparoscopic cholecystectomy, which step helps prevent bile duct injury?",
+   "options": {
+    "A": "Dividing structures before identifying them",
+    "B": "Using electrocautery near Calot triangle freely",
+    "C": "Obtaining the critical view of safety",
+    "D": "Retracting the infundibulum in line with the common bile duct"
+   },
+   "correct": "C",
+   "explanation": "The critical view of safety (two structures entering the gallbladder, clearing the hepatocystic triangle) prevents misidentification. Retraction in line with the CBD promotes injury."
+  },
+  {
+   "id": "q_f69e67db",
+   "topics": [
+    "Choledocholithiasis & Cholangitis: ERCP Indications"
+   ],
+   "q": "A 60-year-old woman has fever, jaundice, and right upper quadrant pain, and is hypotensive and confused. Ultrasound shows a dilated CBD. What is the best next step?",
+   "options": {
+    "A": "Immediate ERCP with biliary drainage after resuscitation and antibiotics",
+    "B": "Elective cholecystectomy",
+    "C": "Oral antibiotics and outpatient follow-up",
+    "D": "HIDA scan"
+   },
+   "correct": "A",
+   "explanation": "Severe cholangitis (Reynolds pentad) needs resuscitation, IV antibiotics, and urgent biliary decompression by ERCP."
+  },
+  {
+   "id": "q_c44aa1eb",
+   "topics": [
+    "Choledocholithiasis & Cholangitis: ERCP Indications"
+   ],
+   "q": "A patient with gallstones has a total bilirubin of 4 mg/dL, a dilated CBD of 9 mm, and a stone seen in the CBD on ultrasound without cholangitis. What is the preferred next step?",
+   "options": {
+    "A": "Splenectomy",
+    "B": "Observation",
+    "C": "MRI of the brain",
+    "D": "ERCP with stone extraction"
+   },
+   "correct": "D",
+   "explanation": "A visualized CBD stone with jaundice and ductal dilation is a high-risk feature for choledocholithiasis, so ERCP with stone extraction is indicated."
+  },
+  {
+   "id": "q_0bdbc5a5",
+   "topics": [
+    "Acute Pancreatitis: Ranson & Revised Atlanta Classification"
+   ],
+   "q": "A 50-year-old man with alcohol use has epigastric pain radiating to the back and lipase 5 times normal. Which statement best defines severe acute pancreatitis by the Revised Atlanta Classification?",
+   "options": {
+    "A": "Persistent organ failure lasting more than 48 hours",
+    "B": "Any pancreatic necrosis",
+    "C": "Presence of an amylase above 1000",
+    "D": "Ranson score above 1"
+   },
+   "correct": "A",
+   "explanation": "Severe acute pancreatitis is defined by persistent organ failure (>48 hours). Moderate has transient organ failure or local complications."
+  },
+  {
+   "id": "q_a22a2249",
+   "topics": [
+    "Acute Pancreatitis: Ranson & Revised Atlanta Classification"
+   ],
+   "q": "A patient with gallstone pancreatitis is admitted. Which is the most important component of early management?",
+   "options": {
+    "A": "NPO for 2 weeks",
+    "B": "Early ERCP in all cases",
+    "C": "Prophylactic antibiotics",
+    "D": "Aggressive early IV fluid resuscitation with lactated Ringer and analgesia"
+   },
+   "correct": "D",
+   "explanation": "Early goal-directed fluid resuscitation (LR) and analgesia are the basis of care. Prophylactic antibiotics and routine ERCP are not indicated without cholangitis."
+  },
+  {
+   "id": "q_cea95089",
+   "topics": [
+    "Chronic Pancreatitis: Alcohol, Pain Management & Exocrine Insufficiency"
+   ],
+   "q": "A 48-year-old man with chronic alcohol use has chronic pancreatitis with steatorrhea and weight loss. What is the appropriate treatment for the steatorrhea?",
+   "options": {
+    "A": "Pancreatic enzyme replacement with meals",
+    "B": "Loperamide",
+    "C": "Octreotide",
+    "D": "High-dose proton pump inhibitor alone"
+   },
+   "correct": "A",
+   "explanation": "Exocrine insufficiency is treated with pancreatic enzyme replacement taken with meals, often with a PPI to improve efficacy."
+  },
+  {
+   "id": "q_703aa4b5",
+   "topics": [
+    "Chronic Pancreatitis: Alcohol, Pain Management & Exocrine Insufficiency"
+   ],
+   "q": "A patient with chronic pancreatitis has intractable pain, and imaging shows a dilated main pancreatic duct (10 mm) with multiple strictures and stones. Which operation is best?",
+   "options": {
+    "A": "Lateral pancreaticojejunostomy (Puestow)",
+    "B": "Distal gastrectomy",
+    "C": "Cholecystectomy",
+    "D": "Splenectomy"
+   },
+   "correct": "A",
+   "explanation": "A dilated main pancreatic duct with obstruction is treated by a drainage procedure such as lateral pancreaticojejunostomy (Puestow)."
+  },
+  {
+   "id": "q_9665da1f",
+   "topics": [
+    "Chronic Pancreatitis: Alcohol, Pain Management & Exocrine Insufficiency"
+   ],
+   "q": "What is the most important lifestyle intervention for a patient with alcohol-related chronic pancreatitis to slow progression and reduce pain?",
+   "options": {
+    "A": "Daily high-dose NSAIDs",
+    "B": "Increased fat intake",
+    "C": "Alcohol and smoking cessation",
+    "D": "Low-fiber diet"
+   },
+   "correct": "C",
+   "explanation": "Abstinence from alcohol and tobacco is the cornerstone of management and can reduce pain and slow disease progression."
+  },
+  {
+   "id": "q_2ad4a7c2",
+   "topics": [
+    "Pancreatic Cancer: Whipple Procedure (Pancreaticoduodenectomy)"
+   ],
+   "q": "A 65-year-old man has painless jaundice, weight loss, and a palpable nontender gallbladder. What is this sign called?",
+   "options": {
+    "A": "Murphy sign",
+    "B": "Courvoisier sign",
+    "C": "Charcot triad",
+    "D": "Trousseau sign"
+   },
+   "correct": "B",
+   "explanation": "A palpable nontender gallbladder with jaundice suggests malignant biliary obstruction, such as pancreatic head cancer (Courvoisier sign)."
+  },
+  {
+   "id": "q_c0d62acc",
+   "topics": [
+    "Pancreatic Cancer: Whipple Procedure (Pancreaticoduodenectomy)"
+   ],
+   "q": "Which structures are resected in a classic Whipple procedure (pancreaticoduodenectomy)?",
+   "options": {
+    "A": "Pancreatic tail and spleen",
+    "B": "Entire pancreas and colon",
+    "C": "Pancreatic head, duodenum, gallbladder, distal CBD, and often distal stomach",
+    "D": "Left lobe of liver and pancreatic body"
+   },
+   "correct": "C",
+   "explanation": "The Whipple removes the pancreatic head, duodenum, gallbladder, distal common bile duct, with or without the distal stomach, followed by reconstruction."
+  },
+  {
+   "id": "q_03750a60",
+   "topics": [
+    "Pancreatic Cancer: Whipple Procedure (Pancreaticoduodenectomy)"
+   ],
+   "q": "Which is the most common early complication after Whipple procedure?",
+   "options": {
+    "A": "Delayed gastric emptying and pancreatic fistula",
+    "B": "Pulmonary fibrosis",
+    "C": "Hypertension",
+    "D": "Hearing loss"
+   },
+   "correct": "A",
+   "explanation": "Pancreatic fistula and delayed gastric emptying are the most common significant complications after pancreaticoduodenectomy."
+  },
+  {
+   "id": "q_bd3768a0",
+   "topics": [
+    "Peptic Ulcer Disease: Perforation & Surgical Repair"
+   ],
+   "q": "A 58-year-old man with NSAID use has sudden severe epigastric pain with a rigid abdomen. Upright chest film shows free subdiaphragmatic air. What is the next step?",
+   "options": {
+    "A": "Barium swallow",
+    "B": "Endoscopy for biopsy",
+    "C": "Resuscitation, antibiotics, and emergency laparotomy or laparoscopy",
+    "D": "Discharge on PPI"
+   },
+   "correct": "C",
+   "explanation": "Free air with peritonitis indicates perforated peptic ulcer requiring emergency surgical repair after resuscitation."
+  },
+  {
+   "id": "q_6805aefe",
+   "topics": [
+    "Peptic Ulcer Disease: Perforation & Surgical Repair"
+   ],
+   "q": "What is the standard operation for a perforated duodenal ulcer in a hemodynamically unstable patient?",
+   "options": {
+    "A": "Whipple procedure",
+    "B": "Omental patch repair (Graham patch)",
+    "C": "Total gastrectomy",
+    "D": "Vagotomy and antrectomy"
+   },
+   "correct": "B",
+   "explanation": "Simple closure with an omental (Graham) patch is the standard approach. Biopsy is indicated for gastric ulcers to exclude malignancy."
+  },
+  {
+   "id": "q_f1430fa6",
+   "topics": [
+    "Small Bowel Obstruction: Adhesions, Hernia & Conservative vs Surgical"
+   ],
+   "q": "A patient with prior abdominal surgery presents with colicky pain, vomiting, distension, and obstipation. CT shows a transition point with no strangulation signs. What is the initial management?",
+   "options": {
+    "A": "Oral laxatives",
+    "B": "Colonoscopy",
+    "C": "Immediate laparotomy",
+    "D": "NPO, nasogastric decompression, IV fluids, and observation"
+   },
+   "correct": "D",
+   "explanation": "Uncomplicated adhesive SBO is managed nonoperatively initially with decompression and fluids. Surgery is for strangulation or failure to resolve."
+  },
+  {
+   "id": "q_88b45297",
+   "topics": [
+    "Small Bowel Obstruction: Adhesions, Hernia & Conservative vs Surgical"
+   ],
+   "q": "Which finding in a patient with small bowel obstruction mandates urgent surgery?",
+   "options": {
+    "A": "Mild distension",
+    "B": "Partial obstruction improving on day 2",
+    "C": "Fever, peritonitis, leukocytosis, and lactic acidosis suggesting strangulation",
+    "D": "Nausea alone"
+   },
+   "correct": "C",
+   "explanation": "Signs of strangulation or ischemia, such as peritonitis, fever, leukocytosis, or lactic acidosis, require urgent operative intervention."
+  },
+  {
+   "id": "q_15be8ae2",
+   "topics": [
+    "Large Bowel Obstruction: Volvulus & Colorectal Cancer"
+   ],
+   "q": "A 68-year-old man has 3 months of weight loss and narrowing stools, then 2 days of obstipation and distension. CT shows a dilated colon with a transition point at the sigmoid, an apple-core mass, and a competent ileocecal valve. What is the most likely diagnosis?",
+   "options": {
+    "A": "Sigmoid volvulus",
+    "B": "Colon adenocarcinoma causing obstruction",
+    "C": "Ogilvie syndrome",
+    "D": "Diverticular stricture from chronic diverticulitis"
+   },
+   "correct": "B",
+   "explanation": "An apple-core lesion with a transition point and prodromal weight loss and change in stool caliber indicates obstructing colon cancer. Volvulus shows a coffee-bean or bird-beak twist without a mass."
+  },
+  {
+   "id": "q_e2ebe1a7",
+   "topics": [
+    "Large Bowel Obstruction: Volvulus & Colorectal Cancer"
+   ],
+   "q": "A 72-year-old woman with an obstructing sigmoid cancer has a markedly distended cecum of 13 cm on CT with a competent ileocecal valve. Which complication is she most at risk for?",
+   "options": {
+    "A": "Small bowel intussusception",
+    "B": "Cecal perforation from closed-loop obstruction",
+    "C": "Gastric outlet obstruction",
+    "D": "Pseudomembranous colitis"
+   },
+   "correct": "B",
+   "explanation": "A competent ileocecal valve creates a closed loop, so the cecum (largest diameter, Laplace law) perforates first. Urgent decompression or diversion is needed."
+  },
+  {
+   "id": "q_9ccba1d6",
+   "topics": [
+    "Large Bowel Obstruction: Volvulus & Colorectal Cancer"
+   ],
+   "q": "A 75-year-old man has a obstructing, unresectable-appearing but nonperforated left colon cancer, is hemodynamically stable, and has a distended colon. Which is the most appropriate strategy to allow a planned resection later?",
+   "options": {
+    "A": "Colonoscopic detorsion",
+    "B": "Self-expanding metal stent as bridge to surgery",
+    "C": "Intravenous erythromycin",
+    "D": "Neostigmine infusion"
+   },
+   "correct": "B",
+   "explanation": "A colonic stent as a bridge to elective surgery decompresses a malignant left-sided obstruction. Neostigmine treats pseudo-obstruction, and detorsion applies to volvulus."
+  },
+  {
+   "id": "q_0bc07d3f",
+   "topics": [
+    "Volvulus: Sigmoid vs Cecal & Endoscopic/Surgical Detorsion"
+   ],
+   "q": "An elderly nursing-home resident has abdominal distension and obstipation. Abdominal film shows a massively dilated loop shaped like a coffee bean pointing toward the right upper quadrant. What is the diagnosis?",
+   "options": {
+    "A": "Cecal volvulus",
+    "B": "Sigmoid volvulus",
+    "C": "Toxic megacolon",
+    "D": "Small bowel obstruction"
+   },
+   "correct": "B",
+   "explanation": "A coffee-bean sign with the apex directed away from the left lower quadrant is classic for sigmoid volvulus in elderly, constipated, institutionalized patients."
+  },
+  {
+   "id": "q_3f5bade7",
+   "topics": [
+    "Volvulus: Sigmoid vs Cecal & Endoscopic/Surgical Detorsion"
+   ],
+   "q": "A hemodynamically stable patient with sigmoid volvulus and no peritonitis undergoes successful flexible sigmoidoscopic detorsion. What is the next best step?",
+   "options": {
+    "A": "Discharge with observation only",
+    "B": "Cecopexy",
+    "C": "Elective sigmoid resection during the same admission",
+    "D": "Repeat detorsion every 6 months"
+   },
+   "correct": "C",
+   "explanation": "Recurrence after endoscopic detorsion alone is high (up to 50-60%), so elective sigmoid colectomy follows. Cecopexy is for cecal volvulus."
+  },
+  {
+   "id": "q_49787573",
+   "topics": [
+    "Intussusception: Adults vs Pediatric Management"
+   ],
+   "q": "A 7-month-old boy has episodic inconsolable crying with drawing up of the legs, vomiting, and currant-jelly stool. An abdominal mass is palpable and ultrasound shows a target sign. He is stable without peritonitis. What is the initial treatment?",
+   "options": {
+    "A": "Observation with IV fluids only",
+    "B": "Colonoscopic polypectomy",
+    "C": "Immediate laparotomy with bowel resection",
+    "D": "Air or contrast enema reduction"
+   },
+   "correct": "D",
+   "explanation": "Pediatric ileocolic intussusception is usually idiopathic, and a therapeutic air or contrast enema is first-line in the stable child. Surgery is for failed reduction, perforation, or peritonitis."
+  },
+  {
+   "id": "q_e04eb08a",
+   "topics": [
+    "Intussusception: Adults vs Pediatric Management"
+   ],
+   "q": "A 45-year-old woman has intermittent crampy abdominal pain and CT showing a target-shaped bowel segment with a lead-point mass in the small bowel. What is the most appropriate management?",
+   "options": {
+    "A": "Barium enema reduction",
+    "B": "Steroids",
+    "C": "Surgical resection of the involved segment without reduction",
+    "D": "Nasogastric decompression alone"
+   },
+   "correct": "C",
+   "explanation": "Adult intussusception usually has a pathologic lead point (often neoplasm), so surgical resection is standard, often without reduction because of malignancy risk. Enema reduction is for children."
+  },
+  {
+   "id": "q_38092f8f",
+   "topics": [
+    "Intussusception: Adults vs Pediatric Management"
+   ],
+   "q": "A 14-month-old with intussusception develops peritoneal signs and free air on abdominal film. Which is the contraindication to enema reduction illustrated here?",
+   "options": {
+    "A": "Age under 1 year",
+    "B": "Lethargy alone",
+    "C": "Perforation",
+    "D": "Currant-jelly stool"
+   },
+   "correct": "C",
+   "explanation": "Peritonitis or perforation is an absolute contraindication to enema reduction and mandates surgery. Currant-jelly stool does not preclude reduction."
+  },
+  {
+   "id": "q_c0bf0f8f",
+   "topics": [
+    "Diverticulitis: Hinchey Classification & Management"
+   ],
+   "q": "A 58-year-old man has left lower quadrant pain and fever. CT shows sigmoid diverticulitis with a 2-cm pericolic abscess. Which Hinchey stage is this?",
+   "options": {
+    "A": "Stage IV",
+    "B": "Stage III",
+    "C": "Stage Ia/I",
+    "D": "Stage II"
+   },
+   "correct": "C",
+   "explanation": "Hinchey I is a confined pericolic abscess or phlegmon. Stage II is a distant pelvic or retroperitoneal abscess, III purulent peritonitis, IV feculent peritonitis."
+  },
+  {
+   "id": "q_8aba3aac",
+   "topics": [
+    "Diverticulitis: Hinchey Classification & Management"
+   ],
+   "q": "A 62-year-old woman with sigmoid diverticulitis has a 6-cm pelvic abscess on CT and is hemodynamically stable. What is the most appropriate next step?",
+   "options": {
+    "A": "CT-guided percutaneous drainage with antibiotics",
+    "B": "Colonoscopy now",
+    "C": "Outpatient oral antibiotics only",
+    "D": "Emergency Hartmann procedure"
+   },
+   "correct": "A",
+   "explanation": "A diverticular abscess larger than about 3-4 cm in a stable patient is treated with antibiotics and percutaneous drainage. Colonoscopy is avoided in acute inflammation."
+  },
+  {
+   "id": "q_0c5af29b",
+   "topics": [
+    "Diverticulitis: Hinchey Classification & Management"
+   ],
+   "q": "A 70-year-old man has diffuse peritonitis with free air and feculent contamination from perforated diverticulitis. He is hypotensive. What is the preferred operation?",
+   "options": {
+    "A": "Laparoscopic lavage alone",
+    "B": "Antibiotics alone",
+    "C": "Primary anastomosis without diversion",
+    "D": "Hartmann procedure"
+   },
+   "correct": "D",
+   "explanation": "Hinchey IV with instability is managed with sigmoid resection, end colostomy and rectal stump closure (Hartmann). Primary anastomosis in an unstable patient risks leak."
+  },
+  {
+   "id": "q_23335252",
+   "topics": [
+    "Colorectal Cancer: Staging, Resection & Adjuvant Therapy"
+   ],
+   "q": "A 60-year-old man has a rectosigmoid adenocarcinoma invading through the muscularis propria into pericolic fat with 2 positive regional nodes and no distant disease. What stage is this?",
+   "options": {
+    "A": "Stage IIA",
+    "B": "Stage III",
+    "C": "Stage I",
+    "D": "Stage IV"
+   },
+   "correct": "B",
+   "explanation": "Any node-positive disease without distant metastasis is stage III. Stage II is node-negative disease."
+  },
+  {
+   "id": "q_caa00725",
+   "topics": [
+    "Colorectal Cancer: Staging, Resection & Adjuvant Therapy"
+   ],
+   "q": "A patient with stage III colon cancer after curative resection is being counseled about adjuvant therapy. What is the standard recommendation?",
+   "options": {
+    "A": "FOLFOX or CAPOX chemotherapy",
+    "B": "Pelvic radiation alone",
+    "C": "Bevacizumab alone",
+    "D": "Observation only"
+   },
+   "correct": "A",
+   "explanation": "Oxaliplatin-based chemotherapy (FOLFOX/CAPOX) is standard adjuvant therapy for stage III colon cancer. Radiation is not standard for colon (as opposed to rectal) cancer."
+  },
+  {
+   "id": "q_90512c82",
+   "topics": [
+    "Colorectal Cancer: Staging, Resection & Adjuvant Therapy"
+   ],
+   "q": "For curative resection of a cecal adenocarcinoma, which operation and lymph node harvest is appropriate?",
+   "options": {
+    "A": "Segmental ileocecectomy with 3 nodes",
+    "B": "Right hemicolectomy with at least 12 lymph nodes examined",
+    "C": "Appendectomy",
+    "D": "Total abdominal colectomy"
+   },
+   "correct": "B",
+   "explanation": "Oncologic resection requires en bloc removal with the vascular pedicle and at least 12 nodes for adequate staging."
+  },
+  {
+   "id": "q_e1530887",
+   "topics": [
+    "Colon Polyps: Adenomatous vs Hyperplastic & Colonoscopy"
+   ],
+   "q": "A 55-year-old man has a polyp found at screening colonoscopy; pathology shows a 1.2-cm tubulovillous adenoma. Which feature carries the highest malignant potential?",
+   "options": {
+    "A": "Hyperplastic histology",
+    "B": "Villous architecture and larger size",
+    "C": "Pedunculated shape",
+    "D": "Left-sided location"
+   },
+   "correct": "B",
+   "explanation": "Villous histology, size above 1 cm, and high-grade dysplasia increase cancer risk. Hyperplastic polyps have negligible risk."
+  },
+  {
+   "id": "q_2edb2305",
+   "topics": [
+    "Colon Polyps: Adenomatous vs Hyperplastic & Colonoscopy"
+   ],
+   "q": "A 4-mm rectosigmoid polyp is removed and shows hyperplastic histology. What is the appropriate surveillance?",
+   "options": {
+    "A": "Routine screening interval, no special surveillance",
+    "B": "Repeat colonoscopy in 3 years",
+    "C": "Repeat colonoscopy in 1 year",
+    "D": "Colectomy"
+   },
+   "correct": "A",
+   "explanation": "Small distal hyperplastic polyps are benign and do not alter average-risk screening intervals."
+  },
+  {
+   "id": "q_d1561118",
+   "topics": [
+    "Colon Polyps: Adenomatous vs Hyperplastic & Colonoscopy"
+   ],
+   "q": "After complete removal of 3 tubular adenomas under 1 cm, which is the recommended interval for surveillance colonoscopy?",
+   "options": {
+    "A": "3 to 5 years",
+    "B": "6 months",
+    "C": "Annually",
+    "D": "10 years"
+   },
+   "correct": "A",
+   "explanation": "One to two small tubular adenomas warrant 7-10 years and 3-4 adenomas warrant 3-5 years, so this patient with 3 adenomas falls in the 3 to 5 year range."
+  },
+  {
+   "id": "q_6205e4c5",
+   "topics": [
+    "Inflammatory Bowel Disease Surgical Management: Crohn's & UC"
+   ],
+   "q": "A 28-year-old with ulcerative colitis has acute severe disease unresponsive to IV steroids and infliximab with toxic megacolon. What is the most appropriate operation?",
+   "options": {
+    "A": "Total abdominal colectomy with end ileostomy",
+    "B": "Ileocecal resection",
+    "C": "Segmental colectomy",
+    "D": "Proctocolectomy with ileal pouch-anal anastomosis in one stage"
+   },
+   "correct": "A",
+   "explanation": "In unstable fulminant UC, subtotal colectomy with end ileostomy is safest. Pouch construction is deferred."
+  },
+  {
+   "id": "q_ba5ecb52",
+   "topics": [
+    "Inflammatory Bowel Disease Surgical Management: Crohn's & UC"
+   ],
+   "q": "Which of the following is an indication for surgery in ulcerative colitis?",
+   "options": {
+    "A": "Dysplasia or carcinoma",
+    "B": "Skip lesions",
+    "C": "Small bowel strictures",
+    "D": "Perianal fistulas"
+   },
+   "correct": "A",
+   "explanation": "UC is curable by proctocolectomy; indications include dysplasia, cancer, refractory disease, and complications like hemorrhage. Fistulas and strictures suggest Crohn disease."
+  },
+  {
+   "id": "q_bf4191ae",
+   "topics": [
+    "Inflammatory Bowel Disease Surgical Management: Crohn's & UC"
+   ],
+   "q": "A 30-year-old with Crohn disease has a short fibrotic ileal stricture causing recurrent obstruction. What is the preferred surgical approach?",
+   "options": {
+    "A": "Gastrojejunostomy",
+    "B": "Wide ileocecal resection with margins of 10 cm",
+    "C": "Strictureplasty or limited resection preserving bowel length",
+    "D": "Total proctocolectomy"
+   },
+   "correct": "C",
+   "explanation": "In Crohn disease, bowel-sparing strictureplasty or limited resection avoids short bowel syndrome, since surgery is not curative."
+  },
+  {
+   "id": "q_944b8d79",
+   "topics": [
+    "Hemorrhoids: Classification & Treatment Options"
+   ],
+   "q": "A patient has painless bright red blood on toilet paper and a prolapsing hemorrhoid that requires manual reduction. What grade is this?",
+   "options": {
+    "A": "Grade II",
+    "B": "Grade III",
+    "C": "Grade I",
+    "D": "Grade IV"
+   },
+   "correct": "B",
+   "explanation": "Grade III prolapse requires manual reduction. Grade II reduces spontaneously, and grade IV is irreducible."
+  },
+  {
+   "id": "q_51cae915",
+   "topics": [
+    "Hemorrhoids: Classification & Treatment Options"
+   ],
+   "q": "A 40-year-old has bleeding grade II internal hemorrhoids refractory to fiber and fluids. What is the most appropriate office procedure?",
+   "options": {
+    "A": "Hemorrhoidectomy",
+    "B": "Rubber band ligation",
+    "C": "Incision and drainage",
+    "D": "Lateral internal sphincterotomy"
+   },
+   "correct": "B",
+   "explanation": "Rubber band ligation is first-line office therapy for grade I-III internal hemorrhoids. Hemorrhoidectomy is for grade III-IV or failure."
+  },
+  {
+   "id": "q_15d8c7d6",
+   "topics": [
+    "Hemorrhoids: Classification & Treatment Options"
+   ],
+   "q": "A 35-year-old presents with severe anal pain and a tender, bluish perianal lump that appeared 2 days ago after straining. What is the diagnosis and best treatment if seen within 72 hours?",
+   "options": {
+    "A": "Thrombosed external hemorrhoid; excision",
+    "B": "Anal fissure; sphincterotomy",
+    "C": "Rectal prolapse; rectopexy",
+    "D": "Perianal abscess; antibiotics"
+   },
+   "correct": "A",
+   "explanation": "An acutely thrombosed external hemorrhoid causes severe pain and is best excised within 72 hours; later it is managed conservatively."
+  },
+  {
+   "id": "q_a3320feb",
+   "topics": [
+    "Anal Fissure: Conservative & Surgical Treatment"
+   ],
+   "q": "A 32-year-old has severe pain with defecation and small streaks of blood. Examination reveals a posterior midline tear. What is first-line treatment?",
+   "options": {
+    "A": "Fistulotomy",
+    "B": "Rubber band ligation",
+    "C": "Lateral internal sphincterotomy",
+    "D": "Fiber, sitz baths and topical nifedipine or diltiazem"
+   },
+   "correct": "D",
+   "explanation": "Initial therapy for acute fissure is conservative with fiber, sitz baths and topical calcium channel blockers to relieve sphincter spasm."
+  },
+  {
+   "id": "q_904dc748",
+   "topics": [
+    "Anal Fissure: Conservative & Surgical Treatment"
+   ],
+   "q": "A fissure persists after 8 weeks of medical therapy. Which is the definitive surgical treatment with the highest healing rate?",
+   "options": {
+    "A": "Anal dilation",
+    "B": "Lateral internal sphincterotomy",
+    "C": "Hemorrhoidectomy",
+    "D": "Seton placement"
+   },
+   "correct": "B",
+   "explanation": "Lateral internal sphincterotomy has healing rates above 90%. Complications include minor incontinence."
+  },
+  {
+   "id": "q_c76cba2d",
+   "topics": [
+    "Anal Fissure: Conservative & Surgical Treatment"
+   ],
+   "q": "A patient has an anal fissure located laterally with a large sentinel pile. Which should be suspected?",
+   "options": {
+    "A": "Pilonidal sinus",
+    "B": "Typical idiopathic fissure",
+    "C": "Hemorrhoids",
+    "D": "Crohn disease or other secondary cause"
+   },
+   "correct": "D",
+   "explanation": "Fissures off the midline suggest Crohn disease, HIV, tuberculosis, syphilis or malignancy."
+  },
+  {
+   "id": "q_24a43a28",
+   "topics": [
+    "Anorectal Abscess & Fistula-in-Ano"
+   ],
+   "q": "A 38-year-old has a painful, fluctuant perianal swelling with fever. What is the definitive management?",
+   "options": {
+    "A": "Warm sitz baths alone",
+    "B": "Oral antibiotics alone",
+    "C": "Incision and drainage",
+    "D": "Seton placement"
+   },
+   "correct": "C",
+   "explanation": "Anorectal abscess is a surgical emergency treated with incision and drainage; antibiotics alone are insufficient."
+  },
+  {
+   "id": "q_3b9fbb6f",
+   "topics": [
+    "Anorectal Abscess & Fistula-in-Ano"
+   ],
+   "q": "After drainage of a perianal abscess, a patient has persistent drainage from an external opening. Goodsall rule predicts a posterior opening tracks to where?",
+   "options": {
+    "A": "Anterior midline",
+    "B": "Curved tract to the posterior midline internal opening",
+    "C": "Straight radial course",
+    "D": "Ischial tuberosity"
+   },
+   "correct": "B",
+   "explanation": "Goodsall rule: external openings posterior to the transverse anal line track in a curved path to the posterior midline crypt; anterior ones track radially."
+  },
+  {
+   "id": "q_20d853b1",
+   "topics": [
+    "Anorectal Abscess & Fistula-in-Ano"
+   ],
+   "q": "A patient with Crohn disease has a complex transsphincteric fistula involving more than 30% of the sphincter. What is the safest surgical approach?",
+   "options": {
+    "A": "Lateral sphincterotomy",
+    "B": "Fistulotomy",
+    "C": "Hemorrhoidectomy",
+    "D": "Draining seton"
+   },
+   "correct": "D",
+   "explanation": "Fistulotomy risks incontinence with significant sphincter involvement; a draining seton controls sepsis while preserving continence."
+  },
+  {
+   "id": "q_dea24d90",
+   "topics": [
+    "Pilonidal Disease"
+   ],
+   "q": "A 22-year-old hirsute man has intermittent pain and discharge in the natal cleft with an abscess. What is the treatment of an acute abscess?",
+   "options": {
+    "A": "Incision and drainage off midline",
+    "B": "Wide excision with flap",
+    "C": "Colostomy",
+    "D": "Antibiotics alone"
+   },
+   "correct": "A",
+   "explanation": "Acute pilonidal abscess is treated by incision and drainage, preferably off midline. Definitive surgery is deferred."
+  },
+  {
+   "id": "q_4a72f223",
+   "topics": [
+    "Pilonidal Disease"
+   ],
+   "q": "Which is the most likely cause of pilonidal disease?",
+   "options": {
+    "A": "Crohn disease",
+    "B": "Bacterial anal gland infection",
+    "C": "Congenital sacral cyst only",
+    "D": "Acquired ingrown hair penetrating the skin"
+   },
+   "correct": "D",
+   "explanation": "Pilonidal disease is thought to be acquired from penetration of hair into the gluteal cleft skin, causing a foreign body reaction."
+  },
+  {
+   "id": "q_c4f81a1d",
+   "topics": [
+    "Pilonidal Disease"
+   ],
+   "q": "A patient has recurrent chronic pilonidal sinus after drainage. Which procedure reduces recurrence by flattening the natal cleft?",
+   "options": {
+    "A": "Repeat I&D",
+    "B": "Observation only",
+    "C": "Limberg or Karydakis flap",
+    "D": "Fistulotomy"
+   },
+   "correct": "C",
+   "explanation": "Off-midline flap closures such as the Limberg or Karydakis flap flatten the cleft and reduce recurrence."
+  },
+  {
+   "id": "q_1913a87c",
+   "topics": [
+    "Femoral Hernia"
+   ],
+   "q": "A 70-year-old woman has a tender irreducible groin bulge below and lateral to the pubic tubercle with vomiting. What is the diagnosis?",
+   "options": {
+    "A": "Indirect inguinal hernia",
+    "B": "Direct inguinal hernia",
+    "C": "Incarcerated femoral hernia",
+    "D": "Spigelian hernia"
+   },
+   "correct": "C",
+   "explanation": "Femoral hernias occur below the inguinal ligament, more commonly in women, and have a high strangulation risk."
+  },
+  {
+   "id": "q_a77bf66a",
+   "topics": [
+    "Femoral Hernia"
+   ],
+   "q": "Which structure forms the medial border of the femoral ring?",
+   "options": {
+    "A": "Lacunar ligament",
+    "B": "Femoral vein",
+    "C": "Inguinal ligament",
+    "D": "Pectineus fascia"
+   },
+   "correct": "A",
+   "explanation": "The femoral ring is bordered medially by the lacunar (Gimbernat) ligament, anteriorly by the inguinal ligament, laterally by the femoral vein, and posteriorly by Cooper ligament."
+  },
+  {
+   "id": "q_e502ccee",
+   "topics": [
+    "Femoral Hernia"
+   ],
+   "q": "What is the recommended management of a femoral hernia discovered in an asymptomatic woman?",
+   "options": {
+    "A": "Truss",
+    "B": "Elective repair, because of high incarceration risk",
+    "C": "Watchful waiting",
+    "D": "Antibiotics"
+   },
+   "correct": "B",
+   "explanation": "Femoral hernias should be repaired even if asymptomatic given the narrow neck and high risk of strangulation."
+  },
+  {
+   "id": "q_296732cf",
+   "topics": [
+    "Umbilical & Ventral Hernia Repair"
+   ],
+   "q": "A 3-year-old has a small asymptomatic umbilical hernia. What is the best management?",
+   "options": {
+    "A": "Observation until age 4-5 years",
+    "B": "Immediate repair",
+    "C": "Mesh repair",
+    "D": "Binding with a coin"
+   },
+   "correct": "A",
+   "explanation": "Pediatric umbilical hernias usually close spontaneously by age 4-5; repair is for persistent defects or incarceration."
+  },
+  {
+   "id": "q_7f2e8444",
+   "topics": [
+    "Umbilical & Ventral Hernia Repair"
+   ],
+   "q": "A 50-year-old man has a 3-cm symptomatic ventral hernia. Which repair has lower recurrence?",
+   "options": {
+    "A": "Observation",
+    "B": "Primary suture repair",
+    "C": "Skin closure",
+    "D": "Mesh repair"
+   },
+   "correct": "D",
+   "explanation": "Mesh repair lowers recurrence compared with suture repair for adult ventral hernias."
+  },
+  {
+   "id": "q_fc19297c",
+   "topics": [
+    "Umbilical & Ventral Hernia Repair"
+   ],
+   "q": "A cirrhotic patient with ascites has an umbilical hernia with skin ulceration and leakage. What is the best step?",
+   "options": {
+    "A": "Apply binder",
+    "B": "Control ascites then repair urgently",
+    "C": "Elective repair after transplant only",
+    "D": "Ignore it"
+   },
+   "correct": "B",
+   "explanation": "Leaking or ulcerated hernias in ascites require repair after optimizing ascites control because of risk of rupture and peritonitis."
+  },
+  {
+   "id": "q_c1bffc17",
+   "topics": [
+    "Incisional Hernia"
+   ],
+   "q": "Which is the strongest risk factor for incisional hernia?",
+   "options": {
+    "A": "Low BMI",
+    "B": "Young age",
+    "C": "Vertical skin crease",
+    "D": "Surgical site infection"
+   },
+   "correct": "D",
+   "explanation": "Wound infection is a leading risk factor, along with obesity, smoking, and midline incisions."
+  },
+  {
+   "id": "q_12ac1b35",
+   "topics": [
+    "Incisional Hernia"
+   ],
+   "q": "A patient has a 6-cm midline incisional hernia, obesity and smoking. What should be advised before elective repair?",
+   "options": {
+    "A": "Immediate surgery",
+    "B": "Weight loss and smoking cessation",
+    "C": "No treatment",
+    "D": "Binder permanently"
+   },
+   "correct": "B",
+   "explanation": "Optimizing modifiable risk factors reduces wound complications and recurrence."
+  },
+  {
+   "id": "q_d747f3a2",
+   "topics": [
+    "Incisional Hernia"
+   ],
+   "q": "Which mesh position is generally preferred in open incisional hernia repair?",
+   "options": {
+    "A": "Subcutaneous",
+    "B": "Intraperitoneal without coating",
+    "C": "Onlay only",
+    "D": "Retrorectus (sublay) position"
+   },
+   "correct": "D",
+   "explanation": "Sublay retromuscular mesh placement has low recurrence and infection rates."
+  },
+  {
+   "id": "q_356f28f4",
+   "topics": [
+    "Hiatal Hernia & Anti-reflux Surgery (Nissen Fundoplication)"
+   ],
+   "q": "A 60-year-old has postprandial chest fullness and an intrathoracic stomach in a paraesophageal hernia, with the GE junction in its normal position. What type is this?",
+   "options": {
+    "A": "Type II",
+    "B": "Type IV",
+    "C": "Type III",
+    "D": "Type I"
+   },
+   "correct": "A",
+   "explanation": "Type II (pure paraesophageal) has the fundus herniating alongside a normally located GE junction; type I is sliding."
+  },
+  {
+   "id": "q_cf96bd28",
+   "topics": [
+    "Hiatal Hernia & Anti-reflux Surgery (Nissen Fundoplication)"
+   ],
+   "q": "What is the most common type of hiatal hernia?",
+   "options": {
+    "A": "Type IV",
+    "B": "Mixed type III",
+    "C": "Paraesophageal type II",
+    "D": "Sliding type I"
+   },
+   "correct": "D",
+   "explanation": "Type I sliding hernias account for about 90-95%."
+  },
+  {
+   "id": "q_b0195a37",
+   "topics": [
+    "Hiatal Hernia & Anti-reflux Surgery (Nissen Fundoplication)"
+   ],
+   "q": "What is the main purpose of a Nissen fundoplication?",
+   "options": {
+    "A": "Resect the stomach",
+    "B": "Dilate the pylorus",
+    "C": "Divide the vagus nerve",
+    "D": "Wrap the gastric fundus 360 degrees around the lower esophagus to augment the LES barrier"
+   },
+   "correct": "D",
+   "explanation": "A Nissen wraps the fundus circumferentially around the distal esophagus to reduce reflux; a common complication is dysphagia and gas-bloat."
+  },
+  {
+   "id": "q_087f7b6e",
+   "topics": [
+    "Breast Cancer: Lumpectomy, Mastectomy & Sentinel Node Biopsy"
+   ],
+   "q": "A 52-year-old with a 1.5-cm invasive ductal carcinoma and clinically negative axilla is planned for lumpectomy. What axillary procedure is appropriate?",
+   "options": {
+    "A": "Sentinel lymph node biopsy",
+    "B": "No axillary evaluation ever",
+    "C": "Full axillary dissection",
+    "D": "Radiation to the contralateral breast"
+   },
+   "correct": "A",
+   "explanation": "Sentinel node biopsy is standard for clinically node-negative disease."
+  },
+  {
+   "id": "q_30a1cb2a",
+   "topics": [
+    "Breast Cancer: Lumpectomy, Mastectomy & Sentinel Node Biopsy"
+   ],
+   "q": "Which is an absolute contraindication to breast-conserving therapy?",
+   "options": {
+    "A": "Age over 70",
+    "B": "Prior chest wall radiation",
+    "C": "Positive ER status",
+    "D": "Tumor under 2 cm"
+   },
+   "correct": "B",
+   "explanation": "Prior therapeutic radiation to the chest wall precludes additional whole-breast radiation. Other contraindications include first/second trimester pregnancy and diffuse malignant calcifications."
+  },
+  {
+   "id": "q_8a90d33b",
+   "topics": [
+    "Breast Cancer: Lumpectomy, Mastectomy & Sentinel Node Biopsy"
+   ],
+   "q": "After lumpectomy for invasive breast cancer, what is the standard adjuvant local therapy?",
+   "options": {
+    "A": "Bilateral oophorectomy",
+    "B": "No treatment",
+    "C": "Mastectomy",
+    "D": "Whole breast radiation"
+   },
+   "correct": "D",
+   "explanation": "Breast-conserving surgery requires whole-breast radiation to reduce local recurrence."
+  },
+  {
+   "id": "q_6c03777a",
+   "topics": [
+    "Benign Breast Disease: Fibroadenoma, Cyst & Abscess"
+   ],
+   "q": "A 22-year-old has a mobile, rubbery, well-circumscribed painless breast mass. What is the most likely diagnosis?",
+   "options": {
+    "A": "Invasive lobular carcinoma",
+    "B": "Fibroadenoma",
+    "C": "Fat necrosis",
+    "D": "Phyllodes only"
+   },
+   "correct": "B",
+   "explanation": "Fibroadenoma is the most common benign breast tumor in young women; ultrasound shows a well-circumscribed oval mass."
+  },
+  {
+   "id": "q_bbb297c2",
+   "topics": [
+    "Benign Breast Disease: Fibroadenoma, Cyst & Abscess"
+   ],
+   "q": "A 40-year-old has a palpable breast lump that disappears on aspiration of clear fluid. What is the next step?",
+   "options": {
+    "A": "Excisional biopsy",
+    "B": "Reassure and observe",
+    "C": "Chemotherapy",
+    "D": "Mastectomy"
+   },
+   "correct": "B",
+   "explanation": "A simple cyst that resolves entirely with clear aspirate needs no further workup; bloody fluid or residual mass would require evaluation."
+  },
+  {
+   "id": "q_125c658e",
+   "topics": [
+    "Benign Breast Disease: Fibroadenoma, Cyst & Abscess"
+   ],
+   "q": "A lactating woman has a fluctuant, erythematous breast mass with fever. What is the best treatment?",
+   "options": {
+    "A": "Mastectomy",
+    "B": "Radiation",
+    "C": "Ultrasound-guided aspiration or drainage with antibiotics and continued breastfeeding",
+    "D": "Stop all feeding and observe"
+   },
+   "correct": "C",
+   "explanation": "Lactational breast abscess is treated with needle aspiration or drainage plus anti-staphylococcal antibiotics, and continued milk removal."
+  },
+  {
+   "id": "q_c2b22723",
+   "topics": [
+    "Gynecomastia: Evaluation & Surgical Management"
+   ],
+   "q": "A 16-year-old boy has bilateral tender subareolar enlargement during puberty. What is the best management?",
+   "options": {
+    "A": "Reassurance and observation",
+    "B": "Testosterone injection",
+    "C": "Tamoxifen",
+    "D": "Mastectomy"
+   },
+   "correct": "A",
+   "explanation": "Pubertal gynecomastia is common and usually resolves within 1-2 years."
+  },
+  {
+   "id": "q_cf45c7e7",
+   "topics": [
+    "Gynecomastia: Evaluation & Surgical Management"
+   ],
+   "q": "A 60-year-old man has a hard, eccentric, nontender unilateral breast mass with nipple retraction. What is the next step?",
+   "options": {
+    "A": "Reassure",
+    "B": "Mammography and biopsy",
+    "C": "Observe",
+    "D": "Tamoxifen"
+   },
+   "correct": "B",
+   "explanation": "Hard unilateral eccentric masses suggest male breast cancer and require imaging and tissue diagnosis."
+  },
+  {
+   "id": "q_97f2de7d",
+   "topics": [
+    "Gynecomastia: Evaluation & Surgical Management"
+   ],
+   "q": "A man with persistent painful gynecomastia of 2 years duration, with normal endocrine workup, wants treatment. What is the best option?",
+   "options": {
+    "A": "Wait 5 more years",
+    "B": "Radiation of the testes",
+    "C": "Surgical excision with or without liposuction",
+    "D": "Spironolactone"
+   },
+   "correct": "C",
+   "explanation": "Long-standing fibrotic gynecomastia does not respond to medication and is treated surgically."
+  },
+  {
+   "id": "q_daacfd0a",
+   "topics": [
+    "Thyroidectomy: Total vs Hemithyroidectomy & Complications"
+   ],
+   "q": "A 38-year-old woman has a 1.5 cm papillary thyroid carcinoma confined to one lobe on ultrasound, with no lymphadenopathy, no radiation history, and no extrathyroidal extension. Which is the most appropriate surgical option?",
+   "options": {
+    "A": "Total thyroidectomy with modified radical neck dissection",
+    "B": "Total thyroidectomy with prophylactic central neck dissection",
+    "C": "Lobectomy (hemithyroidectomy) alone",
+    "D": "Subtotal thyroidectomy"
+   },
+   "correct": "C",
+   "explanation": "Low-risk unifocal papillary carcinoma 1-4 cm without adverse features can be treated with lobectomy per ATA guidelines. Total thyroidectomy with neck dissection is reserved for larger, multifocal, or node-positive disease."
+  },
+  {
+   "id": "q_50182cab",
+   "topics": [
+    "Thyroidectomy: Total vs Hemithyroidectomy & Complications"
+   ],
+   "q": "On postoperative day 2 after total thyroidectomy, a 45-year-old woman reports perioral numbness and tingling in the fingers. Tapping anterior to the ear produces facial twitching. What is the most appropriate immediate treatment?",
+   "options": {
+    "A": "Oral calcium and calcitriol, with IV calcium gluconate if symptoms are severe",
+    "B": "Levothyroxine dose increase",
+    "C": "Oral phosphate supplementation",
+    "D": "IV furosemide"
+   },
+   "correct": "A",
+   "explanation": "Symptomatic hypocalcemia from transient hypoparathyroidism (positive Chvostek sign) is treated with calcium, with IV calcium gluconate for significant symptoms, plus calcitriol. Phosphate would worsen hypocalcemia and levothyroxine is unrelated."
+  },
+  {
+   "id": "q_d4258be0",
+   "topics": [
+    "Thyroidectomy: Total vs Hemithyroidectomy & Complications"
+   ],
+   "q": "After thyroidectomy, a patient has a hoarse, breathy voice but no stridor. Laryngoscopy shows a paralyzed left vocal cord in the paramedian position. Which structure was most likely injured?",
+   "options": {
+    "A": "Hypoglossal nerve",
+    "B": "Left vagus nerve at the carotid sheath",
+    "C": "Left recurrent laryngeal nerve",
+    "D": "External branch of the superior laryngeal nerve"
+   },
+   "correct": "C",
+   "explanation": "Unilateral recurrent laryngeal nerve injury causes hoarseness with an immobile cord. External superior laryngeal nerve injury causes voice fatigue and loss of high pitch with a normally mobile cord."
+  },
+  {
+   "id": "q_a085a591",
+   "topics": [
+    "Parathyroidectomy: Primary Hyperparathyroidism"
+   ],
+   "q": "A 58-year-old woman has a serum calcium of 11.4 mg/dL with elevated PTH, a 24-hour urine calcium of 380 mg, and a T-score of -2.8 at the distal radius. She is asymptomatic. What is the best next step?",
+   "options": {
+    "A": "Calcium and vitamin D restriction",
+    "B": "Observation with annual calcium only",
+    "C": "Parathyroidectomy",
+    "D": "Start a thiazide diuretic"
+   },
+   "correct": "C",
+   "explanation": "Osteoporosis and other end-organ involvement are indications for surgery in asymptomatic primary hyperparathyroidism, which is the only definitive cure. Thiazides raise calcium and are not appropriate."
+  },
+  {
+   "id": "q_ad47d585",
+   "topics": [
+    "Parathyroidectomy: Primary Hyperparathyroidism"
+   ],
+   "q": "A patient undergoes focused parathyroidectomy for a single adenoma. Which intraoperative finding best confirms cure?",
+   "options": {
+    "A": "A greater than 50% drop in intact PTH 10 minutes after excision, falling into the normal range",
+    "B": "Absence of hypertension on the table",
+    "C": "Normalized serum phosphate in the operating room",
+    "D": "Frozen section showing chief cells"
+   },
+   "correct": "A",
+   "explanation": "Intraoperative PTH, with a short half-life, should fall by more than 50% from the highest baseline to confirm removal of all hyperfunctioning tissue. Frozen section cannot distinguish adenoma from normal gland."
+  },
+  {
+   "id": "q_c3a83b7f",
+   "topics": [
+    "Parathyroidectomy: Primary Hyperparathyroidism"
+   ],
+   "q": "Three days after parathyroidectomy for severe long-standing hyperparathyroidism with bone disease, a patient develops profound hypocalcemia, hypophosphatemia, and hypomagnesemia despite normal PTH. What is the diagnosis?",
+   "options": {
+    "A": "Permanent hypoparathyroidism",
+    "B": "Vitamin D intoxication",
+    "C": "Hungry bone syndrome",
+    "D": "Pseudohypoparathyroidism"
+   },
+   "correct": "C",
+   "explanation": "Hungry bone syndrome follows rapid remineralization of bone after PTH excess is removed, causing low calcium, phosphate, and magnesium with a preserved PTH. Hypoparathyroidism would show low PTH and high phosphate."
+  },
+  {
+   "id": "q_885a3b92",
+   "topics": [
+    "Adrenalectomy: Indications (Pheochromocytoma, Conn's, Cushing's)"
+   ],
+   "q": "A 40-year-old man with episodic headache, sweating, and palpitations has a 4 cm adrenal mass and elevated plasma free metanephrines. Which preoperative step is most important before adrenalectomy?",
+   "options": {
+    "A": "Diuretic therapy",
+    "B": "Glucocorticoid replacement",
+    "C": "Alpha-adrenergic blockade, then beta-blockade",
+    "D": "Beta-blocker alone"
+   },
+   "correct": "C",
+   "explanation": "Alpha-blockade (phenoxybenzamine or doxazosin) must precede beta-blockade to avoid unopposed alpha stimulation and hypertensive crisis. Volume expansion is also given."
+  },
+  {
+   "id": "q_7aec489e",
+   "topics": [
+    "Adrenalectomy: Indications (Pheochromocytoma, Conn's, Cushing's)"
+   ],
+   "q": "A 45-year-old woman has resistant hypertension, hypokalemia, an elevated aldosterone-to-renin ratio, and a unilateral 1.5 cm adrenal adenoma confirmed by adrenal venous sampling. What is the best treatment?",
+   "options": {
+    "A": "Laparoscopic unilateral adrenalectomy",
+    "B": "Bilateral adrenalectomy",
+    "C": "ACE inhibitor therapy",
+    "D": "Lifelong spironolactone only"
+   },
+   "correct": "A",
+   "explanation": "Unilateral aldosterone-producing adenoma lateralized by venous sampling is cured or improved by adrenalectomy. Spironolactone is for bilateral hyperplasia or non-surgical patients."
+  },
+  {
+   "id": "q_4b47c168",
+   "topics": [
+    "Adrenalectomy: Indications (Pheochromocytoma, Conn's, Cushing's)"
+   ],
+   "q": "A patient undergoes unilateral adrenalectomy for a cortisol-secreting adenoma. Postoperatively she becomes hypotensive and lethargic with hyponatremia. What is the most likely cause?",
+   "options": {
+    "A": "Hyperaldosteronism",
+    "B": "Thyroid storm",
+    "C": "Adrenal insufficiency from suppression of the contralateral gland",
+    "D": "Pheochromocytoma crisis"
+   },
+   "correct": "C",
+   "explanation": "Chronic hypercortisolism suppresses the remaining adrenal via ACTH, so perioperative and postoperative glucocorticoid replacement is required. Hypotension with hyponatremia points to adrenal insufficiency."
+  },
+  {
+   "id": "q_14df04bf",
+   "topics": [
+    "Splenectomy: Trauma, Hematologic & Vaccination Requirements"
+   ],
+   "q": "A 25-year-old man is hypotensive after a motor vehicle collision. FAST shows free fluid in the left upper quadrant, and he remains unstable despite resuscitation. What is the next step?",
+   "options": {
+    "A": "CT scan of the abdomen",
+    "B": "Splenic artery angioembolization",
+    "C": "Observation with serial hemoglobin",
+    "D": "Emergency laparotomy with splenectomy or repair"
+   },
+   "correct": "D",
+   "explanation": "Hemodynamic instability with a positive FAST mandates laparotomy. CT and angioembolization are for stable patients."
+  },
+  {
+   "id": "q_f81fec45",
+   "topics": [
+    "Splenectomy: Trauma, Hematologic & Vaccination Requirements"
+   ],
+   "q": "A 30-year-old woman with immune thrombocytopenia fails corticosteroids and rituximab and has persistent platelets below 20,000/uL. Which procedure offers the highest chance of durable remission?",
+   "options": {
+    "A": "Plasma exchange",
+    "B": "Splenectomy",
+    "C": "Platelet transfusion",
+    "D": "Repeated IVIG infusions"
+   },
+   "correct": "B",
+   "explanation": "Splenectomy removes the main site of platelet destruction and produces sustained remission in about 60-70% of refractory ITP. IVIG is only temporary."
+  },
+  {
+   "id": "q_2917bcf7",
+   "topics": [
+    "Splenectomy: Trauma, Hematologic & Vaccination Requirements"
+   ],
+   "q": "A patient is scheduled for elective splenectomy. Which vaccines should be given at least 2 weeks before surgery?",
+   "options": {
+    "A": "Rabies and typhoid",
+    "B": "Hepatitis A and varicella",
+    "C": "Oral polio and yellow fever",
+    "D": "Pneumococcal, meningococcal, and Haemophilus influenzae type b"
+   },
+   "correct": "D",
+   "explanation": "Asplenic patients are at risk of overwhelming post-splenectomy infection from encapsulated organisms: Streptococcus pneumoniae, N. meningitidis, and H. influenzae. Vaccination is ideally completed 2 weeks before surgery."
+  },
+  {
+   "id": "q_1fb5c05b",
+   "topics": [
+    "Liver Resection: Hepatocellular Carcinoma & Metastases"
+   ],
+   "q": "A 60-year-old man with hepatitis B cirrhosis, Child-Pugh A, normal portal pressures, and bilirubin has a single 4 cm HCC. What is the best treatment?",
+   "options": {
+    "A": "Hepatic resection",
+    "B": "Whole-liver radiation",
+    "C": "Palliative care only",
+    "D": "Systemic chemotherapy"
+   },
+   "correct": "A",
+   "explanation": "A solitary HCC in well-compensated cirrhosis without portal hypertension is treated with resection. Transplant is considered if function is poor or Milan criteria are met with decompensation."
+  },
+  {
+   "id": "q_833f4e15",
+   "topics": [
+    "Liver Resection: Hepatocellular Carcinoma & Metastases"
+   ],
+   "q": "A 55-year-old man had a sigmoid colectomy for adenocarcinoma 1 year ago. CT now shows two resectable metastases in the right hepatic lobe and no extrahepatic disease. What is the best approach?",
+   "options": {
+    "A": "Observation",
+    "B": "Hospice referral",
+    "C": "Hepatic resection of the metastases with adequate liver remnant",
+    "D": "Liver transplantation"
+   },
+   "correct": "C",
+   "explanation": "Resectable colorectal liver metastases with preserved remnant function are treated with resection, offering long-term survival in a substantial proportion. Transplant is not standard."
+  },
+  {
+   "id": "q_0de7eead",
+   "topics": [
+    "Liver Resection: Hepatocellular Carcinoma & Metastases"
+   ],
+   "q": "Before extended right hepatectomy, which measure best helps reduce the risk of postoperative liver failure when the predicted future liver remnant is too small?",
+   "options": {
+    "A": "Increased protein intake",
+    "B": "Portal vein embolization",
+    "C": "TIPS placement",
+    "D": "Hepatic artery ligation"
+   },
+   "correct": "B",
+   "explanation": "Portal vein embolization induces hypertrophy of the future liver remnant before major resection. TIPS lowers portal pressure and does not induce growth."
+  },
+  {
+   "id": "q_3c773431",
+   "topics": [
+    "Liver Transplantation: Indications & MELD Score"
+   ],
+   "q": "Which laboratory values are used to calculate the MELD score?",
+   "options": {
+    "A": "Albumin, bilirubin, INR, and ascites",
+    "B": "AST, ALT, bilirubin, and albumin",
+    "C": "Platelets, INR, creatinine, and albumin",
+    "D": "Bilirubin, INR, creatinine, and sodium"
+   },
+   "correct": "D",
+   "explanation": "MELD-Na incorporates serum bilirubin, INR, creatinine, and sodium to predict 3-month mortality and prioritize transplant allocation. Albumin and ascites are components of Child-Pugh."
+  },
+  {
+   "id": "q_13b2aecf",
+   "topics": [
+    "Liver Transplantation: Indications & MELD Score"
+   ],
+   "q": "A 50-year-old man with cirrhosis has a single 3 cm hepatocellular carcinoma and decompensated liver disease unsuitable for resection. Which criteria define eligibility for transplant?",
+   "options": {
+    "A": "Rome criteria",
+    "B": "Milan criteria",
+    "C": "Ranson criteria",
+    "D": "Glasgow criteria"
+   },
+   "correct": "B",
+   "explanation": "The Milan criteria (single tumor up to 5 cm, or up to 3 tumors each up to 3 cm, without vascular invasion or extrahepatic spread) identify HCC patients with excellent post-transplant outcomes."
+  },
+  {
+   "id": "q_1f8bb78e",
+   "topics": [
+    "Liver Transplantation: Indications & MELD Score"
+   ],
+   "q": "A 35-year-old woman presents with fulminant liver failure after acetaminophen overdose, with grade III encephalopathy and INR of 6.5 despite N-acetylcysteine. What is the best management?",
+   "options": {
+    "A": "Lactulose and discharge",
+    "B": "Urgent listing for liver transplantation",
+    "C": "Corticosteroid therapy",
+    "D": "Observation for spontaneous recovery"
+   },
+   "correct": "B",
+   "explanation": "Acute liver failure with severe encephalopathy and coagulopathy not responding to NAC is an indication for emergent transplant evaluation. Prognosis criteria such as King's College guide listing."
+  },
+  {
+   "id": "q_462a03d5",
+   "topics": [
+    "Esophagectomy: Esophageal Cancer & Technique"
+   ],
+   "q": "A 62-year-old man with a history of long-standing GERD and Barrett esophagus has dysphagia. Biopsy shows adenocarcinoma of the distal esophagus. Staging shows T2N0M0. What is the preferred treatment?",
+   "options": {
+    "A": "Esophagectomy, with neoadjuvant therapy considered",
+    "B": "Proton pump inhibitor only",
+    "C": "Esophageal stent only",
+    "D": "Radiation therapy alone"
+   },
+   "correct": "A",
+   "explanation": "Resectable distal esophageal adenocarcinoma is treated with esophagectomy, often with neoadjuvant chemoradiation per CROSS trial. Stents are palliative."
+  },
+  {
+   "id": "q_1fe5c41c",
+   "topics": [
+    "Esophagectomy: Esophageal Cancer & Technique"
+   ],
+   "q": "A patient undergoes Ivor Lewis esophagectomy. Which describes the approach?",
+   "options": {
+    "A": "Abdominal and right thoracic incisions with intrathoracic anastomosis",
+    "B": "Laparoscopic transhiatal approach with no chest entry",
+    "C": "Cervical and abdominal incisions without thoracotomy",
+    "D": "Left thoracoabdominal incision only"
+   },
+   "correct": "A",
+   "explanation": "Ivor Lewis uses laparotomy and right thoracotomy with an intrathoracic anastomosis. The transhiatal approach uses abdominal and cervical incisions without thoracotomy."
+  },
+  {
+   "id": "q_497bf884",
+   "topics": [
+    "Esophagectomy: Esophageal Cancer & Technique"
+   ],
+   "q": "On postoperative day 5 after esophagectomy, a patient develops fever, tachycardia, and leukocytosis. Contrast esophagram shows extravasation at the anastomosis. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Gastric outlet obstruction",
+    "B": "Pulmonary embolism",
+    "C": "Chylothorax",
+    "D": "Anastomotic leak"
+   },
+   "correct": "D",
+   "explanation": "Anastomotic leak is a feared complication occurring in the first week with sepsis and extravasation of contrast. Chylothorax presents with milky pleural fluid with high triglycerides."
+  },
+  {
+   "id": "q_74fd8329",
+   "topics": [
+    "Gastrectomy: Gastric Cancer, Billroth I & II"
+   ],
+   "q": "A patient has a Billroth II gastrectomy. Which describes the reconstruction?",
+   "options": {
+    "A": "Roux-en-Y esophagojejunostomy only",
+    "B": "Gastrojejunostomy with closure of the duodenal stump",
+    "C": "Gastroduodenostomy",
+    "D": "Vagotomy with pyloroplasty"
+   },
+   "correct": "B",
+   "explanation": "Billroth II connects the remnant stomach to the jejunum (loop gastrojejunostomy) and closes the duodenal stump. Billroth I is gastroduodenostomy."
+  },
+  {
+   "id": "q_00d0f7c1",
+   "topics": [
+    "Gastrectomy: Gastric Cancer, Billroth I & II"
+   ],
+   "q": "Six weeks after Billroth II gastrectomy, a patient has bilious vomiting, epigastric pain, and postprandial fullness without relief from vomiting. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Peptic ulcer perforation",
+    "B": "Gastroparesis",
+    "C": "Alkaline reflux gastritis",
+    "D": "Dumping syndrome"
+   },
+   "correct": "C",
+   "explanation": "Bile reflux into the remnant stomach causes pain and bilious vomiting unrelieved by emesis. Dumping presents with early vasomotor symptoms and diarrhea after meals."
+  },
+  {
+   "id": "q_d08594c0",
+   "topics": [
+    "Gastrectomy: Gastric Cancer, Billroth I & II"
+   ],
+   "q": "A 65-year-old man has gastric adenocarcinoma of the distal antrum with no metastases. What is the standard surgical procedure?",
+   "options": {
+    "A": "Truncal vagotomy alone",
+    "B": "Endoscopic mucosal resection",
+    "C": "Subtotal gastrectomy with D2 lymphadenectomy and negative margins",
+    "D": "Wedge resection"
+   },
+   "correct": "C",
+   "explanation": "Curative resection requires adequate margins and regional lymphadenectomy; subtotal gastrectomy is appropriate for distal tumors. Endoscopic resection is for early mucosal lesions only."
+  },
+  {
+   "id": "q_c98c7645",
+   "topics": [
+    "Bariatric Surgery: RYGB, Sleeve Gastrectomy & Band"
+   ],
+   "q": "A 40-year-old woman with BMI 42 and severe GERD requests bariatric surgery. Which operation is generally preferred?",
+   "options": {
+    "A": "Roux-en-Y gastric bypass",
+    "B": "Sleeve gastrectomy",
+    "C": "Intragastric balloon",
+    "D": "Adjustable gastric banding"
+   },
+   "correct": "A",
+   "explanation": "RYGB is preferred in obese patients with significant GERD because sleeve gastrectomy can worsen reflux. It also yields strong weight loss and diabetes remission."
+  },
+  {
+   "id": "q_a9dd5b3f",
+   "topics": [
+    "Bariatric Surgery: RYGB, Sleeve Gastrectomy & Band"
+   ],
+   "q": "After Roux-en-Y gastric bypass, a patient develops sweating, palpitations, and diarrhea 20 minutes after meals. What is the best initial management?",
+   "options": {
+    "A": "Parenteral nutrition",
+    "B": "Dietary modification with small frequent low-carbohydrate meals",
+    "C": "Octreotide infusion",
+    "D": "Reoperation with reversal"
+   },
+   "correct": "B",
+   "explanation": "Early dumping is managed first with dietary changes; octreotide is used in refractory cases."
+  },
+  {
+   "id": "q_5de498bc",
+   "topics": [
+    "Bariatric Surgery: RYGB, Sleeve Gastrectomy & Band"
+   ],
+   "q": "Which micronutrient deficiency is classically associated with Roux-en-Y gastric bypass, due to loss of intrinsic factor interaction and acid?",
+   "options": {
+    "A": "Vitamin K",
+    "B": "Sodium",
+    "C": "Vitamin C",
+    "D": "Vitamin B12"
+   },
+   "correct": "D",
+   "explanation": "Bypass of the stomach reduces acid and intrinsic factor availability, causing B12 deficiency along with iron and calcium malabsorption."
+  },
+  {
+   "id": "q_bd1c84af",
+   "topics": [
+    "Abdominal Trauma: FAST Exam, Damage Control Surgery"
+   ],
+   "q": "A 30-year-old man hit by a car is hypotensive with HR 130 and abdominal distension. FAST shows free fluid in Morison pouch. What is the next step?",
+   "options": {
+    "A": "Admit for observation",
+    "B": "Diagnostic peritoneal lavage",
+    "C": "CT scan with contrast",
+    "D": "Immediate exploratory laparotomy"
+   },
+   "correct": "D",
+   "explanation": "Hemodynamic instability with positive FAST requires laparotomy without delay. CT is for stable patients."
+  },
+  {
+   "id": "q_1803973a",
+   "topics": [
+    "Abdominal Trauma: FAST Exam, Damage Control Surgery"
+   ],
+   "q": "Which triad of conditions defines the lethal triad that prompts damage control surgery?",
+   "options": {
+    "A": "Fever, tachycardia, and leukocytosis",
+    "B": "Hypotension, hypoxia, and hyperglycemia",
+    "C": "Hypokalemia, hypocalcemia, and hypomagnesemia",
+    "D": "Hypothermia, acidosis, and coagulopathy"
+   },
+   "correct": "D",
+   "explanation": "Hypothermia, acidosis, and coagulopathy create a vicious cycle; damage control limits surgery to hemorrhage and contamination control with delayed definitive repair."
+  },
+  {
+   "id": "q_de7ec0ef",
+   "topics": [
+    "Abdominal Trauma: FAST Exam, Damage Control Surgery"
+   ],
+   "q": "A stable patient with blunt abdominal trauma has a CT showing a grade III splenic laceration without active extravasation. What is the best management?",
+   "options": {
+    "A": "Immediate splenectomy",
+    "B": "Nonoperative management with serial exams and monitoring",
+    "C": "Discharge home",
+    "D": "Emergent laparotomy"
+   },
+   "correct": "B",
+   "explanation": "Hemodynamically stable patients with splenic injury are managed nonoperatively with monitoring, with angioembolization for blush."
+  },
+  {
+   "id": "q_f74d1229",
+   "topics": [
+    "Thoracic Trauma: Rib Fractures, Pneumothorax & Hemothorax"
+   ],
+   "q": "A 28-year-old man with a stab wound to the chest is dyspneic with absent breath sounds on the right, hypotension, distended neck veins, and tracheal deviation to the left. What is the immediate next step?",
+   "options": {
+    "A": "Needle decompression followed by chest tube",
+    "B": "CT chest",
+    "C": "Chest radiograph",
+    "D": "Intubation only"
+   },
+   "correct": "A",
+   "explanation": "Tension pneumothorax is a clinical diagnosis requiring immediate decompression. Imaging delays life-saving treatment."
+  },
+  {
+   "id": "q_9c519811",
+   "topics": [
+    "Thoracic Trauma: Rib Fractures, Pneumothorax & Hemothorax"
+   ],
+   "q": "A trauma patient has a chest tube placed for hemothorax with 1,500 mL of blood returned immediately. What is the indication for thoracotomy?",
+   "options": {
+    "A": "Pleural effusion on ultrasound",
+    "B": "Output of 100 mL in the first hour",
+    "C": "Initial output of 1,500 mL or ongoing output above 200 mL per hour",
+    "D": "Presence of any blood on chest radiograph"
+   },
+   "correct": "C",
+   "explanation": "Massive hemothorax (1,500 mL initial or more than 200 mL/h for 2-4 hours) requires operative exploration."
+  },
+  {
+   "id": "q_93ca6d9a",
+   "topics": [
+    "Thoracic Trauma: Rib Fractures, Pneumothorax & Hemothorax"
+   ],
+   "q": "A 70-year-old woman has multiple right rib fractures (ribs 4 to 8) and pain-limited breathing with SpO2 of 90%. What is the best intervention to prevent pneumonia?",
+   "options": {
+    "A": "Bed rest and sedation",
+    "B": "Multimodal analgesia including regional block or epidural",
+    "C": "Rib binding with a tight wrap",
+    "D": "Prophylactic intubation"
+   },
+   "correct": "B",
+   "explanation": "Adequate analgesia allows deep breathing and coughing and reduces pulmonary complications, especially in the elderly. Binding restricts ventilation."
+  },
+  {
+   "id": "q_0966f3dc",
+   "topics": [
+    "Vascular Surgery: AAA Repair, Carotid Endarterectomy"
+   ],
+   "q": "A 68-year-old man has an asymptomatic 5.8 cm infrarenal abdominal aortic aneurysm. What is the best management?",
+   "options": {
+    "A": "Elective repair",
+    "B": "Annual ultrasound",
+    "C": "Repeat in 5 years",
+    "D": "Beta-blocker only"
+   },
+   "correct": "A",
+   "explanation": "Repair is indicated for AAA 5.5 cm or larger in men, or if growing more than 1 cm per year or symptomatic."
+  },
+  {
+   "id": "q_d192a4f4",
+   "topics": [
+    "Vascular Surgery: AAA Repair, Carotid Endarterectomy"
+   ],
+   "q": "A 66-year-old man has a transient episode of left monocular blindness. Duplex shows 80% stenosis of the ipsilateral internal carotid artery. What is the best treatment?",
+   "options": {
+    "A": "Warfarin",
+    "B": "Aspirin alone",
+    "C": "Observation",
+    "D": "Carotid endarterectomy with medical therapy"
+   },
+   "correct": "D",
+   "explanation": "Symptomatic carotid stenosis of 70-99% benefits from endarterectomy within 2 weeks of the event."
+  },
+  {
+   "id": "q_b2b3d5c4",
+   "topics": [
+    "Vascular Surgery: AAA Repair, Carotid Endarterectomy"
+   ],
+   "q": "A man with a known AAA presents with sudden severe abdominal and back pain, hypotension, and a pulsatile abdominal mass. What is the next step?",
+   "options": {
+    "A": "Observation",
+    "B": "CT angiography",
+    "C": "Blood pressure lowering with esmolol",
+    "D": "Immediate operative repair"
+   },
+   "correct": "D",
+   "explanation": "A ruptured AAA in an unstable patient requires immediate repair. Permissive hypotension is used; imaging delays care."
+  },
+  {
+   "id": "q_5423fcbb",
+   "topics": [
+    "Peripheral Vascular Disease: Bypass Surgery & Amputation"
+   ],
+   "q": "A 65-year-old smoker has calf claudication at 100 meters, which does not improve despite 3 months of supervised exercise, smoking cessation, and cilostazol. ABI is 0.6. What is the next step?",
+   "options": {
+    "A": "Immediate amputation",
+    "B": "Imaging and consideration of revascularization",
+    "C": "Continued observation without change",
+    "D": "Warfarin"
+   },
+   "correct": "B",
+   "explanation": "Lifestyle-limiting claudication refractory to optimal medical therapy may warrant revascularization after imaging."
+  },
+  {
+   "id": "q_333b84a7",
+   "topics": [
+    "Peripheral Vascular Disease: Bypass Surgery & Amputation"
+   ],
+   "q": "A diabetic patient has rest pain, a non-healing heel ulcer, and absent pedal pulses with ABI of 0.3. What is the diagnosis?",
+   "options": {
+    "A": "Venous insufficiency",
+    "B": "Intermittent claudication",
+    "C": "Diabetic neuropathy alone",
+    "D": "Chronic limb-threatening ischemia"
+   },
+   "correct": "D",
+   "explanation": "Rest pain or tissue loss with severely reduced ABI defines chronic limb-threatening ischemia requiring revascularization."
+  },
+  {
+   "id": "q_e1953204",
+   "topics": [
+    "Peripheral Vascular Disease: Bypass Surgery & Amputation"
+   ],
+   "q": "A patient with acute limb ischemia has a cold, pulseless, paralyzed leg with anesthesia of the foot. What is the best next step?",
+   "options": {
+    "A": "Immediate heparin and urgent revascularization or amputation",
+    "B": "Oral aspirin",
+    "C": "Compression stockings",
+    "D": "Observation"
+   },
+   "correct": "A",
+   "explanation": "Class III ischemia indicates irreversible damage; urgent revascularization or amputation with heparin is required."
+  },
+  {
+   "id": "q_799fc9d1",
+   "topics": [
+    "Skin & Soft Tissue: Cysts, Lipomas, Melanoma Excision"
+   ],
+   "q": "A 45-year-old has a 1.2 mm thick melanoma on the back. What is the recommended wide excision margin?",
+   "options": {
+    "A": "1 to 2 cm",
+    "B": "5 mm",
+    "C": "3 cm",
+    "D": "5 cm"
+   },
+   "correct": "A",
+   "explanation": "Breslow thickness 1.01-2 mm warrants 1-2 cm margins; more than 2 mm requires 2 cm."
+  },
+  {
+   "id": "q_df41b801",
+   "topics": [
+    "Skin & Soft Tissue: Cysts, Lipomas, Melanoma Excision"
+   ],
+   "q": "A 30-year-old has a mobile, soft, painless, rubbery mass in the subcutaneous tissue of the shoulder that has grown slowly. What is the most likely diagnosis?",
+   "options": {
+    "A": "Epidermoid cyst",
+    "B": "Lipoma",
+    "C": "Liposarcoma",
+    "D": "Lymphoma"
+   },
+   "correct": "B",
+   "explanation": "Lipomas are soft, mobile, painless subcutaneous fatty tumors. Liposarcomas are usually deep and larger."
+  },
+  {
+   "id": "q_b19eb734",
+   "topics": [
+    "Skin & Soft Tissue: Cysts, Lipomas, Melanoma Excision"
+   ],
+   "q": "A patient has a painless dome-shaped nodule with a central punctum that occasionally discharges cheesy material. What is the best definitive treatment?",
+   "options": {
+    "A": "Complete excision of the cyst wall",
+    "B": "Incision and drainage only",
+    "C": "Oral antibiotics",
+    "D": "Cryotherapy"
+   },
+   "correct": "A",
+   "explanation": "Epidermoid cysts recur unless the entire cyst wall is excised."
+  },
+  {
+   "id": "q_177078fc",
+   "topics": [
+    "Necrotizing Fasciitis: Surgical Debridement Emergency"
+   ],
+   "q": "A diabetic man has rapidly spreading erythema of the thigh, pain out of proportion to the exam, bullae, and hypotension. What is the most important step?",
+   "options": {
+    "A": "Topical therapy",
+    "B": "Emergent surgical debridement with broad-spectrum antibiotics",
+    "C": "MRI before any intervention",
+    "D": "Oral antibiotics and observation"
+   },
+   "correct": "B",
+   "explanation": "Necrotizing fasciitis requires immediate surgical exploration and debridement; delay increases mortality."
+  },
+  {
+   "id": "q_44b2253e",
+   "topics": [
+    "Necrotizing Fasciitis: Surgical Debridement Emergency"
+   ],
+   "q": "Which empiric antibiotic regimen is appropriate for necrotizing soft tissue infection?",
+   "options": {
+    "A": "Vancomycin plus piperacillin-tazobactam plus clindamycin",
+    "B": "Fluconazole",
+    "C": "Oral ciprofloxacin",
+    "D": "Cephalexin alone"
+   },
+   "correct": "A",
+   "explanation": "Broad coverage for MRSA, gram-negatives, and anaerobes is needed; clindamycin suppresses toxin production."
+  },
+  {
+   "id": "q_dd6fcd06",
+   "topics": [
+    "Necrotizing Fasciitis: Surgical Debridement Emergency"
+   ],
+   "q": "Intraoperatively, the surgeon finds gray, necrotic fascia with thin foul-smelling dishwater fluid and no resistance to blunt finger dissection. What does this indicate?",
+   "options": {
+    "A": "Positive finger test confirming necrotizing fasciitis",
+    "B": "Normal fascia",
+    "C": "Simple cellulitis",
+    "D": "Abscess only"
+   },
+   "correct": "A",
+   "explanation": "Lack of resistance to finger dissection along the fascial plane is a classic intraoperative sign."
+  },
+  {
+   "id": "q_3e2f8368",
+   "topics": [
+    "Drain & Ostomy Management"
+   ],
+   "q": "A patient with a new ileostomy has high output of 2 L per day with dizziness and elevated creatinine. What is the best initial management?",
+   "options": {
+    "A": "Immediate reversal",
+    "B": "Fluid and electrolyte replacement with antimotility agents",
+    "C": "Increase oral fiber",
+    "D": "Stoma revision only"
+   },
+   "correct": "B",
+   "explanation": "High-output stoma causes dehydration; replace fluids and use loperamide."
+  },
+  {
+   "id": "q_33687a4c",
+   "topics": [
+    "Drain & Ostomy Management"
+   ],
+   "q": "A closed suction drain is placed after pancreatic resection. Elevated drain amylase is most consistent with which complication?",
+   "options": {
+    "A": "Pancreatic fistula",
+    "B": "Hematoma",
+    "C": "Bile leak",
+    "D": "Chylous leak"
+   },
+   "correct": "A",
+   "explanation": "High amylase drain fluid indicates a pancreatic fistula."
+  },
+  {
+   "id": "q_957c1c86",
+   "topics": [
+    "Drain & Ostomy Management"
+   ],
+   "q": "On the first postoperative day, a colostomy stoma appears dusky and dark. What is the next step?",
+   "options": {
+    "A": "Immediate reoperation",
+    "B": "Test tube assessment to determine depth of ischemia",
+    "C": "Apply warm compresses only",
+    "D": "Reassure and discharge"
+   },
+   "correct": "B",
+   "explanation": "Test tube and lubricated light assessment determines whether ischemia is superficial or extends below fascia, which requires revision."
+  },
+  {
+   "id": "q_a031a976",
+   "topics": [
+    "Laparoscopic Principles & Complications"
+   ],
+   "q": "Which is a known physiologic effect of CO2 pneumoperitoneum?",
+   "options": {
+    "A": "Increased cardiac output always",
+    "B": "Decreased venous return and increased systemic vascular resistance",
+    "C": "Decreased intrathoracic pressure",
+    "D": "Hypocapnia"
+   },
+   "correct": "B",
+   "explanation": "Pneumoperitoneum raises intra-abdominal pressure, decreasing venous return and raising SVR and CO2 absorption."
+  },
+  {
+   "id": "q_adc48f24",
+   "topics": [
+    "Laparoscopic Principles & Complications"
+   ],
+   "q": "During laparoscopy, a patient suddenly develops hypotension, a mill-wheel murmur, and a drop in end-tidal CO2. What is the diagnosis?",
+   "options": {
+    "A": "Anaphylaxis",
+    "B": "MI",
+    "C": "Gas embolism",
+    "D": "Pneumothorax"
+   },
+   "correct": "C",
+   "explanation": "CO2 embolism produces a mill-wheel murmur and sudden hemodynamic collapse; place patient in left lateral decubitus Trendelenburg."
+  },
+  {
+   "id": "q_b45f389f",
+   "topics": [
+    "Laparoscopic Principles & Complications"
+   ],
+   "q": "A patient has pain at a 12 mm trocar site, bulging, and obstruction days after laparoscopic surgery. What is the likely diagnosis?",
+   "options": {
+    "A": "Port-site infection",
+    "B": "Seroma",
+    "C": "Port-site hernia",
+    "D": "Pneumoperitoneum"
+   },
+   "correct": "C",
+   "explanation": "Fascial defects at 10 mm or larger port sites predispose to hernia with bowel incarceration."
+  },
+  {
+   "id": "q_4a438192",
+   "topics": [
+    "Robotic Surgery: Da Vinci System & Applications"
+   ],
+   "q": "Which is a key advantage of the da Vinci robotic system over conventional laparoscopy?",
+   "options": {
+    "A": "3D visualization and wristed instruments with improved dexterity",
+    "B": "Tactile feedback",
+    "C": "Shorter setup time",
+    "D": "Lower cost"
+   },
+   "correct": "A",
+   "explanation": "The system offers 3D high-definition view, tremor filtering, and articulated instruments, but lacks haptic feedback and costs more."
+  },
+  {
+   "id": "q_85b7ac7e",
+   "topics": [
+    "Robotic Surgery: Da Vinci System & Applications"
+   ],
+   "q": "Which surgery is among the most common robotic applications?",
+   "options": {
+    "A": "Cardiac transplant",
+    "B": "Radical prostatectomy",
+    "C": "Hip replacement",
+    "D": "Craniotomy"
+   },
+   "correct": "B",
+   "explanation": "Robotic prostatectomy is the most widely adopted robotic procedure in the US."
+  },
+  {
+   "id": "q_aa3041f8",
+   "topics": [
+    "Robotic Surgery: Da Vinci System & Applications"
+   ],
+   "q": "What is a recognized limitation of robotic surgery?",
+   "options": {
+    "A": "Inability to scale motion",
+    "B": "Limited instrument motion",
+    "C": "Lack of haptic feedback",
+    "D": "Poor visualization"
+   },
+   "correct": "C",
+   "explanation": "Surgeons cannot feel tissue tension, requiring visual cues."
+  }
+ ]
+}

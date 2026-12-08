@@ -1,0 +1,379 @@
+[
+ {
+  "specialty": "Medical Education",
+  "topic": "Medical Curriculum Design: Outcome-Based Education & Competency Frameworks",
+  "q": "A medical school is redesigning its curriculum using an outcome-based education model. Which step should come first in the design process?",
+  "options": {
+   "A": "Selecting the lecture schedule for each module",
+   "B": "Defining the graduate competencies expected at the end of training",
+   "C": "Choosing the assessment software platform",
+   "D": "Assigning faculty to teaching blocks"
+  },
+  "correct": "B",
+  "explanation": "Outcome-based education begins with defining the intended exit outcomes (competencies), after which content, teaching methods and assessment are aligned backward to them. Scheduling, software and staffing are downstream decisions."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "USMLE Step 1, 2 & 3: Exam Structure, Content Blueprint & Study Strategies",
+  "q": "Which statement about the USMLE sequence is most accurate?",
+  "options": {
+   "A": "Step 1 is scored pass/fail, and Step 2 CK retains a three-digit numeric score",
+   "B": "Step 1 and Step 2 CK are both scored pass/fail",
+   "C": "Step 3 is taken before Step 2 CK",
+   "D": "Step 2 CS is still a required component"
+  },
+  "correct": "A",
+  "explanation": "Since 2022 Step 1 is reported pass/fail, while Step 2 CK still has a numeric score, making it more influential in residency selection. The Step 2 CS exam was permanently discontinued."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Problem-Based Learning (PBL): Process, Tutor Role & Assessment",
+  "q": "In a PBL tutorial, students are stuck on a case and look to the tutor to supply the diagnosis. What is the most appropriate tutor response?",
+  "options": {
+   "A": "Give a brief lecture summarizing the diagnosis",
+   "B": "Ask open-ended questions that prompt the group to identify what they know and need to learn",
+   "C": "Assign the case to another group",
+   "D": "Tell the students to read the textbook and return next week"
+  },
+  "correct": "B",
+  "explanation": "The PBL tutor is a facilitator who stimulates group reasoning and self-directed learning with open questions rather than delivering content. Lecturing undermines student-driven learning."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Team-Based Learning (TBL): Readiness Assurance & Application Exercise",
+  "q": "In team-based learning, what is the purpose of the readiness assurance process (RAP)?",
+  "options": {
+   "A": "To grade teams on their final presentations",
+   "B": "To ensure students have prepared pre-class material through an individual then team test",
+   "C": "To introduce new content through a lecture",
+   "D": "To assign students to permanent teams"
+  },
+  "correct": "B",
+  "explanation": "The RAP consists of an individual readiness test followed by the same test taken as a team, confirming pre-class preparation. Application exercises, not the RAP, are used to apply concepts to complex problems."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Case-Based Learning & Clinical Reasoning Development",
+  "q": "A third-year student learns internal medicine by working through written patient cases in small groups, discussing the presentation, differential and management with a faculty guide. This is best described as which approach?",
+  "options": {
+   "A": "Case-based learning",
+   "B": "Flipped lecture",
+   "C": "Simulation-based mastery learning",
+   "D": "Programmed instruction"
+  },
+  "correct": "A",
+  "explanation": "Case-based learning uses guided discussion of authentic cases, often with a predefined structure and facilitator, to develop clinical reasoning. It differs from PBL in being more structured with explicit learning goals."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Simulation in Medical Education: High-Fidelity Manikins & OSCE",
+  "q": "An OSCE for third-year students includes ten timed stations where each student rotates through the same standardized tasks scored with checklists. What is the main advantage of this format?",
+  "options": {
+   "A": "It assesses knowledge recall more efficiently than multiple-choice questions",
+   "B": "It standardizes assessment of clinical skills across all examinees",
+   "C": "It eliminates the need for examiner training",
+   "D": "It measures long-term patient outcomes"
+  },
+  "correct": "B",
+  "explanation": "The OSCE exposes every candidate to the same structured stations and scoring, improving reliability for assessing clinical skills. It still requires examiner training and does not measure patient outcomes."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Standardized Patients (SP): Development, Training & Scoring",
+  "q": "Which standardized patient (SP) training practice best improves scoring reliability across multiple SPs portraying the same case?",
+  "options": {
+   "A": "Allowing each SP to improvise the history",
+   "B": "Calibration sessions with checklist practice and rater feedback",
+   "C": "Using a different checklist for each SP",
+   "D": "Eliminating the SP checklist"
+  },
+  "correct": "B",
+  "explanation": "SPs require case-specific training and calibration with shared checklists and feedback so that portrayal and scoring are consistent. Improvisation and varied checklists lower reliability."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Clinical Reasoning: Hypothetico-Deductive vs Pattern Recognition",
+  "q": "An experienced emergency physician instantly recognizes a classic presentation of anterior STEMI and activates the cath lab without generating a long differential. Which reasoning process is this?",
+  "options": {
+   "A": "Hypothetico-deductive reasoning",
+   "B": "Pattern recognition (nonanalytic reasoning)",
+   "C": "Bayesian probability calculation",
+   "D": "Exhaustive method"
+  },
+  "correct": "B",
+  "explanation": "Experts often use rapid pattern recognition for familiar presentations. Hypothetico-deductive reasoning generates and tests hypotheses stepwise and is typical of novices or atypical cases."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Diagnostic Errors: Cognitive Bias (Anchoring, Premature Closure, Availability)",
+  "q": "A physician diagnoses anxiety in a patient with dyspnea and tachycardia because the patient previously had panic attacks, and does not consider pulmonary embolism despite a recent long flight. Which cognitive bias most directly explains this?",
+  "options": {
+   "A": "Availability bias",
+   "B": "Anchoring bias",
+   "C": "Overconfidence bias",
+   "D": "Framing effect"
+  },
+  "correct": "B",
+  "explanation": "Anchoring is fixation on an early impression despite contradicting information; premature closure often accompanies it. Availability bias would reflect over-weighting a recently memorable case."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Feedback in Medical Education: Formative vs Summative, Feedback Conversations",
+  "q": "A resident gives feedback immediately after a procedure, describing specific observed behaviors and asking the learner for self-assessment before offering suggestions. Which feature makes this effective formative feedback?",
+  "options": {
+   "A": "It is delayed until the end-of-rotation evaluation",
+   "B": "It is specific, timely, and involves learner self-reflection",
+   "C": "It focuses on the learner's personality traits",
+   "D": "It is delivered publicly to motivate peers"
+  },
+  "correct": "B",
+  "explanation": "Effective formative feedback is timely, behavior-specific, and interactive, encouraging learner self-assessment. Personality-focused or public feedback is less effective, and summative evaluation is not formative."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Workplace-Based Assessment: Mini-CEX, DOPS & Multi-Source Feedback",
+  "q": "A faculty member observes a student take a focused history and perform a physical examination on a real patient, then rates performance and provides immediate feedback. Which tool is this?",
+  "options": {
+   "A": "Mini-CEX",
+   "B": "DOPS",
+   "C": "360-degree evaluation",
+   "D": "Objective structured long case"
+  },
+  "correct": "A",
+  "explanation": "The mini-clinical evaluation exercise (mini-CEX) is a brief observed clinical encounter with structured rating and feedback. DOPS focuses on procedural skills and multi-source feedback gathers ratings from multiple raters."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Entrustable Professional Activities (EPAs): Milestones & Progression",
+  "q": "Which statement best describes an entrustable professional activity (EPA)?",
+  "options": {
+   "A": "A unit of professional work that can be entrusted to a learner once sufficient competence is shown",
+   "B": "A single knowledge item tested on licensing exams",
+   "C": "A personality trait of successful trainees",
+   "D": "A teaching method using simulation"
+  },
+  "correct": "A",
+  "explanation": "EPAs are tasks of the profession entrusted to a trainee for unsupervised execution when competence is demonstrated, linking competencies to real work. Milestones describe developmental progression within competencies."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "ACGME Competencies: Medical Knowledge, Patient Care, ICS, SBP, PBLI, Professionalism",
+  "q": "A resident leads a quality improvement project to reduce catheter-associated urinary tract infections on the ward. Which ACGME core competency is most directly demonstrated?",
+  "options": {
+   "A": "Medical Knowledge",
+   "B": "Practice-Based Learning and Improvement",
+   "C": "Interpersonal and Communication Skills",
+   "D": "Patient Care"
+  },
+  "correct": "B",
+  "explanation": "Practice-based learning and improvement involves systematically analyzing one's practice and implementing improvements, as in QI projects. Systems-based practice also overlaps, but the individual-practice improvement focus fits PBLI best."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Medical Student Well-being: Burnout Recognition & Prevention",
+  "q": "A third-year student who was previously engaged now reports exhaustion, cynicism toward patients, and feeling unable to keep up. What is the most appropriate first step for the supervisor?",
+  "options": {
+   "A": "Ignore it, as it is normal for the clerkship",
+   "B": "Meet privately, express concern, and connect the student with wellness or counseling resources",
+   "C": "Fail the student for unprofessional attitude",
+   "D": "Increase the student's patient load to improve engagement"
+  },
+  "correct": "B",
+  "explanation": "Burnout features exhaustion, depersonalization and reduced efficacy; a supportive private conversation with referral to resources is appropriate. Punitive or dismissive responses worsen outcomes."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Physician Burnout: Maslach Inventory, Moral Injury & Systemic Solutions",
+  "q": "The Maslach Burnout Inventory assesses burnout using which three dimensions?",
+  "options": {
+   "A": "Emotional exhaustion, depersonalization, reduced personal accomplishment",
+   "B": "Anxiety, depression, insomnia",
+   "C": "Workload, autonomy, compensation",
+   "D": "Empathy, compassion, resilience"
+  },
+  "correct": "A",
+  "explanation": "The MBI measures emotional exhaustion, depersonalization (cynicism) and reduced sense of personal accomplishment. The other options are not MBI domains."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Impostor Syndrome in Medical Training",
+  "q": "A third-year student with excellent evaluations constantly fears being exposed as a fraud and attributes success to luck. Which concept does this best describe?",
+  "options": {
+   "A": "Dunning-Kruger effect",
+   "B": "Impostor syndrome",
+   "C": "Narcissistic personality disorder",
+   "D": "Confirmation bias"
+  },
+  "correct": "B",
+  "explanation": "Impostor syndrome is persistent self-doubt and fear of being exposed as inadequate despite objective success. The Dunning-Kruger effect is overestimation of ability by low performers."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Teaching at the Bedside: Role Modeling, Questioning & One-Minute Preceptor",
+  "q": "During the one-minute preceptor model, after the student presents a case and commits to a diagnosis, what is the next step?",
+  "options": {
+   "A": "Teach a general rule",
+   "B": "Probe for supporting evidence",
+   "C": "Reinforce what was right",
+   "D": "Correct mistakes"
+  },
+  "correct": "B",
+  "explanation": "The sequence is: get a commitment, probe for supporting evidence, teach general rules, reinforce what was right, then correct mistakes. Probing reveals the student's reasoning before teaching."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Flipped Classroom & E-learning in Medicine",
+  "q": "In a flipped classroom model, which activity is typically done during in-person session time?",
+  "options": {
+   "A": "First exposure to basic content through video lectures",
+   "B": "Active application of previously studied material through problem solving and discussion",
+   "C": "Passive transcription of slides",
+   "D": "Independent reading of the syllabus"
+  },
+  "correct": "B",
+  "explanation": "Flipped classrooms move content delivery before class so that session time can be used for active learning and application. First exposure occurs outside class."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Portfolio-Based Assessment in Medical Education",
+  "q": "Which feature is most characteristic of a well-designed portfolio for assessment in medical education?",
+  "options": {
+   "A": "Collection of artifacts with reflection and mentor review over time",
+   "B": "A single end-of-year multiple-choice exam",
+   "C": "Peer ranking of classmates",
+   "D": "A record of attendance only"
+  },
+  "correct": "A",
+  "explanation": "Portfolios compile evidence of learning with learner reflection and regular mentor feedback to document growth. They are longitudinal rather than single-point measures."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Journal Club: Critical Appraisal Skills & Evidence Evaluation",
+  "q": "During journal club, a randomized trial reports significant benefit but 30% of participants were lost to follow-up unequally between arms. Which threat to validity is most relevant?",
+  "options": {
+   "A": "Attrition bias",
+   "B": "Recall bias",
+   "C": "Lead-time bias",
+   "D": "Length bias"
+  },
+  "correct": "A",
+  "explanation": "Substantial, differential loss to follow-up causes attrition bias, which can distort treatment effects. Intention-to-treat analysis helps mitigate it. Lead-time and length biases pertain to screening studies."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Interprofessional Education (IPE): Team Dynamics & Communication",
+  "q": "During an interprofessional ward round, a nurse notices a medication dosing error but hesitates to speak to the attending. Which communication tool best structures a concise concern to the physician?",
+  "options": {
+   "A": "SBAR",
+   "B": "Socratic questioning",
+   "C": "Mini-CEX",
+   "D": "Delphi technique"
+  },
+  "correct": "A",
+  "explanation": "SBAR (Situation, Background, Assessment, Recommendation) is a structured team communication tool. A culture of psychological safety also encourages speaking up."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Professionalism & Medical Ethics in Training",
+  "q": "A resident learns that a colleague was documenting physical exam findings that were not performed. What is the most appropriate action?",
+  "options": {
+   "A": "Ignore it because it is a minor matter",
+   "B": "Report the concern through appropriate channels such as the program director",
+   "C": "Confront the colleague publicly in front of the team",
+   "D": "Copy the same practice to match the team"
+  },
+  "correct": "B",
+  "explanation": "Falsifying documentation is a professionalism breach affecting patient safety, and trainees have an obligation to report through appropriate channels. Ignoring or public confrontation is inappropriate."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Humanism in Medicine: Empathy, Compassion & Narrative Medicine",
+  "q": "Narrative medicine encourages clinicians to do which of the following?",
+  "options": {
+   "A": "Develop skills in attentive listening and reflective writing about patient stories",
+   "B": "Replace evidence-based guidelines with anecdotes",
+   "C": "Reduce documentation time",
+   "D": "Focus solely on laboratory data"
+  },
+  "correct": "A",
+  "explanation": "Narrative medicine builds attentive listening, interpretation and reflective writing about illness experience to foster empathy and humanism. It complements rather than replaces evidence-based medicine."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Health Literacy & Plain Language Communication",
+  "q": "A physician explains a new anticoagulant to a patient with limited health literacy. Which technique best confirms patient understanding?",
+  "options": {
+   "A": "Asking 'Do you have any questions?'",
+   "B": "Using the teach-back method",
+   "C": "Giving a detailed pamphlet with medical terminology",
+   "D": "Speaking faster to cover all points"
+  },
+  "correct": "B",
+  "explanation": "Teach-back asks patients to explain information in their own words, verifying understanding. A generic 'any questions?' often fails to detect confusion."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Teaching Procedural Skills: Cognitive Task Analysis & Deliberate Practice",
+  "q": "A student learning lumbar puncture repeatedly practices on a simulator with expert coaching and focused feedback on specific weaknesses until reaching a set standard. This approach is best described as which of the following?",
+  "options": {
+   "A": "Deliberate practice",
+   "B": "Massed lecture",
+   "C": "Passive observation",
+   "D": "Random exposure"
+  },
+  "correct": "A",
+  "explanation": "Deliberate practice involves focused, repetitive practice of specific skills with immediate expert feedback to improve performance. Cognitive task analysis breaks the skill into decision steps to guide teaching."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Remediation in Medical Education: Identification & Structured Support",
+  "q": "A resident has repeated low evaluations in medical knowledge. Which is the best first step in a remediation process?",
+  "options": {
+   "A": "Immediate dismissal from the program",
+   "B": "Identify the specific deficits through assessment and create a structured plan with goals and follow-up",
+   "C": "Reduce the resident's responsibilities without a plan",
+   "D": "Wait until the end of the year"
+  },
+  "correct": "B",
+  "explanation": "Effective remediation begins with identifying the underlying deficit, then developing an individualized, time-bound plan with measurable goals and reassessment. Dismissal is reserved for failure of remediation."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Assessment of Clinical Competence: Boards, Licensing & Re-certification",
+  "q": "Which statement about specialty board certification is most accurate?",
+  "options": {
+   "A": "It is mandated by law before any physician can practice",
+   "B": "It is a voluntary process demonstrating advanced competence in a specialty after residency",
+   "C": "It replaces state licensing",
+   "D": "It is awarded after medical school graduation"
+  },
+  "correct": "B",
+  "explanation": "Board certification is generally voluntary and follows completion of residency, while state licensure (via USMLE) is the legal requirement. Many employers still require it."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Continuing Medical Education (CME): Maintenance of Certification (MOC)",
+  "q": "Which feature distinguishes Maintenance of Certification (MOC) from traditional CME?",
+  "options": {
+   "A": "MOC requires only attendance at lectures",
+   "B": "MOC includes ongoing assessment of knowledge and practice improvement, not just credit hours",
+   "C": "MOC is only for medical students",
+   "D": "MOC has no required assessment"
+  },
+  "correct": "B",
+  "explanation": "MOC programs include periodic assessment of knowledge, practice improvement and professionalism in addition to learning activities. CME generally tracks credit hours of educational activities."
+ },
+ {
+  "specialty": "Medical Education",
+  "topic": "Future of Medical Education: AI, Virtual Reality & Adaptive Learning",
+  "q": "Which is a recognized advantage of adaptive learning platforms in medical education?",
+  "options": {
+   "A": "They apply the same content sequence to all learners",
+   "B": "They adjust content and difficulty based on individual performance",
+   "C": "They remove the need for assessment",
+   "D": "They replace all faculty"
+  },
+  "correct": "B",
+  "explanation": "Adaptive platforms use learner performance data to personalize content and pacing, such as spaced repetition of weak areas. They supplement, not replace, faculty."
+ }
+]

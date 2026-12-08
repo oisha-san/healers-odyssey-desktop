@@ -1,0 +1,327 @@
+[
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Four Principles of Bioethics: Autonomy, Beneficence, Non-maleficence, Justice",
+  "q": "A 58-year-old man with stage III colon cancer is fully informed of the benefits and risks of adjuvant chemotherapy and, after reflection, declines it. His oncologist disagrees but respects his decision and documents the discussion. Which ethical principle is the oncologist primarily upholding?",
+  "options": {
+   "A": "Autonomy",
+   "B": "Beneficence",
+   "C": "Non-maleficence",
+   "D": "Distributive justice"
+  },
+  "correct": "A",
+  "explanation": "Respecting an informed, capable patient's refusal of treatment upholds autonomy. Beneficence would favor pursuing the treatment the physician believes is in the patient's interest, which is why it is not the principle being honored here."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Decision-Making Capacity vs Competency: Assessment Tools",
+  "q": "A 72-year-old man with mild dementia is admitted with pneumonia and refuses IV antibiotics. His daughter says he has dementia and cannot decide. What is the most appropriate way to determine his ability to refuse treatment?",
+  "options": {
+   "A": "A Mini-Mental State Examination score below 24 establishes that he lacks capacity",
+   "B": "A court must declare him incompetent before his refusal can be set aside",
+   "C": "Assess whether he can understand the information, appreciate its relevance to himself, reason about options, and express a consistent choice about this decision",
+   "D": "A diagnosis of dementia automatically means he lacks decision-making capacity"
+  },
+  "correct": "C",
+  "explanation": "Capacity is decision-specific and is assessed clinically by any physician using understanding, appreciation, reasoning, and expression of a choice. Cognitive screening scores and diagnoses alone do not determine capacity, and competency is a legal determination made by a court."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Surrogate Decision Making: Hierarchy & Best Interest Standard",
+  "q": "An 80-year-old woman is unresponsive after a massive stroke. She has no advance directive or designated proxy. Her husband, her adult daughter, and a close friend are all present. Who should serve as the primary surrogate decision maker?",
+  "options": {
+   "A": "Her adult daughter",
+   "B": "Her husband",
+   "C": "Her close friend",
+   "D": "The hospital ethics committee"
+  },
+  "correct": "B",
+  "explanation": "Absent a proxy, the surrogate hierarchy generally begins with the spouse, then adult children, parents, siblings, and then others. The surrogate uses substituted judgment based on the patient's known wishes and, if unknown, the best interest standard."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Advance Directives: Living Will, Healthcare Proxy & POLST",
+  "q": "A 78-year-old man with end-stage COPD wants to avoid intubation and CPR in any setting, including at home, and wants EMS to follow his wishes. Which document is most appropriate?",
+  "options": {
+   "A": "A living will alone",
+   "B": "A durable power of attorney for finances",
+   "C": "A healthcare proxy designation alone",
+   "D": "A POLST form completed with his physician"
+  },
+  "correct": "D",
+  "explanation": "A POLST is a portable medical order signed by a clinician that EMS and other facilities can act on for patients with serious advanced illness. A living will or proxy designation is not an actionable medical order and may not be followed by EMS in an emergency."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Truth-Telling: Disclosure of Diagnosis & Prognostic Uncertainty",
+  "q": "The family of an 85-year-old competent man with newly diagnosed metastatic pancreatic cancer asks the physician not to tell him the diagnosis because it will upset him. What is the best next step?",
+  "options": {
+   "A": "Speak with the patient privately and ask how much information he wants and who should be involved in decisions",
+   "B": "Comply with the family's request and withhold the diagnosis",
+   "C": "Disclose the full diagnosis and prognosis immediately without asking his preferences",
+   "D": "Invoke therapeutic privilege and withhold the diagnosis until the family agrees"
+  },
+  "correct": "A",
+  "explanation": "Competent patients have the right to decide what they want to know, so the physician should elicit his preferences. Withholding information at the family's request violates autonomy, and therapeutic privilege is very narrowly applied."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Breaking Confidentiality: Public Health Reporting & Child Abuse",
+  "q": "A 4-year-old boy is brought to the ED with a spiral femur fracture and multiple bruises in different stages of healing. His father gives a changing account of a fall. What is the most appropriate action?",
+  "options": {
+   "A": "Obtain the parents' written permission before making any report",
+   "B": "Report suspected abuse to child protective services",
+   "C": "Wait for definitive proof of abuse before reporting",
+   "D": "Keep the concerns confidential to preserve the physician-parent relationship"
+  },
+  "correct": "B",
+  "explanation": "Physicians are mandated reporters and must report reasonable suspicion of child abuse; proof is not required and parental consent is not needed. This is a legal exception to confidentiality."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Consent for Minors: Mature Minor Doctrine & Emancipated Minors",
+  "q": "A 16-year-old girl who is married, lives independently, and supports herself is brought to the ED with signs of acute appendicitis and needs surgery. Her parents cannot be reached. Who can provide informed consent for the operation?",
+  "options": {
+   "A": "The patient herself, as an emancipated minor",
+   "B": "Only a parent or legal guardian",
+   "C": "A court-appointed guardian ad litem",
+   "D": "An older sibling who is a legal adult"
+  },
+  "correct": "A",
+  "explanation": "Emancipated minors (for example, those who are married, self-supporting, or in the military) can consent to their own medical care. Parental consent and court orders are therefore not required."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "End-of-Life Ethics: Withdrawing vs Withholding Treatment",
+  "q": "An ICU team and the family of a ventilator-dependent patient with irreversible anoxic brain injury agree that the patient would not want prolonged life support. A resident states that stopping the ventilator is ethically worse than never having started it. Which statement is most accurate?",
+  "options": {
+   "A": "Withdrawing life-sustaining treatment is equivalent to euthanasia",
+   "B": "Treatment once started must be continued until the patient dies",
+   "C": "Withdrawal requires a court order but withholding does not",
+   "D": "Withdrawing a treatment is ethically equivalent to withholding it when it no longer serves the patient's goals"
+  },
+  "correct": "D",
+  "explanation": "There is no ethical or legal distinction between withholding and withdrawing treatment that is not consistent with the patient's goals. Withdrawal allows the underlying disease to take its course and is not euthanasia."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Do Not Resuscitate Orders: Physician Orders & Patient Wishes",
+  "q": "A 70-year-old man with metastatic lung cancer and a valid DNR order is scheduled for palliative surgery to relieve a bowel obstruction. What is the most appropriate approach to his DNR order perioperatively?",
+  "options": {
+   "A": "Automatically suspend the DNR order for the duration of surgery",
+   "B": "Discuss the order with him beforehand and reach an informed decision to maintain, modify, or suspend it",
+   "C": "Consider the DNR order void once anesthesia begins",
+   "D": "Let the anesthesiologist decide unilaterally whether to honor it"
+  },
+  "correct": "B",
+  "explanation": "Required reconsideration means the DNR is reviewed with the patient or surrogate, who decides what applies during the procedure. Automatic suspension disregards patient autonomy."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Medical Futility: Definition, Process & Institutional Policy",
+  "q": "A 66-year-old man has multiorgan failure with no reasonable chance of recovery despite maximal support. His family insists on continuing full resuscitation, and the team believes CPR would be futile. What is the most appropriate next step?",
+  "options": {
+   "A": "Immediately write a DNR order without informing the family",
+   "B": "Provide whatever the family demands because of their autonomy",
+   "C": "Follow the institutional futility policy, including continued communication and ethics consultation",
+   "D": "Obtain a court order before any further discussion"
+  },
+  "correct": "C",
+  "explanation": "Disputes over futility are handled through a fair process: communication, a second opinion, ethics consultation, and the institutional policy. Unilateral decisions undermine trust, while unlimited deference to demands ignores physician integrity."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Physician-Assisted Death: MAID Laws & Eligibility Criteria",
+  "q": "Under US state death-with-dignity statutes, which of the following patients is eligible for medical aid in dying?",
+  "options": {
+   "A": "A 58-year-old woman with ALS and a prognosis of 4 months confirmed by two physicians, who is capable and requests an oral medication she can self-administer",
+   "B": "A 40-year-old man with severe treatment-resistant depression but no terminal illness",
+   "C": "A 75-year-old woman with advanced dementia whose family requests it",
+   "D": "A 70-year-old man with terminal cancer who asks the physician to give him a lethal injection"
+  },
+  "correct": "A",
+  "explanation": "Eligibility generally requires an adult resident with a terminal illness (prognosis of about 6 months or less), decision-making capacity, and self-administration of the drug. Psychiatric illness alone, surrogate requests, and physician-administered injection (euthanasia) do not qualify."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Organ Transplant Ethics: Allocation Principles & UNOS Policy",
+  "q": "A transplant committee is deciding how to allocate a donor liver among several candidates. Which criterion is most appropriate?",
+  "options": {
+   "A": "The candidate's perceived social worth or occupation",
+   "B": "The candidate's ability to pay",
+   "C": "The candidate's status as a public figure",
+   "D": "Medical urgency as reflected by the MELD score, along with blood-type and size compatibility"
+  },
+  "correct": "D",
+  "explanation": "UNOS allocation uses objective medical criteria such as urgency, expected benefit, and compatibility, along with waiting time and geography. Social worth, wealth, and celebrity are not acceptable criteria."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Randomized Controlled Trials: Equipoise, Placebo Use & Stopping Rules",
+  "q": "In a double-blind trial comparing a new anticoagulant with standard therapy, a planned interim analysis shows significantly lower mortality in the new drug arm. What is the most appropriate action?",
+  "options": {
+   "A": "Continue until the planned end date to maximize statistical power",
+   "B": "The data safety monitoring board recommends stopping the trial early so all participants can receive the better therapy",
+   "C": "Unblind the investigators but continue enrollment unchanged",
+   "D": "Continue the trial but stop reporting interim data"
+  },
+  "correct": "B",
+  "explanation": "Independent data safety monitoring boards can stop a trial early for overwhelming benefit, since continuing would violate clinical equipoise. Withholding a clearly superior treatment from the control arm is unethical."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Vulnerable Populations in Research: Prisoners, Children & Pregnant Women",
+  "q": "An investigator plans a minimal-risk observational study of sleep habits in 12-year-old children. The parents of one child agree to participation. In addition to the parents' permission, what is required?",
+  "options": {
+   "A": "The child's assent",
+   "B": "Consent from the child alone",
+   "C": "A court order",
+   "D": "A waiver of all consent requirements"
+  },
+  "correct": "A",
+  "explanation": "Research with children requires parental permission plus the child's assent when the child is capable of giving it. Parental permission is not waived simply because the study is low risk."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Conflicts of Interest: Pharmaceutical Industry & Disclosure Requirements",
+  "q": "A cardiologist who receives consulting fees from a device manufacturer is invited to present trial results on that manufacturer's device at a national conference. What is the most appropriate action?",
+  "options": {
+   "A": "No disclosure is needed if the data are accurate",
+   "B": "Disclose only if the device performs poorly",
+   "C": "Disclose the financial relationship to the audience and organizers",
+   "D": "Decline all invitations from any funded source"
+  },
+  "correct": "C",
+  "explanation": "Conflicts of interest are managed primarily by transparent disclosure so that others can evaluate possible bias. Accuracy of the data does not remove the duty to disclose."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Crisis Standards of Care: Pandemic Triage Frameworks",
+  "q": "During a pandemic surge, a hospital has more patients needing ventilators than it has available. Which allocation approach is most consistent with accepted crisis standards of care?",
+  "options": {
+   "A": "Prioritize by an objective, consistently applied assessment of likelihood of short-term survival, such as SOFA score, to save the most lives",
+   "B": "First come, first served",
+   "C": "Ability to pay for care",
+   "D": "Perceived social contribution of the patient"
+  },
+  "correct": "A",
+  "explanation": "Crisis frameworks aim to maximize benefit using objective clinical criteria applied equally to all patients. First-come allocation, wealth, and social worth are not clinically relevant and are considered unjust."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Social Justice in Medicine: Health Disparities & Structural Racism",
+  "q": "A community clinic in a historically redlined neighborhood serves a largely Black population with high asthma admission rates linked to housing conditions and air pollution. Which concept best explains these disparities?",
+  "options": {
+   "A": "Innate biological differences between racial groups",
+   "B": "Patient nonadherence as the sole cause",
+   "C": "Random variation unrelated to social factors",
+   "D": "Structural racism shaping housing, environmental exposures, and access to care"
+  },
+  "correct": "D",
+  "explanation": "Structural racism refers to historical and current policies, such as redlining, that produce unequal living conditions and health outcomes. Race is a social, not a biological, determinant, and attributing disparities solely to patient behavior ignores these systems."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Cultural Competency: Interpreter Services & Culturally Sensitive Care",
+  "q": "A Spanish-speaking patient with limited English proficiency requires informed consent for a procedure. His bilingual 10-year-old son offers to interpret. What is the most appropriate approach?",
+  "options": {
+   "A": "Use a qualified professional medical interpreter",
+   "B": "Allow the 10-year-old son to interpret",
+   "C": "Use hand gestures and simple English",
+   "D": "Ask a bilingual housekeeping staff member to interpret"
+  },
+  "correct": "A",
+  "explanation": "Qualified medical interpreters should be used for consent and clinical discussions. Children and untrained staff risk errors, breaches of confidentiality, and undue burden."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Ethical Issues in Psychiatry: Involuntary Commitment & Restraint Use",
+  "q": "Which of the following patients meets criteria for involuntary psychiatric hospitalization?",
+  "options": {
+   "A": "A 30-year-old man with schizophrenia who is calm, lives with family, and declines medication",
+   "B": "A 45-year-old woman with major depression, a specific suicide plan with intent and means, who refuses admission",
+   "C": "A 25-year-old man who uses cocaine and wants to continue",
+   "D": "A 60-year-old woman with eccentric beliefs who works and cares for herself"
+  },
+  "correct": "B",
+  "explanation": "Involuntary commitment requires a mental illness with imminent danger to self or others, or grave disability. Refusing treatment, substance use, or unusual beliefs alone are insufficient."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Pediatric Ethics: Parental Rights vs Child Welfare",
+  "q": "A 6-year-old girl has newly diagnosed acute lymphoblastic leukemia with a high likelihood of cure with chemotherapy. Her parents refuse all treatment on religious grounds. What is the most appropriate step?",
+  "options": {
+   "A": "Respect the parents' decision as an exercise of parental autonomy",
+   "B": "Delay treatment until the child is old enough to decide",
+   "C": "Seek a court order authorizing treatment",
+   "D": "Administer chemotherapy covertly without informing the parents"
+  },
+  "correct": "C",
+  "explanation": "Parents may not refuse effective, life-saving treatment for a child; the state can intervene through the courts under the child's best interest standard. Covert treatment is deceptive and inappropriate."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Adolescent Confidentiality: STI, Substance Abuse & Reproductive Health",
+  "q": "A 15-year-old girl asks a physician for gonorrhea and chlamydia testing and says she does not want her parents told. She has no signs of coercion or abuse. What is the most appropriate response?",
+  "options": {
+   "A": "Require parental consent before testing",
+   "B": "Notify her parents of the results",
+   "C": "Refuse testing until a parent attends the visit",
+   "D": "Test and treat her confidentially without parental notification"
+  },
+  "correct": "D",
+  "explanation": "In all US states, minors can consent to the diagnosis and treatment of sexually transmitted infections, and the visit remains confidential. Other circumstances, such as suspected abuse, would change the analysis."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Reproductive Ethics: Abortion, Contraception & Assisted Reproduction",
+  "q": "A physician morally objects to prescribing emergency contraception. A woman presents requesting it. In a non-emergency setting, what is the most appropriate action?",
+  "options": {
+   "A": "Inform her of the option and refer her promptly to a provider who will prescribe it",
+   "B": "Decline without telling her about the option or where to get it",
+   "C": "Lecture her about the physician's moral views before prescribing",
+   "D": "Prescribe it despite the objection because conscience claims are never allowed"
+  },
+  "correct": "A",
+  "explanation": "Conscientious objection is permitted but must not impede access: the physician must be transparent, respectful, and ensure timely referral. Failing to inform the patient abandons her."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Genetic Testing Ethics: Privacy, Discrimination & Incidental Findings",
+  "q": "A 30-year-old man tests positive for a BRCA1 pathogenic variant and worries about discrimination. Under the Genetic Information Nondiscrimination Act (GINA), which of the following is NOT protected?",
+  "options": {
+   "A": "Eligibility for life insurance",
+   "B": "Health insurance premiums",
+   "C": "Hiring decisions by employers",
+   "D": "Group health plan coverage"
+  },
+  "correct": "A",
+  "explanation": "GINA bars discrimination based on genetic information in health insurance and employment. It does not cover life, disability, or long-term care insurance."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "AI & Technology Ethics in Medicine: Bias, Privacy & Decision Support",
+  "q": "A hospital plans to deploy a machine-learning sepsis prediction tool trained mostly on data from one demographic group at a single center. What is the most appropriate step before deployment?",
+  "options": {
+   "A": "Deploy it widely because algorithms are inherently objective",
+   "B": "Validate its performance across demographic subgroups and in the local patient population",
+   "C": "Remove clinician ability to override its recommendations",
+   "D": "Skip validation if the developer reports high overall accuracy"
+  },
+  "correct": "B",
+  "explanation": "Algorithms can encode bias from unrepresentative training data and cause inequitable care, so subgroup and local validation are needed with clinician oversight. Overall accuracy can conceal poor performance in underrepresented groups."
+ },
+ {
+  "specialty": "Medical Ethics",
+  "topic": "Global Health Ethics: Research in Low-Income Countries & Standard of Care",
+  "q": "A sponsor proposes a trial in a low-income country of a new regimen to prevent mother-to-child HIV transmission, using a placebo control, although a proven effective regimen exists but is expensive. According to the Declaration of Helsinki, what should the control group receive?",
+  "options": {
+   "A": "Placebo, because the local standard of care is no treatment",
+   "B": "Whatever the host country can afford",
+   "C": "The best proven intervention available",
+   "D": "No intervention, with participants informed of the risk"
+  },
+  "correct": "C",
+  "explanation": "The Declaration of Helsinki holds that new interventions should be tested against the best proven intervention, with placebo reserved for when no proven intervention exists or compelling methodological reasons exist and no serious harm results. Using a lower local standard exploits vulnerable populations."
+ }
+]

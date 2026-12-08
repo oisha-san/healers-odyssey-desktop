@@ -1,0 +1,431 @@
+[
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Presbycusis: Age-Related SNHL & Hearing Aids",
+  "q": "A 74-year-old man reports difficulty understanding speech in noisy restaurants. Audiometry shows symmetric bilateral high-frequency sensorineural hearing loss with poor word discrimination; otoscopy is normal. What is the most appropriate initial management?",
+  "options": {
+   "A": "Bilateral hearing aids",
+   "B": "Stapedectomy",
+   "C": "Oral prednisone taper",
+   "D": "Cochlear implantation as first-line"
+  },
+  "correct": "A",
+  "explanation": "Presbycusis is symmetric, high-frequency SNHL from hair cell loss; hearing aids with counseling are first-line. Cochlear implant is reserved for severe-profound loss with poor aided benefit; steroids and stapedectomy do not apply."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Noise-Induced Hearing Loss: 4 kHz Notch & Prevention",
+  "q": "A 45-year-old shipyard worker with 20 years of exposure to loud machinery has audiometry showing bilateral sensorineural loss with a dip at 4000 Hz and recovery at 8000 Hz. Which is the most effective preventive measure?",
+  "options": {
+   "A": "Daily oral vitamin supplementation",
+   "B": "Reducing noise exposure with hearing protection and engineering controls",
+   "C": "Prophylactic intratympanic steroids",
+   "D": "Annual tympanostomy tube placement"
+  },
+  "correct": "B",
+  "explanation": "The 4 kHz notch is characteristic of noise-induced hearing loss, which is irreversible; prevention by lowering exposure and using ear protection is key. No supplement or steroid prophylaxis has proven benefit."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Sudden Sensorineural Hearing Loss: Steroid Treatment Window",
+  "q": "A 38-year-old woman wakes with profound unilateral hearing loss and tinnitus. Otoscopy is normal. Weber lateralizes to the unaffected ear and Rinne is positive bilaterally. Audiometry confirms 60 dB SNHL. What is the best next step?",
+  "options": {
+   "A": "Amoxicillin for 10 days",
+   "B": "Observation for 4 weeks before treatment",
+   "C": "Prompt oral corticosteroids, ideally started within days of onset",
+   "D": "Myringotomy with tube placement"
+  },
+  "correct": "C",
+  "explanation": "Sudden SNHL (>=30 dB over 3 contiguous frequencies within 72 hours) is treated with early corticosteroids; benefit is greatest when started promptly, and MRI is also done to exclude retrocochlear lesions. Antibiotics and tubes treat middle ear disease, not this."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Otosclerosis: Conductive SNHL, Schwartz Sign & Stapedectomy",
+  "q": "A 32-year-old woman has progressive bilateral hearing loss that improved during conversation in noisy places and worsened during pregnancy. Otoscopy shows a normal tympanic membrane with a faint reddish hue through it. Tuning fork testing shows negative Rinne on the left. What is the underlying pathology?",
+  "options": {
+   "A": "Cholesteatoma erosion of the ossicular chain",
+   "B": "Endolymphatic hydrops",
+   "C": "Eustachian tube dysfunction with effusion",
+   "D": "Abnormal bone remodeling causing stapes footplate fixation at the oval window"
+  },
+  "correct": "D",
+  "explanation": "Otosclerosis involves spongiotic bone remodeling that fixes the stapes footplate, causing conductive loss; the reddish hue is the Schwartz sign, and treatment is hearing aids or stapedectomy. Cholesteatoma would show a retraction pocket with keratin debris."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Chronic Suppurative Otitis Media & Cholesteatoma: Mastoidectomy",
+  "q": "A 28-year-old man has months of foul-smelling painless otorrhea and conductive hearing loss. Otoscopy shows an attic retraction pocket with white keratin debris and a perforation. What is the definitive treatment?",
+  "options": {
+   "A": "Surgical excision via tympanomastoidectomy",
+   "B": "Long-term topical antibiotic drops alone",
+   "C": "Tympanostomy tube placement",
+   "D": "Oral amoxicillin for 10 days"
+  },
+  "correct": "A",
+  "explanation": "This is a cholesteatoma, a keratinizing squamous epithelium collection that erodes bone and requires surgical removal. Antibiotics may reduce infection but do not eradicate the lesion."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Otitis Media with Effusion: Grommets (Tympanostomy Tubes)",
+  "q": "A 4-year-old child has had bilateral middle ear effusion with a type B tympanogram and mild conductive hearing loss for over 3 months, with speech delay concerns. What is the most appropriate management?",
+  "options": {
+   "A": "Repeated courses of amoxicillin-clavulanate",
+   "B": "Bilateral tympanostomy tube placement",
+   "C": "Oral decongestants and antihistamines",
+   "D": "Immediate mastoidectomy"
+  },
+  "correct": "B",
+  "explanation": "Persistent OME beyond 3 months with hearing loss or speech/language delay warrants tympanostomy tubes. Antibiotics, decongestants, and antihistamines are not effective for OME."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Mastoiditis: Post-Auricular Swelling & Complications",
+  "q": "A 5-year-old with recent acute otitis media has fever, a tender erythematous swelling behind the right ear, and an auricle pushed forward and downward. What is the next best step?",
+  "options": {
+   "A": "Oral antibiotics and discharge",
+   "B": "Observation only",
+   "C": "IV antibiotics with CT temporal bone and ENT evaluation",
+   "D": "Ear irrigation with saline"
+  },
+  "correct": "C",
+  "explanation": "This is acute coalescent mastoiditis with subperiosteal abscess; it needs IV antibiotics, imaging for complications (e.g., sigmoid sinus thrombosis, intracranial extension), and often drainage with myringotomy or mastoidectomy."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Benign Paroxysmal Positional Vertigo (BPPV): Epley Maneuver",
+  "q": "A 62-year-old woman has brief episodes of vertigo lasting under a minute when rolling over in bed. Dix-Hallpike on the right produces torsional upbeat nystagmus after a latency that fatigues. She has no hearing loss. What is the best treatment?",
+  "options": {
+   "A": "Vestibular suppressants long term",
+   "B": "Intratympanic gentamicin",
+   "C": "Surgical labyrinthectomy",
+   "D": "Epley canalith repositioning maneuver"
+  },
+  "correct": "D",
+  "explanation": "This is posterior canal BPPV from displaced otoconia; the Epley maneuver is first-line and highly effective. Vestibular suppressants are not recommended as primary treatment."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Vestibular Neuritis & Labyrinthitis",
+  "q": "A 40-year-old man had a viral URI last week and now has acute severe continuous vertigo with nausea and a horizontal unidirectional nystagmus beating away from the affected ear. Hearing is normal and there are no neurologic deficits. What is the diagnosis?",
+  "options": {
+   "A": "Vestibular neuritis",
+   "B": "Labyrinthitis",
+   "C": "Meniere disease",
+   "D": "Posterior circulation stroke"
+  },
+  "correct": "A",
+  "explanation": "Acute prolonged vertigo with preserved hearing after a viral illness indicates vestibular neuritis. Labyrinthitis would also include hearing loss or tinnitus."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Acute Rhinosinusitis: Viral vs Bacterial \u2014 ABRS Criteria & Treatment",
+  "q": "A 30-year-old woman has nasal congestion, purulent drainage, and facial pain for 12 days, with no initial improvement. Which management is most appropriate?",
+  "options": {
+   "A": "Order a sinus CT to confirm",
+   "B": "Diagnose acute bacterial rhinosinusitis and treat with amoxicillin-clavulanate or observe with symptomatic care",
+   "C": "Refer for endoscopic sinus surgery",
+   "D": "Prescribe a 3-week course of oral steroids alone"
+  },
+  "correct": "B",
+  "explanation": "Symptoms persisting >=10 days without improvement, or severe onset, or double worsening, define ABRS; amoxicillin (with or without clavulanate) is first-line, with watchful waiting an option. Imaging is not needed in uncomplicated cases."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Chronic Rhinosinusitis: CRS with & without Polyps",
+  "q": "A 45-year-old man has 5 months of nasal obstruction, facial pressure, and reduced smell. Endoscopy shows mucosal edema and purulence. Which finding is required to confirm chronic rhinosinusitis?",
+  "options": {
+   "A": "Positive nasal culture",
+   "B": "Elevated serum IgE",
+   "C": "Objective evidence of inflammation by endoscopy or CT",
+   "D": "Fever above 38.5 C"
+  },
+  "correct": "C",
+  "explanation": "CRS requires at least 12 weeks of symptoms plus objective evidence of mucosal inflammation on endoscopy or CT. Culture and IgE are not diagnostic criteria."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Nasal Polyps: Samter's Triad (Aspirin, Polyps, Asthma) & Biologics",
+  "q": "A 38-year-old man with asthma and recurrent nasal polyps develops wheezing and rhinorrhea after taking ibuprofen. Which pathway explains this reaction?",
+  "options": {
+   "A": "IgE-mediated type I hypersensitivity to NSAIDs",
+   "B": "Complement activation",
+   "C": "Direct histamine release from mast cells by opioids",
+   "D": "Overproduction of cysteinyl leukotrienes due to COX-1 inhibition"
+  },
+  "correct": "D",
+  "explanation": "Aspirin-exacerbated respiratory disease (Samter triad) results from COX-1 inhibition shifting arachidonic acid to the 5-lipoxygenase pathway, increasing leukotrienes. It is not true IgE-mediated allergy."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Septal Deviation: Obstruction & Septoplasty",
+  "q": "A 25-year-old man has persistent unilateral nasal obstruction since a nasal injury years ago. Examination shows a deviated septum with a normal turbinate and no polyps; he has failed intranasal steroids. What is the most appropriate treatment?",
+  "options": {
+   "A": "Septoplasty",
+   "B": "Antibiotics for 4 weeks",
+   "C": "Turbinate injection with botulinum toxin",
+   "D": "Sphenopalatine ganglion block"
+  },
+  "correct": "A",
+  "explanation": "Symptomatic fixed septal deviation refractory to medical therapy is treated with septoplasty. Antibiotics have no role without infection."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Allergic Rhinitis: Immunotherapy & Intranasal Steroid Technique",
+  "q": "A 22-year-old woman has seasonal allergic rhinitis. Which instruction for using her intranasal corticosteroid spray is correct?",
+  "options": {
+   "A": "Aim directly at the septum and sniff hard",
+   "B": "Aim the spray away from the septum toward the lateral nasal wall",
+   "C": "Tilt the head fully back and inhale deeply",
+   "D": "Use only on days when symptoms are present"
+  },
+  "correct": "B",
+  "explanation": "Spraying toward the lateral wall reduces septal irritation and epistaxis risk. Regular daily use is more effective than as-needed use."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Choanal Atresia: Neonatal Nasal Obstruction Emergency",
+  "q": "A newborn has cyanosis at rest that improves with crying, and a suction catheter cannot be passed through the nose. What is the most likely diagnosis?",
+  "options": {
+   "A": "Laryngomalacia",
+   "B": "Tracheoesophageal fistula",
+   "C": "Bilateral choanal atresia",
+   "D": "Subglottic hemangioma"
+  },
+  "correct": "C",
+  "explanation": "Neonates are obligate nasal breathers; bilateral choanal atresia causes cyanosis relieved by crying (mouth breathing). Confirm by CT and secure airway with an oral airway initially."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Obstructive Sleep Apnea: Tonsil Grading, Uvulopalatopharyngoplasty",
+  "q": "A 6-year-old child snores loudly with witnessed apneas and has tonsils touching in the midline (grade 4). What is the first-line treatment?",
+  "options": {
+   "A": "CPAP as first-line",
+   "B": "Uvulopalatopharyngoplasty",
+   "C": "Hypoglossal nerve stimulation",
+   "D": "Adenotonsillectomy"
+  },
+  "correct": "D",
+  "explanation": "In children with OSA and adenotonsillar hypertrophy, adenotonsillectomy is first-line. UPPP and hypoglossal stimulation are options in adults after CPAP failure."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Ludwig's Angina: Submandibular Space Infection & Airway Emergency",
+  "q": "A 35-year-old man with a molar abscess has fever, bilateral submandibular swelling, a raised tongue, trismus, and drooling with a muffled voice. What is the priority in management?",
+  "options": {
+   "A": "Securing the airway",
+   "B": "CT scan before any intervention in the ward",
+   "C": "Oral penicillin as outpatient",
+   "D": "Needle aspiration only"
+  },
+  "correct": "A",
+  "explanation": "Ludwig angina is a bilateral submandibular, sublingual, submental cellulitis that can obstruct the airway; airway security takes priority, followed by IV antibiotics and source control."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Deep Neck Space Infections: Retropharyngeal & Parapharyngeal",
+  "q": "A 3-year-old has fever, refusal to swallow, neck stiffness, and drooling after a recent pharyngitis. A lateral neck x-ray shows widened prevertebral soft tissue. What is the most likely diagnosis?",
+  "options": {
+   "A": "Epiglottitis",
+   "B": "Retropharyngeal abscess",
+   "C": "Croup",
+   "D": "Peritonsillar abscess"
+  },
+  "correct": "B",
+  "explanation": "Widened prevertebral space with neck stiffness and dysphagia in a young child suggests a retropharyngeal abscess, usually from suppurating retropharyngeal nodes. Peritonsillar abscess occurs in older patients with uvular deviation."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Epiglottitis: Adult Presentation & Airway Security",
+  "q": "A 45-year-old man has severe sore throat out of proportion to a normal-appearing oropharynx, muffled voice, and mild stridor. Which is the most appropriate next step?",
+  "options": {
+   "A": "Throat swab and discharge",
+   "B": "Oral antibiotics and outpatient follow-up",
+   "C": "Airway evaluation and securing in a controlled setting, with IV antibiotics",
+   "D": "Tongue depressor examination in the clinic"
+  },
+  "correct": "C",
+  "explanation": "Adult supraglottitis can obstruct the airway abruptly; patients need airway monitoring or securing plus IV antibiotics (e.g., ceftriaxone). Tongue depressor exam may precipitate obstruction."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Croup vs Epiglottitis: Steeple Sign vs Thumbprint Sign",
+  "q": "A 2-year-old has a barking cough, stridor, and low-grade fever after a URI. A neck x-ray shows subglottic narrowing. What is the most appropriate treatment?",
+  "options": {
+   "A": "Intubation immediately",
+   "B": "IV ceftriaxone",
+   "C": "Amoxicillin",
+   "D": "Dexamethasone"
+  },
+  "correct": "D",
+  "explanation": "The steeple sign indicates croup (parainfluenza virus); a single dose of dexamethasone is first-line, with nebulized epinephrine for moderate-severe cases. Epiglottitis shows a thumbprint sign and needs airway protection and antibiotics."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Pharyngitis: CENTOR Score, Rapid Antigen Test & Penicillin",
+  "q": "A 20-year-old has fever, tender anterior cervical lymphadenopathy, tonsillar exudates, and no cough (CENTOR 4). Rapid antigen test is positive. What is the best treatment?",
+  "options": {
+   "A": "Penicillin V or amoxicillin",
+   "B": "Azithromycin as first-line",
+   "C": "Ciprofloxacin",
+   "D": "Supportive care only"
+  },
+  "correct": "A",
+  "explanation": "Group A strep pharyngitis is treated with penicillin or amoxicillin to prevent rheumatic fever and reduce symptoms. Macrolides are reserved for penicillin allergy."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Laryngitis & Dysphonia: Benign Causes vs Malignancy Red Flags",
+  "q": "A 62-year-old man who smokes and drinks alcohol has had persistent hoarseness for 6 weeks. What is the most appropriate next step?",
+  "options": {
+   "A": "Empiric antibiotics for 2 weeks",
+   "B": "Laryngoscopy",
+   "C": "Voice rest alone for 3 months",
+   "D": "Reassurance"
+  },
+  "correct": "B",
+  "explanation": "Hoarseness lasting more than 4 weeks (or sooner with red flags) in a smoker requires laryngoscopy to exclude laryngeal malignancy. Antibiotics are not indicated."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Vocal Cord Nodules, Polyps & Granulomas",
+  "q": "A 28-year-old teacher has chronic hoarseness. Laryngoscopy shows bilateral symmetric small nodules at the junction of the anterior and middle thirds of the vocal folds. What is the first-line treatment?",
+  "options": {
+   "A": "Excision with CO2 laser immediately",
+   "B": "Systemic steroids long term",
+   "C": "Voice therapy",
+   "D": "Radiation therapy"
+  },
+  "correct": "C",
+  "explanation": "Vocal fold nodules result from voice overuse and are treated first with voice therapy; surgery is reserved for refractory cases."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Laryngomalacia: Inspiratory Stridor in Infants",
+  "q": "A 2-month-old has high-pitched inspiratory stridor that worsens when supine or feeding and improves when prone. Growth is normal and there is no respiratory distress. What is the most appropriate management?",
+  "options": {
+   "A": "Emergency tracheostomy",
+   "B": "Systemic steroids",
+   "C": "Supraglottoplasty in all cases",
+   "D": "Reassurance and observation"
+  },
+  "correct": "D",
+  "explanation": "Laryngomalacia is the most common cause of congenital stridor and resolves spontaneously by 12-24 months in most; surgery is only for severe cases (failure to thrive, apnea, cyanosis)."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Subglottic Stenosis: Congenital & Acquired",
+  "q": "A 3-month-old infant who was intubated for 3 weeks as a premature newborn now has biphasic stridor and recurrent croup-like episodes. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acquired subglottic stenosis",
+   "B": "Laryngomalacia",
+   "C": "Vocal cord paralysis from birth",
+   "D": "Choanal atresia"
+  },
+  "correct": "A",
+  "explanation": "Prolonged intubation causes mucosal injury and scarring at the narrowest part of the pediatric airway, the cricoid ring, leading to subglottic stenosis with recurrent croup-like symptoms."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Oral Cancer: Risk Factors, Leukoplakia vs Erythroplakia & SCC",
+  "q": "A 58-year-old smoker has a persistent red velvety patch on the floor of the mouth. Which statement is correct?",
+  "options": {
+   "A": "Erythroplakia is benign and requires only observation",
+   "B": "Erythroplakia has a high risk of dysplasia or carcinoma and should be biopsied",
+   "C": "Erythroplakia is caused by candidiasis and resolves with antifungals",
+   "D": "Biopsy should be delayed for 6 months"
+  },
+  "correct": "B",
+  "explanation": "Erythroplakia carries a much higher malignant potential than leukoplakia and needs prompt biopsy. Candidiasis causes white plaques that scrape off."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Salivary Gland Tumors: Pleomorphic Adenoma, Warthin & Mucoepidermoid",
+  "q": "A 55-year-old male smoker has a slow-growing, painless, mobile mass in the tail of the parotid gland; the tumor is cystic with lymphoid stroma. What is the most likely diagnosis?",
+  "options": {
+   "A": "Warthin tumor",
+   "B": "Pleomorphic adenoma",
+   "C": "Adenoid cystic carcinoma",
+   "D": "Mucoepidermoid carcinoma"
+  },
+  "correct": "B",
+  "explanation": "Warthin tumor (papillary cystadenoma lymphomatosum) occurs in older male smokers, is often bilateral, and has lymphoid stroma. Pleomorphic adenoma is the most common overall but has mixed epithelial and myxochondroid stroma."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Sialadenitis & Sialolithiasis: Parotid & Submandibular",
+  "q": "A 40-year-old man has recurrent painful swelling beneath the jaw that worsens with meals. Bimanual palpation reveals a firm stone in the floor of the mouth. Which gland is most commonly involved in this condition?",
+  "options": {
+   "A": "Parotid gland",
+   "B": "Sublingual gland",
+   "C": "Minor salivary glands",
+   "D": "Submandibular gland"
+  },
+  "correct": "D",
+  "explanation": "Sialolithiasis most commonly affects the submandibular gland because of its alkaline, mucous-rich saliva and the upward course of Wharton duct."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Thyroid Nodule: Ultrasound & FNA",
+  "q": "A 45-year-old woman has a 2 cm solid hypoechoic thyroid nodule with microcalcifications and irregular margins; TSH is normal. What is the next step?",
+  "options": {
+   "A": "Fine-needle aspiration biopsy",
+   "B": "Radioiodine scan",
+   "C": "Observation with repeat ultrasound in 5 years",
+   "D": "Total thyroidectomy without biopsy"
+  },
+  "correct": "A",
+  "explanation": "Suspicious sonographic features in a nodule above the size threshold call for FNA. Normal TSH means a radionuclide scan is not needed first."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Head & Neck Cancer: HPV-Positive Oropharyngeal Cancer & Immunotherapy",
+  "q": "A 50-year-old nonsmoking man has a painless neck mass and a tonsillar tumor; biopsy shows squamous cell carcinoma, p16 positive. Which statement is correct?",
+  "options": {
+   "A": "It is typically associated with HPV type 6 and 11",
+   "B": "HPV-related oropharyngeal cancer has a better prognosis than HPV-negative disease",
+   "C": "p16 positivity indicates a worse response to radiation",
+   "D": "It most commonly arises in the larynx"
+  },
+  "correct": "B",
+  "explanation": "HPV-positive (usually HPV-16) oropharyngeal SCC, p16 positive, arises in tonsil and base of tongue and has better prognosis and radiosensitivity. Types 6 and 11 cause papillomas."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Temporal Bone Fractures: Longitudinal vs Transverse & CN7 Injury",
+  "q": "A 30-year-old man after head trauma has hearing loss, hemotympanum, and CSF otorrhea; the fracture line runs parallel to the long axis of the petrous bone. What type is this and what is the usual hearing deficit?",
+  "options": {
+   "A": "Transverse fracture with sensorineural hearing loss",
+   "B": "Longitudinal fracture with total SNHL",
+   "C": "Longitudinal fracture with conductive hearing loss",
+   "D": "Transverse fracture with conductive loss"
+  },
+  "correct": "C",
+  "explanation": "Longitudinal fractures (about 80%) are from lateral blows and cause ossicular disruption with conductive loss; transverse fractures more often cause SNHL and facial nerve injury."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Foreign Bodies: Nasal, Ear & Airway",
+  "q": "A 3-year-old has unilateral foul-smelling nasal discharge. Examination reveals a button battery in the right nostril. What is the appropriate action?",
+  "options": {
+   "A": "Nasal saline irrigation and observation",
+   "B": "Oral antibiotics and wait for 1 week",
+   "C": "Decongestant spray",
+   "D": "Urgent removal"
+  },
+  "correct": "D",
+  "explanation": "Button batteries cause rapid liquefactive necrosis and septal perforation, so they require emergency removal."
+ },
+ {
+  "specialty": "Otolaryngology (ENT)",
+  "topic": "Tracheoesophageal Fistula: TEF Presentation in Neonates",
+  "q": "A newborn has excessive drooling, choking and cyanosis with the first feed, and an orogastric tube coils in the upper esophagus on x-ray; gas is present in the stomach. What is the most likely diagnosis?",
+  "options": {
+   "A": "Esophageal atresia with distal tracheoesophageal fistula",
+   "B": "Pure esophageal atresia without fistula",
+   "C": "H-type fistula",
+   "D": "Choanal atresia"
+  },
+  "correct": "A",
+  "explanation": "Esophageal atresia with distal TEF (type C, most common) shows a blind upper pouch and gas in the stomach via the fistula; pure atresia shows a gasless abdomen."
+ }
+]

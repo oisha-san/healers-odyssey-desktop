@@ -1,0 +1,665 @@
+[
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Gastroenteritis: Viral & Bacterial",
+  "q": "A 28-year-old man develops abrupt vomiting, watery non-bloody diarrhea, and low-grade fever 30 hours after a cruise ship buffet. Several other passengers are ill. Stool WBCs are absent. Which pathogen is the most likely cause?",
+  "options": {
+   "A": "Norovirus",
+   "B": "Rotavirus",
+   "C": "Shigella sonnei",
+   "D": "Clostridioides difficile"
+  },
+  "correct": "A",
+  "explanation": "Norovirus is the leading cause of outbreaks of acute viral gastroenteritis in closed settings such as cruise ships. Rotavirus mainly affects unvaccinated young children, and Shigella causes inflammatory (bloody) diarrhea."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Gastroenteritis: Viral & Bacterial",
+  "q": "A 24-year-old woman has bloody diarrhea and severe cramping for 2 days after eating an undercooked hamburger. She is afebrile. Stool testing is positive for Shiga toxin. What is the best management?",
+  "options": {
+   "A": "Ciprofloxacin for 5 days",
+   "B": "Supportive care with fluids and avoidance of antibiotics and antimotility agents",
+   "C": "Loperamide for symptom control",
+   "D": "Trimethoprim-sulfamethoxazole for 3 days"
+  },
+  "correct": "B",
+  "explanation": "Shiga toxin-producing E. coli (O157:H7) infection is managed supportively because antibiotics and antimotility drugs may increase the risk of hemolytic uremic syndrome."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Gastroenteritis: Viral & Bacterial",
+  "q": "A 35-year-old man returns from India with fever, 8 watery stools per day with some blood, and abdominal cramps. He is mildly dehydrated. After rehydration, which is the best antibiotic choice?",
+  "options": {
+   "A": "Ciprofloxacin",
+   "B": "Amoxicillin",
+   "C": "Azithromycin",
+   "D": "Metronidazole"
+  },
+  "correct": "C",
+  "explanation": "For febrile or dysenteric traveler's diarrhea, especially from South or Southeast Asia, azithromycin is preferred because Campylobacter there is widely fluoroquinolone-resistant. Metronidazole targets protozoa such as Giardia and amoeba."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Irritable Bowel Syndrome: Diagnosis & Management",
+  "q": "A 32-year-old woman has 8 months of crampy abdominal pain relieved by defecation, with alternating constipation and loose stools. Which additional finding would most strongly argue against a diagnosis of IBS and warrant colonoscopy?",
+  "options": {
+   "A": "Abdominal bloating",
+   "B": "Mucus in the stool",
+   "C": "Pain that improves after a bowel movement",
+   "D": "Iron deficiency anemia"
+  },
+  "correct": "D",
+  "explanation": "Anemia, rectal bleeding, weight loss, nocturnal symptoms, and a family history of colorectal cancer or IBD are alarm features requiring further evaluation. Bloating, mucus, and pain relieved by defecation are compatible with IBS."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Irritable Bowel Syndrome: Diagnosis & Management",
+  "q": "A 40-year-old woman with IBS with constipation is prescribed linaclotide after failing fiber. What is its mechanism of action?",
+  "options": {
+   "A": "Guanylate cyclase-C agonist that increases intestinal fluid secretion",
+   "B": "5-HT3 receptor antagonist",
+   "C": "Mu-opioid receptor agonist in the gut",
+   "D": "Non-absorbable osmotic laxative effect"
+  },
+  "correct": "A",
+  "explanation": "Linaclotide activates guanylate cyclase-C on enterocytes, raising cGMP and chloride/bicarbonate secretion and accelerating transit, and also reduces visceral pain. 5-HT3 antagonists such as alosetron are used for IBS-D."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Irritable Bowel Syndrome: Diagnosis & Management",
+  "q": "A 45-year-old woman with severe, refractory IBS with diarrhea is started on alosetron. Which serious adverse effect requires counseling?",
+  "options": {
+   "A": "Acute pancreatitis",
+   "B": "Ischemic colitis",
+   "C": "QT prolongation",
+   "D": "Pseudomembranous colitis"
+  },
+  "correct": "B",
+  "explanation": "Alosetron, a 5-HT3 antagonist, carries a boxed warning for ischemic colitis and serious complications of constipation, so it is restricted to women with severe IBS-D unresponsive to other therapy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Bronchitis",
+  "q": "A 35-year-old man has had a productive cough for 10 days after a cold. He is afebrile with normal vital signs, and lungs are clear. What is the best management?",
+  "options": {
+   "A": "Azithromycin for 5 days",
+   "B": "Amoxicillin-clavulanate for 7 days",
+   "C": "Symptomatic care and reassurance without antibiotics",
+   "D": "Levofloxacin for 5 days"
+  },
+  "correct": "C",
+  "explanation": "Acute bronchitis is usually viral and self-limited, and antibiotics do not meaningfully shorten it. Purulent sputum does not indicate bacterial infection."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Bronchitis",
+  "q": "A 52-year-old man has had cough for 5 days with temperature 38.6 C, HR 112/min, RR 26/min, and right basilar crackles. What is the best next step?",
+  "options": {
+   "A": "Reassurance and dextromethorphan",
+   "B": "Albuterol inhaler",
+   "C": "Spirometry",
+   "D": "Chest radiograph"
+  },
+  "correct": "D",
+  "explanation": "Fever, tachycardia, tachypnea, or focal chest findings suggest pneumonia and warrant chest imaging rather than a diagnosis of acute bronchitis."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Bronchitis",
+  "q": "A 38-year-old woman has had 2 weeks of paroxysmal cough with post-tussive vomiting and an inspiratory whoop. Her child had similar symptoms. What is the best treatment?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Amoxicillin",
+   "C": "Oseltamivir",
+   "D": "Prednisone"
+  },
+  "correct": "A",
+  "explanation": "This picture suggests pertussis, which is treated with a macrolide such as azithromycin to limit transmission; it is an important cause of prolonged cough in the differential of bronchitis. Amoxicillin is not effective."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Sinusitis: Viral vs Bacterial",
+  "q": "A 26-year-old woman has had 6 days of nasal congestion, purulent nasal discharge, and facial pressure. She has had a temperature of 37.8 C and symptoms are slowly improving. What is the best management?",
+  "options": {
+   "A": "Amoxicillin-clavulanate",
+   "B": "Supportive care with saline irrigation and analgesics",
+   "C": "Levofloxacin",
+   "D": "CT of the sinuses"
+  },
+  "correct": "B",
+  "explanation": "Most acute rhinosinusitis is viral and improves within 7 to 10 days. Purulent discharge alone does not indicate bacterial disease."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Sinusitis: Viral vs Bacterial",
+  "q": "A 30-year-old man had a cold for 5 days that began to improve, then on day 6 developed fever to 38.8 C, worsening unilateral facial pain, and purulent nasal discharge. What is the best treatment?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Intranasal oxymetazoline for 2 weeks",
+   "C": "Amoxicillin-clavulanate",
+   "D": "Oral prednisone alone"
+  },
+  "correct": "C",
+  "explanation": "Worsening after initial improvement (double sickening) indicates acute bacterial sinusitis. Amoxicillin-clavulanate is first-line; macrolides have high pneumococcal resistance."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Sinusitis: Viral vs Bacterial",
+  "q": "A 17-year-old boy with sinusitis develops eyelid swelling, proptosis, pain on eye movement, and ophthalmoplegia. What is the best next step?",
+  "options": {
+   "A": "Oral amoxicillin and follow-up in 1 week",
+   "B": "Topical antihistamine drops",
+   "C": "Lumbar puncture",
+   "D": "Contrast-enhanced CT of the orbits and sinuses and IV antibiotics"
+  },
+  "correct": "D",
+  "explanation": "Proptosis, ophthalmoplegia, and pain with eye movement indicate orbital (postseptal) cellulitis, a complication of ethmoid sinusitis. It requires urgent imaging and IV antibiotics."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Pharyngitis: Strep vs Viral",
+  "q": "A 22-year-old man has fever, sore throat, tonsillar exudates, tender anterior cervical lymphadenopathy, and no cough. What is the best next step?",
+  "options": {
+   "A": "Rapid antigen detection test",
+   "B": "Empiric penicillin without testing",
+   "C": "Heterophile antibody test",
+   "D": "Throat CT"
+  },
+  "correct": "A",
+  "explanation": "With a high Centor score, testing for group A streptococcus with a rapid antigen test is recommended before treatment. Antibiotics should be given only to those with a positive test."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Pharyngitis: Strep vs Viral",
+  "q": "An 8-year-old girl has culture-confirmed group A streptococcal pharyngitis. She had anaphylaxis to penicillin previously. Which is the best antibiotic?",
+  "options": {
+   "A": "Cephalexin",
+   "B": "Azithromycin",
+   "C": "Amoxicillin",
+   "D": "Ciprofloxacin"
+  },
+  "correct": "B",
+  "explanation": "For immediate-type penicillin hypersensitivity, avoid beta-lactams including cephalosporins; clindamycin or a macrolide such as azithromycin is appropriate. Fluoroquinolones are not recommended for GAS."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Acute Pharyngitis: Strep vs Viral",
+  "q": "Antibiotic treatment of group A streptococcal pharyngitis within 9 days of onset primarily prevents which complication?",
+  "options": {
+   "A": "Poststreptococcal glomerulonephritis",
+   "B": "Reactive arthritis",
+   "C": "Acute rheumatic fever",
+   "D": "Kawasaki disease"
+  },
+  "correct": "C",
+  "explanation": "Timely antibiotics prevent acute rheumatic fever by eradicating the organism. They have not been shown to prevent poststreptococcal glomerulonephritis."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Influenza: Diagnosis, Treatment & Prevention",
+  "q": "A 72-year-old woman is hospitalized with influenza confirmed by PCR, with symptoms for 4 days and hypoxemia. What is the best treatment?",
+  "options": {
+   "A": "Rimantadine",
+   "B": "Amoxicillin-clavulanate alone",
+   "C": "Supportive care only because symptoms exceeded 48 hours",
+   "D": "Oseltamivir"
+  },
+  "correct": "D",
+  "explanation": "Antiviral treatment is recommended for hospitalized or high-risk patients with influenza regardless of symptom duration. Adamantanes are not used because of widespread resistance."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Influenza: Diagnosis, Treatment & Prevention",
+  "q": "What is the mechanism of action of oseltamivir?",
+  "options": {
+   "A": "Inhibition of viral neuraminidase, preventing release of new virions",
+   "B": "Inhibition of M2 ion channel uncoating",
+   "C": "Inhibition of viral RNA-dependent RNA polymerase as a nucleoside analog",
+   "D": "Inhibition of viral hemagglutinin binding to sialic acid"
+  },
+  "correct": "A",
+  "explanation": "Oseltamivir blocks neuraminidase, which cleaves sialic acid so progeny virions can leave infected cells. M2 inhibitors (amantadine) act on uncoating."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Influenza: Diagnosis, Treatment & Prevention",
+  "q": "A healthy 29-year-old woman at 20 weeks of gestation asks about influenza vaccination in the fall. Which is the most appropriate?",
+  "options": {
+   "A": "Live attenuated intranasal vaccine",
+   "B": "Inactivated influenza vaccine",
+   "C": "Defer vaccination until postpartum",
+   "D": "Oseltamivir prophylaxis instead of vaccine"
+  },
+  "correct": "B",
+  "explanation": "Pregnant women are at high risk of complications and should receive the inactivated vaccine during any trimester. Live attenuated vaccine is contraindicated in pregnancy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Common Cold: Rhinovirus & Supportive Care",
+  "q": "A 25-year-old woman has 2 days of sneezing, clear rhinorrhea, sore throat, and low-grade fever. Which pathogen most commonly causes this illness?",
+  "options": {
+   "A": "Respiratory syncytial virus",
+   "B": "Streptococcus pyogenes",
+   "C": "Rhinovirus",
+   "D": "Adenovirus type 4"
+  },
+  "correct": "C",
+  "explanation": "Rhinovirus is the most common cause of the common cold. RSV and others are less frequent in adults."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Common Cold: Rhinovirus & Supportive Care",
+  "q": "A 28-year-old otherwise healthy man has had 4 days of nasal congestion with green nasal discharge, sore throat, and mild cough. He is afebrile. What is the best management?",
+  "options": {
+   "A": "Amoxicillin",
+   "B": "Azithromycin",
+   "C": "Nasal swab culture",
+   "D": "Symptomatic care without antibiotics"
+  },
+  "correct": "D",
+  "explanation": "Discolored nasal secretions occur with ordinary viral colds because of neutrophil enzymes and do not indicate bacterial infection. Antibiotics offer no benefit."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Common Cold: Rhinovirus & Supportive Care",
+  "q": "Rhinovirus attaches to respiratory epithelium primarily through which receptor?",
+  "options": {
+   "A": "ICAM-1",
+   "B": "CD4",
+   "C": "CD21",
+   "D": "Sialic acid"
+  },
+  "correct": "A",
+  "explanation": "Most rhinoviruses (major group) use ICAM-1. CD21 is the EBV receptor and sialic acid binds influenza hemagglutinin."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Mononucleosis: EBV, Monospot & Management",
+  "q": "A 19-year-old woman has fatigue, fever, pharyngitis, posterior cervical lymphadenopathy, and splenomegaly. Which laboratory finding best supports the diagnosis?",
+  "options": {
+   "A": "Neutrophilia with left shift",
+   "B": "Lymphocytosis with more than 10% atypical lymphocytes",
+   "C": "Eosinophilia",
+   "D": "Pancytopenia"
+  },
+  "correct": "B",
+  "explanation": "Infectious mononucleosis due to EBV causes lymphocytosis with atypical lymphocytes (reactive CD8 T cells), and the heterophile antibody test is usually positive."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Mononucleosis: EBV, Monospot & Management",
+  "q": "A 20-year-old college football player is diagnosed with infectious mononucleosis with palpable splenomegaly. What is the best advice?",
+  "options": {
+   "A": "Return to sports once fever resolves",
+   "B": "Take acyclovir for 10 days, then resume sports",
+   "C": "Avoid contact sports for at least 3 to 4 weeks",
+   "D": "Undergo prophylactic splenectomy"
+  },
+  "correct": "C",
+  "explanation": "Splenic rupture is a rare but serious complication, so contact sports are avoided for about 3 to 4 weeks. Acyclovir does not alter the course."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Mononucleosis: EBV, Monospot & Management",
+  "q": "A 17-year-old girl treated with amoxicillin for presumed streptococcal pharyngitis develops a diffuse maculopapular rash. She has splenomegaly and posterior cervical nodes. What is the most likely explanation?",
+  "options": {
+   "A": "IgE-mediated penicillin anaphylaxis",
+   "B": "Scarlet fever",
+   "C": "Stevens-Johnson syndrome",
+   "D": "Infectious mononucleosis, with the rash not representing true penicillin allergy"
+  },
+  "correct": "D",
+  "explanation": "Aminopenicillins commonly cause a non-allergic rash in patients with EBV infection. It does not predict true penicillin allergy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Cellulitis: Diagnosis & Antibiotic Treatment",
+  "q": "A 55-year-old diabetic man has a warm, erythematous, tender left lower leg without drainage or abscess. He is afebrile. Which is the best oral antibiotic?",
+  "options": {
+   "A": "Cephalexin",
+   "B": "Trimethoprim-sulfamethoxazole alone",
+   "C": "Metronidazole",
+   "D": "Ciprofloxacin"
+  },
+  "correct": "A",
+  "explanation": "Nonpurulent cellulitis is typically caused by streptococci and MSSA, so a beta-lactam such as cephalexin is appropriate. TMP-SMX alone has unreliable streptococcal activity."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Cellulitis: Diagnosis & Antibiotic Treatment",
+  "q": "A 60-year-old man with leg erythema develops severe pain out of proportion to findings, dusky skin with bullae, crepitus, and hypotension. What is the best next step?",
+  "options": {
+   "A": "Oral cephalexin and reassessment in 48 hours",
+   "B": "Urgent surgical exploration with broad-spectrum IV antibiotics",
+   "C": "Elevation and warm compresses",
+   "D": "Duplex ultrasound only"
+  },
+  "correct": "B",
+  "explanation": "These findings indicate necrotizing fasciitis, a surgical emergency requiring prompt debridement and broad antibiotics. Delay increases mortality."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Cellulitis: Diagnosis & Antibiotic Treatment",
+  "q": "A 45-year-old man who injects drugs has spreading cellulitis with SIRS, HR 120/min, and prior MRSA colonization. What is the best empiric antibiotic?",
+  "options": {
+   "A": "Intravenous cefazolin",
+   "B": "Oral cephalexin",
+   "C": "Intravenous vancomycin",
+   "D": "Intravenous ampicillin"
+  },
+  "correct": "C",
+  "explanation": "Systemic toxicity with MRSA risk factors calls for IV anti-MRSA therapy such as vancomycin. Cefazolin does not cover MRSA."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Erysipelas",
+  "q": "A 70-year-old woman has fever and a bright red, raised, sharply demarcated, painful plaque on her cheek. Which organism is the most likely cause?",
+  "options": {
+   "A": "Staphylococcus aureus (MRSA)",
+   "B": "Pseudomonas aeruginosa",
+   "C": "Pasteurella multocida",
+   "D": "Streptococcus pyogenes"
+  },
+  "correct": "D",
+  "explanation": "Erysipelas involves the upper dermis and lymphatics and is classically caused by group A streptococci, producing a raised, sharply demarcated border."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Erysipelas",
+  "q": "A 68-year-old woman has a sharply demarcated, raised red plaque on the lower leg with temperature 38.5 C. She is hemodynamically stable. What is the best treatment?",
+  "options": {
+   "A": "Penicillin or amoxicillin",
+   "B": "Incision and drainage",
+   "C": "Topical mupirocin",
+   "D": "Vancomycin"
+  },
+  "correct": "A",
+  "explanation": "Erysipelas is a streptococcal infection treated with penicillin. Mupirocin and drainage do not apply because there is no abscess or impetigo."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Erysipelas",
+  "q": "A 65-year-old woman with lymphedema has had three episodes of erysipelas of the same leg in a year. Which intervention best reduces recurrence?",
+  "options": {
+   "A": "Topical corticosteroids",
+   "B": "Long-term penicillin prophylaxis",
+   "C": "Long-term oral doxycycline for MRSA",
+   "D": "Leg amputation"
+  },
+  "correct": "B",
+  "explanation": "Recurrent erysipelas is reduced by prophylactic penicillin (such as benzathine penicillin) along with lymphedema care. Recurrences are streptococcal rather than MRSA."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Skin Abscess: Incision & Drainage",
+  "q": "A 30-year-old man has a 3-cm tender, fluctuant buttock mass with surrounding erythema. He is afebrile with normal vitals. What is the best next step?",
+  "options": {
+   "A": "Oral cephalexin alone",
+   "B": "Warm compresses alone for 2 weeks",
+   "C": "Incision and drainage",
+   "D": "IV vancomycin alone"
+  },
+  "correct": "C",
+  "explanation": "Drainage is the primary treatment for a cutaneous abscess. Antibiotics alone are insufficient and are not needed for simple cases."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Skin Abscess: Incision & Drainage",
+  "q": "A 40-year-old man has a drained thigh abscess in a community where MRSA is prevalent. He has temperature 38.9 C, HR 112/min, and WBC 16,000/mm3. Which adjunctive oral antibiotic is most appropriate?",
+  "options": {
+   "A": "Cephalexin",
+   "B": "Amoxicillin",
+   "C": "Ciprofloxacin",
+   "D": "Trimethoprim-sulfamethoxazole"
+  },
+  "correct": "D",
+  "explanation": "Systemic signs after drainage warrant adjunctive antibiotics with MRSA activity such as TMP-SMX or doxycycline. Cephalexin and amoxicillin do not cover MRSA."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Skin Abscess: Incision & Drainage",
+  "q": "Which organism is the most common cause of a purulent skin abscess?",
+  "options": {
+   "A": "Staphylococcus aureus",
+   "B": "Streptococcus pyogenes",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Clostridium perfringens"
+  },
+  "correct": "A",
+  "explanation": "S. aureus, often community-acquired MRSA, causes most abscesses. Group A strep more typically causes nonpurulent infections such as erysipelas."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Migraine: Diagnosis, Acute & Preventive Treatment",
+  "q": "A 30-year-old woman has recurrent unilateral throbbing headaches lasting 8 hours with nausea and photophobia, worse with activity. Which is the best acute therapy for a moderate attack not relieved by ibuprofen?",
+  "options": {
+   "A": "Propranolol",
+   "B": "Sumatriptan",
+   "C": "Butalbital-acetaminophen-caffeine",
+   "D": "Amitriptyline"
+  },
+  "correct": "B",
+  "explanation": "Triptans (5-HT1B/1D agonists) are first-line for moderate to severe migraine. Propranolol and amitriptyline are preventives, and butalbital combinations risk medication overuse."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Migraine: Diagnosis, Acute & Preventive Treatment",
+  "q": "A 40-year-old man with hypertension has 6 migraine days per month despite acute treatment. Which preventive is most appropriate?",
+  "options": {
+   "A": "Daily ibuprofen",
+   "B": "Daily sumatriptan",
+   "C": "Propranolol",
+   "D": "Oral ergotamine daily"
+  },
+  "correct": "C",
+  "explanation": "Beta-blockers such as propranolol are first-line preventives and also treat hypertension. Daily analgesics or triptans cause medication overuse headache."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Migraine: Diagnosis, Acute & Preventive Treatment",
+  "q": "A 27-year-old woman with migraine with aura uses a combined estrogen-progestin oral contraceptive. What is the best recommendation?",
+  "options": {
+   "A": "Continue and add daily aspirin",
+   "B": "Increase the estrogen dose",
+   "C": "Add sumatriptan daily",
+   "D": "Switch to a non-estrogen contraceptive method"
+  },
+  "correct": "D",
+  "explanation": "Migraine with aura plus estrogen-containing contraception increases ischemic stroke risk, so estrogen-free methods are recommended."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Tension-Type Headache",
+  "q": "A 35-year-old woman has daily-pressing bilateral headaches described as a tight band, mild to moderate, without nausea, photophobia, or worsening with activity. What is the most likely diagnosis?",
+  "options": {
+   "A": "Tension-type headache",
+   "B": "Migraine without aura",
+   "C": "Cluster headache",
+   "D": "Giant cell arteritis"
+  },
+  "correct": "A",
+  "explanation": "Bilateral, pressing, non-pulsatile, mild to moderate headache not worsened by activity and without nausea is typical of tension-type headache."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Tension-Type Headache",
+  "q": "A 42-year-old man has chronic tension-type headache on more than 15 days per month. Which preventive drug is most appropriate?",
+  "options": {
+   "A": "Sumatriptan",
+   "B": "Amitriptyline",
+   "C": "Oxycodone",
+   "D": "Oral ergotamine"
+  },
+  "correct": "B",
+  "explanation": "Tricyclic antidepressants such as amitriptyline are first-line prevention for chronic tension-type headache. Triptans are not effective and opioids are discouraged."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Tension-Type Headache",
+  "q": "A 45-year-old woman has daily headaches and takes combination analgesics on 20 days per month. Examination is normal. What is the best management?",
+  "options": {
+   "A": "Increase the analgesic dose",
+   "B": "Brain MRI with gadolinium as first step",
+   "C": "Withdraw the overused analgesic and start a preventive agent",
+   "D": "Daily opioid therapy"
+  },
+  "correct": "C",
+  "explanation": "This is medication-overuse headache, treated by withdrawing the offending drug and starting preventive therapy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Benign Paroxysmal Positional Vertigo (BPPV)",
+  "q": "A 62-year-old woman has brief episodes of spinning vertigo on rolling over in bed. Dix-Hallpike produces upbeat torsional nystagmus after a few seconds that fatigues. What is the underlying mechanism?",
+  "options": {
+   "A": "Endolymphatic hydrops",
+   "B": "Vestibular nerve inflammation",
+   "C": "Vertebrobasilar ischemia",
+   "D": "Otolith debris displaced into the posterior semicircular canal"
+  },
+  "correct": "D",
+  "explanation": "BPPV results from canalithiasis, typically of the posterior canal. Endolymphatic hydrops causes Meniere disease."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Benign Paroxysmal Positional Vertigo (BPPV)",
+  "q": "What is the most appropriate treatment for posterior canal BPPV?",
+  "options": {
+   "A": "Epley canalith repositioning maneuver",
+   "B": "Meclizine as definitive therapy",
+   "C": "High-dose oral prednisone",
+   "D": "Vestibular nerve section"
+  },
+  "correct": "A",
+  "explanation": "The Epley maneuver relocates the otoliths and is effective. Vestibular suppressants do not treat the cause."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Benign Paroxysmal Positional Vertigo (BPPV)",
+  "q": "A patient has positional vertigo. Which finding suggests a central cause rather than BPPV?",
+  "options": {
+   "A": "Upbeat torsional nystagmus with 5-second latency that fatigues",
+   "B": "Purely downbeating nystagmus without latency or fatigability",
+   "C": "Brief vertigo with a positive Dix-Hallpike test",
+   "D": "Resolution with repositioning maneuvers"
+  },
+  "correct": "B",
+  "explanation": "Pure vertical nystagmus lacking latency and fatigability suggests a central lesion such as cerebellar disease and needs MRI."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Low Back Pain: Mechanical vs Radicular",
+  "q": "A 45-year-old man has low back pain radiating to the lateral foot, weakness of plantarflexion, and a diminished ankle reflex. Which nerve root is most likely compressed?",
+  "options": {
+   "A": "L4",
+   "B": "L5",
+   "C": "S1",
+   "D": "L3"
+  },
+  "correct": "C",
+  "explanation": "The S1 root supplies plantarflexion and the Achilles reflex with lateral foot sensation. L5 involvement causes foot dorsiflexion weakness and an intact ankle reflex."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Low Back Pain: Mechanical vs Radicular",
+  "q": "A 50-year-old man has low back pain, urinary retention, saddle anesthesia, and bilateral leg weakness. What is the best next step?",
+  "options": {
+   "A": "NSAIDs and physical therapy",
+   "B": "Plain lumbar radiographs and follow-up",
+   "C": "Epidural steroid injection as outpatient",
+   "D": "Emergent MRI of the lumbosacral spine"
+  },
+  "correct": "D",
+  "explanation": "This is cauda equina syndrome, which requires emergent MRI and surgical decompression to prevent permanent deficits."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Low Back Pain: Mechanical vs Radicular",
+  "q": "A 30-year-old man has back pain after lifting, with paraspinal spasm, no radiation, no neurologic deficits, and no red flags. What is the best management?",
+  "options": {
+   "A": "NSAIDs and staying active",
+   "B": "Lumbar MRI",
+   "C": "Bed rest for 1 week",
+   "D": "Opioids as first-line therapy"
+  },
+  "correct": "A",
+  "explanation": "Acute mechanical low back pain improves with time; NSAIDs and activity are advised, and imaging is unnecessary without red flags."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Osteoarthritis: Diagnosis & Conservative Management",
+  "q": "A 66-year-old woman has chronic knee pain worse with activity and brief morning stiffness. Which radiographic findings are expected?",
+  "options": {
+   "A": "Periarticular osteopenia with marginal erosions",
+   "B": "Osteophytes, subchondral sclerosis, and asymmetric joint-space narrowing",
+   "C": "Symmetric joint-space narrowing with chondrocalcinosis only",
+   "D": "Punched-out lesions with overhanging edges"
+  },
+  "correct": "B",
+  "explanation": "These are the classic radiographic features of OA. Periarticular osteopenia and marginal erosions are seen in RA, and overhanging edges in gout."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Osteoarthritis: Diagnosis & Conservative Management",
+  "q": "A 58-year-old woman with obesity has knee osteoarthritis. What is the best initial nonpharmacologic management?",
+  "options": {
+   "A": "Arthroscopic debridement",
+   "B": "Intra-articular hyaluronic acid",
+   "C": "Weight loss and exercise",
+   "D": "Glucosamine supplements"
+  },
+  "correct": "C",
+  "explanation": "Weight loss and exercise are core recommended treatments for knee OA. Arthroscopic debridement is not recommended."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Osteoarthritis: Diagnosis & Conservative Management",
+  "q": "A 75-year-old man with a history of peptic ulcer disease has knee osteoarthritis. Which analgesic is the best choice?",
+  "options": {
+   "A": "Oral naproxen",
+   "B": "Oral ibuprofen",
+   "C": "Oral oxycodone",
+   "D": "Topical diclofenac"
+  },
+  "correct": "D",
+  "explanation": "Topical NSAIDs offer pain relief with minimal systemic exposure, making them preferred when GI or other risks make oral NSAIDs unsafe."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Osteoporosis: Screening, Prevention & Treatment",
+  "q": "A healthy 66-year-old postmenopausal woman has never been screened for osteoporosis. What is the best test?",
+  "options": {
+   "A": "DXA of the hip and lumbar spine",
+   "B": "Serum 25-hydroxyvitamin D",
+   "C": "Plain radiograph of the spine",
+   "D": "Bone scintigraphy"
+  },
+  "correct": "A",
+  "explanation": "Screening with DXA is recommended for women aged 65 years and older."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Osteoporosis: Screening, Prevention & Treatment",
+  "q": "A 70-year-old woman has a hip T-score of -2.8 without prior fracture. Which is the best initial therapy?",
+  "options": {
+   "A": "Calcitonin",
+   "B": "Alendronate",
+   "C": "Estrogen therapy",
+   "D": "Teriparatide"
+  },
+  "correct": "B",
+  "explanation": "Oral bisphosphonates are first-line for postmenopausal osteoporosis. Teriparatide is reserved for very high-risk patients."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Osteoporosis: Screening, Prevention & Treatment",
+  "q": "A 74-year-old woman on alendronate for 8 years has thigh pain, and radiograph shows lateral cortical thickening with a transverse fracture. Which complication is this?",
+  "options": {
+   "A": "Osteonecrosis of the jaw",
+   "B": "Paget disease of bone",
+   "C": "Atypical femoral fracture",
+   "D": "Osteomalacia"
+  },
+  "correct": "C",
+  "explanation": "Long-term bisphosphonate therapy is associated with atypical subtrochanteric or femoral shaft fractures."
+ }
+]

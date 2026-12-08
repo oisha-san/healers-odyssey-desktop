@@ -1,0 +1,556 @@
+{
+ "specialty": "Global Health",
+ "questions": [
+  {
+   "id": "q_c74b6605",
+   "topics": [
+    "Malaria: Artemisinin-Based Combination Therapy, Bed Nets & RTS,S Vaccine"
+   ],
+   "q": "A 35-year-old man from rural Ghana presents with 5 days of fever, rigors, and jaundice. He took no malaria prophylaxis. Blood film: P. falciparum, 6% parasitaemia. He has mild confusion. What is the most appropriate treatment?",
+   "options": {
+    "A": "Oral artemether-lumefantrine",
+    "B": "IV artesunate",
+    "C": "Oral chloroquine",
+    "D": "IV quinine alone"
+   },
+   "correct": "B",
+   "explanation": "Severe/complicated falciparum malaria (parasitaemia >2% OR organ involvement): IV artesunate is first-line globally (WHO 2015), superior to IV quinine in mortality reduction. Oral therapy only for uncomplicated malaria. Chloroquine resistance widespread in Africa. Severe features: cerebral, >2% parasitaemia, renal failure, pulmonary oedema, severe anaemia, hypoglycaemia.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_b5ec63c1",
+   "topics": [],
+   "q": "The under-5 mortality rate in a sub-Saharan country falls from 120 to 48 per 1,000 live births over 10 years. The main interventions were insecticide-treated nets (ITNs), ORS for diarrhoea, and vitamin A supplementation. Which conclusion is most supported?",
+   "options": {
+    "A": "Surgical infrastructure was the key driver",
+    "B": "Cost-effective preventive interventions can dramatically reduce child mortality",
+    "C": "Economic development was the sole driver",
+    "D": "These interventions require advanced healthcare infrastructure"
+   },
+   "correct": "B",
+   "explanation": "The Child Health Epidemiology Reference Group found that ~50% of under-5 deaths are preventable with known low-cost interventions. ORS, ITNs, vitamin A, zinc, and breastfeeding promotion are among the most cost-effective health interventions known. This is the core message of global child health — prevention at scale beats treatment."
+  },
+  {
+   "id": "q_7b6d2633",
+   "topics": [],
+   "q": "The leading infectious cause of death in children under 5 globally is?",
+   "options": {
+    "A": "Malaria",
+    "B": "Tuberculosis",
+    "C": "Diarrhoeal disease",
+    "D": "HIV/AIDS"
+   },
+   "correct": "C",
+   "explanation": "Diarrhoeal diseases remain the second leading cause of death in children under 5 globally (after pneumonia). ORS and zinc supplementation are the cornerstones of treatment. Rotavirus vaccine has dramatically reduced mortality."
+  },
+  {
+   "id": "q_aa706e40",
+   "topics": [
+    "Water, Sanitation & Hygiene (WASH): Cholera, Typhoid & Diarrheal Diseases",
+    "Refugee & Displaced Population Health: Specific Vulnerabilities"
+   ],
+   "q": "In a cholera outbreak in a refugee camp, which intervention has the greatest immediate containment impact?",
+   "options": {
+    "A": "Mass OCV alone",
+    "B": "WASH (clean water, ORS, sanitation) + OCV as supplement",
+    "C": "IV antibiotics for all suspected cases",
+    "D": "Quarantine with no treatment"
+   },
+   "correct": "B",
+   "explanation": "WASH interventions are primary for sustained cholera control. ORS reduces mortality to <1% (from 25-50% untreated). OCV is a valuable adjunct. Antibiotics (azithromycin) in severe cases. Quarantine without treatment causes unnecessary deaths.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_794e2709",
+   "topics": [],
+   "q": "NCDs are responsible for approximately what proportion of global mortality?",
+   "options": {
+    "A": "20%",
+    "B": "40%",
+    "C": "74%",
+    "D": "50%"
+   },
+   "correct": "C",
+   "explanation": "WHO 2020: NCDs (CVD, cancer, COPD, diabetes) account for ~74% of all global deaths. 77% of NCD deaths now occur in LMICs. SDG 3.4 targets 1/3 reduction in premature NCD mortality by 2030."
+  },
+  {
+   "id": "q_cda3ee51",
+   "topics": [],
+   "q": "A 6-year-old from rural Mali has chronic cough, weight loss, night sweats, cervical lymphadenopathy, Mantoux 18 mm, mother has pulmonary TB. According to WHO, the most appropriate management?",
+   "options": {
+    "A": "Wait for sputum culture before treating",
+    "B": "Empirical anti-TB treatment (2HRZE/4HR) without bacteriological confirmation",
+    "C": "BCG vaccination only",
+    "D": "Isoniazid prophylaxis only"
+   },
+   "correct": "B",
+   "explanation": "Childhood TB: diagnosis is primarily clinical/epidemiological because sputum smear is frequently negative (paucibacillary). WHO recommends empirical treatment based on clinical criteria. Isoniazid prophylaxis is for asymptomatic TB contacts."
+  },
+  {
+   "id": "q_5365a1d7",
+   "topics": [
+    "Universal Health Coverage (UHC): Equity, Quality & Financial Protection"
+   ],
+   "q": "UHC (Universal Health Coverage) progress is measured by which metric?",
+   "options": {
+    "A": "GDP per capita",
+    "B": "UHC Service Coverage Index (14 tracer indicators across reproductive, maternal, child, infectious, and NCD services)",
+    "C": "Number of doctors per 1,000 population",
+    "D": "Infant mortality rate alone"
+   },
+   "correct": "B",
+   "explanation": "WHO/World Bank UHC Service Coverage Index tracks 14 essential health service indicators. SDG 3.8 targets UHC for all by 2030. In 2021 the global index was ~68. Financial protection is the second dimension of UHC.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_23f46fc2",
+   "topics": [],
+   "q": "A UK GP identifies a pregnant woman with type III FGM (infibulation). Most legally required action in the UK?",
+   "options": {
+    "A": "Immediate social services referral for all women with FGM",
+    "B": "Document on NHS FGM mandatory dataset; refer to specialist obstetric FGM clinic; do NOT re-infibulate post-delivery",
+    "C": "No specific action for adult women",
+    "D": "Report to police immediately"
+   },
+   "correct": "B",
+   "explanation": "UK FGM Act 2003 (amended 2015): mandatory recording on NHS digital dataset. Refer to FGM specialist clinic. Re-infibulation post-delivery is illegal. Mandatory police reporting applies to under-18s identified during professional duties."
+  },
+  {
+   "id": "q_c8452711",
+   "topics": [],
+   "q": "A 30-year-old man from Nigeria has smear-positive TB (CD4 48). How should TB and HIV treatment be sequenced?",
+   "options": {
+    "A": "Start both simultaneously",
+    "B": "Start TB treatment first; start ART within 2 weeks if CD4 <50",
+    "C": "Complete all TB treatment before ART",
+    "D": "Start ART first and defer TB for 4 weeks"
+   },
+   "correct": "B",
+   "explanation": "WHO TB-HIV guidelines: start anti-TB treatment first; then ART within 2 weeks if CD4 <50 (CAMELIA and SAPiT trials showed reduced mortality). Exception: TB meningitis — delay ART 4-8 weeks (increased IRIS risk)."
+  },
+  {
+   "id": "q_04bfa42d",
+   "topics": [],
+   "q": "In an LMIC with 30% childhood immunisation coverage, most evidence-based approach to increase to 80%?",
+   "options": {
+    "A": "Train specialists to deliver vaccines in hospitals only",
+    "B": "Deploy trained community health workers for outreach and door-to-door immunisation",
+    "C": "Rely on parents attending static clinics",
+    "D": "Digital reminder apps only"
+   },
+   "correct": "B",
+   "explanation": "CHW programmes are the most effective strategy for reaching remote populations. Evidence from Ethiopia (HEWs), Rwanda, and Bangladesh shows 40-50% improvements in immunisation coverage. Digital tools supplement but cannot replace human outreach."
+  },
+  {
+   "id": "q_eca6e22c",
+   "topics": [
+    "Antimicrobial Resistance: Global Action Plan & Surveillance (GLASS)"
+   ],
+   "q": "Antimicrobial resistance (AMR) is a global health priority. Which bacterium, often hospital-acquired, is classified as a 'critical priority pathogen' by the WHO due to carbapenem resistance?",
+   "options": {
+    "A": "MRSA",
+    "B": "Carbapenem-resistant Acinetobacter baumannii",
+    "C": "Clostridioides difficile",
+    "D": "Vancomycin-resistant Enterococcus"
+   },
+   "correct": "B",
+   "explanation": "WHO 2017 Priority Pathogens List — Critical Priority: carbapenem-resistant A. baumannii (CRAB), carbapenem-resistant Pseudomonas aeruginosa, carbapenem-resistant/ESBL-producing Enterobacterales (CRE). CRAB causes severe nosocomial infections (VAP, BSI) with >50% mortality. Treatment options extremely limited: colistin (polymyxin), high-dose sulbactam, cefiderocol. AMR kills ~1.27 million people/year directly; estimated 10 million/year by 2050 without action.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_46891f8c",
+   "topics": [],
+   "q": "Two or more diseases interact biologically and are exacerbated by shared social conditions. What is this concept called and give a relevant example?",
+   "options": {
+    "A": "A cluster of unrelated concurrent epidemics",
+    "B": "A syndemic — e.g. TB plus HIV plus malnutrition plus poverty: HIV increases TB reactivation 20-fold, TB accelerates HIV progression, both worsen with poverty and malnutrition, requiring both biological and social interventions",
+    "C": "A pandemic confined to one geographic region",
+    "D": "A single disease with multiple symptoms"
+   },
+   "correct": "B",
+   "explanation": "Syndemic theory (Merrill Singer, 1990s): co-occurring epidemics that interact synergistically and are worsened by shared social determinants. TB-HIV is the classic global health syndemic. COVID-19 was also described as a syndemic, worsened by NCDs (obesity, diabetes, CVD) themselves driven by social inequalities. Syndemics require integrated biological and social interventions."
+  },
+  {
+   "id": "q_a423daf5",
+   "topics": [],
+   "q": "Under the TRIPS Agreement, what is the significance of compulsory licensing for global access to medicines?",
+   "options": {
+    "A": "Compulsory licensing prevents all generic drug production in LMICs",
+    "B": "Under WTO TRIPS flexibilities (reinforced by the Doha Declaration 2001), countries can issue compulsory licences allowing generic manufacture of patented medicines to address public health emergencies without the patent holder's consent — enabling LMICs to access affordable essential medicines",
+    "C": "Compulsory licensing only applies to vaccine manufacture",
+    "D": "Compulsory licensing requires full payment of patent royalties to the original manufacturer"
+   },
+   "correct": "B",
+   "explanation": "TRIPS flexibilities and compulsory licensing: the Doha Declaration (2001) reaffirmed that TRIPS should not prevent countries from taking measures to protect public health. Compulsory licensing allows governments to authorise third parties to produce or import patented drugs (paying a negotiated royalty). Brazil issued a compulsory licence for efavirenz (ARV) in 2007. India's generic ARV manufacturing transformed global HIV treatment access."
+  },
+  {
+   "id": "q_53fea128",
+   "topics": [],
+   "q": "What is the WHO minimum initial service package (MISP) for reproductive health in humanitarian emergencies?",
+   "options": {
+    "A": "Full antenatal care and elective surgery should be the priority in emergencies",
+    "B": "Prevent sexual and gender-based violence; prevent maternal and newborn morbidity and mortality (clean delivery kits, emergency obstetric care); prevent HIV transmission (condoms, safe blood, PEP); plan for comprehensive RH services as the situation stabilises",
+    "C": "Only provide contraception until the emergency phase ends",
+    "D": "Defer all reproductive health services until the emergency phase is completely over"
+   },
+   "correct": "B",
+   "explanation": "MISP for Reproductive Health (UNHCR/UNFPA/WHO Sphere standards): implemented within the first 48-72 hours of any humanitarian crisis. Components: 1) Coordinate RH services. 2) Prevent SGBV and ensure post-rape care. 3) Prevent maternal and newborn deaths (clean delivery kits, trained midwives, emergency obstetric care). 4) Prevent HIV (condoms, safe blood, PEP). 5) Plan for comprehensive RH when the situation stabilises."
+  },
+  {
+   "id": "q_f8316967",
+   "topics": [
+    "Vaccine-Preventable Diseases: EPI Coverage & Eradication Progress (Polio, Measles)"
+   ],
+   "q": "What is the herd immunity threshold for measles and why is it so high compared to other vaccine-preventable diseases?",
+   "options": {
+    "A": "50% — only half the population needs immunity to prevent outbreaks",
+    "B": "Approximately 95% — measles has one of the highest basic reproduction numbers (R0 = 12-18) of any human infectious disease, so a very high proportion of the population must be immune to interrupt transmission",
+    "C": "70% — similar to influenza vaccines",
+    "D": "80% — similar to the threshold for polio eradication"
+   },
+   "correct": "B",
+   "explanation": "Herd immunity threshold (HIT) = 1 - 1/R0. Measles R0 = 12-18 (highest of any human pathogen). HIT = 1 - 1/15 = 93-95%. Communities need ≥95% vaccination coverage with two doses of MMR to prevent outbreaks. Anti-vaccine movements reducing coverage below 95% lead directly to measles resurgence, as seen in multiple European and US outbreaks.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_eba3fcfc",
+   "topics": [],
+   "q": "A district hospital in a low-income country implements the WHO Surgical Safety Checklist. What evidence supports its use?",
+   "options": {
+    "A": "The checklist has no proven effect on patient outcomes",
+    "B": "The WHO Surgical Safety Checklist (sign-in, time-out, sign-out) reduced complication rates from 11% to 7% and death rates from 1.5% to 0.8% in the original Lancet trial across 8 hospitals in 8 countries",
+    "C": "The checklist is only validated in high-income countries",
+    "D": "The checklist primarily benefits anaesthetic teams only"
+   },
+   "correct": "B",
+   "explanation": "WHO Surgical Safety Checklist (2009, Haynes et al. Lancet): 19-item checklist with three phases. Original trial: complication rate 11% → 7%, death rate 1.5% → 0.8% in LMICs and HICs. Cost-free intervention with proven mortality reduction. Five billion people still lack access to safe, affordable surgery globally. Checklists reduce communication failures which are the most common cause of wrong-site surgery and retained instruments."
+  },
+  {
+   "id": "q_f289ef4c",
+   "topics": [
+    "Malaria: Artemisinin-Based Combination Therapy, Bed Nets & RTS,S Vaccine"
+   ],
+   "q": "A 5-year-old child in a resource-limited setting has uncomplicated P. falciparum malaria confirmed by RDT. He can swallow tablets and has no danger signs. WHO first-line treatment?",
+   "options": {
+    "A": "Chloroquine monotherapy — no longer effective for P. falciparum",
+    "B": "Artemisinin-based combination therapy (ACT) — artemether-lumefantrine or artesunate-amodiaquine for 3 days; never use artemisinin monotherapy as it promotes resistance",
+    "C": "Quinine alone for 7 days",
+    "D": "Primaquine alone"
+   },
+   "correct": "B",
+   "explanation": "P. falciparum uncomplicated malaria (WHO 2022): ACT is gold standard. Artemether-lumefantrine (Co-artemether): 3-day course, widely available. Artesunate-amodiaquine: alternative ACT for Africa. Never use artemisinin monotherapy (promotes resistance). Chloroquine resistance is widespread and it is no longer first-line for P. falciparum. Severe malaria (any age): IV or IM artesunate.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_fe492d18",
+   "topics": [],
+   "q": "A 30-year-old man from Nigeria has smear-positive TB (CD4 count 48 cells per microlitre). He is not on ART. How should TB and HIV treatment be sequenced?",
+   "options": {
+    "A": "Start both TB treatment and ART simultaneously on day 1",
+    "B": "Start anti-TB treatment first (HRZE); start ART within 2 weeks if CD4 below 50 — CAMELIA and SAPiT trials showed reduced mortality with early ART in very immunocompromised patients",
+    "C": "Complete the full 6-month TB treatment course before starting ART",
+    "D": "Start ART first and defer TB treatment for 4 weeks"
+   },
+   "correct": "B",
+   "explanation": "WHO TB-HIV co-treatment: start anti-TB treatment first (TB is immediately life-threatening). When to start ART: within 2 weeks if CD4 <50 (as here — CAMELIA trial, SAPiT trial: reduced mortality). If CD4 >50: ART within 8 weeks. Exception: TB meningitis — delay ART 4-8 weeks (ACTG 5221: earlier ART increases IRIS risk without mortality benefit). Rifampicin-based TB treatment requires ART drug dose adjustment."
+  },
+  {
+   "id": "q_a4481f1f",
+   "topics": [],
+   "q": "In a low-income country with only 30% childhood immunisation coverage, which strategy is most evidence-based for increasing coverage to 80%?",
+   "options": {
+    "A": "Train specialist paediatricians to deliver vaccines in hospitals only",
+    "B": "Deploy trained community health workers for outreach, door-to-door immunisation, and health education — evidence from Ethiopia, Rwanda, and Bangladesh shows 40-50% improvements in vaccination coverage",
+    "C": "Rely entirely on parents attending static health clinics",
+    "D": "Digital reminder apps alone can achieve this target"
+   },
+   "correct": "B",
+   "explanation": "Community health worker (CHW) programmes: most effective strategy for reaching remote and under-served populations in LMICs. CHWs reduce barriers (distance, cost, cultural), increase vaccine uptake, and provide integrated primary care. Evidence from Ethiopia Health Extension Workers, Rwanda's CHW programme, and Bangladesh's BRAC shows 40-50% improvements. Digital tools supplement but cannot replace human outreach in low-literacy, low-connectivity settings."
+  },
+  {
+   "id": "q_9d1dd712",
+   "topics": [
+    "Global Burden of Disease: DALYs, YLLs & Leading Causes by Region"
+   ],
+   "q": "A ministry of health analyst wants a single summary measure of population health that adds years of life lost to premature mortality and years lived with disability. Which measure is described?",
+   "options": {
+    "A": "Crude mortality rate",
+    "B": "Healthy life expectancy at birth",
+    "C": "Disability-adjusted life years (DALYs)",
+    "D": "Potential years of life lost only"
+   },
+   "correct": "C",
+   "explanation": "DALY = YLL (years of life lost) + YLD (years lived with disability), so it captures both fatal and non-fatal burden. Potential years of life lost captures premature mortality only and omits disability."
+  },
+  {
+   "id": "q_9503c865",
+   "topics": [
+    "Millennium Development Goals vs Sustainable Development Goals (SDGs)"
+   ],
+   "q": "A global health lecturer compares the 2000 Millennium Development Goals with the 2015 Sustainable Development Goals. Which statement best describes a key difference?",
+   "options": {
+    "A": "SDGs contain fewer goals than the MDGs",
+    "B": "MDGs included targets on non-communicable diseases that SDGs removed",
+    "C": "SDGs apply universally to all countries, whereas MDGs focused mainly on developing countries",
+    "D": "SDGs omit any goal specific to health"
+   },
+   "correct": "C",
+   "explanation": "The 17 SDGs are universal and cover all countries, while the 8 MDGs were aimed mainly at developing countries. SDG 3 is the health goal and includes NCDs and universal health coverage, which the MDGs largely lacked."
+  },
+  {
+   "id": "q_d3a694d6",
+   "topics": [
+    "Maternal Mortality: Global MMR, Causes & Reduction Strategies"
+   ],
+   "q": "A district with a high maternal mortality ratio has most deliveries at home without trained attendants. Obstetric hemorrhage is the leading cause of maternal death. Which strategy is most likely to reduce maternal deaths?",
+   "options": {
+    "A": "Routine third-trimester ultrasound for all women",
+    "B": "Skilled birth attendance with timely access to emergency obstetric care",
+    "C": "Training traditional birth attendants without referral linkage",
+    "D": "Routine antenatal risk scoring to identify women who should deliver at home"
+   },
+   "correct": "B",
+   "explanation": "Skilled attendance plus access to emergency obstetric care (uterotonics, transfusion, surgery) addresses hemorrhage and other direct causes. Risk scoring poorly predicts who will have complications, and TBA training without referral has not reduced mortality."
+  },
+  {
+   "id": "q_acff27fd",
+   "topics": [
+    "Child Mortality: Under-5 Mortality Rate & IMCI Framework"
+   ],
+   "q": "An 18-month-old boy in a rural clinic has cough for 3 days and a respiratory rate of 44/min. He has no chest indrawing, no stridor, and no general danger signs, and he is feeding well. According to IMCI, what is the best management?",
+   "options": {
+    "A": "Oral salbutamol alone",
+    "B": "Oral amoxicillin at home with follow-up",
+    "C": "Urgent referral for injectable antibiotics",
+    "D": "Cough syrup and fluids only"
+   },
+   "correct": "B",
+   "explanation": "Fast breathing (>=40/min at 12 months to 5 years) without danger signs or chest indrawing is pneumonia treated with oral amoxicillin at home. Referral and injectable therapy are reserved for severe pneumonia."
+  },
+  {
+   "id": "q_512ed37e",
+   "topics": [
+    "HIV/AIDS: UNAIDS 95-95-95 Targets & Treatment Access"
+   ],
+   "q": "A national HIV program reports that 90% of people living with HIV know their status and 90% of those diagnosed are on ART. Under the UNAIDS 95-95-95 targets for 2030, what is the third target?",
+   "options": {
+    "A": "95% of infants born to mothers with HIV receive prophylaxis",
+    "B": "95% of people on ART achieve viral suppression",
+    "C": "95% of the general population tested annually",
+    "D": "95% of people on ART have CD4 above 500 cells/uL"
+   },
+   "correct": "B",
+   "explanation": "The targets are 95% of PLHIV diagnosed, 95% of those diagnosed on ART, and 95% of those on ART virally suppressed. Viral suppression, not CD4 count, is the treatment outcome measured."
+  },
+  {
+   "id": "q_31a4b6db",
+   "topics": [
+    "Tuberculosis: WHO End TB Strategy & Drug-Resistant TB Burden"
+   ],
+   "q": "Which pair of targets for 2030 (compared with 2015) is set by the WHO End TB Strategy?",
+   "options": {
+    "A": "50% reduction in TB deaths and 50% reduction in incidence rate",
+    "B": "80% reduction in TB deaths and 90% reduction in incidence rate",
+    "C": "90% reduction in TB deaths and 80% reduction in TB incidence rate",
+    "D": "95% reduction in TB deaths and 90% reduction in incidence rate"
+   },
+   "correct": "C",
+   "explanation": "The End TB Strategy aims for a 90% cut in deaths and 80% cut in incidence by 2030, and 95% and 90% respectively by 2035. The 95%/90% pair is the 2035 milestone."
+  },
+  {
+   "id": "q_e58def02",
+   "topics": [
+    "Neglected Tropical Diseases: Mass Drug Administration & WASH"
+   ],
+   "q": "In a village, 15% of children aged 1 to 9 years have trachomatous inflammation-follicular (TF). Which intervention is recommended by WHO for the community under the SAFE strategy?",
+   "options": {
+    "A": "Topical tetracycline for affected children only",
+    "B": "Annual ivermectin for all residents",
+    "C": "Praziquantel for school-aged children",
+    "D": "Mass drug administration of azithromycin plus facial cleanliness and environmental improvement"
+   },
+   "correct": "D",
+   "explanation": "When TF prevalence in children is 10% or more, WHO recommends community-wide azithromycin MDA, together with facial cleanliness and environmental (WASH) measures. Ivermectin and praziquantel treat other NTDs."
+  },
+  {
+   "id": "q_153e9b86",
+   "topics": [
+    "Non-Communicable Disease Burden: Cardiovascular, Diabetes, Cancer in LMICs"
+   ],
+   "q": "A low-income country with a rising burden of premature cardiovascular disease seeks a cost-effective population-level intervention. Which WHO 'best buy' is most appropriate?",
+   "options": {
+    "A": "Universal coronary artery bypass surgery",
+    "B": "Increasing taxes on tobacco products",
+    "C": "Population-wide CT screening for lung cancer",
+    "D": "Subsidized insulin pumps for all adults"
+   },
+   "correct": "B",
+   "explanation": "Raising tobacco taxes is a WHO 'best buy' with high cost-effectiveness and population reach. The other options are costly and poorly suited to resource-limited settings."
+  },
+  {
+   "id": "q_3ed846b3",
+   "topics": [
+    "Mental Health Gap: Global Shortage of Psychiatrists & Task-Shifting"
+   ],
+   "q": "A district of 1 million people has one psychiatrist and a high burden of untreated depression. Which approach best expands access to care?",
+   "options": {
+    "A": "Train primary care workers and lay counselors using the WHO mhGAP program",
+    "B": "Rely solely on referral to a distant tertiary hospital",
+    "C": "Wait to recruit enough psychiatrists for all cases",
+    "D": "Provide treatment only for psychotic disorders"
+   },
+   "correct": "A",
+   "explanation": "Task-shifting to trained non-specialist workers under mhGAP, with supervision, is the evidence-based way to close the mental health treatment gap. Relying on specialists alone cannot scale."
+  },
+  {
+   "id": "q_b1ea98b8",
+   "topics": [
+    "Nutrition Security: Stunting, Wasting, Micronutrient Deficiencies & CMAM"
+   ],
+   "q": "An 18-month-old girl has a mid-upper arm circumference of 10.5 cm, no edema, passes the appetite test, and has no medical complications. What is the most appropriate management under CMAM?",
+   "options": {
+    "A": "Single high-dose vitamin A only",
+    "B": "Outpatient treatment with ready-to-use therapeutic food (RUTF)",
+    "C": "Inpatient care with F-75 formula",
+    "D": "Supplementary feeding with ready-to-use supplementary food"
+   },
+   "correct": "B",
+   "explanation": "MUAC below 11.5 cm indicates severe acute malnutrition; with a good appetite and no complications she is managed as an outpatient with RUTF. F-75 is for stabilization of complicated cases and supplementary food is for moderate wasting."
+  },
+  {
+   "id": "q_d9b43033",
+   "topics": [
+    "Disaster Response Medicine: Sphere Standards & Humanitarian Coordination"
+   ],
+   "q": "In a newly established refugee camp, a team plans water supply. According to the Sphere standards, what is the minimum amount of water per person per day for drinking, cooking, and personal hygiene?",
+   "options": {
+    "A": "7.5 liters",
+    "B": "3 liters",
+    "C": "15 liters",
+    "D": "50 liters"
+   },
+   "correct": "C",
+   "explanation": "The Sphere Handbook sets at least 15 liters per person per day for drinking, cooking, and basic hygiene. 3 liters is below even basic drinking and cooking needs."
+  },
+  {
+   "id": "q_401f2e48",
+   "topics": [
+    "One Health: Zoonotic Diseases, Antimicrobial Resistance & Environmental Health"
+   ],
+   "q": "A rural region has frequent human rabies deaths following dog bites. Which One Health intervention is the most cost-effective way to reduce human rabies deaths?",
+   "options": {
+    "A": "Banning dog ownership",
+    "B": "Vaccinating all residents preemptively",
+    "C": "Mass vaccination of domestic dogs",
+    "D": "Culling of all stray dogs"
+   },
+   "correct": "C",
+   "explanation": "Vaccinating at least about 70% of the dog population interrupts transmission at its animal source. Culling has not been shown to control rabies, and population-wide human pre-exposure vaccination is impractical."
+  },
+  {
+   "id": "q_69abf473",
+   "topics": [
+    "Climate Change & Health: Heat-Related Illness, Vector Expansion & Malnutrition"
+   ],
+   "q": "During a heat wave, a 68-year-old woman is found confused with hot dry skin and a core temperature of 41.5 C. What is the most appropriate immediate treatment?",
+   "options": {
+    "A": "Rapid cooling, preferably cold-water immersion",
+    "B": "Dantrolene",
+    "C": "Oral acetaminophen",
+    "D": "Observation with oral fluids only"
+   },
+   "correct": "A",
+   "explanation": "This is exertional or classic heat stroke, a medical emergency treated with immediate aggressive cooling. Antipyretics do not work because the problem is failed thermoregulation, not a hypothalamic set-point change."
+  },
+  {
+   "id": "q_cc5874e9",
+   "topics": [
+    "Health Systems Strengthening: Community Health Workers & Primary Care"
+   ],
+   "q": "A program trains community health workers with a few weeks of instruction to reduce under-5 mortality. Which task is most appropriate for them within integrated community case management?",
+   "options": {
+    "A": "Performing cesarean delivery",
+    "B": "Treating diarrhea with ORS and zinc and fast-breathing pneumonia with oral amoxicillin",
+    "C": "Managing septic shock with vasopressors",
+    "D": "Interpreting chest radiographs"
+   },
+   "correct": "B",
+   "explanation": "Integrated community case management lets trained CHWs treat diarrhea, malaria, and fast-breathing pneumonia, with referral for danger signs. The other tasks require advanced training and facilities."
+  },
+  {
+   "id": "q_d8aba5cb",
+   "topics": [
+    "Health Financing: OOP Expenditure, Health Insurance Models"
+   ],
+   "q": "A country funds health care mainly through general taxation, and the government owns most hospitals and employs clinicians. Which health financing model does this describe?",
+   "options": {
+    "A": "Bismarck model",
+    "B": "Out-of-pocket model",
+    "C": "National health insurance with private insurers only",
+    "D": "Beveridge model"
+   },
+   "correct": "D",
+   "explanation": "The Beveridge model (e.g., the UK NHS) is tax-financed with government provision. The Bismarck model relies on employer and employee contributions to sickness funds."
+  },
+  {
+   "id": "q_13c3d299",
+   "topics": [
+    "Telemedicine & mHealth in Resource-Limited Settings"
+   ],
+   "q": "A rural clinic with intermittent internet access needs specialist advice on skin lesions. Which telemedicine approach is best suited?",
+   "options": {
+    "A": "Remote robotic surgery",
+    "B": "Store-and-forward transmission of photographs for later specialist review",
+    "C": "Real-time high-definition video consultation",
+    "D": "Continuous live streaming of vital signs"
+   },
+   "correct": "B",
+   "explanation": "Store-and-forward (asynchronous) telemedicine tolerates poor connectivity and works well for dermatology. Real-time video requires stable high bandwidth."
+  },
+  {
+   "id": "q_827fb8da",
+   "topics": [
+    "Essential Medicines List: WHO Selection Criteria & Access"
+   ],
+   "q": "Which set of criteria does WHO primarily use to select medicines for its Model List of Essential Medicines?",
+   "options": {
+    "A": "Patent status, brand recognition, and manufacturer volume",
+    "B": "Availability in high-income countries only",
+    "C": "Public health relevance, evidence of efficacy and safety, and comparative cost-effectiveness",
+    "D": "Novelty and year of market approval only"
+   },
+   "correct": "C",
+   "explanation": "Selection is based on disease prevalence and public health relevance, quality evidence of efficacy and safety, and comparative cost-effectiveness. Patent or novelty status is not a criterion."
+  },
+  {
+   "id": "q_c62683ce",
+   "topics": [
+    "Research Ethics in Global Health: Standard of Care Debates & CIOMS Guidelines"
+   ],
+   "q": "A sponsor from a high-income country plans a placebo-controlled trial in a low-income country for a condition with an established effective treatment. According to CIOMS and the Declaration of Helsinki, when is a placebo control acceptable?",
+   "options": {
+    "A": "Only if there are compelling methodological reasons and no risk of serious or irreversible harm",
+    "B": "Always, because the local standard of care is no treatment",
+    "C": "Whenever the effective treatment is unaffordable locally",
+    "D": "Whenever local participants consent"
+   },
+   "correct": "A",
+   "explanation": "Placebo is acceptable only when needed for scientific validity and participants face no serious or irreversible harm. Local cost or consent alone does not justify withholding an established effective intervention."
+  },
+  {
+   "id": "q_20574b37",
+   "topics": [
+    "Equity in Clinical Trials: Representation & Benefit Sharing"
+   ],
+   "q": "A vaccine trial is planned in a low-income community by an external sponsor. Which provision best addresses benefit sharing and equity?",
+   "options": {
+    "A": "Providing participants only with transport reimbursement",
+    "B": "Ensuring that a proven vaccine will be reasonably available to the host community",
+    "C": "Publishing results only after the vaccine is licensed in the sponsor country",
+    "D": "Excluding women to simplify the protocol"
+   },
+   "correct": "B",
+   "explanation": "Research in a community should be responsive to its health needs, with a plan for access to successful interventions afterward. Reimbursement alone is not benefit sharing, and excluding women reduces representation."
+  }
+ ]
+}

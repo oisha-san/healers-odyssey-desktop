@@ -1,0 +1,2642 @@
+{
+ "specialty": "Gastroenterology",
+ "questions": [
+  {
+   "id": "q_2504a963",
+   "topics": [],
+   "q": "A 48-year-old man with longstanding GERD presents with dysphagia to solids. Biopsy shows columnar epithelium with goblet cells replacing squamous epithelium in the lower oesophagus. What is the most important management step after confirming the diagnosis?",
+   "options": {
+    "A": "Immediate oesophagectomy",
+    "B": "Endoscopic surveillance with biopsy every 3-5 years",
+    "C": "High-dose PPI and annual endoscopy",
+    "D": "Radiofrequency ablation immediately"
+   },
+   "correct": "B",
+   "explanation": "Barrett's oesophagus: intestinal metaplasia (goblet cells) of the oesophageal mucosa — precursor to oesophageal adenocarcinoma. Non-dysplastic Barrett's: surveillance endoscopy every 3-5 years. Low-grade dysplasia: increased surveillance or ablation. High-grade dysplasia: endoscopic ablation or mucosal resection."
+  },
+  {
+   "id": "q_b882c681",
+   "topics": [],
+   "q": "An alcoholic has acute severe epigastric pain, vomiting, ileus. Lipase 8× ULN. CT: 40% pancreatic necrosis. Most important early intervention?",
+   "options": {
+    "A": "IV antibiotics prophylactically",
+    "B": "Aggressive IV fluid resuscitation (Ringer's lactate 250-500 mL/hr)",
+    "C": "Urgent ERCP",
+    "D": "Surgical debridement"
+   },
+   "correct": "B",
+   "explanation": "Acute severe pancreatitis: aggressive early IV fluids (Ringer's lactate preferred over NS — reduces SIRS). Target UO ≥0.5 mL/kg/hr. Prophylactic antibiotics not recommended for sterile necrosis. ERCP only for gallstone pancreatitis with cholangitis. Surgery deferred for infected necrosis."
+  },
+  {
+   "id": "q_caca150a",
+   "topics": [],
+   "q": "A 45-year-old man has posterior duodenal ulcer. CLO test positive. First-line H. pylori eradication?",
+   "options": {
+    "A": "Amoxicillin + metronidazole alone",
+    "B": "PPI + amoxicillin + clarithromycin × 7-14 days or bismuth quadruple if resistance suspected",
+    "C": "PPI alone for 8 weeks",
+    "D": "Ciprofloxacin + metronidazole × 5 days"
+   },
+   "correct": "B",
+   "explanation": "H. pylori first-line (NICE/BSG): triple therapy (PPI BD + amoxicillin 1g BD + clarithromycin 500 mg BD × 7 days). In clarithromycin resistance areas: bismuth quadruple (PPI + bismuth + tetracycline + metronidazole × 10-14 days). Confirm eradication with urea breath test ≥4 weeks after completion."
+  },
+  {
+   "id": "q_3ce8dfaf",
+   "topics": [],
+   "q": "A 60-year-old woman has jaundice, pale stools, dark urine. CT shows a mass in the pancreatic head with double-duct sign, no metastases. Best curative option?",
+   "options": {
+    "A": "Endoscopic stenting",
+    "B": "Whipple procedure (pancreaticoduodenectomy)",
+    "C": "Palliative gemcitabine",
+    "D": "ERCP + PDT"
+   },
+   "correct": "B",
+   "explanation": "Resectable pancreatic head cancer: Whipple procedure is the only potentially curative treatment. Post-Whipple adjuvant chemotherapy (FOLFIRINOX or gemcitabine + capecitabine). 5-year survival after resection ~20-25%. ~80% are unresectable at presentation."
+  },
+  {
+   "id": "q_734b4537",
+   "topics": [
+    "Colonoscopy: Quality Indicators, Polypectomy & Complications"
+   ],
+   "q": "A 30-year-old woman has recurrent abdominal pain relieved by defaecation, alternating bowel habit, bloating. Normal colonoscopy and coeliac serology. Diagnosis?",
+   "options": {
+    "A": "Crohn's disease",
+    "B": "Irritable bowel syndrome",
+    "C": "Microscopic colitis",
+    "D": "SIBO"
+   },
+   "correct": "B",
+   "explanation": "IBS (Rome IV): recurrent abdominal pain ≥1 day/week, ≥2 of: related to defaecation, change in frequency/form. Exclude organic disease. Management: low-FODMAP diet, antispasmodics, loperamide (IBS-D), CBT, gut-directed hypnotherapy.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a54d79a6",
+   "topics": [
+    "Alcoholic Liver Disease: Steatosis, Hepatitis (Maddrey Score) & Cirrhosis"
+   ],
+   "q": "A 50-year-old man with alcoholic liver disease develops haematemesis. BP 85/50. He has ascites. After resuscitation, most important pharmacological intervention before endoscopy?",
+   "options": {
+    "A": "IV omeprazole infusion",
+    "B": "IV terlipressin + prophylactic antibiotics (ceftriaxone)",
+    "C": "FFP immediately",
+    "D": "IV propranolol"
+   },
+   "correct": "B",
+   "explanation": "Variceal haemorrhage: terlipressin (reduces portal pressure) + ceftriaxone (reduces bacterial translocation, rebleeding, mortality — NICE/BSG/Baveno VII). Restrictive transfusion strategy (Hb target 70-80). Endoscopy (band ligation) within 12h.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_17401d80",
+   "topics": [],
+   "q": "A 35-year-old man with moderate-severe Crohn's (terminal ileum, CRP 28) has failed two courses of prednisolone. Next step?",
+   "options": {
+    "A": "Increase prednisolone indefinitely",
+    "B": "Azathioprine alone",
+    "C": "Anti-TNF therapy (adalimumab or infliximab) ± azathioprine",
+    "D": "Total colectomy"
+   },
+   "correct": "C",
+   "explanation": "Moderate-severe Crohn's failing steroids: anti-TNF (adalimumab, infliximab) first-line biologics. Combination with azathioprine reduces immunogenicity (SONIC trial). If anti-TNF fails: ustekinumab, vedolizumab."
+  },
+  {
+   "id": "q_99589fbb",
+   "topics": [
+    "Colonoscopy: Quality Indicators, Polypectomy & Complications"
+   ],
+   "q": "An 18-year-old woman has bloody diarrhoea and urgency for 8 days. Colonoscopy: continuous mucosal inflammation from rectum to splenic flexure, no skip lesions. Biopsy: crypt architectural distortion and goblet cell depletion. Diagnosis?",
+   "options": {
+    "A": "Crohn's colitis",
+    "B": "Ulcerative colitis (left-sided, Montreal E2)",
+    "C": "Infectious colitis",
+    "D": "Microscopic colitis"
+   },
+   "correct": "B",
+   "explanation": "UC: continuous inflammation from rectum proximally, limited to mucosa. Montreal E2: left-sided (to splenic flexure). Treatment: mesalazine (topical + oral for mild-moderate), steroids for moderate-severe, biologics for refractory.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_231c570c",
+   "topics": [],
+   "q": "A 55-year-old man with cirrhosis (Child-Pugh B) and large varices on OGD has never bled. He is started on propranolol for primary prophylaxis. What is the target and mechanism?",
+   "options": {
+    "A": "Reduce portal pressure — target HR 55-60 or 25% reduction in resting HR",
+    "B": "Target: HR 55-60 bpm or reduction in HVPG <12 mmHg. Mechanism: β1-blockade reduces cardiac output, β2-blockade causes splanchnic vasoconstriction → reduces portal flow and pressure",
+    "C": "Target: systolic BP <100 mmHg",
+    "D": "No monitoring needed — any dose is effective"
+   },
+   "correct": "B",
+   "explanation": "Non-selective beta-blockers (NSBB — propranolol, nadolol, carvedilol) for primary prevention of variceal bleeding: reduce portal pressure by splanchnic vasoconstriction (β2) + reduced cardiac output (β1). Target HR 55-60 bpm or 25% reduction in resting HR (clinical surrogate for portal pressure reduction). Alternative: endoscopic band ligation (EBL). Carvedilol (additional anti-alpha1 effect) may be superior to propranolol. Avoid NSBB in: spontaneous bacterial peritonitis (SBP), AKI, hepatorenal syndrome."
+  },
+  {
+   "id": "q_15ce3bac",
+   "topics": [],
+   "q": "A 40-year-old woman has 3 weeks of right upper quadrant pain, fever (39°C), and weight loss. USS shows a 6 cm hypoechoic hepatic mass in the right lobe with peripheral enhancement on CT and internal debris. She recently returned from Bangladesh. Serology for Entamoeba histolytica is positive. Diagnosis and treatment?",
+   "options": {
+    "A": "Pyogenic liver abscess — IV antibiotics and drainage",
+    "B": "Amoebic liver abscess — metronidazole 800 mg TDS × 10 days followed by diloxanide furoate (luminal agent to eradicate intestinal colonisation)",
+    "C": "Hepatocellular carcinoma — MDT referral",
+    "D": "Hepatic cyst — aspiration only"
+   },
+   "correct": "B",
+   "explanation": "Amoebic liver abscess (ALA): Entamoeba histolytica, travel to endemic region, positive serology. 'Anchovy sauce' pus (necrotic liver cells + trophozoites). Most (>90%) respond to metronidazole alone; aspiration if: large (>10 cm), no response to 72h of antibiotics, left lobe (risk of pericardial rupture), imminent rupture. Luminal agent (diloxanide furoate) follows to eradicate intestinal cysts. Pyogenic abscess: polymicrobial, usually older diabetics, drainage mandatory."
+  },
+  {
+   "id": "q_27cf05d4",
+   "topics": [],
+   "q": "A 55-year-old man has an incidental finding of multiple liver haemangiomas on USS. The largest is 4 cm. LFTs are normal. AFP is normal. No symptoms. Management?",
+   "options": {
+    "A": "Liver resection for any haemangioma",
+    "B": "No treatment or intervention needed for asymptomatic haemangiomas; confirm with contrast-enhanced MRI (peripheral nodular enhancement with centripetal fill-in is pathognomonic); follow-up if >4 cm",
+    "C": "Liver transplant workup",
+    "D": "CT-guided biopsy immediately"
+   },
+   "correct": "B",
+   "explanation": "Hepatic haemangioma: most common benign liver lesion (2-5% prevalence). Contrast MRI: peripheral nodular enhancement → centripetal fill-in = pathognomonic (no biopsy needed). Management: asymptomatic — no treatment. Symptoms (pain, haemorrhage) in giant haemangiomas (>10 cm): resection or TACE. Never biopsy a suspected haemangioma (risk of haemorrhage). No malignant transformation potential. Distinguishing feature from metastasis: fill-in pattern on delayed imaging."
+  },
+  {
+   "id": "q_cfb19468",
+   "topics": [
+    "NAFLD/NASH: Scoring Systems (FIB-4, NFS) & Emerging Therapies"
+   ],
+   "q": "A 45-year-old woman has fatty liver (NAFLD) on USS. BMI 34, ALT 78, HbA1c 49 mmol/mol. Which non-invasive test best identifies those with advanced fibrosis (F3-F4) in NAFLD?",
+   "options": {
+    "A": "Ultrasound alone",
+    "B": "FIB-4 index (age × AST / (platelets × √ALT)); NICE guideline first-line non-invasive test for NAFLD fibrosis staging",
+    "C": "Liver biopsy for all NAFLD patients",
+    "D": "AUDIT score"
+   },
+   "correct": "B",
+   "explanation": "FIB-4 index = (age × AST) / (platelets × √ALT). Score <1.3 = low risk of advanced fibrosis (F0-F2); >2.67 = high risk (F3-F4). NICE NG49 and British Society of Gastroenterology: FIB-4 as first-line test for fibrosis assessment in NAFLD. If FIB-4 indeterminate or high: refer for liver stiffness measurement (FibroScan/transient elastography) or liver biopsy. Advanced fibrosis = increased risk of liver-related and cardiovascular mortality.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_0dbbfff0",
+   "topics": [],
+   "q": "A 50-year-old woman has a 3-month history of diarrhoea (4-5 loose stools per day), bloating, and malabsorption (steatorrhoea). Endoscopy shows a normal duodenum. Biopsy shows villous atrophy, crypt hyperplasia, and intraepithelial lymphocytosis. IgA anti-tTG antibodies are markedly elevated. Diagnosis?",
+   "options": {
+    "A": "Crohn's disease — corticosteroids",
+    "B": "Coeliac disease (gluten-sensitive enteropathy) — strict lifelong gluten-free diet (avoid wheat, barley, rye); supplement iron, B12, folate, calcium/vitamin D; annual review",
+    "C": "Microscopic colitis",
+    "D": "Small bowel lymphoma"
+   },
+   "correct": "B",
+   "explanation": "Coeliac disease: immune response to gliadin (gluten) → T-cell-mediated enteropathy → villous atrophy → malabsorption. Diagnostic criteria: positive IgA anti-tTG (and/or EMA) + characteristic small bowel biopsy (Marsh III). Treatment: strict gluten-free diet (lifelong). Nutritional deficiencies: iron, B12, folate, calcium, vitamin D, zinc. Complications: refractory coeliac disease, enteropathy-associated T-cell lymphoma (EATL)."
+  },
+  {
+   "id": "q_d745de3f",
+   "topics": [],
+   "q": "A 65-year-old man has haematemesis and is found to have oesophageal varices on endoscopy. He has known cirrhosis (Child-Pugh C). After band ligation and discharge, what is the most important intervention to prevent re-bleeding?",
+   "options": {
+    "A": "Proton pump inhibitor lifelong",
+    "B": "Non-selective beta-blocker (propranolol or nadolol) for secondary prophylaxis against variceal re-bleeding — targets resting HR 55-60 bpm; carvedilol is an alternative; repeat band ligation every 2-4 weeks until varices eradicated",
+    "C": "Continue current management only",
+    "D": "Monthly blood transfusion"
+   },
+   "correct": "B",
+   "explanation": "Secondary prophylaxis after variceal haemorrhage (NICE/BSG/Baveno VII): combination of non-selective beta-blocker (propranolol, nadolol, or carvedilol) + endoscopic band ligation every 2-4 weeks until variceal eradication. NSBB alone or EBL alone is inferior to combination. TIPS (transjugular intrahepatic portosystemic shunt): for patients who fail NSBB + EBL. Carvedilol (also has alpha-1 blocking activity): increasingly used as superior to propranolol in portal pressure reduction."
+  },
+  {
+   "id": "q_154b5cb0",
+   "topics": [
+    "Primary Sclerosing Cholangitis (PSC): MRCP, Dominant Stricture & Cholangiocarcinoma",
+    "Colorectal Cancer: Lynch Syndrome, FAP, Staging & Surgical Resection"
+   ],
+   "q": "A 45-year-old man has jaundice, pruritus, and fatigue. He has UC for 10 years. ALP is 450, GGT 380, bilirubin 45. MRCP shows multifocal stricturing of intrahepatic and extrahepatic bile ducts with a 'beaded appearance'. ANCA is positive. Diagnosis and complication to screen for?",
+   "options": {
+    "A": "Primary biliary cholangitis — AMA positive",
+    "B": "Primary sclerosing cholangitis (PSC) — inflammatory fibro-obliterative stricturing of bile ducts; strongly associated with UC. Screen annually for cholangiocarcinoma (rising CA19-9 + new dominant stricture); also screen for colorectal cancer (annual colonoscopy). No proven disease-modifying treatment; liver transplant for end-stage disease",
+    "C": "Autoimmune hepatitis — positive ANA/ASMA",
+    "D": "Ischaemic cholangiopathy"
+   },
+   "correct": "B",
+   "explanation": "PSC: chronic fibro-inflammatory biliary stricturing, predominantly males (2:1) with UC (70%). MRCP: beaded bile ducts (multifocal strictures + dilatations). p-ANCA positive in 65%. Complications: cholangiocarcinoma (CCA) risk 10-15% lifetime (most feared, often diagnosed late), colorectal cancer risk (3× higher than UC alone). No proven pharmacological therapy. Ursodeoxycholic acid: no mortality benefit. Liver transplant: 5-year survival 85%.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_239f9e68",
+   "topics": [],
+   "q": "A 65-year-old woman has iron deficiency anaemia (Hb 88, ferritin 4). She takes ibuprofen daily for arthritis. OGD shows a 2 cm antral gastric ulcer with clean base (Forrest III). Biopsies are taken. H. pylori CLO test is positive. Management?",
+   "options": {
+    "A": "Continue ibuprofen and add PPI",
+    "B": "Stop NSAIDs (ibuprofen); H. pylori eradication (triple therapy); PPI 8 weeks for gastric ulcer healing; repeat OGD in 6-8 weeks to confirm healing and exclude malignancy (mandatory for ALL gastric ulcers); iron supplementation",
+    "C": "No follow-up endoscopy needed — ulcer looks benign",
+    "D": "Surgical resection of the ulcer"
+   },
+   "correct": "B",
+   "explanation": "Gastric ulcer management: NSAIDs + H. pylori are the two major causes. Stop NSAID if possible. Triple therapy for H. pylori. PPI for 8 weeks (longer than duodenal ulcers). KEY: ALL gastric ulcers require a follow-up OGD at 6-8 weeks to confirm healing and rule out gastric carcinoma (10% of gastric ulcers are malignant — a benign-appearing ulcer on first endoscopy can still be carcinoma). Biopsies from ulcer edge (≥6 biopsies)."
+  },
+  {
+   "id": "q_e0b3eb06",
+   "topics": [],
+   "q": "A 45-year-old woman has nausea, vomiting, and upper abdominal discomfort worse after eating. OGD is normal. Gastric emptying scintigraphy shows 65% retention of radiolabelled meal at 4 hours (normal <10%). She has type 1 diabetes for 20 years. Diagnosis and management?",
+   "options": {
+    "A": "Functional dyspepsia — reassurance",
+    "B": "Diabetic gastroparesis — glycaemic optimisation (key — hyperglycaemia worsens gastroparesis); small frequent low-fat meals; prokinetics (metoclopramide or domperidone short-term, erythromycin as a prokinetic); gastric electrical stimulation for refractory cases",
+    "C": "Achalasia — Heller myotomy",
+    "D": "Peptic ulcer disease — triple therapy"
+   },
+   "correct": "B",
+   "explanation": "Diabetic gastroparesis: delayed gastric emptying from autonomic neuropathy. Retention >10% at 4 hours on scintigraphy (gold standard). Management: 1) Glycaemic control (hyperglycaemia inhibits gastric motility); 2) Dietary modification (small frequent meals, low-fat, low-fibre); 3) Prokinetics (domperidone preferred in UK — less CNS side effects than metoclopramide; use short courses). Erythromycin (motilin receptor agonist): potent prokinetic, short-term use. Refractory: gastric electrical stimulation (Enterra device)."
+  },
+  {
+   "id": "q_efae715e",
+   "topics": [
+    "Colorectal Cancer: Lynch Syndrome, FAP, Staging & Surgical Resection"
+   ],
+   "q": "A 35-year-old man has painless rectal bleeding (fresh red blood per rectum), no change in bowel habit. Proctoscopy shows haemorrhoids at 3, 7, and 11 o'clock positions. However, he is also found to have PR blood mixed with stool, not just on paper. What must be excluded and investigated further?",
+   "options": {
+    "A": "Haemorrhoids explain all PR bleeding — no further investigation",
+    "B": "Colorectal cancer must be excluded — bleeding mixed with stool (rather than only on paper) is a red flag; refer for colonoscopy (NICE 2-week wait criteria: age ≥40 with unexplained rectal bleeding + change in bowel habit, or age ≥50 with unexplained rectal bleeding alone); never attribute mixed PR bleeding to haemorrhoids without excluding proximal pathology",
+    "C": "Anal fissure — examine under anaesthesia",
+    "D": "No investigation needed in a 35-year-old"
+   },
+   "correct": "B",
+   "explanation": "Haemorrhoids vs colorectal cancer: haemorrhoidal bleeding is typically bright red, painless, coating the stool or on paper after wiping. Blood mixed with or inside the stool, or dark red blood = must investigate for proximal colorectal pathology. NICE NG12 (2-week wait): age ≥50 with unexplained rectal bleeding. Age 40-49 with rectal bleeding + change in bowel habit. FIT test (faecal immunochemical test) can help risk-stratify. Never assume haemorrhoids without appropriate investigation.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_fcd3cc60",
+   "topics": [],
+   "q": "A 60-year-old woman has a 2 cm pancreatic cystic lesion with a mural nodule on CT. MRCP shows communication with the main pancreatic duct. EUS confirms it communicates with the MPD with a mural nodule >5 mm. Serum CEA in cyst fluid is elevated. Diagnosis and management?",
+   "options": {
+    "A": "Side-branch IPMN — surveillance only",
+    "B": "Main duct IPMN (MD-IPMN) or mixed-type IPMN with high-risk features (mural nodule ≥5 mm, MPD dilation ≥10 mm, obstructive jaundice) — surgical resection is recommended due to high malignancy risk (60-90% for MD-IPMN vs 15-25% for SB-IPMN)",
+    "C": "Pancreatic pseudocyst — drain percutaneously",
+    "D": "Serous cystadenoma — no follow-up"
+   },
+   "correct": "B",
+   "explanation": "IPMN (intraductal papillary mucinous neoplasm): Fukuoka/European guidelines distinguish high-risk features (mural nodule ≥5 mm, MPD ≥10 mm, jaundice, growing cyst, elevated CA19-9) from worrisome features (≥3 cm, non-enhancing mural nodule, MPD 5-9 mm, abrupt MPD calibre change). Main duct IPMN: high malignancy risk (60-90%) → surgery in fit patients. Side-branch <3 cm without high-risk features: surveillance MRI."
+  },
+  {
+   "id": "q_c01733ed",
+   "topics": [
+    "Ulcerative Colitis: Mucosal, Continuous from Rectum & Toxic Megacolon"
+   ],
+   "q": "A 50-year-old man has severe ulcerative colitis (SCCAI 14, CRP 78, albumin 22). He has been on IV hydrocortisone 100 mg QDS for 3 days with no improvement (Oxford criteria not met for remission). What is the next decision and treatment?",
+   "options": {
+    "A": "Continue IV hydrocortisone indefinitely",
+    "B": "Steroid-refractory acute severe UC (ASUC) — Day 3 decision: if Oxford/Travis criteria not improving, offer rescue medical therapy (IV ciclosporin 2 mg/kg/day, or infliximab 5 mg/kg infusion) vs urgent colectomy; involve colorectal surgeon and stoma nurse from day 1",
+    "C": "Discharge with oral prednisolone",
+    "D": "Add metronidazole to the hydrocortisone"
+   },
+   "correct": "B",
+   "explanation": "Acute severe UC (ASUC — Truelove & Witts criteria): admission + IV hydrocortisone 100 mg QDS. Day 3 assessment (Travis criteria): if CRP >45 + >3 stools/day → 85% will need colectomy without rescue therapy. Rescue medical therapy: IV ciclosporin (calcineurin inhibitor, quick onset) or infliximab (anti-TNF, convenient but slower). Swedish survival study: infliximab equivalent to ciclosporin for ASUC rescue. Colectomy planning: involve colorectal surgery from day 1, stoma counselling.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_f9f5528e",
+   "topics": [
+    "Esophageal Motility: Achalasia, Diffuse Spasm & Ineffective Motility"
+   ],
+   "q": "A 35-year-old woman has 8 months of progressive dysphagia to both solids and liquids, regurgitation of undigested food, and 6 kg weight loss. Barium swallow shows a dilated esophagus with a bird's beak narrowing. Which esophageal manometry finding is expected?",
+   "options": {
+    "A": "Normal LES pressure with isolated high-amplitude peristaltic contractions",
+    "B": "Incomplete LES relaxation with absent peristalsis",
+    "C": "Normal LES relaxation with intermittent simultaneous contractions",
+    "D": "Low LES resting pressure with preserved distal peristalsis"
+   },
+   "correct": "B",
+   "explanation": "Achalasia is defined manometrically by incomplete LES relaxation with aperistalsis of the esophageal body. Simultaneous contractions with normal LES relaxation suggest diffuse spasm."
+  },
+  {
+   "id": "q_b2fe80c5",
+   "topics": [
+    "Esophageal Motility: Achalasia, Diffuse Spasm & Ineffective Motility"
+   ],
+   "q": "Primary achalasia results from degeneration of which of the following structures?",
+   "options": {
+    "A": "Ganglion cells of the submucosal plexus",
+    "B": "Interstitial cells of Cajal in the gastric antrum",
+    "C": "Excitatory cholinergic neurons of the myenteric plexus",
+    "D": "Inhibitory neurons (nitric oxide and VIP) of the myenteric plexus"
+   },
+   "correct": "D",
+   "explanation": "Loss of inhibitory myenteric neurons that release NO and VIP prevents LES relaxation and distal peristalsis. Absent submucosal ganglion cells characterize Hirschsprung disease, not achalasia."
+  },
+  {
+   "id": "q_14e64c15",
+   "topics": [
+    "Esophageal Motility: Achalasia, Diffuse Spasm & Ineffective Motility"
+   ],
+   "q": "A 55-year-old woman has episodic chest pain and dysphagia to both solids and liquids, often triggered by very hot or cold drinks. Cardiac evaluation is normal. Barium swallow shows a corkscrew esophagus. Which medication is most appropriate?",
+   "options": {
+    "A": "Sucralfate",
+    "B": "Metoprolol",
+    "C": "Diltiazem",
+    "D": "Ondansetron"
+   },
+   "correct": "C",
+   "explanation": "Diffuse esophageal spasm is treated with smooth muscle relaxants such as calcium channel blockers (or nitrates). Beta-blockers do not relax esophageal smooth muscle and sucralfate and ondansetron have no role."
+  },
+  {
+   "id": "q_7635d49b",
+   "topics": [
+    "GERD: Los Angeles Classification & Refractory Management"
+   ],
+   "q": "A 44-year-old man undergoes EGD for heartburn. A 8-mm mucosal break is seen on the crest of one fold, and it does not extend between the tops of two mucosal folds. What is the Los Angeles grade?",
+   "options": {
+    "A": "Grade B",
+    "B": "Grade D",
+    "C": "Grade A",
+    "D": "Grade C"
+   },
+   "correct": "A",
+   "explanation": "LA grade A breaks are 5 mm or less; grade B breaks are longer than 5 mm but do not extend between the tops of two folds. Grade C breaks are continuous between two or more folds involving less than 75% of the circumference."
+  },
+  {
+   "id": "q_c37ff889",
+   "topics": [
+    "GERD: Los Angeles Classification & Refractory Management"
+   ],
+   "q": "A 45-year-old man has persistent heartburn despite 8 weeks of twice-daily PPI taken correctly before meals. He has no alarm symptoms and EGD is normal. What is the most appropriate next step?",
+   "options": {
+    "A": "Repeat EGD with random biopsies in 6 months",
+    "B": "Laparoscopic Nissen fundoplication",
+    "C": "Ambulatory pH-impedance monitoring off PPI",
+    "D": "Add a bedtime H2 blocker and continue observing"
+   },
+   "correct": "C",
+   "explanation": "Refractory symptoms with a normal EGD require objective reflux testing to confirm GERD before escalating therapy or surgery. Antireflux surgery should follow only documented pathologic reflux."
+  },
+  {
+   "id": "q_a7cacfe3",
+   "topics": [
+    "GERD: Los Angeles Classification & Refractory Management"
+   ],
+   "q": "A 52-year-old man has LA grade C esophagitis on his first EGD and is started on a PPI. What should be done after 8 weeks of therapy?",
+   "options": {
+    "A": "Perform 24-hour pH monitoring",
+    "B": "Start prophylactic fundoplication",
+    "C": "No further endoscopy is needed if symptoms resolve",
+    "D": "Repeat EGD to confirm healing and exclude Barrett's esophagus"
+   },
+   "correct": "D",
+   "explanation": "Severe (LA grade C/D) esophagitis can obscure underlying Barrett's esophagus, so repeat EGD after healing on PPI is recommended. Symptom resolution alone does not exclude it."
+  },
+  {
+   "id": "q_f749cbcb",
+   "topics": [
+    "Barrett's Esophagus: Surveillance Protocol & Ablation"
+   ],
+   "q": "A 58-year-old white man with long-standing GERD has a 6-cm segment of nondysplastic Barrett's esophagus confirmed by biopsy. What is the recommended surveillance interval for EGD?",
+   "options": {
+    "A": "Every 6 months",
+    "B": "Every year",
+    "C": "Every 10 years",
+    "D": "Every 3 years"
+   },
+   "correct": "D",
+   "explanation": "ACG guidance suggests surveillance every 3 years for nondysplastic segments of 3 cm or longer and every 5 years for shorter segments. More frequent intervals are reserved for dysplasia."
+  },
+  {
+   "id": "q_f563ec43",
+   "topics": [
+    "Barrett's Esophagus: Surveillance Protocol & Ablation"
+   ],
+   "q": "A 60-year-old man with Barrett's esophagus has low-grade dysplasia confirmed by two expert GI pathologists. Which is the preferred management?",
+   "options": {
+    "A": "Repeat surveillance EGD in 3 years",
+    "B": "Laparoscopic fundoplication alone",
+    "C": "Endoscopic eradication therapy with radiofrequency ablation",
+    "D": "Esophagectomy"
+   },
+   "correct": "C",
+   "explanation": "Confirmed low-grade dysplasia is treated with endoscopic eradication, usually radiofrequency ablation, which lowers progression to cancer. Esophagectomy is excessive for this stage and fundoplication does not treat metaplasia."
+  },
+  {
+   "id": "q_6de8ce7d",
+   "topics": [
+    "Barrett's Esophagus: Surveillance Protocol & Ablation"
+   ],
+   "q": "A patient undergoes radiofrequency ablation for Barrett's esophagus with high-grade dysplasia. Weeks later he develops progressive dysphagia to solids. What is the most likely cause?",
+   "options": {
+    "A": "Esophageal perforation",
+    "B": "Achalasia",
+    "C": "Esophageal stricture",
+    "D": "Esophageal candidiasis"
+   },
+   "correct": "C",
+   "explanation": "Stricture is the most common adverse event after ablation and is treated with endoscopic dilation. Perforation is rare and would present acutely with pain and sepsis."
+  },
+  {
+   "id": "q_68895529",
+   "topics": [
+    "Esophageal Cancer: SCC vs Adenocarcinoma, Staging & Endoscopic Resection"
+   ],
+   "q": "A 62-year-old man with heavy tobacco and alcohol use has 3 months of dysphagia and weight loss. EGD shows a mid-esophageal mass. Which histologic type is most likely?",
+   "options": {
+    "A": "Adenocarcinoma",
+    "B": "Squamous cell carcinoma",
+    "C": "Leiomyosarcoma",
+    "D": "Small cell carcinoma"
+   },
+   "correct": "B",
+   "explanation": "Tobacco and alcohol are the main risk factors for squamous cell carcinoma, which predominates in the proximal and mid esophagus. Adenocarcinoma arises in the distal esophagus from Barrett's esophagus."
+  },
+  {
+   "id": "q_7448d345",
+   "topics": [
+    "Esophageal Cancer: SCC vs Adenocarcinoma, Staging & Endoscopic Resection"
+   ],
+   "q": "A patient has biopsy-proven esophageal adenocarcinoma. Which test is best for assessing depth of tumor invasion and regional lymph node involvement?",
+   "options": {
+    "A": "Abdominal ultrasound",
+    "B": "Contrast-enhanced chest radiography",
+    "C": "Barium esophagram",
+    "D": "Endoscopic ultrasound"
+   },
+   "correct": "D",
+   "explanation": "EUS is the most accurate modality for T and N staging. PET-CT and CT are used mainly for distant metastases."
+  },
+  {
+   "id": "q_06eefea7",
+   "topics": [
+    "Esophageal Cancer: SCC vs Adenocarcinoma, Staging & Endoscopic Resection"
+   ],
+   "q": "A 60-year-old man with Barrett's esophagus has a 1.5-cm well-differentiated adenocarcinoma confined to the mucosa without lymphovascular invasion. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Endoscopic mucosal resection with ablation of residual Barrett's",
+    "B": "Ivor Lewis esophagectomy",
+    "C": "Esophageal stent placement",
+    "D": "Definitive chemoradiation"
+   },
+   "correct": "A",
+   "explanation": "Intramucosal (T1a) lesions with favorable histology have a very low risk of nodal spread and are treated endoscopically. Esophagectomy is reserved for deeper invasion or unfavorable features."
+  },
+  {
+   "id": "q_63fdc037",
+   "topics": [
+    "Eosinophilic Esophagitis: Rings, Furrows & Steroid Treatment"
+   ],
+   "q": "A 24-year-old man with asthma and eczema has recurrent solid-food impaction. EGD shows concentric rings and linear furrows. Which biopsy finding confirms the diagnosis?",
+   "options": {
+    "A": "Multinucleated giant cells with intranuclear inclusions",
+    "B": "Intraepithelial neutrophils with ulceration",
+    "C": "15 or more eosinophils per high-power field",
+    "D": "Intestinal metaplasia with goblet cells"
+   },
+   "correct": "C",
+   "explanation": "Eosinophilic esophagitis requires symptoms plus 15 or more eosinophils per hpf on biopsy. Goblet cell metaplasia indicates Barrett's esophagus."
+  },
+  {
+   "id": "q_92c80d43",
+   "topics": [
+    "Eosinophilic Esophagitis: Rings, Furrows & Steroid Treatment"
+   ],
+   "q": "A 30-year-old man with eosinophilic esophagitis still has 40 eosinophils/hpf after 8 weeks of PPI therapy. Which is the most appropriate next treatment?",
+   "options": {
+    "A": "Laparoscopic fundoplication",
+    "B": "Swallowed topical fluticasone or budesonide",
+    "C": "Botulinum toxin injection",
+    "D": "Long-term oral prednisone"
+   },
+   "correct": "B",
+   "explanation": "Swallowed topical corticosteroids are effective first-line therapy for eosinophilic esophagitis with minimal systemic effects. Long-term systemic steroids are avoided because of toxicity."
+  },
+  {
+   "id": "q_29bc2fad",
+   "topics": [
+    "Eosinophilic Esophagitis: Rings, Furrows & Steroid Treatment"
+   ],
+   "q": "A man with eosinophilic esophagitis taking swallowed fluticasone develops odynophagia, and EGD shows white adherent plaques. What is the most likely cause?",
+   "options": {
+    "A": "Esophageal squamous cell carcinoma",
+    "B": "Herpes simplex esophagitis",
+    "C": "Pill esophagitis",
+    "D": "Candida esophagitis"
+   },
+   "correct": "D",
+   "explanation": "Topical steroids commonly cause Candida esophagitis, seen as white plaques, and it is treated with fluconazole. HSV causes punched-out ulcers."
+  },
+  {
+   "id": "q_f4e145ed",
+   "topics": [
+    "Mallory-Weiss Tear & Boerhaave Syndrome"
+   ],
+   "q": "A 40-year-old man with a weekend alcohol binge has repeated retching followed by hematemesis. He is hemodynamically stable with no chest pain. What is the most likely diagnosis?",
+   "options": {
+    "A": "Boerhaave syndrome",
+    "B": "Mallory-Weiss tear",
+    "C": "Zenker diverticulum",
+    "D": "Esophageal varices"
+   },
+   "correct": "B",
+   "explanation": "Hematemesis after forceful retching points to a mucosal laceration at the gastroesophageal junction, a Mallory-Weiss tear. Boerhaave syndrome presents with severe chest pain and shock."
+  },
+  {
+   "id": "q_a53a9c4a",
+   "topics": [
+    "Mallory-Weiss Tear & Boerhaave Syndrome"
+   ],
+   "q": "A 55-year-old man develops severe retrosternal pain and subcutaneous emphysema in the neck after violent vomiting. Chest radiograph shows a left pleural effusion. Which test is most appropriate to confirm the diagnosis?",
+   "options": {
+    "A": "Barium swallow",
+    "B": "12-lead ECG",
+    "C": "Urgent upper endoscopy with insufflation",
+    "D": "Water-soluble contrast esophagram"
+   },
+   "correct": "D",
+   "explanation": "Suspected esophageal perforation is confirmed with a water-soluble contrast study or CT with oral contrast. Barium causes mediastinal inflammation, and endoscopic insufflation can worsen the leak."
+  },
+  {
+   "id": "q_35c54a6f",
+   "topics": [
+    "Mallory-Weiss Tear & Boerhaave Syndrome"
+   ],
+   "q": "In Boerhaave syndrome, where does the perforation most typically occur?",
+   "options": {
+    "A": "Gastric cardia lesser curvature",
+    "B": "Left posterolateral wall of the distal esophagus",
+    "C": "Anterior wall of the mid esophagus",
+    "D": "Right lateral wall of the cervical esophagus"
+   },
+   "correct": "B",
+   "explanation": "Boerhaave rupture is a transmural tear of the left posterolateral distal esophagus caused by a sudden rise in intraesophageal pressure. A mucosal-only tear at the GE junction is Mallory-Weiss."
+  },
+  {
+   "id": "q_1d13eaad",
+   "topics": [
+    "Esophageal Varices: Prophylactic Beta-Blockers & Band Ligation"
+   ],
+   "q": "A 52-year-old man with compensated cirrhosis and large esophageal varices without red wale signs has never bled. Which is an appropriate agent for primary prophylaxis?",
+   "options": {
+    "A": "Carvedilol",
+    "B": "Atenolol",
+    "C": "Sclerotherapy",
+    "D": "Isosorbide mononitrate alone"
+   },
+   "correct": "A",
+   "explanation": "Nonselective beta-blockers (propranolol, nadolol, carvedilol) or band ligation reduce first bleeding in high-risk varices. Atenolol is beta-1 selective and does not lower portal pressure adequately."
+  },
+  {
+   "id": "q_277013de",
+   "topics": [
+    "Esophageal Varices: Prophylactic Beta-Blockers & Band Ligation"
+   ],
+   "q": "A cirrhotic patient with acute variceal hemorrhage is resuscitated and started on octreotide. Which additional intervention reduces mortality?",
+   "options": {
+    "A": "Tranexamic acid",
+    "B": "Intravenous ceftriaxone",
+    "C": "Intravenous vitamin K only",
+    "D": "Fresh frozen plasma to normalize the INR"
+   },
+   "correct": "B",
+   "explanation": "Short-term antibiotic prophylaxis (ceftriaxone) lowers infection, rebleeding, and mortality in variceal bleeding, alongside vasoactive therapy and endoscopic band ligation. Aggressive plasma correction can raise portal pressure."
+  },
+  {
+   "id": "q_f91a7d56",
+   "topics": [
+    "Esophageal Varices: Prophylactic Beta-Blockers & Band Ligation"
+   ],
+   "q": "A patient survived a first episode of variceal bleeding treated with band ligation. Which regimen best prevents rebleeding?",
+   "options": {
+    "A": "Band ligation alone",
+    "B": "Nonselective beta-blocker plus repeated band ligation",
+    "C": "Endoscopic sclerotherapy alone",
+    "D": "Octreotide infusion at home"
+   },
+   "correct": "B",
+   "explanation": "Secondary prophylaxis combines nonselective beta-blocker with serial EVL until varices are eradicated. Combination therapy is more effective than either alone."
+  },
+  {
+   "id": "q_97ca94af",
+   "topics": [
+    "Peptic Ulcer Disease: H. pylori Testing & Eradication Regimens"
+   ],
+   "q": "A 50-year-old man completed treatment for H. pylori but continues daily PPI. He wants to confirm eradication. What is the best approach?",
+   "options": {
+    "A": "Urea breath test now while on PPI",
+    "B": "Repeat treatment without testing",
+    "C": "Hold PPI for 2 weeks, then perform urea breath test",
+    "D": "Serum H. pylori IgG"
+   },
+   "correct": "C",
+   "explanation": "PPIs cause false-negative breath and stool antigen tests, so hold them for 2 weeks before testing at least 4 weeks after therapy. Serology stays positive after cure."
+  },
+  {
+   "id": "q_40b62f73",
+   "topics": [
+    "Peptic Ulcer Disease: H. pylori Testing & Eradication Regimens"
+   ],
+   "q": "A 48-year-old woman with a penicillin allergy has an H. pylori-positive duodenal ulcer. Which is the best first-line regimen?",
+   "options": {
+    "A": "PPI and amoxicillin for 7 days",
+    "B": "PPI, clarithromycin, and amoxicillin for 14 days",
+    "C": "PPI alone for 8 weeks",
+    "D": "PPI, bismuth, tetracycline, and metronidazole for 14 days"
+   },
+   "correct": "D",
+   "explanation": "Bismuth quadruple therapy contains no penicillin and is a recommended first-line option. Triple therapy with amoxicillin is contraindicated by the allergy."
+  },
+  {
+   "id": "q_2dc934d1",
+   "topics": [
+    "Peptic Ulcer Disease: H. pylori Testing & Eradication Regimens"
+   ],
+   "q": "A 55-year-old man has localized low-grade gastric MALT lymphoma and a positive H. pylori test. What is the initial treatment?",
+   "options": {
+    "A": "Gastric radiofrequency ablation",
+    "B": "H. pylori eradication therapy",
+    "C": "Total gastrectomy",
+    "D": "R-CHOP chemotherapy"
+   },
+   "correct": "B",
+   "explanation": "Early-stage H. pylori-associated MALT lymphoma often regresses with eradication alone. Chemotherapy or surgery is reserved for persistent or advanced disease."
+  },
+  {
+   "id": "q_dac4c06c",
+   "topics": [
+    "Zollinger-Ellison Syndrome: Gastrinoma & Multiple PUD"
+   ],
+   "q": "A 40-year-old man has recurrent ulcers in the distal duodenum and jejunum, diarrhea, and steatorrhea. Which test is the best initial step for suspected gastrinoma?",
+   "options": {
+    "A": "Abdominal MRI",
+    "B": "Secretin stimulation test",
+    "C": "Fasting serum gastrin level",
+    "D": "Urea breath test"
+   },
+   "correct": "C",
+   "explanation": "A fasting serum gastrin level is the initial screening test for Zollinger-Ellison syndrome. The secretin test is used for confirmation when gastrin is elevated but nondiagnostic."
+  },
+  {
+   "id": "q_12c31d62",
+   "topics": [
+    "Zollinger-Ellison Syndrome: Gastrinoma & Multiple PUD"
+   ],
+   "q": "A patient has fasting serum gastrin modestly elevated with acidic gastric pH. Which result on secretin stimulation confirms gastrinoma?",
+   "options": {
+    "A": "Marked paradoxical rise in serum gastrin",
+    "B": "Rise in serum somatostatin",
+    "C": "No change in serum gastrin",
+    "D": "Fall in serum gastrin"
+   },
+   "correct": "A",
+   "explanation": "Secretin paradoxically stimulates gastrin release from gastrinoma cells, whereas it does not in other hypergastrinemic states. A fall in gastrin is the normal response."
+  },
+  {
+   "id": "q_3a28bc84",
+   "topics": [
+    "Zollinger-Ellison Syndrome: Gastrinoma & Multiple PUD"
+   ],
+   "q": "A 38-year-old with Zollinger-Ellison syndrome also has hypercalcemia with elevated PTH and a prolactinoma. Which syndrome is most likely?",
+   "options": {
+    "A": "Von Hippel-Lindau disease",
+    "B": "MEN 1",
+    "C": "MEN 2A",
+    "D": "MEN 2B"
+   },
+   "correct": "B",
+   "explanation": "The triad of parathyroid, pancreatic or duodenal, and pituitary tumors defines MEN 1 caused by MEN1 mutations. MEN 2A involves medullary thyroid carcinoma and pheochromocytoma."
+  },
+  {
+   "id": "q_22df4063",
+   "topics": [
+    "Gastritis: H. pylori, Autoimmune (Pernicious Anemia) & NSAID"
+   ],
+   "q": "A 52-year-old woman has macrocytic anemia and loss of vibration sense. Endoscopy shows atrophy of the gastric body and fundus with antral sparing. Which serum finding is expected?",
+   "options": {
+    "A": "Decreased gastrin",
+    "B": "Elevated gastrin",
+    "C": "Elevated gastric acid secretion",
+    "D": "Elevated pepsinogen I"
+   },
+   "correct": "B",
+   "explanation": "Autoimmune gastritis destroys parietal cells causing achlorhydria, which leads to G-cell hyperplasia and high gastrin, plus low intrinsic factor and B12 deficiency. H. pylori gastritis is antral predominant."
+  },
+  {
+   "id": "q_36719cd4",
+   "topics": [
+    "Gastritis: H. pylori, Autoimmune (Pernicious Anemia) & NSAID"
+   ],
+   "q": "Which tumor is a recognized complication of chronic autoimmune atrophic gastritis because of sustained hypergastrinemia?",
+   "options": {
+    "A": "Gastric neuroendocrine tumor from ECL cells",
+    "B": "Gastrointestinal stromal tumor",
+    "C": "Gastric lymphoma of T-cell type",
+    "D": "Gastric MALT lymphoma"
+   },
+   "correct": "A",
+   "explanation": "Hypergastrinemia stimulates ECL cell hyperplasia, leading to type 1 gastric neuroendocrine tumors. MALT lymphoma is associated with H. pylori."
+  },
+  {
+   "id": "q_07ef8811",
+   "topics": [
+    "Gastritis: H. pylori, Autoimmune (Pernicious Anemia) & NSAID"
+   ],
+   "q": "A 70-year-old man on chronic naproxen has epigastric pain and gastric erosions. What is the underlying mechanism of mucosal injury?",
+   "options": {
+    "A": "Excess histamine release from mast cells",
+    "B": "Direct toxin production by H. pylori",
+    "C": "Reduced prostaglandin synthesis from COX-1 inhibition",
+    "D": "Increased gastrin secretion"
+   },
+   "correct": "C",
+   "explanation": "NSAIDs inhibit COX-1, lowering prostaglandin-mediated mucus, bicarbonate, and mucosal blood flow. Misoprostol, a prostaglandin E1 analog, can protect the mucosa."
+  },
+  {
+   "id": "q_20111eec",
+   "topics": [
+    "Gastroparesis: Diabetic Cause, Scintigraphy & Metoclopramide"
+   ],
+   "q": "A 38-year-old woman with type 1 diabetes for 20 years has early satiety and postprandial vomiting of undigested food. EGD shows no obstruction. Which is the best diagnostic test?",
+   "options": {
+    "A": "Antroduodenal manometry",
+    "B": "HIDA scan",
+    "C": "Solid-phase gastric emptying scintigraphy",
+    "D": "CT enterography"
+   },
+   "correct": "C",
+   "explanation": "Gastric emptying scintigraphy of a solid meal is the standard test for gastroparesis once obstruction is excluded. Manometry is reserved for unclear cases."
+  },
+  {
+   "id": "q_a49439c6",
+   "topics": [
+    "Gastroparesis: Diabetic Cause, Scintigraphy & Metoclopramide"
+   ],
+   "q": "A diabetic patient with gastroparesis takes metoclopramide for several months. Which adverse effect is of greatest concern with long-term use?",
+   "options": {
+    "A": "Hepatic failure",
+    "B": "Pancreatitis",
+    "C": "Tardive dyskinesia",
+    "D": "QT prolongation with torsades"
+   },
+   "correct": "C",
+   "explanation": "Metoclopramide, a D2 antagonist and 5-HT4 agonist, carries a boxed warning for tardive dyskinesia. Use should be limited to 12 weeks or less."
+  },
+  {
+   "id": "q_467d1277",
+   "topics": [
+    "Gastroparesis: Diabetic Cause, Scintigraphy & Metoclopramide"
+   ],
+   "q": "A 50-year-old with mild diabetic gastroparesis has an HbA1c of 9.5% and no weight loss. Which is the most appropriate initial management?",
+   "options": {
+    "A": "Pyloromyotomy",
+    "B": "Gastric electrical stimulator placement",
+    "C": "Small frequent low-fat, low-fiber meals with improved glycemic control",
+    "D": "Feeding jejunostomy"
+   },
+   "correct": "C",
+   "explanation": "First-line therapy is dietary modification and glycemic optimization, with prokinetics added for persistent symptoms. Devices and surgery are for refractory disease."
+  },
+  {
+   "id": "q_80fe5db6",
+   "topics": [
+    "Celiac Disease: Anti-TTG IgA, Duodenal Biopsy & Gluten-Free Diet"
+   ],
+   "q": "A 30-year-old woman has iron deficiency anemia, chronic diarrhea, and bloating on a normal diet. Which is the best initial test?",
+   "options": {
+    "A": "HLA-DQ2/DQ8 typing",
+    "B": "Small bowel capsule endoscopy",
+    "C": "Serum IgA anti-tissue transglutaminase",
+    "D": "IgG anti-gliadin antibody"
+   },
+   "correct": "C",
+   "explanation": "IgA anti-tTG while on gluten is the best initial test for celiac disease. HLA typing has high negative predictive value but poor specificity."
+  },
+  {
+   "id": "q_aa56fba5",
+   "topics": [
+    "Celiac Disease: Anti-TTG IgA, Duodenal Biopsy & Gluten-Free Diet"
+   ],
+   "q": "Duodenal biopsies in a patient with positive anti-tTG would most likely show which finding?",
+   "options": {
+    "A": "Giardia trophozoites on the surface",
+    "B": "Noncaseating granulomas",
+    "C": "PAS-positive foamy macrophages in the lamina propria",
+    "D": "Villous blunting, crypt hyperplasia, and increased intraepithelial lymphocytes"
+   },
+   "correct": "D",
+   "explanation": "Celiac disease causes villous atrophy, crypt hyperplasia, and intraepithelial lymphocytosis. PAS-positive macrophages indicate Whipple disease."
+  },
+  {
+   "id": "q_1fb82f71",
+   "topics": [
+    "Celiac Disease: Anti-TTG IgA, Duodenal Biopsy & Gluten-Free Diet"
+   ],
+   "q": "A 58-year-old man with long-standing poorly controlled celiac disease has new abdominal pain, weight loss, and small bowel perforation. Which malignancy is most likely?",
+   "options": {
+    "A": "Gastric MALT lymphoma",
+    "B": "Enteropathy-associated T-cell lymphoma",
+    "C": "Gastrointestinal stromal tumor",
+    "D": "Colonic adenocarcinoma"
+   },
+   "correct": "B",
+   "explanation": "Celiac disease predisposes to enteropathy-associated T-cell lymphoma, usually in the jejunum, often after refractory disease. MALT lymphoma is linked to H. pylori."
+  },
+  {
+   "id": "q_7b0e583b",
+   "topics": [
+    "Crohn's Disease: Transmural, Skip Lesions, Cobblestone & Fistulas"
+   ],
+   "q": "A 25-year-old woman has RLQ pain, diarrhea, and weight loss. Colonoscopy shows skip lesions with cobblestoning. Which histologic finding is most characteristic?",
+   "options": {
+    "A": "Transmural inflammation with noncaseating granulomas",
+    "B": "Subepithelial collagen band thickening",
+    "C": "Crypt abscesses limited to the mucosa and submucosa",
+    "D": "Pseudomembranes of fibrin and neutrophils"
+   },
+   "correct": "A",
+   "explanation": "Crohn disease is transmural and may contain noncaseating granulomas. Crypt abscesses confined to the mucosa suggest ulcerative colitis."
+  },
+  {
+   "id": "q_304214e9",
+   "topics": [
+    "Crohn's Disease: Transmural, Skip Lesions, Cobblestone & Fistulas"
+   ],
+   "q": "A 32-year-old man with Crohn disease has recurrent urinary tract infections, pneumaturia, and fecaluria. What is the most likely cause?",
+   "options": {
+    "A": "Ureteral stricture from radiation",
+    "B": "Enterovesical fistula",
+    "C": "Toxic megacolon",
+    "D": "Calcium oxalate nephrolithiasis"
+   },
+   "correct": "B",
+   "explanation": "Transmural inflammation leads to fistulas, and pneumaturia or fecaluria indicates an enterovesical fistula. Oxalate stones do not cause gas in the urine."
+  },
+  {
+   "id": "q_11ddb158",
+   "topics": [
+    "Crohn's Disease: Transmural, Skip Lesions, Cobblestone & Fistulas"
+   ],
+   "q": "A 28-year-old man with Crohn disease has a complex perianal fistula and no abscess on MRI. Which is the most effective therapy?",
+   "options": {
+    "A": "Oral budesonide",
+    "B": "Infliximab",
+    "C": "Mesalamine",
+    "D": "Loperamide"
+   },
+   "correct": "B",
+   "explanation": "Anti-TNF therapy, such as infliximab, is the most effective treatment for fistulizing Crohn disease. Mesalamine has minimal efficacy in Crohn disease."
+  },
+  {
+   "id": "q_22a88d36",
+   "topics": [
+    "Ulcerative Colitis: Mucosal, Continuous from Rectum & Toxic Megacolon"
+   ],
+   "q": "A 30-year-old man with ulcerative colitis has fever, tachycardia, and bloody diarrhea. Abdominal radiograph shows transverse colon dilated to 7 cm. Which is the most appropriate initial management?",
+   "options": {
+    "A": "Barium enema to assess extent",
+    "B": "Colonoscopy with decompression",
+    "C": "Loperamide and oral mesalamine",
+    "D": "Bowel rest, IV fluids, IV corticosteroids, broad-spectrum antibiotics, and surgical consultation"
+   },
+   "correct": "D",
+   "explanation": "Toxic megacolon needs aggressive medical therapy with early surgical involvement. Antimotility drugs, colonoscopy, and barium enema risk perforation."
+  },
+  {
+   "id": "q_62d9fb60",
+   "topics": [
+    "Ulcerative Colitis: Mucosal, Continuous from Rectum & Toxic Megacolon"
+   ],
+   "q": "A 32-year-old woman is diagnosed with extensive ulcerative colitis. When should she begin surveillance colonoscopy for dysplasia?",
+   "options": {
+    "A": "20 years after disease onset",
+    "B": "At age 50 regardless of disease duration",
+    "C": "8 years after disease onset",
+    "D": "At the time of diagnosis only"
+   },
+   "correct": "C",
+   "explanation": "Colorectal cancer surveillance in extensive colitis begins about 8 years after symptom onset. Patients with concurrent PSC start at diagnosis."
+  },
+  {
+   "id": "q_67d1f300",
+   "topics": [
+    "IBD Extraintestinal Manifestations: Eye, Skin, Joint & Liver"
+   ],
+   "q": "A 35-year-old man with ulcerative colitis has a painful red eye, photophobia, and blurred vision. What is the most appropriate next step?",
+   "options": {
+    "A": "Urgent ophthalmology evaluation with slit-lamp examination",
+    "B": "Reassurance and artificial tears",
+    "C": "Topical antibiotic drops",
+    "D": "Observation until the colitis flare resolves"
+   },
+   "correct": "A",
+   "explanation": "Photophobia and decreased vision suggest anterior uveitis, requiring urgent slit-lamp examination and often topical steroids. Episcleritis is milder and does not affect vision."
+  },
+  {
+   "id": "q_e0b2816f",
+   "topics": [
+    "IBD Extraintestinal Manifestations: Eye, Skin, Joint & Liver"
+   ],
+   "q": "A woman with ulcerative colitis develops a rapidly enlarging painful leg ulcer with a violaceous undermined border after minor trauma. What is the most likely diagnosis?",
+   "options": {
+    "A": "Pyoderma gangrenosum",
+    "B": "Venous stasis ulcer",
+    "C": "Necrotizing fasciitis",
+    "D": "Erythema nodosum"
+   },
+   "correct": "A",
+   "explanation": "Pyoderma gangrenosum, with pathergy and a violaceous undermined border, is associated with IBD. Erythema nodosum appears as tender shin nodules without ulceration."
+  },
+  {
+   "id": "q_375aaae5",
+   "topics": [
+    "IBD Extraintestinal Manifestations: Eye, Skin, Joint & Liver"
+   ],
+   "q": "A 30-year-old man with ulcerative colitis has elevated alkaline phosphatase. MRCP shows multifocal strictures and dilatations of the bile ducts. What is the most likely diagnosis?",
+   "options": {
+    "A": "Autoimmune hepatitis",
+    "B": "Choledocholithiasis",
+    "C": "Primary sclerosing cholangitis",
+    "D": "Primary biliary cholangitis"
+   },
+   "correct": "C",
+   "explanation": "Beaded intra- and extrahepatic ducts in a man with IBD indicate PSC, which raises cholangiocarcinoma risk. PBC affects middle-aged women with positive antimitochondrial antibodies."
+  },
+  {
+   "id": "q_17af7ddd",
+   "topics": [
+    "Microscopic Colitis: Collagenous & Lymphocytic"
+   ],
+   "q": "A 62-year-old woman who takes an NSAID, a PPI, and sertraline has 3 months of chronic watery nonbloody diarrhea. Colonoscopy mucosa appears normal. What is the best next step?",
+   "options": {
+    "A": "Fecal calprotectin only",
+    "B": "Capsule endoscopy",
+    "C": "Random colonic biopsies",
+    "D": "CT enterography"
+   },
+   "correct": "C",
+   "explanation": "Microscopic colitis has normal-appearing mucosa and requires biopsy for diagnosis. Biopsies from both right and left colon should be taken."
+  },
+  {
+   "id": "q_72fbc855",
+   "topics": [
+    "Microscopic Colitis: Collagenous & Lymphocytic"
+   ],
+   "q": "Colon biopsies show a thickened subepithelial collagen band. What is the diagnosis?",
+   "options": {
+    "A": "Ischemic colitis",
+    "B": "Collagenous colitis",
+    "C": "Ulcerative colitis",
+    "D": "Lymphocytic colitis"
+   },
+   "correct": "B",
+   "explanation": "A thickened subepithelial collagen band defines collagenous colitis, whereas lymphocytic colitis shows increased intraepithelial lymphocytes without a band."
+  },
+  {
+   "id": "q_d2ba28fc",
+   "topics": [
+    "Microscopic Colitis: Collagenous & Lymphocytic"
+   ],
+   "q": "A patient with biopsy-proven microscopic colitis stops her NSAID but continues to have moderate watery diarrhea. Which is the preferred drug?",
+   "options": {
+    "A": "Ciprofloxacin",
+    "B": "Budesonide",
+    "C": "Total colectomy",
+    "D": "Infliximab"
+   },
+   "correct": "B",
+   "explanation": "Budesonide is the first-line therapy for symptomatic microscopic colitis. Biologics and surgery are reserved for refractory cases."
+  },
+  {
+   "id": "q_e7d01425",
+   "topics": [
+    "Irritable Bowel Syndrome: ROME IV Criteria & Management"
+   ],
+   "q": "Which feature is required by ROME IV criteria to diagnose irritable bowel syndrome?",
+   "options": {
+    "A": "Nocturnal diarrhea",
+    "B": "Recurrent abdominal pain at least 1 day per week related to defecation or stool changes",
+    "C": "Painless bloating alone",
+    "D": "Rectal bleeding"
+   },
+   "correct": "B",
+   "explanation": "ROME IV requires recurrent abdominal pain at least weekly for 3 months with two or more of: relation to defecation, change in stool frequency, or change in stool form. Nocturnal diarrhea and bleeding are alarm features."
+  },
+  {
+   "id": "q_495067c9",
+   "topics": [
+    "Irritable Bowel Syndrome: ROME IV Criteria & Management"
+   ],
+   "q": "A 34-year-old woman with IBS-C has not improved with fiber and polyethylene glycol. Which agent should be added?",
+   "options": {
+    "A": "Alosetron",
+    "B": "Rifaximin",
+    "C": "Linaclotide",
+    "D": "Loperamide"
+   },
+   "correct": "C",
+   "explanation": "Linaclotide, a guanylate cyclase-C agonist, helps IBS-C. Alosetron and loperamide treat diarrhea."
+  },
+  {
+   "id": "q_084eff6c",
+   "topics": [
+    "Irritable Bowel Syndrome: ROME IV Criteria & Management"
+   ],
+   "q": "A 58-year-old man has a 3-month change in bowel habits, 5-kg weight loss, and iron deficiency anemia. What is the best next step?",
+   "options": {
+    "A": "Colonoscopy",
+    "B": "Empiric trial of dicyclomine",
+    "C": "Reassurance with Rome IV criteria",
+    "D": "Increase dietary fiber"
+   },
+   "correct": "A",
+   "explanation": "Alarm features such as weight loss, anemia, and new symptoms after age 50 require colonoscopy to exclude malignancy before diagnosing IBS."
+  },
+  {
+   "id": "q_fe07ff61",
+   "topics": [
+    "Functional Dyspepsia"
+   ],
+   "q": "A 32-year-old man has 3 months of epigastric burning with no alarm features. Which is the best initial approach?",
+   "options": {
+    "A": "Noninvasive H. pylori test-and-treat",
+    "B": "Immediate EGD",
+    "C": "Abdominal CT",
+    "D": "Gastric emptying scintigraphy"
+   },
+   "correct": "A",
+   "explanation": "In patients under 60 without alarm features, test-and-treat for H. pylori is recommended, followed by PPI if negative."
+  },
+  {
+   "id": "q_ecb3df46",
+   "topics": [
+    "Functional Dyspepsia"
+   ],
+   "q": "A 64-year-old man has new-onset dyspepsia for 2 months. What is the best next step?",
+   "options": {
+    "A": "Stool ova and parasites",
+    "B": "Upper endoscopy",
+    "C": "Empiric PPI without further evaluation",
+    "D": "Hydrogen breath testing"
+   },
+   "correct": "B",
+   "explanation": "New dyspepsia in patients 60 or older warrants EGD to exclude malignancy or ulcer. Empiric therapy is for younger patients without alarm features."
+  },
+  {
+   "id": "q_6a25d6a3",
+   "topics": [
+    "Functional Dyspepsia"
+   ],
+   "q": "A 30-year-old woman with functional dyspepsia has no relief after H. pylori testing and an 8-week PPI trial. Which treatment is next?",
+   "options": {
+    "A": "Octreotide",
+    "B": "Metronidazole",
+    "C": "Low-dose amitriptyline",
+    "D": "Laparoscopic fundoplication"
+   },
+   "correct": "C",
+   "explanation": "Tricyclic antidepressants are the preferred second-line therapy for functional dyspepsia after PPI failure. Surgery has no role."
+  },
+  {
+   "id": "q_3db12ed6",
+   "topics": [
+    "Small Bowel Malabsorption: Celiac, Tropical Sprue, Whipple Disease"
+   ],
+   "q": "A 50-year-old man has chronic diarrhea, arthralgias, weight loss, and lymphadenopathy. Duodenal biopsy shows PAS-positive foamy macrophages in the lamina propria. What is the diagnosis?",
+   "options": {
+    "A": "Crohn disease",
+    "B": "Tropical sprue",
+    "C": "Whipple disease",
+    "D": "Celiac disease"
+   },
+   "correct": "C",
+   "explanation": "Tropheryma whipplei causes Whipple disease, with PAS-positive foamy macrophages on biopsy. Celiac disease shows villous atrophy with lymphocytosis."
+  },
+  {
+   "id": "q_ba97cd0f",
+   "topics": [
+    "Small Bowel Malabsorption: Celiac, Tropical Sprue, Whipple Disease"
+   ],
+   "q": "Which is the recommended treatment for Whipple disease?",
+   "options": {
+    "A": "IV ceftriaxone followed by prolonged trimethoprim-sulfamethoxazole",
+    "B": "Oral metronidazole for 7 days",
+    "C": "Tetracycline with folic acid",
+    "D": "Gluten-free diet"
+   },
+   "correct": "A",
+   "explanation": "Whipple disease is treated with ceftriaxone for 2 weeks and then about a year of TMP-SMX, which penetrates the CNS. Tetracycline plus folate treats tropical sprue."
+  },
+  {
+   "id": "q_ac3a2d4f",
+   "topics": [
+    "Small Bowel Malabsorption: Celiac, Tropical Sprue, Whipple Disease"
+   ],
+   "q": "A man lived in southern India for 6 months and now has chronic diarrhea, steatorrhea, and low folate and B12. Anti-tTG is negative, and biopsy shows villous blunting. What is the best treatment?",
+   "options": {
+    "A": "Tetracycline plus folic acid",
+    "B": "Mesalamine",
+    "C": "Gluten-free diet",
+    "D": "Ceftriaxone"
+   },
+   "correct": "A",
+   "explanation": "Tropical sprue is treated with tetracycline and folate. A gluten-free diet applies to celiac disease, which is excluded by negative serology."
+  },
+  {
+   "id": "q_e81c30ff",
+   "topics": [
+    "Small Intestinal Bacterial Overgrowth (SIBO): Breath Test & Rifaximin"
+   ],
+   "q": "A 58-year-old woman with systemic sclerosis has chronic bloating, watery diarrhea, and weight loss. Labs show macrocytic anemia with low vitamin B12 and elevated folate. Which test is the most appropriate noninvasive study to confirm the likely diagnosis?",
+   "options": {
+    "A": "Glucose hydrogen/methane breath test",
+    "B": "72-hour stool collection for fecal calprotectin",
+    "C": "Fecal elastase-1",
+    "D": "Serum tissue transglutaminase IgA"
+   },
+   "correct": "A",
+   "explanation": "Dysmotility in scleroderma predisposes to SIBO; bacteria consume B12 and synthesize folate. A glucose or lactulose breath test showing early hydrogen/methane rise is the noninvasive test. Fecal elastase evaluates pancreatic insufficiency, which would not explain high folate."
+  },
+  {
+   "id": "q_54d0444e",
+   "topics": [
+    "Small Intestinal Bacterial Overgrowth (SIBO): Breath Test & Rifaximin"
+   ],
+   "q": "A 49-year-old man with SIBO confirmed by a positive lactulose breath test has persistent bloating and diarrhea. Which antibiotic is most appropriate because it is poorly absorbed systemically and acts mainly in the gut lumen?",
+   "options": {
+    "A": "Doxycycline",
+    "B": "Rifaximin",
+    "C": "Ciprofloxacin",
+    "D": "Amoxicillin-clavulanate"
+   },
+   "correct": "B",
+   "explanation": "Rifaximin is a minimally absorbed rifamycin with broad gut-luminal activity and is the preferred agent for SIBO. The other options are systemically absorbed and carry more systemic adverse effects."
+  },
+  {
+   "id": "q_c316fccd",
+   "topics": [
+    "Small Intestinal Bacterial Overgrowth (SIBO): Breath Test & Rifaximin"
+   ],
+   "q": "A 62-year-old man with a prior Billroth II gastrectomy has steatorrhea due to small intestinal bacterial overgrowth. Which mechanism best explains the fat malabsorption?",
+   "options": {
+    "A": "Loss of pancreatic lipase secretion",
+    "B": "Bacterial deconjugation of bile salts, impairing micelle formation",
+    "C": "Failure of chylomicron export from enterocytes",
+    "D": "Destruction of villi by gluten-induced T-cell injury"
+   },
+   "correct": "B",
+   "explanation": "Overgrown bacteria deconjugate bile acids, which then are poorly able to form micelles, causing steatorrhea and fat-soluble vitamin deficiency. Pancreatic lipase output is preserved in SIBO."
+  },
+  {
+   "id": "q_b82a04dc",
+   "topics": [
+    "Lactose Intolerance & Fructose Malabsorption"
+   ],
+   "q": "A 22-year-old woman has bloating, cramps, and watery diarrhea 1 hour after drinking milk. Symptoms resolve when she avoids dairy. Which stool findings are most consistent with her condition?",
+   "options": {
+    "A": "Fecal leukocytes with a positive stool culture",
+    "B": "Stool pH 7.5 with a stool osmotic gap of 20 mEq/L",
+    "C": "Stool pH 5.0 with an elevated stool osmotic gap",
+    "D": "Fecal fat above 14 g/day"
+   },
+   "correct": "C",
+   "explanation": "Unabsorbed lactose is fermented by colonic bacteria to short-chain fatty acids, lowering stool pH, and the osmotically active solutes create a high osmotic gap. A low gap and neutral pH suggest secretory diarrhea."
+  },
+  {
+   "id": "q_2a08abd6",
+   "topics": [
+    "Lactose Intolerance & Fructose Malabsorption"
+   ],
+   "q": "A 30-year-old man of East Asian descent has abdominal cramps, flatulence, and loose stools after eating ice cream. Examination is normal and he has no weight loss or blood in the stool. What is the best next step?",
+   "options": {
+    "A": "Empiric rifaximin",
+    "B": "Trial of lactose-free diet or lactase supplementation",
+    "C": "Colonoscopy with random biopsies",
+    "D": "Upper endoscopy with duodenal biopsy"
+   },
+   "correct": "B",
+   "explanation": "Typical symptoms in a patient with no alarm features can be diagnosed with a dietary elimination trial. Invasive testing is unnecessary."
+  },
+  {
+   "id": "q_b8ab66f6",
+   "topics": [
+    "Lactose Intolerance & Fructose Malabsorption"
+   ],
+   "q": "A 28-year-old woman develops bloating and diarrhea after drinking apple juice and eating fruit. A fructose breath test is positive, and she has no symptoms with glucose-containing foods. Which mechanism best explains her symptoms?",
+   "options": {
+    "A": "Deficiency of aldolase B",
+    "B": "Defective SGLT1 transport of glucose and galactose",
+    "C": "Deficiency of fructokinase",
+    "D": "Saturation of the GLUT5 transporter with osmotic load and bacterial fermentation"
+   },
+   "correct": "D",
+   "explanation": "GLUT5 has limited capacity for fructose absorption, so unabsorbed fructose is osmotically active and fermented in the colon. Aldolase B deficiency causes hereditary fructose intolerance with hypoglycemia and liver injury, and fructokinase deficiency is a benign asymptomatic condition."
+  },
+  {
+   "id": "q_c88d4d16",
+   "topics": [
+    "Short Bowel Syndrome"
+   ],
+   "q": "A 34-year-old man with Crohn disease underwent resection of 60 cm of terminal ileum. He now has persistent watery diarrhea without steatorrhea. Which treatment is most likely to help?",
+   "options": {
+    "A": "Cholestyramine",
+    "B": "Pancreatic enzyme replacement",
+    "C": "Octreotide",
+    "D": "Rifaximin"
+   },
+   "correct": "A",
+   "explanation": "Limited ileal resection (under about 100 cm) causes bile acid malabsorption, and the colonic bile acids stimulate secretion; bile acid sequestrants help. Larger resections deplete the bile acid pool and cause steatorrhea, where cholestyramine worsens fat malabsorption."
+  },
+  {
+   "id": "q_1d33134d",
+   "topics": [
+    "Short Bowel Syndrome"
+   ],
+   "q": "A 45-year-old woman with short bowel syndrome after mesenteric infarction remains dependent on parenteral nutrition despite optimal diet and antidiarrheals. Which drug promotes intestinal adaptation and may reduce parenteral support?",
+   "options": {
+    "A": "Loperamide",
+    "B": "Teduglutide",
+    "C": "Octreotide",
+    "D": "Ursodiol"
+   },
+   "correct": "B",
+   "explanation": "Teduglutide is a GLP-2 analog that increases mucosal growth and absorptive surface. Octreotide reduces output but can inhibit adaptation."
+  },
+  {
+   "id": "q_b5c84687",
+   "topics": [
+    "Short Bowel Syndrome"
+   ],
+   "q": "A 40-year-old woman with short bowel syndrome and an intact colon has episodes of confusion and slurred speech after high-carbohydrate meals. She has an anion gap metabolic acidosis, and standard lactate assay is normal. What is the cause?",
+   "options": {
+    "A": "Hepatic encephalopathy from portosystemic shunting",
+    "B": "Colonic bacterial fermentation of unabsorbed carbohydrate to D-lactate",
+    "C": "L-lactate production from tissue hypoperfusion",
+    "D": "Thiamine deficiency causing Wernicke encephalopathy"
+   },
+   "correct": "B",
+   "explanation": "Unabsorbed carbohydrate reaching the colon is fermented to D-lactate, which is not measured by the standard L-lactate assay and causes neurologic symptoms. Treatment includes carbohydrate restriction and antibiotics."
+  },
+  {
+   "id": "q_84186b2b",
+   "topics": [
+    "Upper GI Bleeding: Rockford & Glasgow-Blatchford Scores"
+   ],
+   "q": "A 30-year-old man had one episode of coffee-ground emesis after taking ibuprofen. HR is 78, BP 125/80, hemoglobin 14.5 g/dL, BUN is normal, and he has no comorbidities or melena. His Glasgow-Blatchford score is 0. What is the best management?",
+   "options": {
+    "A": "Outpatient management with outpatient endoscopy",
+    "B": "Admission to the ICU for urgent endoscopy",
+    "C": "Admission for 72 hours of IV PPI infusion",
+    "D": "Emergent angiographic embolization"
+   },
+   "correct": "A",
+   "explanation": "A Glasgow-Blatchford score of 0 (or 1) identifies very low-risk patients who can be safely managed as outpatients. Intervention and admission are not needed."
+  },
+  {
+   "id": "q_aca67f25",
+   "topics": [
+    "Upper GI Bleeding: Rockford & Glasgow-Blatchford Scores"
+   ],
+   "q": "Which of the following is a component of the complete Rockall score but NOT of the Glasgow-Blatchford score?",
+   "options": {
+    "A": "Stigmata of recent hemorrhage at endoscopy",
+    "B": "Blood urea nitrogen level",
+    "C": "Presence of melena",
+    "D": "Hemoglobin level"
+   },
+   "correct": "A",
+   "explanation": "The complete Rockall score includes age, shock, comorbidity, endoscopic diagnosis, and stigmata of recent hemorrhage. Glasgow-Blatchford uses BUN, hemoglobin, systolic BP, heart rate, melena, syncope, hepatic disease, and heart failure and requires no endoscopy."
+  },
+  {
+   "id": "q_942ef8e3",
+   "topics": [
+    "Upper GI Bleeding: Rockford & Glasgow-Blatchford Scores"
+   ],
+   "q": "A 66-year-old man with melena undergoes endoscopy showing a duodenal ulcer with a spurting vessel. What is the best next step?",
+   "options": {
+    "A": "Immediate surgical duodenotomy",
+    "B": "High-dose PPI alone without endoscopic therapy",
+    "C": "Mesenteric angiography first",
+    "D": "Endoscopic hemostasis (epinephrine plus clip or thermal therapy) then high-dose PPI"
+   },
+   "correct": "D",
+   "explanation": "Active arterial bleeding (Forrest Ia/Ib) and nonbleeding visible vessels require endoscopic therapy, followed by high-dose PPI for 72 hours. Surgery or angiography is reserved for endoscopic failure."
+  },
+  {
+   "id": "q_e2cf3104",
+   "topics": [
+    "Variceal Hemorrhage: Terlipressin, Octreotide & TIPS"
+   ],
+   "q": "A 55-year-old man with alcohol-related cirrhosis presents with hematemesis. He is being resuscitated and given IV octreotide. Which additional measure is most likely to improve survival?",
+   "options": {
+    "A": "Ceftriaxone prophylaxis",
+    "B": "Propranolol bolus",
+    "C": "Fresh frozen plasma to normalize the INR",
+    "D": "Transfusion to hemoglobin above 10 g/dL"
+   },
+   "correct": "A",
+   "explanation": "Antibiotic prophylaxis (ceftriaxone) reduces infection, rebleeding, and mortality in variceal bleeding. Transfusion should be restrictive (target hemoglobin about 7 g/dL), and beta-blockers are not used acutely."
+  },
+  {
+   "id": "q_51231f93",
+   "topics": [
+    "Variceal Hemorrhage: Terlipressin, Octreotide & TIPS"
+   ],
+   "q": "Terlipressin is used in acute variceal hemorrhage. Which mechanism best explains its effect?",
+   "options": {
+    "A": "Beta-1 blockade reducing cardiac output",
+    "B": "V2 receptor agonism causing water retention",
+    "C": "V1 receptor agonism causing splanchnic vasoconstriction and reduced portal inflow",
+    "D": "Nitric oxide donation causing hepatic vasodilation"
+   },
+   "correct": "C",
+   "explanation": "Terlipressin is a vasopressin analog that acts on V1 receptors of splanchnic vessels, reducing portal blood flow and pressure. V2 agonism affects renal water handling, not portal pressure."
+  },
+  {
+   "id": "q_b6f28eb7",
+   "topics": [
+    "Variceal Hemorrhage: Terlipressin, Octreotide & TIPS"
+   ],
+   "q": "A 58-year-old man with cirrhosis underwent TIPS 2 weeks ago for refractory variceal bleeding. He now is confused, with a flapping tremor and sleep reversal. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Stent thrombosis with rebleeding",
+    "B": "Hepatic vein rupture",
+    "C": "Wernicke encephalopathy",
+    "D": "Hepatic encephalopathy"
+   },
+   "correct": "D",
+   "explanation": "TIPS diverts portal blood around the liver, which increases ammonia exposure to the brain, making hepatic encephalopathy its most common complication. Treatment is lactulose and rifaximin."
+  },
+  {
+   "id": "q_4cb947a0",
+   "topics": [
+    "Lower GI Bleeding: Diverticular, Angiodysplasia & AVM"
+   ],
+   "q": "A 72-year-old man on daily aspirin has sudden painless large-volume maroon hematochezia. He is hemodynamically stable. Which is the most likely cause?",
+   "options": {
+    "A": "Colonic adenocarcinoma",
+    "B": "Internal hemorrhoids",
+    "C": "Diverticular hemorrhage",
+    "D": "Ischemic colitis"
+   },
+   "correct": "C",
+   "explanation": "Painless brisk hematochezia in an older patient on NSAIDs/aspirin suggests diverticular bleeding from vasa recta rupture. Ischemic colitis is painful, and cancer typically causes occult or slow bleeding."
+  },
+  {
+   "id": "q_ceb44df1",
+   "topics": [
+    "Lower GI Bleeding: Diverticular, Angiodysplasia & AVM"
+   ],
+   "q": "A 78-year-old man with severe aortic stenosis has recurrent bleeding from colonic angiodysplasia. Which abnormality is most likely contributing?",
+   "options": {
+    "A": "Immune thrombocytopenia",
+    "B": "Vitamin K deficiency",
+    "C": "Acquired von Willebrand disease from loss of high-molecular-weight multimers",
+    "D": "Hemophilia A"
+   },
+   "correct": "C",
+   "explanation": "In Heyde syndrome, shear stress across the stenotic valve cleaves large vWF multimers, causing acquired type 2A von Willebrand disease and bleeding from angiodysplasia. Valve replacement can correct it."
+  },
+  {
+   "id": "q_9f125cc9",
+   "topics": [
+    "Lower GI Bleeding: Diverticular, Angiodysplasia & AVM"
+   ],
+   "q": "A 70-year-old woman has painless hematochezia attributed to diverticular bleeding. After fluid resuscitation she is hemodynamically stable. What is the best next step?",
+   "options": {
+    "A": "Immediate subtotal colectomy",
+    "B": "Barium enema",
+    "C": "Repeat observation without any diagnostic testing",
+    "D": "Colonoscopy after rapid bowel preparation within 24 hours"
+   },
+   "correct": "D",
+   "explanation": "In stable LGIB, colonoscopy after adequate bowel preparation within 24 hours allows diagnosis and treatment. Barium enema is not appropriate in active bleeding, and surgery is a last resort."
+  },
+  {
+   "id": "q_b1d19107",
+   "topics": [
+    "Obscure GI Bleeding: Capsule Endoscopy & DBE"
+   ],
+   "q": "A 65-year-old woman has recurrent iron deficiency anemia with positive fecal occult blood. Upper endoscopy and colonoscopy are normal. What is the best next step?",
+   "options": {
+    "A": "Surgical laparotomy",
+    "B": "Mesenteric angiography",
+    "C": "Barium enteroclysis",
+    "D": "Video capsule endoscopy"
+   },
+   "correct": "D",
+   "explanation": "Small bowel evaluation with capsule endoscopy is the next test for obscure GI bleeding after negative bidirectional endoscopy. Angiography requires active bleeding, and laparotomy is invasive."
+  },
+  {
+   "id": "q_c45268d6",
+   "topics": [
+    "Obscure GI Bleeding: Capsule Endoscopy & DBE"
+   ],
+   "q": "A 45-year-old woman with Crohn disease and known ileal strictures has obscure GI bleeding. Which step is most appropriate before standard capsule endoscopy?",
+   "options": {
+    "A": "Proceeding directly with standard capsule endoscopy",
+    "B": "Technetium pertechnetate scan",
+    "C": "Dissolvable patency capsule",
+    "D": "Mesenteric angiography"
+   },
+   "correct": "C",
+   "explanation": "Strictures increase the risk of capsule retention, so patency should be assessed first with a patency capsule (or cross-sectional enterography). Proceeding directly could cause obstruction."
+  },
+  {
+   "id": "q_5cf3fd73",
+   "topics": [
+    "Obscure GI Bleeding: Capsule Endoscopy & DBE"
+   ],
+   "q": "Capsule endoscopy in a 70-year-old man with obscure bleeding shows jejunal angioectasias. What is the best next step?",
+   "options": {
+    "A": "Segmental small bowel resection",
+    "B": "Technetium-99m RBC scan",
+    "C": "Repeat capsule endoscopy in 6 months",
+    "D": "Device-assisted (double-balloon) enteroscopy with argon plasma coagulation"
+   },
+   "correct": "D",
+   "explanation": "Double-balloon enteroscopy allows biopsy and therapy such as argon plasma coagulation of lesions found on capsule. Surgery is reserved for failure of endoscopic therapy."
+  },
+  {
+   "id": "q_d336048c",
+   "topics": [
+    "Colorectal Cancer: Lynch Syndrome, FAP, Staging & Surgical Resection"
+   ],
+   "q": "A 62-year-old man has right-sided colon cancer with loss of MLH1 and PMS2 on immunohistochemistry. What is the best next step to distinguish Lynch syndrome from a sporadic tumor?",
+   "options": {
+    "A": "Germline APC sequencing",
+    "B": "BRAF V600E mutation testing of the tumor",
+    "C": "KRAS mutation testing",
+    "D": "Serum CEA level"
+   },
+   "correct": "B",
+   "explanation": "Loss of MLH1/PMS2 is most often sporadic due to MLH1 promoter hypermethylation, which is associated with BRAF V600E. A BRAF mutation suggests sporadic disease, while its absence prompts germline testing."
+  },
+  {
+   "id": "q_eb0b8e98",
+   "topics": [
+    "Colorectal Polyps: Adenoma-Carcinoma Sequence & Serrated Pathway"
+   ],
+   "q": "In the classic adenoma-carcinoma sequence of sporadic colorectal cancer, which genetic alteration occurs earliest?",
+   "options": {
+    "A": "DCC loss on 18q",
+    "B": "KRAS mutation",
+    "C": "APC inactivation",
+    "D": "TP53 mutation"
+   },
+   "correct": "C",
+   "explanation": "APC loss initiates adenoma formation, followed by KRAS activation, then loss of 18q and TP53 as the lesion progresses to carcinoma."
+  },
+  {
+   "id": "q_f4320c9a",
+   "topics": [
+    "Colorectal Polyps: Adenoma-Carcinoma Sequence & Serrated Pathway"
+   ],
+   "q": "Colonoscopy reveals a 12 mm flat lesion in the cecum. Histology shows serrated crypts with dilated, boot-shaped crypt bases. This lesion is a precursor of cancers characterized by which feature?",
+   "options": {
+    "A": "Hamartomatous STK11 mutation",
+    "B": "APC mutation with chromosomal instability",
+    "C": "Germline MSH2 mutation",
+    "D": "BRAF mutation with CpG island methylator phenotype"
+   },
+   "correct": "D",
+   "explanation": "Sessile serrated lesions are the precursor of the serrated pathway, characterized by BRAF mutation, CIMP, and often MLH1 hypermethylation (MSI-high). APC/chromosomal instability underlies the conventional adenoma pathway."
+  },
+  {
+   "id": "q_b3dec4e9",
+   "topics": [
+    "Colorectal Polyps: Adenoma-Carcinoma Sequence & Serrated Pathway"
+   ],
+   "q": "A 55-year-old man has two 6 mm tubular adenomas removed at screening colonoscopy, with complete resection and good preparation. According to current US multisociety guidance, what is the recommended surveillance interval?",
+   "options": {
+    "A": "7 to 10 years",
+    "B": "3 years",
+    "C": "1 year",
+    "D": "Repeat colonoscopy in 5 years only if symptoms develop"
+   },
+   "correct": "A",
+   "explanation": "One to two tubular adenomas under 10 mm warrant surveillance in 7-10 years. Shorter intervals apply to advanced adenomas or 3 or more adenomas."
+  },
+  {
+   "id": "q_e08aeffd",
+   "topics": [
+    "Colon Cancer Screening: Colonoscopy, FIT & Cologuard"
+   ],
+   "q": "A 50-year-old man has a positive FIT during average-risk screening. What is the best next step?",
+   "options": {
+    "A": "CT colonography only if symptoms develop",
+    "B": "Colonoscopy",
+    "C": "Multitarget stool DNA test",
+    "D": "Repeat FIT in 1 year"
+   },
+   "correct": "B",
+   "explanation": "A positive stool-based screening test requires follow-up colonoscopy to complete the screening process. Repeating or switching stool tests is inappropriate."
+  },
+  {
+   "id": "q_529bbd8d",
+   "topics": [
+    "Colon Cancer Screening: Colonoscopy, FIT & Cologuard"
+   ],
+   "q": "Compared with FIT alone, the multitarget stool DNA test (Cologuard) has which characteristic?",
+   "options": {
+    "A": "Detects only upper GI bleeding",
+    "B": "Lower sensitivity and higher specificity",
+    "C": "Higher sensitivity and higher specificity",
+    "D": "Higher sensitivity for colorectal cancer but lower specificity"
+   },
+   "correct": "D",
+   "explanation": "The multitarget stool DNA-FIT test detects more cancers and advanced adenomas than FIT but yields more false positives. A positive result still needs colonoscopy."
+  },
+  {
+   "id": "q_f53ce354",
+   "topics": [
+    "Colon Cancer Screening: Colonoscopy, FIT & Cologuard"
+   ],
+   "q": "A 41-year-old man has no symptoms. His father was diagnosed with colon cancer at age 55. What is the most appropriate screening strategy?",
+   "options": {
+    "A": "Colonoscopy every 10 years starting at age 50",
+    "B": "Cologuard every 3 years",
+    "C": "Annual FIT starting at age 45",
+    "D": "Colonoscopy now, repeated every 5 years"
+   },
+   "correct": "D",
+   "explanation": "A first-degree relative diagnosed before age 60 places the patient at increased risk: colonoscopy starting at age 40 (or 10 years before the relative's diagnosis, whichever is earlier), every 5 years."
+  },
+  {
+   "id": "q_e5e2fb9a",
+   "topics": [
+    "Diverticulosis & Diverticulitis: Complicated vs Uncomplicated"
+   ],
+   "q": "A 55-year-old woman has LLQ pain and low-grade fever. CT shows sigmoid diverticulitis without abscess or perforation. She is tolerating oral intake and is otherwise healthy. What is the best management?",
+   "options": {
+    "A": "CT-guided percutaneous drainage",
+    "B": "Immediate colonoscopy",
+    "C": "Emergency Hartmann procedure",
+    "D": "Outpatient oral antibiotics (such as amoxicillin-clavulanate) with a clear liquid diet"
+   },
+   "correct": "D",
+   "explanation": "Uncomplicated diverticulitis in a stable, healthy patient can be managed as an outpatient. Colonoscopy is delayed until resolution because of perforation risk."
+  },
+  {
+   "id": "q_0ec521b0",
+   "topics": [
+    "Diverticulosis & Diverticulitis: Complicated vs Uncomplicated"
+   ],
+   "q": "A 60-year-old man with diverticulitis has fever and LLQ pain. CT shows a 5 cm pericolic abscess. He is hemodynamically stable without peritonitis. What is the best management?",
+   "options": {
+    "A": "IV antibiotics with CT-guided percutaneous drainage",
+    "B": "Immediate colonoscopy",
+    "C": "Emergency Hartmann procedure",
+    "D": "Oral antibiotics alone"
+   },
+   "correct": "A",
+   "explanation": "Abscesses larger than about 3-4 cm should be drained percutaneously along with antibiotics. Emergency surgery is for generalized peritonitis or failed drainage."
+  },
+  {
+   "id": "q_321b4543",
+   "topics": [
+    "Diverticulosis & Diverticulitis: Complicated vs Uncomplicated"
+   ],
+   "q": "A 68-year-old man with prior episodes of diverticulitis has recurrent urinary tract infections and passes gas with urination. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Ureteral stricture",
+    "B": "Colocutaneous fistula",
+    "C": "Colovesical fistula",
+    "D": "Emphysematous cystitis from diabetes"
+   },
+   "correct": "C",
+   "explanation": "Pneumaturia and recurrent UTI after diverticulitis indicate a colovesical fistula, the most common fistula in diverticular disease. It is more common in men and in those with prior hysterectomy is women, who instead form colovaginal fistulas."
+  },
+  {
+   "id": "q_ead9b3c4",
+   "topics": [
+    "Acute Mesenteric Ischemia: Embolus, Thrombosis & NOMI"
+   ],
+   "q": "A 74-year-old woman with atrial fibrillation not on anticoagulation has sudden severe abdominal pain out of proportion to exam findings and bloody stool. Which test is best to confirm the diagnosis?",
+   "options": {
+    "A": "Colonoscopy",
+    "B": "Serum lipase",
+    "C": "CT angiography of the abdomen",
+    "D": "Plain abdominal radiograph"
+   },
+   "correct": "C",
+   "explanation": "Acute embolic SMA occlusion is diagnosed quickly with CT angiography. Plain films are insensitive and lipase is not diagnostic."
+  },
+  {
+   "id": "q_ea79022d",
+   "topics": [
+    "Acute Mesenteric Ischemia: Embolus, Thrombosis & NOMI"
+   ],
+   "q": "A 70-year-old man in the ICU on high-dose vasopressors after cardiac surgery develops abdominal pain and distension. Angiography shows diffuse narrowing of SMA branches with no occlusion. What is the best treatment?",
+   "options": {
+    "A": "Intra-arterial papaverine infusion and correction of the low-flow state",
+    "B": "Surgical SMA embolectomy",
+    "C": "SMA stenting",
+    "D": "Increasing the vasopressor dose"
+   },
+   "correct": "A",
+   "explanation": "Nonocclusive mesenteric ischemia results from splanchnic vasoconstriction in low-flow states; treatment is vasodilator infusion and reduction of vasoconstrictors. Embolectomy applies to embolic occlusion."
+  },
+  {
+   "id": "q_b0b4e91a",
+   "topics": [
+    "Acute Mesenteric Ischemia: Embolus, Thrombosis & NOMI"
+   ],
+   "q": "A 68-year-old smoker has had postprandial abdominal pain and weight loss for months, now with acute severe abdominal pain. CT angiography shows occlusion at the SMA origin. What is the most likely mechanism?",
+   "options": {
+    "A": "Nonocclusive splanchnic vasoconstriction",
+    "B": "Mesenteric venous thrombosis",
+    "C": "Embolus from the left atrium",
+    "D": "Acute thrombosis on chronic atherosclerotic stenosis"
+   },
+   "correct": "D",
+   "explanation": "A prior history of food fear and postprandial pain indicates chronic atherosclerotic mesenteric ischemia, with acute thrombosis at the SMA origin. Emboli typically lodge distally."
+  },
+  {
+   "id": "q_a6be4a16",
+   "topics": [
+    "Ischemic Colitis"
+   ],
+   "q": "A 72-year-old woman has sudden crampy left-sided abdominal pain followed by bloody diarrhea after an episode of hypotension. Which colonic region is most commonly involved?",
+   "options": {
+    "A": "Hepatic flexure",
+    "B": "Splenic flexure",
+    "C": "Cecum",
+    "D": "Rectum"
+   },
+   "correct": "B",
+   "explanation": "Watershed areas such as the splenic flexure and rectosigmoid junction are most vulnerable, while the rectum is usually spared due to dual blood supply."
+  },
+  {
+   "id": "q_2194d0af",
+   "topics": [
+    "Ischemic Colitis"
+   ],
+   "q": "A 75-year-old man has ischemic colitis confirmed on colonoscopy. He is hemodynamically stable, with mild tenderness and no peritoneal signs. What is the best management?",
+   "options": {
+    "A": "Emergency subtotal colectomy",
+    "B": "Mesenteric thrombolysis",
+    "C": "Supportive care with IV fluids and bowel rest",
+    "D": "High-dose corticosteroids"
+   },
+   "correct": "C",
+   "explanation": "Most ischemic colitis resolves with supportive care and correction of precipitating factors. Surgery is for gangrene, perforation, or peritonitis."
+  },
+  {
+   "id": "q_8525c007",
+   "topics": [
+    "Ischemic Colitis"
+   ],
+   "q": "A patient with ischemic colitis suddenly develops which finding that most clearly indicates need for emergency surgery?",
+   "options": {
+    "A": "Hematochezia",
+    "B": "Peritoneal signs with free intraperitoneal air",
+    "C": "Thumbprinting on CT",
+    "D": "Leukocytosis of 14,000/uL"
+   },
+   "correct": "B",
+   "explanation": "Peritonitis, perforation, or gangrene require surgical resection. Bleeding, thumbprinting, and mild leukocytosis are expected in uncomplicated disease."
+  },
+  {
+   "id": "q_72e6195f",
+   "topics": [
+    "Gastrointestinal Infections: C. diff, Salmonella, Shigella, Campylobacter"
+   ],
+   "q": "A 25-year-old man develops ascending symmetric weakness and areflexia 2 weeks after bloody diarrhea following a barbecue. Which organism most likely caused the preceding illness?",
+   "options": {
+    "A": "Campylobacter jejuni",
+    "B": "Salmonella enteritidis",
+    "C": "Clostridioides difficile",
+    "D": "Shigella sonnei"
+   },
+   "correct": "A",
+   "explanation": "Campylobacter jejuni is the most common antecedent infection of Guillain-Barre syndrome, caused by molecular mimicry with gangliosides."
+  },
+  {
+   "id": "q_28b4accc",
+   "topics": [
+    "Gastrointestinal Infections: C. diff, Salmonella, Shigella, Campylobacter"
+   ],
+   "q": "A 4-year-old in daycare has fever and bloody diarrhea with tenesmus. Stool shows many leukocytes. The causative toxin acts by which mechanism?",
+   "options": {
+    "A": "Inactivating the 60S ribosomal subunit by removing adenine from 28S rRNA",
+    "B": "Stimulating guanylate cyclase",
+    "C": "ADP-ribosylation of Gs increasing cAMP",
+    "D": "ADP-ribosylation of elongation factor 2"
+   },
+   "correct": "A",
+   "explanation": "Shiga toxin cleaves adenine from the 28S rRNA of the 60S ribosomal subunit, halting protein synthesis in enterocytes. Cholera toxin raises cAMP and ETEC heat-stable toxin raises cGMP."
+  },
+  {
+   "id": "q_bd8788b4",
+   "topics": [
+    "Gastrointestinal Infections: C. diff, Salmonella, Shigella, Campylobacter"
+   ],
+   "q": "A previously healthy 24-year-old man has fever and diarrhea 2 days after eating undercooked eggs. Stool culture grows nontyphoidal Salmonella. He is clinically stable and drinking well. What is the best management?",
+   "options": {
+    "A": "IV ceftriaxone",
+    "B": "Ciprofloxacin for 7 days",
+    "C": "Azithromycin for 5 days",
+    "D": "Supportive care without antibiotics"
+   },
+   "correct": "D",
+   "explanation": "Antibiotics do not shorten uncomplicated nontyphoidal Salmonella enterocolitis and prolong carriage. They are reserved for infants, the elderly, the immunocompromised, or invasive disease."
+  },
+  {
+   "id": "q_bbe47ad7",
+   "topics": [
+    "Clostridium difficile: CDI Severity Classification & Fidaxomicin/FMT"
+   ],
+   "q": "A 70-year-old woman on clindamycin has watery diarrhea and a positive C. difficile toxin test. WBC is 17,000/uL and creatinine is 1.1 mg/dL. She is normotensive without ileus. How is her episode classified?",
+   "options": {
+    "A": "Severe",
+    "B": "Fulminant",
+    "C": "Recurrent",
+    "D": "Nonsevere"
+   },
+   "correct": "A",
+   "explanation": "Per IDSA/SHEA, severe CDI is WBC of 15,000/uL or higher or creatinine above 1.5 mg/dL. Fulminant disease requires hypotension, shock, ileus, or megacolon."
+  },
+  {
+   "id": "q_bce74b14",
+   "topics": [
+    "Clostridium difficile: CDI Severity Classification & Fidaxomicin/FMT"
+   ],
+   "q": "A 75-year-old man with CDI has hypotension, abdominal distension, and absent bowel sounds consistent with ileus. What is the best treatment regimen?",
+   "options": {
+    "A": "Oral metronidazole alone",
+    "B": "Fidaxomicin alone",
+    "C": "Oral vancomycin 125 mg four times daily alone",
+    "D": "Oral vancomycin 500 mg four times daily plus IV metronidazole"
+   },
+   "correct": "D",
+   "explanation": "Fulminant CDI is treated with high-dose oral vancomycin plus IV metronidazole (and rectal vancomycin if ileus). Surgical consultation is advised."
+  },
+  {
+   "id": "q_788ca80c",
+   "topics": [
+    "Clostridium difficile: CDI Severity Classification & Fidaxomicin/FMT"
+   ],
+   "q": "A 68-year-old woman has her third episode of CDI after a vancomycin taper-and-pulse and a course of fidaxomicin. What is the best next step?",
+   "options": {
+    "A": "Repeat oral metronidazole",
+    "B": "Total colectomy",
+    "C": "Fecal microbiota transplantation",
+    "D": "Loperamide"
+   },
+   "correct": "C",
+   "explanation": "Multiple recurrences are best treated with fecal microbiota transplantation after antibiotic therapy to restore the microbiome. Metronidazole is not recommended for recurrences, and antimotility agents are harmful."
+  },
+  {
+   "id": "q_71b6ceda",
+   "topics": [
+    "Acute Pancreatitis: Etiology, Severity (Revised Atlanta) & Nutrition"
+   ],
+   "q": "A 45-year-old man with gallstone pancreatitis develops hypoxemic respiratory failure that persists beyond 48 hours. By the Revised Atlanta classification, how is this classified?",
+   "options": {
+    "A": "Mild acute pancreatitis",
+    "B": "Moderately severe acute pancreatitis",
+    "C": "Severe acute pancreatitis",
+    "D": "Interstitial edematous pancreatitis only"
+   },
+   "correct": "C",
+   "explanation": "Persistent organ failure lasting more than 48 hours defines severe pancreatitis. Transient organ failure (under 48 hours) or local complications defines moderately severe disease."
+  },
+  {
+   "id": "q_ada6ead6",
+   "topics": [
+    "Acute Pancreatitis: Etiology, Severity (Revised Atlanta) & Nutrition"
+   ],
+   "q": "A 50-year-old woman with severe acute pancreatitis cannot tolerate oral intake on hospital day 3. What is the best nutritional approach?",
+   "options": {
+    "A": "Total parenteral nutrition",
+    "B": "Clear liquids only for 2 weeks",
+    "C": "NPO until lipase normalizes",
+    "D": "Enteral nutrition via nasogastric or nasojejunal tube"
+   },
+   "correct": "D",
+   "explanation": "Enteral feeding preserves gut barrier function and reduces infection compared with parenteral nutrition. Oral feeding should start early as tolerated."
+  },
+  {
+   "id": "q_34e42273",
+   "topics": [
+    "Acute Pancreatitis: Etiology, Severity (Revised Atlanta) & Nutrition"
+   ],
+   "q": "A 42-year-old man with poorly controlled diabetes has acute pancreatitis. He drinks little alcohol, ultrasound shows no gallstones, and calcium is normal. Serum looks lipemic. Which is the most likely cause?",
+   "options": {
+    "A": "Hypercalcemia",
+    "B": "Drug-induced pancreatitis",
+    "C": "Hypertriglyceridemia",
+    "D": "Choledocholithiasis"
+   },
+   "correct": "C",
+   "explanation": "Triglyceride levels above about 1000 mg/dL cause pancreatitis. Normal calcium and absent stones exclude the other options."
+  },
+  {
+   "id": "q_17dfefee",
+   "topics": [
+    "Chronic Pancreatitis: TIGAR-O Classification, Pain & Pancreatic Enzyme Replacement"
+   ],
+   "q": "A 12-year-old boy has recurrent pancreatitis; his father and grandfather had the same. Which gene is most likely mutated in this autosomal dominant condition?",
+   "options": {
+    "A": "CFTR",
+    "B": "PRSS1 (cationic trypsinogen)",
+    "C": "CASR",
+    "D": "CPA1"
+   },
+   "correct": "B",
+   "explanation": "Hereditary pancreatitis most commonly involves gain-of-function mutations in PRSS1 with autosomal dominant inheritance and high penetrance, increasing the risk of pancreatic cancer."
+  },
+  {
+   "id": "q_4f016416",
+   "topics": [
+    "Chronic Pancreatitis: TIGAR-O Classification, Pain & Pancreatic Enzyme Replacement"
+   ],
+   "q": "A 45-year-old man with alcohol-related chronic pancreatitis has intermittent mild-to-moderate epigastric pain. Which intervention best slows disease progression and reduces pain?",
+   "options": {
+    "A": "Total pancreatectomy with islet autotransplantation",
+    "B": "Alcohol and smoking cessation",
+    "C": "Scheduled long-acting opioids",
+    "D": "Celiac plexus neurolysis"
+   },
+   "correct": "B",
+   "explanation": "Alcohol and tobacco cessation are the cornerstone of management. Invasive procedures are reserved for refractory pain."
+  },
+  {
+   "id": "q_58a6de83",
+   "topics": [
+    "Chronic Pancreatitis: TIGAR-O Classification, Pain & Pancreatic Enzyme Replacement"
+   ],
+   "q": "A 55-year-old man with chronic pancreatitis, steatorrhea, and weight loss has persistent steatorrhea despite pancrelipase with meals. What is the best next step?",
+   "options": {
+    "A": "Add loperamide",
+    "B": "Add a proton pump inhibitor",
+    "C": "Start octreotide",
+    "D": "Start strict low-fat diet below 20 g/day"
+   },
+   "correct": "B",
+   "explanation": "Duodenal acid inactivates non-enteric-coated enzymes, so adding a PPI improves efficacy. Fat restriction worsens caloric intake."
+  },
+  {
+   "id": "q_cbe36f65",
+   "topics": [
+    "Pancreatic Cystic Lesions: IPMN, MCN & Serous Cystadenoma"
+   ],
+   "q": "A 60-year-old woman has an incidental 3 cm microcystic pancreatic head lesion with a central scar and sunburst calcification. The cysts are lined by glycogen-rich cuboidal cells. What is the most likely diagnosis?",
+   "options": {
+    "A": "Pancreatic pseudocyst",
+    "B": "Mucinous cystic neoplasm",
+    "C": "Serous cystadenoma",
+    "D": "Main-duct IPMN"
+   },
+   "correct": "C",
+   "explanation": "Serous cystadenoma is a benign microcystic lesion with a central scar and glycogen-rich cuboidal epithelium; it is typically observed."
+  },
+  {
+   "id": "q_cce80755",
+   "topics": [
+    "Pancreatic Cystic Lesions: IPMN, MCN & Serous Cystadenoma"
+   ],
+   "q": "A 45-year-old woman has a 5 cm unilocular cyst in the pancreatic tail. Cyst fluid CEA is high and biopsy shows ovarian-type stroma. What is the best management?",
+   "options": {
+    "A": "Observation with annual imaging",
+    "B": "Endoscopic cystgastrostomy",
+    "C": "Surgical resection (distal pancreatectomy)",
+    "D": "ERCP with stent placement"
+   },
+   "correct": "C",
+   "explanation": "Mucinous cystic neoplasms occur in middle-aged women in the body or tail and have malignant potential, so resection is recommended in surgical candidates."
+  },
+  {
+   "id": "q_7cc8d7ec",
+   "topics": [
+    "Pancreatic Cystic Lesions: IPMN, MCN & Serous Cystadenoma"
+   ],
+   "q": "A 68-year-old man has an incidental 1.5 cm branch-duct IPMN with no worrisome features and a normal main pancreatic duct. What is the best management?",
+   "options": {
+    "A": "Endoscopic ablation",
+    "B": "Pancreaticoduodenectomy",
+    "C": "Surveillance MRI/MRCP",
+    "D": "Distal pancreatectomy"
+   },
+   "correct": "C",
+   "explanation": "Small branch-duct IPMNs without worrisome features have low malignant risk and are surveilled with periodic MRI/MRCP. Resection is for main-duct involvement or worrisome features."
+  },
+  {
+   "id": "q_d18f361c",
+   "topics": [
+    "Acute Liver Failure: Etiology, King's College Criteria & Transplant"
+   ],
+   "q": "A 28-year-old woman presents 20 hours after ingesting about 30 g of acetaminophen. She is mildly confused with INR 3.0. What is the best next step?",
+   "options": {
+    "A": "Lactulose enemas",
+    "B": "Fresh frozen plasma only",
+    "C": "IV N-acetylcysteine",
+    "D": "Emergent liver transplant listing without other treatment"
+   },
+   "correct": "C",
+   "explanation": "N-acetylcysteine replenishes glutathione and improves outcomes even when started late. Transplant is considered only if it fails."
+  },
+  {
+   "id": "q_8367df52",
+   "topics": [
+    "Acute Liver Failure: Etiology, King's College Criteria & Transplant"
+   ],
+   "q": "In acetaminophen-induced acute liver failure, which finding meets King's College Criteria for poor prognosis and transplant referral?",
+   "options": {
+    "A": "Total bilirubin of 5 mg/dL",
+    "B": "Arterial pH below 7.3 after fluid resuscitation",
+    "C": "INR of 2.5 with grade I encephalopathy",
+    "D": "AST above 4000 U/L"
+   },
+   "correct": "B",
+   "explanation": "King's criteria for acetaminophen include arterial pH below 7.3 after resuscitation, or INR above 6.5 with creatinine above 3.4 mg/dL and grade III-IV encephalopathy."
+  },
+  {
+   "id": "q_0740951b",
+   "topics": [
+    "Acute Liver Failure: Etiology, King's College Criteria & Transplant"
+   ],
+   "q": "A 35-year-old man with acute liver failure has grade IV encephalopathy, hypertension, bradycardia, and a dilated pupil. What is the best treatment?",
+   "options": {
+    "A": "Rifaximin",
+    "B": "Dexamethasone",
+    "C": "IV mannitol with head-of-bed elevation",
+    "D": "Lactulose enemas alone"
+   },
+   "correct": "C",
+   "explanation": "These findings indicate cerebral edema with intracranial hypertension; osmotic therapy with mannitol or hypertonic saline is indicated. Corticosteroids are ineffective."
+  },
+  {
+   "id": "q_4b396e37",
+   "topics": [
+    "Chronic Hepatitis B: Phases, HBeAg & Antiviral Therapy Criteria"
+   ],
+   "q": "A 28-year-old man from Southeast Asia, infected perinatally, has HBsAg positive, HBeAg positive, HBV DNA greater than 10^8 IU/mL, and persistently normal ALT. Liver biopsy would show minimal inflammation. Which phase of chronic hepatitis B is this?",
+   "options": {
+    "A": "Immune-tolerant phase",
+    "B": "Inactive carrier phase",
+    "C": "Immune-active HBeAg-positive phase",
+    "D": "HBeAg-negative immune-active phase"
+   },
+   "correct": "A",
+   "explanation": "The immune-tolerant phase features HBeAg positivity, very high viral load, and normal ALT with little histologic injury. Immune-active disease would show elevated ALT and inflammation."
+  },
+  {
+   "id": "q_b7d9990e",
+   "topics": [
+    "Chronic Hepatitis B: Phases, HBeAg & Antiviral Therapy Criteria"
+   ],
+   "q": "A 45-year-old man has HBsAg positive for more than 6 months, HBeAg negative, anti-HBe positive, HBV DNA 12,000 IU/mL, ALT 2.5 times the upper limit of normal, and moderate fibrosis on biopsy. What is the most appropriate management?",
+   "options": {
+    "A": "Start entecavir or tenofovir",
+    "B": "Peginterferon alfa for 6 months only",
+    "C": "Observation with repeat testing in 12 months",
+    "D": "Hepatitis B vaccination series"
+   },
+   "correct": "A",
+   "explanation": "HBeAg-negative immune-active disease with HBV DNA above 2,000 IU/mL, elevated ALT, and fibrosis warrants nucleos(t)ide analogue therapy with entecavir or tenofovir (high barrier to resistance). Observation is for inactive carriers."
+  },
+  {
+   "id": "q_1f4fa76d",
+   "topics": [
+    "Chronic Hepatitis B: Phases, HBeAg & Antiviral Therapy Criteria"
+   ],
+   "q": "A 60-year-old woman with rheumatoid arthritis, HBsAg negative, anti-HBc IgG positive, and anti-HBs negative, is about to start rituximab. What is the best approach?",
+   "options": {
+    "A": "No intervention since HBsAg is negative",
+    "B": "Start prophylactic antiviral therapy (entecavir or tenofovir)",
+    "C": "Give hepatitis B vaccine only",
+    "D": "Check HBV DNA only if ALT rises"
+   },
+   "correct": "B",
+   "explanation": "Resolved HBV (anti-HBc positive) carries a high reactivation risk with anti-CD20 therapy, so antiviral prophylaxis is recommended. Vaccination alone does not prevent reactivation."
+  },
+  {
+   "id": "q_079c9d6e",
+   "topics": [
+    "Chronic Hepatitis C: Genotypes, Fibrosis Staging & DAA Therapy"
+   ],
+   "q": "A 52-year-old man with chronic hepatitis C genotype 1, no cirrhosis, and no prior treatment asks about therapy. Which regimen is most appropriate?",
+   "options": {
+    "A": "Glecaprevir-pibrentasvir for 8 weeks",
+    "B": "Sofosbuvir monotherapy for 12 weeks",
+    "C": "Entecavir for 12 months",
+    "D": "Peginterferon plus ribavirin for 48 weeks"
+   },
+   "correct": "A",
+   "explanation": "Pangenotypic DAAs such as glecaprevir-pibrentasvir (8 weeks) or sofosbuvir-velpatasvir (12 weeks) are standard for treatment-naive noncirrhotic patients. Interferon-based regimens are obsolete."
+  },
+  {
+   "id": "q_5d272c9a",
+   "topics": [
+    "Chronic Hepatitis C: Genotypes, Fibrosis Staging & DAA Therapy"
+   ],
+   "q": "A patient with chronic HCV has a FibroScan liver stiffness result consistent with F4 fibrosis. Which statement is most accurate regarding this finding after successful DAA therapy?",
+   "options": {
+    "A": "Variceal screening is no longer ever needed",
+    "B": "Fibrosis stage F4 excludes DAA therapy",
+    "C": "Hepatocellular carcinoma surveillance can stop after sustained virologic response",
+    "D": "Hepatocellular carcinoma surveillance should continue despite sustained virologic response"
+   },
+   "correct": "D",
+   "explanation": "Patients with cirrhosis remain at risk for HCC after SVR and need ongoing ultrasound surveillance every 6 months. F4 is cirrhosis and is not a contraindication to DAAs."
+  },
+  {
+   "id": "q_d2497fcc",
+   "topics": [
+    "Chronic Hepatitis C: Genotypes, Fibrosis Staging & DAA Therapy"
+   ],
+   "q": "A 38-year-old woman has a positive HCV antibody. What is the next best step in diagnosis?",
+   "options": {
+    "A": "Repeat HCV antibody in 6 months",
+    "B": "Liver biopsy",
+    "C": "HCV genotype only",
+    "D": "HCV RNA by PCR"
+   },
+   "correct": "D",
+   "explanation": "A positive antibody indicates exposure; HCV RNA PCR confirms current active infection. Genotyping and fibrosis staging follow once viremia is confirmed."
+  },
+  {
+   "id": "q_15040639",
+   "topics": [
+    "Alcoholic Liver Disease: Steatosis, Hepatitis (Maddrey Score) & Cirrhosis"
+   ],
+   "q": "A 46-year-old man with heavy alcohol use presents with jaundice and fever. Bilirubin is 14 mg/dL, AST 180 U/L, ALT 70 U/L, and PT is 8 seconds above control. Which finding best indicates severe disease for which corticosteroids may be considered?",
+   "options": {
+    "A": "Serum ferritin elevation",
+    "B": "Maddrey discriminant function of 32 or greater",
+    "C": "Presence of macrovesicular steatosis",
+    "D": "AST:ALT ratio less than 1"
+   },
+   "correct": "B",
+   "explanation": "A Maddrey discriminant function of 32 or higher (or MELD above 20) defines severe alcoholic hepatitis and is the threshold for considering prednisolone. The AST:ALT ratio in alcoholic hepatitis is typically greater than 2."
+  },
+  {
+   "id": "q_4c421749",
+   "topics": [
+    "Alcoholic Liver Disease: Steatosis, Hepatitis (Maddrey Score) & Cirrhosis"
+   ],
+   "q": "A 50-year-old man with severe alcoholic hepatitis receives prednisolone. Which of the following is the best test on day 7 to decide whether to continue therapy?",
+   "options": {
+    "A": "Child-Pugh class",
+    "B": "CA 19-9",
+    "C": "Lille score",
+    "D": "Serum ceruloplasmin"
+   },
+   "correct": "C",
+   "explanation": "The Lille score at day 7 assesses response; a score above 0.45 indicates nonresponse and therapy should be stopped. Child-Pugh does not guide steroid continuation."
+  },
+  {
+   "id": "q_c30d20a2",
+   "topics": [
+    "NAFLD/NASH: Scoring Systems (FIB-4, NFS) & Emerging Therapies"
+   ],
+   "q": "A 55-year-old man with type 2 diabetes and obesity has incidental hepatic steatosis. FIB-4 is calculated at 2.4. What is the best next step?",
+   "options": {
+    "A": "Liver biopsy immediately",
+    "B": "Reassure and discharge",
+    "C": "Start ursodeoxycholic acid",
+    "D": "Liver stiffness measurement (elastography)"
+   },
+   "correct": "D",
+   "explanation": "An indeterminate FIB-4 (1.3 to 2.67) calls for a second-line noninvasive test such as transient elastography or ELF. Low FIB-4 would allow reassurance, and biopsy is reserved for unclear or high-risk results."
+  },
+  {
+   "id": "q_6b0e512d",
+   "topics": [
+    "NAFLD/NASH: Scoring Systems (FIB-4, NFS) & Emerging Therapies"
+   ],
+   "q": "A 49-year-old woman with biopsy-proven NASH and F2 fibrosis has type 2 diabetes and obesity. Which of the following is an approved therapy for noncirrhotic NASH with moderate to advanced fibrosis?",
+   "options": {
+    "A": "Resmetirom",
+    "B": "Metformin",
+    "C": "Obeticholic acid for NASH",
+    "D": "Vitamin C"
+   },
+   "correct": "A",
+   "explanation": "Resmetirom, a thyroid hormone receptor beta agonist, is approved for noncirrhotic NASH with F2 to F3 fibrosis. Metformin does not improve histology in NASH."
+  },
+  {
+   "id": "q_c0ef11ae",
+   "topics": [
+    "Autoimmune Hepatitis: Type I vs II, ANA/ASMA & Steroid Response"
+   ],
+   "q": "A 30-year-old woman has fatigue, ALT 600 U/L, elevated IgG, ANA positive, and anti-smooth muscle antibody positive. Liver biopsy shows interface hepatitis with plasma cells. What is the most likely diagnosis?",
+   "options": {
+    "A": "Chronic hepatitis B",
+    "B": "Autoimmune hepatitis type 1",
+    "C": "Primary biliary cholangitis",
+    "D": "Wilson's disease"
+   },
+   "correct": "B",
+   "explanation": "ANA and ASMA positivity with hypergammaglobulinemia and interface hepatitis with plasma cells is classic for type 1 AIH. PBC would show AMA and cholestatic enzymes."
+  },
+  {
+   "id": "q_1004c19b",
+   "topics": [
+    "Autoimmune Hepatitis: Type I vs II, ANA/ASMA & Steroid Response"
+   ],
+   "q": "A 9-year-old girl has hepatitis with positive anti-LKM1 antibodies and elevated IgG. Which autoimmune hepatitis type is this, and what feature is typical?",
+   "options": {
+    "A": "Type 2; typically in children and may be more severe",
+    "B": "Type 1; ANA and ASMA positive",
+    "C": "Type 2; typically in elderly men",
+    "D": "Type 1; AMA positive"
+   },
+   "correct": "A",
+   "explanation": "Anti-LKM1 defines type 2 AIH, which occurs mainly in children and young women and is often more aggressive with less steroid responsiveness. Type 1 has ANA and ASMA."
+  },
+  {
+   "id": "q_4e033e16",
+   "topics": [
+    "Autoimmune Hepatitis: Type I vs II, ANA/ASMA & Steroid Response"
+   ],
+   "q": "A woman with autoimmune hepatitis is started on treatment with prednisone. Which regimen is the standard maintenance steroid-sparing agent after induction?",
+   "options": {
+    "A": "Azathioprine",
+    "B": "Methotrexate",
+    "C": "Ursodeoxycholic acid",
+    "D": "Cyclophosphamide"
+   },
+   "correct": "A",
+   "explanation": "Prednisone induction followed by azathioprine maintenance is standard to allow steroid taper. Ursodeoxycholic acid is not adequate for AIH."
+  },
+  {
+   "id": "q_f132e817",
+   "topics": [
+    "Primary Biliary Cholangitis (PBC): AMA, Itching & Ursodeoxycholic Acid"
+   ],
+   "q": "A 48-year-old woman has pruritus, fatigue, alkaline phosphatase 5 times normal, and normal biliary imaging. Which antibody is most specific for the likely diagnosis?",
+   "options": {
+    "A": "Anti-smooth muscle antibody",
+    "B": "Anti-dsDNA",
+    "C": "Anti-mitochondrial antibody",
+    "D": "Anti-LKM1"
+   },
+   "correct": "C",
+   "explanation": "Anti-mitochondrial antibody (AMA, against the E2 subunit of pyruvate dehydrogenase) is found in more than 90% of PBC. ASMA is associated with autoimmune hepatitis."
+  },
+  {
+   "id": "q_3f6f8b01",
+   "topics": [
+    "Primary Biliary Cholangitis (PBC): AMA, Itching & Ursodeoxycholic Acid"
+   ],
+   "q": "A 52-year-old woman with newly diagnosed PBC has elevated alkaline phosphatase. Which is the first-line therapy?",
+   "options": {
+    "A": "Ursodeoxycholic acid",
+    "B": "Cholestyramine",
+    "C": "Rifampin",
+    "D": "Prednisone"
+   },
+   "correct": "A",
+   "explanation": "Ursodeoxycholic acid is first-line and improves transplant-free survival. Cholestyramine is for pruritus, not disease-modifying."
+  },
+  {
+   "id": "q_ebf40881",
+   "topics": [
+    "Primary Biliary Cholangitis (PBC): AMA, Itching & Ursodeoxycholic Acid"
+   ],
+   "q": "A 55-year-old woman with PBC on ursodeoxycholic acid has persistent severe itching. Which is the first-line agent for pruritus?",
+   "options": {
+    "A": "Cholestyramine",
+    "B": "Prednisone",
+    "C": "Naltrexone",
+    "D": "Loratadine"
+   },
+   "correct": "A",
+   "explanation": "Bile acid sequestrants such as cholestyramine are first-line for cholestatic pruritus, with rifampin and naltrexone as later options. Antihistamines are generally ineffective."
+  },
+  {
+   "id": "q_0f14f6eb",
+   "topics": [
+    "Primary Sclerosing Cholangitis (PSC): MRCP, Dominant Stricture & Cholangiocarcinoma"
+   ],
+   "q": "A 32-year-old man with ulcerative colitis has pruritus and elevated alkaline phosphatase. MRCP shows multifocal strictures and dilatations of intra- and extrahepatic bile ducts. What is the most likely diagnosis?",
+   "options": {
+    "A": "Primary biliary cholangitis",
+    "B": "IgG4-related cholangitis",
+    "C": "Choledocholithiasis",
+    "D": "Primary sclerosing cholangitis"
+   },
+   "correct": "D",
+   "explanation": "Beaded multifocal biliary strictures in a patient with IBD indicate PSC. PBC affects small intrahepatic ducts and has positive AMA with normal imaging."
+  },
+  {
+   "id": "q_d8892a92",
+   "topics": [
+    "Primary Sclerosing Cholangitis (PSC): MRCP, Dominant Stricture & Cholangiocarcinoma"
+   ],
+   "q": "A patient with long-standing PSC develops weight loss, worsening jaundice, and a new dominant stricture with a CA 19-9 of 400 U/mL. Which complication is most concerning?",
+   "options": {
+    "A": "Hepatocellular carcinoma",
+    "B": "Pancreatic pseudocyst",
+    "C": "Cholangiocarcinoma",
+    "D": "Gallbladder polyp"
+   },
+   "correct": "C",
+   "explanation": "PSC carries a markedly increased risk of cholangiocarcinoma, and a new dominant stricture with rising CA 19-9 should prompt brush cytology and further evaluation."
+  },
+  {
+   "id": "q_3871c7b6",
+   "topics": [
+    "Wilson's Disease: Kayser-Fleischer Rings & D-Penicillamine"
+   ],
+   "q": "A 17-year-old boy has tremor, dysarthria, and cirrhosis. Slit-lamp examination reveals golden-brown corneal rings. Which laboratory finding is expected?",
+   "options": {
+    "A": "Low alpha-1 antitrypsin level",
+    "B": "Elevated serum ferritin and transferrin saturation",
+    "C": "Elevated serum ceruloplasmin",
+    "D": "Low serum ceruloplasmin and increased 24-hour urinary copper"
+   },
+   "correct": "D",
+   "explanation": "Wilson's disease features low ceruloplasmin and high urinary copper excretion with Kayser-Fleischer rings. Elevated ferritin and transferrin saturation suggest hemochromatosis."
+  },
+  {
+   "id": "q_e7e04dfd",
+   "topics": [
+    "Wilson's Disease: Kayser-Fleischer Rings & D-Penicillamine"
+   ],
+   "q": "A 22-year-old with Wilson's disease is started on therapy. Which drug acts by chelating copper and increasing urinary excretion?",
+   "options": {
+    "A": "Cholestyramine",
+    "B": "Zinc acetate",
+    "C": "D-penicillamine",
+    "D": "Deferoxamine"
+   },
+   "correct": "C",
+   "explanation": "D-penicillamine (and trientine) chelates copper and promotes urinary excretion. Zinc blocks intestinal copper absorption instead."
+  },
+  {
+   "id": "q_74e6b276",
+   "topics": [
+    "Wilson's Disease: Kayser-Fleischer Rings & D-Penicillamine"
+   ],
+   "q": "A patient on D-penicillamine for Wilson's disease develops proteinuria and a positive ANA-associated rash. Which alternative is appropriate?",
+   "options": {
+    "A": "Phlebotomy",
+    "B": "Iron chelation with deferasirox",
+    "C": "Observation",
+    "D": "Trientine"
+   },
+   "correct": "D",
+   "explanation": "Trientine is an alternative chelator with fewer adverse effects such as nephrotic syndrome and lupus-like reactions. Phlebotomy is for iron overload."
+  },
+  {
+   "id": "q_e7f274f6",
+   "topics": [
+    "Hereditary Hemochromatosis: HFE Mutation, Ferritin & Phlebotomy"
+   ],
+   "q": "A 45-year-old man has fatigue, arthralgia of the second and third MCP joints, bronze skin, and diabetes. Which genetic mutation is most commonly responsible?",
+   "options": {
+    "A": "HFE C282Y homozygosity",
+    "B": "CFTR",
+    "C": "SERPINA1",
+    "D": "ATP7B"
+   },
+   "correct": "A",
+   "explanation": "Hereditary hemochromatosis is usually due to homozygous C282Y mutation of HFE. ATP7B causes Wilson's disease and SERPINA1 causes alpha-1 antitrypsin deficiency."
+  },
+  {
+   "id": "q_6cb71f3e",
+   "topics": [
+    "Hereditary Hemochromatosis: HFE Mutation, Ferritin & Phlebotomy"
+   ],
+   "q": "A 50-year-old asymptomatic man has transferrin saturation of 62%, ferritin of 1,200 ng/mL, and C282Y homozygosity. What is the most appropriate treatment?",
+   "options": {
+    "A": "Deferoxamine infusion",
+    "B": "Therapeutic phlebotomy",
+    "C": "Liver transplantation",
+    "D": "D-penicillamine"
+   },
+   "correct": "B",
+   "explanation": "Phlebotomy is first-line treatment for hemochromatosis to deplete iron stores. Chelation is reserved for patients who cannot undergo phlebotomy."
+  },
+  {
+   "id": "q_0243fa11",
+   "topics": [
+    "Hereditary Hemochromatosis: HFE Mutation, Ferritin & Phlebotomy"
+   ],
+   "q": "Which malignancy has the highest increased risk in patients with hemochromatosis and cirrhosis?",
+   "options": {
+    "A": "Cholangiocarcinoma",
+    "B": "Pancreatic adenocarcinoma",
+    "C": "Colon cancer",
+    "D": "Hepatocellular carcinoma"
+   },
+   "correct": "D",
+   "explanation": "Cirrhosis due to hemochromatosis carries a markedly increased risk of hepatocellular carcinoma, warranting 6-monthly ultrasound surveillance."
+  },
+  {
+   "id": "q_129cdc2d",
+   "topics": [
+    "Alpha-1 Antitrypsin Deficiency: PiZZ & Liver/Lung Manifestations"
+   ],
+   "q": "A 35-year-old nonsmoking man has early-onset basilar-predominant panacinar emphysema. Which finding is expected?",
+   "options": {
+    "A": "Low serum alpha-1 antitrypsin",
+    "B": "Elevated sweat chloride",
+    "C": "Positive AMA",
+    "D": "Low ceruloplasmin"
+   },
+   "correct": "A",
+   "explanation": "Alpha-1 antitrypsin deficiency causes panacinar emphysema in the lower lobes due to unopposed neutrophil elastase. Elevated sweat chloride suggests cystic fibrosis."
+  },
+  {
+   "id": "q_fdc00fa5",
+   "topics": [
+    "Alpha-1 Antitrypsin Deficiency: PiZZ & Liver/Lung Manifestations"
+   ],
+   "q": "Liver biopsy in a patient with alpha-1 antitrypsin deficiency would show which finding?",
+   "options": {
+    "A": "Mallory-Denk bodies with neutrophils",
+    "B": "Copper deposition on rhodanine stain",
+    "C": "Interface hepatitis with plasma cells",
+    "D": "PAS-positive, diastase-resistant globules in hepatocytes"
+   },
+   "correct": "D",
+   "explanation": "The PiZZ misfolded protein accumulates in the ER of hepatocytes as PAS-positive, diastase-resistant globules. Mallory bodies suggest alcohol."
+  },
+  {
+   "id": "q_43369fab",
+   "topics": [
+    "Alpha-1 Antitrypsin Deficiency: PiZZ & Liver/Lung Manifestations"
+   ],
+   "q": "A patient with PiZZ alpha-1 antitrypsin deficiency and emphysema with low FEV1 is considered for specific therapy. Which is appropriate?",
+   "options": {
+    "A": "Oral zinc",
+    "B": "Penicillamine",
+    "C": "Ursodeoxycholic acid",
+    "D": "Intravenous alpha-1 antitrypsin augmentation therapy"
+   },
+   "correct": "D",
+   "explanation": "IV augmentation therapy is indicated for emphysema with documented deficiency. It does not treat the liver disease."
+  },
+  {
+   "id": "q_31778221",
+   "topics": [
+    "Cirrhosis Complications: Ascites, SBP, HRS, HE & Portal Hypertension"
+   ],
+   "q": "A 58-year-old man with cirrhosis has fever, abdominal pain, and ascitic fluid with 400 neutrophils per microliter. What is the best treatment?",
+   "options": {
+    "A": "Intravenous cefotaxime with albumin",
+    "B": "Oral lactulose",
+    "C": "Large-volume paracentesis only",
+    "D": "Propranolol"
+   },
+   "correct": "A",
+   "explanation": "Spontaneous bacterial peritonitis (PMN of 250 or more) is treated with a third-generation cephalosporin plus IV albumin to reduce hepatorenal syndrome. Lactulose treats encephalopathy."
+  },
+  {
+   "id": "q_bfac4e6d",
+   "topics": [
+    "Cirrhosis Complications: Ascites, SBP, HRS, HE & Portal Hypertension"
+   ],
+   "q": "A patient with cirrhosis and ascites develops rising creatinine without proteinuria, bland urine sediment, low urine sodium, and no response to volume expansion. What is the diagnosis?",
+   "options": {
+    "A": "Glomerulonephritis",
+    "B": "Acute tubular necrosis",
+    "C": "Prerenal azotemia from vomiting",
+    "D": "Hepatorenal syndrome"
+   },
+   "correct": "D",
+   "explanation": "Hepatorenal syndrome is functional kidney failure with low urine sodium and bland sediment that does not improve with volume expansion. Terlipressin or norepinephrine with albumin is used."
+  },
+  {
+   "id": "q_d898e8ac",
+   "topics": [
+    "Cirrhosis Complications: Ascites, SBP, HRS, HE & Portal Hypertension"
+   ],
+   "q": "A patient with cirrhosis has confusion and asterixis. Which therapy is first-line?",
+   "options": {
+    "A": "Protein restriction",
+    "B": "Lactulose",
+    "C": "Neomycin alone",
+    "D": "Flumazenil"
+   },
+   "correct": "B",
+   "explanation": "Lactulose is first-line for hepatic encephalopathy, with rifaximin added for recurrence. Protein restriction is not recommended."
+  },
+  {
+   "id": "q_4691ef48",
+   "topics": [
+    "Hepatocellular Carcinoma: Surveillance, BCLC Staging & Locoregional Therapy"
+   ],
+   "q": "Which patient should undergo ultrasound surveillance for HCC every 6 months?",
+   "options": {
+    "A": "A 40-year-old with simple hepatic steatosis",
+    "B": "A 55-year-old with compensated cirrhosis from hepatitis C",
+    "C": "A 60-year-old with gallstones",
+    "D": "A 30-year-old with a hepatic hemangioma"
+   },
+   "correct": "B",
+   "explanation": "Patients with cirrhosis are recommended ultrasound surveillance (with or without AFP) every 6 months. Noncirrhotic steatosis alone does not require it."
+  },
+  {
+   "id": "q_9324cf6d",
+   "topics": [
+    "Hepatocellular Carcinoma: Surveillance, BCLC Staging & Locoregional Therapy"
+   ],
+   "q": "A 62-year-old with cirrhosis has a single 2.5 cm hepatic lesion with arterial enhancement and washout on multiphase CT. What is the diagnosis?",
+   "options": {
+    "A": "Focal nodular hyperplasia",
+    "B": "Hepatic abscess",
+    "C": "Hemangioma",
+    "D": "Hepatocellular carcinoma"
+   },
+   "correct": "D",
+   "explanation": "Arterial phase hyperenhancement with washout in a cirrhotic liver is diagnostic of HCC (LI-RADS 5) without biopsy. Hemangioma shows peripheral nodular enhancement."
+  },
+  {
+   "id": "q_d2c58acb",
+   "topics": [
+    "Hepatocellular Carcinoma: Surveillance, BCLC Staging & Locoregional Therapy"
+   ],
+   "q": "A patient with cirrhosis, Child-Pugh A, and a single 3 cm HCC is not a surgical candidate. Which therapy is appropriate?",
+   "options": {
+    "A": "Observation",
+    "B": "Radiofrequency or microwave ablation",
+    "C": "Sorafenib only",
+    "D": "Whipple procedure"
+   },
+   "correct": "B",
+   "explanation": "Very early or early HCC is treatable with ablation or resection, or transplantation. Systemic therapy is for advanced disease."
+  },
+  {
+   "id": "q_4e578514",
+   "topics": [
+    "Cholangiocarcinoma: Intrahepatic, Perihilar (Klatskin) & Distal"
+   ],
+   "q": "A 65-year-old man has painless jaundice and a hilar mass at the confluence of the right and left hepatic ducts. What is this tumor called?",
+   "options": {
+    "A": "Courvoisier tumor",
+    "B": "Klatskin tumor",
+    "C": "Ampullary carcinoma",
+    "D": "Intrahepatic cholangiocarcinoma"
+   },
+   "correct": "B",
+   "explanation": "A perihilar cholangiocarcinoma at the confluence of the hepatic ducts is known as a Klatskin tumor. Courvoisier sign refers to a palpable nontender gallbladder from distal obstruction."
+  },
+  {
+   "id": "q_ea8fdb7e",
+   "topics": [
+    "Cholangiocarcinoma: Intrahepatic, Perihilar (Klatskin) & Distal"
+   ],
+   "q": "Which is a risk factor for cholangiocarcinoma?",
+   "options": {
+    "A": "Hemochromatosis",
+    "B": "Alpha-1 antitrypsin carrier state",
+    "C": "Primary sclerosing cholangitis",
+    "D": "Primary biliary cholangitis"
+   },
+   "correct": "C",
+   "explanation": "PSC, liver flukes (Opisthorchis, Clonorchis), and choledochal cysts are major risk factors for cholangiocarcinoma."
+  },
+  {
+   "id": "q_7d202bee",
+   "topics": [
+    "Cholangiocarcinoma: Intrahepatic, Perihilar (Klatskin) & Distal"
+   ],
+   "q": "A 70-year-old man has painless jaundice, a palpable nontender gallbladder, and dilated common bile duct and pancreatic duct. What is the likely location of the tumor?",
+   "options": {
+    "A": "Cystic duct only",
+    "B": "Intrahepatic ducts",
+    "C": "Distal common bile duct or ampulla",
+    "D": "Perihilar duct"
+   },
+   "correct": "C",
+   "explanation": "A distal obstruction leads to gallbladder distension (Courvoisier sign) with dilated biliary and pancreatic ducts. Perihilar tumors do not dilate the gallbladder."
+  },
+  {
+   "id": "q_31577d1b",
+   "topics": [
+    "ERCP: Indications, Technique & Complications"
+   ],
+   "q": "A 40-year-old woman has fever, jaundice, and right upper quadrant pain with hypotension and confusion. Ultrasound shows a dilated common bile duct. What is the best next step?",
+   "options": {
+    "A": "Observation",
+    "B": "Elective cholecystectomy",
+    "C": "Outpatient MRCP",
+    "D": "Urgent ERCP with biliary decompression"
+   },
+   "correct": "D",
+   "explanation": "This is suppurative cholangitis (Reynolds pentad) requiring antibiotics and urgent biliary drainage by ERCP."
+  },
+  {
+   "id": "q_b2ecb35f",
+   "topics": [
+    "ERCP: Indications, Technique & Complications"
+   ],
+   "q": "The most common complication of ERCP is:",
+   "options": {
+    "A": "Bleeding",
+    "B": "Post-ERCP pancreatitis",
+    "C": "Cholangitis",
+    "D": "Perforation"
+   },
+   "correct": "B",
+   "explanation": "Post-ERCP pancreatitis is the most common complication, reduced by rectal indomethacin and pancreatic stent placement in high-risk patients."
+  },
+  {
+   "id": "q_c0c90673",
+   "topics": [
+    "ERCP: Indications, Technique & Complications"
+   ],
+   "q": "Which measure reduces the risk of post-ERCP pancreatitis in a high-risk patient?",
+   "options": {
+    "A": "Intravenous heparin",
+    "B": "Fasting for 48 hours",
+    "C": "Oral antacids",
+    "D": "Rectal indomethacin"
+   },
+   "correct": "D",
+   "explanation": "Rectal NSAIDs (indomethacin or diclofenac) and aggressive hydration with lactated Ringer's reduce post-ERCP pancreatitis."
+  },
+  {
+   "id": "q_64312c60",
+   "topics": [
+    "EUS: Pancreatobiliary Staging & FNA"
+   ],
+   "q": "A 62-year-old man has a 2 cm pancreatic head mass seen on CT. Which test provides tissue diagnosis with the lowest risk of tumor seeding?",
+   "options": {
+    "A": "EUS-guided fine-needle aspiration",
+    "B": "Laparotomy biopsy",
+    "C": "Percutaneous CT-guided biopsy",
+    "D": "Serum CA 19-9"
+   },
+   "correct": "A",
+   "explanation": "EUS-FNA or FNB has lower seeding risk than percutaneous biopsy and is the preferred method of tissue sampling for pancreatic masses."
+  },
+  {
+   "id": "q_c077015d",
+   "topics": [
+    "EUS: Pancreatobiliary Staging & FNA"
+   ],
+   "q": "EUS is most useful for local staging of which of the following?",
+   "options": {
+    "A": "Colonic polyp",
+    "B": "Hepatic hemangioma",
+    "C": "Gastric volvulus",
+    "D": "Pancreatic cancer T and N staging"
+   },
+   "correct": "D",
+   "explanation": "EUS gives high-resolution T and N staging of pancreatobiliary and esophageal tumors and enables FNA of nodes."
+  },
+  {
+   "id": "q_7be0aff3",
+   "topics": [
+    "EUS: Pancreatobiliary Staging & FNA"
+   ],
+   "q": "A patient has a pancreatic cystic lesion with mucin-rich fluid, high CEA and low amylase. What is the most likely diagnosis?",
+   "options": {
+    "A": "Serous cystadenoma",
+    "B": "Pseudocyst",
+    "C": "Mucinous cystic neoplasm",
+    "D": "Acute necrotic collection"
+   },
+   "correct": "C",
+   "explanation": "High CEA with low amylase suggests a mucinous neoplasm. Pseudocysts have high amylase and low CEA, and serous cystadenomas have low CEA."
+  },
+  {
+   "id": "q_cc30e883",
+   "topics": [
+    "Colonoscopy: Quality Indicators, Polypectomy & Complications"
+   ],
+   "q": "A 62-year-old man undergoes colonoscopy. Which is the generally recommended minimum adenoma detection rate for overall screening?",
+   "options": {
+    "A": "At least 25 percent",
+    "B": "At least 5 percent",
+    "C": "At least 75 percent",
+    "D": "At least 50 percent"
+   },
+   "correct": "A",
+   "explanation": "Adenoma detection rate benchmark is at least 25 percent overall (30 percent men, 20 percent women), and a higher ADR is associated with lower interval cancer."
+  },
+  {
+   "id": "q_b8aa4f27",
+   "topics": [
+    "Paracentesis: Diagnostic & Therapeutic, Cell Count Interpretation"
+   ],
+   "q": "A 55-year-old with cirrhosis and ascites has ascitic fluid with a PMN count of 300 per microliter and positive culture. Which diagnosis is correct?",
+   "options": {
+    "A": "Malignant ascites",
+    "B": "Secondary bacterial peritonitis",
+    "C": "Culture-negative neutrocytic ascites",
+    "D": "Spontaneous bacterial peritonitis"
+   },
+   "correct": "D",
+   "explanation": "PMN of 250 or more with a positive culture and a single organism defines SBP."
+  },
+  {
+   "id": "q_55e9b01c",
+   "topics": [
+    "Paracentesis: Diagnostic & Therapeutic, Cell Count Interpretation"
+   ],
+   "q": "A patient with cirrhosis undergoes large-volume paracentesis of 7 liters. What should be given to prevent post-paracentesis circulatory dysfunction?",
+   "options": {
+    "A": "Normal saline bolus",
+    "B": "IV albumin",
+    "C": "Octreotide",
+    "D": "Furosemide"
+   },
+   "correct": "B",
+   "explanation": "For paracentesis over 5 liters, give albumin (6-8 g per liter removed) to prevent circulatory dysfunction and renal injury."
+  },
+  {
+   "id": "q_6c7f618b",
+   "topics": [
+    "Paracentesis: Diagnostic & Therapeutic, Cell Count Interpretation"
+   ],
+   "q": "The serum-ascites albumin gradient is 1.8 g/dL. Which is the most likely cause?",
+   "options": {
+    "A": "Peritoneal carcinomatosis",
+    "B": "Tuberculous peritonitis",
+    "C": "Nephrotic syndrome",
+    "D": "Portal hypertension from cirrhosis"
+   },
+   "correct": "D",
+   "explanation": "SAAG of 1.1 or more indicates portal hypertension (cirrhosis, heart failure), while peritoneal carcinomatosis, TB, and nephrotic syndrome give low SAAG."
+  }
+ ]
+}

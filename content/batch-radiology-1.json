@@ -1,0 +1,587 @@
+[
+ {
+  "specialty": "Radiology",
+  "topic": "Radiographic Physics: X-ray Production & Image Formation",
+  "q": "Which interaction between x-ray photons and tissue is mainly responsible for the differences in radiographic contrast between bone and soft tissue at diagnostic energies?",
+  "options": {
+   "A": "Photoelectric absorption",
+   "B": "Compton scattering",
+   "C": "Coherent (Rayleigh) scattering",
+   "D": "Pair production"
+  },
+  "correct": "A",
+  "explanation": "Photoelectric absorption varies roughly with Z cubed, so calcium-rich bone absorbs far more than soft tissue. Compton scatter is largely independent of atomic number and degrades image quality rather than creating contrast. Pair production requires photon energies far above diagnostic range."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Radiographic Physics: X-ray Production & Image Formation",
+  "q": "In a conventional x-ray tube, approximately what happens to most of the electron kinetic energy striking the anode?",
+  "options": {
+   "A": "It is converted to characteristic x-rays",
+   "B": "It is converted to bremsstrahlung x-rays",
+   "C": "It is converted to heat",
+   "D": "It is emitted as visible light"
+  },
+  "correct": "C",
+  "explanation": "Only about 1% of the energy becomes x-rays (mostly bremsstrahlung); roughly 99% is dissipated as heat, which is why anodes use tungsten and rotate. Characteristic x-rays form a small fraction of the output."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Radiographic Physics: X-ray Production & Image Formation",
+  "q": "A technologist increases the tube potential (kVp) for a chest radiograph while keeping other factors constant. Which change in the image is expected?",
+  "options": {
+   "A": "Greater subject contrast with less penetration",
+   "B": "Greater beam penetration with lower subject contrast",
+   "C": "Increased geometric blur",
+   "D": "Increased image noise due to fewer photons reaching the detector"
+  },
+  "correct": "B",
+  "explanation": "Higher kVp produces higher-energy photons that penetrate more and are attenuated less differentially, lowering subject contrast (a longer gray scale). It does not change geometric blur, which depends on focal spot size and distances."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Radiation Safety, Dose Units & ALARA Principle",
+  "q": "Which unit is used to express effective dose, accounting for tissue radiosensitivity, to estimate stochastic risk from a CT examination?",
+  "options": {
+   "A": "Sievert (Sv)",
+   "B": "Gray (Gy)",
+   "C": "Becquerel (Bq)",
+   "D": "Coulomb per kilogram (C/kg)"
+  },
+  "correct": "A",
+  "explanation": "Effective dose is expressed in sieverts because it applies radiation and tissue weighting factors. Gray measures absorbed energy per kilogram, becquerel measures radioactive decay rate, and C/kg measures exposure in air."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Radiation Safety, Dose Units & ALARA Principle",
+  "q": "A nurse stands 1 meter from a mobile radiograph source during exposures. She moves to 2 meters from the source. By what factor does her exposure change, according to the inverse square law?",
+  "options": {
+   "A": "It decreases to one half",
+   "B": "It decreases to one eighth",
+   "C": "It decreases to one quarter",
+   "D": "It remains unchanged because scatter dominates"
+  },
+  "correct": "C",
+  "explanation": "Intensity is inversely proportional to the square of distance, so doubling distance reduces exposure to one quarter. Distance is one of the core ALARA principles along with time and shielding."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Radiation Safety, Dose Units & ALARA Principle",
+  "q": "Which of the following radiation effects is classified as stochastic?",
+  "options": {
+   "A": "Cataract formation",
+   "B": "Skin erythema",
+   "C": "Acute radiation syndrome",
+   "D": "Radiation-induced carcinogenesis"
+  },
+  "correct": "D",
+  "explanation": "Stochastic effects, such as cancer and heritable changes, have probability that rises with dose and no threshold. Cataracts, erythema, and acute radiation syndrome are deterministic effects with a threshold dose and severity that increases with dose."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Contrast Agents: Types, Indications & Adverse Reactions",
+  "q": "A 45-year-old woman had hives, wheezing, and hypotension after IV iodinated contrast two years ago. She now needs contrast-enhanced CT and no alternative study is adequate. Which is the most appropriate approach?",
+  "options": {
+   "A": "Premedication with a corticosteroid and an H1 antihistamine, with a different contrast agent if possible",
+   "B": "No precautions, since shellfish allergy is not involved",
+   "C": "Prophylactic IV epinephrine before injection",
+   "D": "Switch to gadolinium-based contrast for the CT"
+  },
+  "correct": "A",
+  "explanation": "A prior significant reaction raises the risk of recurrence, and premedication with steroid plus antihistamine (and a different agent) reduces it. Gadolinium is not a substitute for CT iodinated contrast, and prophylactic epinephrine is not standard."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Contrast Agents: Types, Indications & Adverse Reactions",
+  "q": "A 62-year-old man with eGFR of 20 mL/min/1.73 m2 undergoes MRI with an older linear gadolinium agent. Weeks later he develops thickened, tight skin of the extremities with joint contractures. What is the most likely diagnosis?",
+  "options": {
+   "A": "Contrast-induced nephropathy",
+   "B": "Nephrogenic systemic fibrosis",
+   "C": "Systemic sclerosis",
+   "D": "Scleromyxedema from iodinated contrast"
+  },
+  "correct": "B",
+  "explanation": "Nephrogenic systemic fibrosis follows gadolinium exposure in severe renal impairment, especially with linear agents. Contrast nephropathy relates to iodinated contrast and causes a rise in creatinine, not skin fibrosis."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Contrast Agents: Types, Indications & Adverse Reactions",
+  "q": "A 58-year-old man has fever and chest pain 2 days after esophagectomy, and an anastomotic leak is suspected. Which contrast agent is most appropriate for a fluoroscopic esophagram?",
+  "options": {
+   "A": "Barium sulfate suspension",
+   "B": "Gadolinium solution",
+   "C": "Water-soluble iodinated contrast",
+   "D": "Air only"
+  },
+  "correct": "C",
+  "explanation": "Water-soluble agents are used first when perforation or leak is suspected because barium leaking into the mediastinum or peritoneum causes severe inflammation and fibrosis. Gadolinium is not used for fluoroscopy."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray Interpretation: Normal Anatomy & Systematic Approach",
+  "q": "On a PA chest radiograph, which finding indicates adequate inspiration?",
+  "options": {
+   "A": "About 9 to 10 posterior ribs visible above the diaphragm",
+   "B": "Only 5 posterior ribs visible above the diaphragm",
+   "C": "Clavicular heads projected well above the vertebral spinous processes",
+   "D": "Visible lung markings only at the apices"
+  },
+  "correct": "A",
+  "explanation": "A good inspiratory effort shows roughly 9 to 10 posterior ribs (or 6 anterior ribs) above the diaphragm. Poor inspiration crowds vessels and falsely suggests cardiomegaly or basilar disease."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray Interpretation: Normal Anatomy & Systematic Approach",
+  "q": "A portable supine AP chest radiograph in an ICU patient shows a cardiothoracic ratio of 0.58, but the same patient had a ratio of 0.48 on a prior PA film. What best explains this?",
+  "options": {
+   "A": "New dilated cardiomyopathy",
+   "B": "Magnification of the heart because it lies farther from the detector on an AP projection",
+   "C": "Decreased inspiratory effort alone",
+   "D": "Pectus excavatum compressing the heart"
+  },
+  "correct": "B",
+  "explanation": "On AP films the anterior heart is farther from the detector and is magnified, so cardiac size is overestimated. Cardiothoracic ratio should be judged on PA views."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray Interpretation: Normal Anatomy & Systematic Approach",
+  "q": "A 65-year-old has cough and fever. The PA chest radiograph shows an opacity in the right mid-zone with loss of the right heart border. Which lobe is involved?",
+  "options": {
+   "A": "Right lower lobe",
+   "B": "Right upper lobe",
+   "C": "Right middle lobe",
+   "D": "Left lingula"
+  },
+  "correct": "C",
+  "explanation": "The silhouette sign: the right heart border contacts the right middle lobe, so consolidation there obscures it. Right lower lobe disease obscures the hemidiaphragm instead, and lingular disease obscures the left heart border."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Pneumonia Patterns \u2014 Lobar, Interstitial & Airspace",
+  "q": "A 30-year-old man has 2 days of fever, pleuritic chest pain, and productive rusty sputum. Chest radiograph shows dense homogeneous consolidation of the right upper lobe with air bronchograms. What is the most likely causative organism?",
+  "options": {
+   "A": "Mycoplasma pneumoniae",
+   "B": "Streptococcus pneumoniae",
+   "C": "Pneumocystis jirovecii",
+   "D": "Cytomegalovirus"
+  },
+  "correct": "B",
+  "explanation": "Lobar consolidation with air bronchograms and rusty sputum is classic for pneumococcal pneumonia. Mycoplasma and viral pneumonias typically show interstitial or patchy patterns, and Pneumocystis causes diffuse bilateral disease."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Pneumonia Patterns \u2014 Lobar, Interstitial & Airspace",
+  "q": "A 35-year-old man with HIV and CD4 count of 40/uL has 3 weeks of dry cough and exertional dyspnea. Radiograph shows bilateral diffuse perihilar interstitial opacities, and LDH is elevated. What is the most appropriate treatment?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Fluconazole",
+   "C": "Ganciclovir",
+   "D": "Trimethoprim-sulfamethoxazole"
+  },
+  "correct": "D",
+  "explanation": "The presentation is consistent with Pneumocystis pneumonia, for which TMP-SMX is first-line (with adjunctive steroids if hypoxemic). Azithromycin targets atypical bacteria or MAC prophylaxis, fluconazole targets Cryptococcus, and ganciclovir targets CMV."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Pleural Effusion, Pneumothorax & Mediastinal Shifts",
+  "q": "An upright PA chest radiograph shows blunting of the right costophrenic angle in a patient with heart failure. Which additional study best confirms free-flowing pleural fluid in a simple, rapid manner?",
+  "options": {
+   "A": "Lateral decubitus radiograph",
+   "B": "Expiratory chest radiograph",
+   "C": "Apical lordotic view",
+   "D": "Repeat PA radiograph in full inspiration"
+  },
+  "correct": "A",
+  "explanation": "Fluid layers along the dependent pleura on a decubitus view if it is free-flowing (as little as ~50 mL). An expiratory film is used for pneumothorax, and a lordotic view for apical lesions."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Pleural Effusion, Pneumothorax & Mediastinal Shifts",
+  "q": "A 25-year-old man in a motor vehicle collision has severe dyspnea, BP 70/40 mm Hg, distended neck veins, absent breath sounds on the left, and tracheal deviation to the right. What is the next best step?",
+  "options": {
+   "A": "Chest radiograph to confirm the diagnosis",
+   "B": "Immediate needle decompression of the left chest",
+   "C": "CT chest with contrast",
+   "D": "Pericardiocentesis"
+  },
+  "correct": "B",
+  "explanation": "This is tension pneumothorax, a clinical diagnosis requiring immediate decompression followed by chest tube, without waiting for imaging. Radiographic findings would show mediastinal shift away from the affected side."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Pleural Effusion, Pneumothorax & Mediastinal Shifts",
+  "q": "A radiograph shows complete opacification of the left hemithorax with the trachea and mediastinum shifted toward the opacified side. What is the most likely cause?",
+  "options": {
+   "A": "Massive left pleural effusion",
+   "B": "Left tension pneumothorax",
+   "C": "Left lung collapse from mainstem bronchial obstruction",
+   "D": "Left diaphragmatic hernia with bowel herniation"
+  },
+  "correct": "C",
+  "explanation": "Volume loss (collapse) pulls the mediastinum toward the opaque hemithorax. Massive effusion, tension pneumothorax, and large space-occupying herniated bowel push the mediastinum away."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Cardiomegaly, Pulmonary Vascular Congestion",
+  "q": "A 68-year-old man with orthopnea has a PA chest radiograph showing maximal cardiac width of 17 cm and internal thoracic diameter of 30 cm. How should this be interpreted?",
+  "options": {
+   "A": "Normal, since the ratio is below 0.6",
+   "B": "Normal heart size, with a ratio under 0.5",
+   "C": "Indeterminate, because the ratio cannot be used on PA films",
+   "D": "Cardiomegaly, since the cardiothoracic ratio is about 0.57"
+  },
+  "correct": "D",
+  "explanation": "The cardiothoracic ratio (17/30, about 0.57) exceeds the 0.5 threshold on a PA film, indicating cardiomegaly. The upper limit of normal is 0.5 in adults."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Cardiomegaly, Pulmonary Vascular Congestion",
+  "q": "A 30-year-old woman has dyspnea, hypotension, JVD, and muffled heart sounds after a viral illness. Chest radiograph shows a globular, water-bottle cardiac silhouette with clear lung fields. What is the next best step?",
+  "options": {
+   "A": "Transthoracic echocardiography",
+   "B": "Cardiac catheterization",
+   "C": "CT pulmonary angiography",
+   "D": "Diuretic therapy and observation"
+  },
+  "correct": "A",
+  "explanation": "A water-bottle silhouette with clear lungs and signs of tamponade suggests pericardial effusion, best confirmed by bedside echocardiography. Diuretics worsen preload-dependent tamponade physiology."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Cardiomegaly, Pulmonary Vascular Congestion",
+  "q": "In a patient with early left heart failure, which is the earliest radiographic sign of pulmonary venous hypertension?",
+  "options": {
+   "A": "Kerley B lines",
+   "B": "Cephalization (upper-lobe vascular redistribution)",
+   "C": "Bilateral perihilar alveolar 'bat-wing' opacities",
+   "D": "Bilateral large pleural effusions"
+  },
+  "correct": "B",
+  "explanation": "Cephalization occurs first, when pulmonary venous pressure rises to about 12 to 18 mm Hg. Kerley B lines (interstitial edema) and alveolar bat-wing edema appear at progressively higher pressures."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Pulmonary Nodules, Masses & Cavities",
+  "q": "A 55-year-old nonsmoker has an incidental 1.5 cm solitary pulmonary nodule. Which CT feature most strongly suggests a benign lesion?",
+  "options": {
+   "A": "Spiculated margins",
+   "B": "Upper lobe location",
+   "C": "Popcorn calcification",
+   "D": "Growth over 6 months"
+  },
+  "correct": "C",
+  "explanation": "Popcorn (or diffuse, laminated, central) calcification suggests a hamartoma or granuloma. Spiculation, upper lobe location, and interval growth are associated with malignancy."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Chest X-Ray: Pulmonary Nodules, Masses & Cavities",
+  "q": "A 62-year-old smoker has hemoptysis and hypercalcemia with low PTH. Imaging shows a large centrally located mass with a thick-walled cavity. What is the most likely diagnosis?",
+  "options": {
+   "A": "Squamous cell carcinoma",
+   "B": "Adenocarcinoma",
+   "C": "Small cell carcinoma",
+   "D": "Bronchial carcinoid"
+  },
+  "correct": "A",
+  "explanation": "Squamous cell carcinoma is typically central, frequently cavitates, and produces PTHrP causing hypercalcemia. Adenocarcinoma is usually peripheral and small cell carcinoma is central but rarely cavitates."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Abdominal X-Ray: Bowel Gas Patterns, Obstruction & Free Air",
+  "q": "A 70-year-old man with NSAID use has sudden severe epigastric pain. He is febrile, with a rigid abdomen, and upright chest radiograph shows free air under the right hemidiaphragm. What is the most appropriate next step?",
+  "options": {
+   "A": "Upper endoscopy",
+   "B": "Fluid resuscitation, broad-spectrum antibiotics, and urgent surgical evaluation",
+   "C": "Barium swallow",
+   "D": "Observation with serial abdominal examinations"
+  },
+  "correct": "B",
+  "explanation": "Pneumoperitoneum with peritonitis indicates a perforated viscus, commonly a peptic ulcer, requiring surgical management. Endoscopy insufflates air and barium leaks into the peritoneum, so both are inappropriate."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Abdominal X-Ray: Bowel Gas Patterns, Obstruction & Free Air",
+  "q": "A 60-year-old woman who had a hysterectomy years ago presents with vomiting and distension. Abdominal radiograph shows dilated small-bowel loops with multiple air-fluid levels and little colonic gas. What is the most likely cause?",
+  "options": {
+   "A": "Postoperative adhesions",
+   "B": "Colon carcinoma",
+   "C": "Gallstone ileus",
+   "D": "Sigmoid volvulus"
+  },
+  "correct": "A",
+  "explanation": "Adhesions from prior abdominal surgery are the most common cause of small-bowel obstruction in adults. Colon carcinoma and sigmoid volvulus cause large-bowel obstruction, and gallstone ileus is much less common."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Skeletal Radiography: Fracture Classification & Arthritis Patterns",
+  "q": "A 12-year-old boy falls on his wrist. A radiograph shows a fracture through the physis that exits through the metaphysis. Which Salter-Harris type is this?",
+  "options": {
+   "A": "Type I",
+   "B": "Type III",
+   "C": "Type II",
+   "D": "Type IV"
+  },
+  "correct": "C",
+  "explanation": "Salter-Harris II (fracture through physis plus metaphysis) is the most common type and usually has a good prognosis. Type III involves the epiphysis and type IV crosses metaphysis, physis, and epiphysis."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Skeletal Radiography: Fracture Classification & Arthritis Patterns",
+  "q": "A 50-year-old woman has symmetric swelling of the MCP and PIP joints with morning stiffness. Which radiographic findings are most characteristic?",
+  "options": {
+   "A": "Osteophytes with DIP joint space narrowing",
+   "B": "Periarticular osteopenia with marginal erosions and sparing of the DIP joints",
+   "C": "Pencil-in-cup deformity with new bone formation",
+   "D": "Chondrocalcinosis of the knee menisci"
+  },
+  "correct": "B",
+  "explanation": "Rheumatoid arthritis shows periarticular osteopenia, uniform joint space loss, and marginal erosions in MCP, PIP, and wrist joints, sparing the DIPs. DIP osteophytes indicate osteoarthritis, and pencil-in-cup deformity suggests psoriatic arthritis."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Skeletal Radiography: Fracture Classification & Arthritis Patterns",
+  "q": "A 52-year-old man has recurrent episodes of acute great-toe pain. A radiograph of the first MTP joint shows well-defined punched-out erosions with overhanging edges and preserved joint space. What is the most likely diagnosis?",
+  "options": {
+   "A": "Gout",
+   "B": "Rheumatoid arthritis",
+   "C": "Septic arthritis",
+   "D": "Pseudogout"
+  },
+  "correct": "A",
+  "explanation": "Gout produces punched-out erosions with overhanging edges (rat-bite) and relatively preserved joint space until late. Rheumatoid erosions are marginal with joint space loss, and pseudogout shows chondrocalcinosis."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Bone Tumors on Radiograph: Benign vs Malignant Patterns",
+  "q": "A 15-year-old boy has knee pain and a distal femoral metaphyseal lesion with a Codman triangle and sunburst periosteal reaction on radiograph. What is the most likely diagnosis?",
+  "options": {
+   "A": "Osteosarcoma",
+   "B": "Osteochondroma",
+   "C": "Giant cell tumor",
+   "D": "Non-ossifying fibroma"
+  },
+  "correct": "A",
+  "explanation": "Osteosarcoma is the classic metaphyseal tumor around the knee in adolescents, with Codman triangle and sunburst pattern. The other options are benign or have different locations and appearances."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Bone Tumors on Radiograph: Benign vs Malignant Patterns",
+  "q": "A 9-year-old boy has fever, thigh pain, and an elevated ESR. Radiograph shows a diaphyseal lytic lesion of the femur with lamellated (onion-skin) periosteal reaction. Which translocation is characteristic?",
+  "options": {
+   "A": "t(9;22)",
+   "B": "t(11;22)",
+   "C": "t(8;14)",
+   "D": "t(X;18)"
+  },
+  "correct": "B",
+  "explanation": "This is Ewing sarcoma, which carries t(11;22) producing the EWS-FLI1 fusion. t(9;22) is CML, t(8;14) is Burkitt lymphoma, and t(X;18) is synovial sarcoma."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Bone Tumors on Radiograph: Benign vs Malignant Patterns",
+  "q": "A 14-year-old boy has a painless, hard bony mass near the knee. A radiograph shows a pedunculated metaphyseal outgrowth whose cortex and medullary cavity are continuous with those of the host bone. What is the diagnosis?",
+  "options": {
+   "A": "Osteoid osteoma",
+   "B": "Chondrosarcoma",
+   "C": "Osteochondroma",
+   "D": "Enchondroma"
+  },
+  "correct": "C",
+  "explanation": "Osteochondroma is the most common benign bone tumor and shows continuity of cortex and marrow with the parent bone, capped by cartilage. Chondrosarcoma and enchondroma lie within the medullary cavity."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Physics: Hounsfield Units & Window/Level Settings",
+  "q": "A CT scan shows a well-defined subcutaneous lesion measuring -90 HU. Which tissue does this attenuation most closely match?",
+  "options": {
+   "A": "Fat",
+   "B": "Water",
+   "C": "Air",
+   "D": "Acute blood"
+  },
+  "correct": "A",
+  "explanation": "Fat measures about -50 to -120 HU, water is 0 HU, air is about -1000 HU, and acute blood is roughly 50 to 70 HU."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Physics: Hounsfield Units & Window/Level Settings",
+  "q": "Which window setting is best suited to evaluate lung parenchyma on CT?",
+  "options": {
+   "A": "Narrow window width with a high level",
+   "B": "Wide window width with a low window level",
+   "C": "Narrow window width with a low level",
+   "D": "Wide window width with a high level"
+  },
+  "correct": "B",
+  "explanation": "Lung windows use a wide width (about 1500 HU) centered at a low level (about -600 HU) to display the range from air to vessels. Narrow windows suit soft tissue such as brain."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Physics: Hounsfield Units & Window/Level Settings",
+  "q": "On noncontrast head CT, acute intracranial hemorrhage typically measures approximately what attenuation?",
+  "options": {
+   "A": "-100 HU",
+   "B": "0 HU",
+   "C": "50 to 70 HU",
+   "D": "1000 HU"
+  },
+  "correct": "C",
+  "explanation": "Acute clotted blood is hyperdense at about 50 to 70 HU because of high protein (hemoglobin) content. It becomes isodense and then hypodense with time, whereas 1000 HU matches cortical bone."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Stroke \u2014 Ischemic (Hypodensity) vs Hemorrhagic (Hyperdensity)",
+  "q": "A 68-year-old man has sudden right hemiparesis and aphasia that began 1 hour ago. Noncontrast head CT shows no hemorrhage. Blood glucose is normal and he has no contraindications. What is the next best step?",
+  "options": {
+   "A": "Intravenous thrombolysis",
+   "B": "Aspirin only and observation",
+   "C": "Heparin infusion",
+   "D": "MRI before any treatment decisions"
+  },
+  "correct": "A",
+  "explanation": "Early ischemic stroke often has a normal CT, and once hemorrhage is excluded, eligible patients in the window should receive IV thrombolysis promptly. Delaying for MRI worsens outcomes."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Stroke \u2014 Ischemic (Hypodensity) vs Hemorrhagic (Hyperdensity)",
+  "q": "A 70-year-old hypertensive man has sudden headache, vomiting, and left hemiplegia. CT shows a hyperdense hemorrhage. Which site is the most common for this type of hypertensive hemorrhage?",
+  "options": {
+   "A": "Cortical lobar white matter",
+   "B": "Putamen and adjacent basal ganglia",
+   "C": "Cerebellar vermis",
+   "D": "Subarachnoid cisterns"
+  },
+  "correct": "B",
+  "explanation": "Chronic hypertension damages lenticulostriate arteries (Charcot-Bouchard microaneurysms), most often causing putaminal hemorrhage. Lobar hemorrhage in elderly patients suggests amyloid angiopathy."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Stroke \u2014 Ischemic (Hypodensity) vs Hemorrhagic (Hyperdensity)",
+  "q": "A noncontrast head CT in a patient with acute stroke symptoms shows a linear hyperdensity in the right middle cerebral artery. What does this finding represent?",
+  "options": {
+   "A": "Calcified atherosclerotic plaque from chronic disease",
+   "B": "Subarachnoid hemorrhage",
+   "C": "Acute thrombus within the artery",
+   "D": "Venous sinus normal variant"
+  },
+  "correct": "C",
+  "explanation": "The hyperdense MCA sign reflects fresh thrombus within the vessel and indicates acute large-vessel occlusion. It does not represent subarachnoid blood."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Epidural & Subdural Hematoma, SAH",
+  "q": "A 17-year-old is struck in the temple, briefly loses consciousness, wakes, then deteriorates hours later. CT shows a biconvex, lens-shaped hyperdensity. Which vessel is most likely the source?",
+  "options": {
+   "A": "Middle meningeal artery",
+   "B": "Bridging veins",
+   "C": "Anterior communicating artery",
+   "D": "Dural venous sinus"
+  },
+  "correct": "A",
+  "explanation": "Epidural hematoma follows temporal bone fracture tearing the middle meningeal artery, giving a lucid interval and a biconvex collection limited by sutures. Bridging veins cause subdural hematoma."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Epidural & Subdural Hematoma, SAH",
+  "q": "A 78-year-old woman on warfarin has had increasing confusion for 2 weeks after a minor fall. CT shows a crescent-shaped collection over the hemisphere that crosses suture lines with mild midline shift. What is the diagnosis?",
+  "options": {
+   "A": "Epidural hematoma",
+   "B": "Subdural hematoma",
+   "C": "Subarachnoid hemorrhage",
+   "D": "Intraparenchymal hemorrhage"
+  },
+  "correct": "B",
+  "explanation": "A crescent-shaped extra-axial collection crossing sutures due to bridging vein tear is subdural hematoma, common in elderly and anticoagulated patients. Epidural collections are lens-shaped and do not cross sutures."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Epidural & Subdural Hematoma, SAH",
+  "q": "A 48-year-old woman with CT-confirmed aneurysmal subarachnoid hemorrhage is admitted. Which medication reduces the risk of poor outcome from delayed cerebral ischemia?",
+  "options": {
+   "A": "Prophylactic phenytoin as sole therapy",
+   "B": "Aspirin",
+   "C": "Nimodipine",
+   "D": "Mannitol"
+  },
+  "correct": "C",
+  "explanation": "Oral nimodipine, a calcium channel blocker, improves outcomes by reducing delayed ischemia from vasospasm (days 3 to 14). Aspirin could worsen bleeding, and mannitol is used for raised ICP."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Brain Tumors, Abscess & Herniation Patterns",
+  "q": "A 34-year-old man with HIV, CD4 count of 50/uL, has headache and confusion. MRI shows multiple ring-enhancing lesions in the basal ganglia, and Toxoplasma IgG is positive. What is the next best step?",
+  "options": {
+   "A": "Empiric pyrimethamine, sulfadiazine, and leucovorin",
+   "B": "Immediate brain biopsy",
+   "C": "Whole-brain radiotherapy",
+   "D": "Amphotericin B"
+  },
+  "correct": "A",
+  "explanation": "Multiple ring-enhancing lesions with positive serology in advanced HIV suggest toxoplasmosis, treated empirically, with biopsy reserved for nonresponse after about 2 weeks. Amphotericin treats cryptococcal infection."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Brain Tumors, Abscess & Herniation Patterns",
+  "q": "A 45-year-old man has fever and headache. Contrast CT shows a solitary ring-enhancing lesion with surrounding edema. Which MRI finding best distinguishes a pyogenic abscess from a necrotic tumor?",
+  "options": {
+   "A": "Facilitated diffusion in the central cavity",
+   "B": "Restricted diffusion in the central cavity",
+   "C": "Thick irregular nodular enhancement",
+   "D": "Absence of surrounding edema"
+  },
+  "correct": "B",
+  "explanation": "Pus is viscous and shows high DWI and low ADC signal centrally, while necrotic tumors show facilitated diffusion. Abscesses typically have thin, smooth enhancing walls with edema."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Brain Tumors, Abscess & Herniation Patterns",
+  "q": "A 45-year-old man with a large left MCA infarct and cerebral edema develops a fixed dilated left pupil and right hemiparesis. Which herniation is most likely?",
+  "options": {
+   "A": "Tonsillar herniation",
+   "B": "Uncal (transtentorial) herniation",
+   "C": "Subfalcine herniation",
+   "D": "Upward cerebellar herniation"
+  },
+  "correct": "C",
+  "explanation": "The medial temporal uncus compresses CN III, causing an ipsilateral dilated pupil, and compresses the cerebral peduncle, causing contralateral hemiparesis. Tonsillar herniation causes respiratory arrest, and subfalcine herniation compresses the ACA."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Hydrocephalus & Midline Shift",
+  "q": "A 3-month-old infant has rapidly enlarging head circumference and downward-deviated eyes. CT shows dilated lateral and third ventricles with a normal-sized fourth ventricle. Where is the obstruction most likely located?",
+  "options": {
+   "A": "Cerebral aqueduct",
+   "B": "Foramen of Magendie",
+   "C": "Arachnoid granulations",
+   "D": "Fourth ventricle outlets"
+  },
+  "correct": "A",
+  "explanation": "Dilation up to the third ventricle with a normal fourth ventricle localizes obstruction to the cerebral aqueduct (aqueductal stenosis). Arachnoid granulation failure causes communicating hydrocephalus with all ventricles dilated."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Hydrocephalus & Midline Shift",
+  "q": "A 74-year-old man has gait disturbance, urinary incontinence, and cognitive decline. CT shows enlarged ventricles out of proportion to sulcal atrophy. What is the next best step to predict shunt response?",
+  "options": {
+   "A": "Start acetazolamide",
+   "B": "High-volume lumbar puncture with gait reassessment",
+   "C": "Start donepezil",
+   "D": "Repeat CT in 6 months"
+  },
+  "correct": "B",
+  "explanation": "This is normal pressure hydrocephalus; gait improvement after large-volume CSF removal predicts benefit from ventriculoperitoneal shunting. Medications do not reverse the condition."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "CT Head: Hydrocephalus & Midline Shift",
+  "q": "A 60-year-old man has a large subdural hematoma with 10 mm of midline shift. Compression of which vessel under the falx may cause an infarct in the medial frontal lobe and contralateral leg weakness?",
+  "options": {
+   "A": "Middle cerebral artery",
+   "B": "Posterior cerebral artery",
+   "C": "Anterior cerebral artery",
+   "D": "Basilar artery"
+  },
+  "correct": "C",
+  "explanation": "Subfalcine herniation pushes the cingulate gyrus under the falx, compressing the ACA branches and causing medial frontal infarction with leg weakness. PCA compression occurs with uncal herniation over the tentorium."
+ }
+]

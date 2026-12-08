@@ -1,0 +1,509 @@
+[
+ {
+  "specialty": "Microbiology",
+  "topic": "Trichomonas vaginalis: Frothy Discharge & Strawberry Cervix",
+  "q": "A 28-year-old woman has vulvar itching, dysuria, and a malodorous, frothy yellow-green vaginal discharge. Speculum examination shows multiple punctate cervical hemorrhages. Vaginal pH is 6.0. Which finding is most likely on saline wet mount?",
+  "options": {
+   "A": "Epithelial cells studded with coccobacilli (clue cells) with no inflammatory cells",
+   "B": "Motile, pear-shaped flagellated organisms with jerky movement",
+   "C": "Budding yeast with pseudohyphae",
+   "D": "Gram-negative intracellular diplococci within neutrophils"
+  },
+  "correct": "B",
+  "explanation": "The frothy discharge, strawberry cervix, and elevated pH indicate Trichomonas vaginalis, seen as motile flagellated trophozoites. Clue cells indicate bacterial vaginosis, which does not cause cervical petechiae."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Trichomonas vaginalis: Frothy Discharge & Strawberry Cervix",
+  "q": "A 31-year-old woman is diagnosed with trichomoniasis. Which management is most appropriate?",
+  "options": {
+   "A": "Oral metronidazole for the patient and treatment of her sexual partner(s)",
+   "B": "Oral metronidazole for the patient only, since partners are usually asymptomatic carriers who clear the infection",
+   "C": "Single-dose oral fluconazole for the patient and partner",
+   "D": "Intramuscular ceftriaxone plus oral azithromycin"
+  },
+  "correct": "A",
+  "explanation": "Trichomoniasis is a sexually transmitted protozoal infection treated with metronidazole or tinidazole, and partners must be treated simultaneously to prevent reinfection. Fluconazole treats candidiasis and ceftriaxone/azithromycin treats gonorrhea/chlamydia."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Trichomonas vaginalis: Frothy Discharge & Strawberry Cervix",
+  "q": "A 24-year-old pregnant woman at 30 weeks gestation has untreated Trichomonas vaginalis vaginitis. Which obstetric complication is she at increased risk for?",
+  "options": {
+   "A": "Congenital cataracts and sensorineural deafness in the fetus",
+   "B": "Neural tube defects",
+   "C": "Fetal hydrops from parvovirus-like marrow suppression",
+   "D": "Preterm premature rupture of membranes and preterm delivery"
+  },
+  "correct": "D",
+  "explanation": "Trichomoniasis in pregnancy is associated with PROM, preterm birth, and low birth weight. Congenital cataracts and deafness are features of congenital rubella."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Trypanosoma brucei: African Sleeping Sickness",
+  "q": "A 35-year-old man returns from a safari in Tanzania with fever, a painless nodule at the site of a fly bite, and enlarged posterior cervical lymph nodes. Blood smear shows extracellular trypomastigotes. Which vector transmitted this infection?",
+  "options": {
+   "A": "Reduviid (kissing) bug",
+   "B": "Sandfly (Phlebotomus)",
+   "C": "Tsetse fly (Glossina)",
+   "D": "Anopheles mosquito"
+  },
+  "correct": "C",
+  "explanation": "Trypanosoma brucei is transmitted by the tsetse fly in sub-Saharan Africa. Reduviid bugs transmit T. cruzi and sandflies transmit Leishmania."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Trypanosoma brucei: African Sleeping Sickness",
+  "q": "Patients with African trypanosomiasis experience recurrent waves of fever and parasitemia despite an intact immune response. Which mechanism explains this pattern?",
+  "options": {
+   "A": "Encystment within skeletal muscle between febrile episodes",
+   "B": "Antigenic variation of variant surface glycoprotein",
+   "C": "Intracellular replication within hepatocytes with periodic rupture",
+   "D": "Deletion of the parasite genome in the stool phase"
+  },
+  "correct": "B",
+  "explanation": "Trypanosoma brucei repeatedly switches its variant surface glycoprotein coat, evading antibody responses and producing waves of parasitemia. Hepatocyte schizogony describes Plasmodium."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Trypanosoma brucei: African Sleeping Sickness",
+  "q": "A 40-year-old man from West Africa has progressive daytime somnolence with insomnia at night, tremor, and confusion. CSF shows lymphocytic pleocytosis and trypanosomes are identified. Which drug is classically used for this meningoencephalitic stage because it crosses the blood-brain barrier?",
+  "options": {
+   "A": "Melarsoprol",
+   "B": "Suramin",
+   "C": "Sodium stibogluconate",
+   "D": "Benznidazole"
+  },
+  "correct": "A",
+  "explanation": "Melarsoprol, an arsenical, penetrates the CNS and was the classic treatment for late-stage sleeping sickness. Suramin treats only the early hemolymphatic stage, and benznidazole treats Chagas disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Trypanosoma cruzi: Chagas Disease & Megaesophagus/Megacolon",
+  "q": "A 48-year-old man who emigrated from rural Brazil has progressive dysphagia to solids and liquids with regurgitation. Barium swallow shows a markedly dilated esophagus with a tapered lower end, and he also has chronic constipation. What is the underlying pathology?",
+  "options": {
+   "A": "Autoimmune destruction of gastric parietal cells",
+   "B": "Fibrosis of the esophageal submucosa from chronic acid exposure",
+   "C": "Ischemic necrosis of the esophageal muscularis",
+   "D": "Destruction of myenteric (Auerbach) plexus neurons by the parasite"
+  },
+  "correct": "D",
+  "explanation": "Chronic Chagas disease causes loss of myenteric ganglion neurons, leading to megaesophagus (achalasia-like) and megacolon. Peptic strictures from reflux would not cause the colonic findings."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Trypanosoma cruzi: Chagas Disease & Megaesophagus/Megacolon",
+  "q": "A 52-year-old man from rural Bolivia has progressive dyspnea and edema. ECG shows right bundle branch block with left anterior fascicular block, and echocardiography shows a dilated left ventricle with an apical aneurysm. What is the most likely diagnosis?",
+  "options": {
+   "A": "Ischemic cardiomyopathy from left anterior descending artery disease",
+   "B": "Rheumatic mitral stenosis",
+   "C": "Chronic Chagas cardiomyopathy",
+   "D": "Hypertrophic obstructive cardiomyopathy"
+  },
+  "correct": "C",
+  "explanation": "Chronic T. cruzi infection causes dilated cardiomyopathy with conduction defects, arrhythmias, and characteristic apical aneurysm. Ischemic disease is less likely given the epidemiologic exposure and conduction pattern."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Trypanosoma cruzi: Chagas Disease & Megaesophagus/Megacolon",
+  "q": "A 5-year-old child from an area with adobe housing in Central America presents with fever, unilateral painless periorbital swelling, and conjunctivitis. Trypomastigotes are seen on a blood smear. Which drug is appropriate treatment?",
+  "options": {
+   "A": "Miltefosine",
+   "B": "Benznidazole",
+   "C": "Praziquantel",
+   "D": "Melarsoprol"
+  },
+  "correct": "B",
+  "explanation": "Acute Chagas disease with Romana sign is treated with benznidazole or nifurtimox. Miltefosine is used for leishmaniasis and praziquantel for trematodes and cestodes."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Leishmania species: Cutaneous, Visceral & Mucocutaneous Forms",
+  "q": "A 6-year-old boy from Bihar, India has months of fever, weight loss, abdominal distension, and skin darkening. Examination shows massive splenomegaly. Labs show pancytopenia and hypergammaglobulinemia. Which finding is expected on bone marrow aspirate?",
+  "options": {
+   "A": "Intracellular amastigotes within macrophages",
+   "B": "Extracellular trypomastigotes with an undulating membrane",
+   "C": "Ring forms and schizonts within red blood cells",
+   "D": "Sheets of blasts with Auer rods"
+  },
+  "correct": "A",
+  "explanation": "Visceral leishmaniasis (kala-azar, L. donovani) shows amastigotes inside macrophages (Leishman-Donovan bodies). Pancytopenia results from marrow involvement and hypersplenism."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Leishmania species: Cutaneous, Visceral & Mucocutaneous Forms",
+  "q": "A 38-year-old man from the Amazon basin had a chronic skin ulcer 4 years ago that healed. He now has progressive destruction of the nasal septum and mucosal ulceration of the palate. Which organism is most likely responsible?",
+  "options": {
+   "A": "Leishmania donovani",
+   "B": "Leishmania tropica",
+   "C": "Trypanosoma cruzi",
+   "D": "Leishmania braziliensis"
+  },
+  "correct": "D",
+  "explanation": "L. braziliensis spreads from an initial cutaneous lesion to nasopharyngeal mucosa, causing mucocutaneous disease. L. donovani causes visceral disease and L. tropica causes Old World cutaneous lesions."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Leishmania species: Cutaneous, Visceral & Mucocutaneous Forms",
+  "q": "A 45-year-old woman with biopsy-proven visceral leishmaniasis acquired in the Mediterranean region needs treatment. Which agent is preferred in the United States?",
+  "options": {
+   "A": "Ivermectin",
+   "B": "Praziquantel",
+   "C": "Liposomal amphotericin B",
+   "D": "Benznidazole"
+  },
+  "correct": "C",
+  "explanation": "Liposomal amphotericin B is the preferred treatment for visceral leishmaniasis. Ivermectin, praziquantel, and benznidazole have no role against Leishmania."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Schistosoma species: Liver Fibrosis & Bladder Cancer",
+  "q": "A 42-year-old farmer from the Nile Delta has painless terminal hematuria and frequent urination. Pelvic imaging shows calcification of the bladder wall. He is at greatest risk for which complication?",
+  "options": {
+   "A": "Urothelial transitional cell carcinoma from aniline dye exposure",
+   "B": "Squamous cell carcinoma of the bladder",
+   "C": "Hepatocellular carcinoma",
+   "D": "Renal cell carcinoma"
+  },
+  "correct": "B",
+  "explanation": "Schistosoma haematobium eggs in the bladder wall cause chronic inflammation, fibrosis, calcification, and squamous cell carcinoma. Transitional cell carcinoma is linked to smoking and aromatic amines."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Schistosoma species: Liver Fibrosis & Bladder Cancer",
+  "q": "A 33-year-old man from Brazil has hepatosplenomegaly, ascites, and esophageal varices. Liver biopsy shows periportal fibrosis with granulomas around ova, and hepatocyte synthetic function is preserved. What mechanism causes the portal hypertension?",
+  "options": {
+   "A": "Granulomatous reaction to eggs lodged in portal venules causing presinusoidal obstruction",
+   "B": "Regenerative hepatocyte nodules distorting sinusoidal architecture",
+   "C": "Thrombosis of the hepatic veins",
+   "D": "Biliary obstruction from ascending cholangitis"
+  },
+  "correct": "A",
+  "explanation": "Schistosoma mansoni eggs trapped in portal venules induce granulomas and pipestem periportal fibrosis, causing presinusoidal portal hypertension with preserved hepatocyte function. Cirrhosis would impair synthetic function."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Schistosoma species: Liver Fibrosis & Bladder Cancer",
+  "q": "A 29-year-old traveler who swam in a freshwater lake in Malawi presents with confirmed schistosomiasis. Which drug is the treatment of choice and what is its mechanism?",
+  "options": {
+   "A": "Albendazole; inhibits microtubule polymerization",
+   "B": "Ivermectin; opens glutamate-gated chloride channels",
+   "C": "Diethylcarbamazine; inhibits arachidonic acid metabolism of microfilariae",
+   "D": "Praziquantel; increases calcium permeability of the worm tegument causing spastic paralysis"
+  },
+  "correct": "D",
+  "explanation": "Praziquantel is the drug of choice for schistosomiasis and acts by increasing calcium influx, producing tetanic paralysis and tegument damage. The others are used for nematode infections."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Taenia solium & saginata: Tapeworms & Neurocysticercosis",
+  "q": "A 30-year-old man who emigrated from Mexico has a first-time generalized seizure. CT of the head shows multiple small cystic lesions, one with an eccentric dense dot. His wife is asymptomatic but her stool contains Taenia eggs. How was he most likely infected?",
+  "options": {
+   "A": "Ingestion of undercooked beef",
+   "B": "Ingestion of undercooked pork containing larvae",
+   "C": "Ingestion of eggs shed in human feces",
+   "D": "Penetration of skin by larvae from soil"
+  },
+  "correct": "C",
+  "explanation": "Neurocysticercosis results from ingesting T. solium eggs via the fecal-oral route, often from a human tapeworm carrier. Eating undercooked pork causes intestinal tapeworm infection instead."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Taenia solium & saginata: Tapeworms & Neurocysticercosis",
+  "q": "A 35-year-old man with neurocysticercosis has recurrent seizures and several viable parenchymal cysts on MRI with surrounding edema. Which regimen is most appropriate?",
+  "options": {
+   "A": "Metronidazole alone",
+   "B": "Albendazole plus corticosteroids, along with antiepileptic therapy",
+   "C": "Ivermectin alone",
+   "D": "Immediate surgical resection of all cysts"
+  },
+  "correct": "B",
+  "explanation": "Albendazole kills viable cysts, and corticosteroids are given to blunt the inflammatory reaction to dying larvae. Antiepileptics control seizures."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Taenia solium & saginata: Tapeworms & Neurocysticercosis",
+  "q": "A 40-year-old man notices white, flat, motile segments in his stool after a barbecue. He denies neurologic symptoms. Which food was the most likely source?",
+  "options": {
+   "A": "Undercooked beef",
+   "B": "Undercooked pork",
+   "C": "Raw freshwater fish",
+   "D": "Unwashed vegetables contaminated with dog feces"
+  },
+  "correct": "A",
+  "explanation": "Taenia saginata is acquired from undercooked beef containing cysticerci and causes only intestinal infection. Pork is the source of T. solium and freshwater fish of Diphyllobothrium."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Echinococcus granulosus: Hydatid Cysts",
+  "q": "A 45-year-old sheep farmer has right upper quadrant discomfort. CT shows a 9-cm cystic liver lesion containing daughter cysts. Which animal serves as the definitive host of the causative organism?",
+  "options": {
+   "A": "Sheep",
+   "B": "Pig",
+   "C": "Cat",
+   "D": "Dog"
+  },
+  "correct": "D",
+  "explanation": "Echinococcus granulosus adults live in dogs; sheep are intermediate hosts and humans are accidental intermediate hosts after ingesting eggs from dog feces."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Echinococcus granulosus: Hydatid Cysts",
+  "q": "A 38-year-old man with a known hepatic hydatid cyst falls from a ladder and then develops sudden urticaria, wheezing, and hypotension. What is the most likely cause?",
+  "options": {
+   "A": "Bacterial cholangitis from biliary obstruction",
+   "B": "Acute Budd-Chiari syndrome",
+   "C": "Anaphylaxis from spillage of cyst fluid after rupture",
+   "D": "Tension pneumothorax"
+  },
+  "correct": "C",
+  "explanation": "Rupture of an Echinococcus cyst releases antigenic fluid that can cause anaphylaxis and also seed secondary cysts."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Echinococcus granulosus: Hydatid Cysts",
+  "q": "A 50-year-old woman with a large symptomatic hepatic hydatid cyst is scheduled for surgical resection. Which measure reduces the risk of secondary dissemination?",
+  "options": {
+   "A": "Diagnostic percutaneous needle aspiration without drug cover",
+   "B": "Perioperative albendazole",
+   "C": "Metronidazole before and after surgery",
+   "D": "Observation without treatment"
+  },
+  "correct": "B",
+  "explanation": "Albendazole given before and after surgery or drainage reduces the risk of recurrence and seeding from spilled protoscoleces. Unprotected needle aspiration risks spillage and anaphylaxis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Ascaris lumbricoides: Most Common Helminth Worldwide",
+  "q": "A 6-year-old boy from rural Southeast Asia has cough and wheeze 10 days after his sibling was treated for intestinal worms. Chest x-ray shows transient infiltrates and CBC shows eosinophilia. What explains the pulmonary symptoms?",
+  "options": {
+   "A": "Migration of larvae through the lungs after crossing the intestinal wall",
+   "B": "Cyst formation within the alveoli",
+   "C": "Direct bacterial pneumonia from fecal aspiration",
+   "D": "Granuloma formation around eggs in pulmonary arteries"
+  },
+  "correct": "A",
+  "explanation": "Ascaris larvae hatch in the gut, enter the bloodstream, reach the alveoli, and are coughed up and swallowed, causing Loeffler syndrome."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Ascaris lumbricoides: Most Common Helminth Worldwide",
+  "q": "A 5-year-old child from a rural village has colicky abdominal pain, bilious vomiting, and a palpable abdominal mass. He passed a long cylindrical worm in his stool. Which complication is most likely?",
+  "options": {
+   "A": "Perianal cellulitis",
+   "B": "Iron-deficiency anemia from chronic blood loss",
+   "C": "Pulmonary hypertension",
+   "D": "Small bowel obstruction from a bolus of worms"
+  },
+  "correct": "D",
+  "explanation": "Heavy Ascaris burden can obstruct the small intestine, especially in children, or migrate into biliary ducts. Anemia is characteristic of hookworm."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Ascaris lumbricoides: Most Common Helminth Worldwide",
+  "q": "A stool specimen from a child with abdominal discomfort shows large oval eggs with a thick, bumpy (mammillated) shell. Which drug is the treatment of choice?",
+  "options": {
+   "A": "Praziquantel",
+   "B": "Metronidazole",
+   "C": "Albendazole",
+   "D": "Diethylcarbamazine"
+  },
+  "correct": "C",
+  "explanation": "Ascaris lumbricoides infection is treated with albendazole or mebendazole, which inhibit microtubule synthesis. Praziquantel is used for flukes and tapeworms."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hookworms (Necator & Ancylostoma): Iron-Deficiency Anemia",
+  "q": "A barefoot 30-year-old farm laborer in Southeast Asia has fatigue and pallor. Hemoglobin is 7.8 g/dL with microcytic indices, and stool shows oval eggs with a thin shell. How was the infection acquired?",
+  "options": {
+   "A": "Ingestion of eggs on contaminated vegetables",
+   "B": "Filariform larvae penetrating intact skin from contaminated soil",
+   "C": "Ingestion of undercooked pork",
+   "D": "Bite of an infected mosquito"
+  },
+  "correct": "B",
+  "explanation": "Hookworm filariform larvae penetrate bare skin, travel to the lungs, are swallowed, and mature in the small intestine."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hookworms (Necator & Ancylostoma): Iron-Deficiency Anemia",
+  "q": "A 9-year-old child from a rural area has pallor, edema, eosinophilia, and low serum albumin. Hookworm eggs are found in the stool. What is the mechanism of his anemia?",
+  "options": {
+   "A": "Chronic intestinal blood loss from worms attached to the mucosa",
+   "B": "Competitive uptake of vitamin B12 by the worm",
+   "C": "Immune-mediated hemolysis",
+   "D": "Marrow invasion by larvae"
+  },
+  "correct": "A",
+  "explanation": "Necator and Ancylostoma attach to the small bowel mucosa with teeth or cutting plates and feed on blood, causing iron-deficiency anemia and protein loss. B12 competition is characteristic of Diphyllobothrium."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hookworms (Necator & Ancylostoma): Iron-Deficiency Anemia",
+  "q": "A 22-year-old man walked barefoot on a beach and now has an itchy, red, serpiginous track that advances 1 to 2 cm per day on his foot. Which organism is most likely responsible?",
+  "options": {
+   "A": "Necator americanus",
+   "B": "Enterobius vermicularis",
+   "C": "Ascaris lumbricoides",
+   "D": "Ancylostoma braziliense"
+  },
+  "correct": "D",
+  "explanation": "Animal hookworm larvae such as Ancylostoma braziliense cannot complete the human cycle and migrate in the skin, causing creeping eruption (cutaneous larva migrans). Necator causes only transient ground itch."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterobius vermicularis (Pinworm): Perianal Pruritus & Scotch Tape Test",
+  "q": "A 6-year-old girl has nighttime perianal itching and restless sleep. What is the best diagnostic test?",
+  "options": {
+   "A": "Single stool culture",
+   "B": "Serum IgE level",
+   "C": "Application of cellophane tape to the perianal skin in the morning",
+   "D": "Colonoscopy with biopsy"
+  },
+  "correct": "C",
+  "explanation": "The Scotch tape test collects eggs of Enterobius vermicularis from the perianal skin and is best performed on awakening."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterobius vermicularis (Pinworm): Perianal Pruritus & Scotch Tape Test",
+  "q": "A 7-year-old boy is diagnosed with pinworm infection. Which management is most appropriate?",
+  "options": {
+   "A": "Praziquantel for the child only",
+   "B": "Single-dose albendazole with repeat dose in 2 weeks, and treatment of household contacts",
+   "C": "Metronidazole for 7 days",
+   "D": "Hospital admission for IV therapy"
+  },
+  "correct": "B",
+  "explanation": "Albendazole or mebendazole are given as a single dose repeated after 2 weeks, with household contacts treated because transmission is high. Praziquantel is not active against nematodes."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Enterobius vermicularis (Pinworm): Perianal Pruritus & Scotch Tape Test",
+  "q": "A 5-year-old child with nocturnal perianal itching has three consecutive stool ova and parasite examinations that are negative. Why do stool samples frequently miss this infection?",
+  "options": {
+   "A": "Gravid females migrate out of the anus at night to lay eggs on perianal skin",
+   "B": "The adult worms live only in the liver",
+   "C": "The eggs are released into the bloodstream",
+   "D": "The parasite is intracellular and does not produce eggs"
+  },
+  "correct": "A",
+  "explanation": "Female Enterobius worms deposit eggs on perianal skin rather than in the intestinal lumen, so stool microscopy has poor sensitivity."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Strongyloides stercoralis: Hyperinfection in Immunocompromised",
+  "q": "A 62-year-old man who served in Southeast Asia is on high-dose prednisone for polymyalgia rheumatica. He develops abdominal pain, diffuse pulmonary infiltrates, and gram-negative bacteremia. Larvae are seen in sputum. What is the most likely diagnosis?",
+  "options": {
+   "A": "Ascaris pneumonitis",
+   "B": "Enterobius vermicularis infection",
+   "C": "Trichuris trichiura infection",
+   "D": "Strongyloides hyperinfection syndrome"
+  },
+  "correct": "D",
+  "explanation": "Corticosteroids precipitate accelerated autoinfection of Strongyloides stercoralis, with larval dissemination to the lungs and gram-negative bacteremia from enteric organisms."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Strongyloides stercoralis: Hyperinfection in Immunocompromised",
+  "q": "A patient from rural Kentucky with eosinophilia and larvae in the stool is about to start chemotherapy. Which treatment is most appropriate?",
+  "options": {
+   "A": "Praziquantel",
+   "B": "Metronidazole",
+   "C": "Ivermectin",
+   "D": "Niclosamide"
+  },
+  "correct": "C",
+  "explanation": "Ivermectin is the drug of choice for strongyloidiasis, and treatment before immunosuppression prevents hyperinfection. Praziquantel is not effective against nematodes."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Strongyloides stercoralis: Hyperinfection in Immunocompromised",
+  "q": "A 78-year-old World War II veteran who was a prisoner of war in Asia has intermittent, rapidly migrating urticarial streaks on the buttocks. He has had no exposure to endemic soil in decades. What explains the persistence of his infection?",
+  "options": {
+   "A": "Encystment of adult worms in muscle",
+   "B": "Autoinfection with larvae penetrating the bowel wall or perianal skin",
+   "C": "Repeated reinfection from household pets",
+   "D": "Latent hepatic hypnozoites"
+  },
+  "correct": "B",
+  "explanation": "Strongyloides can complete its cycle inside the host through autoinfection, allowing infection to persist for decades with larva currens. Hypnozoites occur with Plasmodium vivax."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Wuchereria bancrofti: Lymphatic Filariasis & Elephantiasis",
+  "q": "A 36-year-old man from Haiti has scrotal swelling and chronic leg edema. Which sample collection time is most likely to detect the organism?",
+  "options": {
+   "A": "Blood drawn at night",
+   "B": "Blood drawn in the early morning only",
+   "C": "A single stool sample",
+   "D": "Skin snip taken at midday"
+  },
+  "correct": "A",
+  "explanation": "Wuchereria bancrofti microfilariae show nocturnal periodicity and are best found on blood smears obtained at night, when mosquito vectors feed."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Wuchereria bancrofti: Lymphatic Filariasis & Elephantiasis",
+  "q": "A 45-year-old woman from the Pacific Islands has massive thickening of the right leg with hard, nonpitting skin. What is the underlying mechanism?",
+  "options": {
+   "A": "Chronic venous thrombosis from larval emboli",
+   "B": "Immune complex deposition in glomeruli",
+   "C": "Direct invasion of subcutaneous fat by microfilariae",
+   "D": "Lymphatic obstruction from adult worms and the host inflammatory response"
+  },
+  "correct": "D",
+  "explanation": "Adult W. bancrofti worms in lymphatic vessels cause inflammation, fibrosis, and obstruction, leading to lymphedema and elephantiasis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Wuchereria bancrofti: Lymphatic Filariasis & Elephantiasis",
+  "q": "Which is the preferred drug for treating lymphatic filariasis caused by Wuchereria bancrofti?",
+  "options": {
+   "A": "Praziquantel",
+   "B": "Mebendazole",
+   "C": "Diethylcarbamazine",
+   "D": "Metronidazole"
+  },
+  "correct": "C",
+  "explanation": "Diethylcarbamazine is the drug of choice and is often combined with albendazole. Praziquantel treats trematodes and cestodes."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Prions: CJD, Variant CJD, Kuru & Gerstmann-Sträussler-Scheinker",
+  "q": "A 62-year-old man has 4 months of rapidly progressive dementia, myoclonus, and ataxia. EEG shows periodic sharp wave complexes and CSF protein 14-3-3 is positive. Which mechanism underlies this disease?",
+  "options": {
+   "A": "Accumulation of hyperphosphorylated tau in neurofibrillary tangles",
+   "B": "Conversion of alpha-helix-rich PrPc to beta-pleated sheet-rich PrPsc",
+   "C": "Viral integration into neuronal DNA",
+   "D": "Expansion of CAG trinucleotide repeats"
+  },
+  "correct": "B",
+  "explanation": "Prion disease results from misfolding of normal prion protein into a protease-resistant beta-sheet isoform. Tau tangles characterize Alzheimer disease."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Prions: CJD, Variant CJD, Kuru & Gerstmann-Sträussler-Scheinker",
+  "q": "A 26-year-old man who lived in the United Kingdom in the 1990s has 6 months of depression and painful paresthesias, followed by ataxia and dementia. MRI shows hyperintensity of the pulvinar. What is the most likely diagnosis?",
+  "options": {
+   "A": "Variant Creutzfeldt-Jakob disease",
+   "B": "Sporadic Creutzfeldt-Jakob disease",
+   "C": "Gerstmann-Sträussler-Scheinker syndrome",
+   "D": "Huntington disease"
+  },
+  "correct": "A",
+  "explanation": "Variant CJD affects younger patients, presents with psychiatric symptoms and sensory complaints, shows the pulvinar sign, and is linked to bovine spongiform encephalopathy. Sporadic CJD usually presents in older adults."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Prions: CJD, Variant CJD, Kuru & Gerstmann-Sträussler-Scheinker",
+  "q": "Neurosurgical instruments used on a patient later diagnosed with Creutzfeldt-Jakob disease must be reprocessed. Which approach is most appropriate?",
+  "options": {
+   "A": "Standard autoclaving at 121 C for 15 minutes",
+   "B": "Ethylene oxide gas sterilization",
+   "C": "Glutaraldehyde soak for 20 minutes",
+   "D": "Soaking in sodium hydroxide and autoclaving at a prolonged high temperature"
+  },
+  "correct": "D",
+  "explanation": "Prions resist standard sterilization, formalin, and radiation and require 1 N NaOH and/or prolonged autoclaving at about 134 C. Standard cycles are inadequate."
+ }
+]

@@ -1,0 +1,600 @@
+[
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Chronic Hepatitis B: Phases, HBeAg & Antiviral Therapy Criteria",
+  "q": "A 28-year-old man from Southeast Asia, infected perinatally, has HBsAg positive, HBeAg positive, HBV DNA greater than 10^8 IU/mL, and persistently normal ALT. Liver biopsy would show minimal inflammation. Which phase of chronic hepatitis B is this?",
+  "options": {
+   "A": "Immune-tolerant phase",
+   "B": "Immune-active HBeAg-positive phase",
+   "C": "Inactive carrier phase",
+   "D": "HBeAg-negative immune-active phase"
+  },
+  "correct": "A",
+  "explanation": "The immune-tolerant phase features HBeAg positivity, very high viral load, and normal ALT with little histologic injury. Immune-active disease would show elevated ALT and inflammation."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Chronic Hepatitis B: Phases, HBeAg & Antiviral Therapy Criteria",
+  "q": "A 45-year-old man has HBsAg positive for more than 6 months, HBeAg negative, anti-HBe positive, HBV DNA 12,000 IU/mL, ALT 2.5 times the upper limit of normal, and moderate fibrosis on biopsy. What is the most appropriate management?",
+  "options": {
+   "A": "Observation with repeat testing in 12 months",
+   "B": "Peginterferon alfa for 6 months only",
+   "C": "Start entecavir or tenofovir",
+   "D": "Hepatitis B vaccination series"
+  },
+  "correct": "C",
+  "explanation": "HBeAg-negative immune-active disease with HBV DNA above 2,000 IU/mL, elevated ALT, and fibrosis warrants nucleos(t)ide analogue therapy with entecavir or tenofovir (high barrier to resistance). Observation is for inactive carriers."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Chronic Hepatitis B: Phases, HBeAg & Antiviral Therapy Criteria",
+  "q": "A 60-year-old woman with rheumatoid arthritis, HBsAg negative, anti-HBc IgG positive, and anti-HBs negative, is about to start rituximab. What is the best approach?",
+  "options": {
+   "A": "No intervention since HBsAg is negative",
+   "B": "Give hepatitis B vaccine only",
+   "C": "Start prophylactic antiviral therapy (entecavir or tenofovir)",
+   "D": "Check HBV DNA only if ALT rises"
+  },
+  "correct": "C",
+  "explanation": "Resolved HBV (anti-HBc positive) carries a high reactivation risk with anti-CD20 therapy, so antiviral prophylaxis is recommended. Vaccination alone does not prevent reactivation."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Chronic Hepatitis C: Genotypes, Fibrosis Staging & DAA Therapy",
+  "q": "A 52-year-old man with chronic hepatitis C genotype 1, no cirrhosis, and no prior treatment asks about therapy. Which regimen is most appropriate?",
+  "options": {
+   "A": "Peginterferon plus ribavirin for 48 weeks",
+   "B": "Glecaprevir-pibrentasvir for 8 weeks",
+   "C": "Sofosbuvir monotherapy for 12 weeks",
+   "D": "Entecavir for 12 months"
+  },
+  "correct": "B",
+  "explanation": "Pangenotypic DAAs such as glecaprevir-pibrentasvir (8 weeks) or sofosbuvir-velpatasvir (12 weeks) are standard for treatment-naive noncirrhotic patients. Interferon-based regimens are obsolete."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Chronic Hepatitis C: Genotypes, Fibrosis Staging & DAA Therapy",
+  "q": "A patient with chronic HCV has a FibroScan liver stiffness result consistent with F4 fibrosis. Which statement is most accurate regarding this finding after successful DAA therapy?",
+  "options": {
+   "A": "Hepatocellular carcinoma surveillance can stop after sustained virologic response",
+   "B": "Hepatocellular carcinoma surveillance should continue despite sustained virologic response",
+   "C": "Variceal screening is no longer ever needed",
+   "D": "Fibrosis stage F4 excludes DAA therapy"
+  },
+  "correct": "B",
+  "explanation": "Patients with cirrhosis remain at risk for HCC after SVR and need ongoing ultrasound surveillance every 6 months. F4 is cirrhosis and is not a contraindication to DAAs."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Chronic Hepatitis C: Genotypes, Fibrosis Staging & DAA Therapy",
+  "q": "A 38-year-old woman has a positive HCV antibody. What is the next best step in diagnosis?",
+  "options": {
+   "A": "Liver biopsy",
+   "B": "HCV RNA by PCR",
+   "C": "HCV genotype only",
+   "D": "Repeat HCV antibody in 6 months"
+  },
+  "correct": "B",
+  "explanation": "A positive antibody indicates exposure; HCV RNA PCR confirms current active infection. Genotyping and fibrosis staging follow once viremia is confirmed."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Alcoholic Liver Disease: Steatosis, Hepatitis (Maddrey Score) & Cirrhosis",
+  "q": "A 46-year-old man with heavy alcohol use presents with jaundice and fever. Bilirubin is 14 mg/dL, AST 180 U/L, ALT 70 U/L, and PT is 8 seconds above control. Which finding best indicates severe disease for which corticosteroids may be considered?",
+  "options": {
+   "A": "AST:ALT ratio less than 1",
+   "B": "Maddrey discriminant function of 32 or greater",
+   "C": "Serum ferritin elevation",
+   "D": "Presence of macrovesicular steatosis"
+  },
+  "correct": "B",
+  "explanation": "A Maddrey discriminant function of 32 or higher (or MELD above 20) defines severe alcoholic hepatitis and is the threshold for considering prednisolone. The AST:ALT ratio in alcoholic hepatitis is typically greater than 2."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Alcoholic Liver Disease: Steatosis, Hepatitis (Maddrey Score) & Cirrhosis",
+  "q": "A 50-year-old man with severe alcoholic hepatitis receives prednisolone. Which of the following is the best test on day 7 to decide whether to continue therapy?",
+  "options": {
+   "A": "Lille score",
+   "B": "Child-Pugh class",
+   "C": "CA 19-9",
+   "D": "Serum ceruloplasmin"
+  },
+  "correct": "A",
+  "explanation": "The Lille score at day 7 assesses response; a score above 0.45 indicates nonresponse and therapy should be stopped. Child-Pugh does not guide steroid continuation."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "NAFLD/NASH: Scoring Systems (FIB-4, NFS) & Emerging Therapies",
+  "q": "A 55-year-old man with type 2 diabetes and obesity has incidental hepatic steatosis. FIB-4 is calculated at 2.4. What is the best next step?",
+  "options": {
+   "A": "Reassure and discharge",
+   "B": "Liver biopsy immediately",
+   "C": "Liver stiffness measurement (elastography)",
+   "D": "Start ursodeoxycholic acid"
+  },
+  "correct": "C",
+  "explanation": "An indeterminate FIB-4 (1.3 to 2.67) calls for a second-line noninvasive test such as transient elastography or ELF. Low FIB-4 would allow reassurance, and biopsy is reserved for unclear or high-risk results."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "NAFLD/NASH: Scoring Systems (FIB-4, NFS) & Emerging Therapies",
+  "q": "A 49-year-old woman with biopsy-proven NASH and F2 fibrosis has type 2 diabetes and obesity. Which of the following is an approved therapy for noncirrhotic NASH with moderate to advanced fibrosis?",
+  "options": {
+   "A": "Resmetirom",
+   "B": "Vitamin C",
+   "C": "Obeticholic acid for NASH",
+   "D": "Metformin"
+  },
+  "correct": "A",
+  "explanation": "Resmetirom, a thyroid hormone receptor beta agonist, is approved for noncirrhotic NASH with F2 to F3 fibrosis. Metformin does not improve histology in NASH."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Autoimmune Hepatitis: Type I vs II, ANA/ASMA & Steroid Response",
+  "q": "A 30-year-old woman has fatigue, ALT 600 U/L, elevated IgG, ANA positive, and anti-smooth muscle antibody positive. Liver biopsy shows interface hepatitis with plasma cells. What is the most likely diagnosis?",
+  "options": {
+   "A": "Autoimmune hepatitis type 1",
+   "B": "Primary biliary cholangitis",
+   "C": "Chronic hepatitis B",
+   "D": "Wilson's disease"
+  },
+  "correct": "A",
+  "explanation": "ANA and ASMA positivity with hypergammaglobulinemia and interface hepatitis with plasma cells is classic for type 1 AIH. PBC would show AMA and cholestatic enzymes."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Autoimmune Hepatitis: Type I vs II, ANA/ASMA & Steroid Response",
+  "q": "A 9-year-old girl has hepatitis with positive anti-LKM1 antibodies and elevated IgG. Which autoimmune hepatitis type is this, and what feature is typical?",
+  "options": {
+   "A": "Type 1; ANA and ASMA positive",
+   "B": "Type 2; typically in children and may be more severe",
+   "C": "Type 2; typically in elderly men",
+   "D": "Type 1; AMA positive"
+  },
+  "correct": "B",
+  "explanation": "Anti-LKM1 defines type 2 AIH, which occurs mainly in children and young women and is often more aggressive with less steroid responsiveness. Type 1 has ANA and ASMA."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Autoimmune Hepatitis: Type I vs II, ANA/ASMA & Steroid Response",
+  "q": "A woman with autoimmune hepatitis is started on treatment with prednisone. Which regimen is the standard maintenance steroid-sparing agent after induction?",
+  "options": {
+   "A": "Azathioprine",
+   "B": "Methotrexate",
+   "C": "Ursodeoxycholic acid",
+   "D": "Cyclophosphamide"
+  },
+  "correct": "A",
+  "explanation": "Prednisone induction followed by azathioprine maintenance is standard to allow steroid taper. Ursodeoxycholic acid is not adequate for AIH."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Primary Biliary Cholangitis (PBC): AMA, Itching & Ursodeoxycholic Acid",
+  "q": "A 48-year-old woman has pruritus, fatigue, alkaline phosphatase 5 times normal, and normal biliary imaging. Which antibody is most specific for the likely diagnosis?",
+  "options": {
+   "A": "Anti-smooth muscle antibody",
+   "B": "Anti-mitochondrial antibody",
+   "C": "Anti-LKM1",
+   "D": "Anti-dsDNA"
+  },
+  "correct": "B",
+  "explanation": "Anti-mitochondrial antibody (AMA, against the E2 subunit of pyruvate dehydrogenase) is found in more than 90% of PBC. ASMA is associated with autoimmune hepatitis."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Primary Biliary Cholangitis (PBC): AMA, Itching & Ursodeoxycholic Acid",
+  "q": "A 52-year-old woman with newly diagnosed PBC has elevated alkaline phosphatase. Which is the first-line therapy?",
+  "options": {
+   "A": "Prednisone",
+   "B": "Ursodeoxycholic acid",
+   "C": "Cholestyramine",
+   "D": "Rifampin"
+  },
+  "correct": "B",
+  "explanation": "Ursodeoxycholic acid is first-line and improves transplant-free survival. Cholestyramine is for pruritus, not disease-modifying."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Primary Biliary Cholangitis (PBC): AMA, Itching & Ursodeoxycholic Acid",
+  "q": "A 55-year-old woman with PBC on ursodeoxycholic acid has persistent severe itching. Which is the first-line agent for pruritus?",
+  "options": {
+   "A": "Cholestyramine",
+   "B": "Loratadine",
+   "C": "Naltrexone",
+   "D": "Prednisone"
+  },
+  "correct": "A",
+  "explanation": "Bile acid sequestrants such as cholestyramine are first-line for cholestatic pruritus, with rifampin and naltrexone as later options. Antihistamines are generally ineffective."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Primary Sclerosing Cholangitis (PSC): MRCP, Dominant Stricture & Cholangiocarcinoma",
+  "q": "A 32-year-old man with ulcerative colitis has pruritus and elevated alkaline phosphatase. MRCP shows multifocal strictures and dilatations of intra- and extrahepatic bile ducts. What is the most likely diagnosis?",
+  "options": {
+   "A": "Primary biliary cholangitis",
+   "B": "Primary sclerosing cholangitis",
+   "C": "Choledocholithiasis",
+   "D": "IgG4-related cholangitis"
+  },
+  "correct": "B",
+  "explanation": "Beaded multifocal biliary strictures in a patient with IBD indicate PSC. PBC affects small intrahepatic ducts and has positive AMA with normal imaging."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Primary Sclerosing Cholangitis (PSC): MRCP, Dominant Stricture & Cholangiocarcinoma",
+  "q": "A patient with long-standing PSC develops weight loss, worsening jaundice, and a new dominant stricture with a CA 19-9 of 400 U/mL. Which complication is most concerning?",
+  "options": {
+   "A": "Hepatocellular carcinoma",
+   "B": "Cholangiocarcinoma",
+   "C": "Pancreatic pseudocyst",
+   "D": "Gallbladder polyp"
+  },
+  "correct": "B",
+  "explanation": "PSC carries a markedly increased risk of cholangiocarcinoma, and a new dominant stricture with rising CA 19-9 should prompt brush cytology and further evaluation."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Wilson's Disease: Kayser-Fleischer Rings & D-Penicillamine",
+  "q": "A 17-year-old boy has tremor, dysarthria, and cirrhosis. Slit-lamp examination reveals golden-brown corneal rings. Which laboratory finding is expected?",
+  "options": {
+   "A": "Elevated serum ceruloplasmin",
+   "B": "Low serum ceruloplasmin and increased 24-hour urinary copper",
+   "C": "Elevated serum ferritin and transferrin saturation",
+   "D": "Low alpha-1 antitrypsin level"
+  },
+  "correct": "B",
+  "explanation": "Wilson's disease features low ceruloplasmin and high urinary copper excretion with Kayser-Fleischer rings. Elevated ferritin and transferrin saturation suggest hemochromatosis."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Wilson's Disease: Kayser-Fleischer Rings & D-Penicillamine",
+  "q": "A 22-year-old with Wilson's disease is started on therapy. Which drug acts by chelating copper and increasing urinary excretion?",
+  "options": {
+   "A": "Zinc acetate",
+   "B": "D-penicillamine",
+   "C": "Deferoxamine",
+   "D": "Cholestyramine"
+  },
+  "correct": "B",
+  "explanation": "D-penicillamine (and trientine) chelates copper and promotes urinary excretion. Zinc blocks intestinal copper absorption instead."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Wilson's Disease: Kayser-Fleischer Rings & D-Penicillamine",
+  "q": "A patient on D-penicillamine for Wilson's disease develops proteinuria and a positive ANA-associated rash. Which alternative is appropriate?",
+  "options": {
+   "A": "Trientine",
+   "B": "Iron chelation with deferasirox",
+   "C": "Phlebotomy",
+   "D": "Observation"
+  },
+  "correct": "A",
+  "explanation": "Trientine is an alternative chelator with fewer adverse effects such as nephrotic syndrome and lupus-like reactions. Phlebotomy is for iron overload."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Hereditary Hemochromatosis: HFE Mutation, Ferritin & Phlebotomy",
+  "q": "A 45-year-old man has fatigue, arthralgia of the second and third MCP joints, bronze skin, and diabetes. Which genetic mutation is most commonly responsible?",
+  "options": {
+   "A": "ATP7B",
+   "B": "HFE C282Y homozygosity",
+   "C": "SERPINA1",
+   "D": "CFTR"
+  },
+  "correct": "B",
+  "explanation": "Hereditary hemochromatosis is usually due to homozygous C282Y mutation of HFE. ATP7B causes Wilson's disease and SERPINA1 causes alpha-1 antitrypsin deficiency."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Hereditary Hemochromatosis: HFE Mutation, Ferritin & Phlebotomy",
+  "q": "A 50-year-old asymptomatic man has transferrin saturation of 62%, ferritin of 1,200 ng/mL, and C282Y homozygosity. What is the most appropriate treatment?",
+  "options": {
+   "A": "Deferoxamine infusion",
+   "B": "Therapeutic phlebotomy",
+   "C": "D-penicillamine",
+   "D": "Liver transplantation"
+  },
+  "correct": "B",
+  "explanation": "Phlebotomy is first-line treatment for hemochromatosis to deplete iron stores. Chelation is reserved for patients who cannot undergo phlebotomy."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Hereditary Hemochromatosis: HFE Mutation, Ferritin & Phlebotomy",
+  "q": "Which malignancy has the highest increased risk in patients with hemochromatosis and cirrhosis?",
+  "options": {
+   "A": "Cholangiocarcinoma",
+   "B": "Hepatocellular carcinoma",
+   "C": "Pancreatic adenocarcinoma",
+   "D": "Colon cancer"
+  },
+  "correct": "B",
+  "explanation": "Cirrhosis due to hemochromatosis carries a markedly increased risk of hepatocellular carcinoma, warranting 6-monthly ultrasound surveillance."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Alpha-1 Antitrypsin Deficiency: PiZZ & Liver/Lung Manifestations",
+  "q": "A 35-year-old nonsmoking man has early-onset basilar-predominant panacinar emphysema. Which finding is expected?",
+  "options": {
+   "A": "Low serum alpha-1 antitrypsin",
+   "B": "Low ceruloplasmin",
+   "C": "Elevated sweat chloride",
+   "D": "Positive AMA"
+  },
+  "correct": "A",
+  "explanation": "Alpha-1 antitrypsin deficiency causes panacinar emphysema in the lower lobes due to unopposed neutrophil elastase. Elevated sweat chloride suggests cystic fibrosis."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Alpha-1 Antitrypsin Deficiency: PiZZ & Liver/Lung Manifestations",
+  "q": "Liver biopsy in a patient with alpha-1 antitrypsin deficiency would show which finding?",
+  "options": {
+   "A": "PAS-positive, diastase-resistant globules in hepatocytes",
+   "B": "Mallory-Denk bodies with neutrophils",
+   "C": "Copper deposition on rhodanine stain",
+   "D": "Interface hepatitis with plasma cells"
+  },
+  "correct": "A",
+  "explanation": "The PiZZ misfolded protein accumulates in the ER of hepatocytes as PAS-positive, diastase-resistant globules. Mallory bodies suggest alcohol."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Alpha-1 Antitrypsin Deficiency: PiZZ & Liver/Lung Manifestations",
+  "q": "A patient with PiZZ alpha-1 antitrypsin deficiency and emphysema with low FEV1 is considered for specific therapy. Which is appropriate?",
+  "options": {
+   "A": "Intravenous alpha-1 antitrypsin augmentation therapy",
+   "B": "Oral zinc",
+   "C": "Ursodeoxycholic acid",
+   "D": "Penicillamine"
+  },
+  "correct": "A",
+  "explanation": "IV augmentation therapy is indicated for emphysema with documented deficiency. It does not treat the liver disease."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Cirrhosis Complications: Ascites, SBP, HRS, HE & Portal Hypertension",
+  "q": "A 58-year-old man with cirrhosis has fever, abdominal pain, and ascitic fluid with 400 neutrophils per microliter. What is the best treatment?",
+  "options": {
+   "A": "Intravenous cefotaxime with albumin",
+   "B": "Large-volume paracentesis only",
+   "C": "Oral lactulose",
+   "D": "Propranolol"
+  },
+  "correct": "A",
+  "explanation": "Spontaneous bacterial peritonitis (PMN of 250 or more) is treated with a third-generation cephalosporin plus IV albumin to reduce hepatorenal syndrome. Lactulose treats encephalopathy."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Cirrhosis Complications: Ascites, SBP, HRS, HE & Portal Hypertension",
+  "q": "A patient with cirrhosis and ascites develops rising creatinine without proteinuria, bland urine sediment, low urine sodium, and no response to volume expansion. What is the diagnosis?",
+  "options": {
+   "A": "Acute tubular necrosis",
+   "B": "Hepatorenal syndrome",
+   "C": "Prerenal azotemia from vomiting",
+   "D": "Glomerulonephritis"
+  },
+  "correct": "B",
+  "explanation": "Hepatorenal syndrome is functional kidney failure with low urine sodium and bland sediment that does not improve with volume expansion. Terlipressin or norepinephrine with albumin is used."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Cirrhosis Complications: Ascites, SBP, HRS, HE & Portal Hypertension",
+  "q": "A patient with cirrhosis has confusion and asterixis. Which therapy is first-line?",
+  "options": {
+   "A": "Neomycin alone",
+   "B": "Lactulose",
+   "C": "Protein restriction",
+   "D": "Flumazenil"
+  },
+  "correct": "B",
+  "explanation": "Lactulose is first-line for hepatic encephalopathy, with rifaximin added for recurrence. Protein restriction is not recommended."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Hepatocellular Carcinoma: Surveillance, BCLC Staging & Locoregional Therapy",
+  "q": "Which patient should undergo ultrasound surveillance for HCC every 6 months?",
+  "options": {
+   "A": "A 40-year-old with simple hepatic steatosis",
+   "B": "A 55-year-old with compensated cirrhosis from hepatitis C",
+   "C": "A 30-year-old with a hepatic hemangioma",
+   "D": "A 60-year-old with gallstones"
+  },
+  "correct": "B",
+  "explanation": "Patients with cirrhosis are recommended ultrasound surveillance (with or without AFP) every 6 months. Noncirrhotic steatosis alone does not require it."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Hepatocellular Carcinoma: Surveillance, BCLC Staging & Locoregional Therapy",
+  "q": "A 62-year-old with cirrhosis has a single 2.5 cm hepatic lesion with arterial enhancement and washout on multiphase CT. What is the diagnosis?",
+  "options": {
+   "A": "Hepatocellular carcinoma",
+   "B": "Hemangioma",
+   "C": "Focal nodular hyperplasia",
+   "D": "Hepatic abscess"
+  },
+  "correct": "A",
+  "explanation": "Arterial phase hyperenhancement with washout in a cirrhotic liver is diagnostic of HCC (LI-RADS 5) without biopsy. Hemangioma shows peripheral nodular enhancement."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Hepatocellular Carcinoma: Surveillance, BCLC Staging & Locoregional Therapy",
+  "q": "A patient with cirrhosis, Child-Pugh A, and a single 3 cm HCC is not a surgical candidate. Which therapy is appropriate?",
+  "options": {
+   "A": "Radiofrequency or microwave ablation",
+   "B": "Sorafenib only",
+   "C": "Observation",
+   "D": "Whipple procedure"
+  },
+  "correct": "A",
+  "explanation": "Very early or early HCC is treatable with ablation or resection, or transplantation. Systemic therapy is for advanced disease."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Cholangiocarcinoma: Intrahepatic, Perihilar (Klatskin) & Distal",
+  "q": "A 65-year-old man has painless jaundice and a hilar mass at the confluence of the right and left hepatic ducts. What is this tumor called?",
+  "options": {
+   "A": "Klatskin tumor",
+   "B": "Courvoisier tumor",
+   "C": "Intrahepatic cholangiocarcinoma",
+   "D": "Ampullary carcinoma"
+  },
+  "correct": "A",
+  "explanation": "A perihilar cholangiocarcinoma at the confluence of the hepatic ducts is known as a Klatskin tumor. Courvoisier sign refers to a palpable nontender gallbladder from distal obstruction."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Cholangiocarcinoma: Intrahepatic, Perihilar (Klatskin) & Distal",
+  "q": "Which is a risk factor for cholangiocarcinoma?",
+  "options": {
+   "A": "Primary sclerosing cholangitis",
+   "B": "Primary biliary cholangitis",
+   "C": "Hemochromatosis",
+   "D": "Alpha-1 antitrypsin carrier state"
+  },
+  "correct": "A",
+  "explanation": "PSC, liver flukes (Opisthorchis, Clonorchis), and choledochal cysts are major risk factors for cholangiocarcinoma."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Cholangiocarcinoma: Intrahepatic, Perihilar (Klatskin) & Distal",
+  "q": "A 70-year-old man has painless jaundice, a palpable nontender gallbladder, and dilated common bile duct and pancreatic duct. What is the likely location of the tumor?",
+  "options": {
+   "A": "Perihilar duct",
+   "B": "Distal common bile duct or ampulla",
+   "C": "Intrahepatic ducts",
+   "D": "Cystic duct only"
+  },
+  "correct": "B",
+  "explanation": "A distal obstruction leads to gallbladder distension (Courvoisier sign) with dilated biliary and pancreatic ducts. Perihilar tumors do not dilate the gallbladder."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "ERCP: Indications, Technique & Complications",
+  "q": "A 40-year-old woman has fever, jaundice, and right upper quadrant pain with hypotension and confusion. Ultrasound shows a dilated common bile duct. What is the best next step?",
+  "options": {
+   "A": "Urgent ERCP with biliary decompression",
+   "B": "Elective cholecystectomy",
+   "C": "Outpatient MRCP",
+   "D": "Observation"
+  },
+  "correct": "A",
+  "explanation": "This is suppurative cholangitis (Reynolds pentad) requiring antibiotics and urgent biliary drainage by ERCP."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "ERCP: Indications, Technique & Complications",
+  "q": "The most common complication of ERCP is:",
+  "options": {
+   "A": "Post-ERCP pancreatitis",
+   "B": "Perforation",
+   "C": "Bleeding",
+   "D": "Cholangitis"
+  },
+  "correct": "A",
+  "explanation": "Post-ERCP pancreatitis is the most common complication, reduced by rectal indomethacin and pancreatic stent placement in high-risk patients."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "ERCP: Indications, Technique & Complications",
+  "q": "Which measure reduces the risk of post-ERCP pancreatitis in a high-risk patient?",
+  "options": {
+   "A": "Rectal indomethacin",
+   "B": "Intravenous heparin",
+   "C": "Oral antacids",
+   "D": "Fasting for 48 hours"
+  },
+  "correct": "A",
+  "explanation": "Rectal NSAIDs (indomethacin or diclofenac) and aggressive hydration with lactated Ringer's reduce post-ERCP pancreatitis."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "EUS: Pancreatobiliary Staging & FNA",
+  "q": "A 62-year-old man has a 2 cm pancreatic head mass seen on CT. Which test provides tissue diagnosis with the lowest risk of tumor seeding?",
+  "options": {
+   "A": "Percutaneous CT-guided biopsy",
+   "B": "EUS-guided fine-needle aspiration",
+   "C": "Laparotomy biopsy",
+   "D": "Serum CA 19-9"
+  },
+  "correct": "B",
+  "explanation": "EUS-FNA or FNB has lower seeding risk than percutaneous biopsy and is the preferred method of tissue sampling for pancreatic masses."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "EUS: Pancreatobiliary Staging & FNA",
+  "q": "EUS is most useful for local staging of which of the following?",
+  "options": {
+   "A": "Pancreatic cancer T and N staging",
+   "B": "Hepatic hemangioma",
+   "C": "Colonic polyp",
+   "D": "Gastric volvulus"
+  },
+  "correct": "A",
+  "explanation": "EUS gives high-resolution T and N staging of pancreatobiliary and esophageal tumors and enables FNA of nodes."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "EUS: Pancreatobiliary Staging & FNA",
+  "q": "A patient has a pancreatic cystic lesion with mucin-rich fluid, high CEA and low amylase. What is the most likely diagnosis?",
+  "options": {
+   "A": "Mucinous cystic neoplasm",
+   "B": "Pseudocyst",
+   "C": "Serous cystadenoma",
+   "D": "Acute necrotic collection"
+  },
+  "correct": "A",
+  "explanation": "High CEA with low amylase suggests a mucinous neoplasm. Pseudocysts have high amylase and low CEA, and serous cystadenomas have low CEA."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Colonoscopy: Quality Indicators, Polypectomy & Complications",
+  "q": "A 62-year-old man undergoes colonoscopy. Which is the generally recommended minimum adenoma detection rate for overall screening?",
+  "options": {
+   "A": "At least 25 percent",
+   "B": "At least 5 percent",
+   "C": "At least 50 percent",
+   "D": "At least 75 percent"
+  },
+  "correct": "A",
+  "explanation": "Adenoma detection rate benchmark is at least 25 percent overall (30 percent men, 20 percent women), and a higher ADR is associated with lower interval cancer."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Paracentesis: Diagnostic & Therapeutic, Cell Count Interpretation",
+  "q": "A 55-year-old with cirrhosis and ascites has ascitic fluid with a PMN count of 300 per microliter and positive culture. Which diagnosis is correct?",
+  "options": {
+   "A": "Spontaneous bacterial peritonitis",
+   "B": "Secondary bacterial peritonitis",
+   "C": "Culture-negative neutrocytic ascites",
+   "D": "Malignant ascites"
+  },
+  "correct": "A",
+  "explanation": "PMN of 250 or more with a positive culture and a single organism defines SBP."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Paracentesis: Diagnostic & Therapeutic, Cell Count Interpretation",
+  "q": "A patient with cirrhosis undergoes large-volume paracentesis of 7 liters. What should be given to prevent post-paracentesis circulatory dysfunction?",
+  "options": {
+   "A": "IV albumin",
+   "B": "Normal saline bolus",
+   "C": "Furosemide",
+   "D": "Octreotide"
+  },
+  "correct": "A",
+  "explanation": "For paracentesis over 5 liters, give albumin (6-8 g per liter removed) to prevent circulatory dysfunction and renal injury."
+ },
+ {
+  "specialty": "Gastroenterology",
+  "topic": "Paracentesis: Diagnostic & Therapeutic, Cell Count Interpretation",
+  "q": "The serum-ascites albumin gradient is 1.8 g/dL. Which is the most likely cause?",
+  "options": {
+   "A": "Portal hypertension from cirrhosis",
+   "B": "Peritoneal carcinomatosis",
+   "C": "Tuberculous peritonitis",
+   "D": "Nephrotic syndrome"
+  },
+  "correct": "A",
+  "explanation": "SAAG of 1.1 or more indicates portal hypertension (cirrhosis, heart failure), while peritoneal carcinomatosis, TB, and nephrotic syndrome give low SAAG."
+ }
+]

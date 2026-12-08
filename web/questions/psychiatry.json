@@ -1,0 +1,3350 @@
+{
+ "specialty": "Psychiatry",
+ "questions": [
+  {
+   "id": "q_975ba3c8",
+   "topics": [],
+   "q": "A 35-year-old man has been in hospital for a hip fracture. He develops agitation, disorientation, picking at his IV line, and visual hallucinations on day 3 post-surgery. Vitals: HR 106, BP 150/95. What is the diagnosis?",
+   "options": {
+    "A": "Dementia",
+    "B": "Schizophrenia",
+    "C": "Delirium",
+    "D": "Malingering"
+   },
+   "correct": "C",
+   "explanation": "Delirium: acute onset, fluctuating course, impaired attention. Hyperactive type (most visible): agitation, hallucinations, autonomic instability. Risk factors: surgery, opioids, anticholinergics, infections, urinary retention, sleep deprivation. Haloperidol for agitation; find and treat underlying cause."
+  },
+  {
+   "id": "q_b3ccabbd",
+   "topics": [
+    "Obsessive-Compulsive Disorder (OCD): ERP & SSRI Treatment"
+   ],
+   "q": "A 28-year-old woman has recurrent, intrusive thoughts about contamination that she recognises as excessive. She spends 3-4 hours daily washing her hands. This interferes significantly with work. What is first-line pharmacotherapy?",
+   "options": {
+    "A": "Lorazepam",
+    "B": "Haloperidol",
+    "C": "Fluoxetine (SSRI)",
+    "D": "Lithium"
+   },
+   "correct": "C",
+   "explanation": "OCD: unwanted intrusive obsessions + compulsive rituals to neutralise anxiety. First-line: SSRI (e.g., fluoxetine, fluvoxamine, sertraline) at higher doses than depression, plus CBT with exposure and response prevention (ERP). Higher SSRI doses needed (e.g., fluoxetine 60-80 mg).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ef1dd86d",
+   "topics": [],
+   "q": "A 25-year-old man has had two episodes of psychosis with full recovery. He now has poverty of speech, social withdrawal, and blunted affect for 6 months with no acute psychosis. IQ has declined. Diagnosis?",
+   "options": {
+    "A": "Bipolar disorder",
+    "B": "Schizophrenia (negative symptoms between episodes)",
+    "C": "Major depression with psychotic features",
+    "D": "Schizoaffective disorder"
+   },
+   "correct": "B",
+   "explanation": "Schizophrenia: positive symptoms (hallucinations, delusions) + negative symptoms (poverty of speech, avolition, anhedonia, blunted affect, social withdrawal). DSM-5: ≥2 symptoms ≥6 months with ≥1 month of active symptoms. First-line: second-generation antipsychotics (risperidone, olanzapine, aripiprazole)."
+  },
+  {
+   "id": "q_946d0eb1",
+   "topics": [],
+   "q": "A 20-year-old woman presents after her 3rd suicide attempt by overdose. She has a history of intense relationships, fear of abandonment, chronic emptiness, and self-harm by cutting. Axis II diagnosis?",
+   "options": {
+    "A": "Bipolar I disorder",
+    "B": "Borderline personality disorder (BPD/EUPD)",
+    "C": "PTSD",
+    "D": "Narcissistic personality disorder"
+   },
+   "correct": "B",
+   "explanation": "BPD (DSM-5): unstable identity, intense unstable relationships, self-harm, suicidality, chronic emptiness, fear of abandonment, emotional dysregulation. NICE NG62: DBT is most evidence-based psychological treatment. No medications specifically licensed for BPD."
+  },
+  {
+   "id": "q_86f705c2",
+   "topics": [
+    "Obsessive-Compulsive Disorder (OCD): ERP & SSRI Treatment"
+   ],
+   "q": "A 45-year-old man has recurrent, intrusive thoughts about contamination that he knows are irrational. He washes his hands 50 times per day, taking 3 hours. This is ego-dystonic and causes severe distress. Best treatment?",
+   "options": {
+    "A": "Diazepam 5 mg TDS",
+    "B": "CBT with Exposure and Response Prevention (ERP) ± SSRI",
+    "C": "Clozapine",
+    "D": "Psychoanalysis"
+   },
+   "correct": "B",
+   "explanation": "OCD treatment (NICE NG31): CBT with ERP is first-line (mild-moderate: CBT/ERP alone; moderate-severe: CBT/ERP + SSRI). SSRIs: sertraline, fluoxetine, fluvoxamine, paroxetine, clomipramine. ERP involves graded exposure to obsessional triggers while preventing compulsive rituals.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_584aa143",
+   "topics": [],
+   "q": "A 55-year-old woman has elevated mood, pressured speech, decreased need for sleep (2h), grandiosity, reckless spending, and is sleeping only 2h/night for 10 days, causing hospitalisation. Diagnosis?",
+   "options": {
+    "A": "Hypomania — no treatment needed",
+    "B": "Manic episode (Bipolar I) — mood stabiliser + antipsychotic",
+    "C": "ADHD",
+    "D": "Substance intoxication"
+   },
+   "correct": "B",
+   "explanation": "Mania (DSM-5): ≥7 days of elevated/irritable mood + ≥3 symptoms (grandiosity, decreased sleep, pressured speech, racing thoughts, distractibility, goal-directed activity, risky behaviour), severe enough to cause hospitalisation or impair function. Bipolar I = manic episode. Acute treatment: lithium, valproate, or quetiapine ± short-term benzodiazepine."
+  },
+  {
+   "id": "q_42e90a61",
+   "topics": [],
+   "q": "A 70-year-old man with Parkinson's disease develops visual hallucinations (sees small animals) 2 weeks after starting levodopa. He remains well-oriented. Treatment?",
+   "options": {
+    "A": "Haloperidol 5 mg",
+    "B": "Quetiapine (preferred in Parkinson's) or clozapine",
+    "C": "Risperidone 2 mg",
+    "D": "Stop all medications immediately"
+   },
+   "correct": "B",
+   "explanation": "Parkinson's psychosis: quetiapine (lowest D2 blockade, minimal motor side effects) or clozapine (most evidence but requires FBC monitoring). AVOID typical antipsychotics and risperidone/olanzapine — significantly worsen parkinsonism."
+  },
+  {
+   "id": "q_13d13309",
+   "topics": [
+    "Anorexia Nervosa: Restricting vs Binge-Purge Subtypes"
+   ],
+   "q": "A 15-year-old girl has not eaten >500 kcal/day for 6 months, BMI 15.2, amenorrhoea, lanugo, bradycardia (HR 44), K+ 2.9. Most urgent medical concern?",
+   "options": {
+    "A": "Dental erosion",
+    "B": "Refeeding syndrome risk (hypophosphataemia) + electrolyte imbalances/arrhythmia",
+    "C": "Constipation",
+    "D": "Acne"
+   },
+   "correct": "B",
+   "explanation": "Anorexia nervosa medical emergencies: refeeding syndrome (hypophosphataemia when calories reintroduced), hypokalaemia → cardiac arrhythmias, bradycardia. MARSIPAN: admit if HR <50, K+ <3.0. Introduce calories slowly (<10 kcal/kg/day), supplement thiamine and phosphate.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_46d29320",
+   "topics": [],
+   "q": "A 30-year-old woman has PTSD following a sexual assault 2 years ago. She has flashbacks, nightmares, hypervigilance, emotional numbing, and avoids all reminders. First-line psychological treatment?",
+   "options": {
+    "A": "Supportive counselling alone",
+    "B": "Trauma-focused CBT (TF-CBT) or EMDR",
+    "C": "Prolonged benzodiazepine therapy",
+    "D": "Medication only"
+   },
+   "correct": "B",
+   "explanation": "PTSD treatment (NICE NG116): Trauma-focused CBT (including prolonged exposure, cognitive processing therapy) and EMDR (Eye Movement Desensitisation and Reprocessing) are the most effective first-line treatments. SSRIs (sertraline, paroxetine) are second-line. Benzodiazepines are contraindicated — worsen long-term outcomes."
+  },
+  {
+   "id": "q_aa0a28e3",
+   "topics": [],
+   "q": "A 22-year-old man presents with first-episode psychosis: auditory hallucinations (hearing voices commenting on his actions), persecutory delusions, and disorganised speech for 4 weeks. He has used cannabis regularly since age 15. First-line management?",
+   "options": {
+    "A": "Inpatient admission and high-dose antipsychotic immediately",
+    "B": "Early Intervention in Psychosis (EIP) team referral; oral atypical antipsychotic (aripiprazole, olanzapine, or risperidone) at lowest effective dose + CBT for psychosis (CBTp)",
+    "C": "Benzodiazepine only for agitation",
+    "D": "Long-acting injectable antipsychotic immediately"
+   },
+   "correct": "B",
+   "explanation": "First-episode psychosis: NICE NG185 recommends EIP team (within 2 weeks of referral), oral second-generation antipsychotic (olanzapine, aripiprazole, risperidone), and CBT for psychosis. Duration of untreated psychosis (DUP) strongly predicts outcomes — early treatment improves prognosis. Cannabis use is a recognised risk factor for psychosis (THC disrupts endocannabinoid system). Family intervention + social recovery. Avoid high doses initially (minimum effective dose principle)."
+  },
+  {
+   "id": "q_fcdd44ac",
+   "topics": [
+    "Electroconvulsive Therapy (ECT): Indications & Procedure"
+   ],
+   "q": "A 50-year-old woman with treatment-resistant depression (failed 2 adequate antidepressant courses) has intrusive thoughts of suicide. She asks about electroconvulsive therapy (ECT). What should she be told?",
+   "options": {
+    "A": "ECT is experimental with no evidence base",
+    "B": "ECT has the highest response rate of any treatment for severe/treatment-resistant depression (~70-80%); main side effect is transient anterograde and retrograde memory loss",
+    "C": "ECT causes permanent severe cognitive impairment in all patients",
+    "D": "ECT is only used for schizophrenia"
+   },
+   "correct": "B",
+   "explanation": "ECT: the most effective acute treatment for severe/TRD/suicidal depression (~70-80% response; superior to pharmacotherapy in meta-analyses). Also used in: catatonia, treatment-resistant mania, severe depression in pregnancy. Mechanism: unknown, but involves multiple neurotransmitter systems. Side effects: transient anterograde and retrograde memory loss (usually resolves 1-6 months post-ECT), confusion post-ictal. Requires general anaesthesia. NICE guidelines: offer in severe, treatment-resistant, life-threatening depression.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_3752a08f",
+   "topics": [],
+   "q": "A 35-year-old man has generalised anxiety disorder (GAD — excessive, uncontrollable worry for >6 months about multiple domains, affecting daily life, with physical symptoms). First-line psychological treatment?",
+   "options": {
+    "A": "Prolonged exposure (PE) therapy",
+    "B": "CBT (cognitive behavioural therapy) focusing on worry and cognitive restructuring; SSRI/SNRI (sertraline, escitalopram) if CBT not available or patient preference",
+    "C": "Psychodynamic psychotherapy",
+    "D": "Benzodiazepines as first-line"
+   },
+   "correct": "B",
+   "explanation": "GAD (NICE NG197): first-line — high-intensity CBT (including worry postponement, cognitive restructuring, intolerance of uncertainty work) or pharmacotherapy (sertraline first-line SSRI; duloxetine first-line SNRI). Benzodiazepines: maximum 2-4 weeks only (tolerance, dependence, cognitive impairment). Pregabalin: evidence-based for GAD (and licensed in UK) but second-line to CBT/SSRIs. Applied relaxation (AR) is an alternative psychological therapy."
+  },
+  {
+   "id": "q_77145159",
+   "topics": [],
+   "q": "A 20-year-old man is admitted acutely with paranoid delusions (MI6 has implanted a tracking device in his tooth), command auditory hallucinations, thought insertion, and grossly disorganised behaviour for 3 weeks. This is his first episode. First-line antipsychotic choice principles?",
+   "options": {
+    "A": "Clozapine as first-line (only for treatment-resistant)",
+    "B": "Second-generation (atypical) antipsychotic at the lowest effective dose — risperidone, olanzapine, quetiapine, or aripiprazole; balance efficacy vs side effect profile; monitor metabolic parameters; olanzapine/risperidone most prescribed in UK",
+    "C": "High-dose typical antipsychotic (haloperidol 20 mg) immediately",
+    "D": "Benzodiazepine alone"
+   },
+   "correct": "B",
+   "explanation": "First episode psychosis (FEP) antipsychotic choice: all second-generation antipsychotics are broadly equivalent in efficacy. Choose based on side effect profile: weight gain (olanzapine > quetiapine > risperidone > aripiprazole), extrapyramidal effects (risperidone > others), sedation (olanzapine, quetiapine), prolactin elevation (risperidone). Clozapine: reserved for treatment-resistant schizophrenia (failure of ≥2 antipsychotics). EIP team follow-up."
+  },
+  {
+   "id": "q_5b54ece7",
+   "topics": [
+    "Bipolar I Disorder: Manic Episode Criteria & Mood Stabilizers",
+    "Lithium Toxicity: Monitoring & Management"
+   ],
+   "q": "A 55-year-old man with bipolar I disorder is stable on lithium (level 0.7 mmol/L). His new GP starts him on ibuprofen for osteoarthritis. Three weeks later he has tremor, ataxia, dysarthria, and confusion. Lithium level is 2.4 mmol/L. Management?",
+   "options": {
+    "A": "Reduce lithium dose only",
+    "B": "Lithium toxicity — stop lithium immediately; IV fluids (0.9% saline — increases renal lithium clearance); if level >2.5 or severe neurological symptoms: haemodialysis; monitor level 6-hourly until <1.0 and asymptomatic; warn about NSAIDs contraindication in future",
+    "C": "Benzodiazepine for tremor",
+    "D": "Switch to valproate only"
+   },
+   "correct": "B",
+   "explanation": "Lithium toxicity (level >1.5 moderate; >2.0 severe): NSAIDs inhibit prostaglandin synthesis → reduce GFR → reduce renal lithium clearance → lithium accumulation. Toxic features: coarse tremor, ataxia, dysarthria, confusion → seizures, coma. Treatment: stop lithium, IV saline (promotes renal excretion), haemodialysis for level >2.5 or severe symptoms. Long-term neurological sequelae (SILENT syndrome) possible.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_cba52584",
+   "topics": [
+    "Bipolar II Disorder: Hypomania vs Mania"
+   ],
+   "q": "A 40-year-old woman has a 6-month history of recurrent episodes of sadness, hopelessness, worthlessness, insomnia, and anhedonia. She also has 2-3 day periods of elevated mood, increased energy, decreased sleep need, and 'feeling fantastic' without functional impairment or psychosis. She was previously diagnosed with unipolar depression and given an SSRI, which seemed to make her worse. Diagnosis?",
+   "options": {
+    "A": "Unipolar major depression — switch SSRI",
+    "B": "Bipolar II disorder — hypomanic episodes + depressive episodes; SSRIs as monotherapy are contraindicated (can induce rapid cycling or mania); treat with mood stabiliser (lithium — best evidence for bipolar depression; lamotrigine, quetiapine)",
+    "C": "Borderline personality disorder",
+    "D": "Cyclothymia"
+   },
+   "correct": "B",
+   "explanation": "Bipolar II disorder: major depressive episodes + hypomanic episodes (not full mania). Hypomania: <7 days, no hospitalisation, no psychosis, no severe functional impairment. SSRIs as monotherapy in bipolar depression: evidence of risk of precipitating hypomanic/manic switch or rapid cycling. First-line for bipolar depression: quetiapine, lithium, or lamotrigine. Mood stabiliser is essential. This is the most commonly missed diagnosis in psychiatric outpatients.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_bcfb66e2",
+   "topics": [
+    "Dementia: Alzheimer's, Vascular, Lewy Body, Frontotemporal"
+   ],
+   "q": "A 70-year-old woman with dementia (MMSE 14/30) is admitted to hospital. She has been refusing food and medications for 5 days. Her daughter says she has always been independent and 'would never want to be like this.' No ADRT exists. Capacity assessment: she cannot retain information about her diagnosis or treatment and cannot weigh consequences. What legal framework applies?",
+   "options": {
+    "A": "Her daughter can consent on her behalf as next of kin",
+    "B": "She lacks capacity — Mental Capacity Act 2005 (MCA) best-interests decision applies; involve family, MDT, IMCA if no family; consider advance care planning; nutritional support may be in her best interests if the admission is treatable and she has capacity to recover",
+    "C": "No one can make decisions for her — do nothing",
+    "D": "She should be detained under the Mental Health Act"
+   },
+   "correct": "B",
+   "explanation": "Incapacitated adult (MCA 2005): next of kin has NO legal authority to consent or refuse treatment. Best-interests decision-making: MDT + family/friends (their views about the patient's known wishes are important input, not determinative). IMCA (Independent Mental Capacity Advocate): for unbefriended patients making significant decisions. Deprivation of Liberty Safeguards (DoLS): if patient needs to be prevented from leaving for their best interests. LPA for Health & Welfare: overrides next of kin if activated.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_b503e4dc",
+   "topics": [],
+   "q": "A 45-year-old man has insomnia, hypervigilance, nightmares, and intrusive flashbacks after witnessing a colleague's fatal accident at work 8 months ago. He has been avoiding going back to work. PTSD is confirmed. He asks about medication. First-line pharmacotherapy?",
+   "options": {
+    "A": "Diazepam 5 mg TDS",
+    "B": "SSRI (sertraline or paroxetine — licensed for PTSD in UK) or SNRI (venlafaxine); medication is second-line after trauma-focused CBT (TF-CBT) or EMDR; prazosin (alpha-1 blocker) for nightmares; avoid benzodiazepines (evidence of harm in PTSD long-term)",
+    "C": "Antipsychotic as first-line",
+    "D": "Beta-blocker to prevent PTSD from consolidating"
+   },
+   "correct": "B",
+   "explanation": "PTSD pharmacotherapy (NICE NG116, 2018): psychological therapy (TF-CBT, EMDR) is preferred first-line over medication. If medication is used: sertraline (licensed for PTSD in UK) or venlafaxine. Prazosin: reduces trauma nightmares (acts on alpha-1 adrenergic receptors reducing CNS noradrenaline). Benzodiazepines: NOT recommended — impair emotional processing and fear extinction, associated with worse PTSD outcomes. Propranolol: does not prevent PTSD."
+  },
+  {
+   "id": "q_a0144ebe",
+   "topics": [],
+   "q": "A 55-year-old man has been hearing voices for 20 years and has tried olanzapine, risperidone, and quetiapine at adequate doses and durations — all have failed. His voices are distressing and command him to hurt himself. Which medication is indicated?",
+   "options": {
+    "A": "Amisulpride alone",
+    "B": "Clozapine — the only antipsychotic with proven efficacy in treatment-resistant schizophrenia (failure of ≥2 antipsychotics including ≥1 second-generation); requires CPMS (Clozapine Patient Monitoring Service) registration; weekly FBC for 18 weeks, then fortnightly, then monthly",
+    "C": "Haloperidol decanoate depot",
+    "D": "Add a second antipsychotic (polypharmacy)"
+   },
+   "correct": "B",
+   "explanation": "Treatment-resistant schizophrenia (TRS): defined as failure of ≥2 antipsychotics (≥1 second-generation) at adequate dose and duration (≥4-6 weeks each). Clozapine: 60% response rate in TRS vs 0-4% for other antipsychotics. NICE: recommend clozapine for TRS. Monitoring: FBC (agranulocytosis — 1-2%, usually in first 18 weeks), metabolic parameters, ECG (QTc), cardiac (myocarditis, cardiomyopathy in first month). Never combine with other clozapine or carbamazepine."
+  },
+  {
+   "id": "q_6e4800fe",
+   "topics": [
+    "Anorexia Nervosa: Restricting vs Binge-Purge Subtypes"
+   ],
+   "q": "A 20-year-old woman with anorexia nervosa (BMI 13.5, bradycardia HR 40, K+ 2.7, on nasogastric feeding) asks to discharge herself. She has capacity. What is the legal framework for involuntary treatment of AN?",
+   "options": {
+    "A": "If she has capacity, she must be discharged immediately",
+    "B": "Anorexia nervosa can be treated compulsorily under the Mental Health Act 1983 (Section 3) if she has a mental disorder that makes compulsory treatment necessary for her health or safety — nasogastric feeding is classified as medical treatment for AN under the MHA; her capacity may be impaired by the illness itself",
+    "C": "MCA best interests can always be used for AN",
+    "D": "No legal route exists for compulsory AN treatment"
+   },
+   "correct": "B",
+   "explanation": "Compulsory treatment of AN (MHA 1983): MHA can be used for anorexia nervosa — it qualifies as a mental disorder. Nasogastric feeding is treatment for the mental disorder (AN), not just medical treatment, so can be authorised under MHA Section 3 even in a capacitous patient if criteria met. Capacity in AN: the eating disorder itself may impair capacity (inability to weigh treatment consequences objectively). MCA can also be used if she truly lacks capacity. An MDT, CAMHS/adult eating disorder team and, where needed, the courts make these decisions.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_67cbcba6",
+   "topics": [],
+   "q": "A 30-year-old woman has persistent low mood, fatigue, and poor concentration since her baby was born 8 months ago. She has thoughts of harming herself but no plan. She has tried sertraline for 4 months at 100 mg/day with minimal response. Next-line medication strategy?",
+   "options": {
+    "A": "Add diazepam for the anxiety component",
+    "B": "NICE NG192 (Perinatal mental health): switch antidepressant (e.g. venlafaxine, mirtazapine) or augment (add lithium, atypical antipsychotic); psychological therapy (high-intensity CBT); urgent referral to perinatal mental health team; assess safety of medications during breastfeeding",
+    "C": "Stop medication and rely on psychological therapy only",
+    "D": "Discharge — postnatal depression resolves spontaneously"
+   },
+   "correct": "B",
+   "explanation": "Perinatal mental health (NICE NG192): postnatal depression affects 10-15% of mothers. After failure of a first SSRI: switch (venlafaxine, mirtazapine) or augment (lithium, quetiapine, aripiprazole). Perinatal pharmacology: most antidepressants are compatible with breastfeeding (sertraline and paroxetine preferred — low breast milk levels). Psychological therapies: high-intensity CBT with perinatal mental health team. Severe/self-harm risk: urgent specialist perinatal team referral. Mother and baby units: for severe cases requiring inpatient care."
+  },
+  {
+   "id": "q_ed834180",
+   "topics": [
+    "Mental Status Examination (MSE): Components & Documentation"
+   ],
+   "q": "During an interview, a clinician asks a patient what he would do if he found a stamped, addressed envelope lying on the street. Which component of the mental status examination is being assessed?",
+   "options": {
+    "A": "Orientation",
+    "B": "Abstract thinking",
+    "C": "Judgment",
+    "D": "Insight"
+   },
+   "correct": "C",
+   "explanation": "Asking how a person would act in a hypothetical social situation tests judgment. Insight concerns awareness of one's own illness, and abstract thinking is tested with proverbs or similarities."
+  },
+  {
+   "id": "q_5b29ce2d",
+   "topics": [
+    "Mental Status Examination (MSE): Components & Documentation"
+   ],
+   "q": "A 40-year-old man says he has felt 'sad all the time' for weeks. During the interview his face shows little expression and does not change with topic. Which documentation is most accurate?",
+   "options": {
+    "A": "Mood: euthymic; affect: labile",
+    "B": "Mood: sad (subjective); affect: flat",
+    "C": "Mood: sad; affect: euthymic and broad",
+    "D": "Mood: flat; affect: sad"
+   },
+   "correct": "B",
+   "explanation": "Mood is the patient's sustained subjective emotional state, whereas affect is the clinician's observation of expressed emotion. Here mood is sad and affect is flat or restricted."
+  },
+  {
+   "id": "q_b93be141",
+   "topics": [
+    "Mental Status Examination (MSE): Components & Documentation"
+   ],
+   "q": "A 33-year-old man tells the interviewer that his neighbors are poisoning his food through the ventilation system. He speaks in a logical, goal-directed manner. Under which MSE heading should this belief be recorded?",
+   "options": {
+    "A": "Cognition",
+    "B": "Thought content",
+    "C": "Perception",
+    "D": "Thought process"
+   },
+   "correct": "B",
+   "explanation": "A fixed false belief is a delusion and is recorded under thought content. Thought process describes the form of thinking (for example, loose associations or flight of ideas), which is intact here."
+  },
+  {
+   "id": "q_f86eb284",
+   "topics": [
+    "Psychiatric Interview Techniques & Therapeutic Alliance"
+   ],
+   "q": "A 29-year-old woman hesitates while describing an assault. The clinician says, 'It sounds like that experience was terribly painful for you.' Which interviewing technique is this?",
+   "options": {
+    "A": "Empathic reflection (validation)",
+    "B": "Interpretation",
+    "C": "Confrontation",
+    "D": "Premature reassurance"
+   },
+   "correct": "A",
+   "explanation": "Naming and acknowledging the patient's emotion is empathic reflection, which builds therapeutic alliance. Confrontation points out inconsistencies, and interpretation offers unconscious meaning."
+  },
+  {
+   "id": "q_7b75a64c",
+   "topics": [
+    "Psychiatric Interview Techniques & Therapeutic Alliance"
+   ],
+   "q": "A 45-year-old man with persecutory delusions is guarded and distrustful on interview. Which approach best supports rapport?",
+   "options": {
+    "A": "Remain calm and respectful, acknowledge his distress, and neither argue with nor endorse the delusion",
+    "B": "Tell him firmly that his beliefs are false",
+    "C": "Sit very close and use frequent touch to reassure him",
+    "D": "Agree that he is being persecuted to gain trust"
+   },
+   "correct": "A",
+   "explanation": "Paranoid patients respond to honesty, respect and neutrality without colluding with or directly challenging delusions. Arguing or agreeing both damage the alliance."
+  },
+  {
+   "id": "q_fd9d663e",
+   "topics": [
+    "Psychiatric Interview Techniques & Therapeutic Alliance"
+   ],
+   "q": "A clinician needs to assess suicide risk in a patient with depression. Which approach is most appropriate?",
+   "options": {
+    "A": "Avoid the topic unless the patient raises it",
+    "B": "Ask directly and nonjudgmentally about suicidal thoughts, plans and intent",
+    "C": "Use euphemisms to avoid upsetting the patient",
+    "D": "Ask only family members about suicidal thoughts"
+   },
+   "correct": "B",
+   "explanation": "Asking directly about suicide does not increase risk and gives the most accurate information. Avoidance or euphemisms may leave risk undetected."
+  },
+  {
+   "id": "q_9006f4dd",
+   "topics": [
+    "Major Depressive Disorder: DSM-5 Criteria & Treatment Algorithm"
+   ],
+   "q": "A 28-year-old man reports 3 weeks of depressed mood, loss of interest, insomnia, fatigue, guilt, poor concentration and an 8-lb weight loss. TSH and drug screen are normal and he has never had manic symptoms. What is the diagnosis?",
+   "options": {
+    "A": "Adjustment disorder with depressed mood",
+    "B": "Persistent depressive disorder",
+    "C": "Bipolar II disorder",
+    "D": "Major depressive disorder"
+   },
+   "correct": "D",
+   "explanation": "DSM-5 requires at least 5 symptoms for 2 weeks, including depressed mood or anhedonia, with functional impairment. Persistent depressive disorder requires 2 years, and there is no history of hypomania."
+  },
+  {
+   "id": "q_bcbadd68",
+   "topics": [
+    "Major Depressive Disorder: DSM-5 Criteria & Treatment Algorithm"
+   ],
+   "q": "A 35-year-old woman with moderate major depressive disorder and no medical comorbidities wants medication. Which is the most appropriate first-line agent?",
+   "options": {
+    "A": "Amitriptyline",
+    "B": "Phenelzine",
+    "C": "Sertraline",
+    "D": "Lithium"
+   },
+   "correct": "C",
+   "explanation": "SSRIs are first-line for major depression because of efficacy, tolerability and safety in overdose. TCAs and MAOIs are reserved for later lines, and lithium is not a monotherapy for unipolar depression."
+  },
+  {
+   "id": "q_00e6be26",
+   "topics": [
+    "Major Depressive Disorder: DSM-5 Criteria & Treatment Algorithm"
+   ],
+   "q": "A 72-year-old man with severe depression, mood-congruent delusions of bodily decay and suicidal intent has stopped eating and drinking. Which treatment is most appropriate?",
+   "options": {
+    "A": "Start a benzodiazepine alone",
+    "B": "Increase the dose of an SSRI and reassess in 6 weeks",
+    "C": "Outpatient supportive psychotherapy",
+    "D": "Electroconvulsive therapy"
+   },
+   "correct": "D",
+   "explanation": "ECT is rapidly effective and is indicated for psychotic depression with high suicide risk or food refusal. Waiting weeks for an SSRI is unsafe."
+  },
+  {
+   "id": "q_30c04f1d",
+   "topics": [
+    "Persistent Depressive Disorder (Dysthymia)"
+   ],
+   "q": "A 30-year-old man reports 3 years of depressed mood on most days, low energy, poor self-esteem and hopelessness. He has never been symptom-free for more than 2 months and still works. What is the diagnosis?",
+   "options": {
+    "A": "Adjustment disorder",
+    "B": "Major depressive disorder, single episode",
+    "C": "Persistent depressive disorder",
+    "D": "Cyclothymic disorder"
+   },
+   "correct": "C",
+   "explanation": "Depressed mood for most days for at least 2 years in adults, with no symptom-free interval longer than 2 months, defines persistent depressive disorder. Fewer symptoms are needed than for major depression."
+  },
+  {
+   "id": "q_f3d865f5",
+   "topics": [
+    "Persistent Depressive Disorder (Dysthymia)"
+   ],
+   "q": "Which is the most appropriate first-line pharmacotherapy for persistent depressive disorder?",
+   "options": {
+    "A": "Haloperidol",
+    "B": "Lithium monotherapy",
+    "C": "An SSRI such as sertraline",
+    "D": "Alprazolam"
+   },
+   "correct": "C",
+   "explanation": "SSRIs (alone or with psychotherapy such as CBT) are first-line for persistent depressive disorder. Benzodiazepines do not treat depression and carry dependence risk."
+  },
+  {
+   "id": "q_221cde50",
+   "topics": [
+    "Persistent Depressive Disorder (Dysthymia)"
+   ],
+   "q": "A 40-year-old woman with a 4-year history of low-grade depression develops 5 weeks of worse mood, anhedonia, insomnia and suicidal thoughts. Which diagnosis best describes this?",
+   "options": {
+    "A": "Bipolar II disorder",
+    "B": "Cyclothymic disorder",
+    "C": "Normal bereavement",
+    "D": "Major depressive episode superimposed on persistent depressive disorder (double depression)"
+   },
+   "correct": "D",
+   "explanation": "A full major depressive episode occurring on top of chronic dysthymia is called double depression. Nothing suggests hypomania, so bipolar II is unlikely."
+  },
+  {
+   "id": "q_cedec2ed",
+   "topics": [
+    "Bipolar I Disorder: Manic Episode Criteria & Mood Stabilizers"
+   ],
+   "q": "A 26-year-old man is brought in after 3 days of elevated mood, markedly decreased need for sleep, pressured speech, grandiosity and reckless spending. He was aggressive and required hospitalization. What is the diagnosis?",
+   "options": {
+    "A": "Bipolar I disorder, current manic episode",
+    "B": "Schizophreniform disorder",
+    "C": "Cyclothymic disorder",
+    "D": "Bipolar II disorder"
+   },
+   "correct": "A",
+   "explanation": "A manic episode normally lasts 1 week but any duration qualifies if hospitalization is needed. A single manic episode establishes bipolar I disorder."
+  },
+  {
+   "id": "q_87c58571",
+   "topics": [
+    "Bipolar I Disorder: Manic Episode Criteria & Mood Stabilizers"
+   ],
+   "q": "A 45-year-old man stable on lithium for bipolar I disorder starts hydrochlorothiazide and develops coarse tremor, vomiting and ataxia. What is the most likely mechanism?",
+   "options": {
+    "A": "Reduced renal lithium clearance",
+    "B": "Induction of hepatic CYP enzymes",
+    "C": "Displacement from plasma protein binding",
+    "D": "Increased gastrointestinal absorption"
+   },
+   "correct": "A",
+   "explanation": "Thiazides cause sodium depletion and increase proximal tubular lithium reabsorption, which raises serum levels and causes toxicity. ACE inhibitors and NSAIDs do the same."
+  },
+  {
+   "id": "q_22846372",
+   "topics": [
+    "Bipolar II Disorder: Hypomania vs Mania"
+   ],
+   "q": "A 29-year-old woman with prior major depressive episodes has 5 days of elevated mood, decreased sleep, increased energy and talkativeness. She is observed to be productive, with no psychosis, no hospitalization and no marked impairment. What is the diagnosis?",
+   "options": {
+    "A": "Major depressive disorder",
+    "B": "Bipolar II disorder",
+    "C": "Bipolar I disorder",
+    "D": "Cyclothymic disorder"
+   },
+   "correct": "B",
+   "explanation": "Hypomania lasts at least 4 days without psychosis, hospitalization or marked impairment. Together with a major depressive episode, this defines bipolar II."
+  },
+  {
+   "id": "q_6532912d",
+   "topics": [
+    "Bipolar II Disorder: Hypomania vs Mania"
+   ],
+   "q": "A patient with bipolar II disorder is in a major depressive episode. Which is the most appropriate initial pharmacotherapy?",
+   "options": {
+    "A": "Quetiapine",
+    "B": "Fluoxetine monotherapy",
+    "C": "Amitriptyline monotherapy",
+    "D": "Alprazolam"
+   },
+   "correct": "A",
+   "explanation": "Quetiapine has evidence for bipolar depression. Antidepressant monotherapy can precipitate hypomania or rapid cycling."
+  },
+  {
+   "id": "q_94857cc6",
+   "topics": [
+    "Cyclothymic Disorder"
+   ],
+   "q": "A 24-year-old woman reports 2 years of numerous periods of hypomanic symptoms and numerous periods of depressive symptoms, none meeting full criteria for an episode. She has never been symptom-free for more than 2 months. What is the diagnosis?",
+   "options": {
+    "A": "Bipolar II disorder",
+    "B": "Cyclothymic disorder",
+    "C": "Borderline personality disorder",
+    "D": "Persistent depressive disorder"
+   },
+   "correct": "B",
+   "explanation": "Cyclothymic disorder involves 2 years of fluctuating subthreshold hypomanic and depressive symptoms. Full hypomanic or major depressive episodes would indicate bipolar II."
+  },
+  {
+   "id": "q_4b07473f",
+   "topics": [
+    "Cyclothymic Disorder"
+   ],
+   "q": "Patients with cyclothymic disorder are at increased risk of developing which condition later?",
+   "options": {
+    "A": "Schizophrenia",
+    "B": "Delusional disorder",
+    "C": "Bipolar I or bipolar II disorder",
+    "D": "Obsessive-compulsive disorder"
+   },
+   "correct": "C",
+   "explanation": "A substantial minority of patients with cyclothymia progress to bipolar I or II disorder."
+  },
+  {
+   "id": "q_4301f128",
+   "topics": [
+    "Cyclothymic Disorder"
+   ],
+   "q": "A 27-year-old with cyclothymic disorder is started on sertraline monotherapy and 3 weeks later has increased energy, decreased need for sleep and irritability. What is the best next step?",
+   "options": {
+    "A": "Stop sertraline and start a mood stabilizer",
+    "B": "Add methylphenidate",
+    "C": "Increase the sertraline dose",
+    "D": "Add a benzodiazepine and continue sertraline"
+   },
+   "correct": "A",
+   "explanation": "Antidepressant monotherapy can induce hypomania or rapid cycling in the bipolar spectrum. A mood stabilizer is the appropriate treatment."
+  },
+  {
+   "id": "q_8bc928e4",
+   "topics": [
+    "Schizophrenia: Positive, Negative & Cognitive Symptoms"
+   ],
+   "q": "Which of the following is a negative symptom of schizophrenia?",
+   "options": {
+    "A": "Auditory hallucinations",
+    "B": "Alogia",
+    "C": "Disorganized speech",
+    "D": "Delusions of reference"
+   },
+   "correct": "B",
+   "explanation": "Negative symptoms include alogia, avolition, anhedonia and flat affect, representing loss of normal function. Hallucinations, delusions and disorganized speech are positive symptoms."
+  },
+  {
+   "id": "q_a58f5e24",
+   "topics": [
+    "Schizophrenia: Positive, Negative & Cognitive Symptoms"
+   ],
+   "q": "A 22-year-old man has had 8 months of auditory hallucinations, persecutory delusions, disorganized speech and social withdrawal. There is no substance use or mood episode. What is the diagnosis?",
+   "options": {
+    "A": "Brief psychotic disorder",
+    "B": "Delusional disorder",
+    "C": "Schizophreniform disorder",
+    "D": "Schizophrenia"
+   },
+   "correct": "D",
+   "explanation": "Schizophrenia requires continuous signs for at least 6 months with at least 1 month of active symptoms. A shorter course would be schizophreniform disorder."
+  },
+  {
+   "id": "q_3d7ff22e",
+   "topics": [
+    "Schizophrenia: Positive, Negative & Cognitive Symptoms"
+   ],
+   "q": "Hypoactivity in which dopamine pathway is thought to underlie the negative and cognitive symptoms of schizophrenia?",
+   "options": {
+    "A": "Tuberoinfundibular",
+    "B": "Mesolimbic",
+    "C": "Mesocortical",
+    "D": "Nigrostriatal"
+   },
+   "correct": "C",
+   "explanation": "Decreased mesocortical dopamine is linked to negative and cognitive symptoms, while excess mesolimbic dopamine causes positive symptoms."
+  },
+  {
+   "id": "q_45f4e286",
+   "topics": [
+    "Schizoaffective Disorder"
+   ],
+   "q": "A 30-year-old man has a 1-year illness with hallucinations and delusions. He has had two 6-week major depressive episodes during this time and also had 4 weeks of hallucinations with no mood symptoms. What is the diagnosis?",
+   "options": {
+    "A": "Schizophrenia",
+    "B": "Bipolar I disorder with psychotic features",
+    "C": "Schizoaffective disorder, depressive type",
+    "D": "Major depressive disorder with psychotic features"
+   },
+   "correct": "C",
+   "explanation": "Schizoaffective disorder requires at least 2 weeks of psychosis without a major mood episode, with mood episodes present for most of the illness. In mood disorders with psychotic features, psychosis occurs only during mood episodes."
+  },
+  {
+   "id": "q_8d702043",
+   "topics": [
+    "Schizoaffective Disorder"
+   ],
+   "q": "A 28-year-old with schizoaffective disorder, depressive type, has persistent psychosis and a current major depressive episode. Which regimen is most appropriate?",
+   "options": {
+    "A": "A benzodiazepine alone",
+    "B": "An antidepressant alone",
+    "C": "Lithium alone",
+    "D": "An antipsychotic plus an antidepressant"
+   },
+   "correct": "D",
+   "explanation": "Treatment combines an antipsychotic for psychosis with an antidepressant (depressive type) or mood stabilizer (bipolar type). An antidepressant alone would not treat the psychosis."
+  },
+  {
+   "id": "q_8297d1d3",
+   "topics": [
+    "Schizoaffective Disorder"
+   ],
+   "q": "Compared with schizophrenia and mood disorders, what is the typical prognosis of schizoaffective disorder?",
+   "options": {
+    "A": "Equal to mood disorders",
+    "B": "Worse than schizophrenia",
+    "C": "Better than both",
+    "D": "Better than schizophrenia but worse than mood disorders"
+   },
+   "correct": "D",
+   "explanation": "Outcomes in schizoaffective disorder fall between those of schizophrenia and mood disorders."
+  },
+  {
+   "id": "q_4433183b",
+   "topics": [
+    "Delusional Disorder: Types (Persecutory, Erotomanic, Grandiose)"
+   ],
+   "q": "A 40-year-old woman is convinced that her married cardiologist is secretly in love with her and sends him daily letters. She otherwise functions normally. What type of delusional disorder is this?",
+   "options": {
+    "A": "Persecutory type",
+    "B": "Jealous type",
+    "C": "Grandiose type",
+    "D": "Erotomanic type"
+   },
+   "correct": "D",
+   "explanation": "Erotomanic delusions involve the belief that another person, often of higher status, is in love with the patient."
+  },
+  {
+   "id": "q_ba72380a",
+   "topics": [
+    "Delusional Disorder: Types (Persecutory, Erotomanic, Grandiose)"
+   ],
+   "q": "A 50-year-old man has believed for 1 year that federal agents are following him. He works normally, has no prominent hallucinations and no mood episode. What is the most likely diagnosis?",
+   "options": {
+    "A": "Schizophrenia",
+    "B": "Delusional disorder, persecutory type",
+    "C": "Brief psychotic disorder",
+    "D": "Paranoid personality disorder"
+   },
+   "correct": "B",
+   "explanation": "Non-bizarre delusions of at least 1 month with relatively intact functioning and no prominent hallucinations indicate delusional disorder. Schizophrenia would show other psychotic features and decline in functioning."
+  },
+  {
+   "id": "q_1a1ef172",
+   "topics": [
+    "Delusional Disorder: Types (Persecutory, Erotomanic, Grandiose)"
+   ],
+   "q": "A 55-year-old man believes he has discovered a cure for cancer and writes to institutions demanding recognition. He has no insight and refuses treatment. Which initial approach is best?",
+   "options": {
+    "A": "Involuntary long-term hospitalization",
+    "B": "Start a high-dose benzodiazepine",
+    "C": "Directly argue against the belief",
+    "D": "Build a trusting alliance without confronting the delusion"
+   },
+   "correct": "D",
+   "explanation": "Patients with delusional disorder rarely accept treatment, so a nonconfrontational alliance is the starting point, with antipsychotics if needed. Direct confrontation causes disengagement."
+  },
+  {
+   "id": "q_6d262577",
+   "topics": [
+    "Brief Psychotic Disorder & Schizophreniform Disorder"
+   ],
+   "q": "A 28-year-old woman suddenly develops delusions and disorganized speech after her mother's death. Symptoms resolve completely after 10 days. What is the diagnosis?",
+   "options": {
+    "A": "Schizoaffective disorder",
+    "B": "Schizophrenia",
+    "C": "Brief psychotic disorder",
+    "D": "Schizophreniform disorder"
+   },
+   "correct": "C",
+   "explanation": "Brief psychotic disorder lasts at least 1 day but less than 1 month with full return to baseline."
+  },
+  {
+   "id": "q_2cd4b8fc",
+   "topics": [
+    "Brief Psychotic Disorder & Schizophreniform Disorder"
+   ],
+   "q": "A 21-year-old man has had hallucinations, delusions and disorganized speech for 3 months with no mood episode or substance cause. What is the diagnosis?",
+   "options": {
+    "A": "Brief psychotic disorder",
+    "B": "Schizophrenia",
+    "C": "Schizophreniform disorder",
+    "D": "Delusional disorder"
+   },
+   "correct": "C",
+   "explanation": "Schizophreniform disorder has the symptoms of schizophrenia lasting 1 to 6 months."
+  },
+  {
+   "id": "q_2c67f71a",
+   "topics": [
+    "Brief Psychotic Disorder & Schizophreniform Disorder"
+   ],
+   "q": "A patient diagnosed with schizophreniform disorder continues to have symptoms 7 months after onset. How should the diagnosis be revised?",
+   "options": {
+    "A": "Schizoaffective disorder",
+    "B": "Schizophrenia",
+    "C": "Brief psychotic disorder",
+    "D": "Delusional disorder"
+   },
+   "correct": "B",
+   "explanation": "Once symptoms persist beyond 6 months, the diagnosis becomes schizophrenia."
+  },
+  {
+   "id": "q_2dcd7572",
+   "topics": [
+    "Obsessive-Compulsive Disorder (OCD): ERP & SSRI Treatment"
+   ],
+   "q": "A 30-year-old woman with OCD has had a partial response after 12 weeks of maximally tolerated SSRI plus exposure and response prevention. Which is the best next step?",
+   "options": {
+    "A": "Augment with a low-dose antipsychotic such as risperidone",
+    "B": "Switch to lithium monotherapy",
+    "C": "Add methylphenidate",
+    "D": "Add alprazolam"
+   },
+   "correct": "A",
+   "explanation": "Augmentation with a dopamine-blocking antipsychotic is evidence-based for SSRI-resistant OCD. Benzodiazepines and stimulants do not treat OCD."
+  },
+  {
+   "id": "q_ebdd863c",
+   "topics": [
+    "Body Dysmorphic Disorder"
+   ],
+   "q": "A 22-year-old woman spends hours daily checking her nose in mirrors, believing it is deformed, though others see no flaw. She avoids social events and seeks rhinoplasty. What is the diagnosis?",
+   "options": {
+    "A": "Delusional disorder, somatic type",
+    "B": "Body dysmorphic disorder",
+    "C": "Social anxiety disorder",
+    "D": "Anorexia nervosa"
+   },
+   "correct": "B",
+   "explanation": "Preoccupation with a perceived or slight flaw with repetitive behaviors such as mirror checking defines body dysmorphic disorder."
+  },
+  {
+   "id": "q_b8ed87e9",
+   "topics": [
+    "Body Dysmorphic Disorder"
+   ],
+   "q": "A patient with body dysmorphic disorder asks for rhinoplasty. What is the best recommendation?",
+   "options": {
+    "A": "An SSRI plus cognitive behavioral therapy",
+    "B": "Start an antipsychotic alone",
+    "C": "Reassure that no flaw exists",
+    "D": "Refer for cosmetic surgery"
+   },
+   "correct": "A",
+   "explanation": "SSRIs and CBT are first-line. Cosmetic procedures seldom relieve symptoms and often worsen preoccupation, and reassurance is ineffective."
+  },
+  {
+   "id": "q_8fcebbe6",
+   "topics": [
+    "Body Dysmorphic Disorder"
+   ],
+   "q": "A 28-year-old man is absolutely convinced his ears are grossly deformed, with no insight, though they look normal. He has no other psychotic symptoms. What is the diagnosis?",
+   "options": {
+    "A": "Body dysmorphic disorder with absent insight",
+    "B": "Schizophrenia",
+    "C": "Illness anxiety disorder",
+    "D": "Delusional disorder, somatic type"
+   },
+   "correct": "A",
+   "explanation": "DSM-5 classifies delusional-intensity beliefs about appearance as body dysmorphic disorder with absent insight or delusional beliefs, rather than delusional disorder."
+  },
+  {
+   "id": "q_c0a34c9c",
+   "topics": [
+    "Hoarding Disorder"
+   ],
+   "q": "A 68-year-old woman's home is so cluttered that she cannot use her kitchen or bed. She becomes very distressed at the idea of discarding items. What is the diagnosis?",
+   "options": {
+    "A": "Major neurocognitive disorder",
+    "B": "Obsessive-compulsive personality disorder",
+    "C": "Hoarding disorder",
+    "D": "Obsessive-compulsive disorder"
+   },
+   "correct": "C",
+   "explanation": "Persistent difficulty discarding possessions due to a perceived need to save them, with cluttered living spaces, defines hoarding disorder."
+  },
+  {
+   "id": "q_127eae5a",
+   "topics": [
+    "Hoarding Disorder"
+   ],
+   "q": "Which is the most appropriate first-line treatment for hoarding disorder?",
+   "options": {
+    "A": "Benzodiazepines",
+    "B": "Electroconvulsive therapy",
+    "C": "Cognitive behavioral therapy specific to hoarding",
+    "D": "Forced clean-out of the home"
+   },
+   "correct": "C",
+   "explanation": "CBT focusing on discarding, organization and motivation is first-line, with an SSRI as a possible adjunct. Forced clean-outs are ineffective because the clutter recurs."
+  },
+  {
+   "id": "q_ca2067ac",
+   "topics": [
+    "Hoarding Disorder"
+   ],
+   "q": "A 55-year-old man keeps a large, neatly organized stamp collection in a dedicated room. He enjoys it, has no distress and his living space is unaffected. What is the diagnosis?",
+   "options": {
+    "A": "Obsessive-compulsive disorder",
+    "B": "Hoarding disorder",
+    "C": "Obsessive-compulsive personality disorder",
+    "D": "No disorder (normal collecting)"
+   },
+   "correct": "D",
+   "explanation": "Collecting is organized, intentional and does not compromise living space or cause impairment, unlike hoarding."
+  },
+  {
+   "id": "q_cc95d467",
+   "topics": [
+    "Panic Disorder: Diagnosis & SSRI/Benzodiazepine Use"
+   ],
+   "q": "A 27-year-old woman has recurrent unexpected episodes of palpitations, sweating, chest tightness and fear of dying, peaking within 10 minutes. She has worried about further attacks for 2 months. ECG and TSH are normal. What is the diagnosis?",
+   "options": {
+    "A": "Specific phobia",
+    "B": "Generalized anxiety disorder",
+    "C": "Pheochromocytoma",
+    "D": "Panic disorder"
+   },
+   "correct": "D",
+   "explanation": "Recurrent unexpected panic attacks followed by at least 1 month of worry or behavior change define panic disorder. Normal ECG and TSH reduce suspicion for organic causes."
+  },
+  {
+   "id": "q_7c80157d",
+   "topics": [
+    "Panic Disorder: Diagnosis & SSRI/Benzodiazepine Use"
+   ],
+   "q": "Which is the best choice for long-term pharmacotherapy in panic disorder?",
+   "options": {
+    "A": "Alprazolam",
+    "B": "Sertraline",
+    "C": "Buspirone",
+    "D": "Propranolol"
+   },
+   "correct": "B",
+   "explanation": "SSRIs are first-line for sustained treatment of panic disorder. Benzodiazepines relieve symptoms quickly but carry dependence risk."
+  },
+  {
+   "id": "q_b1fd0372",
+   "topics": [
+    "Panic Disorder: Diagnosis & SSRI/Benzodiazepine Use"
+   ],
+   "q": "A patient with panic disorder starts an SSRI and becomes more anxious during the first week. Which is the best short-term adjunct?",
+   "options": {
+    "A": "Trazodone",
+    "B": "Lithium",
+    "C": "Bupropion",
+    "D": "Clonazepam"
+   },
+   "correct": "D",
+   "explanation": "A scheduled long-acting benzodiazepine can bridge the delay in SSRI response and reduce initial activation, then be tapered."
+  },
+  {
+   "id": "q_4f304029",
+   "topics": [
+    "Agoraphobia"
+   ],
+   "q": "A 35-year-old woman is afraid to use public transportation, stand in lines or leave home alone, fearing she cannot escape or get help if panic symptoms occur. This has lasted 8 months. What is the diagnosis?",
+   "options": {
+    "A": "Agoraphobia",
+    "B": "Social anxiety disorder",
+    "C": "Generalized anxiety disorder",
+    "D": "Specific phobia"
+   },
+   "correct": "A",
+   "explanation": "Marked fear or avoidance of multiple situations in which escape or help might be unavailable, lasting at least 6 months, defines agoraphobia."
+  },
+  {
+   "id": "q_1a26a571",
+   "topics": [
+    "Agoraphobia"
+   ],
+   "q": "Which treatment component is most important in cognitive behavioral therapy for agoraphobia?",
+   "options": {
+    "A": "Graded in vivo exposure",
+    "B": "Free association",
+    "C": "Psychoanalytic interpretation",
+    "D": "Supportive listening only"
+   },
+   "correct": "A",
+   "explanation": "Gradual exposure to avoided situations is the key behavioral element in treating agoraphobia."
+  },
+  {
+   "id": "q_9c0a2af8",
+   "topics": [
+    "Agoraphobia"
+   ],
+   "q": "DSM-5 diagnosis of agoraphobia requires fear or anxiety about at least how many of five situation types (public transport, open spaces, enclosed places, lines or crowds, being outside alone)?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four"
+   },
+   "correct": "B",
+   "explanation": "Fear of two or more of these five situation types is required, lasting 6 months or more."
+  },
+  {
+   "id": "q_42974d1f",
+   "topics": [
+    "Social Anxiety Disorder"
+   ],
+   "q": "A 19-year-old man has had 8 months of intense fear of being scrutinized at gatherings, blushing, and avoidance of class presentations, leading to failing grades. What is the diagnosis?",
+   "options": {
+    "A": "Panic disorder",
+    "B": "Social anxiety disorder",
+    "C": "Avoidant personality disorder",
+    "D": "Agoraphobia"
+   },
+   "correct": "B",
+   "explanation": "Marked fear of social or performance situations with fear of negative evaluation lasting 6 months or more defines social anxiety disorder."
+  },
+  {
+   "id": "q_a47335a4",
+   "topics": [
+    "Social Anxiety Disorder"
+   ],
+   "q": "A violinist has anxiety, tremor and palpitations only before solo performances, and otherwise functions well. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Lithium",
+    "B": "Daily alprazolam",
+    "C": "Propranolol taken before performances",
+    "D": "Haloperidol"
+   },
+   "correct": "C",
+   "explanation": "Beta blockers blunt autonomic symptoms in performance-only anxiety. Daily benzodiazepines carry dependence risk and are not needed."
+  },
+  {
+   "id": "q_85b686ea",
+   "topics": [
+    "Social Anxiety Disorder"
+   ],
+   "q": "A 30-year-old woman has generalized social anxiety disorder across many situations. Which is the best long-term pharmacotherapy?",
+   "options": {
+    "A": "Alprazolam",
+    "B": "Propranolol daily",
+    "C": "Buspirone",
+    "D": "Sertraline"
+   },
+   "correct": "D",
+   "explanation": "SSRIs (and SNRIs such as venlafaxine) are first-line for generalized social anxiety disorder, often with CBT. Beta blockers help only performance anxiety."
+  },
+  {
+   "id": "q_d3cea966",
+   "topics": [
+    "Specific Phobias"
+   ],
+   "q": "A 30-year-old woman has had 2 years of intense fear of flying, so she avoids air travel despite job consequences. She recognizes the fear is excessive. What is the diagnosis?",
+   "options": {
+    "A": "Social anxiety disorder",
+    "B": "Agoraphobia",
+    "C": "Specific phobia, situational type",
+    "D": "Panic disorder"
+   },
+   "correct": "C",
+   "explanation": "Marked fear of a specific object or situation, with avoidance for 6 months or more, defines specific phobia."
+  },
+  {
+   "id": "q_067847d4",
+   "topics": [
+    "Specific Phobias"
+   ],
+   "q": "Which is the most effective treatment for specific phobia?",
+   "options": {
+    "A": "Psychodynamic psychotherapy",
+    "B": "Exposure therapy",
+    "C": "Lithium",
+    "D": "Long-term benzodiazepines"
+   },
+   "correct": "B",
+   "explanation": "Graded exposure (systematic desensitization) is the treatment of choice for specific phobias."
+  },
+  {
+   "id": "q_8b5f9cd8",
+   "topics": [
+    "Specific Phobias"
+   ],
+   "q": "A 25-year-old woman faints at the sight of blood. Which technique is specifically used for blood-injection-injury phobia?",
+   "options": {
+    "A": "Applied tension",
+    "B": "Progressive relaxation alone",
+    "C": "Flooding with relaxation training",
+    "D": "Propranolol before exposure"
+   },
+   "correct": "A",
+   "explanation": "Blood-injection-injury phobia causes a vasovagal response with hypotension and fainting, so applied muscle tension raises blood pressure. Relaxation may worsen fainting."
+  },
+  {
+   "id": "q_687d6769",
+   "topics": [
+    "Generalized Anxiety Disorder: GAD-7 & CBT"
+   ],
+   "q": "A 34-year-old woman reports 8 months of excessive worry about work, finances, and her children's health, with muscle tension, poor sleep, and irritability. Worry occurs on most days and she cannot control it. Physical examination and TSH are normal. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Generalized anxiety disorder",
+    "B": "Panic disorder",
+    "C": "Adjustment disorder with anxiety",
+    "D": "Social anxiety disorder"
+   },
+   "correct": "A",
+   "explanation": "GAD requires at least 6 months of excessive, hard-to-control worry about multiple domains plus 3 or more somatic symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance). Panic disorder involves discrete attacks and fear of recurrence."
+  },
+  {
+   "id": "q_c23059ab",
+   "topics": [
+    "Generalized Anxiety Disorder: GAD-7 & CBT"
+   ],
+   "q": "A 29-year-old man with generalized anxiety disorder asks about first-line treatment options for long-term use. He has no history of substance use. Which is the most appropriate pharmacotherapy?",
+   "options": {
+    "A": "Haloperidol",
+    "B": "Sertraline or escitalopram (SSRI)",
+    "C": "Propranolol daily",
+    "D": "Alprazolam daily"
+   },
+   "correct": "B",
+   "explanation": "SSRIs and SNRIs are first-line pharmacotherapy for GAD. Benzodiazepines work quickly but carry dependence risk and are not recommended for long-term first-line use."
+  },
+  {
+   "id": "q_2a528b2b",
+   "topics": [
+    "Generalized Anxiety Disorder: GAD-7 & CBT"
+   ],
+   "q": "A patient with generalized anxiety disorder is started on cognitive behavioral therapy. Which component is a core technique of CBT for this condition?",
+   "options": {
+    "A": "Identifying and restructuring catastrophic thoughts about future events",
+    "B": "Repeated imaginal flooding to traumatic memories",
+    "C": "Bilateral eye movements while recalling distressing images",
+    "D": "Exploring unconscious childhood conflicts through free association"
+   },
+   "correct": "A",
+   "explanation": "CBT for GAD targets worry through cognitive restructuring, relaxation, and worry-exposure techniques. Free association is psychodynamic, and eye movements are used in EMDR."
+  },
+  {
+   "id": "q_ee0c35f2",
+   "topics": [
+    "PTSD: DSM-5 Criteria, EMDR & Prazosin for Nightmares"
+   ],
+   "q": "A 31-year-old veteran has had nightmares, hypervigilance, avoidance of crowds, and flashbacks for 8 months after a roadside bombing. He wakes frequently from combat-related nightmares. Which medication is most useful for the nightmares?",
+   "options": {
+    "A": "Prazosin",
+    "B": "Zolpidem",
+    "C": "Lithium",
+    "D": "Buspirone"
+   },
+   "correct": "A",
+   "explanation": "Prazosin, an alpha-1 antagonist, reduces trauma-related nightmares by dampening noradrenergic activity. Zolpidem treats insomnia but does not target nightmares."
+  },
+  {
+   "id": "q_278245f1",
+   "topics": [
+    "PTSD: DSM-5 Criteria, EMDR & Prazosin for Nightmares"
+   ],
+   "q": "Which finding is required for the diagnosis of PTSD according to DSM-5?",
+   "options": {
+    "A": "Onset of symptoms within 3 months of any stressor, regardless of severity",
+    "B": "Symptoms persisting for more than 1 month after exposure to actual or threatened death, serious injury, or sexual violence",
+    "C": "Exposure limited to events experienced directly by the patient",
+    "D": "Symptoms lasting 3 days to 1 month after the event"
+   },
+   "correct": "B",
+   "explanation": "PTSD requires a qualifying traumatic exposure (direct, witnessed, learned about a close one, or repeated occupational exposure) and symptoms lasting more than 1 month. Symptoms for 3 days to 1 month indicate acute stress disorder."
+  },
+  {
+   "id": "q_b94cfaeb",
+   "topics": [
+    "PTSD: DSM-5 Criteria, EMDR & Prazosin for Nightmares"
+   ],
+   "q": "A 27-year-old woman with PTSD after a sexual assault prefers a non-pharmacologic therapy in which she recalls the trauma while following the therapist's finger with her eyes. Which therapy is this?",
+   "options": {
+    "A": "Eye movement desensitization and reprocessing (EMDR)",
+    "B": "Interpersonal psychotherapy",
+    "C": "Systematic desensitization for phobia",
+    "D": "Dialectical behavior therapy"
+   },
+   "correct": "A",
+   "explanation": "EMDR pairs trauma recall with bilateral stimulation such as eye movements and is an accepted PTSD therapy. DBT is used mainly for borderline personality disorder."
+  },
+  {
+   "id": "q_ea487dbe",
+   "topics": [
+    "Acute Stress Disorder"
+   ],
+   "q": "A 40-year-old man was in a serious car crash 10 days ago. Since then he has intrusive memories, nightmares, avoidance of driving, and feels detached. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Adjustment disorder",
+    "B": "Generalized anxiety disorder",
+    "C": "Posttraumatic stress disorder",
+    "D": "Acute stress disorder"
+   },
+   "correct": "D",
+   "explanation": "Acute stress disorder features PTSD-like symptoms lasting from 3 days to 1 month after trauma. PTSD requires more than 1 month."
+  },
+  {
+   "id": "q_a7940543",
+   "topics": [
+    "Acute Stress Disorder"
+   ],
+   "q": "A woman develops dissociative symptoms and intrusive memories 2 weeks after witnessing a violent robbery. Symptoms are impairing but have lasted under 1 month. What is the most appropriate initial management?",
+   "options": {
+    "A": "Supportive care and trauma-focused cognitive behavioral therapy",
+    "B": "Antipsychotic medication",
+    "C": "Long-term benzodiazepines",
+    "D": "Immediate psychological debriefing as a single session"
+   },
+   "correct": "A",
+   "explanation": "Trauma-focused CBT is the preferred early intervention for acute stress disorder. Benzodiazepines may impair recovery and single-session debriefing has not been shown to prevent PTSD."
+  },
+  {
+   "id": "q_16625345",
+   "topics": [
+    "Acute Stress Disorder"
+   ],
+   "q": "What is the main factor that distinguishes acute stress disorder from PTSD?",
+   "options": {
+    "A": "Presence of intrusive memories",
+    "B": "Duration of symptoms: 3 days to 1 month versus more than 1 month",
+    "C": "Presence of a qualifying traumatic exposure",
+    "D": "Occurrence of avoidance behavior"
+   },
+   "correct": "B",
+   "explanation": "Both disorders require a traumatic exposure and similar symptom clusters. Acute stress disorder lasts 3 days to 1 month, after which persistent symptoms are diagnosed as PTSD."
+  },
+  {
+   "id": "q_ebf85556",
+   "topics": [
+    "Adjustment Disorder"
+   ],
+   "q": "A 36-year-old man becomes tearful, anxious, and unable to concentrate at work 6 weeks after being laid off. He does not meet criteria for major depression. His symptoms are out of proportion to the stressor and impair function. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Adjustment disorder",
+    "B": "Persistent depressive disorder",
+    "C": "Major depressive disorder",
+    "D": "Normal grief"
+   },
+   "correct": "A",
+   "explanation": "Adjustment disorder is emotional or behavioral symptoms developing within 3 months of an identifiable stressor that do not meet criteria for another disorder. Symptoms are marked or impairing."
+  },
+  {
+   "id": "q_07ef3fbc",
+   "topics": [
+    "Adjustment Disorder"
+   ],
+   "q": "A 45-year-old woman develops adjustment disorder after her divorce. What is the treatment of choice?",
+   "options": {
+    "A": "Antipsychotic medication",
+    "B": "Supportive psychotherapy",
+    "C": "Long-term SSRI as monotherapy",
+    "D": "Electroconvulsive therapy"
+   },
+   "correct": "B",
+   "explanation": "Psychotherapy is the mainstay for adjustment disorder. Medication is reserved for severe symptoms or specific targets."
+  },
+  {
+   "id": "q_15f6d49c",
+   "topics": [
+    "Adjustment Disorder"
+   ],
+   "q": "According to DSM-5, adjustment disorder symptoms should resolve within what time after the stressor or its consequences have ended?",
+   "options": {
+    "A": "1 month",
+    "B": "2 years",
+    "C": "1 week",
+    "D": "6 months"
+   },
+   "correct": "D",
+   "explanation": "Symptoms of adjustment disorder do not persist beyond 6 months after the stressor or its consequences end. Persistence beyond this suggests another diagnosis."
+  },
+  {
+   "id": "q_04378ae1",
+   "topics": [
+    "Somatic Symptom Disorder"
+   ],
+   "q": "A 42-year-old woman has had multiple distressing abdominal and back pains for 2 years. Workups are negative, but she spends hours daily worrying about the pain and visits doctors weekly. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Factitious disorder",
+    "B": "Illness anxiety disorder",
+    "C": "Malingering",
+    "D": "Somatic symptom disorder"
+   },
+   "correct": "D",
+   "explanation": "Somatic symptom disorder involves distressing somatic symptoms with excessive thoughts, feelings, or behaviors about them lasting more than 6 months. Symptoms are real, not feigned."
+  },
+  {
+   "id": "q_cab4791c",
+   "topics": [
+    "Somatic Symptom Disorder"
+   ],
+   "q": "Which management strategy is most effective for a patient with somatic symptom disorder?",
+   "options": {
+    "A": "Regularly scheduled visits with a single primary care physician",
+    "B": "Repeated referrals to specialists for new tests",
+    "C": "Long-term opioid analgesics",
+    "D": "Confronting the patient about psychological causes"
+   },
+   "correct": "A",
+   "explanation": "Regular scheduled visits with one trusted physician reduce unnecessary testing and doctor shopping. CBT can also help."
+  },
+  {
+   "id": "q_e6c8b380",
+   "topics": [
+    "Somatic Symptom Disorder"
+   ],
+   "q": "How does somatic symptom disorder differ from illness anxiety disorder?",
+   "options": {
+    "A": "Somatic symptoms are prominent in somatic symptom disorder, while they are mild or absent in illness anxiety disorder",
+    "B": "Somatic symptom disorder requires absence of distress",
+    "C": "Symptoms are intentionally produced in somatic symptom disorder",
+    "D": "Illness anxiety disorder requires a neurologic deficit"
+   },
+   "correct": "A",
+   "explanation": "Illness anxiety disorder centers on fear of having a serious illness with minimal symptoms. Somatic symptom disorder involves significant somatic symptoms."
+  },
+  {
+   "id": "q_28e7fa34",
+   "topics": [
+    "Illness Anxiety Disorder (Hypochondriasis)"
+   ],
+   "q": "A 50-year-old man is convinced he has colon cancer despite normal colonoscopy and CT. He has no significant symptoms but repeatedly checks his stool and seeks reassurance. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Conversion disorder",
+    "B": "Illness anxiety disorder",
+    "C": "Somatic symptom disorder",
+    "D": "Delusional disorder, somatic type"
+   },
+   "correct": "B",
+   "explanation": "Illness anxiety disorder is preoccupation with having a serious illness with minimal somatic symptoms and high anxiety. Insight is retained, unlike somatic delusional disorder."
+  },
+  {
+   "id": "q_b8708cd5",
+   "topics": [
+    "Illness Anxiety Disorder (Hypochondriasis)"
+   ],
+   "q": "Which treatment is best supported for illness anxiety disorder?",
+   "options": {
+    "A": "Repeated diagnostic testing to reassure the patient",
+    "B": "Cognitive behavioral therapy and SSRIs",
+    "C": "Benzodiazepines as monotherapy",
+    "D": "Antipsychotics"
+   },
+   "correct": "B",
+   "explanation": "CBT and SSRIs are effective. Repeated testing reinforces health anxiety."
+  },
+  {
+   "id": "q_f10574a3",
+   "topics": [
+    "Illness Anxiety Disorder (Hypochondriasis)"
+   ],
+   "q": "A patient with illness anxiety disorder avoids doctors and hospitals because of fear of discovering a disease. Which subtype is this?",
+   "options": {
+    "A": "Care-seeking type",
+    "B": "Factitious type",
+    "C": "Care-avoidant type",
+    "D": "Somatic type"
+   },
+   "correct": "C",
+   "explanation": "DSM-5 specifies care-seeking and care-avoidant types of illness anxiety disorder. Avoidance of medical care defines the care-avoidant type."
+  },
+  {
+   "id": "q_4ff91234",
+   "topics": [
+    "Functional Neurological Symptom Disorder (Conversion Disorder)"
+   ],
+   "q": "A 24-year-old woman suddenly develops paralysis of her right arm after an argument with her partner. Examination shows normal reflexes and tone, and Hoover sign is positive for leg weakness. She seems unconcerned. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Malingering",
+    "B": "Multiple sclerosis",
+    "C": "Functional neurological symptom disorder",
+    "D": "Stroke"
+   },
+   "correct": "C",
+   "explanation": "Functional neurological symptom disorder presents with neurologic deficits incompatible with known disease, and positive signs such as Hoover sign support it. Symptoms are not feigned."
+  },
+  {
+   "id": "q_9c0573a3",
+   "topics": [
+    "Functional Neurological Symptom Disorder (Conversion Disorder)"
+   ],
+   "q": "Which is the most appropriate initial management of functional neurological symptom disorder?",
+   "options": {
+    "A": "Prolonged inpatient neurologic testing",
+    "B": "Immediate confrontation about faking symptoms",
+    "C": "Antipsychotic medication",
+    "D": "Explaining the diagnosis positively and starting physical therapy and psychotherapy"
+   },
+   "correct": "D",
+   "explanation": "Management involves clear explanation, reassurance, physiotherapy, and CBT. Symptoms often resolve spontaneously with removal of stress."
+  },
+  {
+   "id": "q_dbe9f0bc",
+   "topics": [
+    "Functional Neurological Symptom Disorder (Conversion Disorder)"
+   ],
+   "q": "A patient with functional blindness avoids walls and furniture while walking. Which phenomenon best explains the patient's lack of concern?",
+   "options": {
+    "A": "Primary gain only",
+    "B": "Alexithymia",
+    "C": "La belle indifference",
+    "D": "Secondary gain only"
+   },
+   "correct": "C",
+   "explanation": "La belle indifference is inappropriate lack of concern about a symptom and may be seen in conversion disorder, although it is not specific. Intact avoidance of obstacles also argues against neurologic blindness."
+  },
+  {
+   "id": "q_a7871a3f",
+   "topics": [
+    "Factitious Disorder & Malingering"
+   ],
+   "q": "A 28-year-old nurse repeatedly presents with hypoglycemia. Labs show high insulin and low C-peptide. She denies insulin use but a syringe is found in her bag. She receives no external benefit. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Factitious disorder",
+    "B": "Insulinoma",
+    "C": "Somatic symptom disorder",
+    "D": "Malingering"
+   },
+   "correct": "A",
+   "explanation": "Low C-peptide with high insulin indicates exogenous insulin. Intentional falsification to assume the sick role without external incentive is factitious disorder."
+  },
+  {
+   "id": "q_ac0e13b3",
+   "topics": [
+    "Factitious Disorder & Malingering"
+   ],
+   "q": "A man involved in a lawsuit claims severe back pain preventing work, but is seen carrying heavy boxes. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Conversion disorder",
+    "B": "Factitious disorder",
+    "C": "Malingering",
+    "D": "Somatic symptom disorder"
+   },
+   "correct": "C",
+   "explanation": "Malingering is intentional symptom production for external gain, such as compensation. It is not a psychiatric disorder."
+  },
+  {
+   "id": "q_e6954bf4",
+   "topics": [
+    "Factitious Disorder & Malingering"
+   ],
+   "q": "A mother repeatedly brings her child to hospital with fabricated symptoms she induces herself. Which is the most appropriate first step?",
+   "options": {
+    "A": "Order additional tests for the child",
+    "B": "Confront the mother alone and discharge",
+    "C": "Protect the child and involve child protective services",
+    "D": "Prescribe antidepressants to the mother"
+   },
+   "correct": "C",
+   "explanation": "Factitious disorder imposed on another is a form of child abuse. The child's safety takes priority and requires reporting."
+  },
+  {
+   "id": "q_ca0a99df",
+   "topics": [
+    "Dissociative Identity Disorder"
+   ],
+   "q": "A 30-year-old woman finds unfamiliar clothes in her closet and is told by friends that she sometimes acts like a different person with a different name. She has gaps in memory for everyday events. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Dissociative identity disorder",
+    "B": "Schizophrenia",
+    "C": "Borderline personality disorder",
+    "D": "Bipolar disorder"
+   },
+   "correct": "A",
+   "explanation": "Dissociative identity disorder features two or more distinct identity states with recurrent amnesia. It is strongly linked to severe childhood trauma."
+  },
+  {
+   "id": "q_b1ae997f",
+   "topics": [
+    "Dissociative Identity Disorder"
+   ],
+   "q": "Which childhood experience is most strongly associated with dissociative identity disorder?",
+   "options": {
+    "A": "Parental divorce",
+    "B": "Severe repeated physical or sexual abuse",
+    "C": "Early separation anxiety",
+    "D": "Febrile seizures"
+   },
+   "correct": "B",
+   "explanation": "DID is strongly associated with severe, repeated childhood trauma. It is a coping mechanism for overwhelming experiences."
+  },
+  {
+   "id": "q_ef8c2b1d",
+   "topics": [
+    "Dissociative Identity Disorder"
+   ],
+   "q": "What is the mainstay of treatment for dissociative identity disorder?",
+   "options": {
+    "A": "Electroconvulsive therapy",
+    "B": "Lithium",
+    "C": "Antipsychotics",
+    "D": "Long-term psychotherapy"
+   },
+   "correct": "D",
+   "explanation": "Psychotherapy aimed at integrating identities is the primary treatment. Medications only address comorbid symptoms."
+  },
+  {
+   "id": "q_568f6fa0",
+   "topics": [
+    "Dissociative Amnesia & Fugue"
+   ],
+   "q": "A 35-year-old man is found wandering in another city. He cannot recall his name, family, or job and has adopted a new identity. There is no head injury and labs and imaging are normal. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Dissociative amnesia with dissociative fugue",
+    "B": "Korsakoff syndrome",
+    "C": "Transient global amnesia",
+    "D": "Dissociative identity disorder"
+   },
+   "correct": "A",
+   "explanation": "Dissociative fugue is sudden travel with amnesia for identity, a specifier of dissociative amnesia. Normal workup rules out organic causes."
+  },
+  {
+   "id": "q_8c40df88",
+   "topics": [
+    "Dissociative Amnesia & Fugue"
+   ],
+   "q": "A woman cannot remember a car accident in which her friend died but is otherwise cognitively normal. Which type of memory is typically preserved in dissociative amnesia?",
+   "options": {
+    "A": "Autobiographical memory about the trauma",
+    "B": "Episodic memory of the event",
+    "C": "Procedural memory",
+    "D": "Memory of personal identity during fugue"
+   },
+   "correct": "C",
+   "explanation": "Dissociative amnesia affects autobiographical information, usually about trauma, while procedural memory and general knowledge are preserved."
+  },
+  {
+   "id": "q_950511d9",
+   "topics": [
+    "Dissociative Amnesia & Fugue"
+   ],
+   "q": "Which is the most appropriate step in evaluating a patient with sudden amnesia before diagnosing dissociative amnesia?",
+   "options": {
+    "A": "Begin electroconvulsive therapy",
+    "B": "Rule out neurologic and substance-related causes",
+    "C": "Perform hypnosis immediately",
+    "D": "Start long-term antipsychotics"
+   },
+   "correct": "B",
+   "explanation": "Dissociative amnesia is diagnosed only after excluding organic causes such as seizures, head trauma, and intoxication."
+  },
+  {
+   "id": "q_4d9aded8",
+   "topics": [
+    "Depersonalization-Derealization Disorder"
+   ],
+   "q": "A 22-year-old student feels as if she is watching herself from outside her body and that the world looks unreal, like a dream. Reality testing is intact. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Dissociative identity disorder",
+    "B": "Panic disorder",
+    "C": "Depersonalization-derealization disorder",
+    "D": "Schizophrenia"
+   },
+   "correct": "C",
+   "explanation": "Depersonalization-derealization disorder features persistent detachment from self or surroundings with intact reality testing, unlike psychosis."
+  },
+  {
+   "id": "q_0a079e80",
+   "topics": [
+    "Depersonalization-Derealization Disorder"
+   ],
+   "q": "Which feature distinguishes depersonalization from a psychotic disorder?",
+   "options": {
+    "A": "Presence of hallucinations",
+    "B": "Presence of delusions",
+    "C": "Intact reality testing",
+    "D": "Disorganized speech"
+   },
+   "correct": "C",
+   "explanation": "Patients with depersonalization recognize their experiences as feelings and not real, so reality testing remains intact."
+  },
+  {
+   "id": "q_f595f8bc",
+   "topics": [
+    "Depersonalization-Derealization Disorder"
+   ],
+   "q": "Which substance is classically associated with transient depersonalization symptoms?",
+   "options": {
+    "A": "Alcohol withdrawal",
+    "B": "Caffeine",
+    "C": "Nicotine",
+    "D": "Cannabis"
+   },
+   "correct": "D",
+   "explanation": "Cannabis and hallucinogens such as ketamine may cause depersonalization. Symptoms due to substances do not qualify for the primary disorder."
+  },
+  {
+   "id": "q_790ce6bc",
+   "topics": [
+    "Anorexia Nervosa: Restricting vs Binge-Purge Subtypes"
+   ],
+   "q": "A 19-year-old woman with anorexia nervosa has a BMI of 15 and regularly induces vomiting after meals. Which subtype does she have?",
+   "options": {
+    "A": "Restricting type",
+    "B": "Binge-eating/purging type",
+    "C": "Atypical anorexia",
+    "D": "Bulimia nervosa"
+   },
+   "correct": "B",
+   "explanation": "Regular purging in the last 3 months defines the binge-eating/purging subtype. Her low body weight excludes bulimia nervosa."
+  },
+  {
+   "id": "q_7336a030",
+   "topics": [
+    "Bulimia Nervosa: DSM-5 Criteria & CBT"
+   ],
+   "q": "A 22-year-old woman with normal weight eats large amounts of food in 2 hours with loss of control, then induces vomiting. This occurs twice weekly for 4 months. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Anorexia nervosa, binge-purge type",
+    "B": "Binge eating disorder",
+    "C": "Avoidant/restrictive food intake disorder",
+    "D": "Bulimia nervosa"
+   },
+   "correct": "D",
+   "explanation": "Bulimia nervosa requires recurrent binge eating and compensatory behaviors at least once weekly for 3 months, with self-evaluation influenced by body shape."
+  },
+  {
+   "id": "q_5da37408",
+   "topics": [
+    "Bulimia Nervosa: DSM-5 Criteria & CBT"
+   ],
+   "q": "Which examination finding is characteristic of chronic self-induced vomiting?",
+   "options": {
+    "A": "Russell sign (calluses on the knuckles)",
+    "B": "Cold intolerance",
+    "C": "Bradycardia",
+    "D": "Lanugo"
+   },
+   "correct": "A",
+   "explanation": "Russell sign is from repeated contact with teeth. Lanugo and bradycardia are more typical of anorexia nervosa."
+  },
+  {
+   "id": "q_f1eea4af",
+   "topics": [
+    "Bulimia Nervosa: DSM-5 Criteria & CBT"
+   ],
+   "q": "Which is the first-line treatment of bulimia nervosa?",
+   "options": {
+    "A": "Bupropion",
+    "B": "Olanzapine",
+    "C": "CBT with or without fluoxetine",
+    "D": "Lithium"
+   },
+   "correct": "C",
+   "explanation": "CBT is first-line, and fluoxetine is the FDA-approved drug. Bupropion is contraindicated because of seizure risk."
+  },
+  {
+   "id": "q_bf3020f0",
+   "topics": [
+    "Binge Eating Disorder"
+   ],
+   "q": "A 35-year-old obese woman has episodes of eating large amounts of food rapidly with distress and loss of control, 2 times weekly for 6 months. She does not purge. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Bulimia nervosa",
+    "B": "Major depressive disorder with atypical features",
+    "C": "Night eating syndrome",
+    "D": "Binge eating disorder"
+   },
+   "correct": "D",
+   "explanation": "Binge eating disorder has binge episodes without regular compensatory behaviors and is the most common eating disorder."
+  },
+  {
+   "id": "q_1070b557",
+   "topics": [
+    "Binge Eating Disorder"
+   ],
+   "q": "Which medication is FDA approved for moderate to severe binge eating disorder?",
+   "options": {
+    "A": "Naltrexone",
+    "B": "Bupropion",
+    "C": "Fluoxetine",
+    "D": "Lisdexamfetamine"
+   },
+   "correct": "D",
+   "explanation": "Lisdexamfetamine is the only FDA-approved drug for binge eating disorder. Fluoxetine is approved for bulimia."
+  },
+  {
+   "id": "q_786e478c",
+   "topics": [
+    "Binge Eating Disorder"
+   ],
+   "q": "Which is considered first-line treatment for binge eating disorder?",
+   "options": {
+    "A": "Cognitive behavioral therapy",
+    "B": "Antipsychotic medication",
+    "C": "Gastric bypass surgery",
+    "D": "Strict caloric restriction diets"
+   },
+   "correct": "A",
+   "explanation": "CBT is first-line therapy and reduces binge frequency. Strict dieting can trigger binge episodes."
+  },
+  {
+   "id": "q_99f04938",
+   "topics": [
+    "Avoidant/Restrictive Food Intake Disorder (ARFID)"
+   ],
+   "q": "An 8-year-old boy eats only a few foods because of texture aversion and has lost weight and become nutritionally deficient. He has no body-image concerns. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Pica",
+    "B": "Bulimia nervosa",
+    "C": "Avoidant/restrictive food intake disorder",
+    "D": "Anorexia nervosa"
+   },
+   "correct": "C",
+   "explanation": "ARFID involves restriction of intake from sensory aversion, lack of interest, or fear of aversive consequences, without body-image disturbance."
+  },
+  {
+   "id": "q_abcebdb8",
+   "topics": [
+    "Avoidant/Restrictive Food Intake Disorder (ARFID)"
+   ],
+   "q": "What distinguishes ARFID from anorexia nervosa?",
+   "options": {
+    "A": "Presence of low body weight",
+    "B": "Absence of fear of weight gain or body image disturbance",
+    "C": "Onset in childhood only",
+    "D": "Restriction of food intake"
+   },
+   "correct": "B",
+   "explanation": "ARFID lacks the weight and shape concerns of anorexia nervosa, although both can cause malnutrition."
+  },
+  {
+   "id": "q_d1b43fab",
+   "topics": [
+    "Avoidant/Restrictive Food Intake Disorder (ARFID)"
+   ],
+   "q": "A child with ARFID develops fear of choking after a choking episode and refuses solid food. Which treatment is most appropriate?",
+   "options": {
+    "A": "Strict punishment-based feeding",
+    "B": "Immediate gastrostomy for all patients",
+    "C": "CBT with graded exposure to foods",
+    "D": "Antipsychotic monotherapy"
+   },
+   "correct": "C",
+   "explanation": "CBT with exposure is effective for fear-based ARFID. Nutritional rehabilitation is added as needed."
+  },
+  {
+   "id": "q_b83e696f",
+   "topics": [
+    "Insomnia Disorder: CBT-I & Sleep Hygiene"
+   ],
+   "q": "A 45-year-old man has difficulty falling asleep 4 nights weekly for 5 months with daytime fatigue. Which is the first-line treatment?",
+   "options": {
+    "A": "Zolpidem",
+    "B": "Diphenhydramine",
+    "C": "CBT for insomnia (CBT-I)",
+    "D": "Temazepam"
+   },
+   "correct": "C",
+   "explanation": "CBT-I is first-line for chronic insomnia, with benefits that outlast medication. Hypnotics are second-line and short-term."
+  },
+  {
+   "id": "q_c4190c23",
+   "topics": [
+    "Insomnia Disorder: CBT-I & Sleep Hygiene"
+   ],
+   "q": "Which component is part of CBT-I?",
+   "options": {
+    "A": "Napping during the day to compensate",
+    "B": "Stimulus control and sleep restriction",
+    "C": "Watching TV in bed",
+    "D": "Exercising right before bed"
+   },
+   "correct": "B",
+   "explanation": "CBT-I includes stimulus control, sleep restriction, relaxation, and cognitive restructuring. Using bed only for sleep is core."
+  },
+  {
+   "id": "q_a958915f",
+   "topics": [
+    "Insomnia Disorder: CBT-I & Sleep Hygiene"
+   ],
+   "q": "Which recommendation is part of sleep hygiene?",
+   "options": {
+    "A": "Use the bedroom for work",
+    "B": "Take long daytime naps",
+    "C": "Drink alcohol before bed",
+    "D": "Avoid caffeine in the afternoon and evening"
+   },
+   "correct": "D",
+   "explanation": "Caffeine disrupts sleep. Alcohol fragments sleep and naps reduce sleep drive."
+  },
+  {
+   "id": "q_d9934c16",
+   "topics": [
+    "Obstructive Sleep Apnea: Psychiatric Implications"
+   ],
+   "q": "A 55-year-old obese man has loud snoring, daytime sleepiness, and treatment-resistant depression. Which is the next best diagnostic step?",
+   "options": {
+    "A": "Start zolpidem",
+    "B": "Start modafinil",
+    "C": "Increase antidepressant dose",
+    "D": "Polysomnography"
+   },
+   "correct": "D",
+   "explanation": "Untreated OSA can cause or worsen depression. Polysomnography confirms the diagnosis."
+  },
+  {
+   "id": "q_76190e12",
+   "topics": [
+    "Obstructive Sleep Apnea: Psychiatric Implications"
+   ],
+   "q": "Which psychiatric medication class should be used with caution in patients with untreated obstructive sleep apnea?",
+   "options": {
+    "A": "Lithium",
+    "B": "Benzodiazepines",
+    "C": "Stimulants",
+    "D": "SSRIs"
+   },
+   "correct": "B",
+   "explanation": "Benzodiazepines and other sedatives depress respiratory drive and relax upper airway muscles, worsening OSA."
+  },
+  {
+   "id": "q_ca4f7516",
+   "topics": [
+    "Obstructive Sleep Apnea: Psychiatric Implications"
+   ],
+   "q": "What is the first-line treatment for moderate to severe obstructive sleep apnea?",
+   "options": {
+    "A": "Continuous positive airway pressure (CPAP)",
+    "B": "Mirtazapine",
+    "C": "Modafinil alone",
+    "D": "Zolpidem"
+   },
+   "correct": "A",
+   "explanation": "CPAP improves sleepiness, mood, and cognition. Modafinil treats residual sleepiness but not the cause."
+  },
+  {
+   "id": "q_6bc3f834",
+   "topics": [
+    "Narcolepsy: Cataplexy & Orexin Deficiency"
+   ],
+   "q": "A 19-year-old college student has sudden uncontrollable sleep attacks, and episodes of muscle weakness when laughing. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Seizure disorder",
+    "B": "Narcolepsy type 1",
+    "C": "Syncope",
+    "D": "Obstructive sleep apnea"
+   },
+   "correct": "B",
+   "explanation": "Cataplexy, brief emotionally triggered loss of muscle tone with preserved consciousness, is characteristic of narcolepsy type 1."
+  },
+  {
+   "id": "q_fbe586e6",
+   "topics": [
+    "Narcolepsy: Cataplexy & Orexin Deficiency"
+   ],
+   "q": "Narcolepsy type 1 is caused by loss of which neurotransmitter-producing neurons?",
+   "options": {
+    "A": "Hypothalamic orexin (hypocretin) neurons",
+    "B": "Cholinergic neurons in the basal forebrain",
+    "C": "Serotonergic neurons in the raphe",
+    "D": "Dopaminergic neurons in the substantia nigra"
+   },
+   "correct": "A",
+   "explanation": "Narcolepsy type 1 involves loss of orexin-producing neurons in the lateral hypothalamus, with low CSF orexin."
+  },
+  {
+   "id": "q_4f6a8148",
+   "topics": [
+    "Narcolepsy: Cataplexy & Orexin Deficiency"
+   ],
+   "q": "Which medication is used to treat cataplexy in narcolepsy?",
+   "options": {
+    "A": "Lorazepam",
+    "B": "Haloperidol",
+    "C": "Sodium oxybate",
+    "D": "Zolpidem"
+   },
+   "correct": "C",
+   "explanation": "Sodium oxybate treats cataplexy and excessive daytime sleepiness. Antidepressants such as venlafaxine may also be used."
+  },
+  {
+   "id": "q_4fdcce50",
+   "topics": [
+    "Restless Legs Syndrome"
+   ],
+   "q": "A 58-year-old woman reports an irresistible urge to move her legs in the evening, with creeping sensations that worsen at rest and are relieved by walking. Symptoms delay sleep onset. Which laboratory test is most important to obtain first?",
+   "options": {
+    "A": "TSH",
+    "B": "Serum calcium",
+    "C": "Vitamin B12 only",
+    "D": "Serum ferritin"
+   },
+   "correct": "D",
+   "explanation": "Iron deficiency is the most common treatable cause of RLS; ferritin below about 75 ng/mL warrants iron repletion. Thyroid and calcium abnormalities are less commonly causal."
+  },
+  {
+   "id": "q_5529bd13",
+   "topics": [
+    "Restless Legs Syndrome"
+   ],
+   "q": "A 62-year-old man with long-standing RLS treated with pramipexole reports that symptoms now begin in the afternoon, have spread to his arms, and are more intense than before. What is the most likely explanation?",
+   "options": {
+    "A": "Augmentation",
+    "B": "Akathisia",
+    "C": "Tolerance with rebound insomnia",
+    "D": "Tardive dyskinesia"
+   },
+   "correct": "A",
+   "explanation": "Augmentation (earlier onset, spread to other body parts, greater intensity) is a known complication of dopamine agonist therapy for RLS. Management is to switch to an alpha-2-delta ligand such as gabapentin or pregabalin."
+  },
+  {
+   "id": "q_8020cb6d",
+   "topics": [
+    "Restless Legs Syndrome"
+   ],
+   "q": "A 30-year-old woman with RLS and a normal ferritin has persistent, bothersome symptoms. Which is the preferred first-line pharmacologic treatment according to current guidelines?",
+   "options": {
+    "A": "Gabapentin or pregabalin (alpha-2-delta ligand)",
+    "B": "Zolpidem",
+    "C": "Diphenhydramine",
+    "D": "Haloperidol"
+   },
+   "correct": "A",
+   "explanation": "Alpha-2-delta ligands are now preferred first-line over dopamine agonists because of lower augmentation risk. Antihistamines and antipsychotics can worsen RLS."
+  },
+  {
+   "id": "q_d413fdad",
+   "topics": [
+    "Alcohol Use Disorder: CAGE, AUDIT & Withdrawal (CIWA)"
+   ],
+   "q": "A 45-year-old man answers yes to feeling the need to cut down on drinking and to feeling annoyed by criticism of his drinking. Which statement about the CAGE questionnaire is correct?",
+   "options": {
+    "A": "It measures quantity of alcohol consumed per week",
+    "B": "Two or more positive responses suggest a clinically significant alcohol problem",
+    "C": "One positive response is diagnostic of alcohol use disorder",
+    "D": "It is used to grade the severity of withdrawal"
+   },
+   "correct": "B",
+   "explanation": "CAGE (Cut down, Annoyed, Guilty, Eye-opener) is positive with 2 or more yes answers. It is a screening tool, not a diagnostic or withdrawal severity measure; CIWA-Ar grades withdrawal."
+  },
+  {
+   "id": "q_de5a1387",
+   "topics": [
+    "Alcohol Use Disorder: CAGE, AUDIT & Withdrawal (CIWA)"
+   ],
+   "q": "A 52-year-old man hospitalized for pneumonia 3 days ago develops agitation, visual hallucinations of insects, fever, tachycardia, and disorientation. He has a history of heavy daily drinking. What is the most appropriate treatment?",
+   "options": {
+    "A": "Lorazepam",
+    "B": "Propranolol",
+    "C": "Haloperidol alone",
+    "D": "Phenytoin"
+   },
+   "correct": "A",
+   "explanation": "This is delirium tremens; benzodiazepines are first-line and reduce mortality and seizure risk. Antipsychotics alone lower the seizure threshold and do not treat the underlying withdrawal."
+  },
+  {
+   "id": "q_54887231",
+   "topics": [
+    "Alcohol Use Disorder: CAGE, AUDIT & Withdrawal (CIWA)"
+   ],
+   "q": "A 60-year-old woman with alcohol use disorder and cirrhosis develops alcohol withdrawal. Which benzodiazepine is preferred given her hepatic impairment?",
+   "options": {
+    "A": "Clonazepam",
+    "B": "Chlordiazepoxide",
+    "C": "Diazepam",
+    "D": "Lorazepam"
+   },
+   "correct": "D",
+   "explanation": "Lorazepam is metabolized by glucuronidation, avoiding oxidative hepatic metabolism and active metabolite accumulation. Diazepam and chlordiazepoxide have long-acting active metabolites that accumulate in liver disease."
+  },
+  {
+   "id": "q_2e6a953b",
+   "topics": [
+    "Opioid Use Disorder: COWS Scale, Methadone & Buprenorphine"
+   ],
+   "q": "A 28-year-old man who last used heroin 12 hours ago presents with yawning, rhinorrhea, piloerection, dilated pupils, myalgias, and diarrhea. Vital signs show mild tachycardia. Which is the best tool to quantify his condition?",
+   "options": {
+    "A": "Clinical Opiate Withdrawal Scale (COWS)",
+    "B": "AUDIT",
+    "C": "CIWA-Ar",
+    "D": "Epworth Sleepiness Scale"
+   },
+   "correct": "A",
+   "explanation": "COWS grades opioid withdrawal severity and guides timing of buprenorphine initiation. CIWA-Ar is for alcohol withdrawal."
+  },
+  {
+   "id": "q_6e965b29",
+   "topics": [
+    "Opioid Use Disorder: COWS Scale, Methadone & Buprenorphine"
+   ],
+   "q": "A patient with opioid use disorder is to start buprenorphine-naloxone. Which approach best avoids precipitated withdrawal?",
+   "options": {
+    "A": "Give the first dose immediately after the last heroin use",
+    "B": "Give it together with naltrexone",
+    "C": "Start only after complete resolution of all withdrawal symptoms",
+    "D": "Begin when he is in mild to moderate withdrawal (e.g., COWS about 8 to 12 or higher)"
+   },
+   "correct": "D",
+   "explanation": "Buprenorphine is a high-affinity partial agonist that displaces full agonists and can precipitate withdrawal if given too early. Waiting until objective withdrawal is present avoids this."
+  },
+  {
+   "id": "q_0aec8ff1",
+   "topics": [
+    "Opioid Use Disorder: COWS Scale, Methadone & Buprenorphine"
+   ],
+   "q": "A 35-year-old woman on methadone maintenance is prescribed an additional medication and subsequently has syncope. ECG shows a prolonged QT interval. What is the most likely cause?",
+   "options": {
+    "A": "Naloxone toxicity",
+    "B": "Opioid withdrawal",
+    "C": "Buprenorphine partial agonism",
+    "D": "Methadone-induced QT prolongation"
+   },
+   "correct": "D",
+   "explanation": "Methadone blocks cardiac hERG potassium channels and prolongs QT, with risk of torsades de pointes, especially with interacting drugs; ECG monitoring is recommended. Withdrawal does not cause QT prolongation."
+  },
+  {
+   "id": "q_918ff061",
+   "topics": [
+    "Stimulant Use Disorder: Cocaine, Amphetamines"
+   ],
+   "q": "A 27-year-old man at a party is agitated, diaphoretic, and paranoid with dilated pupils, BP 180/110 mmHg, and HR 130 bpm. Urine toxicology is positive for cocaine. Which is the best initial pharmacologic treatment for agitation and tachycardia?",
+   "options": {
+    "A": "Naloxone",
+    "B": "Propranolol",
+    "C": "Benzodiazepine",
+    "D": "Haloperidol alone"
+   },
+   "correct": "C",
+   "explanation": "Benzodiazepines treat agitation, hypertension, and tachycardia in sympathomimetic toxicity. Unopposed beta-blockade is avoided because of possible unopposed alpha stimulation."
+  },
+  {
+   "id": "q_28fd2218",
+   "topics": [
+    "Stimulant Use Disorder: Cocaine, Amphetamines"
+   ],
+   "q": "A 34-year-old man stops using methamphetamine after a binge and presents 2 days later with hypersomnia, increased appetite, severe fatigue, and depressed mood. What is the most likely diagnosis?",
+   "options": {
+    "A": "Major depressive disorder with seasonal pattern",
+    "B": "Opioid withdrawal",
+    "C": "Stimulant intoxication",
+    "D": "Stimulant withdrawal"
+   },
+   "correct": "D",
+   "explanation": "The stimulant 'crash' features hypersomnia, hyperphagia, dysphoria, and psychomotor slowing, unlike the hyperarousal of intoxication. Opioid withdrawal presents with autonomic hyperactivity and GI symptoms."
+  },
+  {
+   "id": "q_b687a76b",
+   "topics": [
+    "Stimulant Use Disorder: Cocaine, Amphetamines"
+   ],
+   "q": "A 40-year-old man with chronic stimulant use disorder asks about evidence-based treatment. Which is the most effective approach?",
+   "options": {
+    "A": "Contingency management",
+    "B": "Disulfiram",
+    "C": "Haloperidol",
+    "D": "Naloxone"
+   },
+   "correct": "A",
+   "explanation": "Contingency management has the strongest evidence for stimulant use disorder, as no FDA-approved medication exists. Disulfiram and antipsychotics lack proven efficacy for this indication."
+  },
+  {
+   "id": "q_691d0924",
+   "topics": [
+    "Cannabis Use Disorder"
+   ],
+   "q": "A 22-year-old college student presents with conjunctival injection, dry mouth, increased appetite, and slowed time perception after smoking marijuana. What is a characteristic feature of acute intoxication?",
+   "options": {
+    "A": "Pupillary constriction",
+    "B": "Bradycardia",
+    "C": "Hypersomnia with hypothermia",
+    "D": "Tachycardia"
+   },
+   "correct": "D",
+   "explanation": "Cannabis intoxication causes tachycardia, conjunctival injection, dry mouth, and increased appetite. Miosis occurs with opioids."
+  },
+  {
+   "id": "q_02f1732f",
+   "topics": [
+    "Cannabis Use Disorder"
+   ],
+   "q": "A 25-year-old man who has smoked cannabis daily for 4 years stops abruptly and develops irritability, anxiety, insomnia, decreased appetite, and restlessness over the first week. Which statement is correct?",
+   "options": {
+    "A": "It is life-threatening and requires benzodiazepine taper",
+    "B": "This is cannabis withdrawal, typically peaking in the first week and managed supportively",
+    "C": "It is treated with naltrexone",
+    "D": "It signals underlying schizophrenia"
+   },
+   "correct": "B",
+   "explanation": "Cannabis withdrawal is uncomfortable but not dangerous and is managed supportively. Seizures and delirium are not features."
+  },
+  {
+   "id": "q_61d116ef",
+   "topics": [
+    "Cannabis Use Disorder"
+   ],
+   "q": "A 30-year-old man with chronic daily cannabis use presents with cyclic episodes of severe nausea and vomiting relieved by hot showers. Which is the most effective definitive management?",
+   "options": {
+    "A": "Cholecystectomy",
+    "B": "Cannabis cessation",
+    "C": "Omeprazole",
+    "D": "Long-term ondansetron"
+   },
+   "correct": "B",
+   "explanation": "Cannabinoid hyperemesis syndrome resolves with sustained cessation; hot bathing is a characteristic compensatory behavior. Antiemetics are only partially effective."
+  },
+  {
+   "id": "q_2a7a47d3",
+   "topics": [
+    "Sedative-Hypnotic Use Disorder: Benzodiazepine Withdrawal"
+   ],
+   "q": "A 55-year-old woman abruptly stops alprazolam taken for years and 2 days later develops tremor, anxiety, insomnia, and a generalized tonic-clonic seizure. What is the most appropriate management principle?",
+   "options": {
+    "A": "Begin a beta-blocker",
+    "B": "Start an SSRI alone",
+    "C": "Restart a benzodiazepine and taper gradually",
+    "D": "Treat with phenytoin"
+   },
+   "correct": "C",
+   "explanation": "Abrupt benzodiazepine discontinuation can cause life-threatening withdrawal seizures; treatment is reinstating a long-acting benzodiazepine and slow taper. Phenytoin is ineffective for withdrawal seizures."
+  },
+  {
+   "id": "q_8bb910e8",
+   "topics": [
+    "Sedative-Hypnotic Use Disorder: Benzodiazepine Withdrawal"
+   ],
+   "q": "Which benzodiazepine characteristic makes alprazolam particularly associated with severe interdose withdrawal and dependence?",
+   "options": {
+    "A": "Renal elimination of unchanged drug",
+    "B": "GABA-B agonism",
+    "C": "Long half-life with active metabolites",
+    "D": "Short half-life with high potency"
+   },
+   "correct": "D",
+   "explanation": "Short-acting high-potency benzodiazepines cause more abrupt falls in plasma level and more severe withdrawal. Long half-life agents like diazepam are used for tapering."
+  },
+  {
+   "id": "q_1dd0f11c",
+   "topics": [
+    "Sedative-Hypnotic Use Disorder: Benzodiazepine Withdrawal"
+   ],
+   "q": "A patient with benzodiazepine dependence wants to taper off. Which strategy is best supported?",
+   "options": {
+    "A": "Gradual dose reduction (e.g., 5 to 10 percent every 1 to 2 weeks), possibly switching to a longer-acting agent",
+    "B": "Adding haloperidol",
+    "C": "Abrupt discontinuation under observation",
+    "D": "Switching to zolpidem"
+   },
+   "correct": "A",
+   "explanation": "Slow tapering, often with a long-acting agent, minimizes withdrawal and seizure risk. Abrupt cessation is hazardous, and antipsychotics lower the seizure threshold."
+  },
+  {
+   "id": "q_b620c4de",
+   "topics": [
+    "Nicotine Dependence & Cessation Pharmacotherapy"
+   ],
+   "q": "A 45-year-old smoker with a history of seizure disorder wants pharmacotherapy to quit. Which agent should be avoided?",
+   "options": {
+    "A": "Nicotine gum",
+    "B": "Nicotine patch",
+    "C": "Bupropion",
+    "D": "Varenicline"
+   },
+   "correct": "C",
+   "explanation": "Bupropion lowers the seizure threshold and is contraindicated in seizure disorders (and in eating disorders). Varenicline and NRT are safe options."
+  },
+  {
+   "id": "q_c17ab2be",
+   "topics": [
+    "Nicotine Dependence & Cessation Pharmacotherapy"
+   ],
+   "q": "Which is the mechanism of action of varenicline?",
+   "options": {
+    "A": "Partial agonist at alpha-4 beta-2 nicotinic receptors",
+    "B": "Inhibitor of MAO-B",
+    "C": "Full agonist at alpha-7 receptors",
+    "D": "Nicotinic antagonist at muscle end plate"
+   },
+   "correct": "A",
+   "explanation": "Varenicline is a partial agonist at alpha-4 beta-2 nicotinic receptors, reducing craving and blunting reward from smoking. It is among the most effective monotherapies."
+  },
+  {
+   "id": "q_677a058e",
+   "topics": [
+    "Nicotine Dependence & Cessation Pharmacotherapy"
+   ],
+   "q": "A heavy smoker who smokes within 30 minutes of waking asks for the most effective NRT approach. Which is best?",
+   "options": {
+    "A": "Combination of nicotine patch plus short-acting form (gum or lozenge)",
+    "B": "Gum alone at low dose",
+    "C": "Patch alone at lowest dose",
+    "D": "Bupropion alone at half dose"
+   },
+   "correct": "A",
+   "explanation": "Combination NRT (long-acting patch plus short-acting form for breakthrough cravings) is more effective than a single form. "
+  },
+  {
+   "id": "q_94e3f953",
+   "topics": [
+    "Personality Disorders: Cluster A (Paranoid, Schizoid, Schizotypal)"
+   ],
+   "q": "A 40-year-old man is distrustful of coworkers, believes they are secretly exploiting him, and refuses to confide in others. There are no hallucinations or delusions. What is the most likely diagnosis?",
+   "options": {
+    "A": "Delusional disorder",
+    "B": "Schizoid personality disorder",
+    "C": "Schizotypal personality disorder",
+    "D": "Paranoid personality disorder"
+   },
+   "correct": "D",
+   "explanation": "Pervasive distrust and suspiciousness of others' motives without psychosis characterizes paranoid PD. Delusional disorder involves fixed delusions."
+  },
+  {
+   "id": "q_dcbe90e1",
+   "topics": [
+    "Personality Disorders: Cluster A (Paranoid, Schizoid, Schizotypal)"
+   ],
+   "q": "A 35-year-old man lives alone, has no close friends, shows no desire for relationships, is indifferent to praise or criticism, and has a restricted range of emotion. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Autism spectrum disorder",
+    "B": "Schizoid personality disorder",
+    "C": "Schizotypal personality disorder",
+    "D": "Avoidant personality disorder"
+   },
+   "correct": "B",
+   "explanation": "Schizoid PD features detachment and emotional coldness without desire for intimacy. Avoidant individuals desire relationships but fear rejection."
+  },
+  {
+   "id": "q_edd3e93e",
+   "topics": [
+    "Personality Disorders: Cluster A (Paranoid, Schizoid, Schizotypal)"
+   ],
+   "q": "A 28-year-old woman wears odd clothing, believes she can sense others' thoughts, speaks in vague, circumstantial language, and has social anxiety that persists with familiarity. What is the most likely diagnosis?",
+   "options": {
+    "A": "Schizophreniform disorder",
+    "B": "Schizotypal personality disorder",
+    "C": "Paranoid personality disorder",
+    "D": "Histrionic personality disorder"
+   },
+   "correct": "B",
+   "explanation": "Schizotypal PD includes eccentric behavior, magical thinking, and odd speech with social anxiety. It lacks sustained frank psychosis, and is genetically related to schizophrenia."
+  },
+  {
+   "id": "q_3942dd1f",
+   "topics": [
+    "Personality Disorders: Cluster B (Antisocial, Borderline, Histrionic, Narcissistic)"
+   ],
+   "q": "A 24-year-old man with a history of truancy, fights, animal cruelty at age 12, repeated arrests, and no remorse presents for evaluation. Which diagnosis fits?",
+   "options": {
+    "A": "Conduct disorder only",
+    "B": "Bipolar I disorder",
+    "C": "Antisocial personality disorder",
+    "D": "Narcissistic personality disorder"
+   },
+   "correct": "C",
+   "explanation": "Antisocial PD requires age 18 or older and evidence of conduct disorder before age 15, with pervasive disregard for others' rights. Conduct disorder is the childhood precursor."
+  },
+  {
+   "id": "q_1b83776a",
+   "topics": [
+    "Personality Disorders: Cluster B (Antisocial, Borderline, Histrionic, Narcissistic)"
+   ],
+   "q": "A 26-year-old woman has unstable relationships alternating between idealizing and devaluing partners, chronic emptiness, impulsive spending, and recurrent self-cutting. Which defense mechanism is most characteristic?",
+   "options": {
+    "A": "Isolation of affect",
+    "B": "Reaction formation",
+    "C": "Splitting",
+    "D": "Intellectualization"
+   },
+   "correct": "C",
+   "explanation": "Splitting (viewing people as all good or all bad) is the hallmark defense in borderline PD. Isolation of affect is typical of obsessive-compulsive traits."
+  },
+  {
+   "id": "q_c4d36c56",
+   "topics": [
+    "Personality Disorders: Cluster B (Antisocial, Borderline, Histrionic, Narcissistic)"
+   ],
+   "q": "A 38-year-old executive demands special treatment, exaggerates achievements, lacks empathy, and reacts with rage to mild criticism. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Antisocial personality disorder",
+    "B": "Narcissistic personality disorder",
+    "C": "Hypomania",
+    "D": "Histrionic personality disorder"
+   },
+   "correct": "B",
+   "explanation": "Narcissistic PD involves grandiosity, need for admiration, and lack of empathy, with fragile self-esteem. Histrionic PD is marked by attention-seeking and theatrical emotionality."
+  },
+  {
+   "id": "q_b2d12562",
+   "topics": [
+    "Personality Disorders: Cluster C (Avoidant, Dependent, OC PD)"
+   ],
+   "q": "A 30-year-old man desires relationships but avoids social situations and job promotions because of fear of criticism and feelings of inadequacy. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Schizoid personality disorder",
+    "B": "Social anxiety disorder, generalized only",
+    "C": "Dependent personality disorder",
+    "D": "Avoidant personality disorder"
+   },
+   "correct": "D",
+   "explanation": "Avoidant PD features social inhibition, inadequacy, and hypersensitivity to negative evaluation with a desire for connection. Schizoid individuals lack the desire."
+  },
+  {
+   "id": "q_ba641526",
+   "topics": [
+    "Personality Disorders: Cluster C (Avoidant, Dependent, OC PD)"
+   ],
+   "q": "A 50-year-old woman cannot make everyday decisions without excessive advice, fears being alone, and urgently seeks a new relationship when one ends. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Borderline personality disorder",
+    "B": "Avoidant personality disorder",
+    "C": "Histrionic personality disorder",
+    "D": "Dependent personality disorder"
+   },
+   "correct": "D",
+   "explanation": "Dependent PD involves excessive need to be taken care of, submissive behavior, and fear of separation. Borderline PD involves anger, impulsivity, and self-harm."
+  },
+  {
+   "id": "q_9891aa40",
+   "topics": [
+    "Personality Disorders: Cluster C (Avoidant, Dependent, OC PD)"
+   ],
+   "q": "A 45-year-old accountant is perfectionistic, rigid about rules and schedules, and hoards money. He sees no problem with his behavior and has no true obsessions or compulsions. How does this differ from OCD?",
+   "options": {
+    "A": "It requires intrusive images",
+    "B": "The traits are ego-syntonic",
+    "C": "It responds only to SSRIs",
+    "D": "The behavior is ego-dystonic"
+   },
+   "correct": "B",
+   "explanation": "Obsessive-compulsive PD is ego-syntonic, whereas OCD obsessions and compulsions are ego-dystonic and distressing. OCPD lacks true obsessions and compulsions."
+  },
+  {
+   "id": "q_830d97e4",
+   "topics": [
+    "Borderline Personality Disorder: DBT Framework"
+   ],
+   "q": "A 25-year-old woman with borderline PD and recurrent self-harm is referred for psychotherapy with the best evidence. Which is the first-line treatment?",
+   "options": {
+    "A": "Psychoanalysis alone",
+    "B": "Exposure and response prevention",
+    "C": "Interpersonal therapy for depression only",
+    "D": "Dialectical behavior therapy"
+   },
+   "correct": "D",
+   "explanation": "DBT, developed by Marsha Linehan, has the strongest evidence for reducing self-harm in borderline PD. ERP is for OCD."
+  },
+  {
+   "id": "q_e715a150",
+   "topics": [
+    "Borderline Personality Disorder: DBT Framework"
+   ],
+   "q": "Which is a core component of dialectical behavior therapy?",
+   "options": {
+    "A": "Balancing acceptance and change, including mindfulness skills",
+    "B": "Systematic desensitization",
+    "C": "Aversion therapy",
+    "D": "Free association"
+   },
+   "correct": "A",
+   "explanation": "DBT combines acceptance and change strategies and teaches mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness. Free association is psychoanalytic."
+  },
+  {
+   "id": "q_64885299",
+   "topics": [
+    "Borderline Personality Disorder: DBT Framework"
+   ],
+   "q": "In standard DBT, which pairing of treatment modes is correct?",
+   "options": {
+    "A": "Daily ECT and group therapy",
+    "B": "Monthly medication visits only",
+    "C": "Weekly individual therapy and group skills training",
+    "D": "Family therapy only"
+   },
+   "correct": "C",
+   "explanation": "Standard DBT includes individual therapy, group skills training, phone coaching, and therapist consultation. Medications are adjunctive for specific symptoms."
+  },
+  {
+   "id": "q_4bdf075a",
+   "topics": [
+    "Delirium: Hyperactive vs Hypoactive, ICU & Elderly"
+   ],
+   "q": "A 78-year-old man on postoperative day 2 is lethargic, withdrawn, and inattentive with fluctuating alertness. He is not agitated, and his family reports he is acting differently. What subtype is this, and why is it commonly missed?",
+   "options": {
+    "A": "Catatonia, because of mutism",
+    "B": "Hyperactive delirium, mistaken for mania",
+    "C": "Dementia, because of acute onset",
+    "D": "Hypoactive delirium, mistaken for depression or fatigue"
+   },
+   "correct": "D",
+   "explanation": "Hypoactive delirium is the most common subtype in older patients and is frequently overlooked. Acute onset with fluctuating attention distinguishes it from dementia."
+  },
+  {
+   "id": "q_410390b4",
+   "topics": [
+    "Delirium: Hyperactive vs Hypoactive, ICU & Elderly"
+   ],
+   "q": "A 70-year-old woman in the ICU is agitated, pulling at lines, and seeing animals in the room. Nonpharmacologic measures have failed and she endangers herself. Which medication is most appropriate?",
+   "options": {
+    "A": "Diphenhydramine",
+    "B": "Zolpidem",
+    "C": "Low-dose haloperidol",
+    "D": "Lorazepam"
+   },
+   "correct": "C",
+   "explanation": "Low-dose antipsychotics can be used for severe agitation endangering safety. Benzodiazepines and anticholinergics typically worsen delirium, except in alcohol or sedative withdrawal."
+  },
+  {
+   "id": "q_bcb58779",
+   "topics": [
+    "Delirium: Hyperactive vs Hypoactive, ICU & Elderly"
+   ],
+   "q": "Which is the most important first step in managing delirium in an elderly patient?",
+   "options": {
+    "A": "Begin a cholinesterase inhibitor",
+    "B": "Physical restraints",
+    "C": "Identify and treat the underlying cause",
+    "D": "Start an antipsychotic"
+   },
+   "correct": "C",
+   "explanation": "Treatment targets precipitants such as infection, medications, and metabolic derangements. Nonpharmacologic measures are the mainstay."
+  },
+  {
+   "id": "q_802b9637",
+   "topics": [
+    "Dementia: Alzheimer's, Vascular, Lewy Body, Frontotemporal"
+   ],
+   "q": "A 72-year-old man has well-formed visual hallucinations, fluctuating cognition, parkinsonism, and REM sleep behavior disorder. He becomes severely rigid after haloperidol. Which diagnosis is most likely?",
+   "options": {
+    "A": "Lewy body dementia",
+    "B": "Frontotemporal dementia",
+    "C": "Vascular dementia",
+    "D": "Alzheimer's disease"
+   },
+   "correct": "A",
+   "explanation": "Core features of Lewy body dementia include fluctuating cognition, visual hallucinations, REM sleep behavior disorder, and parkinsonism, with severe neuroleptic sensitivity. Alzheimer's has prominent early memory loss."
+  },
+  {
+   "id": "q_a04e2a17",
+   "topics": [
+    "Dementia: Alzheimer's, Vascular, Lewy Body, Frontotemporal"
+   ],
+   "q": "A 62-year-old man develops disinhibition, hyperorality, apathy, and loss of empathy over 2 years with relatively preserved memory. MRI shows frontal and anterior temporal atrophy. What is the most likely diagnosis?",
+   "options": {
+    "A": "Vascular dementia",
+    "B": "Alzheimer's disease",
+    "C": "Behavioral variant frontotemporal dementia",
+    "D": "Normal pressure hydrocephalus"
+   },
+   "correct": "C",
+   "explanation": "Early personality and behavioral changes with frontotemporal atrophy indicate bvFTD. Pick bodies may be seen on pathology."
+  },
+  {
+   "id": "q_28509136",
+   "topics": [
+    "Mild Cognitive Impairment"
+   ],
+   "q": "A 68-year-old woman notes memory lapses. Testing shows an MoCA of 23 and a deficit in delayed recall, but she independently manages finances and daily activities. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Delirium",
+    "B": "Normal aging",
+    "C": "Mild cognitive impairment",
+    "D": "Alzheimer dementia"
+   },
+   "correct": "C",
+   "explanation": "MCI features objective cognitive decline with preserved independence in daily function; dementia requires functional impairment."
+  },
+  {
+   "id": "q_c410a2dc",
+   "topics": [
+    "Mild Cognitive Impairment"
+   ],
+   "q": "A patient with amnestic MCI asks about preventing progression. Which intervention has the best evidence?",
+   "options": {
+    "A": "Vitamin E",
+    "B": "Regular aerobic exercise and vascular risk control",
+    "C": "Ginkgo biloba",
+    "D": "Cholinesterase inhibitors"
+   },
+   "correct": "B",
+   "explanation": "Exercise and management of vascular risk factors are recommended; cholinesterase inhibitors have not shown benefit in preventing conversion of MCI to dementia."
+  },
+  {
+   "id": "q_23a530ee",
+   "topics": [
+    "Mild Cognitive Impairment"
+   ],
+   "q": "What is the approximate annual rate of progression from amnestic MCI to dementia?",
+   "options": {
+    "A": "50 percent per year",
+    "B": "Less than 1 percent per year",
+    "C": "Nearly 0 percent",
+    "D": "10 to 15 percent per year"
+   },
+   "correct": "D",
+   "explanation": "Roughly 10 to 15 percent of patients with amnestic MCI progress to dementia annually, compared with about 1 to 2 percent in the general elderly population."
+  },
+  {
+   "id": "q_00c73fbd",
+   "topics": [
+    "Intellectual Disability"
+   ],
+   "q": "A 7-year-old boy has an IQ of 55 on standardized testing and deficits in adaptive functioning requiring support in school and self-care. Onset was in early childhood. What is the diagnosis and its severity?",
+   "options": {
+    "A": "Intellectual disability, severe",
+    "B": "Learning disorder",
+    "C": "Autism spectrum disorder",
+    "D": "Intellectual disability, mild"
+   },
+   "correct": "D",
+   "explanation": "Mild intellectual disability corresponds to an IQ of about 50 to 70. Diagnosis requires deficits in both intellectual and adaptive functioning with onset during the developmental period."
+  },
+  {
+   "id": "q_1be178aa",
+   "topics": [
+    "Intellectual Disability"
+   ],
+   "q": "Which is the most common inherited cause of intellectual disability?",
+   "options": {
+    "A": "Fragile X syndrome",
+    "B": "Prader-Willi syndrome",
+    "C": "Down syndrome",
+    "D": "Turner syndrome"
+   },
+   "correct": "A",
+   "explanation": "Fragile X (CGG trinucleotide repeat in FMR1) is the most common inherited cause; Down syndrome is the most common genetic cause overall."
+  },
+  {
+   "id": "q_f6f0f05c",
+   "topics": [
+    "Intellectual Disability"
+   ],
+   "q": "In DSM-5, intellectual disability severity (mild, moderate, severe, profound) is primarily determined by which factor?",
+   "options": {
+    "A": "IQ score alone",
+    "B": "Age at onset",
+    "C": "Adaptive functioning",
+    "D": "Family history"
+   },
+   "correct": "C",
+   "explanation": "DSM-5 specifiers are based on adaptive functioning in conceptual, social, and practical domains rather than IQ alone."
+  },
+  {
+   "id": "q_c44263c9",
+   "topics": [
+    "Autism Spectrum Disorder: Adult Presentation & Support"
+   ],
+   "q": "A 28-year-old man struggles with social reciprocity, interprets language literally, has intense interest in train schedules, and needs rigid routines. He has stable employment. What is the best diagnosis?",
+   "options": {
+    "A": "Social anxiety disorder",
+    "B": "Schizoid personality disorder",
+    "C": "OCD",
+    "D": "Autism spectrum disorder"
+   },
+   "correct": "D",
+   "explanation": "ASD in adults involves deficits in social communication and restricted, repetitive behaviors and interests, present since early development."
+  },
+  {
+   "id": "q_c72cb09f",
+   "topics": [
+    "Autism Spectrum Disorder: Adult Presentation & Support"
+   ],
+   "q": "Which is the most appropriate intervention for supporting an adult with ASD in the workplace?",
+   "options": {
+    "A": "Immediate dismissal from work",
+    "B": "Structured routines and clear communication with workplace accommodations",
+    "C": "Psychoanalysis",
+    "D": "Antipsychotic therapy for core symptoms"
+   },
+   "correct": "B",
+   "explanation": "Behavioral and environmental supports improve functioning. No medication treats core symptoms of ASD."
+  },
+  {
+   "id": "q_b17ac84e",
+   "topics": [
+    "Autism Spectrum Disorder: Adult Presentation & Support"
+   ],
+   "q": "An adult with ASD develops severe irritability and aggression. Which medication has FDA approval for irritability associated with autism?",
+   "options": {
+    "A": "Lithium",
+    "B": "Fluoxetine",
+    "C": "Methylphenidate",
+    "D": "Risperidone"
+   },
+   "correct": "D",
+   "explanation": "Risperidone and aripiprazole are FDA approved for irritability in autism, although they do not treat core features."
+  },
+  {
+   "id": "q_01884ade",
+   "topics": [
+    "ADHD in Adults: Stimulant & Non-stimulant Treatment"
+   ],
+   "q": "A 30-year-old man with adult ADHD wants first-line medication. Which is most appropriate?",
+   "options": {
+    "A": "Methylphenidate or amphetamine",
+    "B": "Atomoxetine only",
+    "C": "Sertraline",
+    "D": "Clonidine only"
+   },
+   "correct": "A",
+   "explanation": "Stimulants are first-line for ADHD in adults, with the largest effect size. Atomoxetine is non-stimulant second line."
+  },
+  {
+   "id": "q_8bc10986",
+   "topics": [
+    "ADHD in Adults: Stimulant & Non-stimulant Treatment"
+   ],
+   "q": "A 35-year-old man with ADHD and active substance use disorder wants non-stimulant treatment. Which is a non-stimulant option that works as a norepinephrine reuptake inhibitor?",
+   "options": {
+    "A": "Dextroamphetamine",
+    "B": "Methylphenidate",
+    "C": "Modafinil",
+    "D": "Atomoxetine"
+   },
+   "correct": "D",
+   "explanation": "Atomoxetine is a selective norepinephrine reuptake inhibitor with low abuse potential. Stimulants carry misuse risk."
+  },
+  {
+   "id": "q_7219e776",
+   "topics": [
+    "ADHD in Adults: Stimulant & Non-stimulant Treatment"
+   ],
+   "q": "A 40-year-old woman with ADHD on amphetamine reports decreased appetite and insomnia. What should be checked before and during therapy?",
+   "options": {
+    "A": "Thyroglobulin",
+    "B": "Blood pressure and heart rate",
+    "C": "Serum prolactin",
+    "D": "Serum lithium level"
+   },
+   "correct": "B",
+   "explanation": "Stimulants can raise blood pressure and heart rate, so cardiovascular monitoring is advised. Appetite suppression and insomnia are common effects."
+  },
+  {
+   "id": "q_f02dc70c",
+   "topics": [
+    "Tourette's Disorder & Tic Disorders"
+   ],
+   "q": "A 9-year-old boy has had multiple motor tics and a vocal tic for 2 years, starting at age 6. What is the diagnosis?",
+   "options": {
+    "A": "Provisional tic disorder",
+    "B": "Tourette's disorder",
+    "C": "Huntington disease",
+    "D": "Persistent motor tic disorder"
+   },
+   "correct": "B",
+   "explanation": "Tourette's requires multiple motor tics and at least one vocal tic present for more than 1 year, with onset before age 18."
+  },
+  {
+   "id": "q_2aef988a",
+   "topics": [
+    "Tourette's Disorder & Tic Disorders"
+   ],
+   "q": "A child with Tourette's disorder has tics that interfere with school and cause distress. Which is the first-line behavioral treatment?",
+   "options": {
+    "A": "Psychoanalysis",
+    "B": "Comprehensive behavioral intervention for tics (CBIT)",
+    "C": "Social skills training only",
+    "D": "Electroconvulsive therapy"
+   },
+   "correct": "B",
+   "explanation": "CBIT with habit reversal is first-line for bothersome tics. Medications such as alpha-agonists or antipsychotics are second line."
+  },
+  {
+   "id": "q_a95c1279",
+   "topics": [
+    "Tourette's Disorder & Tic Disorders"
+   ],
+   "q": "Which pharmacologic agent is commonly used first for tics in a child with Tourette's and comorbid ADHD?",
+   "options": {
+    "A": "Fluoxetine",
+    "B": "Valproate",
+    "C": "Guanfacine or clonidine",
+    "D": "Haloperidol"
+   },
+   "correct": "C",
+   "explanation": "Alpha-2 agonists help both tics and ADHD with a favorable side-effect profile. Antipsychotics are reserved for severe tics."
+  },
+  {
+   "id": "q_cd6d9926",
+   "topics": [
+    "Neuroleptic Malignant Syndrome (NMS): Fever, Rigidity & CK"
+   ],
+   "q": "A 28-year-old man started haloperidol 3 days ago for acute psychosis. He now has temperature 40 C, lead-pipe rigidity, confusion, labile blood pressure, and diaphoresis. CK is 8,500 U/L. What is the most likely diagnosis?",
+   "options": {
+    "A": "Serotonin syndrome",
+    "B": "Malignant catatonia due to schizophrenia",
+    "C": "Neuroleptic malignant syndrome",
+    "D": "Acute dystonic reaction"
+   },
+   "correct": "C",
+   "explanation": "Fever, lead-pipe rigidity, autonomic instability, altered mentation, and markedly raised CK after a dopamine antagonist indicate NMS. Serotonin syndrome features clonus and hyperreflexia, and dystonia does not cause fever or high CK."
+  },
+  {
+   "id": "q_538fdd0b",
+   "topics": [
+    "Neuroleptic Malignant Syndrome (NMS): Fever, Rigidity & CK"
+   ],
+   "q": "A patient with confirmed neuroleptic malignant syndrome is still on his antipsychotic. After stopping the drug, what is the most appropriate next step in management?",
+   "options": {
+    "A": "Give cyproheptadine",
+    "B": "Add benztropine and continue the antipsychotic at a lower dose",
+    "C": "Switch to a different high-potency antipsychotic",
+    "D": "Supportive care with IV fluids and active cooling in a monitored setting"
+   },
+   "correct": "D",
+   "explanation": "The offending dopamine antagonist is stopped and supportive care (fluids, cooling, monitoring) is the foundation; dantrolene or bromocriptine are added for severe cases. Cyproheptadine treats serotonin syndrome, and anticholinergics do not treat NMS."
+  },
+  {
+   "id": "q_ed2e133c",
+   "topics": [
+    "Neuroleptic Malignant Syndrome (NMS): Fever, Rigidity & CK"
+   ],
+   "q": "A patient with neuroleptic malignant syndrome has CK of 45,000 U/L and dark brown urine. Which complication is most likely if untreated?",
+   "options": {
+    "A": "Acute hepatic failure",
+    "B": "Acute pancreatitis",
+    "C": "Pulmonary fibrosis",
+    "D": "Acute kidney injury from myoglobinuria"
+   },
+   "correct": "D",
+   "explanation": "Rhabdomyolysis releases myoglobin, which causes pigment nephropathy and acute kidney injury; aggressive IV hydration is used to prevent it. Hepatic failure and pancreatitis are not typical consequences."
+  },
+  {
+   "id": "q_bce28f03",
+   "topics": [
+    "Serotonin Syndrome: Hunter Criteria & Cyproheptadine"
+   ],
+   "q": "A 35-year-old woman on sertraline is given tramadol for pain. Within hours she develops agitation, diaphoresis, diarrhea, tremor, mydriasis, and inducible clonus. Which diagnosis is most likely?",
+   "options": {
+    "A": "Neuroleptic malignant syndrome",
+    "B": "Serotonin syndrome",
+    "C": "Thyroid storm",
+    "D": "Anticholinergic toxicity"
+   },
+   "correct": "B",
+   "explanation": "Serotonergic drug combination plus clonus, tremor, autonomic hyperactivity, and agitation meets Hunter criteria for serotonin syndrome. Anticholinergic toxicity gives dry skin, not diaphoresis or clonus."
+  },
+  {
+   "id": "q_8c933746",
+   "topics": [
+    "Serotonin Syndrome: Hunter Criteria & Cyproheptadine"
+   ],
+   "q": "Which finding best distinguishes serotonin syndrome from neuroleptic malignant syndrome?",
+   "options": {
+    "A": "Hyperreflexia and clonus with rapid onset within 24 hours",
+    "B": "Markedly elevated CK",
+    "C": "Lead-pipe rigidity with bradyreflexia",
+    "D": "Fever"
+   },
+   "correct": "A",
+   "explanation": "Serotonin syndrome shows neuromuscular hyperexcitability (hyperreflexia, clonus) and develops rapidly; NMS develops over days with bradyreflexia and lead-pipe rigidity. Fever and high CK can occur in both."
+  },
+  {
+   "id": "q_68cd938e",
+   "topics": [
+    "Serotonin Syndrome: Hunter Criteria & Cyproheptadine"
+   ],
+   "q": "A patient with moderate serotonin syndrome continues to have agitation and hyperthermia despite stopping the offending drugs and giving benzodiazepines. Which agent is most appropriate to add?",
+   "options": {
+    "A": "Dantrolene",
+    "B": "Haloperidol",
+    "C": "Bromocriptine",
+    "D": "Cyproheptadine"
+   },
+   "correct": "D",
+   "explanation": "Cyproheptadine is a 5-HT2A antagonist with antihistamine activity and is the recommended antidote. Bromocriptine is a dopamine agonist that can worsen serotonin syndrome, and antipsychotic D2 blockade does not address the mechanism."
+  },
+  {
+   "id": "q_ed848f77",
+   "topics": [
+    "Antidepressant Discontinuation Syndrome"
+   ],
+   "q": "A 40-year-old woman abruptly stopped paroxetine 3 days ago. She reports dizziness, electric shock-like sensations, nausea, irritability, and flu-like malaise. Vital signs and reflexes are normal. What is the most likely diagnosis?",
+   "options": {
+    "A": "Antidepressant discontinuation syndrome",
+    "B": "Serotonin syndrome",
+    "C": "Relapse of major depressive disorder",
+    "D": "Generalized anxiety disorder"
+   },
+   "correct": "A",
+   "explanation": "Onset within days of stopping a short-half-life SSRI with sensory disturbances, dizziness, and flu-like symptoms is typical of discontinuation syndrome. Relapse occurs more gradually and lacks the physical symptoms."
+  },
+  {
+   "id": "q_db9f5898",
+   "topics": [
+    "Antidepressant Discontinuation Syndrome"
+   ],
+   "q": "Which antidepressant is associated with the highest risk of discontinuation syndrome when stopped abruptly?",
+   "options": {
+    "A": "Bupropion",
+    "B": "Paroxetine",
+    "C": "Fluoxetine",
+    "D": "Aripiprazole"
+   },
+   "correct": "B",
+   "explanation": "Paroxetine has a short half-life and no active metabolite, so abrupt cessation causes a high rate of discontinuation symptoms. Fluoxetine's long-lived active metabolite norfluoxetine self-tapers, giving the lowest risk."
+  },
+  {
+   "id": "q_8529fc21",
+   "topics": [
+    "Antidepressant Discontinuation Syndrome"
+   ],
+   "q": "A patient has mild but distressing discontinuation symptoms after stopping venlafaxine abruptly. What is the most appropriate management?",
+   "options": {
+    "A": "Reinstate the antidepressant and taper more gradually",
+    "B": "Add an antipsychotic",
+    "C": "Start a long-term benzodiazepine",
+    "D": "Admit for monitored detoxification"
+   },
+   "correct": "A",
+   "explanation": "Symptoms resolve quickly when the drug is restarted, after which a slower taper is used. Benzodiazepines and antipsychotics do not address the cause."
+  },
+  {
+   "id": "q_97f965e1",
+   "topics": [
+    "Lithium Toxicity: Monitoring & Management"
+   ],
+   "q": "A 62-year-old man on long-term lithium was recently started on lisinopril and hydrochlorothiazide. He now has coarse tremor, vomiting, diarrhea, ataxia, and confusion. What is the most appropriate next step?",
+   "options": {
+    "A": "Give activated charcoal",
+    "B": "Add propranolol and continue lithium",
+    "C": "Stop lithium, obtain a serum level, and give IV isotonic saline",
+    "D": "Start IV furosemide to enhance excretion"
+   },
+   "correct": "C",
+   "explanation": "ACE inhibitors and thiazides reduce lithium clearance and cause toxicity. Management is to stop lithium and restore volume with saline; charcoal does not bind lithium, and diuretics worsen retention. Dialysis is reserved for severe toxicity."
+  },
+  {
+   "id": "q_77f5c4a2",
+   "topics": [
+    "Lithium Toxicity: Monitoring & Management"
+   ],
+   "q": "A 45-year-old woman on lithium for 6 years has polyuria and polydipsia with dilute urine that does not concentrate after desmopressin. Which drug is most appropriate for her lithium-induced condition?",
+   "options": {
+    "A": "Desmopressin",
+    "B": "Hydrochlorothiazide",
+    "C": "Amiloride",
+    "D": "Spironolactone and lithium dose doubling"
+   },
+   "correct": "C",
+   "explanation": "This is nephrogenic diabetes insipidus; amiloride blocks lithium entry through ENaC in collecting duct cells. Thiazides can help NDI but raise lithium levels, and desmopressin fails because the kidney is resistant to ADH."
+  },
+  {
+   "id": "q_1bf49789",
+   "topics": [
+    "Tardive Dyskinesia: Valbenazine & VMAT2 Inhibitors"
+   ],
+   "q": "A 58-year-old woman on risperidone for 8 years has new repetitive lip smacking, tongue protrusion, and chewing movements. There is no rigidity or tremor. What is the most likely diagnosis?",
+   "options": {
+    "A": "Akathisia",
+    "B": "Drug-induced parkinsonism",
+    "C": "Tardive dyskinesia",
+    "D": "Acute dystonia"
+   },
+   "correct": "C",
+   "explanation": "Late-onset repetitive orofacial choreiform movements after prolonged antipsychotic use are tardive dyskinesia. Dystonia is sustained muscle spasm early in treatment, and akathisia is inner restlessness."
+  },
+  {
+   "id": "q_6a1ce19b",
+   "topics": [
+    "Tardive Dyskinesia: Valbenazine & VMAT2 Inhibitors"
+   ],
+   "q": "Valbenazine and deutetrabenazine improve tardive dyskinesia by which mechanism?",
+   "options": {
+    "A": "Blockade of postsynaptic D2 receptors",
+    "B": "Inhibition of vesicular monoamine transporter 2",
+    "C": "Agonism at D2 receptors",
+    "D": "Inhibition of acetylcholinesterase"
+   },
+   "correct": "B",
+   "explanation": "VMAT2 inhibitors reduce packaging of monoamines (mainly dopamine) into presynaptic vesicles, lowering dopaminergic signaling. D2 blockade is what causes TD, and D2 agonists would not be first-line."
+  },
+  {
+   "id": "q_97bf640c",
+   "topics": [
+    "Tardive Dyskinesia: Valbenazine & VMAT2 Inhibitors"
+   ],
+   "q": "A patient with Huntington disease and chorea is considered for deutetrabenazine. Which adverse effect requires the most careful monitoring?",
+   "options": {
+    "A": "Nephrogenic diabetes insipidus",
+    "B": "Depression and suicidality",
+    "C": "Hepatic failure",
+    "D": "Agranulocytosis"
+   },
+   "correct": "B",
+   "explanation": "VMAT2 inhibitors such as tetrabenazine and deutetrabenazine carry a boxed warning for depression and suicidality in Huntington disease. Agranulocytosis is associated with clozapine."
+  },
+  {
+   "id": "q_5b97d049",
+   "topics": [
+    "Suicidal Ideation & Risk Assessment: Columbia Protocol"
+   ],
+   "q": "A patient says, \"Sometimes I wish I were dead,\" but denies thoughts of killing himself, any method, or intent. According to the Columbia Suicide Severity Rating Scale, this is best classified as:",
+   "options": {
+    "A": "Passive suicidal ideation (wish to be dead)",
+    "B": "Active ideation with a specific method",
+    "C": "Active ideation with intent",
+    "D": "Active ideation with plan and intent"
+   },
+   "correct": "A",
+   "explanation": "A wish to be dead without active thoughts of suicide is the first level of the C-SSRS. Higher levels involve nonspecific active thoughts, a method, intent, and plan."
+  },
+  {
+   "id": "q_2bb99ead",
+   "topics": [
+    "Suicidal Ideation & Risk Assessment: Columbia Protocol"
+   ],
+   "q": "Which of the following is the strongest single predictor of eventual completed suicide?",
+   "options": {
+    "A": "Female sex",
+    "B": "Previous suicide attempt",
+    "C": "Being married",
+    "D": "Age under 25 years"
+   },
+   "correct": "B",
+   "explanation": "A prior attempt is the strongest predictor. Women attempt more often but men complete more often, and marriage is protective."
+  },
+  {
+   "id": "q_7b81a1f2",
+   "topics": [
+    "Suicidal Ideation & Risk Assessment: Columbia Protocol"
+   ],
+   "q": "A 32-year-old man with major depression states he plans to overdose tonight, has stockpiled pills, and says he intends to die. What is the most appropriate next step?",
+   "options": {
+    "A": "Refer to outpatient CBT",
+    "B": "Obtain a no-suicide contract and schedule a follow-up in 1 week",
+    "C": "Arrange psychiatric hospital admission with continuous observation",
+    "D": "Start an SSRI and discharge home with family"
+   },
+   "correct": "C",
+   "explanation": "Active ideation with plan, means, and intent indicates high acute risk requiring inpatient admission, involuntary if necessary. No-suicide contracts are not protective and outpatient plans are inadequate."
+  },
+  {
+   "id": "q_bd991ae6",
+   "topics": [
+    "Homicidal Ideation & Violence Risk: Tarasoff Duty to Warn"
+   ],
+   "q": "During therapy, a patient tells his psychiatrist that he intends to kill his ex-girlfriend, whom he names, and that he has bought a gun. What is the psychiatrist's most appropriate action?",
+   "options": {
+    "A": "Take reasonable steps to protect her, such as warning her and notifying police",
+    "B": "Maintain strict confidentiality and increase session frequency",
+    "C": "Document the statement only",
+    "D": "Wait to see whether the threat is repeated at the next visit"
+   },
+   "correct": "A",
+   "explanation": "Tarasoff established a duty to protect identifiable victims from serious threats of violence; confidentiality is breached as needed to warn the victim and/or notify law enforcement."
+  },
+  {
+   "id": "q_978de58d",
+   "topics": [
+    "Homicidal Ideation & Violence Risk: Tarasoff Duty to Warn"
+   ],
+   "q": "Which situation most clearly triggers a Tarasoff duty to protect?",
+   "options": {
+    "A": "A patient states he will shoot his specific coworker tomorrow and has a weapon",
+    "B": "A patient had a violent assault 10 years ago",
+    "C": "A patient has passive suicidal ideation",
+    "D": "A patient has vague anger toward people who annoy him but no plan"
+   },
+   "correct": "A",
+   "explanation": "The duty arises from a serious threat of violence toward a reasonably identifiable victim. Vague anger, past history alone, and passive suicidal ideation do not trigger it."
+  },
+  {
+   "id": "q_cf28d2db",
+   "topics": [
+    "Homicidal Ideation & Violence Risk: Tarasoff Duty to Warn"
+   ],
+   "q": "Which factor is the best single predictor of future violent behavior?",
+   "options": {
+    "A": "Age over 65 years",
+    "B": "Diagnosis of major depressive disorder",
+    "C": "History of past violence",
+    "D": "Being married"
+   },
+   "correct": "C",
+   "explanation": "Past violence is the strongest predictor of future violence. Others contribute risk (substance use, young age, male sex) but predict less strongly."
+  },
+  {
+   "id": "q_9d7a0298",
+   "topics": [
+    "Electroconvulsive Therapy (ECT): Indications & Procedure"
+   ],
+   "q": "A 72-year-old woman has severe psychotic depression, has stopped eating, and is acutely suicidal. Antidepressant trials have failed. Which treatment is most appropriate?",
+   "options": {
+    "A": "Psychodynamic psychotherapy",
+    "B": "Add lorazepam alone",
+    "C": "Electroconvulsive therapy",
+    "D": "Increase the SSRI dose and wait 6 weeks"
+   },
+   "correct": "C",
+   "explanation": "ECT is first-line for severe psychotic depression with food refusal or acute suicidality, and has rapid, high response rates. Delaying with further medication trials is unsafe."
+  },
+  {
+   "id": "q_d6160fff",
+   "topics": [
+    "Electroconvulsive Therapy (ECT): Indications & Procedure"
+   ],
+   "q": "Which is the most common adverse effect of electroconvulsive therapy?",
+   "options": {
+    "A": "Intracranial hemorrhage",
+    "B": "Development of epilepsy",
+    "C": "Transient confusion and retrograde amnesia",
+    "D": "Permanent structural brain damage"
+   },
+   "correct": "C",
+   "explanation": "ECT commonly causes short-term disorientation and memory loss, especially retrograde amnesia. Brain damage and epilepsy are not established consequences."
+  },
+  {
+   "id": "q_28ad9cd8",
+   "topics": [
+    "Transcranial Magnetic Stimulation (TMS)"
+   ],
+   "q": "Repetitive transcranial magnetic stimulation for treatment-resistant depression is typically applied to which region?",
+   "options": {
+    "A": "Occipital cortex",
+    "B": "Primary motor cortex of the right hand",
+    "C": "Left dorsolateral prefrontal cortex",
+    "D": "Cerebellar vermis"
+   },
+   "correct": "C",
+   "explanation": "Standard TMS for depression stimulates the left DLPFC, which is hypoactive in depression. Other regions are not therapeutic targets for MDD."
+  },
+  {
+   "id": "q_e8b12f6c",
+   "topics": [
+    "Transcranial Magnetic Stimulation (TMS)"
+   ],
+   "q": "Which of the following is an absolute contraindication to TMS?",
+   "options": {
+    "A": "Mild hypertension",
+    "B": "Osteoporosis",
+    "C": "Ferromagnetic implant near the coil, such as an aneurysm clip in the head",
+    "D": "Failure of two antidepressant trials"
+   },
+   "correct": "C",
+   "explanation": "Magnetic fields can move or heat metallic implants in or near the head, so these are contraindicated. Treatment resistance is the indication."
+  },
+  {
+   "id": "q_f6a3e5c3",
+   "topics": [
+    "Transcranial Magnetic Stimulation (TMS)"
+   ],
+   "q": "A 40-year-old woman with major depression has not responded to two SSRIs. She wants a treatment that avoids anesthesia, induced seizure, and memory impairment. Which is most appropriate?",
+   "options": {
+    "A": "Bilateral electroconvulsive therapy",
+    "B": "Monoamine oxidase inhibitor plus tyramine-rich diet",
+    "C": "Lithium augmentation",
+    "D": "Transcranial magnetic stimulation"
+   },
+   "correct": "D",
+   "explanation": "TMS is noninvasive, needs no anesthesia, does not induce a seizure, and has no significant cognitive adverse effects. ECT requires anesthesia and a seizure, and carries amnesia."
+  },
+  {
+   "id": "q_bc35b6d3",
+   "topics": [
+    "Ketamine & Esketamine for Treatment-Resistant Depression"
+   ],
+   "q": "Ketamine produces rapid antidepressant effects primarily through which mechanism?",
+   "options": {
+    "A": "NMDA glutamate receptor antagonism",
+    "B": "Serotonin reuptake inhibition",
+    "C": "GABA-A receptor potentiation",
+    "D": "Monoamine oxidase inhibition"
+   },
+   "correct": "A",
+   "explanation": "Ketamine blocks NMDA receptors, increasing downstream glutamate/AMPA signaling and synaptogenesis, with effects within hours. Conventional antidepressants act on monoamines."
+  },
+  {
+   "id": "q_7f879e9e",
+   "topics": [
+    "Ketamine & Esketamine for Treatment-Resistant Depression"
+   ],
+   "q": "A patient with treatment-resistant depression is prescribed intranasal esketamine. Which administration requirement applies?",
+   "options": {
+    "A": "Give with a benzodiazepine to prevent all dissociation",
+    "B": "Administer only as an adjunct to an antipsychotic",
+    "C": "Self-administer under supervision and be observed in the clinic for at least 2 hours",
+    "D": "Take-home daily dosing without monitoring"
+   },
+   "correct": "C",
+   "explanation": "Esketamine is given in a certified healthcare setting with observation for sedation, dissociation, and blood pressure rises, along with an oral antidepressant. It is not a take-home drug."
+  },
+  {
+   "id": "q_83aa4c97",
+   "topics": [
+    "Ketamine & Esketamine for Treatment-Resistant Depression"
+   ],
+   "q": "Which is a contraindication to esketamine?",
+   "options": {
+    "A": "Gastroesophageal reflux disease",
+    "B": "Mild asthma",
+    "C": "Hypothyroidism",
+    "D": "Aneurysmal vascular disease"
+   },
+   "correct": "D",
+   "explanation": "Esketamine raises blood pressure and is contraindicated in aneurysmal vascular disease, AVM, and prior intracranial hemorrhage. The other conditions are not contraindications."
+  },
+  {
+   "id": "q_87c2f8f0",
+   "topics": [
+    "Psychotherapy Modalities: CBT, DBT, Psychodynamic, ACT"
+   ],
+   "q": "A 24-year-old woman has chronic suicidal thoughts, self-cutting, unstable relationships, and affective instability. Which psychotherapy has the best evidence?",
+   "options": {
+    "A": "Exposure and response prevention",
+    "B": "Dialectical behavior therapy",
+    "C": "Classical psychoanalysis",
+    "D": "Motivational interviewing"
+   },
+   "correct": "B",
+   "explanation": "DBT, combining skills training in distress tolerance, emotion regulation, and mindfulness, is first-line for borderline personality disorder with self-harm. ERP is for OCD."
+  },
+  {
+   "id": "q_f37bb202",
+   "topics": [
+    "Psychotherapy Modalities: CBT, DBT, Psychodynamic, ACT"
+   ],
+   "q": "A 30-year-old man spends hours washing his hands because of fears of contamination. Which psychotherapy is first-line?",
+   "options": {
+    "A": "Motivational interviewing",
+    "B": "Free association psychoanalysis",
+    "C": "Supportive therapy",
+    "D": "Exposure and response prevention"
+   },
+   "correct": "D",
+   "explanation": "ERP, a form of CBT, is the first-line psychotherapy for OCD. Psychodynamic approaches lack strong evidence for it."
+  },
+  {
+   "id": "q_a941611d",
+   "topics": [
+    "Psychotherapy Modalities: CBT, DBT, Psychodynamic, ACT"
+   ],
+   "q": "Which therapy emphasizes accepting unwanted thoughts and feelings while committing to values-based action to build psychological flexibility?",
+   "options": {
+    "A": "Acceptance and commitment therapy",
+    "B": "Cognitive therapy with cognitive restructuring",
+    "C": "Psychodynamic psychotherapy",
+    "D": "Interpersonal therapy"
+   },
+   "correct": "A",
+   "explanation": "ACT teaches acceptance and mindfulness rather than challenging thought content. Traditional CBT aims to restructure distorted cognitions."
+  },
+  {
+   "id": "q_687db3e3",
+   "topics": [
+    "Psychiatric Emergencies: Agitation Management"
+   ],
+   "q": "A 30-year-old man with schizophrenia is pacing, shouting, and clenching his fists in the emergency department but has no weapon and is not violent yet. What is the best first step?",
+   "options": {
+    "A": "IM haloperidol without offering other options",
+    "B": "Immediate physical restraint",
+    "C": "Seclusion without evaluation",
+    "D": "Verbal de-escalation in a calm, low-stimulation setting"
+   },
+   "correct": "D",
+   "explanation": "The least restrictive approach, verbal de-escalation, is used first. Medication is offered next, and restraint is a last resort."
+  },
+  {
+   "id": "q_2b844378",
+   "topics": [
+    "Psychiatric Emergencies: Agitation Management"
+   ],
+   "q": "An agitated psychotic patient needs IM haloperidol and lorazepam. Which drug is commonly added to reduce the risk of acute dystonia?",
+   "options": {
+    "A": "Bupropion",
+    "B": "Diphenhydramine",
+    "C": "Buspirone",
+    "D": "Lithium"
+   },
+   "correct": "B",
+   "explanation": "Diphenhydramine (or benztropine) has anticholinergic action that prevents acute dystonic reactions from high-potency antipsychotics. Lithium, buspirone, and bupropion do not."
+  },
+  {
+   "id": "q_a2263a9b",
+   "topics": [
+    "Psychiatric Emergencies: Agitation Management"
+   ],
+   "q": "A 25-year-old man is agitated, diaphoretic, and tachycardic with dilated pupils after using cocaine. Which is the best initial medication?",
+   "options": {
+    "A": "IM haloperidol alone",
+    "B": "IV lorazepam",
+    "C": "IV phenytoin",
+    "D": "IV propranolol"
+   },
+   "correct": "B",
+   "explanation": "Benzodiazepines treat agitation, tachycardia, and hypertension and lower seizure risk in cocaine intoxication. Beta-blockers risk unopposed alpha stimulation, and antipsychotics alone lower seizure threshold."
+  },
+  {
+   "id": "q_a15de9c1",
+   "topics": [
+    "Involuntary Holds & Competency Assessment"
+   ],
+   "q": "Which criterion is generally required to hold a patient involuntarily for psychiatric evaluation?",
+   "options": {
+    "A": "Request by family",
+    "B": "Mental disorder with danger to self or others, or grave disability",
+    "C": "Any psychiatric diagnosis",
+    "D": "Refusal to take medications"
+   },
+   "correct": "B",
+   "explanation": "Involuntary holds require a mental illness and imminent danger to self or others or inability to care for oneself. A diagnosis or refusal alone is insufficient."
+  },
+  {
+   "id": "q_8cb7c9bf",
+   "topics": [
+    "Involuntary Holds & Competency Assessment"
+   ],
+   "q": "A patient with newly diagnosed cancer says, \"I understand the doctors say I have cancer, but they are lying; I am perfectly healthy.\" Which element of decision-making capacity is impaired?",
+   "options": {
+    "A": "Expressing a choice",
+    "B": "Appreciation",
+    "C": "Understanding information",
+    "D": "Reasoning about options"
+   },
+   "correct": "B",
+   "explanation": "Appreciation is applying the information to one's own situation; this patient can repeat the facts but denies they apply to him. The other abilities are not primarily affected here."
+  },
+  {
+   "id": "q_7f44dec3",
+   "topics": [
+    "Involuntary Holds & Competency Assessment"
+   ],
+   "q": "Who makes a legal determination that a patient is incompetent?",
+   "options": {
+    "A": "The hospital pharmacist",
+    "B": "A court",
+    "C": "The treating psychiatrist",
+    "D": "The patient's family"
+   },
+   "correct": "B",
+   "explanation": "Capacity is a clinical, decision-specific judgment by physicians, while competency is a legal determination made by a judge."
+  },
+  {
+   "id": "q_3b110cf6",
+   "topics": [
+    "Forensic Psychiatry: Insanity Defense & Criminal Responsibility"
+   ],
+   "q": "A man with psychosis stabs a neighbor, believing she is a demon dog. Under the M'Naghten rule, he may be found not guilty by reason of insanity if he:",
+   "options": {
+    "A": "Has any psychiatric diagnosis",
+    "B": "Acted impulsively",
+    "C": "Did not know the nature of the act or that it was wrong due to mental disease",
+    "D": "Was intoxicated"
+   },
+   "correct": "C",
+   "explanation": "M'Naghten is a cognitive test: due to a disease of the mind, the person did not know the nature/quality of the act or that it was wrong. Impulsivity or diagnosis alone is insufficient."
+  },
+  {
+   "id": "q_2538e10c",
+   "topics": [
+    "Forensic Psychiatry: Insanity Defense & Criminal Responsibility"
+   ],
+   "q": "A defendant with schizophrenia cannot understand the charges against him or assist his attorney. Which legal issue is being evaluated?",
+   "options": {
+    "A": "Criminal responsibility at the time of the offense",
+    "B": "Diminished capacity",
+    "C": "Competency to stand trial",
+    "D": "Testamentary capacity"
+   },
+   "correct": "C",
+   "explanation": "Competency to stand trial concerns the present ability to understand proceedings and assist counsel (Dusky). Insanity concerns mental state at the time of the offense."
+  },
+  {
+   "id": "q_bde8450b",
+   "topics": [
+    "Forensic Psychiatry: Insanity Defense & Criminal Responsibility"
+   ],
+   "q": "After a defendant is found not guilty by reason of insanity, what is the most likely disposition?",
+   "options": {
+    "A": "Commitment to a secure psychiatric facility",
+    "B": "Sentencing to prison",
+    "C": "Probation without treatment",
+    "D": "Immediate unconditional release"
+   },
+   "correct": "A",
+   "explanation": "NGRI defendants are typically committed to a forensic psychiatric facility until no longer dangerous due to mental illness. They are not punished with prison."
+  },
+  {
+   "id": "q_abcc8430",
+   "topics": [
+    "Consultation-Liaison Psychiatry"
+   ],
+   "q": "A 30-year-old woman has sudden unilateral leg weakness after a stressful event. Neurologic examination is normal apart from a positive Hoover sign, and MRI is normal. What is the most likely diagnosis?",
+   "options": {
+    "A": "Factitious disorder",
+    "B": "Functional neurological symptom disorder",
+    "C": "Multiple sclerosis",
+    "D": "Malingering"
+   },
+   "correct": "B",
+   "explanation": "A positive Hoover sign with normal imaging indicates functional neurological symptom (conversion) disorder. Malingering requires conscious fabrication for external gain."
+  },
+  {
+   "id": "q_4204ce43",
+   "topics": [
+    "Consultation-Liaison Psychiatry"
+   ],
+   "q": "A nurse has recurrent hypoglycemia. Labs show high insulin and low C-peptide. She denies diabetes and has no diabetic medications at home. What is the most likely explanation?",
+   "options": {
+    "A": "Somatic symptom disorder",
+    "B": "Illness anxiety disorder",
+    "C": "Factitious disorder",
+    "D": "Insulinoma"
+   },
+   "correct": "C",
+   "explanation": "High insulin with low C-peptide indicates exogenous insulin, here self-administered to assume the sick role, which is factitious disorder. Insulinoma would raise both insulin and C-peptide."
+  },
+  {
+   "id": "q_5b4e91fb",
+   "topics": [
+    "Consultation-Liaison Psychiatry"
+   ],
+   "q": "A hospitalized patient with Parkinson disease develops delirium with agitation and hallucinations. Which antipsychotic is preferred?",
+   "options": {
+    "A": "Metoclopramide",
+    "B": "Haloperidol",
+    "C": "Quetiapine",
+    "D": "Risperidone"
+   },
+   "correct": "C",
+   "explanation": "Quetiapine has low D2 affinity and is least likely to worsen parkinsonism. Haloperidol, risperidone, and metoclopramide are potent D2 blockers."
+  },
+  {
+   "id": "q_6c99e91d",
+   "topics": [
+    "Geriatric Psychiatry: Depression, Delirium & Dementia in Elderly"
+   ],
+   "q": "A 76-year-old woman has low mood, anhedonia, and poor sleep, and complains of memory loss but answers \"I don't know\" to questions with poor effort. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Delirium",
+    "B": "Alzheimer disease",
+    "C": "Major depressive disorder with cognitive symptoms (pseudodementia)",
+    "D": "Vascular dementia"
+   },
+   "correct": "C",
+   "explanation": "Prominent mood symptoms with effortful cognitive complaints suggest depression causing cognitive impairment; patients with dementia usually minimize deficits and try to answer."
+  },
+  {
+   "id": "q_1e2dd184",
+   "topics": [
+    "Geriatric Psychiatry: Depression, Delirium & Dementia in Elderly"
+   ],
+   "q": "An 82-year-old man with a urinary tract infection has acute confusion and fluctuating attention over hours. What is the best management?",
+   "options": {
+    "A": "Begin donepezil",
+    "B": "Apply physical restraints",
+    "C": "Treat the underlying infection and use environmental measures",
+    "D": "Start a long-term benzodiazepine"
+   },
+   "correct": "C",
+   "explanation": "Delirium is managed by treating the cause and supportive measures such as reorientation and sleep hygiene. Benzodiazepines and restraints worsen delirium."
+  },
+  {
+   "id": "q_a95eccad",
+   "topics": [
+    "Geriatric Psychiatry: Depression, Delirium & Dementia in Elderly"
+   ],
+   "q": "Antipsychotic use in elderly patients with dementia-related psychosis carries a boxed warning for which risk?",
+   "options": {
+    "A": "Increased all-cause mortality",
+    "B": "Agranulocytosis",
+    "C": "Nephrogenic diabetes insipidus",
+    "D": "Hepatic failure"
+   },
+   "correct": "A",
+   "explanation": "Antipsychotics increase mortality (cardiovascular events, infections) in elderly patients with dementia. Agranulocytosis is a clozapine risk."
+  },
+  {
+   "id": "q_546a2676",
+   "topics": [
+    "Child & Adolescent Psychiatry Overview"
+   ],
+   "q": "An 8-year-old boy has inattention and hyperactivity at school and home for more than 6 months, impairing performance. Which is the first-line pharmacotherapy?",
+   "options": {
+    "A": "Lithium",
+    "B": "Fluoxetine",
+    "C": "Risperidone",
+    "D": "Methylphenidate"
+   },
+   "correct": "D",
+   "explanation": "Stimulants such as methylphenidate are first-line for ADHD in school-age children. Risperidone, fluoxetine, and lithium are not."
+  },
+  {
+   "id": "q_07829ca9",
+   "topics": [
+    "Child & Adolescent Psychiatry Overview"
+   ],
+   "q": "A 2.5-year-old boy has no speech, avoids eye contact, and has repetitive hand flapping and fixation on spinning objects. What is the most likely diagnosis?",
+   "options": {
+    "A": "Selective mutism",
+    "B": "Autism spectrum disorder",
+    "C": "Intellectual disability without social deficits",
+    "D": "Reactive attachment disorder"
+   },
+   "correct": "B",
+   "explanation": "Deficits in social communication plus restricted, repetitive behaviors in early childhood define autism spectrum disorder. Reactive attachment disorder requires a history of neglect."
+  },
+  {
+   "id": "q_8f4c2b97",
+   "topics": [
+    "Child & Adolescent Psychiatry Overview"
+   ],
+   "q": "A 10-year-old boy is defiant, argumentative, and vindictive toward authority figures for 8 months but has not harmed others or broken laws. What is the first-line treatment?",
+   "options": {
+    "A": "Parent management training",
+    "B": "Inpatient admission",
+    "C": "Methylphenidate",
+    "D": "Risperidone"
+   },
+   "correct": "A",
+   "explanation": "This is oppositional defiant disorder, for which behavioral parent training is first-line. Drugs are not first-line."
+  }
+ ]
+}

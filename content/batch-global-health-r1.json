@@ -1,0 +1,249 @@
+[
+ {
+  "specialty": "Global Health",
+  "topic": "Global Burden of Disease: DALYs, YLLs & Leading Causes by Region",
+  "q": "A ministry of health analyst wants a single summary measure of population health that adds years of life lost to premature mortality and years lived with disability. Which measure is described?",
+  "options": {
+   "A": "Crude mortality rate",
+   "B": "Healthy life expectancy at birth",
+   "C": "Disability-adjusted life years (DALYs)",
+   "D": "Potential years of life lost only"
+  },
+  "correct": "C",
+  "explanation": "DALY = YLL (years of life lost) + YLD (years lived with disability), so it captures both fatal and non-fatal burden. Potential years of life lost captures premature mortality only and omits disability."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Millennium Development Goals vs Sustainable Development Goals (SDGs)",
+  "q": "A global health lecturer compares the 2000 Millennium Development Goals with the 2015 Sustainable Development Goals. Which statement best describes a key difference?",
+  "options": {
+   "A": "SDGs contain fewer goals than the MDGs",
+   "B": "SDGs omit any goal specific to health",
+   "C": "MDGs included targets on non-communicable diseases that SDGs removed",
+   "D": "SDGs apply universally to all countries, whereas MDGs focused mainly on developing countries"
+  },
+  "correct": "D",
+  "explanation": "The 17 SDGs are universal and cover all countries, while the 8 MDGs were aimed mainly at developing countries. SDG 3 is the health goal and includes NCDs and universal health coverage, which the MDGs largely lacked."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Maternal Mortality: Global MMR, Causes & Reduction Strategies",
+  "q": "A district with a high maternal mortality ratio has most deliveries at home without trained attendants. Obstetric hemorrhage is the leading cause of maternal death. Which strategy is most likely to reduce maternal deaths?",
+  "options": {
+   "A": "Routine antenatal risk scoring to identify women who should deliver at home",
+   "B": "Skilled birth attendance with timely access to emergency obstetric care",
+   "C": "Routine third-trimester ultrasound for all women",
+   "D": "Training traditional birth attendants without referral linkage"
+  },
+  "correct": "B",
+  "explanation": "Skilled attendance plus access to emergency obstetric care (uterotonics, transfusion, surgery) addresses hemorrhage and other direct causes. Risk scoring poorly predicts who will have complications, and TBA training without referral has not reduced mortality."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Child Mortality: Under-5 Mortality Rate & IMCI Framework",
+  "q": "An 18-month-old boy in a rural clinic has cough for 3 days and a respiratory rate of 44/min. He has no chest indrawing, no stridor, and no general danger signs, and he is feeding well. According to IMCI, what is the best management?",
+  "options": {
+   "A": "Oral salbutamol alone",
+   "B": "Cough syrup and fluids only",
+   "C": "Oral amoxicillin at home with follow-up",
+   "D": "Urgent referral for injectable antibiotics"
+  },
+  "correct": "C",
+  "explanation": "Fast breathing (>=40/min at 12 months to 5 years) without danger signs or chest indrawing is pneumonia treated with oral amoxicillin at home. Referral and injectable therapy are reserved for severe pneumonia."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "HIV/AIDS: UNAIDS 95-95-95 Targets & Treatment Access",
+  "q": "A national HIV program reports that 90% of people living with HIV know their status and 90% of those diagnosed are on ART. Under the UNAIDS 95-95-95 targets for 2030, what is the third target?",
+  "options": {
+   "A": "95% of infants born to mothers with HIV receive prophylaxis",
+   "B": "95% of people on ART achieve viral suppression",
+   "C": "95% of the general population tested annually",
+   "D": "95% of people on ART have CD4 above 500 cells/uL"
+  },
+  "correct": "B",
+  "explanation": "The targets are 95% of PLHIV diagnosed, 95% of those diagnosed on ART, and 95% of those on ART virally suppressed. Viral suppression, not CD4 count, is the treatment outcome measured."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Tuberculosis: WHO End TB Strategy & Drug-Resistant TB Burden",
+  "q": "Which pair of targets for 2030 (compared with 2015) is set by the WHO End TB Strategy?",
+  "options": {
+   "A": "95% reduction in TB deaths and 90% reduction in incidence rate",
+   "B": "80% reduction in TB deaths and 90% reduction in incidence rate",
+   "C": "90% reduction in TB deaths and 80% reduction in TB incidence rate",
+   "D": "50% reduction in TB deaths and 50% reduction in incidence rate"
+  },
+  "correct": "C",
+  "explanation": "The End TB Strategy aims for a 90% cut in deaths and 80% cut in incidence by 2030, and 95% and 90% respectively by 2035. The 95%/90% pair is the 2035 milestone."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Neglected Tropical Diseases: Mass Drug Administration & WASH",
+  "q": "In a village, 15% of children aged 1 to 9 years have trachomatous inflammation-follicular (TF). Which intervention is recommended by WHO for the community under the SAFE strategy?",
+  "options": {
+   "A": "Topical tetracycline for affected children only",
+   "B": "Praziquantel for school-aged children",
+   "C": "Annual ivermectin for all residents",
+   "D": "Mass drug administration of azithromycin plus facial cleanliness and environmental improvement"
+  },
+  "correct": "D",
+  "explanation": "When TF prevalence in children is 10% or more, WHO recommends community-wide azithromycin MDA, together with facial cleanliness and environmental (WASH) measures. Ivermectin and praziquantel treat other NTDs."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Non-Communicable Disease Burden: Cardiovascular, Diabetes, Cancer in LMICs",
+  "q": "A low-income country with a rising burden of premature cardiovascular disease seeks a cost-effective population-level intervention. Which WHO 'best buy' is most appropriate?",
+  "options": {
+   "A": "Subsidized insulin pumps for all adults",
+   "B": "Increasing taxes on tobacco products",
+   "C": "Universal coronary artery bypass surgery",
+   "D": "Population-wide CT screening for lung cancer"
+  },
+  "correct": "B",
+  "explanation": "Raising tobacco taxes is a WHO 'best buy' with high cost-effectiveness and population reach. The other options are costly and poorly suited to resource-limited settings."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Mental Health Gap: Global Shortage of Psychiatrists & Task-Shifting",
+  "q": "A district of 1 million people has one psychiatrist and a high burden of untreated depression. Which approach best expands access to care?",
+  "options": {
+   "A": "Wait to recruit enough psychiatrists for all cases",
+   "B": "Rely solely on referral to a distant tertiary hospital",
+   "C": "Train primary care workers and lay counselors using the WHO mhGAP program",
+   "D": "Provide treatment only for psychotic disorders"
+  },
+  "correct": "C",
+  "explanation": "Task-shifting to trained non-specialist workers under mhGAP, with supervision, is the evidence-based way to close the mental health treatment gap. Relying on specialists alone cannot scale."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Nutrition Security: Stunting, Wasting, Micronutrient Deficiencies & CMAM",
+  "q": "An 18-month-old girl has a mid-upper arm circumference of 10.5 cm, no edema, passes the appetite test, and has no medical complications. What is the most appropriate management under CMAM?",
+  "options": {
+   "A": "Inpatient care with F-75 formula",
+   "B": "Single high-dose vitamin A only",
+   "C": "Supplementary feeding with ready-to-use supplementary food",
+   "D": "Outpatient treatment with ready-to-use therapeutic food (RUTF)"
+  },
+  "correct": "D",
+  "explanation": "MUAC below 11.5 cm indicates severe acute malnutrition; with a good appetite and no complications she is managed as an outpatient with RUTF. F-75 is for stabilization of complicated cases and supplementary food is for moderate wasting."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Disaster Response Medicine: Sphere Standards & Humanitarian Coordination",
+  "q": "In a newly established refugee camp, a team plans water supply. According to the Sphere standards, what is the minimum amount of water per person per day for drinking, cooking, and personal hygiene?",
+  "options": {
+   "A": "50 liters",
+   "B": "15 liters",
+   "C": "3 liters",
+   "D": "7.5 liters"
+  },
+  "correct": "B",
+  "explanation": "The Sphere Handbook sets at least 15 liters per person per day for drinking, cooking, and basic hygiene. 3 liters is below even basic drinking and cooking needs."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "One Health: Zoonotic Diseases, Antimicrobial Resistance & Environmental Health",
+  "q": "A rural region has frequent human rabies deaths following dog bites. Which One Health intervention is the most cost-effective way to reduce human rabies deaths?",
+  "options": {
+   "A": "Banning dog ownership",
+   "B": "Culling of all stray dogs",
+   "C": "Vaccinating all residents preemptively",
+   "D": "Mass vaccination of domestic dogs"
+  },
+  "correct": "D",
+  "explanation": "Vaccinating at least about 70% of the dog population interrupts transmission at its animal source. Culling has not been shown to control rabies, and population-wide human pre-exposure vaccination is impractical."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Climate Change & Health: Heat-Related Illness, Vector Expansion & Malnutrition",
+  "q": "During a heat wave, a 68-year-old woman is found confused with hot dry skin and a core temperature of 41.5 C. What is the most appropriate immediate treatment?",
+  "options": {
+   "A": "Observation with oral fluids only",
+   "B": "Dantrolene",
+   "C": "Rapid cooling, preferably cold-water immersion",
+   "D": "Oral acetaminophen"
+  },
+  "correct": "C",
+  "explanation": "This is exertional or classic heat stroke, a medical emergency treated with immediate aggressive cooling. Antipyretics do not work because the problem is failed thermoregulation, not a hypothalamic set-point change."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Health Systems Strengthening: Community Health Workers & Primary Care",
+  "q": "A program trains community health workers with a few weeks of instruction to reduce under-5 mortality. Which task is most appropriate for them within integrated community case management?",
+  "options": {
+   "A": "Performing cesarean delivery",
+   "B": "Managing septic shock with vasopressors",
+   "C": "Treating diarrhea with ORS and zinc and fast-breathing pneumonia with oral amoxicillin",
+   "D": "Interpreting chest radiographs"
+  },
+  "correct": "C",
+  "explanation": "Integrated community case management lets trained CHWs treat diarrhea, malaria, and fast-breathing pneumonia, with referral for danger signs. The other tasks require advanced training and facilities."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Health Financing: OOP Expenditure, Health Insurance Models",
+  "q": "A country funds health care mainly through general taxation, and the government owns most hospitals and employs clinicians. Which health financing model does this describe?",
+  "options": {
+   "A": "Bismarck model",
+   "B": "Out-of-pocket model",
+   "C": "National health insurance with private insurers only",
+   "D": "Beveridge model"
+  },
+  "correct": "D",
+  "explanation": "The Beveridge model (e.g., the UK NHS) is tax-financed with government provision. The Bismarck model relies on employer and employee contributions to sickness funds."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Telemedicine & mHealth in Resource-Limited Settings",
+  "q": "A rural clinic with intermittent internet access needs specialist advice on skin lesions. Which telemedicine approach is best suited?",
+  "options": {
+   "A": "Store-and-forward transmission of photographs for later specialist review",
+   "B": "Real-time high-definition video consultation",
+   "C": "Remote robotic surgery",
+   "D": "Continuous live streaming of vital signs"
+  },
+  "correct": "A",
+  "explanation": "Store-and-forward (asynchronous) telemedicine tolerates poor connectivity and works well for dermatology. Real-time video requires stable high bandwidth."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Essential Medicines List: WHO Selection Criteria & Access",
+  "q": "Which set of criteria does WHO primarily use to select medicines for its Model List of Essential Medicines?",
+  "options": {
+   "A": "Public health relevance, evidence of efficacy and safety, and comparative cost-effectiveness",
+   "B": "Availability in high-income countries only",
+   "C": "Patent status, brand recognition, and manufacturer volume",
+   "D": "Novelty and year of market approval only"
+  },
+  "correct": "A",
+  "explanation": "Selection is based on disease prevalence and public health relevance, quality evidence of efficacy and safety, and comparative cost-effectiveness. Patent or novelty status is not a criterion."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Research Ethics in Global Health: Standard of Care Debates & CIOMS Guidelines",
+  "q": "A sponsor from a high-income country plans a placebo-controlled trial in a low-income country for a condition with an established effective treatment. According to CIOMS and the Declaration of Helsinki, when is a placebo control acceptable?",
+  "options": {
+   "A": "Always, because the local standard of care is no treatment",
+   "B": "Only if there are compelling methodological reasons and no risk of serious or irreversible harm",
+   "C": "Whenever the effective treatment is unaffordable locally",
+   "D": "Whenever local participants consent"
+  },
+  "correct": "B",
+  "explanation": "Placebo is acceptable only when needed for scientific validity and participants face no serious or irreversible harm. Local cost or consent alone does not justify withholding an established effective intervention."
+ },
+ {
+  "specialty": "Global Health",
+  "topic": "Equity in Clinical Trials: Representation & Benefit Sharing",
+  "q": "A vaccine trial is planned in a low-income community by an external sponsor. Which provision best addresses benefit sharing and equity?",
+  "options": {
+   "A": "Publishing results only after the vaccine is licensed in the sponsor country",
+   "B": "Ensuring that a proven vaccine will be reasonably available to the host community",
+   "C": "Excluding women to simplify the protocol",
+   "D": "Providing participants only with transport reimbursement"
+  },
+  "correct": "B",
+  "explanation": "Research in a community should be responsive to its health needs, with a plan for access to successful interventions afterward. Reimbursement alone is not benefit sharing, and excluding women reduces representation."
+ }
+]

@@ -1,0 +1,652 @@
+[
+ {
+  "specialty": "Neurology",
+  "topic": "Vascular Dementia: Stepwise Progression & CV Risk Control",
+  "q": "A 72-year-old man with hypertension, diabetes, and prior lacunar stroke has abrupt decline in executive function and gait after each of two events over 18 months, with plateaus between. MRI shows multiple subcortical white-matter lesions and lacunes. What is the most likely diagnosis?",
+  "options": {
+   "A": "Alzheimer disease",
+   "B": "Vascular dementia",
+   "C": "Normal pressure hydrocephalus",
+   "D": "Creutzfeldt-Jakob disease"
+  },
+  "correct": "B",
+  "explanation": "Stepwise decline with vascular risk factors and multiple infarcts/white-matter disease indicates vascular dementia. Alzheimer disease shows gradual, steady progression with early memory loss."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Vascular Dementia: Stepwise Progression & CV Risk Control",
+  "q": "A 75-year-old woman has vascular dementia confirmed on MRI. She has hypertension, atrial fibrillation, and hyperlipidemia. Which intervention is most important to slow progression?",
+  "options": {
+   "A": "Memantine alone",
+   "B": "Aggressive vascular risk factor control, including BP management and anticoagulation for AF",
+   "C": "Vitamin E supplementation",
+   "D": "Ginkgo biloba"
+  },
+  "correct": "B",
+  "explanation": "Treating vascular risk factors (BP, lipids, anticoagulation for AF, glucose) is the mainstay to prevent further infarcts. Cognitive enhancers have only modest benefit and do not replace risk control."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Vascular Dementia: Stepwise Progression & CV Risk Control",
+  "q": "Which pattern of small-vessel disease is the most common pathologic substrate of subcortical vascular dementia?",
+  "options": {
+   "A": "Cortical watershed infarcts from hypotension",
+   "B": "Arteriolosclerosis causing lacunes and diffuse white-matter ischemia",
+   "C": "Neurofibrillary tangles in the entorhinal cortex",
+   "D": "Spongiform change of the cortex"
+  },
+  "correct": "B",
+  "explanation": "Hypertensive arteriolosclerosis causes lacunar infarcts and white-matter ischemia (Binswanger disease). Tangles and spongiform change belong to Alzheimer and prion disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Lewy Body Dementia: Visual Hallucinations & DaTscan",
+  "q": "A 74-year-old man has fluctuating confusion, well-formed visual hallucinations of children in the house, and mild parkinsonism. He had severe sensitivity to haloperidol in the past. What is the most likely diagnosis?",
+  "options": {
+   "A": "Alzheimer disease",
+   "B": "Dementia with Lewy bodies",
+   "C": "Vascular dementia",
+   "D": "Frontotemporal dementia"
+  },
+  "correct": "B",
+  "explanation": "Fluctuating cognition, recurrent well-formed visual hallucinations, parkinsonism, and neuroleptic sensitivity define DLB. Alzheimer disease typically lacks early hallucinations and parkinsonism."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Lewy Body Dementia: Visual Hallucinations & DaTscan",
+  "q": "A patient with suspected dementia with Lewy bodies undergoes DaTscan (123I-ioflupane SPECT). Which finding supports the diagnosis?",
+  "options": {
+   "A": "Increased striatal dopamine transporter uptake",
+   "B": "Reduced striatal dopamine transporter uptake",
+   "C": "Occipital hypometabolism only with normal striatum",
+   "D": "Bilateral temporal atrophy only"
+  },
+  "correct": "B",
+  "explanation": "DLB shows reduced dopamine transporter uptake in the basal ganglia, distinguishing it from Alzheimer disease, which has normal uptake. Occipital hypometabolism is on FDG-PET, not DaTscan."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Lewy Body Dementia: Visual Hallucinations & DaTscan",
+  "q": "A 78-year-old man with dementia with Lewy bodies has distressing visual hallucinations. Which is the most appropriate initial pharmacologic approach?",
+  "options": {
+   "A": "Haloperidol",
+   "B": "Rivastigmine or another cholinesterase inhibitor",
+   "C": "Benztropine",
+   "D": "Diazepam"
+  },
+  "correct": "B",
+  "explanation": "Cholinesterase inhibitors improve cognition and hallucinations in DLB. Typical antipsychotics such as haloperidol risk severe sensitivity reactions."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Frontotemporal Dementia: Behavioral vs Language Variants",
+  "q": "A 58-year-old man has a 2-year history of disinhibition, compulsive eating of sweets, apathy, and loss of empathy. Memory is relatively preserved. MRI shows frontal and anterior temporal atrophy. What is the most likely diagnosis?",
+  "options": {
+   "A": "Behavioral variant frontotemporal dementia",
+   "B": "Alzheimer disease",
+   "C": "Dementia with Lewy bodies",
+   "D": "Vascular dementia"
+  },
+  "correct": "A",
+  "explanation": "Early personality change, disinhibition, hyperorality, and apathy with frontotemporal atrophy indicate bvFTD. Alzheimer disease presents with early memory loss."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Frontotemporal Dementia: Behavioral vs Language Variants",
+  "q": "A 63-year-old woman has progressive effortful, halting, agrammatic speech with preserved single-word comprehension. Which diagnosis fits best?",
+  "options": {
+   "A": "Semantic variant primary progressive aphasia",
+   "B": "Nonfluent/agrammatic variant primary progressive aphasia",
+   "C": "Wernicke aphasia from stroke",
+   "D": "Conduction aphasia"
+  },
+  "correct": "B",
+  "explanation": "Effortful, agrammatic speech with preserved word comprehension is nonfluent/agrammatic PPA, an FTD language variant. Semantic variant has fluent speech with loss of word meaning."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Frontotemporal Dementia: Behavioral vs Language Variants",
+  "q": "A 60-year-old man with frontotemporal dementia and motor neuron disease signs (fasciculations, atrophy) most likely has which genetic abnormality?",
+  "options": {
+   "A": "C9orf72 hexanucleotide repeat expansion",
+   "B": "APOE e4 homozygosity",
+   "C": "PSEN1 mutation",
+   "D": "HTT CAG expansion"
+  },
+  "correct": "A",
+  "explanation": "C9orf72 repeat expansion is the most common genetic cause of familial FTD and FTD-ALS overlap. APOE e4 and PSEN1 relate to Alzheimer disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Parkinson's Disease: Bradykinesia, Rigidity, Tremor, Postural Instability & Levodopa",
+  "q": "A 68-year-old man with Parkinson disease on levodopa/carbidopa develops unpredictable on-off fluctuations and peak-dose dyskinesias after 6 years of treatment. Which add-on is most appropriate for dyskinesias?",
+  "options": {
+   "A": "Amantadine",
+   "B": "Haloperidol",
+   "C": "Benztropine",
+   "D": "Phenytoin"
+  },
+  "correct": "A",
+  "explanation": "Amantadine reduces levodopa-induced dyskinesias. Haloperidol would worsen parkinsonism, and anticholinergics do not help dyskinesia."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Parkinson's Plus Syndromes: PSP, MSA & CBS",
+  "q": "A 66-year-old man has frequent backward falls, vertical gaze palsy (downgaze first), axial rigidity, and poor levodopa response. What is the most likely diagnosis?",
+  "options": {
+   "A": "Parkinson disease",
+   "B": "Progressive supranuclear palsy",
+   "C": "Multiple system atrophy",
+   "D": "Essential tremor"
+  },
+  "correct": "B",
+  "explanation": "Early falls, vertical supranuclear gaze palsy, and axial rigidity with levodopa unresponsiveness indicate PSP. Midbrain atrophy (hummingbird sign) supports it."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Parkinson's Plus Syndromes: PSP, MSA & CBS",
+  "q": "A 60-year-old man has parkinsonism, severe orthostatic hypotension, urinary incontinence, and erectile dysfunction within 2 years of onset, with poor levodopa response. What is the most likely diagnosis?",
+  "options": {
+   "A": "Multiple system atrophy",
+   "B": "Dementia with Lewy bodies",
+   "C": "Normal pressure hydrocephalus",
+   "D": "Idiopathic Parkinson disease"
+  },
+  "correct": "A",
+  "explanation": "Early prominent autonomic failure with parkinsonism suggests MSA. The pathologic hallmark is alpha-synuclein glial cytoplasmic inclusions."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Parkinson's Plus Syndromes: PSP, MSA & CBS",
+  "q": "A 70-year-old woman has asymmetric rigidity, apraxia, and an 'alien limb' in the right arm, with cortical sensory loss. What is the most likely diagnosis?",
+  "options": {
+   "A": "Corticobasal syndrome",
+   "B": "Essential tremor",
+   "C": "Wilson disease",
+   "D": "Huntington disease"
+  },
+  "correct": "A",
+  "explanation": "Asymmetric rigidity, apraxia, alien limb phenomenon, and cortical sensory deficits are characteristic of corticobasal syndrome, typically with a tauopathy and asymmetric parietal atrophy."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Huntington's Disease: CAG Repeat, Chorea & Psychiatric Features",
+  "q": "A 40-year-old man has chorea, irritability, depression, and cognitive decline. His father died with similar symptoms. Genetic testing would most likely show which abnormality?",
+  "options": {
+   "A": "CAG trinucleotide repeat expansion in HTT on chromosome 4",
+   "B": "CGG repeat in FMR1",
+   "C": "GAA repeat in frataxin",
+   "D": "Mutation in ATP7B"
+  },
+  "correct": "A",
+  "explanation": "Huntington disease is an autosomal dominant CAG repeat expansion in HTT on chromosome 4. FMR1 CGG is fragile X, GAA is Friedreich ataxia, and ATP7B is Wilson disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Huntington's Disease: CAG Repeat, Chorea & Psychiatric Features",
+  "q": "MRI in a patient with Huntington disease most characteristically shows which finding?",
+  "options": {
+   "A": "Atrophy of the caudate nuclei with enlarged frontal horns",
+   "B": "Midbrain atrophy with hummingbird sign",
+   "C": "Hot cross bun sign in the pons",
+   "D": "Bilateral mesial temporal sclerosis"
+  },
+  "correct": "A",
+  "explanation": "Caudate atrophy leads to ex vacuo enlargement of the lateral ventricles' frontal horns. Hummingbird and hot cross bun signs are in PSP and MSA."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Huntington's Disease: CAG Repeat, Chorea & Psychiatric Features",
+  "q": "Which phenomenon explains earlier and more severe disease in successive generations of a family with Huntington disease, especially with paternal transmission?",
+  "options": {
+   "A": "Anticipation",
+   "B": "Mosaicism",
+   "C": "Imprinting",
+   "D": "Heteroplasmy"
+  },
+  "correct": "A",
+  "explanation": "CAG repeats expand during transmission, especially through spermatogenesis, causing anticipation with earlier onset in later generations."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Essential Tremor: Intention vs Rest & Propranolol",
+  "q": "A 55-year-old woman has bilateral postural and action hand tremor that improves with alcohol and runs in her family. There is no rigidity or bradykinesia. Which is the first-line drug?",
+  "options": {
+   "A": "Propranolol",
+   "B": "Levodopa",
+   "C": "Haloperidol",
+   "D": "Benztropine"
+  },
+  "correct": "A",
+  "explanation": "Essential tremor responds to propranolol or primidone. Levodopa is for Parkinson disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Essential Tremor: Intention vs Rest & Propranolol",
+  "q": "Which feature best distinguishes essential tremor from Parkinson disease tremor?",
+  "options": {
+   "A": "Tremor present at rest and decreased with movement",
+   "B": "Postural/kinetic tremor that worsens with sustained posture or action",
+   "C": "Pill-rolling quality",
+   "D": "Associated bradykinesia"
+  },
+  "correct": "B",
+  "explanation": "Essential tremor is a postural/action tremor, whereas Parkinson tremor is at rest and reduces with movement. Pill-rolling and bradykinesia indicate Parkinson disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Essential Tremor: Intention vs Rest & Propranolol",
+  "q": "A 62-year-old man with essential tremor has asthma, so propranolol is contraindicated. Which alternative is appropriate?",
+  "options": {
+   "A": "Primidone",
+   "B": "Carbidopa/levodopa",
+   "C": "Ropinirole",
+   "D": "Trihexyphenidyl"
+  },
+  "correct": "A",
+  "explanation": "Primidone is first-line alternative therapy for essential tremor. Dopaminergic drugs are not effective."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Dystonia: Focal (Torticollis), Segmental & Generalized",
+  "q": "A 38-year-old woman has involuntary neck turning to the right with sustained contraction, which improves when she touches her chin lightly. What is the diagnosis and best treatment?",
+  "options": {
+   "A": "Cervical dystonia; botulinum toxin injections",
+   "B": "Tardive dyskinesia; benztropine",
+   "C": "Myasthenia gravis; pyridostigmine",
+   "D": "Parkinson disease; levodopa"
+  },
+  "correct": "A",
+  "explanation": "Sensory trick (geste antagoniste) with sustained neck contraction is cervical dystonia, and botulinum toxin is first-line for focal dystonia."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Dystonia: Focal (Torticollis), Segmental & Generalized",
+  "q": "A 22-year-old man has generalized dystonia beginning in a leg at age 8 with a mutation in TOR1A (DYT1). What is the inheritance pattern?",
+  "options": {
+   "A": "Autosomal dominant with reduced penetrance",
+   "B": "X-linked recessive",
+   "C": "Autosomal recessive",
+   "D": "Mitochondrial"
+  },
+  "correct": "A",
+  "explanation": "DYT1 early-onset generalized dystonia is autosomal dominant with about 30% penetrance."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Dystonia: Focal (Torticollis), Segmental & Generalized",
+  "q": "A 12-year-old boy has dystonia with marked diurnal variation, worse in the evening, and dramatic improvement with low-dose levodopa. What is the diagnosis?",
+  "options": {
+   "A": "Dopa-responsive dystonia (Segawa)",
+   "B": "Wilson disease",
+   "C": "Huntington disease",
+   "D": "Tardive dystonia"
+  },
+  "correct": "A",
+  "explanation": "Dopa-responsive dystonia shows diurnal fluctuation and a dramatic, sustained response to low-dose levodopa."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Multiple Sclerosis: McDonald Criteria, Relapsing-Remitting & DMTs",
+  "q": "A 28-year-old woman has episodes of unilateral optic neuritis and, 8 months later, numbness of the legs. MRI shows periventricular and juxtacortical T2 lesions, with new enhancing lesions on the follow-up scan. CSF has oligoclonal bands. What is the most likely diagnosis?",
+  "options": {
+   "A": "Relapsing-remitting multiple sclerosis",
+   "B": "Neuromyelitis optica",
+   "C": "Acute disseminated encephalomyelitis",
+   "D": "CNS lupus"
+  },
+  "correct": "A",
+  "explanation": "Attacks separated in time and space with typical lesions and oligoclonal bands indicate MS per McDonald criteria. Typical lesions are periventricular, juxtacortical, infratentorial, or spinal cord."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Multiple Sclerosis: McDonald Criteria, Relapsing-Remitting & DMTs",
+  "q": "Which of the following is a monoclonal antibody against CD20 approved for relapsing and primary progressive multiple sclerosis?",
+  "options": {
+   "A": "Ocrelizumab",
+   "B": "Natalizumab",
+   "C": "Fingolimod",
+   "D": "Interferon beta"
+  },
+  "correct": "A",
+  "explanation": "Ocrelizumab is an anti-CD20 antibody used in relapsing and primary progressive MS. Natalizumab targets alpha-4 integrin and fingolimod is an S1P modulator."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Multiple Sclerosis: McDonald Criteria, Relapsing-Remitting & DMTs",
+  "q": "A patient with MS receiving natalizumab develops subacute progressive weakness, visual changes, and new white-matter lesions on MRI without enhancement. Which test confirms the complication?",
+  "options": {
+   "A": "CSF JC virus PCR",
+   "B": "CSF VDRL",
+   "C": "Serum AQP4-IgG",
+   "D": "HIV viral load"
+  },
+  "correct": "A",
+  "explanation": "Natalizumab increases the risk of PML, a JC virus infection; CSF JC virus PCR supports the diagnosis."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neuromyelitis Optica (Devic's): AQP4-IgG & MOGAD",
+  "q": "A 35-year-old woman has bilateral visual loss and a longitudinally extensive transverse myelitis spanning 4 vertebral segments. Which test is most specific?",
+  "options": {
+   "A": "Serum aquaporin-4 IgG",
+   "B": "ANA",
+   "C": "Oligoclonal bands",
+   "D": "ACE level"
+  },
+  "correct": "A",
+  "explanation": "Optic neuritis plus longitudinally extensive transverse myelitis suggests NMOSD, confirmed by AQP4-IgG. Oligoclonal bands are usually absent in NMO."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neuromyelitis Optica (Devic's): AQP4-IgG & MOGAD",
+  "q": "Which treatment should be avoided in neuromyelitis optica spectrum disorder because it may worsen disease?",
+  "options": {
+   "A": "Interferon beta",
+   "B": "Eculizumab",
+   "C": "Rituximab",
+   "D": "Inebilizumab"
+  },
+  "correct": "A",
+  "explanation": "Interferon beta and other MS disease-modifying drugs such as fingolimod and natalizumab may worsen NMOSD. Eculizumab, inebilizumab, satralizumab, and rituximab are used."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neuromyelitis Optica (Devic's): AQP4-IgG & MOGAD",
+  "q": "A child has optic neuritis and acute disseminated encephalomyelitis-like illness with AQP4-IgG negative and positive anti-MOG antibodies. What is the diagnosis?",
+  "options": {
+   "A": "MOG antibody-associated disease",
+   "B": "Classic MS",
+   "C": "Susac syndrome",
+   "D": "Neurosarcoidosis"
+  },
+  "correct": "A",
+  "explanation": "MOGAD is defined by MOG-IgG positivity and often occurs in children with ADEM-like presentations and optic neuritis. It is usually AQP4-negative."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Guillain-Barré Syndrome: Ascending Paralysis, CSF Albumin-Cell Dissociation & IVIG",
+  "q": "A 30-year-old man develops ascending symmetric leg weakness and areflexia 2 weeks after Campylobacter jejuni gastroenteritis. CSF shows protein 120 mg/dL with 2 cells/uL. What is the most likely diagnosis?",
+  "options": {
+   "A": "Guillain-Barré syndrome",
+   "B": "Myasthenia gravis",
+   "C": "Poliomyelitis",
+   "D": "Transverse myelitis"
+  },
+  "correct": "A",
+  "explanation": "Ascending weakness, areflexia after infection, and albuminocytologic dissociation indicate GBS. Campylobacter is the most common trigger."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Guillain-Barré Syndrome: Ascending Paralysis, CSF Albumin-Cell Dissociation & IVIG",
+  "q": "A patient with Guillain-Barré syndrome is unable to walk. Which is the most appropriate treatment?",
+  "options": {
+   "A": "IVIG or plasma exchange",
+   "B": "Oral prednisone",
+   "C": "Pyridostigmine",
+   "D": "Riluzole"
+  },
+  "correct": "A",
+  "explanation": "IVIG or plasmapheresis shortens recovery in GBS. Corticosteroids are not effective."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Guillain-Barré Syndrome: Ascending Paralysis, CSF Albumin-Cell Dissociation & IVIG",
+  "q": "Which is the most important parameter to monitor in a hospitalized patient with Guillain-Barré syndrome to detect impending respiratory failure?",
+  "options": {
+   "A": "Forced vital capacity",
+   "B": "Pulse oximetry alone",
+   "C": "Serum CK",
+   "D": "Deep tendon reflexes"
+  },
+  "correct": "A",
+  "explanation": "FVC and negative inspiratory force detect respiratory muscle weakness; intubation is considered when FVC falls below about 20 mL/kg. Oximetry drops late."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CIDP: Steroid vs IVIG vs Plasmapheresis",
+  "q": "A 50-year-old man has progressive symmetric proximal and distal weakness with areflexia over 4 months. EMG shows demyelination, and CSF protein is elevated. What is the most likely diagnosis?",
+  "options": {
+   "A": "Chronic inflammatory demyelinating polyneuropathy",
+   "B": "Guillain-Barré syndrome",
+   "C": "ALS",
+   "D": "Myasthenia gravis"
+  },
+  "correct": "A",
+  "explanation": "Progression for more than 8 weeks with demyelinating features distinguishes CIDP from GBS."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CIDP: Steroid vs IVIG vs Plasmapheresis",
+  "q": "Which treatments are first-line for CIDP?",
+  "options": {
+   "A": "Corticosteroids, IVIG, or plasma exchange",
+   "B": "Riluzole only",
+   "C": "Pyridostigmine only",
+   "D": "Natalizumab"
+  },
+  "correct": "A",
+  "explanation": "Steroids, IVIG, and plasmapheresis are all effective first-line options in CIDP. In contrast to GBS, corticosteroids work."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CIDP: Steroid vs IVIG vs Plasmapheresis",
+  "q": "A patient with CIDP is also found to have a serum monoclonal IgM paraprotein with anti-MAG antibodies. Why does this matter for management?",
+  "options": {
+   "A": "Distal sensory neuropathy with anti-MAG often responds poorly to IVIG and steroids",
+   "B": "It confirms GBS",
+   "C": "It indicates myasthenia gravis",
+   "D": "It predicts excellent steroid response"
+  },
+  "correct": "A",
+  "explanation": "Anti-MAG neuropathy is a paraproteinemic neuropathy that responds poorly to standard CIDP therapies; rituximab may be used."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Myasthenia Gravis: AChR Antibodies, Edrophonium Test & Thymectomy",
+  "q": "A 24-year-old woman has ptosis and diplopia worsening by evening and with sustained upgaze. Which antibody is most likely found?",
+  "options": {
+   "A": "Anti-acetylcholine receptor antibody",
+   "B": "Anti-VGCC antibody",
+   "C": "Anti-GAD antibody",
+   "D": "Anti-Hu antibody"
+  },
+  "correct": "A",
+  "explanation": "Fatigable ocular weakness is myasthenia gravis, most often with anti-AChR antibodies."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Myasthenia Gravis: AChR Antibodies, Edrophonium Test & Thymectomy",
+  "q": "A 32-year-old woman with generalized myasthenia gravis and AChR antibodies has a thymoma on CT. What is the best management?",
+  "options": {
+   "A": "Thymectomy",
+   "B": "Radiation only",
+   "C": "Observation",
+   "D": "Rituximab only"
+  },
+  "correct": "A",
+  "explanation": "Thymectomy is indicated for thymoma, and for AChR-positive generalized MG in patients under about 60."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Lambert-Eaton Syndrome: VGCC Antibodies & Paraneoplastic",
+  "q": "A 62-year-old smoker has proximal leg weakness that improves after repeated contraction, dry mouth, and hyporeflexia. Which tumor is most strongly associated?",
+  "options": {
+   "A": "Small cell lung cancer",
+   "B": "Squamous cell lung cancer",
+   "C": "Adenocarcinoma of colon",
+   "D": "Thymoma"
+  },
+  "correct": "A",
+  "explanation": "Lambert-Eaton syndrome is paraneoplastic in about half of cases, usually small cell lung cancer."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Lambert-Eaton Syndrome: VGCC Antibodies & Paraneoplastic",
+  "q": "Which is the underlying mechanism of Lambert-Eaton myasthenic syndrome?",
+  "options": {
+   "A": "Antibodies against presynaptic voltage-gated calcium channels reducing acetylcholine release",
+   "B": "Antibodies against postsynaptic AChR",
+   "C": "Antibodies against MuSK",
+   "D": "Botulinum toxin cleaving SNARE proteins"
+  },
+  "correct": "A",
+  "explanation": "P/Q-type VGCC antibodies decrease presynaptic ACh release. AChR antibodies cause myasthenia gravis."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Lambert-Eaton Syndrome: VGCC Antibodies & Paraneoplastic",
+  "q": "What is the typical repetitive nerve stimulation finding in Lambert-Eaton syndrome?",
+  "options": {
+   "A": "Incremental response at high-frequency stimulation",
+   "B": "Decremental response at low-frequency stimulation only",
+   "C": "Normal response",
+   "D": "Fibrillation potentials"
+  },
+  "correct": "A",
+  "explanation": "LEMS shows low baseline CMAP and a marked increment with high-frequency stimulation or after brief exercise."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Amyotrophic Lateral Sclerosis (ALS): UMN + LMN Signs & Riluzole",
+  "q": "A 58-year-old man has progressive hand weakness with fasciculations, atrophy, hyperreflexia in the legs, and a positive Babinski sign. Sensation and sphincter function are normal. What is the diagnosis?",
+  "options": {
+   "A": "Amyotrophic lateral sclerosis",
+   "B": "Cervical spondylotic myelopathy",
+   "C": "Multiple sclerosis",
+   "D": "Spinal muscular atrophy"
+  },
+  "correct": "A",
+  "explanation": "Combined UMN and LMN signs without sensory loss is ALS."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Amyotrophic Lateral Sclerosis (ALS): UMN + LMN Signs & Riluzole",
+  "q": "Which is the mechanism of riluzole in ALS?",
+  "options": {
+   "A": "Reduces glutamate release / inhibits glutamatergic transmission",
+   "B": "Increases dopamine",
+   "C": "Blocks acetylcholinesterase",
+   "D": "Inhibits complement"
+  },
+  "correct": "A",
+  "explanation": "Riluzole modestly prolongs survival by reducing glutamate excitotoxicity."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Spinal Muscular Atrophy: SMN1 Deletion & Nusinersen",
+  "q": "An infant has hypotonia, tongue fasciculations, areflexia, and preserved cognition and alertness. Genetic testing shows homozygous SMN1 deletion. What is the diagnosis and inheritance?",
+  "options": {
+   "A": "Spinal muscular atrophy; autosomal recessive",
+   "B": "Duchenne dystrophy; X-linked recessive",
+   "C": "Congenital myasthenia; autosomal dominant",
+   "D": "Pompe disease; X-linked"
+  },
+  "correct": "A",
+  "explanation": "SMA type 1 is caused by SMN1 deletion on chromosome 5q with autosomal recessive inheritance and anterior horn cell loss."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Spinal Muscular Atrophy: SMN1 Deletion & Nusinersen",
+  "q": "Which treatment for spinal muscular atrophy is an antisense oligonucleotide that modifies SMN2 splicing?",
+  "options": {
+   "A": "Nusinersen",
+   "B": "Riluzole",
+   "C": "Eteplirsen",
+   "D": "Edaravone"
+  },
+  "correct": "A",
+  "explanation": "Nusinersen is given intrathecally to increase full-length SMN protein from SMN2. Eteplirsen is for Duchenne."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Spinal Muscular Atrophy: SMN1 Deletion & Nusinersen",
+  "q": "Disease severity in SMA correlates with which factor?",
+  "options": {
+   "A": "SMN2 copy number",
+   "B": "CAG repeat length",
+   "C": "Dystrophin level",
+   "D": "AChR titer"
+  },
+  "correct": "A",
+  "explanation": "More SMN2 copies yield more functional SMN protein and a milder phenotype."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Peripheral Neuropathy: Axonal vs Demyelinating, Length-Dependent",
+  "q": "A nerve conduction study shows reduced amplitudes with preserved conduction velocities and distal latencies. What type of neuropathy is this?",
+  "options": {
+   "A": "Axonal",
+   "B": "Demyelinating",
+   "C": "Neuromuscular junction disorder",
+   "D": "Myopathy"
+  },
+  "correct": "A",
+  "explanation": "Axonal neuropathy reduces amplitude; demyelinating neuropathy slows velocity and prolongs latency."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Peripheral Neuropathy: Axonal vs Demyelinating, Length-Dependent",
+  "q": "Why do length-dependent neuropathies present with a stocking-glove pattern?",
+  "options": {
+   "A": "Longest axons are most vulnerable to metabolic or toxic injury",
+   "B": "Dorsal root ganglia are infarcted",
+   "C": "Anterior horn cells are destroyed",
+   "D": "Neuromuscular junction is blocked"
+  },
+  "correct": "A",
+  "explanation": "The longest axons, supplying the feet, fail first, giving distal-to-proximal progression."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Peripheral Neuropathy: Axonal vs Demyelinating, Length-Dependent",
+  "q": "A 45-year-old alcoholic has painful burning feet and distal sensory loss with a low serum vitamin B1 level. Which treatment is most appropriate?",
+  "options": {
+   "A": "Thiamine",
+   "B": "Pyridoxine in high doses",
+   "C": "Prednisone",
+   "D": "IVIG"
+  },
+  "correct": "A",
+  "explanation": "Thiamine deficiency causes axonal polyneuropathy in alcohol use. High-dose pyridoxine itself causes neuropathy."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Diabetic Peripheral Neuropathy: Painful & Loss of Protective Sensation",
+  "q": "A 58-year-old man with type 2 diabetes has burning pain in both feet at night. Which is first-line for painful diabetic neuropathy?",
+  "options": {
+   "A": "Duloxetine, pregabalin, or gabapentin",
+   "B": "Opioids",
+   "C": "NSAIDs",
+   "D": "Acetaminophen"
+  },
+  "correct": "A",
+  "explanation": "Duloxetine, pregabalin, gabapentin, and TCAs are first-line; opioids are not recommended."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Diabetic Peripheral Neuropathy: Painful & Loss of Protective Sensation",
+  "q": "At a routine diabetic visit, which test best screens for loss of protective sensation?",
+  "options": {
+   "A": "10-g monofilament testing",
+   "B": "Serum B12",
+   "C": "CT scan",
+   "D": "Ankle-brachial index"
+  },
+  "correct": "A",
+  "explanation": "Annual monofilament testing identifies feet at risk for ulceration. ABI assesses vascular disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Diabetic Peripheral Neuropathy: Painful & Loss of Protective Sensation",
+  "q": "A man with diabetes presents with sudden-onset severe thigh pain and weakness with quadriceps wasting. What is this condition?",
+  "options": {
+   "A": "Diabetic amyotrophy",
+   "B": "Length-dependent distal polyneuropathy",
+   "C": "Guillain-Barré syndrome",
+   "D": "Femoral hernia"
+  },
+  "correct": "A",
+  "explanation": "Diabetic amyotrophy (lumbosacral radiculoplexus neuropathy) causes asymmetric proximal pain and weakness."
+ }
+]

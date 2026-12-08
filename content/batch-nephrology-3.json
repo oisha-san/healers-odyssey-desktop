@@ -1,0 +1,548 @@
+[
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypocalcemia: Hypoparathyroidism, Vitamin D Deficiency & Trousseau Sign",
+  "q": "A 45-year-old woman has perioral numbness and carpal spasm 2 days after total thyroidectomy. Inflating a BP cuff above systolic pressure for 3 minutes induces carpal spasm. Calcium is 6.9 mg/dL, phosphate is high, Mg is normal, and PTH is low. What is the most likely cause?",
+  "options": {
+   "A": "Vitamin D deficiency",
+   "B": "Pseudohypoparathyroidism",
+   "C": "Hypoparathyroidism from parathyroid injury",
+   "D": "Hypomagnesemia"
+  },
+  "correct": "C",
+  "explanation": "Low calcium, high phosphate and low PTH after neck surgery indicate hypoparathyroidism; the cuff-induced carpal spasm is Trousseau sign. Vitamin D deficiency and pseudohypoparathyroidism both cause elevated PTH."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypocalcemia: Hypoparathyroidism, Vitamin D Deficiency & Trousseau Sign",
+  "q": "A 70-year-old institutionalized woman with little sun exposure has diffuse bone pain and proximal weakness. Calcium is 7.8 mg/dL and phosphate is low. Which additional findings are expected?",
+  "options": {
+   "A": "High PTH and low 25-OH vitamin D",
+   "B": "Low PTH and high 25-OH vitamin D",
+   "C": "High PTH and high phosphate",
+   "D": "Low PTH and low phosphate"
+  },
+  "correct": "A",
+  "explanation": "Vitamin D deficiency lowers calcium absorption, causing secondary hyperparathyroidism that wastes phosphate in urine (low phosphate). Low PTH with high phosphate would indicate hypoparathyroidism."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypocalcemia: Hypoparathyroidism, Vitamin D Deficiency & Trousseau Sign",
+  "q": "A 35-year-old man has carpopedal spasm and a seizure. Calcium is 6.2 mg/dL and ECG shows QT prolongation. What is the best initial treatment?",
+  "options": {
+   "A": "Oral calcium carbonate",
+   "B": "IV calcium gluconate",
+   "C": "Oral calcitriol alone",
+   "D": "IV furosemide"
+  },
+  "correct": "B",
+  "explanation": "Symptomatic severe hypocalcemia with seizure or QT prolongation requires IV calcium gluconate with cardiac monitoring. Oral therapy and calcitriol act too slowly for an acute emergency."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypercalcemia: Malignancy vs Hyperparathyroidism & Bisphosphonates",
+  "q": "A 62-year-old smoker with a cavitating lung mass has confusion and polyuria. Calcium is 14.2 mg/dL, PTH is low, and phosphate is low. Squamous cell carcinoma is found. What is the most likely mechanism?",
+  "options": {
+   "A": "Secretion of PTH-related peptide",
+   "B": "Ectopic secretion of PTH",
+   "C": "Extrarenal 1-alpha-hydroxylase activity",
+   "D": "Hypervitaminosis D"
+  },
+  "correct": "A",
+  "explanation": "Squamous cell cancers commonly secrete PTHrP, causing humoral hypercalcemia of malignancy with suppressed PTH. Extrarenal calcitriol production occurs in lymphoma and granulomatous disease."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypercalcemia: Malignancy vs Hyperparathyroidism & Bisphosphonates",
+  "q": "A 56-year-old woman with asymptomatic primary hyperparathyroidism asks about surgery. Which finding is an indication for parathyroidectomy?",
+  "options": {
+   "A": "Age 62 years",
+   "B": "Serum calcium 0.8 mg/dL above the upper limit of normal",
+   "C": "DXA T-score of -2.8 at the femoral neck",
+   "D": "24-hour urinary calcium of 180 mg"
+  },
+  "correct": "C",
+  "explanation": "Osteoporosis (T-score at or below -2.5) is an indication for surgery in asymptomatic primary hyperparathyroidism. Other triggers: age under 50, calcium more than 1 mg/dL above normal, eGFR under 60, kidney stones, or urinary calcium over 400 mg/day."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hypercalcemia: Malignancy vs Hyperparathyroidism & Bisphosphonates",
+  "q": "A 66-year-old man with metastatic prostate cancer has calcium of 13.8 mg/dL with low PTH. He has received IV normal saline. What is the most appropriate next treatment to provide sustained calcium reduction?",
+  "options": {
+   "A": "Hydrochlorothiazide",
+   "B": "Oral alendronate",
+   "C": "Calcitriol",
+   "D": "IV zoledronic acid"
+  },
+  "correct": "D",
+  "explanation": "After hydration, IV bisphosphonates such as zoledronic acid inhibit osteoclast resorption and give sustained control in malignancy-associated hypercalcemia. Thiazides raise calcium and calcitriol worsens hypercalcemia."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Acid-Base: Anion Gap & Non-Anion Gap Metabolic Acidosis",
+  "q": "A 28-year-old man has 3 days of severe watery diarrhea. Labs: Na 138, K 3.1, Cl 114, HCO3 14 mEq/L, with pH 7.28. What is the most likely cause of his acid-base disorder?",
+  "options": {
+   "A": "Diabetic ketoacidosis",
+   "B": "Lactic acidosis",
+   "C": "Bicarbonate loss from diarrhea",
+   "D": "Methanol ingestion"
+  },
+  "correct": "C",
+  "explanation": "The anion gap is 10 (normal), so this is a hyperchloremic non-anion gap metabolic acidosis from stool bicarbonate loss. DKA, lactic acidosis and methanol raise the anion gap."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Acid-Base: Anion Gap & Non-Anion Gap Metabolic Acidosis",
+  "q": "An alcoholic man is found confused with tachypnea. pH is 7.15, HCO3 8, anion gap 28, osmolar gap is elevated, and urinalysis shows envelope-shaped crystals. What is the best treatment?",
+  "options": {
+   "A": "IV thiamine only",
+   "B": "N-acetylcysteine",
+   "C": "Fomepizole",
+   "D": "Oral activated charcoal"
+  },
+  "correct": "C",
+  "explanation": "Ethylene glycol causes high anion gap acidosis with calcium oxalate crystals; fomepizole blocks alcohol dehydrogenase, with dialysis for severe cases. Charcoal does not bind alcohols effectively."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Acid-Base: Anion Gap & Non-Anion Gap Metabolic Acidosis",
+  "q": "A 35-year-old woman with Sjogren syndrome has HCO3 14, Cl 112, K 3.0, anion gap 10, urine pH 6.6, and a positive urine anion gap. What is the diagnosis?",
+  "options": {
+   "A": "Type 1 (distal) renal tubular acidosis",
+   "B": "Type 2 (proximal) renal tubular acidosis",
+   "C": "Type 4 renal tubular acidosis",
+   "D": "Diarrhea"
+  },
+  "correct": "A",
+  "explanation": "Normal-gap acidosis with hypokalemia, urine pH above 5.5 and a positive urine anion gap (impaired NH4+ excretion) indicates distal RTA. Type 4 causes hyperkalemia, and diarrhea gives a negative urine anion gap."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Metabolic Alkalosis: Saline-Responsive vs Saline-Resistant",
+  "q": "A 24-year-old man with persistent vomiting for 4 days has pH 7.52, HCO3 36, K 2.9. Which urinary chloride and treatment fit best?",
+  "options": {
+   "A": "Urine Cl under 20 mEq/L; isotonic saline with KCl",
+   "B": "Urine Cl over 20 mEq/L; spironolactone",
+   "C": "Urine Cl over 20 mEq/L; isotonic saline",
+   "D": "Urine Cl under 20 mEq/L; acetazolamide only"
+  },
+  "correct": "A",
+  "explanation": "Vomiting causes chloride-depleted, saline-responsive alkalosis with low urine chloride; volume and potassium repletion correct it. Saline-resistant causes have high urine chloride."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Metabolic Alkalosis: Saline-Responsive vs Saline-Resistant",
+  "q": "A 19-year-old has hypertension, K 2.8, and HCO3 33. Plasma renin and aldosterone are both low, and he does not respond to spironolactone. What is the best treatment?",
+  "options": {
+   "A": "Amiloride",
+   "B": "Furosemide",
+   "C": "Adrenalectomy",
+   "D": "Hydrochlorothiazide"
+  },
+  "correct": "A",
+  "explanation": "This is Liddle syndrome, from gain-of-function of the epithelial sodium channel (ENaC); amiloride or triamterene blocks the channel. Aldosterone antagonists fail because aldosterone is already low."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Metabolic Alkalosis: Saline-Responsive vs Saline-Resistant",
+  "q": "A 26-year-old has muscle cramps, K 2.7, HCO3 31, normal BP, hypomagnesemia, and low urinary calcium. What is the diagnosis?",
+  "options": {
+   "A": "Bartter syndrome",
+   "B": "Gitelman syndrome",
+   "C": "Liddle syndrome",
+   "D": "Surreptitious vomiting"
+  },
+  "correct": "B",
+  "explanation": "Gitelman syndrome (NCC defect in the distal tubule) mimics thiazide use: hypokalemic alkalosis, hypomagnesemia, hypocalciuria and normal BP. Bartter mimics loop diuretics with hypercalciuria."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Respiratory Acidosis & Alkalosis: Primary & Compensatory Changes",
+  "q": "A 68-year-old man with chronic COPD has stable PCO2 of 70 mmHg (baseline normal 40) with normal HCO3 of 24 before. Which HCO3 is expected with appropriate chronic compensation?",
+  "options": {
+   "A": "About 25 mEq/L",
+   "B": "About 27 mEq/L",
+   "C": "About 35 mEq/L",
+   "D": "About 45 mEq/L"
+  },
+  "correct": "C",
+  "explanation": "In chronic respiratory acidosis HCO3 rises about 3.5-4 mEq/L per 10 mmHg rise in PCO2, so about 35. A rise of 1 per 10 mmHg (about 27) is the acute response."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Respiratory Acidosis & Alkalosis: Primary & Compensatory Changes",
+  "q": "A 22-year-old anxious woman hyperventilates and develops perioral tingling and carpal spasm. ABG: pH 7.56, PCO2 22, HCO3 21. What explains her paresthesias?",
+  "options": {
+   "A": "Decreased total body calcium",
+   "B": "Increased albumin binding of calcium lowering ionized calcium",
+   "C": "Hypomagnesemia from renal wasting",
+   "D": "Increased PTH secretion"
+  },
+  "correct": "B",
+  "explanation": "Alkalemia increases calcium binding to albumin, lowering ionized calcium without changing total calcium and causing neuromuscular irritability."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Respiratory Acidosis & Alkalosis: Primary & Compensatory Changes",
+  "q": "An unresponsive man has RR 5 and pinpoint pupils. ABG on room air: pH 7.18, PCO2 80, HCO3 28, PaO2 48, with a normal A-a gradient. What is the mechanism of his hypoxemia?",
+  "options": {
+   "A": "Alveolar hypoventilation",
+   "B": "Right-to-left shunt",
+   "C": "Ventilation-perfusion mismatch",
+   "D": "Diffusion impairment"
+  },
+  "correct": "A",
+  "explanation": "Opioid overdose causes pure hypoventilation: PCO2 rises, PaO2 falls, and the A-a gradient is normal. The other mechanisms widen the A-a gradient."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Renal Calculi: Types (Calcium Oxalate, Uric Acid, Struvite, Cystine), Imaging & Prevention",
+  "q": "A 24-year-old man has recurrent stones. Urinalysis shows hexagonal crystals, and a urine nitroprusside test is positive. What is the underlying defect?",
+  "options": {
+   "A": "Impaired proximal tubular reabsorption of dibasic amino acids",
+   "B": "Urease-producing bacterial infection",
+   "C": "Excess urinary uric acid",
+   "D": "Hyperoxaluria from ileal disease"
+  },
+  "correct": "A",
+  "explanation": "Cystinuria is an autosomal recessive defect of the proximal tubule transporter for cystine, ornithine, lysine and arginine. Management is hydration and urinary alkalinization."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Renal Calculi: Types (Calcium Oxalate, Uric Acid, Struvite, Cystine), Imaging & Prevention",
+  "q": "A 58-year-old man with gout has recurrent renal colic; stones are not seen on plain radiograph but appear on non-contrast CT. Urine pH is 5.1. Which is the best preventive measure?",
+  "options": {
+   "A": "Urinary acidification with ammonium chloride",
+   "B": "Potassium citrate to alkalinize urine",
+   "C": "Low-calcium diet",
+   "D": "Hydrochlorothiazide only"
+  },
+  "correct": "B",
+  "explanation": "Uric acid stones are radiolucent and form in acidic urine; potassium citrate (target pH about 6-6.5) with hydration dissolves and prevents them. Acidifying urine worsens them."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Renal Calculi: Types (Calcium Oxalate, Uric Acid, Struvite, Cystine), Imaging & Prevention",
+  "q": "A 42-year-old woman with recurrent Proteus UTIs has flank pain and a staghorn calculus. Urine pH is 8. What is the best management?",
+  "options": {
+   "A": "Potassium citrate",
+   "B": "Hydrochlorothiazide",
+   "C": "Extracorporeal shock wave lithotripsy alone",
+   "D": "Percutaneous nephrolithotomy with antibiotics"
+  },
+  "correct": "D",
+  "explanation": "Struvite stones form in alkaline urine due to urease-producing bacteria and are managed by complete surgical removal (PCNL) plus antibiotics. Residual fragments perpetuate infection, so ESWL alone is inadequate."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Renal Cell Carcinoma: Clear Cell, VHL Mutation & Targeted Therapy",
+  "q": "A 58-year-old man has flank pain, hematuria, and a palpable flank mass. Hemoglobin is 18.5 g/dL. What explains the erythrocytosis?",
+  "options": {
+   "A": "Ectopic erythropoietin production",
+   "B": "Renin overproduction",
+   "C": "PTHrP secretion",
+   "D": "Hypoxia from lung metastases"
+  },
+  "correct": "A",
+  "explanation": "Renal cell carcinoma can secrete erythropoietin as a paraneoplastic effect. Renin and PTHrP cause hypertension and hypercalcemia instead."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Renal Cell Carcinoma: Clear Cell, VHL Mutation & Targeted Therapy",
+  "q": "A 30-year-old woman has retinal and cerebellar hemangioblastomas and bilateral renal masses. A VHL mutation is found. What is the downstream effect?",
+  "options": {
+   "A": "Loss of p53 function",
+   "B": "Stabilization of HIF with increased VEGF production",
+   "C": "Constitutive RET activation",
+   "D": "Increased TSC1 activity"
+  },
+  "correct": "B",
+  "explanation": "VHL normally degrades HIF-1alpha; its loss lets HIF accumulate and upregulate VEGF and PDGF, driving clear cell RCC and hemangioblastomas."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Renal Cell Carcinoma: Clear Cell, VHL Mutation & Targeted Therapy",
+  "q": "A 64-year-old man has metastatic clear cell renal carcinoma. Which targeted therapy is most appropriate?",
+  "options": {
+   "A": "BCR-ABL inhibitor",
+   "B": "EGFR inhibitor",
+   "C": "BRAF inhibitor",
+   "D": "VEGF receptor tyrosine kinase inhibitor"
+  },
+  "correct": "D",
+  "explanation": "Because VHL loss drives VEGF signalling, VEGFR tyrosine kinase inhibitors such as sunitinib or axitinib are effective in clear cell RCC. The others target unrelated pathways."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Bladder Cancer: Transitional Cell, Grading & TURBT",
+  "q": "A 66-year-old smoker has painless gross hematuria. Urinalysis shows no infection. What is the best next step?",
+  "options": {
+   "A": "Cystoscopy and CT urography",
+   "B": "Urine culture and antibiotics",
+   "C": "PSA measurement alone",
+   "D": "Observation"
+  },
+  "correct": "A",
+  "explanation": "Painless hematuria in a smoker suggests urothelial carcinoma and needs cystoscopy with upper tract imaging. Treating empirically delays diagnosis."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Bladder Cancer: Transitional Cell, Grading & TURBT",
+  "q": "A 50-year-old Egyptian farmer with chronic Schistosoma haematobium infection develops hematuria. Which tumor is most likely?",
+  "options": {
+   "A": "Urothelial carcinoma",
+   "B": "Squamous cell carcinoma",
+   "C": "Adenocarcinoma of the urachus",
+   "D": "Small cell carcinoma"
+  },
+  "correct": "B",
+  "explanation": "Chronic S. haematobium infection causes squamous metaplasia and squamous cell carcinoma of the bladder. In the US, urothelial carcinoma predominates."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Bladder Cancer: Transitional Cell, Grading & TURBT",
+  "q": "TURBT of a bladder tumor in a 70-year-old shows high-grade T1 urothelial carcinoma with muscularis propria uninvolved. What is the best adjuvant therapy?",
+  "options": {
+   "A": "Intravesical BCG",
+   "B": "Radical cystectomy immediately for all patients",
+   "C": "Systemic cisplatin only",
+   "D": "Observation without therapy"
+  },
+  "correct": "A",
+  "explanation": "High-grade non-muscle-invasive disease is treated with TURBT followed by intravesical BCG to reduce recurrence and progression. Cystectomy is for muscle-invasive disease or BCG failure."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hemodialysis: Adequacy (Kt/V), Vascular Access & Complications",
+  "q": "What is the minimum recommended single-pool Kt/V per session for thrice-weekly hemodialysis?",
+  "options": {
+   "A": "0.8",
+   "B": "1.2",
+   "C": "2.5",
+   "D": "3.0"
+  },
+  "correct": "B",
+  "explanation": "Guidelines recommend a minimum delivered spKt/V of 1.2 per session (target about 1.4). Values near 0.8 are inadequate."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hemodialysis: Adequacy (Kt/V), Vascular Access & Complications",
+  "q": "A 55-year-old man with stage 5 CKD will begin long-term hemodialysis. Which vascular access is preferred?",
+  "options": {
+   "A": "Non-tunneled catheter",
+   "B": "Tunneled internal jugular catheter",
+   "C": "Synthetic AV graft",
+   "D": "Autogenous arteriovenous fistula"
+  },
+  "correct": "D",
+  "explanation": "Native AV fistulas have the best long-term patency and the lowest infection and thrombosis rates. Catheters carry the highest infection risk."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Hemodialysis: Adequacy (Kt/V), Vascular Access & Complications",
+  "q": "A 62-year-old man on hemodialysis for 12 years has carpal tunnel syndrome, arthralgias, and cystic bone lesions. What is the likely cause?",
+  "options": {
+   "A": "Beta-2 microglobulin amyloidosis",
+   "B": "AL amyloidosis",
+   "C": "Secondary hyperparathyroidism alone",
+   "D": "Aluminum toxicity"
+  },
+  "correct": "A",
+  "explanation": "Dialysis-related amyloidosis from beta-2 microglobulin deposition occurs after long-term dialysis. Beta-2 microglobulin is poorly cleared by dialysis."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Peritoneal Dialysis: CAPD vs APD, Peritonitis Management",
+  "q": "A patient on CAPD has abdominal pain and cloudy effluent. Which effluent finding confirms peritonitis?",
+  "options": {
+   "A": "WBC over 100/uL with more than 50% neutrophils",
+   "B": "WBC over 5/uL",
+   "C": "Positive effluent glucose",
+   "D": "Protein over 10 g/dL"
+  },
+  "correct": "A",
+  "explanation": "Peritonitis is diagnosed by effluent WBC over 100/uL (after dwell of at least 2 hours) with over 50% neutrophils."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Peritoneal Dialysis: CAPD vs APD, Peritonitis Management",
+  "q": "A PD patient has cloudy effluent and abdominal tenderness. Effluent cell count confirms peritonitis. What is the best empiric treatment?",
+  "options": {
+   "A": "Intraperitoneal antibiotics covering gram-positive and gram-negative organisms",
+   "B": "Oral amoxicillin",
+   "C": "Immediate catheter removal",
+   "D": "Intravenous antifungals"
+  },
+  "correct": "A",
+  "explanation": "Empiric intraperitoneal antibiotics (such as vancomycin plus a gram-negative agent) are standard, since staphylococci and gram-negatives are common. Catheter removal is for refractory or fungal cases."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Peritoneal Dialysis: CAPD vs APD, Peritonitis Management",
+  "q": "A 34-year-old teacher on peritoneal dialysis wants to avoid exchanges during work hours. Which modality fits best?",
+  "options": {
+   "A": "CAPD with 4 daytime exchanges",
+   "B": "Automated PD with an overnight cycler",
+   "C": "In-center hemodialysis only",
+   "D": "Nocturnal hemofiltration"
+  },
+  "correct": "B",
+  "explanation": "APD uses a machine to perform nightly cycles, freeing the daytime. CAPD requires manual exchanges throughout the day."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Continuous Renal Replacement Therapy (CRRT): CVVHD vs CVVHDF",
+  "q": "Which describes CVVHDF?",
+  "options": {
+   "A": "Solute removal by convection only",
+   "B": "Solute removal by diffusion only",
+   "C": "Both diffusion and convection",
+   "D": "Ultrafiltration only"
+  },
+  "correct": "C",
+  "explanation": "CVVHDF combines dialysate (diffusion) with ultrafiltrate and replacement fluid (convection). CVVHD uses diffusion only, and CVVH convection only."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Continuous Renal Replacement Therapy (CRRT): CVVHD vs CVVHDF",
+  "q": "A 60-year-old ICU patient with septic shock, oliguric AKI, and fluid overload is on high-dose vasopressors. Why is CRRT preferred over intermittent HD?",
+  "options": {
+   "A": "Better hemodynamic tolerance from slow continuous fluid removal",
+   "B": "Faster clearance of toxins",
+   "C": "No need for anticoagulation",
+   "D": "Eliminates need for vascular access"
+  },
+  "correct": "A",
+  "explanation": "CRRT removes solutes and fluid gradually, reducing hypotension in unstable patients. Intermittent HD is faster but poorly tolerated."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Continuous Renal Replacement Therapy (CRRT): CVVHD vs CVVHDF",
+  "q": "A patient with liver failure on CRRT with regional citrate has rising total calcium, falling ionized calcium, and an anion gap metabolic acidosis. What is the cause?",
+  "options": {
+   "A": "Citrate accumulation",
+   "B": "Heparin-induced thrombocytopenia",
+   "C": "Dialysis disequilibrium",
+   "D": "Hypermagnesemia"
+  },
+  "correct": "A",
+  "explanation": "Citrate chelates calcium; with impaired hepatic metabolism it accumulates, producing low ionized calcium and anion gap acidosis. Total/ionized calcium ratio rises."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Kidney Transplantation: UNOS Criteria, HLA Matching & Rejection Types",
+  "q": "At what eGFR may an adult with CKD be listed and begin accruing waiting time for a deceased donor kidney?",
+  "options": {
+   "A": "30 mL/min or less",
+   "B": "20 mL/min or less",
+   "C": "10 mL/min or less",
+   "D": "Only after starting dialysis"
+  },
+  "correct": "B",
+  "explanation": "UNOS allows listing and waiting time accrual at eGFR of 20 mL/min or less, or from dialysis start. Preemptive listing improves outcomes."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Kidney Transplantation: UNOS Criteria, HLA Matching & Rejection Types",
+  "q": "Which HLA locus matching has the greatest effect on graft survival?",
+  "options": {
+   "A": "HLA-A",
+   "B": "HLA-DR",
+   "C": "HLA-C",
+   "D": "HLA-DP"
+  },
+  "correct": "B",
+  "explanation": "Matching at HLA-DR carries the greatest weight, then HLA-B and A. ABO compatibility and a negative crossmatch are also required."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Kidney Transplantation: UNOS Criteria, HLA Matching & Rejection Types",
+  "q": "Three months after kidney transplant, a patient has rising creatinine. Biopsy shows interstitial lymphocytic infiltrate with tubulitis and no C4d staining. What is the best treatment?",
+  "options": {
+   "A": "High-dose IV methylprednisolone",
+   "B": "Transplant nephrectomy",
+   "C": "Plasmapheresis alone",
+   "D": "Reduce all immunosuppression"
+  },
+  "correct": "A",
+  "explanation": "This is acute cellular (T-cell mediated) rejection, treated with pulse corticosteroids. Plasmapheresis is for antibody-mediated rejection with C4d."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Immunosuppression Post-Transplant: Calcineurin Inhibitors & Complications",
+  "q": "A transplant patient on immunosuppression has gingival hyperplasia and hirsutism. Which drug is responsible?",
+  "options": {
+   "A": "Tacrolimus",
+   "B": "Cyclosporine",
+   "C": "Mycophenolate",
+   "D": "Sirolimus"
+  },
+  "correct": "B",
+  "explanation": "Cyclosporine causes gingival hyperplasia and hirsutism. Tacrolimus causes more tremor and new-onset diabetes."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Immunosuppression Post-Transplant: Calcineurin Inhibitors & Complications",
+  "q": "A patient on tacrolimus has rising creatinine, K 5.8, and a high trough level. What is the main mechanism of acute nephrotoxicity?",
+  "options": {
+   "A": "Afferent arteriolar vasoconstriction",
+   "B": "Interstitial nephritis",
+   "C": "Tubular crystal obstruction",
+   "D": "Efferent arteriolar dilation"
+  },
+  "correct": "A",
+  "explanation": "Calcineurin inhibitors constrict the afferent arteriole, lowering GFR; this is dose-dependent and reversible. They also cause hyperkalemia and hypomagnesemia."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Immunosuppression Post-Transplant: Calcineurin Inhibitors & Complications",
+  "q": "A transplant recipient on tacrolimus develops tremor and rising creatinine after an antibiotic course. Which antibiotic most likely raised tacrolimus levels?",
+  "options": {
+   "A": "Rifampin",
+   "B": "Nafcillin",
+   "C": "Clarithromycin",
+   "D": "Amoxicillin"
+  },
+  "correct": "C",
+  "explanation": "Clarithromycin inhibits CYP3A4, increasing tacrolimus levels. Rifampin and nafcillin induce CYP3A4 and lower levels."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Drug Dosing Adjustments in Renal Impairment",
+  "q": "A 68-year-old woman with type 2 diabetes has eGFR 25 mL/min. Which medication should be stopped?",
+  "options": {
+   "A": "Metformin",
+   "B": "Linagliptin",
+   "C": "Insulin",
+   "D": "Atorvastatin"
+  },
+  "correct": "A",
+  "explanation": "Metformin is contraindicated at eGFR below 30 due to lactic acidosis risk. Linagliptin needs no renal dose adjustment."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Drug Dosing Adjustments in Renal Impairment",
+  "q": "A patient with CKD stage 5 needs postoperative analgesia. Which opioid should be avoided?",
+  "options": {
+   "A": "Fentanyl",
+   "B": "Meperidine",
+   "C": "Hydromorphone",
+   "D": "Methadone"
+  },
+  "correct": "B",
+  "explanation": "Meperidine's metabolite normeperidine accumulates in renal failure and causes seizures. Fentanyl is preferred in renal impairment."
+ },
+ {
+  "specialty": "Nephrology",
+  "topic": "Drug Dosing Adjustments in Renal Impairment",
+  "q": "A 55-year-old with eGFR 18 mL/min had a gadolinium MRI; 3 weeks later he has skin thickening, woody induration, and joint contractures. What is the diagnosis?",
+  "options": {
+   "A": "Scleroderma renal crisis",
+   "B": "Nephrogenic systemic fibrosis",
+   "C": "Eosinophilic fasciitis",
+   "D": "Cellulitis"
+  },
+  "correct": "B",
+  "explanation": "Nephrogenic systemic fibrosis follows gadolinium exposure in advanced kidney disease (eGFR under 30), particularly with older linear agents."
+ }
+]

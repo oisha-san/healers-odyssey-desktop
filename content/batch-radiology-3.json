@@ -1,0 +1,626 @@
+[
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Disc Herniation & Nerve Root Compression Levels",
+  "q": "A 45-year-old man has low back pain radiating down the posterior thigh and lateral calf to the dorsum of the foot, with weakness of great toe dorsiflexion. MRI shows a right paracentral L4-L5 disc extrusion. Which nerve root is most likely compressed?",
+  "options": {
+   "A": "L4",
+   "B": "L5",
+   "C": "S1",
+   "D": "S2"
+  },
+  "correct": "B",
+  "explanation": "A paracentral (posterolateral) herniation at L4-L5 compresses the traversing root, which is L5; this causes weak extensor hallucis longus and dorsal foot sensory loss. L4 is the exiting root and is affected by a far lateral herniation."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Disc Herniation & Nerve Root Compression Levels",
+  "q": "A 38-year-old woman has sciatica with diminished Achilles reflex, weak plantarflexion, and numbness of the lateral foot. Which MRI finding best explains her presentation?",
+  "options": {
+   "A": "Posterolateral disc herniation at L5-S1",
+   "B": "Posterolateral disc herniation at L3-L4",
+   "C": "Central disc herniation at L2-L3",
+   "D": "Far lateral disc herniation at L4-L5"
+  },
+  "correct": "A",
+  "explanation": "Loss of the Achilles reflex and plantarflexion weakness indicate S1 root compression, which is the traversing root at L5-S1. L3-L4 involvement would reduce the patellar reflex (L4)."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Disc Herniation & Nerve Root Compression Levels",
+  "q": "A 50-year-old man has acute low back pain, bilateral leg weakness, urinary retention, and perineal numbness. What is the most appropriate next step?",
+  "options": {
+   "A": "NSAIDs and physical therapy for 6 weeks",
+   "B": "Lumbar spine plain radiographs only",
+   "C": "Emergent MRI of the lumbar spine",
+   "D": "Electromyography and nerve conduction studies"
+  },
+  "correct": "C",
+  "explanation": "This is suspected cauda equina syndrome, a surgical emergency requiring emergent MRI and decompression. Conservative therapy or electrodiagnostic testing would delay treatment."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Spinal Stenosis, Cord Compression & Myelopathy",
+  "q": "A 68-year-old man has bilateral buttock and leg pain when walking that is relieved by sitting or leaning forward over a shopping cart. Pedal pulses are normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Peripheral arterial disease",
+   "B": "Acute L5-S1 disc herniation",
+   "C": "Abdominal aortic aneurysm",
+   "D": "Lumbar spinal stenosis"
+  },
+  "correct": "D",
+  "explanation": "Neurogenic claudication relieved by flexion with intact pulses indicates lumbar spinal stenosis; MRI shows canal narrowing from facet and ligamentum flavum hypertrophy. Vascular claudication is relieved by standing rest, not by position change."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Spinal Stenosis, Cord Compression & Myelopathy",
+  "q": "A 62-year-old man has progressive clumsy hands, unsteady gait, hyperreflexia, and a positive Hoffmann sign. MRI shows C5-C6 canal narrowing with T2 hyperintensity in the cord. What is the most appropriate management?",
+  "options": {
+   "A": "Intravenous methylprednisolone",
+   "B": "Surgical decompression",
+   "C": "Cervical collar and observation alone",
+   "D": "Interferon beta"
+  },
+  "correct": "B",
+  "explanation": "Degenerative cervical myelopathy with progressive deficits and cord signal change warrants surgical decompression. Steroids and interferon are used for demyelinating disease, not compressive myelopathy."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Spinal Stenosis, Cord Compression & Myelopathy",
+  "q": "A 66-year-old man with known prostate cancer has back pain, new bilateral leg weakness, and a T8 sensory level. Which imaging study is most appropriate urgently?",
+  "options": {
+   "A": "Plain radiographs of the thoracic spine",
+   "B": "Technetium bone scan",
+   "C": "MRI of the entire spine with contrast",
+   "D": "Ultrasound of the paraspinal region"
+  },
+  "correct": "C",
+  "explanation": "Suspected metastatic epidural cord compression requires emergent whole-spine MRI because noncontiguous lesions are common. Radiographs and bone scan do not show the cord or epidural disease."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Vertebral Fractures, Spondylolisthesis & Tumors",
+  "q": "A 16-year-old gymnast has low back pain that worsens with extension. Oblique radiographs show a break in the neck of the 'Scottie dog.' Where is the defect located?",
+  "options": {
+   "A": "Pedicle",
+   "B": "Transverse process",
+   "C": "Spinous process",
+   "D": "Pars interarticularis"
+  },
+  "correct": "D",
+  "explanation": "The Scottie dog neck represents the pars interarticularis; a defect is spondylolysis and can lead to anterolisthesis, most often of L5 on S1. The pedicle forms the dog's eye."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Vertebral Fractures, Spondylolisthesis & Tumors",
+  "q": "A 72-year-old woman has a T12 vertebral fracture on MRI. Which finding most strongly suggests a pathologic (malignant) rather than osteoporotic fracture?",
+  "options": {
+   "A": "Convex posterior vertebral cortex with pedicle involvement and epidural soft tissue mass",
+   "B": "Linear T1-hypointense band parallel to the endplate",
+   "C": "Preserved fatty marrow signal elsewhere in the vertebral body",
+   "D": "Fluid signal within the fractured vertebral cleft"
+  },
+  "correct": "A",
+  "explanation": "Posterior cortex bulging, pedicle or posterior element involvement, and epidural mass suggest tumor. The other findings favor a benign osteoporotic fracture."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Vertebral Fractures, Spondylolisthesis & Tumors",
+  "q": "A 22-year-old man has night back pain relieved by NSAIDs and a painful scoliosis. CT shows a 1 cm lucent nidus with surrounding sclerosis in the posterior elements. What is the most likely diagnosis?",
+  "options": {
+   "A": "Osteoblastoma",
+   "B": "Osteoid osteoma",
+   "C": "Ewing sarcoma",
+   "D": "Osteosarcoma"
+  },
+  "correct": "B",
+  "explanation": "A small nidus (<1.5 cm) with NSAID-responsive night pain is osteoid osteoma. Osteoblastoma is larger (>2 cm) and less responsive to NSAIDs."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Spinal Cord Lesions — MS, Transverse Myelitis",
+  "q": "A 28-year-old woman with prior optic neuritis presents with new leg numbness. Which brain MRI finding is most characteristic of her likely diagnosis?",
+  "options": {
+   "A": "Symmetric diffuse subcortical white matter hyperintensity with sparing of U-fibers",
+   "B": "Multiple ring-enhancing lesions at the gray-white junction",
+   "C": "Ovoid periventricular T2/FLAIR lesions perpendicular to the ventricles",
+   "D": "Bilateral basal ganglia lacunar infarcts"
+  },
+  "correct": "C",
+  "explanation": "Dawson fingers, ovoid periventricular lesions oriented perpendicular to the ventricles, are classic for multiple sclerosis. Ring-enhancing lesions suggest abscess or toxoplasmosis."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Spinal Cord Lesions — MS, Transverse Myelitis",
+  "q": "A 31-year-old woman has bilateral severe optic neuritis, intractable hiccups and vomiting, and spastic paraparesis. MRI shows a T2-hyperintense cord lesion spanning 5 vertebral segments. Which antibody is most likely positive?",
+  "options": {
+   "A": "Anti-aquaporin-4 IgG",
+   "B": "Anti-NMDA receptor antibody",
+   "C": "Anti-Hu antibody",
+   "D": "Anti-acetylcholine receptor antibody"
+  },
+  "correct": "A",
+  "explanation": "Longitudinally extensive transverse myelitis with optic neuritis and area postrema syndrome indicates neuromyelitis optica spectrum disorder, associated with AQP4-IgG. Anti-NMDAR causes encephalitis."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Spine: Spinal Cord Lesions — MS, Transverse Myelitis",
+  "q": "A 30-year-old man has acute bilateral leg weakness, a T6 sensory level, and urinary retention over 2 days. MRI shows a T2-hyperintense enhancing thoracic cord lesion with no compression. What is the most appropriate initial treatment?",
+  "options": {
+   "A": "Intravenous alteplase",
+   "B": "Intravenous methylprednisolone",
+   "C": "Interferon beta-1a",
+   "D": "Emergent surgical decompression"
+  },
+  "correct": "B",
+  "explanation": "Acute transverse myelitis is treated first with high-dose IV corticosteroids (plasma exchange if refractory). Surgery is for compressive lesions, and interferon is for long-term MS therapy."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Musculoskeletal: Ligament & Tendon Tears (ACL, Rotator Cuff)",
+  "q": "A 22-year-old soccer player felt a pop and had immediate knee swelling after a pivoting injury; Lachman test is positive. Which MRI finding is classically associated with the injury?",
+  "options": {
+   "A": "Bone marrow edema in the medial femoral condyle and anterior tibia",
+   "B": "Isolated patellar tendon thickening",
+   "C": "Bone marrow edema in the lateral femoral condyle and posterolateral tibial plateau",
+   "D": "Edema at the tibial tubercle only"
+  },
+  "correct": "C",
+  "explanation": "Pivot-shift ACL tears produce kissing contusions of the lateral femoral condyle and posterolateral tibial plateau. Medial or anterior patterns do not fit this mechanism."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Musculoskeletal: Ligament & Tendon Tears (ACL, Rotator Cuff)",
+  "q": "A 58-year-old house painter has shoulder pain with overhead activity, a painful arc, and weakness on the empty can test. MRI shows a full-thickness tear. Which tendon is most commonly involved?",
+  "options": {
+   "A": "Supraspinatus",
+   "B": "Infraspinatus",
+   "C": "Subscapularis",
+   "D": "Teres minor"
+  },
+  "correct": "A",
+  "explanation": "The supraspinatus is the most frequently torn rotator cuff tendon because of impingement under the acromion. The subscapularis is least often torn."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Musculoskeletal: Ligament & Tendon Tears (ACL, Rotator Cuff)",
+  "q": "A 24-year-old man has knee instability and posterior sag after his flexed knee struck a car dashboard. MRI is ordered. Which structure is most likely torn?",
+  "options": {
+   "A": "Anterior cruciate ligament",
+   "B": "Medial collateral ligament",
+   "C": "Lateral collateral ligament",
+   "D": "Posterior cruciate ligament"
+  },
+  "correct": "D",
+  "explanation": "A posteriorly directed force on the proximal tibia in a flexed knee (dashboard injury) tears the PCL. ACL injury results from pivoting or hyperextension; the MCL from valgus stress."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Musculoskeletal: Cartilage Injury & Bone Marrow Edema",
+  "q": "A 19-year-old military recruit has forefoot pain after marching. Radiographs are normal. Which is the best next imaging study?",
+  "options": {
+   "A": "MRI of the foot",
+   "B": "Repeat radiograph the same day",
+   "C": "Ultrasound of the plantar fascia",
+   "D": "Plain film with weight bearing only"
+  },
+  "correct": "A",
+  "explanation": "MRI is highly sensitive and specific for stress fractures, showing marrow edema and a linear low-signal fracture line, often when radiographs are normal. Early radiographs commonly miss them."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Musculoskeletal: Cartilage Injury & Bone Marrow Edema",
+  "q": "A 38-year-old man on long-term prednisone has groin pain; radiographs are normal. Which MRI sign is characteristic of his likely condition?",
+  "options": {
+   "A": "Codman triangle",
+   "B": "Double-line sign on T2-weighted images",
+   "C": "Onion-skin periosteal reaction",
+   "D": "Soap-bubble lesion"
+  },
+  "correct": "B",
+  "explanation": "The double-line sign (hyperintense inner rim next to hypointense sclerotic outer rim) is characteristic of avascular necrosis of the femoral head. The other findings are features of bone tumors."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Musculoskeletal: Cartilage Injury & Bone Marrow Edema",
+  "q": "A 14-year-old athlete has medial knee pain. MRI shows an osteochondritis dissecans lesion of the medial femoral condyle. Which finding indicates an unstable fragment?",
+  "options": {
+   "A": "Intact overlying articular cartilage with no underlying signal change",
+   "B": "Marrow edema without a margin",
+   "C": "T2 fluid-signal line beneath the fragment",
+   "D": "Small lesion in a skeletally immature patient"
+  },
+  "correct": "C",
+  "explanation": "High T2 signal (fluid) deep to the fragment indicates synovial fluid tracking behind it, meaning instability. Intact cartilage without an underlying fluid line indicates a stable lesion."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Pelvis: Prostate, Endometrial & Cervical Cancer Staging",
+  "q": "A 65-year-old man has a PSA of 9 ng/mL, and multiparametric MRI is performed. Which sequence is dominant for assigning PI-RADS scores to peripheral zone lesions?",
+  "options": {
+   "A": "Diffusion-weighted imaging",
+   "B": "T2-weighted imaging",
+   "C": "Dynamic contrast enhancement",
+   "D": "MR spectroscopy"
+  },
+  "correct": "A",
+  "explanation": "In PI-RADS v2.1, DWI/ADC is dominant for the peripheral zone and T2-weighted imaging for the transition zone. DCE only serves as a tiebreaker for equivocal peripheral zone lesions."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Pelvis: Prostate, Endometrial & Cervical Cancer Staging",
+  "q": "A 62-year-old woman with postmenopausal bleeding has endometrial cancer confined to the uterus invading 70% of the myometrium on MRI. What is the FIGO stage?",
+  "options": {
+   "A": "IA",
+   "B": "IB",
+   "C": "II",
+   "D": "IIIA"
+  },
+  "correct": "B",
+  "explanation": "Stage IA is invasion of less than half of the myometrium and IB is half or more. Stage II requires cervical stromal invasion; IIIA involves serosa or adnexa."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "MRI Pelvis: Prostate, Endometrial & Cervical Cancer Staging",
+  "q": "A 40-year-old woman has biopsy-proven cervical cancer. Which MRI finding indicates absence of parametrial invasion?",
+  "options": {
+   "A": "Intact hypointense cervical stromal ring on T2-weighted images",
+   "B": "Disruption of the stromal ring with irregular tumor margin",
+   "C": "Tumor extending to the lower third of the vagina",
+   "D": "Ureteral obstruction with hydronephrosis"
+  },
+  "correct": "A",
+  "explanation": "An intact low-signal stromal ring has a high negative predictive value for parametrial invasion, supporting a surgical tumor stage. Ring disruption suggests stage IIB; lower vagina or hydronephrosis indicate stage III."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Ultrasound Physics: B-mode, Doppler & Artifacts",
+  "q": "During color Doppler of the carotid artery, the display shows a mosaic of reversed colors in a high-velocity jet. Which adjustment best corrects this artifact?",
+  "options": {
+   "A": "Decrease the pulse repetition frequency",
+   "B": "Increase the pulse repetition frequency (velocity scale)",
+   "C": "Increase the color gain",
+   "D": "Decrease the Doppler angle toward 90 degrees"
+  },
+  "correct": "B",
+  "explanation": "Aliasing occurs when velocities exceed the Nyquist limit (half the PRF), so raising the PRF corrects it. Lowering PRF worsens aliasing, and gain does not alter the Nyquist limit."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Ultrasound Physics: B-mode, Doppler & Artifacts",
+  "q": "Ultrasound of a simple renal cyst shows an anechoic lesion with increased brightness of the tissue deep to it. What is this artifact?",
+  "options": {
+   "A": "Posterior acoustic shadowing",
+   "B": "Reverberation",
+   "C": "Posterior acoustic enhancement",
+   "D": "Mirror image"
+  },
+  "correct": "C",
+  "explanation": "Fluid attenuates sound less than adjacent tissue, so tissue behind a cyst appears brighter. Shadowing occurs behind strong reflectors such as stones."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Ultrasound Physics: B-mode, Doppler & Artifacts",
+  "q": "Which transducer is best for evaluating the thyroid gland, a superficial structure requiring high spatial resolution?",
+  "options": {
+   "A": "Low-frequency curvilinear transducer",
+   "B": "Low-frequency phased array transducer",
+   "C": "Endocavitary low-frequency transducer",
+   "D": "High-frequency linear array transducer"
+  },
+  "correct": "D",
+  "explanation": "Higher frequencies give better axial resolution but less penetration, so they suit superficial structures; linear arrays give a wide near field. Low frequencies are used for deep abdominal imaging."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Abdominal Ultrasound: Gallstones, Cholecystitis & CBD Dilation",
+  "q": "A 45-year-old woman has RUQ pain, fever, and a positive Murphy sign. Ultrasound shows gallstones but is equivocal for cholecystitis. Which next test is most appropriate?",
+  "options": {
+   "A": "HIDA scan",
+   "B": "Abdominal plain radiograph",
+   "C": "Oral cholecystography",
+   "D": "Repeat ultrasound in 6 weeks"
+  },
+  "correct": "A",
+  "explanation": "A HIDA scan with nonvisualization of the gallbladder confirms cystic duct obstruction and has the highest accuracy for acute cholecystitis. Plain film and oral cholecystography are not used."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Abdominal Ultrasound: Gallstones, Cholecystitis & CBD Dilation",
+  "q": "A 62-year-old man has painless jaundice, weight loss, and a palpable nontender gallbladder. Ultrasound shows dilated intra- and extrahepatic ducts and a distended gallbladder. What is the most likely diagnosis?",
+  "options": {
+   "A": "Choledocholithiasis",
+   "B": "Acute cholecystitis",
+   "C": "Pancreatic head adenocarcinoma",
+   "D": "Primary sclerosing cholangitis"
+  },
+  "correct": "C",
+  "explanation": "Courvoisier sign (painless jaundice with distended gallbladder) suggests malignant distal biliary obstruction, typically pancreatic head cancer. Stones usually cause painful obstruction and a fibrotic, non-distensible gallbladder."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Abdominal Ultrasound: Gallstones, Cholecystitis & CBD Dilation",
+  "q": "A 52-year-old woman has RUQ pain, bilirubin 4 mg/dL, and ultrasound showing gallstones and a 10 mm common bile duct containing a stone. What is the best next step?",
+  "options": {
+   "A": "HIDA scan",
+   "B": "Observation with serial liver tests",
+   "C": "Cholecystectomy without biliary evaluation",
+   "D": "ERCP with stone extraction"
+  },
+  "correct": "D",
+  "explanation": "A visualized CBD stone with jaundice is high risk for choledocholithiasis and warrants ERCP, which is both diagnostic and therapeutic. HIDA does not evaluate CBD stones."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Abdominal Ultrasound: Liver, Spleen & Kidney Pathology",
+  "q": "A 45-year-old obese woman has elevated ALT and no alcohol use. Which ultrasound finding supports hepatic steatosis?",
+  "options": {
+   "A": "Nodular liver contour with coarse echotexture",
+   "B": "Diffusely increased liver echogenicity relative to the renal cortex",
+   "C": "Multiple anechoic thin-walled lesions",
+   "D": "Hypoechoic liver relative to the renal cortex"
+  },
+  "correct": "B",
+  "explanation": "Fatty liver appears diffusely bright (hyperechoic) compared with the renal cortex, with possible poor visualization of deep structures. Nodular contour with coarse texture suggests cirrhosis."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Abdominal Ultrasound: Liver, Spleen & Kidney Pathology",
+  "q": "A 58-year-old man with cirrhosis has splenomegaly and ascites. Which Doppler finding is most specific for portal hypertension?",
+  "options": {
+   "A": "Hepatofugal (reversed) flow in the portal vein",
+   "B": "Hepatopetal flow in the portal vein",
+   "C": "Triphasic hepatic vein waveform",
+   "D": "Portal vein diameter of 10 mm"
+  },
+  "correct": "A",
+  "explanation": "Reversed portal flow reflects severe portal hypertension. Hepatopetal flow, a triphasic hepatic vein waveform, and a portal vein under 13 mm are normal."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Abdominal Ultrasound: Liver, Spleen & Kidney Pathology",
+  "q": "A 35-year-old woman with tuberous sclerosis has bilateral renal masses that are markedly hyperechoic on ultrasound. What is the most likely diagnosis?",
+  "options": {
+   "A": "Renal cell carcinoma",
+   "B": "Oncocytoma",
+   "C": "Angiomyolipoma",
+   "D": "Simple renal cyst"
+  },
+  "correct": "C",
+  "explanation": "Fat-containing hyperechoic renal masses in tuberous sclerosis are angiomyolipomas (fat, vessels, smooth muscle); large lesions risk hemorrhage. Simple cysts are anechoic, and RCC is usually heterogeneous."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Renal Ultrasound: Hydronephrosis & Renal Cysts",
+  "q": "A 30-year-old man has colicky flank pain and hematuria. Ultrasound shows moderate hydronephrosis without a visible stone. Which study is most sensitive for detecting the stone?",
+  "options": {
+   "A": "Noncontrast CT of the abdomen and pelvis",
+   "B": "Plain abdominal radiograph",
+   "C": "IV pyelography",
+   "D": "Doppler ultrasound of the renal arteries"
+  },
+  "correct": "A",
+  "explanation": "Noncontrast CT has the highest sensitivity and specificity for ureteral stones. Ultrasound can miss ureteral calculi, and radiographs miss radiolucent stones."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Renal Ultrasound: Hydronephrosis & Renal Cysts",
+  "q": "A 74-year-old man has weak stream, a palpable suprapubic mass, and creatinine 2.8 mg/dL. Ultrasound shows bilateral hydronephrosis and a distended bladder. What is the most likely cause?",
+  "options": {
+   "A": "Bilateral renal artery stenosis",
+   "B": "Benign prostatic hyperplasia",
+   "C": "Retroperitoneal fibrosis",
+   "D": "Bilateral renal stones"
+  },
+  "correct": "B",
+  "explanation": "Bilateral hydronephrosis with a distended bladder indicates bladder outlet obstruction, commonly from BPH. Bilateral ureteral stones are far less common."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Renal Ultrasound: Hydronephrosis & Renal Cysts",
+  "q": "A 50-year-old man has an incidental 3 cm renal lesion on ultrasound that is anechoic with a thin imperceptible wall and posterior enhancement. What is the best management?",
+  "options": {
+   "A": "Percutaneous biopsy",
+   "B": "Partial nephrectomy",
+   "C": "No further imaging or intervention",
+   "D": "MRI every 6 months"
+  },
+  "correct": "C",
+  "explanation": "This is a simple cyst (Bosniak I), a benign finding that needs no follow-up. Biopsy or surgery is reserved for complex or solid lesions."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Pelvic Ultrasound: Uterine, Ovarian & First Trimester OB",
+  "q": "A 28-year-old woman has 6 weeks of amenorrhea, pelvic pain, and hCG of 4,000 mIU/mL. Transvaginal ultrasound shows an empty uterus and a 2 cm adnexal mass with peripheral vascularity. What is the most likely diagnosis?",
+  "options": {
+   "A": "Early intrauterine pregnancy",
+   "B": "Complete mole",
+   "C": "Hemorrhagic corpus luteum",
+   "D": "Ectopic pregnancy"
+  },
+  "correct": "D",
+  "explanation": "An hCG above the discriminatory zone with no intrauterine gestation and an adnexal ring-like mass indicates ectopic pregnancy. A normal early pregnancy would show a gestational sac."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Pelvic Ultrasound: Uterine, Ovarian & First Trimester OB",
+  "q": "A 22-year-old woman has sudden severe right pelvic pain with vomiting. Ultrasound shows a 6 cm enlarged right ovary with peripheral follicles and absent venous flow on Doppler. What is the next step?",
+  "options": {
+   "A": "Laparoscopy with detorsion",
+   "B": "Oral contraceptive therapy",
+   "C": "Methotrexate",
+   "D": "Repeat ultrasound in 6 weeks"
+  },
+  "correct": "A",
+  "explanation": "Suspected ovarian torsion is a surgical emergency needing laparoscopic detorsion to preserve the ovary. Doppler flow may be normal in torsion, so clinical suspicion drives action."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Pelvic Ultrasound: Uterine, Ovarian & First Trimester OB",
+  "q": "A 24-year-old woman has vaginal bleeding, hyperemesis, and uterine size larger than dates; ultrasound shows a 'snowstorm' pattern with no fetus. What is the most likely karyotype?",
+  "options": {
+   "A": "46,XX of entirely paternal origin",
+   "B": "69,XXY",
+   "C": "46,XX of maternal and paternal origin",
+   "D": "45,X"
+  },
+  "correct": "A",
+  "explanation": "Complete hydatidiform mole is typically 46,XX from duplication of one sperm genome into an empty egg. Partial moles are triploid (69,XXY) and usually have fetal tissue."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "FAST Exam (Point-of-Care): Free Fluid in Trauma",
+  "q": "A 30-year-old man in a motor vehicle collision is hypotensive despite fluids. FAST shows free fluid in the hepatorenal space. What is the next step?",
+  "options": {
+   "A": "CT scan of the abdomen",
+   "B": "Emergent exploratory laparotomy",
+   "C": "Diagnostic peritoneal lavage",
+   "D": "Observation with serial exams"
+  },
+  "correct": "B",
+  "explanation": "A positive FAST in an unstable blunt trauma patient mandates immediate laparotomy. CT is reserved for hemodynamically stable patients."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "FAST Exam (Point-of-Care): Free Fluid in Trauma",
+  "q": "In a supine trauma patient, which location is the most common site for free intraperitoneal fluid detected by FAST?",
+  "options": {
+   "A": "Hepatorenal space (Morison pouch)",
+   "B": "Splenorenal space",
+   "C": "Lesser sac",
+   "D": "Retroperitoneum"
+  },
+  "correct": "A",
+  "explanation": "Morison pouch is the most dependent RUQ space in the supine position and the most common site of detectable free fluid. The retroperitoneum is not evaluated by FAST."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "FAST Exam (Point-of-Care): Free Fluid in Trauma",
+  "q": "On extended FAST of a trauma patient with chest pain and dyspnea, which finding is most specific for pneumothorax?",
+  "options": {
+   "A": "Absent lung sliding",
+   "B": "B-lines",
+   "C": "Lung point",
+   "D": "A-lines"
+  },
+  "correct": "C",
+  "explanation": "The lung point, where sliding lung meets non-sliding lung, is specific for pneumothorax. Absent sliding is sensitive but occurs with mainstem intubation, and B-lines argue against pneumothorax."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Thyroid & Neck Ultrasound: TIRADS Classification",
+  "q": "Which thyroid nodule is most suspicious for malignancy on ultrasound?",
+  "options": {
+   "A": "Solid hypoechoic taller-than-wide nodule with punctate echogenic foci",
+   "B": "Spongiform nodule with multiple tiny cystic spaces",
+   "C": "Purely cystic nodule with comet-tail artifacts",
+   "D": "Isoechoic nodule with smooth margins and a thin halo"
+  },
+  "correct": "A",
+  "explanation": "Solid composition, marked hypoechogenicity, taller-than-wide shape, and punctate echogenic foci (microcalcifications) carry high TI-RADS points. Spongiform and cystic comet-tail nodules are benign."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Thyroid & Neck Ultrasound: TIRADS Classification",
+  "q": "A 45-year-old euthyroid woman has an incidental 1.8 cm nodule classified TR4 (moderately suspicious) by ACR TI-RADS. What is the next step?",
+  "options": {
+   "A": "Fine-needle aspiration",
+   "B": "Radioactive iodine ablation",
+   "C": "Follow-up ultrasound in 1 year",
+   "D": "Total thyroidectomy"
+  },
+  "correct": "A",
+  "explanation": "Under ACR TI-RADS, TR4 nodules of 1.5 cm or more undergo FNA. Surgery or radioiodine is not indicated before cytology."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Thyroid & Neck Ultrasound: TIRADS Classification",
+  "q": "A patient with papillary thyroid carcinoma has a lateral neck node. Which ultrasound feature most suggests metastasis?",
+  "options": {
+   "A": "Cystic change with punctate calcifications",
+   "B": "Oval shape with echogenic fatty hilum",
+   "C": "Short-axis diameter of 4 mm with preserved hilum",
+   "D": "Hilar vascularity with uniform cortex"
+  },
+  "correct": "A",
+  "explanation": "Cystic change, microcalcifications, round shape, and loss of the fatty hilum suggest metastatic papillary carcinoma. An oval node with echogenic hilum is reactive."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Breast Ultrasound: ACR BI-RADS Classification",
+  "q": "A 55-year-old woman has a solid hypoechoic breast mass that is taller than wide with spiculated margins and posterior shadowing. What is the most appropriate BI-RADS category?",
+  "options": {
+   "A": "BI-RADS 5",
+   "B": "BI-RADS 2",
+   "C": "BI-RADS 3",
+   "D": "BI-RADS 4A"
+  },
+  "correct": "A",
+  "explanation": "A mass with these features is highly suggestive of malignancy (BI-RADS 5, 95% or greater) and needs tissue diagnosis. Lower categories imply benign or low-suspicion findings."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Breast Ultrasound: ACR BI-RADS Classification",
+  "q": "A 38-year-old woman has a palpable breast lump. Ultrasound shows an oval, anechoic, circumscribed lesion with posterior enhancement. What is the best management?",
+  "options": {
+   "A": "Routine screening, as this is a benign simple cyst",
+   "B": "Core needle biopsy",
+   "C": "Excisional biopsy",
+   "D": "Short-interval ultrasound at 6 months"
+  },
+  "correct": "A",
+  "explanation": "A simple cyst is BI-RADS 2 (benign) and requires no intervention. Biopsy is reserved for complex or solid suspicious lesions."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Breast Ultrasound: ACR BI-RADS Classification",
+  "q": "A 24-year-old woman has a palpable mass. Ultrasound shows a 1.5 cm oval, circumscribed, hypoechoic solid mass wider than tall, consistent with a fibroadenoma. What is the best management?",
+  "options": {
+   "A": "Short-interval follow-up ultrasound in 6 months",
+   "B": "Immediate wide excision",
+   "C": "Mastectomy",
+   "D": "Routine follow-up in 5 years"
+  },
+  "correct": "A",
+  "explanation": "BI-RADS 3 (probably benign, under 2% malignancy risk) is managed with short-interval follow-up at about 6 months. Immediate surgery is not needed."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Vascular Doppler: DVT, Carotid Stenosis & Renal Artery Stenosis",
+  "q": "A 55-year-old woman has a swollen left calf after surgery. Which duplex ultrasound finding is most reliable for diagnosing DVT?",
+  "options": {
+   "A": "Failure of the vein to compress with probe pressure",
+   "B": "Increased venous flow velocity",
+   "C": "Visible venous valves",
+   "D": "Phasic variation with respiration"
+  },
+  "correct": "A",
+  "explanation": "Noncompressibility of the vein is the most sensitive and specific sign of acute DVT, often with echogenic intraluminal thrombus. Phasic flow is normal."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Vascular Doppler: DVT, Carotid Stenosis & Renal Artery Stenosis",
+  "q": "A 68-year-old man had amaurosis fugax of the right eye. Duplex shows a right ICA peak systolic velocity of 280 cm/s. What is the most appropriate management?",
+  "options": {
+   "A": "Carotid endarterectomy",
+   "B": "Observation with repeat duplex in 1 year",
+   "C": "Warfarin anticoagulation",
+   "D": "Medical therapy alone with no revascularization"
+  },
+  "correct": "A",
+  "explanation": "A PSV above 230 cm/s indicates stenosis of 70% or more; symptomatic stenosis of 70 to 99% is treated with endarterectomy in addition to medical therapy. Observation would be appropriate only for asymptomatic, mild disease."
+ },
+ {
+  "specialty": "Radiology",
+  "topic": "Vascular Doppler: DVT, Carotid Stenosis & Renal Artery Stenosis",
+  "q": "A 28-year-old woman has refractory hypertension and a 'string of beads' renal artery on angiography. Which Doppler finding distal to a hemodynamically significant stenosis is expected?",
+  "options": {
+   "A": "Tardus-parvus waveform in intrarenal arteries",
+   "B": "Sharp systolic upstroke with high amplitude",
+   "C": "Reversed diastolic flow in the renal artery",
+   "D": "Triphasic waveform with early systolic peak"
+  },
+  "correct": "A",
+  "explanation": "Distal to a significant renal artery stenosis, waveforms show a delayed, blunted systolic upstroke (tardus-parvus). Fibromuscular dysplasia is the cause in young women."
+ }
+]

@@ -1,0 +1,756 @@
+[
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hydrocephalus: Communicating vs Non-communicating",
+  "q": "A 3-month-old boy has rapidly increasing head circumference, a bulging anterior fontanelle, and sunsetting eyes. Ultrasound shows dilated lateral and third ventricles with a normal-sized fourth ventricle. What is the most likely site of obstruction?",
+  "options": {
+   "A": "Foramina of Luschka and Magendie",
+   "B": "Cerebral aqueduct",
+   "C": "Arachnoid granulations",
+   "D": "Foramen of Monro bilaterally"
+  },
+  "correct": "B",
+  "explanation": "Dilated lateral and third ventricles with a normal fourth ventricle indicate obstruction at the aqueduct of Sylvius (aqueductal stenosis). Foramina of Luschka/Magendie obstruction (Dandy-Walker) dilates the fourth ventricle too."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hydrocephalus: Communicating vs Non-communicating",
+  "q": "A 6-week-old former 28-week preterm infant who had a grade IV intraventricular hemorrhage develops a bulging fontanelle and rapid head growth. Imaging shows enlarged ventricles of all four chambers. Which mechanism best explains this hydrocephalus?",
+  "options": {
+   "A": "Overproduction of CSF by choroid plexus",
+   "B": "Impaired CSF absorption at the arachnoid villi due to scarring",
+   "C": "Obstruction at the foramen of Monro",
+   "D": "Compression of the aqueduct by a tumor"
+  },
+  "correct": "B",
+  "explanation": "Post-hemorrhagic hydrocephalus is typically communicating: blood products cause arachnoid scarring and impaired CSF reabsorption. All ventricles dilate because there is no intraventricular obstruction."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hydrocephalus: Communicating vs Non-communicating",
+  "q": "A 4-month-old with symptomatic progressive hydrocephalus from aqueductal stenosis requires definitive treatment. Which is the most appropriate management?",
+  "options": {
+   "A": "Serial lumbar punctures",
+   "B": "Acetazolamide long term",
+   "C": "Ventriculoperitoneal shunt or endoscopic third ventriculostomy",
+   "D": "Lumboperitoneal shunt"
+  },
+  "correct": "C",
+  "explanation": "Non-communicating hydrocephalus is treated surgically with a VP shunt or ETV. Lumbar puncture and lumboperitoneal shunt are unsafe/ineffective when there is an obstruction within the ventricular system."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Spina Bifida: Myelomeningocele & Associated Conditions",
+  "q": "A newborn has a lumbosacral sac containing neural tissue, lower limb weakness, and a patulous anus. Maternal screening would most likely have shown which finding?",
+  "options": {
+   "A": "Low maternal serum AFP",
+   "B": "Elevated maternal serum AFP",
+   "C": "Elevated hCG with low estriol",
+   "D": "Low inhibin A"
+  },
+  "correct": "B",
+  "explanation": "Open neural tube defects leak AFP into amniotic fluid and maternal serum, raising AFP. Low AFP suggests Down syndrome."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Spina Bifida: Myelomeningocele & Associated Conditions",
+  "q": "A 2-week-old after repair of a lumbar myelomeningocele develops increasing head circumference and apnea. MRI shows cerebellar tonsillar herniation through the foramen magnum. Which condition is this?",
+  "options": {
+   "A": "Dandy-Walker malformation",
+   "B": "Chiari II malformation",
+   "C": "Chiari I malformation",
+   "D": "Arachnoid cyst"
+  },
+  "correct": "B",
+  "explanation": "Chiari II (herniation of cerebellar vermis and tonsils, brainstem displacement) is nearly universal with myelomeningocele and is associated with hydrocephalus. Chiari I is isolated tonsillar descent usually presenting later."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Spina Bifida: Myelomeningocele & Associated Conditions",
+  "q": "Which maternal intervention before conception most reduces the risk of neural tube defects in a woman with no prior affected pregnancy?",
+  "options": {
+   "A": "Vitamin B12 supplementation alone",
+   "B": "Folic acid 0.4 mg daily",
+   "C": "Vitamin A supplementation",
+   "D": "Vitamin D supplementation"
+  },
+  "correct": "B",
+  "explanation": "Folic acid 0.4 mg daily starting at least 1 month before conception reduces neural tube defects (4 mg is used if prior affected child). Excess vitamin A is teratogenic."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Kawasaki Disease: Diagnostic Criteria & IVIG",
+  "q": "A 3-year-old has fever for 6 days, bilateral nonexudative conjunctival injection, strawberry tongue with cracked lips, cervical lymphadenopathy 2 cm, and an erythematous rash with edema of the hands. What is the most appropriate treatment?",
+  "options": {
+   "A": "IV IVIG and aspirin",
+   "B": "Oral penicillin",
+   "C": "Corticosteroids alone",
+   "D": "Infliximab alone"
+  },
+  "correct": "A",
+  "explanation": "This is Kawasaki disease; IVIG 2 g/kg plus aspirin, ideally within 10 days of onset, reduces coronary aneurysm risk. Antibiotics do not help."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Kawasaki Disease: Diagnostic Criteria & IVIG",
+  "q": "What is the most important complication to screen for with echocardiography in a child with Kawasaki disease?",
+  "options": {
+   "A": "Mitral stenosis",
+   "B": "Coronary artery aneurysm",
+   "C": "Aortic coarctation",
+   "D": "Pericardial constriction"
+  },
+  "correct": "B",
+  "explanation": "Coronary artery aneurysms occur in about 25% untreated and are the major cause of morbidity. Echocardiography is done at diagnosis and follow-up."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Henoch-Schönlein Purpura (IgA Vasculitis)",
+  "q": "A 6-year-old develops palpable purpura on the buttocks and legs, colicky abdominal pain, and knee swelling 2 weeks after an upper respiratory infection. Platelet count and coagulation studies are normal. What is the underlying pathology?",
+  "options": {
+   "A": "Antiplatelet antibodies",
+   "B": "IgA immune complex deposition in small vessels",
+   "C": "Factor VIII deficiency",
+   "D": "Medium-vessel necrotizing granulomas"
+  },
+  "correct": "B",
+  "explanation": "IgA vasculitis is a small-vessel leukocytoclastic vasculitis with IgA deposition. Normal platelets exclude ITP."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Henoch-Schönlein Purpura (IgA Vasculitis)",
+  "q": "A child with IgA vasculitis presents with abdominal pain and then currant-jelly stool with a sausage-shaped mass. What complication is most likely?",
+  "options": {
+   "A": "Appendicitis",
+   "B": "Intussusception",
+   "C": "Volvulus",
+   "D": "Pyloric stenosis"
+  },
+  "correct": "B",
+  "explanation": "Bowel wall edema and hemorrhage can lead to ileocolic intussusception, which causes colicky pain and bloody stool. Ultrasound confirms it."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Juvenile Idiopathic Arthritis (JIA): Subtypes & Management",
+  "q": "A 3-year-old girl has asymmetric knee and ankle arthritis for 2 months. ANA is positive and she is at risk for a specific extra-articular complication. Which should be screened for regularly?",
+  "options": {
+   "A": "Chronic anterior uveitis with slit-lamp exam",
+   "B": "Optic neuritis",
+   "C": "Retinoblastoma",
+   "D": "Glaucoma from steroids"
+  },
+  "correct": "A",
+  "explanation": "Oligoarticular ANA-positive JIA carries the highest risk of asymptomatic chronic anterior uveitis, requiring routine slit-lamp screening."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Juvenile Idiopathic Arthritis (JIA): Subtypes & Management",
+  "q": "A 5-year-old has daily spiking fevers for 3 weeks, an evanescent salmon-colored rash with fever peaks, arthritis, hepatosplenomegaly, and high ferritin. Which subtype and complication to watch for?",
+  "options": {
+   "A": "Polyarticular RF-positive JIA; vasculitis",
+   "B": "Systemic JIA; macrophage activation syndrome",
+   "C": "Enthesitis-related arthritis; sacroiliitis",
+   "D": "Psoriatic JIA; dactylitis"
+  },
+  "correct": "B",
+  "explanation": "Quotidian fever, evanescent rash, and organomegaly characterize systemic JIA, which can be complicated by macrophage activation syndrome (low ESR/platelets, very high ferritin)."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Juvenile Idiopathic Arthritis (JIA): Subtypes & Management",
+  "q": "A child with newly diagnosed oligoarticular JIA has persistent knee swelling. What is the initial pharmacologic treatment?",
+  "options": {
+   "A": "NSAIDs with intra-articular corticosteroid injection",
+   "B": "Systemic cyclophosphamide",
+   "C": "Long-term oral prednisone",
+   "D": "Antibiotics for 6 weeks"
+  },
+  "correct": "A",
+  "explanation": "First-line therapy is NSAIDs and intra-articular corticosteroids; methotrexate and biologics are added for refractory or polyarticular disease. Systemic steroids are not first-line."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Systemic Lupus Erythematosus in Children",
+  "q": "A 14-year-old girl has malar rash, arthralgias, oral ulcers, and proteinuria. Which antibody is most specific for SLE?",
+  "options": {
+   "A": "Antinuclear antibody",
+   "B": "Anti-double-stranded DNA",
+   "C": "Antihistone",
+   "D": "Anti-centromere"
+  },
+  "correct": "B",
+  "explanation": "Anti-dsDNA and anti-Smith are specific for SLE; ANA is sensitive but not specific. Antihistone suggests drug-induced lupus."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Systemic Lupus Erythematosus in Children",
+  "q": "A 13-year-old girl with SLE has hematuria, hypertension, edema, and low C3/C4 with rising anti-dsDNA titers. What is the next best step?",
+  "options": {
+   "A": "Renal biopsy",
+   "B": "Observation",
+   "C": "Antibiotics",
+   "D": "Plasma exchange only"
+  },
+  "correct": "A",
+  "explanation": "Lupus nephritis is suspected; renal biopsy defines the class and guides immunosuppression (steroids with mycophenolate or cyclophosphamide)."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Systemic Lupus Erythematosus in Children",
+  "q": "A newborn of a mother with SLE has a heart rate of 55 bpm with a structurally normal heart. Which maternal antibody is responsible?",
+  "options": {
+   "A": "Anti-Smith",
+   "B": "Anti-Ro (SSA)",
+   "C": "Anti-dsDNA",
+   "D": "Anti-RNP"
+  },
+  "correct": "B",
+  "explanation": "Maternal anti-Ro/SSA crosses the placenta and damages the fetal conduction system, causing congenital complete heart block (neonatal lupus)."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Urinary Tract Infection & Vesicoureteral Reflux",
+  "q": "A 9-month-old girl has fever of 39.2 C without a source. How should urine be collected for culture?",
+  "options": {
+   "A": "Bag specimen",
+   "B": "Catheterization or suprapubic aspiration",
+   "C": "Midstream clean catch",
+   "D": "Urine dipstick only"
+  },
+  "correct": "B",
+  "explanation": "In non-toilet-trained children, catheter or suprapubic specimens are needed for culture because bag specimens have high contamination rates."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Urinary Tract Infection & Vesicoureteral Reflux",
+  "q": "A 2-year-old boy after his first febrile UTI has renal ultrasound showing mild hydronephrosis. What is the next best test to evaluate for vesicoureteral reflux?",
+  "options": {
+   "A": "Voiding cystourethrogram",
+   "B": "DMSA scan as the first test",
+   "C": "CT abdomen",
+   "D": "IV pyelogram"
+  },
+  "correct": "A",
+  "explanation": "VCUG is the standard to diagnose and grade VUR when ultrasound is abnormal or after recurrent UTI. DMSA assesses scarring."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Urinary Tract Infection & Vesicoureteral Reflux",
+  "q": "Which organism most commonly causes pediatric UTI?",
+  "options": {
+   "A": "Klebsiella pneumoniae",
+   "B": "Escherichia coli",
+   "C": "Proteus mirabilis",
+   "D": "Staphylococcus saprophyticus"
+  },
+  "correct": "B",
+  "explanation": "E. coli causes about 80% of pediatric UTIs. Proteus is associated with struvite stones."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Nephrotic Syndrome in Children: Minimal Change Disease",
+  "q": "A 4-year-old has periorbital edema, urine protein 4+, serum albumin 1.8 g/dL, and normal creatinine and complement. What is the most likely finding on electron microscopy?",
+  "options": {
+   "A": "Subepithelial humps",
+   "B": "Diffuse effacement of podocyte foot processes",
+   "C": "Splitting of the basement membrane",
+   "D": "Mesangial IgA deposits"
+  },
+  "correct": "B",
+  "explanation": "Minimal change disease shows normal light microscopy with effacement of foot processes on EM."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Nephrotic Syndrome in Children: Minimal Change Disease",
+  "q": "What is the initial treatment for a 5-year-old with first presentation of idiopathic nephrotic syndrome and no atypical features?",
+  "options": {
+   "A": "Renal biopsy before therapy",
+   "B": "Oral prednisolone",
+   "C": "Cyclophosphamide",
+   "D": "Plasmapheresis"
+  },
+  "correct": "B",
+  "explanation": "Most children are steroid-responsive; empiric prednisone is started without biopsy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Nephrotic Syndrome in Children: Minimal Change Disease",
+  "q": "A child with nephrotic syndrome presents with fever and abdominal pain. Peritoneal fluid shows many neutrophils. Which organism is most commonly responsible?",
+  "options": {
+   "A": "Streptococcus pneumoniae",
+   "B": "Pseudomonas aeruginosa",
+   "C": "Candida albicans",
+   "D": "Bacteroides fragilis"
+  },
+  "correct": "A",
+  "explanation": "Nephrotic children have loss of immunoglobulins and complement, predisposing to spontaneous bacterial peritonitis, most commonly from S. pneumoniae."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hemolytic Uremic Syndrome (HUS): E. coli O157:H7",
+  "q": "A 3-year-old with bloody diarrhea 5 days ago is now pale and oliguric. Labs show Hb 7 g/dL, platelets 40,000, schistocytes, and creatinine 2.5 mg/dL. What is the most likely diagnosis?",
+  "options": {
+   "A": "Immune thrombocytopenic purpura",
+   "B": "Hemolytic uremic syndrome",
+   "C": "Disseminated intravascular coagulation",
+   "D": "Henoch-Schönlein purpura"
+  },
+  "correct": "B",
+  "explanation": "The triad of microangiopathic hemolytic anemia, thrombocytopenia, and acute kidney injury after bloody diarrhea indicates STEC-HUS. DIC would have abnormal coagulation tests."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hemolytic Uremic Syndrome (HUS): E. coli O157:H7",
+  "q": "Which toxin mediates the endothelial injury in typical HUS?",
+  "options": {
+   "A": "Shiga toxin",
+   "B": "Cholera toxin",
+   "C": "Heat-labile enterotoxin",
+   "D": "Alpha toxin"
+  },
+  "correct": "A",
+  "explanation": "Shiga toxin from E. coli O157:H7 binds endothelial Gb3 receptors, causing thrombotic microangiopathy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hemolytic Uremic Syndrome (HUS): E. coli O157:H7",
+  "q": "What is the mainstay of management for a child with STEC-HUS?",
+  "options": {
+   "A": "Antibiotics and antimotility agents",
+   "B": "Supportive care with fluids and dialysis if needed",
+   "C": "Platelet transfusion routinely",
+   "D": "High-dose steroids"
+  },
+  "correct": "B",
+  "explanation": "Management is supportive including careful fluids, transfusion as needed, and dialysis. Antibiotics may increase toxin release and antimotility agents worsen outcomes."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Iron Deficiency Anemia in Children",
+  "q": "A 14-month-old drinks 40 oz of cow's milk daily and is pale. Hb 7.8 g/dL, MCV 62 fL, RDW high. What is the most likely diagnosis?",
+  "options": {
+   "A": "Beta-thalassemia trait",
+   "B": "Iron deficiency anemia",
+   "C": "Anemia of chronic disease",
+   "D": "Lead poisoning only"
+  },
+  "correct": "B",
+  "explanation": "Excess cow's milk displaces iron-rich foods and causes microcytic anemia with high RDW."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Iron Deficiency Anemia in Children",
+  "q": "Which laboratory profile is typical of iron deficiency?",
+  "options": {
+   "A": "Low ferritin, high TIBC",
+   "B": "High ferritin, low TIBC",
+   "C": "Normal ferritin, high serum iron",
+   "D": "Low ferritin, low TIBC"
+  },
+  "correct": "A",
+  "explanation": "Iron deficiency shows low ferritin, low iron, and high TIBC. High ferritin and low TIBC suggest chronic disease."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Iron Deficiency Anemia in Children",
+  "q": "What is the best initial treatment for this child?",
+  "options": {
+   "A": "Oral ferrous sulfate 3 mg/kg/day elemental iron and dietary changes",
+   "B": "Blood transfusion",
+   "C": "IV iron dextran",
+   "D": "Vitamin B12 injections"
+  },
+  "correct": "A",
+  "explanation": "Oral iron with dietary correction is first-line; reticulocytosis appears in about 1 week. Transfusion is reserved for severe symptomatic cases."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Sickle Cell Disease: Vaso-Occlusive Crises & Complications",
+  "q": "A 7-year-old with sickle cell disease has fever of 39.5 C. What is the most appropriate management?",
+  "options": {
+   "A": "Oral antipyretic and observation",
+   "B": "Blood cultures and prompt empiric IV ceftriaxone",
+   "C": "Outpatient oral amoxicillin only",
+   "D": "Exchange transfusion"
+  },
+  "correct": "B",
+  "explanation": "Functional asplenia puts these children at risk of sepsis by encapsulated organisms; fever requires urgent evaluation and parenteral antibiotics."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Sickle Cell Disease: Vaso-Occlusive Crises & Complications",
+  "q": "A 10-year-old with sickle cell disease has chest pain, fever, cough, and a new infiltrate. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute chest syndrome",
+   "B": "Pulmonary embolism",
+   "C": "Asthma exacerbation",
+   "D": "Pneumothorax"
+  },
+  "correct": "A",
+  "explanation": "Acute chest syndrome presents with new pulmonary infiltrate plus respiratory symptoms and is a leading cause of death; treat with oxygen, antibiotics, analgesia, and transfusion."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Sickle Cell Disease: Vaso-Occlusive Crises & Complications",
+  "q": "What is the drug that reduces the frequency of pain crises in sickle cell disease by increasing fetal hemoglobin?",
+  "options": {
+   "A": "Hydroxyurea",
+   "B": "Penicillin",
+   "C": "Folic acid",
+   "D": "Deferoxamine"
+  },
+  "correct": "A",
+  "explanation": "Hydroxyurea increases HbF and reduces crises and acute chest syndrome."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Beta-Thalassemia Major & Intermedia",
+  "q": "A 9-month-old of Mediterranean descent has severe anemia, hepatosplenomegaly, and frontal bossing. Hb electrophoresis shows predominantly HbF with absent HbA. What is the diagnosis?",
+  "options": {
+   "A": "Beta-thalassemia major",
+   "B": "Alpha-thalassemia trait",
+   "C": "Iron deficiency",
+   "D": "HbH disease"
+  },
+  "correct": "A",
+  "explanation": "Absent beta chain production produces transfusion-dependent anemia with ineffective erythropoiesis; HbF and HbA2 predominate."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Beta-Thalassemia Major & Intermedia",
+  "q": "A child with beta-thalassemia major on chronic transfusions develops cardiac and endocrine problems. What therapy prevents this?",
+  "options": {
+   "A": "Iron chelation therapy",
+   "B": "Folate only",
+   "C": "Vitamin C",
+   "D": "Splenectomy"
+  },
+  "correct": "A",
+  "explanation": "Chronic transfusions cause iron overload, treated with chelators such as deferasirox or deferoxamine."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Beta-Thalassemia Major & Intermedia",
+  "q": "What would the peripheral smear most likely show in beta-thalassemia major?",
+  "options": {
+   "A": "Hypochromic microcytic cells with target cells and nucleated RBCs",
+   "B": "Macro-ovalocytes",
+   "C": "Spherocytes",
+   "D": "Bite cells"
+  },
+  "correct": "A",
+  "explanation": "Marked hypochromia, microcytosis, target cells, and nucleated RBCs are characteristic."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Immune Thrombocytopenic Purpura (ITP) in Children",
+  "q": "A 4-year-old well-appearing child has petechiae and bruising 2 weeks after a viral illness. Platelets are 12,000/uL; Hb and WBC normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute lymphoblastic leukemia",
+   "B": "Immune thrombocytopenic purpura",
+   "C": "Aplastic anemia",
+   "D": "TTP"
+  },
+  "correct": "B",
+  "explanation": "Isolated thrombocytopenia with a normal rest of the CBC after viral illness is classic pediatric ITP."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Immune Thrombocytopenic Purpura (ITP) in Children",
+  "q": "A child with ITP has platelets 8,000 with mucosal bleeding. What treatment is appropriate?",
+  "options": {
+   "A": "IVIG or corticosteroids",
+   "B": "Platelet transfusion routinely",
+   "C": "Splenectomy immediately",
+   "D": "Antibiotics"
+  },
+  "correct": "A",
+  "explanation": "IVIG, steroids, or anti-D (Rh-positive) raise platelets quickly. Splenectomy is for chronic refractory cases."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Immune Thrombocytopenic Purpura (ITP) in Children",
+  "q": "What is the most feared complication of ITP?",
+  "options": {
+   "A": "Intracranial hemorrhage",
+   "B": "Hemolysis",
+   "C": "Renal failure",
+   "D": "Pulmonary hypertension"
+  },
+  "correct": "A",
+  "explanation": "Intracranial hemorrhage, though rare (<1%), is the most serious complication."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hemophilia A & B: Diagnosis & Factor Replacement",
+  "q": "A 1-year-old boy has recurrent hemarthroses. Labs show prolonged aPTT, normal PT, normal bleeding time. Which test best distinguishes hemophilia A from B?",
+  "options": {
+   "A": "Factor VIII and IX assays",
+   "B": "Platelet function assay",
+   "C": "D-dimer",
+   "D": "Ristocetin cofactor"
+  },
+  "correct": "A",
+  "explanation": "Both have prolonged aPTT; specific factor assays distinguish them."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hemophilia A & B: Diagnosis & Factor Replacement",
+  "q": "What is the inheritance pattern of hemophilia A?",
+  "options": {
+   "A": "Autosomal dominant",
+   "B": "X-linked recessive",
+   "C": "Autosomal recessive",
+   "D": "Mitochondrial"
+  },
+  "correct": "B",
+  "explanation": "Hemophilia A and B are X-linked recessive, affecting mostly males."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hemophilia A & B: Diagnosis & Factor Replacement",
+  "q": "A boy with severe hemophilia A has an acute hemarthrosis. What is the best immediate treatment?",
+  "options": {
+   "A": "Factor VIII concentrate",
+   "B": "Fresh frozen plasma only",
+   "C": "Aspirin",
+   "D": "Vitamin K"
+  },
+  "correct": "A",
+  "explanation": "Prompt factor VIII replacement is needed; desmopressin is used for mild disease. NSAIDs/aspirin should be avoided."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "von Willebrand Disease",
+  "q": "A 15-year-old girl has heavy menses and frequent epistaxis. Labs show prolonged bleeding time, prolonged aPTT, normal PT, and normal platelets. What is the most likely diagnosis?",
+  "options": {
+   "A": "Hemophilia A",
+   "B": "von Willebrand disease",
+   "C": "Glanzmann thrombasthenia",
+   "D": "ITP"
+  },
+  "correct": "B",
+  "explanation": "vWF supports platelet adhesion and carries factor VIII; deficiency gives mucocutaneous bleeding with prolonged bleeding time and aPTT."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "von Willebrand Disease",
+  "q": "Which treatment is appropriate for mild type 1 von Willebrand disease before a minor procedure?",
+  "options": {
+   "A": "Desmopressin",
+   "B": "Platelet transfusion",
+   "C": "Vitamin K",
+   "D": "Warfarin"
+  },
+  "correct": "A",
+  "explanation": "Desmopressin releases stored vWF from endothelium. Type 2B is relatively contraindicated."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "von Willebrand Disease",
+  "q": "What is the inheritance of the most common form of von Willebrand disease?",
+  "options": {
+   "A": "Autosomal dominant",
+   "B": "X-linked recessive",
+   "C": "Autosomal recessive",
+   "D": "X-linked dominant"
+  },
+  "correct": "A",
+  "explanation": "Types 1 and 2 are autosomal dominant."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Acute Lymphoblastic Leukemia (ALL): Most Common Childhood Cancer",
+  "q": "A 4-year-old has pallor, bone pain, fever, and hepatosplenomegaly. CBC shows WBC 80,000 with blasts, Hb 6, platelets 25,000. Flow cytometry is most likely TdT-positive and what else?",
+  "options": {
+   "A": "CD19 and CD10",
+   "B": "MPO positive",
+   "C": "Auer rods",
+   "D": "t(15;17)"
+  },
+  "correct": "A",
+  "explanation": "Pre-B ALL is TdT, CD10, CD19 positive; Auer rods and MPO indicate AML."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Acute Lymphoblastic Leukemia (ALL): Most Common Childhood Cancer",
+  "q": "Which feature carries a favorable prognosis in childhood ALL?",
+  "options": {
+   "A": "Age 1 to 10 years and hyperdiploidy",
+   "B": "Age under 1 year",
+   "C": "t(9;22)",
+   "D": "WBC over 100,000"
+  },
+  "correct": "A",
+  "explanation": "Age 2-10, low WBC, hyperdiploidy, and t(12;21) are favorable; Philadelphia chromosome and infant age are poor."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Acute Lymphoblastic Leukemia (ALL): Most Common Childhood Cancer",
+  "q": "Which site is a sanctuary requiring CNS prophylaxis in ALL?",
+  "options": {
+   "A": "Testes and CNS",
+   "B": "Spleen",
+   "C": "Liver",
+   "D": "Lung"
+  },
+  "correct": "A",
+  "explanation": "CNS and testes are sanctuary sites where chemotherapy penetrates poorly, so intrathecal therapy is given."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Wilms Tumor (Nephroblastoma)",
+  "q": "A 3-year-old has a painless, firm, smooth abdominal mass that does not cross the midline, and hypertension. What is the most likely diagnosis?",
+  "options": {
+   "A": "Neuroblastoma",
+   "B": "Wilms tumor",
+   "C": "Hepatoblastoma",
+   "D": "Hydronephrosis"
+  },
+  "correct": "B",
+  "explanation": "Wilms tumor is an intrarenal mass often with hypertension from renin; neuroblastoma crosses the midline."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Wilms Tumor (Nephroblastoma)",
+  "q": "Which syndrome is associated with WT1 deletion, aniridia, genitourinary anomalies, and intellectual disability?",
+  "options": {
+   "A": "WAGR syndrome",
+   "B": "Beckwith-Wiedemann",
+   "C": "Edwards",
+   "D": "Turner"
+  },
+  "correct": "A",
+  "explanation": "WAGR: Wilms, Aniridia, Genitourinary anomalies, Retardation (11p13 WT1 deletion)."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Wilms Tumor (Nephroblastoma)",
+  "q": "What is the appropriate initial step when Wilms tumor is suspected on imaging?",
+  "options": {
+   "A": "Percutaneous needle biopsy",
+   "B": "Nephrectomy without prior biopsy in resectable cases",
+   "C": "Radiation first",
+   "D": "Observation"
+  },
+  "correct": "B",
+  "explanation": "Biopsy risks tumor spillage and upstaging; resectable cases go to nephrectomy with chemotherapy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neuroblastoma",
+  "q": "An 18-month-old has a firm abdominal mass crossing the midline, periorbital ecchymoses, and opsoclonus-myoclonus. Which lab is expected?",
+  "options": {
+   "A": "Elevated urinary VMA and HVA",
+   "B": "Elevated AFP",
+   "C": "Low renin",
+   "D": "Elevated beta-hCG"
+  },
+  "correct": "A",
+  "explanation": "Neuroblastoma arises from neural crest cells and secretes catecholamines, raising urinary VMA and HVA."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neuroblastoma",
+  "q": "Which genetic finding indicates poor prognosis in neuroblastoma?",
+  "options": {
+   "A": "MYCN amplification",
+   "B": "Hyperdiploidy in an infant",
+   "C": "Age under 12 months",
+   "D": "Stage 4S"
+  },
+  "correct": "A",
+  "explanation": "MYCN amplification is associated with aggressive disease."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Neuroblastoma",
+  "q": "Which is the most common site of origin of neuroblastoma?",
+  "options": {
+   "A": "Adrenal medulla",
+   "B": "Renal cortex",
+   "C": "Liver",
+   "D": "Thymus"
+  },
+  "correct": "A",
+  "explanation": "Adrenal medulla is the most common primary site, followed by sympathetic ganglia."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Retinoblastoma",
+  "q": "A 2-year-old has leukocoria and absent red reflex in one eye. What is the most likely diagnosis?",
+  "options": {
+   "A": "Congenital cataract",
+   "B": "Retinoblastoma",
+   "C": "Coats disease",
+   "D": "Retinopathy of prematurity"
+  },
+  "correct": "B",
+  "explanation": "Leukocoria is the most common presentation of retinoblastoma; ophthalmology evaluation is urgent."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Retinoblastoma",
+  "q": "Which gene is mutated in hereditary retinoblastoma?",
+  "options": {
+   "A": "RB1",
+   "B": "TP53",
+   "C": "WT1",
+   "D": "NF1"
+  },
+  "correct": "A",
+  "explanation": "RB1 on chromosome 13q14 is a tumor suppressor gene."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Retinoblastoma",
+  "q": "Patients with hereditary retinoblastoma are at increased risk of which second cancer?",
+  "options": {
+   "A": "Osteosarcoma",
+   "B": "Wilms tumor",
+   "C": "Neuroblastoma",
+   "D": "Hodgkin lymphoma"
+  },
+  "correct": "A",
+  "explanation": "Germline RB1 mutation predisposes to osteosarcoma and other sarcomas, increased by radiation."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Osteosarcoma in Adolescents",
+  "q": "A 15-year-old has knee pain, a mass near the distal femur, and X-ray with sunburst pattern and Codman triangle. What is the most likely diagnosis?",
+  "options": {
+   "A": "Ewing sarcoma",
+   "B": "Osteosarcoma",
+   "C": "Osteomyelitis",
+   "D": "Osteochondroma"
+  },
+  "correct": "B",
+  "explanation": "Sunburst periosteal reaction and Codman triangle in the metaphysis are classic for osteosarcoma."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Osteosarcoma in Adolescents",
+  "q": "What is the most common site of metastasis in osteosarcoma?",
+  "options": {
+   "A": "Lungs",
+   "B": "Liver",
+   "C": "Brain",
+   "D": "Bone marrow"
+  },
+  "correct": "A",
+  "explanation": "Hematogenous spread to lungs is most common."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Osteosarcoma in Adolescents",
+  "q": "Which treatment approach is standard for osteosarcoma?",
+  "options": {
+   "A": "Neoadjuvant chemotherapy followed by surgical resection",
+   "B": "Radiation alone",
+   "C": "Observation",
+   "D": "Surgery without chemotherapy"
+  },
+  "correct": "A",
+  "explanation": "Standard care is neoadjuvant chemotherapy, surgery, and adjuvant chemotherapy; it is relatively radioresistant."
+ }
+]

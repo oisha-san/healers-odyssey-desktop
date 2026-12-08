@@ -1,0 +1,652 @@
+[
+ {
+  "specialty": "Neurology",
+  "topic": "Carpal Tunnel Syndrome: Median Nerve Entrapment",
+  "q": "A 50-year-old woman who types all day has nocturnal tingling of the thumb, index and middle fingers that improves when she shakes her hand. Sensation over the thenar eminence is normal. What best explains the preserved thenar sensation?",
+  "options": {
+   "A": "The palmar cutaneous branch of the median nerve arises proximal to the flexor retinaculum",
+   "B": "The ulnar nerve supplies the thenar eminence",
+   "C": "The superficial radial nerve supplies the thenar eminence",
+   "D": "The recurrent motor branch carries cutaneous fibers to the thenar skin"
+  },
+  "correct": "A",
+  "explanation": "The palmar cutaneous branch leaves the median nerve before the carpal tunnel and passes superficial to the retinaculum, so thenar skin sensation is spared in carpal tunnel syndrome. The ulnar nerve supplies the hypothenar region, not the thenar eminence."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Carpal Tunnel Syndrome: Median Nerve Entrapment",
+  "q": "A 38-year-old man has intermittent numbness of the radial three and a half digits, worse at night, for 2 months. Examination shows a positive Phalen test and no thenar atrophy or weakness. What is the most appropriate initial management?",
+  "options": {
+   "A": "Immediate surgical release of the flexor retinaculum",
+   "B": "Neutral-position wrist splint at night",
+   "C": "Cervical collar and traction",
+   "D": "Oral gabapentin as monotherapy"
+  },
+  "correct": "B",
+  "explanation": "Mild to moderate carpal tunnel syndrome without motor deficit is treated first with night splinting in neutral position, with or without a corticosteroid injection. Surgery is reserved for refractory disease, thenar atrophy or severe axonal loss."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Carpal Tunnel Syndrome: Median Nerve Entrapment",
+  "q": "A 45-year-old woman with suspected carpal tunnel syndrome undergoes nerve conduction studies. Which finding is most consistent with the diagnosis?",
+  "options": {
+   "A": "Reduced ulnar sensory amplitude with slowing across the elbow",
+   "B": "Normal sensory potentials with paraspinal fibrillations",
+   "C": "Prolonged median distal sensory and motor latencies across the wrist with normal ulnar studies",
+   "D": "Decremental response on repetitive stimulation"
+  },
+  "correct": "C",
+  "explanation": "Focal slowing of median conduction across the wrist, with normal ulnar studies, localizes the lesion to the carpal tunnel. Normal sensory potentials with paraspinal denervation suggest radiculopathy, and a decrement suggests neuromuscular junction disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Bell's Palsy: LMN Facial Palsy & Steroids",
+  "q": "A 32-year-old man wakes with right facial droop, inability to close the right eye and drooling. The forehead cannot be wrinkled on the right. What finding best distinguishes this from a stroke?",
+  "options": {
+   "A": "Loss of the nasolabial fold",
+   "B": "Drooping of the mouth corner",
+   "C": "Drooling from the affected side",
+   "D": "Paralysis of the forehead on the affected side"
+  },
+  "correct": "D",
+  "explanation": "Forehead muscles receive bilateral cortical input, so an upper motor neuron lesion spares the forehead. Involvement of the forehead indicates a lower motor neuron (facial nerve) lesion such as Bell's palsy. The other findings occur in both."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Bell's Palsy: LMN Facial Palsy & Steroids",
+  "q": "A 40-year-old woman presents 24 hours after onset of unilateral lower motor neuron facial palsy with no rash or ear vesicles. What is the most appropriate treatment?",
+  "options": {
+   "A": "Oral prednisone started within 72 hours of onset, plus eye protection",
+   "B": "Observation alone with no medication",
+   "C": "Surgical decompression of the facial canal",
+   "D": "Intravenous immunoglobulin"
+  },
+  "correct": "A",
+  "explanation": "Early corticosteroids improve the likelihood of complete recovery in Bell's palsy, and eye lubrication and taping protect the cornea. Surgical decompression is not routine, and antivirals alone are not recommended."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Bell's Palsy: LMN Facial Palsy & Steroids",
+  "q": "Four months after Bell's palsy, a patient notes tearing of the affected eye whenever she eats. What is the mechanism?",
+  "options": {
+   "A": "Persistent denervation of the orbicularis oculi",
+   "B": "Aberrant regeneration with misdirected salivatory fibers reaching the lacrimal gland",
+   "C": "Damage to the greater petrosal nerve causing reduced tearing",
+   "D": "Involvement of the trigeminal ophthalmic division"
+  },
+  "correct": "B",
+  "explanation": "Crocodile tears result from misdirected regrowth of parasympathetic fibers originally destined for the salivary glands onto the lacrimal gland. Reduced tearing would be expected with a proximal lesion, not tearing with eating."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Trigeminal Neuralgia: Lancinating Pain & Carbamazepine",
+  "q": "A 62-year-old woman has brief, electric shock-like pains in the right cheek triggered by chewing and light touch. Neurologic exam is normal. What is the most common underlying cause?",
+  "options": {
+   "A": "Demyelinating plaque in the trigeminal nucleus",
+   "B": "Herpes zoster reactivation in the Gasserian ganglion",
+   "C": "Vascular compression of the trigeminal root near the pons, often by the superior cerebellar artery",
+   "D": "Cavernous sinus thrombosis"
+  },
+  "correct": "C",
+  "explanation": "Classic trigeminal neuralgia is usually caused by vascular compression of the root entry zone with focal demyelination. Secondary causes such as MS or tumor are more likely in younger patients or when sensory deficits are present."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Trigeminal Neuralgia: Lancinating Pain & Carbamazepine",
+  "q": "A 29-year-old woman has episodic lancinating pain in the left V2 distribution. She also had an episode of optic neuritis last year. What is the most appropriate next step?",
+  "options": {
+   "A": "Start carbamazepine and reassess in 1 year without imaging",
+   "B": "Lumbar puncture only",
+   "C": "Immediate microvascular decompression",
+   "D": "MRI of the brain"
+  },
+  "correct": "D",
+  "explanation": "Trigeminal neuralgia in a young patient or with prior neurologic symptoms should prompt MRI to look for multiple sclerosis or a structural lesion. Carbamazepine may be started for pain, but imaging is needed to establish the cause."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Brachial Plexus Injuries: Erb's & Klumpke's Palsy",
+  "q": "A newborn delivered after shoulder dystocia holds the right arm adducted, internally rotated, with the elbow extended and the forearm pronated. Which roots are injured?",
+  "options": {
+   "A": "C5-C6",
+   "B": "C7-C8",
+   "C": "C8-T1",
+   "D": "T1 only"
+  },
+  "correct": "A",
+  "explanation": "Erb's palsy affects the upper trunk (C5-C6), weakening deltoid, supraspinatus, infraspinatus and biceps, producing the waiter's tip posture. Lower root injury causes hand weakness."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Brachial Plexus Injuries: Erb's & Klumpke's Palsy",
+  "q": "A man grabs a branch while falling from a tree. He develops weakness of the intrinsic hand muscles, a claw hand, sensory loss on the medial forearm and ipsilateral ptosis with miosis. Which roots are involved?",
+  "options": {
+   "A": "C5-C6",
+   "B": "C8-T1",
+   "C": "C6-C7",
+   "D": "C4-C5"
+  },
+  "correct": "B",
+  "explanation": "Klumpke's palsy involves the lower trunk (C8-T1) from hyperabduction traction. T1 involvement damages sympathetic fibers, producing Horner syndrome."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Brachial Plexus Injuries: Erb's & Klumpke's Palsy",
+  "q": "A 2-week-old infant has a right Erb's palsy with no fractures. What is the best management?",
+  "options": {
+   "A": "Immediate nerve grafting in the first week",
+   "B": "Immobilization in a rigid cast for 6 weeks",
+   "C": "Physical therapy with observation, and surgical referral if there is no antigravity biceps function by about 3 months",
+   "D": "High-dose corticosteroids"
+  },
+  "correct": "C",
+  "explanation": "Most neonatal brachial plexus palsies recover spontaneously. Failure of biceps recovery by about 3 months suggests root avulsion or severe injury and is an indication for surgical exploration."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cervical & Lumbar Radiculopathy: Nerve Root Levels & MRI",
+  "q": "A 45-year-old man has neck pain radiating down the posterior arm to the middle finger, with weak elbow extension and a diminished triceps reflex. Which root is most likely affected?",
+  "options": {
+   "A": "C5",
+   "B": "C6",
+   "C": "C8",
+   "D": "C7"
+  },
+  "correct": "D",
+  "explanation": "C7 radiculopathy causes triceps weakness, a reduced triceps reflex and middle finger sensory loss. C6 affects biceps and brachioradialis reflexes and the thumb, and C8 affects finger flexors and the little finger."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cervical & Lumbar Radiculopathy: Nerve Root Levels & MRI",
+  "q": "A 50-year-old man has sciatica radiating to the lateral foot, weak plantar flexion and an absent ankle jerk. Which root is most likely compressed?",
+  "options": {
+   "A": "S1",
+   "B": "L4",
+   "C": "L5",
+   "D": "L3"
+  },
+  "correct": "A",
+  "explanation": "S1 radiculopathy produces weak plantar flexion, lateral foot sensory loss and a lost ankle reflex. L5 causes foot drop and dorsal foot numbness with a preserved ankle jerk, and L4 reduces the knee jerk."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cervical & Lumbar Radiculopathy: Nerve Root Levels & MRI",
+  "q": "A 42-year-old man has had 3 weeks of low back pain radiating below the knee with a positive straight-leg raise. Strength, reflexes, bladder and bowel function are normal, and there is no fever or history of cancer. What is the best next step?",
+  "options": {
+   "A": "Urgent lumbar MRI",
+   "B": "Conservative management with NSAIDs and staying active, without MRI",
+   "C": "Immediate surgical discectomy",
+   "D": "Lumbar puncture"
+  },
+  "correct": "B",
+  "explanation": "Uncomplicated lumbar radiculopathy without red flags or progressive deficit usually improves with conservative care. MRI is reserved for cauda equina features, progressive weakness, suspected infection or malignancy, or persistent symptoms beyond about 6 weeks."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CNS Infections: Bacterial Meningitis, Viral Encephalitis, Brain Abscess",
+  "q": "A 68-year-old man has fever, headache, neck stiffness and confusion. CSF shows neutrophilic pleocytosis, low glucose and high protein. Which empiric regimen is most appropriate?",
+  "options": {
+   "A": "Ceftriaxone alone",
+   "B": "Acyclovir alone",
+   "C": "Ceftriaxone, vancomycin and ampicillin, with dexamethasone",
+   "D": "Ceftriaxone and vancomycin without ampicillin"
+  },
+  "correct": "C",
+  "explanation": "Patients over 50 need ampicillin added to cover Listeria monocytogenes, along with ceftriaxone and vancomycin for pneumococcus and meningococcus. Dexamethasone is given with or before the first antibiotic dose."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CNS Infections: Bacterial Meningitis, Viral Encephalitis, Brain Abscess",
+  "q": "A 35-year-old man with cyanotic congenital heart disease has headache, low-grade fever and left hemiparesis. Contrast CT shows a ring-enhancing lesion. Which organism is most likely responsible?",
+  "options": {
+   "A": "Cryptococcus neoformans",
+   "B": "Streptococcus agalactiae",
+   "C": "Toxoplasma gondii",
+   "D": "Viridans group streptococci"
+  },
+  "correct": "D",
+  "explanation": "Right-to-left shunts bypass pulmonary filtration and allow bacteria into the brain, where Streptococcus species cause abscesses. Toxoplasma and Cryptococcus occur mainly in advanced HIV."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CNS Infections: Bacterial Meningitis, Viral Encephalitis, Brain Abscess",
+  "q": "A 24-year-old man has 3 days of fever, headache and confusion. CSF: 120 WBC/uL (90% lymphocytes), normal glucose, protein mildly elevated. Which CSF profile best matches the condition?",
+  "options": {
+   "A": "Lymphocytic pleocytosis with normal glucose and mildly elevated protein",
+   "B": "Neutrophilic pleocytosis with markedly low glucose",
+   "C": "Lymphocytic pleocytosis with markedly low glucose and very high protein",
+   "D": "Normal cell count with markedly elevated protein"
+  },
+  "correct": "A",
+  "explanation": "Viral encephalitis and meningitis typically show a lymphocytic pleocytosis with normal glucose and mildly raised protein. Low glucose suggests bacterial, tuberculous or fungal infection, and albuminocytologic dissociation suggests Guillain-Barre syndrome."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Herpes Encephalitis: Temporal Lobe, PCR & Acyclovir",
+  "q": "A 45-year-old man has fever, behavioral change, olfactory hallucinations and a focal seizure. MRI shows T2/FLAIR hyperintensity in the medial temporal lobe. Which test best confirms the diagnosis?",
+  "options": {
+   "A": "CSF viral culture",
+   "B": "CSF HSV PCR",
+   "C": "Serum HSV IgM",
+   "D": "Brain biopsy as first-line test"
+  },
+  "correct": "B",
+  "explanation": "HSV-1 encephalitis involves the temporal and orbitofrontal lobes, and CSF PCR is highly sensitive and specific. Culture is insensitive, and biopsy is reserved for rare diagnostic dilemmas."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Herpes Encephalitis: Temporal Lobe, PCR & Acyclovir",
+  "q": "A 55-year-old woman with fever, confusion and temporal lobe changes on CT is awaiting lumbar puncture results. What is the most appropriate action now?",
+  "options": {
+   "A": "Wait for CSF PCR before starting treatment",
+   "B": "Start oral valacyclovir",
+   "C": "Start intravenous acyclovir immediately",
+   "D": "Start high-dose corticosteroids alone"
+  },
+  "correct": "C",
+  "explanation": "Delay in acyclovir increases mortality and morbidity in HSV encephalitis, so treatment is begun empirically and continued until PCR is negative. Oral therapy is inadequate for CNS disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Herpes Encephalitis: Temporal Lobe, PCR & Acyclovir",
+  "q": "A patient receiving IV acyclovir for HSV encephalitis develops a rising creatinine. What is the mechanism and best prevention?",
+  "options": {
+   "A": "Immune-complex glomerulonephritis, prevented by steroids",
+   "B": "Afferent arteriolar vasoconstriction, prevented by NSAIDs",
+   "C": "Hemolytic uremic syndrome, prevented by plasma exchange",
+   "D": "Crystal precipitation in renal tubules, prevented by adequate hydration"
+  },
+  "correct": "D",
+  "explanation": "IV acyclovir can crystallize in renal tubules causing obstructive nephropathy, so patients should be well hydrated and doses adjusted for renal function."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cryptococcal Meningitis: India Ink, Cryptococcal Antigen & Amphotericin",
+  "q": "A 38-year-old man with HIV (CD4 40/uL) has 2 weeks of headache. CSF India ink shows encapsulated yeast. Opening pressure is 38 cm H2O and he has severe headache. What is the best next step in addition to antifungal therapy?",
+  "options": {
+   "A": "Repeated therapeutic lumbar punctures",
+   "B": "Acetazolamide",
+   "C": "Dexamethasone",
+   "D": "Immediate ART initiation"
+  },
+  "correct": "A",
+  "explanation": "Raised intracranial pressure is common and is managed by serial therapeutic lumbar punctures. Steroids worsen outcomes, acetazolamide is not recommended, and ART is delayed for several weeks to reduce IRIS."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cryptococcal Meningitis: India Ink, Cryptococcal Antigen & Amphotericin",
+  "q": "What is the recommended induction therapy for cryptococcal meningitis in an HIV-infected patient?",
+  "options": {
+   "A": "Fluconazole alone for 2 weeks",
+   "B": "Liposomal amphotericin B plus flucytosine for 2 weeks, followed by fluconazole",
+   "C": "Voriconazole alone",
+   "D": "Caspofungin plus flucytosine"
+  },
+  "correct": "B",
+  "explanation": "Amphotericin B with flucytosine is the preferred induction regimen, followed by fluconazole consolidation and maintenance. Echinocandins have no activity against Cryptococcus."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Cryptococcal Meningitis: India Ink, Cryptococcal Antigen & Amphotericin",
+  "q": "An HIV-positive patient with subacute headache and fever has a negative India ink stain, but suspicion for cryptococcosis remains high. Which test is most sensitive?",
+  "options": {
+   "A": "Repeat India ink after concentrating",
+   "B": "CSF Gram stain",
+   "C": "CSF cryptococcal antigen",
+   "D": "Serum beta-D-glucan"
+  },
+  "correct": "C",
+  "explanation": "Cryptococcal antigen by latex agglutination or lateral flow assay is more sensitive than India ink, which can miss low fungal burdens. Beta-D-glucan is not useful because Cryptococcus has little beta-glucan."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neuro-syphilis & Neuro-HIV Complications",
+  "q": "A 55-year-old man has lightning pains in the legs, a broad-based ataxic gait, absent ankle reflexes, a positive Romberg sign and small irregular pupils that accommodate but do not react to light. Which structures are primarily affected?",
+  "options": {
+   "A": "Anterior horn cells",
+   "B": "Lateral corticospinal tracts",
+   "C": "Cerebellar vermis",
+   "D": "Dorsal columns and dorsal roots"
+  },
+  "correct": "D",
+  "explanation": "Tabes dorsalis results from degeneration of the dorsal roots and posterior columns, causing sensory ataxia, lancinating pains and loss of reflexes. Argyll Robertson pupils accompany it."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neuro-syphilis & Neuro-HIV Complications",
+  "q": "CSF VDRL is positive in a patient with confirmed neurosyphilis. Which treatment is recommended?",
+  "options": {
+   "A": "IV aqueous penicillin G for 10-14 days",
+   "B": "Single IM dose of benzathine penicillin",
+   "C": "Oral doxycycline for 7 days",
+   "D": "Oral azithromycin single dose"
+  },
+  "correct": "A",
+  "explanation": "Neurosyphilis requires IV aqueous crystalline penicillin G for 10-14 days to achieve CNS penetration. Benzathine penicillin does not reach adequate CSF levels."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neuro-syphilis & Neuro-HIV Complications",
+  "q": "A 40-year-old man with HIV and a CD4 count of 50/uL has progressive left hemiparesis and visual field loss over weeks. MRI shows non-enhancing white matter lesions without mass effect. CSF PCR is positive for JC virus. What is the diagnosis?",
+  "options": {
+   "A": "Primary CNS lymphoma",
+   "B": "Progressive multifocal leukoencephalopathy",
+   "C": "Cerebral toxoplasmosis",
+   "D": "HIV-associated dementia"
+  },
+  "correct": "B",
+  "explanation": "PML is caused by JC virus infection of oligodendrocytes in severely immunosuppressed patients, producing non-enhancing demyelinating lesions. Toxoplasmosis and lymphoma enhance and cause mass effect."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CNS Tumors: Glioblastoma (Temozolomide), Meningioma, Metastases",
+  "q": "A 62-year-old man has seizures and a butterfly-shaped, ring-enhancing frontal mass with central necrosis crossing the corpus callosum. Biopsy shows pseudopalisading necrosis. What is the standard treatment after maximal safe resection?",
+  "options": {
+   "A": "Radiation alone",
+   "B": "Observation",
+   "C": "Radiation with concurrent temozolomide",
+   "D": "Whole-brain radiation only"
+  },
+  "correct": "C",
+  "explanation": "Glioblastoma is treated with resection followed by radiotherapy plus temozolomide, an alkylating agent. MGMT promoter methylation predicts better response."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CNS Tumors: Glioblastoma (Temozolomide), Meningioma, Metastases",
+  "q": "A 58-year-old woman has slowly progressive headaches. MRI shows an extra-axial dural-based enhancing mass with a dural tail. Which histologic feature is most characteristic?",
+  "options": {
+   "A": "Pseudopalisading necrosis",
+   "B": "Perivascular rosettes",
+   "C": "Fried-egg cells with chicken-wire capillaries",
+   "D": "Psammoma bodies in whorled cells"
+  },
+  "correct": "D",
+  "explanation": "Meningiomas arise from arachnoid cap cells and show whorled patterns with psammoma bodies. Pseudopalisading necrosis characterizes glioblastoma, and fried-egg cells characterize oligodendroglioma."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "CNS Tumors: Glioblastoma (Temozolomide), Meningioma, Metastases",
+  "q": "A 60-year-old smoker has headaches and multiple ring-enhancing lesions at the gray-white junction on MRI. Which primary site is the most common source of brain metastases?",
+  "options": {
+   "A": "Lung",
+   "B": "Prostate",
+   "C": "Colon",
+   "D": "Ovary"
+  },
+  "correct": "A",
+  "explanation": "Lung cancer is the most common primary source of brain metastases, followed by breast cancer and melanoma. Metastases are typically multiple and found at the gray-white junction."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Spinal Cord Tumors: Intramedullary vs Extramedullary",
+  "q": "A 38-year-old man has progressive bilateral loss of pain and temperature sensation and hand weakness. MRI shows an expansile enhancing intramedullary mass in the cervical cord with an associated syrinx. What is the most likely tumor?",
+  "options": {
+   "A": "Meningioma",
+   "B": "Ependymoma",
+   "C": "Schwannoma",
+   "D": "Vertebral metastasis"
+  },
+  "correct": "B",
+  "explanation": "Ependymoma is the most common intramedullary tumor in adults, while astrocytoma is more common in children. Meningioma and schwannoma are extramedullary."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Spinal Cord Tumors: Intramedullary vs Extramedullary",
+  "q": "Which clinical feature favors an extramedullary spinal tumor over an intramedullary tumor?",
+  "options": {
+   "A": "Early dissociated sensory loss with sacral sensory sparing",
+   "B": "Early bowel and bladder dysfunction with minimal pain",
+   "C": "Early radicular pain with asymmetric weakness and a Brown-Sequard pattern",
+   "D": "Symmetric lower motor neuron weakness at the lesion level"
+  },
+  "correct": "C",
+  "explanation": "Extramedullary tumors compress roots and the cord from the side, causing radicular pain and asymmetric deficits. Intramedullary lesions cause dissociated sensory loss and sacral sparing."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Spinal Cord Tumors: Intramedullary vs Extramedullary",
+  "q": "A 62-year-old woman with breast cancer has new thoracic back pain worse when lying down and leg weakness. What is the best next step?",
+  "options": {
+   "A": "Outpatient MRI in 2 weeks",
+   "B": "Lumbar puncture",
+   "C": "NSAIDs and bed rest",
+   "D": "IV dexamethasone and urgent MRI of the whole spine"
+  },
+  "correct": "D",
+  "explanation": "Suspected metastatic epidural spinal cord compression is an emergency. High-dose corticosteroids and urgent MRI guide radiotherapy or surgical decompression, and lumbar puncture risks deterioration."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Syringomyelia: Cape-Like Sensory Loss & Chiari Association",
+  "q": "A 28-year-old man has burned his hands without feeling pain. Examination shows loss of pain and temperature sensation over the shoulders and arms in a cape distribution, with preserved light touch and vibration. Which pathway is damaged?",
+  "options": {
+   "A": "Crossing spinothalamic fibers in the anterior white commissure",
+   "B": "Dorsal columns",
+   "C": "Lateral corticospinal tract",
+   "D": "Posterior spinocerebellar tract"
+  },
+  "correct": "A",
+  "explanation": "A central cavity damages the decussating spinothalamic fibers, causing bilateral segmental loss of pain and temperature with preserved touch and proprioception, called dissociated sensory loss."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Syringomyelia: Cape-Like Sensory Loss & Chiari Association",
+  "q": "A 25-year-old woman with a cape-like sensory deficit has headaches on coughing. MRI shows a cervical syrinx. Which associated condition is most likely?",
+  "options": {
+   "A": "Dandy-Walker malformation",
+   "B": "Chiari I malformation",
+   "C": "Arnold-Chiari type II with meningomyelocele only",
+   "D": "Arachnoid cyst"
+  },
+  "correct": "B",
+  "explanation": "Chiari I malformation with tonsillar herniation is the classic association with syringomyelia. Cough-induced headache supports tonsillar descent."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Syringomyelia: Cape-Like Sensory Loss & Chiari Association",
+  "q": "A patient with a cervical syrinx develops weakness and wasting of the small muscles of both hands with diminished arm reflexes. Where has the syrinx extended?",
+  "options": {
+   "A": "Posterior columns",
+   "B": "Lateral spinothalamic tract only",
+   "C": "Anterior horn cells",
+   "D": "Cerebellar peduncle"
+  },
+  "correct": "C",
+  "explanation": "Expansion into the ventral horn damages lower motor neurons, causing atrophy and areflexia. Further lateral expansion can affect the corticospinal tracts, causing spasticity of the legs."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Normal Pressure Hydrocephalus: Wet, Wobbly & Wacky Triad",
+  "q": "A 72-year-old man has a slow magnetic gait, urinary urgency and memory decline. CT shows ventriculomegaly out of proportion to sulcal atrophy. What is the best next step?",
+  "options": {
+   "A": "Start donepezil",
+   "B": "Immediate ventriculoperitoneal shunt",
+   "C": "Start levodopa",
+   "D": "Large-volume lumbar puncture with gait assessment before and after"
+  },
+  "correct": "D",
+  "explanation": "A high-volume tap test predicts shunt responsiveness in suspected NPH. Improved gait after removal of CSF supports shunting."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Normal Pressure Hydrocephalus: Wet, Wobbly & Wacky Triad",
+  "q": "A patient with normal pressure hydrocephalus improves markedly in gait after a tap test. What is the definitive treatment?",
+  "options": {
+   "A": "Ventriculoperitoneal shunt",
+   "B": "Repeated daily lumbar punctures",
+   "C": "Acetazolamide long term",
+   "D": "Radiotherapy"
+  },
+  "correct": "A",
+  "explanation": "CSF diversion with a ventriculoperitoneal shunt is the definitive treatment and is most effective for gait problems. Acetazolamide and repeated punctures are not durable therapies."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis, VHL",
+  "q": "A 9-year-old boy has multiple caf\u00e9-au-lait macules, axillary freckling, cutaneous neurofibromas and iris hamartomas. A mutation in which gene product is responsible?",
+  "options": {
+   "A": "Merlin",
+   "B": "Neurofibromin, a negative regulator of Ras",
+   "C": "Hamartin",
+   "D": "pVHL"
+  },
+  "correct": "B",
+  "explanation": "NF1 involves the neurofibromin gene on chromosome 17, which normally inhibits Ras signaling. Merlin is NF2, hamartin is tuberous sclerosis, and pVHL is von Hippel-Lindau."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis, VHL",
+  "q": "A 6-month-old infant has infantile spasms and hypopigmented ash-leaf macules. Echocardiography is most likely to show which tumor?",
+  "options": {
+   "A": "Cardiac myxoma",
+   "B": "Cardiac angiosarcoma",
+   "C": "Cardiac rhabdomyoma",
+   "D": "Papillary fibroelastoma"
+  },
+  "correct": "C",
+  "explanation": "Tuberous sclerosis is associated with cardiac rhabdomyomas, cortical tubers, subependymal nodules, renal angiomyolipomas and infantile spasms."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis, VHL",
+  "q": "A 30-year-old man has retinal and cerebellar hemangioblastomas. Which associated malignancy requires regular screening?",
+  "options": {
+   "A": "Papillary thyroid carcinoma",
+   "B": "Hepatocellular carcinoma",
+   "C": "Medulloblastoma",
+   "D": "Clear cell renal cell carcinoma"
+  },
+  "correct": "D",
+  "explanation": "Von Hippel-Lindau disease from VHL mutation on chromosome 3 predisposes to hemangioblastomas, clear cell renal cell carcinoma and pheochromocytoma, so patients undergo surveillance imaging."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Narcolepsy: Cataplexy, Sleep Paralysis & Orexin Deficiency",
+  "q": "A 19-year-old woman has excessive daytime sleepiness and sudden loss of muscle tone when she laughs. What is the underlying pathophysiology?",
+  "options": {
+   "A": "Loss of orexin (hypocretin) neurons in the lateral hypothalamus",
+   "B": "Loss of dopaminergic neurons in the substantia nigra",
+   "C": "Degeneration of the locus coeruleus only",
+   "D": "Excess GABA in the suprachiasmatic nucleus"
+  },
+  "correct": "A",
+  "explanation": "Narcolepsy type 1 with cataplexy results from selective loss of hypothalamic orexin-producing neurons, destabilizing sleep-wake transitions."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Narcolepsy: Cataplexy, Sleep Paralysis & Orexin Deficiency",
+  "q": "A 22-year-old man with suspected narcolepsy undergoes overnight polysomnography followed by multiple sleep latency testing. Which result is most consistent with the diagnosis?",
+  "options": {
+   "A": "Mean sleep latency over 15 minutes",
+   "B": "Mean sleep latency under 8 minutes with at least two sleep-onset REM periods",
+   "C": "Frequent apneas with oxygen desaturation only",
+   "D": "Slow-wave sleep appearing at sleep onset only"
+  },
+  "correct": "B",
+  "explanation": "Narcolepsy shows short mean sleep latency and multiple sleep-onset REM periods on MLST. Polysomnography first excludes other causes such as sleep apnea."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Narcolepsy: Cataplexy, Sleep Paralysis & Orexin Deficiency",
+  "q": "A patient with narcolepsy reports frequent cataplexy attacks. Which medication is effective for cataplexy?",
+  "options": {
+   "A": "Modafinil",
+   "B": "Zolpidem",
+   "C": "Sodium oxybate",
+   "D": "Melatonin"
+  },
+  "correct": "C",
+  "explanation": "Sodium oxybate reduces cataplexy and improves daytime sleepiness. Modafinil treats sleepiness but not cataplexy."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "EEG Interpretation: Normal, Epileptiform & Encephalopathy Patterns",
+  "q": "A 7-year-old girl has frequent 10-second staring spells with eyelid fluttering. Which EEG pattern is expected?",
+  "options": {
+   "A": "Hypsarrhythmia",
+   "B": "Triphasic waves",
+   "C": "Periodic sharp wave complexes",
+   "D": "Generalized 3 Hz spike-and-wave discharges"
+  },
+  "correct": "D",
+  "explanation": "Absence epilepsy shows generalized 3 Hz spike-and-wave activity, often provoked by hyperventilation. Hypsarrhythmia occurs in infantile spasms."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "EEG Interpretation: Normal, Epileptiform & Encephalopathy Patterns",
+  "q": "A 58-year-old man with cirrhosis is confused with asterixis. Which EEG finding is typical?",
+  "options": {
+   "A": "Triphasic waves",
+   "B": "3 Hz spike-and-wave",
+   "C": "Hypsarrhythmia",
+   "D": "Posterior alpha rhythm at 10 Hz"
+  },
+  "correct": "A",
+  "explanation": "Triphasic waves are characteristic of metabolic encephalopathies, particularly hepatic encephalopathy. Posterior alpha rhythm is normal."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "EEG Interpretation: Normal, Epileptiform & Encephalopathy Patterns",
+  "q": "A 62-year-old man has rapidly progressive dementia with myoclonus over 3 months. Which EEG finding is most characteristic?",
+  "options": {
+   "A": "Triphasic waves",
+   "B": "Periodic sharp wave complexes",
+   "C": "Focal temporal spikes",
+   "D": "Hypsarrhythmia"
+  },
+  "correct": "B",
+  "explanation": "Creutzfeldt-Jakob disease classically shows periodic sharp wave complexes at about 1 Hz on EEG. Triphasic waves suggest metabolic encephalopathy."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "EMG/NCS: Radiculopathy vs Neuropathy vs Myopathy Pattern",
+  "q": "A 45-year-old man has leg pain and numbness in the L5 dermatome. Sensory nerve action potentials are normal. Which finding supports radiculopathy over peripheral neuropathy?",
+  "options": {
+   "A": "Reduced sensory amplitudes in the leg",
+   "B": "Slowed conduction velocity along the peroneal nerve",
+   "C": "Denervation in paraspinal muscles with normal sensory potentials",
+   "D": "Decremental response on repetitive stimulation"
+  },
+  "correct": "C",
+  "explanation": "In radiculopathy the lesion is proximal to the dorsal root ganglion, so SNAPs remain normal despite sensory loss, and paraspinal denervation localizes to the root. Peripheral neuropathy reduces SNAPs."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "EMG/NCS: Radiculopathy vs Neuropathy vs Myopathy Pattern",
+  "q": "A patient with ascending weakness and areflexia 2 weeks after a diarrheal illness undergoes nerve conduction studies. Which pattern is expected?",
+  "options": {
+   "A": "Normal conduction with short-duration polyphasic potentials",
+   "B": "Decrement on repetitive stimulation",
+   "C": "Reduced amplitudes with normal velocities only",
+   "D": "Prolonged distal latencies, slowed conduction velocities and conduction block"
+  },
+  "correct": "D",
+  "explanation": "Guillain-Barre syndrome in its classic form is demyelinating, producing slowed conduction and conduction block. Axonal neuropathies reduce amplitudes."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "EMG/NCS: Radiculopathy vs Neuropathy vs Myopathy Pattern",
+  "q": "A 35-year-old woman has proximal muscle weakness and an elevated creatine kinase. Which EMG finding is most consistent with myopathy?",
+  "options": {
+   "A": "Short-duration, low-amplitude polyphasic motor unit potentials with early recruitment",
+   "B": "Large-amplitude, long-duration motor unit potentials",
+   "C": "Fibrillations with reduced recruitment only",
+   "D": "Normal motor unit potentials with conduction block"
+  },
+  "correct": "A",
+  "explanation": "Myopathy shows small, brief polyphasic units with early recruitment, with normal nerve conduction studies. Large, long-duration units indicate chronic reinnervation in neurogenic disease."
+ },
+ {
+  "specialty": "Neurology",
+  "topic": "Lumbar Puncture: Indications, Technique & CSF Analysis",
+  "q": "A 28-year-old woman develops a headache 2 days after lumbar puncture that worsens on standing and improves on lying down. What is the underlying mechanism?",
+  "options": {
+   "A": "Subarachnoid hemorrhage from the needle",
+   "B": "Persistent CSF leak through the dural puncture causing low intracranial pressure",
+   "C": "Meningitis from contamination",
+   "D": "Cerebral venous sinus thrombosis"
+  },
+  "correct": "B",
+  "explanation": "Post-dural puncture headache results from continued CSF leakage and intracranial hypotension, causing traction on pain-sensitive structures when upright. Refractory cases are treated with an epidural blood patch."
+ }
+]

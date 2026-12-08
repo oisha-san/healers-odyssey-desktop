@@ -1,0 +1,535 @@
+[
+ {
+  "specialty": "Pulmonology",
+  "topic": "Tuberculosis: Primary, Reactivation, Miliary & LTBI",
+  "q": "A 28-year-old healthcare worker has a positive interferon-gamma release assay on routine screening. He is asymptomatic, HIV-negative, and has a normal chest radiograph. Which is the most appropriate management?",
+  "options": {
+   "A": "Rifampin daily for 4 months",
+   "B": "Observation with annual chest radiograph",
+   "C": "Isoniazid, rifampin, pyrazinamide, and ethambutol for 2 months",
+   "D": "Repeat IGRA in 6 months before any treatment"
+  },
+  "correct": "A",
+  "explanation": "This is latent TB infection (positive IGRA, no symptoms, normal imaging). Short rifamycin-based regimens (4 months rifampin, 3HP, or 3 months isoniazid-rifampin) are preferred; four-drug therapy is for active disease."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Tuberculosis: Primary, Reactivation, Miliary & LTBI",
+  "q": "A 62-year-old man taking long-term prednisone has 3 weeks of fever, weight loss, and dyspnea. Chest radiograph shows innumerable 1-2 mm nodules diffusely, and he has pancytopenia. Which finding on further examination is most likely?",
+  "options": {
+   "A": "Roth spots on funduscopy",
+   "B": "Choroidal tubercles on funduscopy",
+   "C": "Cotton-wool spots with perivascular hemorrhage",
+   "D": "Hollenhorst plaques in retinal arterioles"
+  },
+  "correct": "B",
+  "explanation": "This is miliary TB from hematogenous dissemination; choroidal tubercles are a characteristic finding. Roth spots occur in endocarditis and do not explain the miliary pattern."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Multidrug-Resistant TB (MDR-TB) & Extensively Drug-Resistant TB",
+  "q": "A patient with pulmonary TB has a sputum isolate resistant to both isoniazid and rifampin by molecular testing; fluoroquinolone susceptibility is preserved. Which regimen is preferred by current WHO guidance?",
+  "options": {
+   "A": "Continue standard isoniazid-rifampin-pyrazinamide-ethambutol for 9 months",
+   "B": "Isoniazid and ethambutol for 12 months",
+   "C": "Bedaquiline, pretomanid, linezolid, and moxifloxacin for 6 months",
+   "D": "Streptomycin monotherapy until culture conversion"
+  },
+  "correct": "C",
+  "explanation": "Resistance to isoniazid and rifampin defines MDR-TB, for which the all-oral 6-month BPaLM regimen is recommended. Standard first-line therapy is ineffective without isoniazid and rifampin."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Multidrug-Resistant TB (MDR-TB) & Extensively Drug-Resistant TB",
+  "q": "A TB isolate is resistant to isoniazid, rifampin, levofloxacin, and bedaquiline. According to current WHO definitions, how is this classified?",
+  "options": {
+   "A": "Multidrug-resistant TB only",
+   "B": "Pre-extensively drug-resistant TB",
+   "C": "Rifampin mono-resistant TB",
+   "D": "Extensively drug-resistant TB"
+  },
+  "correct": "D",
+  "explanation": "Current WHO definitions: MDR/RR-TB plus fluoroquinolone resistance is pre-XDR, and additional resistance to bedaquiline or linezolid makes it XDR-TB."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Nontuberculous Mycobacteria: MAC, M. abscessus",
+  "q": "A 68-year-old thin, tall woman with scoliosis and pectus excavatum has chronic cough. CT shows bronchiectasis with tree-in-bud nodules in the right middle lobe and lingula. Sputum cultures grow acid-fast bacilli. Which organism is most likely?",
+  "options": {
+   "A": "Mycobacterium avium complex",
+   "B": "Mycobacterium kansasii",
+   "C": "Mycobacterium marinum",
+   "D": "Mycobacterium tuberculosis"
+  },
+  "correct": "A",
+  "explanation": "Right middle lobe and lingular nodular bronchiectasis in an older thin woman is the classic Lady Windermere pattern of MAC disease. M. kansasii typically causes upper-lobe cavitary disease in smokers with COPD."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Nontuberculous Mycobacteria: MAC, M. abscessus",
+  "q": "A patient with nodular bronchiectatic MAC pulmonary disease meets clinical, radiographic, and microbiologic criteria for treatment. Which regimen is recommended?",
+  "options": {
+   "A": "Azithromycin monotherapy",
+   "B": "Azithromycin, ethambutol, and rifampin",
+   "C": "Isoniazid, rifampin, and pyrazinamide",
+   "D": "Levofloxacin monotherapy"
+  },
+  "correct": "B",
+  "explanation": "Guidelines recommend a macrolide-based three-drug regimen (azithromycin, ethambutol, rifampin). Macrolide monotherapy selects for macrolide resistance and should be avoided."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Nontuberculous Mycobacteria: MAC, M. abscessus",
+  "q": "A 25-year-old with cystic fibrosis grows Mycobacterium abscessus subsp. abscessus, initially macrolide-susceptible in vitro. Which feature most complicates macrolide therapy?",
+  "options": {
+   "A": "Loss of katG function",
+   "B": "rpoB mutation causing rifampin resistance",
+   "C": "Inducible erm(41) gene conferring macrolide resistance",
+   "D": "Absence of a cell wall"
+  },
+  "correct": "C",
+  "explanation": "M. abscessus subsp. abscessus carries an inducible erm(41) methylase that causes clinical macrolide resistance despite apparent early susceptibility, so extended incubation or genotyping is needed. katG mutations cause isoniazid resistance in M. tuberculosis."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Histoplasmosis, Coccidioidomycosis & Blastomycosis",
+  "q": "A 41-year-old man with AIDS (CD4 count 40/uL) from the Ohio River Valley has fever, weight loss, hepatosplenomegaly, and pancytopenia. Which is the most rapid diagnostic test?",
+  "options": {
+   "A": "Serum cryptococcal antigen",
+   "B": "Tuberculin skin test",
+   "C": "Sputum KOH preparation",
+   "D": "Urine Histoplasma antigen"
+  },
+  "correct": "D",
+  "explanation": "Disseminated histoplasmosis is common in advanced HIV in endemic areas; urine and serum Histoplasma antigen is rapid and highly sensitive. Cryptococcal antigen would not identify this organism."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Histoplasmosis, Coccidioidomycosis & Blastomycosis",
+  "q": "A 28-year-old woman who recently moved to Phoenix has fever, cough, arthralgias, and tender red nodules on her shins. Tissue from a lung biopsy would most likely show which finding?",
+  "options": {
+   "A": "Large spherules containing endospores",
+   "B": "Narrow-based budding yeast within macrophages",
+   "C": "Broad-based budding yeast",
+   "D": "Pseudohyphae with budding yeast"
+  },
+  "correct": "A",
+  "explanation": "This is coccidioidomycosis (Southwest desert, erythema nodosum, 'desert rheumatism'); tissue shows spherules with endospores. Narrow-based yeast inside macrophages characterizes histoplasmosis."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Histoplasmosis, Coccidioidomycosis & Blastomycosis",
+  "q": "A 45-year-old hunter from Wisconsin develops acute respiratory failure with diffuse infiltrates and a verrucous skin lesion; biopsy shows broad-based budding yeast. Which initial therapy is most appropriate?",
+  "options": {
+   "A": "Itraconazole alone",
+   "B": "Liposomal amphotericin B followed by itraconazole",
+   "C": "Fluconazole alone",
+   "D": "Caspofungin"
+  },
+  "correct": "B",
+  "explanation": "Severe or disseminated blastomycosis requires amphotericin B initially, then step-down itraconazole for at least 6-12 months. Itraconazole alone is reserved for mild to moderate disease; echinocandins are ineffective."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Invasive Aspergillosis: Halo Sign & Voriconazole",
+  "q": "A 52-year-old man with AML is neutropenic on day 12 of chemotherapy and has persistent fever despite broad-spectrum antibiotics. CT chest shows multiple nodules surrounded by ground-glass attenuation. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Pneumocystis jirovecii pneumonia",
+   "B": "Bacterial lobar pneumonia",
+   "C": "Invasive pulmonary aspergillosis",
+   "D": "Cryptogenic organizing pneumonia"
+  },
+  "correct": "C",
+  "explanation": "Prolonged neutropenia with persistent fever and nodules with a halo sign (hemorrhage surrounding angioinvasive hyphae) indicates invasive aspergillosis. PJP typically causes diffuse ground-glass opacities."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Invasive Aspergillosis: Halo Sign & Voriconazole",
+  "q": "A patient with proven invasive pulmonary aspergillosis after a stem cell transplant is ready to begin therapy. Which is the preferred first-line agent?",
+  "options": {
+   "A": "Fluconazole",
+   "B": "Caspofungin monotherapy",
+   "C": "Nystatin",
+   "D": "Voriconazole"
+  },
+  "correct": "D",
+  "explanation": "Voriconazole is the first-line treatment for invasive aspergillosis based on improved survival versus amphotericin B. Fluconazole has no reliable activity against Aspergillus."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Invasive Aspergillosis: Halo Sign & Voriconazole",
+  "q": "A patient with invasive aspergillosis is treated with voriconazole. What is the mechanism of action of this drug?",
+  "options": {
+   "A": "Inhibition of lanosterol 14-alpha-demethylase",
+   "B": "Inhibition of beta-1,3-D-glucan synthase",
+   "C": "Binding to ergosterol to form membrane pores",
+   "D": "Inhibition of squalene epoxidase"
+  },
+  "correct": "A",
+  "explanation": "Voriconazole, an azole, blocks fungal CYP51 (14-alpha-demethylase), depleting ergosterol. Echinocandins inhibit glucan synthase, and amphotericin binds ergosterol."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Idiopathic Pulmonary Fibrosis (IPF): UIP Pattern & Antifibrotics",
+  "q": "A 68-year-old man starts an antifibrotic for IPF and develops a rash on sun-exposed skin with nausea and anorexia. Which drug is the most likely cause?",
+  "options": {
+   "A": "Nintedanib",
+   "B": "Pirfenidone",
+   "C": "Azathioprine",
+   "D": "N-acetylcysteine"
+  },
+  "correct": "B",
+  "explanation": "Pirfenidone commonly causes photosensitivity rash and gastrointestinal upset; nintedanib typically causes diarrhea and elevated liver enzymes. Azathioprine plus prednisone is harmful in IPF."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Nonspecific Interstitial Pneumonia (NSIP): CTD-ILD",
+  "q": "A 45-year-old woman with Raynaud phenomenon, sclerodactyly, and anti-Scl-70 antibodies has progressive dyspnea. HRCT shows bilateral basal ground-glass opacities with subpleural sparing. Which pattern is most likely?",
+  "options": {
+   "A": "Usual interstitial pneumonia",
+   "B": "Cryptogenic organizing pneumonia",
+   "C": "Nonspecific interstitial pneumonia",
+   "D": "Desquamative interstitial pneumonia"
+  },
+  "correct": "C",
+  "explanation": "Systemic sclerosis-associated ILD most often shows an NSIP pattern, with basal ground-glass opacity and subpleural sparing. UIP would show honeycombing and traction bronchiectasis."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Nonspecific Interstitial Pneumonia (NSIP): CTD-ILD",
+  "q": "A woman with systemic sclerosis and progressive NSIP-pattern ILD with declining FVC needs immunosuppression. Which is the most appropriate agent?",
+  "options": {
+   "A": "Methotrexate",
+   "B": "Inhaled budesonide",
+   "C": "Hydroxychloroquine",
+   "D": "Mycophenolate mofetil"
+  },
+  "correct": "D",
+  "explanation": "Mycophenolate mofetil is first-line for SSc-ILD; cyclophosphamide is an alternative. Inhaled steroids and hydroxychloroquine are ineffective for ILD."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Nonspecific Interstitial Pneumonia (NSIP): CTD-ILD",
+  "q": "A lung biopsy from a patient with a connective tissue disease shows uniform interstitial inflammation and fibrosis with preserved alveolar architecture. Which finding favors NSIP over UIP?",
+  "options": {
+   "A": "Temporal homogeneity of the lesions",
+   "B": "Prominent fibroblastic foci",
+   "C": "Patchy subpleural honeycombing",
+   "D": "Temporal heterogeneity"
+  },
+  "correct": "A",
+  "explanation": "NSIP shows uniform, temporally homogeneous involvement; UIP shows patchy fibrosis, fibroblastic foci, and honeycombing with temporal heterogeneity."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Hypersensitivity Pneumonitis: Acute, Subacute & Chronic",
+  "q": "A 42-year-old pigeon breeder has fever, chills, cough, and dyspnea 6 hours after cleaning the loft; symptoms resolve over 2 days. Which is the most appropriate initial management?",
+  "options": {
+   "A": "Long-term nintedanib",
+   "B": "Avoidance of the inciting antigen",
+   "C": "Empiric antituberculous therapy",
+   "D": "Whole lung lavage"
+  },
+  "correct": "B",
+  "explanation": "This is acute hypersensitivity pneumonitis (types III and IV reactions to avian antigens); antigen avoidance is the cornerstone, with steroids reserved for severe or persistent disease."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Hypersensitivity Pneumonitis: Acute, Subacute & Chronic",
+  "q": "A farmer exposed to moldy hay has subacute cough and dyspnea. HRCT shows poorly defined centrilobular nodules and mosaic attenuation with air trapping on expiration. What would bronchoalveolar lavage most likely show?",
+  "options": {
+   "A": "Eosinophils above 25%",
+   "B": "Neutrophil predominance",
+   "C": "Lymphocytosis with low CD4/CD8 ratio",
+   "D": "Milky fluid with PAS-positive material"
+  },
+  "correct": "C",
+  "explanation": "Subacute HP shows BAL lymphocytosis, often with CD8 predominance. Eosinophilia suggests eosinophilic pneumonia; milky PAS-positive fluid suggests alveolar proteinosis."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Cryptogenic Organizing Pneumonia (COP)",
+  "q": "A 52-year-old man has a 6-week history of fever, cough, and dyspnea unresponsive to amoxicillin and azithromycin. Imaging shows migratory peripheral consolidations with a reversed halo sign, and peripheral eosinophils are normal. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Chronic eosinophilic pneumonia",
+   "B": "Hypersensitivity pneumonitis",
+   "C": "Usual interstitial pneumonia",
+   "D": "Cryptogenic organizing pneumonia"
+  },
+  "correct": "D",
+  "explanation": "Subacute illness unresponsive to antibiotics with peripheral or peribronchial migratory consolidations and a reversed halo sign suggests COP. Normal eosinophils argue against chronic eosinophilic pneumonia."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Cryptogenic Organizing Pneumonia (COP)",
+  "q": "Lung biopsy in a patient with suspected COP would most likely show which finding?",
+  "options": {
+   "A": "Intraluminal plugs of granulation tissue in bronchioles and alveolar ducts",
+   "B": "Temporally heterogeneous fibrosis with fibroblastic foci",
+   "C": "Noncaseating granulomas",
+   "D": "Eosinophilic infiltrates with necrotizing vasculitis"
+  },
+  "correct": "A",
+  "explanation": "COP shows Masson bodies (granulation tissue plugs) in distal airways with preserved lung architecture. Fibroblastic foci with heterogeneous fibrosis characterize UIP."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Cryptogenic Organizing Pneumonia (COP)",
+  "q": "A patient with biopsy-proven COP and hypoxemia needs treatment. Which is the most appropriate therapy?",
+  "options": {
+   "A": "Prolonged broad-spectrum antibiotics",
+   "B": "Systemic corticosteroids with a prolonged taper",
+   "C": "Nintedanib",
+   "D": "Whole lung lavage"
+  },
+  "correct": "B",
+  "explanation": "COP responds well to corticosteroids, tapered over 6-12 months because relapse on tapering is common. Antifibrotics are for progressive fibrosing ILD."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Sarcoidosis: Pulmonary Staging & Steroid Indications",
+  "q": "A 30-year-old Black man has cough, dyspnea, and erythema nodosum. Chest radiograph shows bilateral hilar lymphadenopathy with reticulonodular parenchymal infiltrates. Which radiographic stage of sarcoidosis is this?",
+  "options": {
+   "A": "Stage I",
+   "B": "Stage III",
+   "C": "Stage II",
+   "D": "Stage IV"
+  },
+  "correct": "C",
+  "explanation": "Stage II is hilar lymphadenopathy plus parenchymal infiltrates; stage I is adenopathy alone, stage III infiltrates without adenopathy, and stage IV fibrosis."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Sarcoidosis: Pulmonary Staging & Steroid Indications",
+  "q": "Which patient with sarcoidosis is the best candidate for systemic corticosteroid therapy?",
+  "options": {
+   "A": "Asymptomatic stage I with normal spirometry",
+   "B": "Lofgren syndrome with ankle arthralgia only",
+   "C": "Asymptomatic stage II with stable pulmonary function",
+   "D": "Stage II disease with progressive dyspnea and declining FVC"
+  },
+  "correct": "D",
+  "explanation": "Steroids are indicated for symptomatic progressive pulmonary disease or organ-threatening involvement (cardiac, neurologic, ocular, hypercalcemia). Asymptomatic or stable patients are observed, and Lofgren syndrome usually resolves with NSAIDs."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Sarcoidosis: Pulmonary Staging & Steroid Indications",
+  "q": "A patient with sarcoidosis develops hypercalcemia with suppressed PTH. What is the underlying mechanism?",
+  "options": {
+   "A": "Macrophage 1-alpha-hydroxylase activity producing 1,25-dihydroxyvitamin D",
+   "B": "Increased PTH-related peptide secretion",
+   "C": "Parathyroid hyperplasia",
+   "D": "Osteolytic bone metastases"
+  },
+  "correct": "A",
+  "explanation": "Granuloma macrophages convert 25-OH vitamin D to calcitriol independent of PTH regulation, raising calcium absorption. PTH is suppressed, not elevated."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Langerhans Cell Histiocytosis",
+  "q": "A 30-year-old male smoker has cough, dyspnea, and a spontaneous pneumothorax. CT shows upper-lobe predominant nodules and bizarre-shaped cysts sparing the costophrenic angles. What is the most likely diagnosis?",
+  "options": {
+   "A": "Lymphangioleiomyomatosis",
+   "B": "Pulmonary Langerhans cell histiocytosis",
+   "C": "Centrilobular emphysema",
+   "D": "Lymphocytic interstitial pneumonia"
+  },
+  "correct": "B",
+  "explanation": "Young smoker with upper-lobe nodules and cysts sparing the bases is typical of PLCH. LAM occurs in women and causes diffuse uniform thin-walled cysts."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Langerhans Cell Histiocytosis",
+  "q": "Electron microscopy of lung tissue from a patient with PLCH would most likely demonstrate which finding?",
+  "options": {
+   "A": "Lamellar bodies in type II pneumocytes",
+   "B": "Asbestos bodies",
+   "C": "Birbeck granules in CD1a-positive cells",
+   "D": "Schaumann bodies"
+  },
+  "correct": "C",
+  "explanation": "Langerhans cells are CD1a, S100, and langerin positive and contain tennis-racket-shaped Birbeck granules. Schaumann bodies are seen in sarcoid granulomas."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Langerhans Cell Histiocytosis",
+  "q": "A 28-year-old smoker is diagnosed with PLCH confined to the lungs with mild symptoms. Which is the most important first step in management?",
+  "options": {
+   "A": "Cladribine",
+   "B": "High-dose methotrexate",
+   "C": "Lung transplantation",
+   "D": "Smoking cessation"
+  },
+  "correct": "D",
+  "explanation": "Smoking cessation is the cornerstone and can lead to regression of disease. Chemotherapy is reserved for progressive or multisystem disease."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Lymphangioleiomyomatosis (LAM): TSC Association & Sirolimus",
+  "q": "A 32-year-old woman has dyspnea, recurrent pneumothorax, and a chylous pleural effusion. CT shows diffuse thin-walled cysts, and renal imaging shows angiomyolipomas. Which best explains the pathogenesis?",
+  "options": {
+   "A": "Loss of TSC1/TSC2 function with unrestrained mTOR signaling",
+   "B": "BCR-ABL fusion with constitutive tyrosine kinase activity",
+   "C": "Loss of VHL leading to HIF accumulation",
+   "D": "Activating KRAS mutation"
+  },
+  "correct": "A",
+  "explanation": "LAM, which occurs sporadically or with tuberous sclerosis, involves smooth-muscle-like cells with TSC1/2 inactivation and mTORC1 activation, with renal angiomyolipomas."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Lymphangioleiomyomatosis (LAM): TSC Association & Sirolimus",
+  "q": "A woman with LAM has progressive decline in FEV1. Which medication has been shown to stabilize lung function?",
+  "options": {
+   "A": "Prednisone",
+   "B": "Sirolimus",
+   "C": "Cyclophosphamide",
+   "D": "Pirfenidone"
+  },
+  "correct": "B",
+  "explanation": "The MILES trial showed that sirolimus, an mTOR inhibitor, stabilizes FEV1 in LAM. Corticosteroids and cytotoxics are ineffective."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Alveolar Proteinosis: Whole Lung Lavage",
+  "q": "A 40-year-old male smoker has progressive dyspnea without fever. HRCT shows crazy-paving, and BAL returns milky fluid with PAS-positive, diastase-resistant material. What is the most likely diagnosis?",
+  "options": {
+   "A": "Sarcoidosis",
+   "B": "Pneumocystis jirovecii pneumonia",
+   "C": "Pulmonary alveolar proteinosis",
+   "D": "Hypersensitivity pneumonitis"
+  },
+  "correct": "C",
+  "explanation": "Crazy-paving with milky BAL and PAS-positive lipoproteinaceous material defines PAP. PJP is an infection with fever and silver-stain-positive cysts."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Alveolar Proteinosis: Whole Lung Lavage",
+  "q": "What is the most common underlying cause of pulmonary alveolar proteinosis?",
+  "options": {
+   "A": "Mutation in the CFTR gene",
+   "B": "Deficiency of alpha-1 antitrypsin",
+   "C": "Antibodies against basement membrane collagen",
+   "D": "Autoantibodies against GM-CSF"
+  },
+  "correct": "D",
+  "explanation": "Autoimmune PAP (about 90% of cases) results from anti-GM-CSF antibodies that impair alveolar macrophage clearance of surfactant."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pulmonary Alveolar Proteinosis: Whole Lung Lavage",
+  "q": "A patient with PAP has progressive hypoxemia with PaO2 of 52 mmHg on room air. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Whole lung lavage",
+   "B": "Systemic corticosteroids",
+   "C": "Lung volume reduction surgery",
+   "D": "Long-term azithromycin"
+  },
+  "correct": "A",
+  "explanation": "Whole lung lavage is the standard therapy for symptomatic hypoxemic PAP. Corticosteroids are ineffective and may increase infection risk."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Eosinophilic Lung Diseases: Loeffler, CEP, AEP",
+  "q": "An 8-year-old child from a rural area has cough, wheeze, and eosinophilia of 18%. A chest radiograph shows transient migrating infiltrates that resolve in 2 weeks. Stool later shows large ova with a mammillated coat. Which organism is responsible?",
+  "options": {
+   "A": "Enterobius vermicularis",
+   "B": "Ascaris lumbricoides",
+   "C": "Trichuris trichiura",
+   "D": "Taenia saginata"
+  },
+  "correct": "B",
+  "explanation": "Loffler syndrome results from larval migration through the lungs, classically Ascaris. Enterobius and Trichuris lack a pulmonary phase."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Eosinophilic Lung Diseases: Loeffler, CEP, AEP",
+  "q": "A 45-year-old woman with asthma has 4 weeks of fever, night sweats, weight loss, and peripheral eosinophilia. Chest radiograph shows bilateral peripheral upper-lobe opacities. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Broad-spectrum antibiotics",
+   "B": "Antituberculous therapy",
+   "C": "Oral corticosteroids",
+   "D": "Whole lung lavage"
+  },
+  "correct": "C",
+  "explanation": "This is chronic eosinophilic pneumonia, which responds dramatically to corticosteroids, though relapse is common."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Eosinophilic Lung Diseases: Loeffler, CEP, AEP",
+  "q": "A 19-year-old man who recently began smoking has 5 days of fever, dyspnea, and hypoxemia with diffuse infiltrates unresponsive to antibiotics. Peripheral eosinophils are normal. Which finding confirms the diagnosis?",
+  "options": {
+   "A": "Positive serum ANCA",
+   "B": "Elevated serum IgE with positive Aspergillus skin test",
+   "C": "Silver-stain-positive cysts on BAL",
+   "D": "BAL eosinophils above 25%"
+  },
+  "correct": "D",
+  "explanation": "This is acute eosinophilic pneumonia, which is confirmed by BAL eosinophilia (>25%) despite initially normal peripheral eosinophils."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Occupational Lung Diseases: Asbestosis, Silicosis, Berylliosis",
+  "q": "A 70-year-old retired shipyard worker has progressive dyspnea, calcified pleural plaques, and basal fibrosis on HRCT. Which finding is characteristic on lung tissue or sputum?",
+  "options": {
+   "A": "Ferruginous bodies",
+   "B": "Eggshell calcified granulomas",
+   "C": "Non-necrotizing granulomas",
+   "D": "Birbeck granules"
+  },
+  "correct": "A",
+  "explanation": "Asbestosis shows asbestos (ferruginous) bodies: iron-coated fibers that stain with Prussian blue. Pleural plaques indicate exposure but not malignancy."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Occupational Lung Diseases: Asbestosis, Silicosis, Berylliosis",
+  "q": "A 50-year-old sandblaster has upper-lobe nodules and eggshell calcification of hilar lymph nodes. Which complication is he at particularly increased risk for?",
+  "options": {
+   "A": "Malignant mesothelioma",
+   "B": "Tuberculosis",
+   "C": "Hepatic angiosarcoma",
+   "D": "Hypersensitivity pneumonitis"
+  },
+  "correct": "B",
+  "explanation": "Chronic silicosis impairs macrophage function and increases susceptibility to TB. Mesothelioma is linked to asbestos."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Occupational Lung Diseases: Asbestosis, Silicosis, Berylliosis",
+  "q": "A 38-year-old aerospace worker has dyspnea and noncaseating granulomas on transbronchial biopsy. Which test best identifies the cause?",
+  "options": {
+   "A": "Serum angiotensin-converting enzyme level",
+   "B": "Quantiferon-TB Gold",
+   "C": "Beryllium lymphocyte proliferation test",
+   "D": "Serum precipitins to avian antigens"
+  },
+  "correct": "C",
+  "explanation": "Chronic beryllium disease mimics sarcoidosis; sensitization is demonstrated by the beryllium lymphocyte proliferation test (BeLPT). ACE elevation is nonspecific."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pleural Effusion: Light's Criteria — Exudate vs Transudate",
+  "q": "A patient has an effusion with pleural protein 4.2 g/dL (serum 6.4 g/dL) and a pleural LDH below two-thirds of the upper limit of normal serum LDH, with pleural-to-serum LDH ratio of 0.4. How is this effusion classified?",
+  "options": {
+   "A": "Transudate, because the LDH ratio is below 0.6",
+   "B": "Transudate, because pleural LDH is below two-thirds of the upper limit",
+   "C": "Indeterminate, requiring repeat thoracentesis",
+   "D": "Exudate, because pleural-to-serum protein ratio exceeds 0.5"
+  },
+  "correct": "D",
+  "explanation": "Meeting any one Light criterion defines an exudate. The protein ratio is 0.66, which is greater than 0.5."
+ },
+ {
+  "specialty": "Pulmonology",
+  "topic": "Pleural Effusion: Light's Criteria — Exudate vs Transudate",
+  "q": "A 70-year-old man with decompensated heart failure on aggressive diuresis has an effusion that marginally meets Light criteria. Which test best identifies this as a pseudoexudate?",
+  "options": {
+   "A": "Serum-to-pleural fluid albumin gradient above 1.2 g/dL",
+   "B": "Pleural fluid cytology",
+   "C": "Pleural fluid adenosine deaminase",
+   "D": "Thoracoscopic biopsy"
+  },
+  "correct": "A",
+  "explanation": "Diuresis concentrates pleural protein, producing misclassification by Light criteria; a serum-effusion albumin gradient above 1.2 g/dL indicates a transudate."
+ }
+]

@@ -1,0 +1,730 @@
+[
+ {
+  "specialty": "Endocrinology",
+  "topic": "Radioactive Iodine (RAI) Therapy: Indications & Precautions",
+  "q": "A 38-year-old woman with Graves disease is scheduled for radioactive iodine ablation. Which test must be negative before treatment?",
+  "options": {
+   "A": "Urine or serum pregnancy test",
+   "B": "Serum TSH receptor antibody",
+   "C": "Serum thyroglobulin",
+   "D": "Fine-needle aspiration of the thyroid"
+  },
+  "correct": "A",
+  "explanation": "RAI is absolutely contraindicated in pregnancy and breastfeeding because fetal thyroid concentrates iodine and is destroyed. TRAb is positive in Graves and is not a prerequisite."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Radioactive Iodine (RAI) Therapy: Indications & Precautions",
+  "q": "A 45-year-old man with Graves disease and mild active thyroid eye disease is considering RAI. Which measure best reduces the risk of RAI-associated orbitopathy worsening?",
+  "options": {
+   "A": "Pretreatment with potassium iodide",
+   "B": "Concurrent oral glucocorticoid prophylaxis",
+   "C": "Concurrent propranolol only",
+   "D": "Lowering the RAI dose to 1 mCi"
+  },
+  "correct": "B",
+  "explanation": "RAI can exacerbate Graves orbitopathy, especially in smokers or active disease; a short prednisone course prevents this. Potassium iodide would block RAI uptake and is not protective for the eye."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Primary Adrenal Insufficiency (Addison's Disease): Low Cortisol & ACTH Stimulation Test",
+  "q": "A 34-year-old woman has fatigue, weight loss, salt craving, hypotension, and hyperpigmented palmar creases. Na 128 mEq/L, K 5.6 mEq/L. Which finding is most expected?",
+  "options": {
+   "A": "Low ACTH and low cortisol",
+   "B": "High ACTH and high cortisol",
+   "C": "High ACTH and low cortisol",
+   "D": "Low ACTH and high cortisol"
+  },
+  "correct": "C",
+  "explanation": "Primary adrenal failure causes low cortisol with loss of negative feedback, so ACTH rises and drives hyperpigmentation. Low ACTH with low cortisol would indicate secondary insufficiency, which spares potassium and lacks hyperpigmentation."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Primary Adrenal Insufficiency (Addison's Disease): Low Cortisol & ACTH Stimulation Test",
+  "q": "In a patient with suspected primary adrenal insufficiency, which result on cosyntropin (250 mcg) stimulation testing confirms the diagnosis?",
+  "options": {
+   "A": "Serum cortisol rises above 18 mcg/dL at 30-60 minutes",
+   "B": "ACTH falls to undetectable levels",
+   "C": "Aldosterone rises more than twofold",
+   "D": "Serum cortisol fails to rise above about 18 mcg/dL at 30-60 minutes"
+  },
+  "correct": "D",
+  "explanation": "A peak cortisol below the cutoff (approximately 18 mcg/dL) after cosyntropin indicates adrenal insufficiency. A normal rise excludes it."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Primary Adrenal Insufficiency (Addison's Disease): Low Cortisol & ACTH Stimulation Test",
+  "q": "The most common cause of primary adrenal insufficiency in the United States and other developed countries is which of the following?",
+  "options": {
+   "A": "Autoimmune adrenalitis",
+   "B": "Tuberculosis",
+   "C": "Metastatic carcinoma",
+   "D": "Bilateral adrenal hemorrhage"
+  },
+  "correct": "A",
+  "explanation": "Autoimmune destruction (anti-21-hydroxylase antibodies) is the leading cause in developed countries, whereas tuberculosis predominates in resource-limited regions."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Secondary & Tertiary Adrenal Insufficiency",
+  "q": "A 52-year-old man who took prednisone 20 mg daily for 4 months for polymyalgia rheumatica stops it abruptly and develops fatigue, nausea, and hypotension. Potassium is normal. Which explains the normal potassium?",
+  "options": {
+   "A": "Excess mineralocorticoid effect of prednisone",
+   "B": "Preserved renin-angiotensin-aldosterone axis",
+   "C": "Hyperaldosteronism from ACTH excess",
+   "D": "Adrenal medullary compensation"
+  },
+  "correct": "B",
+  "explanation": "Exogenous glucocorticoids suppress CRH/ACTH, causing adrenal atrophy of the zona fasciculata, but aldosterone is controlled by angiotensin II and potassium and is preserved. Hyperkalemia and hyperpigmentation are therefore absent."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Secondary & Tertiary Adrenal Insufficiency",
+  "q": "A 40-year-old woman after pituitary macroadenoma resection has fatigue and hypoglycemia. Morning cortisol is 2 mcg/dL with low ACTH. Which therapy is most appropriate first when other pituitary deficiencies are also present?",
+  "options": {
+   "A": "Fludrocortisone",
+   "B": "Levothyroxine before glucocorticoid",
+   "C": "Hydrocortisone replacement before levothyroxine",
+   "D": "Growth hormone"
+  },
+  "correct": "C",
+  "explanation": "Glucocorticoids must be replaced before thyroid hormone, as levothyroxine increases cortisol clearance and may precipitate adrenal crisis. Fludrocortisone is not needed in secondary insufficiency."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Adrenal Crisis: Stress Dosing & IV Hydrocortisone",
+  "q": "A 30-year-old man with known Addison disease presents with vomiting, BP 70/40 mmHg, and confusion after a gastroenteritis episode. What is the most appropriate immediate management?",
+  "options": {
+   "A": "Oral hydrocortisone 20 mg",
+   "B": "IV fludrocortisone",
+   "C": "Dexamethasone 4 mg orally after cosyntropin test",
+   "D": "IV hydrocortisone 100 mg bolus plus isotonic saline"
+  },
+  "correct": "D",
+  "explanation": "Suspected adrenal crisis requires immediate IV hydrocortisone 100 mg and rapid saline resuscitation without waiting for testing. Fludrocortisone is unnecessary at high-dose hydrocortisone, which has mineralocorticoid activity."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Adrenal Crisis: Stress Dosing & IV Hydrocortisone",
+  "q": "A patient with primary adrenal insufficiency on hydrocortisone and fludrocortisone develops a fever of 39 C with influenza. What should be done?",
+  "options": {
+   "A": "Double or triple the oral glucocorticoid dose for the illness",
+   "B": "Continue usual doses",
+   "C": "Stop fludrocortisone",
+   "D": "Switch to inhaled steroids"
+  },
+  "correct": "A",
+  "explanation": "Sick-day rules call for doubling or tripling glucocorticoid dose during febrile illness, with parenteral hydrocortisone if vomiting. Usual replacement is insufficient for stress."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Adrenal Crisis: Stress Dosing & IV Hydrocortisone",
+  "q": "A patient on chronic glucocorticoid replacement is scheduled for major surgery under general anesthesia. Which perioperative regimen is most appropriate?",
+  "options": {
+   "A": "No change in dose",
+   "B": "Stress-dose IV hydrocortisone (e.g., 100 mg at induction, then continuous or divided doses)",
+   "C": "Fludrocortisone 0.1 mg only",
+   "D": "Withhold steroids until postoperatively"
+  },
+  "correct": "B",
+  "explanation": "Major surgery needs stress-dose IV hydrocortisone to prevent adrenal crisis, tapered to maintenance over 1-2 days. Fludrocortisone alone does not provide glucocorticoid coverage."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Cushing's Syndrome: Biochemical Testing Algorithm",
+  "q": "A 41-year-old woman has central obesity, violaceous striae, and hypertension. Which is an appropriate initial screening test?",
+  "options": {
+   "A": "Random serum cortisol",
+   "B": "Serum ACTH",
+   "C": "Late-night salivary cortisol",
+   "D": "Petrosal sinus sampling"
+  },
+  "correct": "C",
+  "explanation": "Initial tests are 24-hr urinary free cortisol, late-night salivary cortisol, or 1 mg overnight dexamethasone suppression test (two abnormal results needed). Random cortisol is unhelpful due to diurnal variation."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Cushing's Syndrome: Biochemical Testing Algorithm",
+  "q": "Confirmed ACTH-dependent Cushing syndrome is found in a patient. MRI of the pituitary is normal. High-dose dexamethasone does not suppress cortisol. Which next step best localizes the source?",
+  "options": {
+   "A": "Adrenal CT only",
+   "B": "Repeat 24-hr urine cortisol",
+   "C": "Plasma renin activity",
+   "D": "Bilateral inferior petrosal sinus sampling"
+  },
+  "correct": "D",
+  "explanation": "With ACTH-dependent disease and equivocal pituitary imaging, IPSS distinguishes pituitary from ectopic ACTH. Adrenal CT is for ACTH-independent disease."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Pheochromocytoma: 24-hr Urine Catecholamines, Alpha-Block Before Beta-Block",
+  "q": "A 35-year-old man has episodic headache, palpitations, diaphoresis, and BP 190/110 mmHg. Which is the best initial biochemical test?",
+  "options": {
+   "A": "Plasma free metanephrines or 24-hr urine fractionated metanephrines",
+   "B": "Serum cortisol",
+   "C": "Plasma renin and aldosterone",
+   "D": "Urinary 5-HIAA"
+  },
+  "correct": "A",
+  "explanation": "Metanephrines are the preferred screening test for pheochromocytoma due to high sensitivity. 5-HIAA is for carcinoid; renin/aldosterone for primary aldosteronism."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Pheochromocytoma: 24-hr Urine Catecholamines, Alpha-Block Before Beta-Block",
+  "q": "A patient with biochemically confirmed pheochromocytoma has tachycardia and hypertension. What is the correct preoperative medication sequence?",
+  "options": {
+   "A": "Beta-blocker first, then alpha-blocker",
+   "B": "Alpha-blocker first, then add beta-blocker",
+   "C": "Beta-blocker alone",
+   "D": "Diuretic alone"
+  },
+  "correct": "B",
+  "explanation": "Alpha blockade (phenoxybenzamine or doxazosin) must precede beta blockade; unopposed alpha stimulation with beta blockade causes severe hypertensive crisis."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Pheochromocytoma: 24-hr Urine Catecholamines, Alpha-Block Before Beta-Block",
+  "q": "A 28-year-old woman with pheochromocytoma has a pheochromocytoma and a family history of retinal hemangioblastomas. Which gene is most likely mutated?",
+  "options": {
+   "A": "RET",
+   "B": "MEN1",
+   "C": "VHL",
+   "D": "NF1 only"
+  },
+  "correct": "C",
+  "explanation": "Von Hippel-Lindau disease features pheochromocytoma and retinal/CNS hemangioblastomas, renal cell carcinoma. RET causes MEN2 without hemangioblastomas."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Adrenal Incidentaloma: Evaluation Algorithm & Surgical Criteria",
+  "q": "A 55-year-old woman has an incidental 2 cm homogeneous adrenal mass with unenhanced CT attenuation of 5 HU. What is the most appropriate next step?",
+  "options": {
+   "A": "Immediate adrenalectomy",
+   "B": "Percutaneous biopsy",
+   "C": "Repeat CT in 1 week",
+   "D": "Hormonal evaluation including 1 mg dexamethasone suppression test"
+  },
+  "correct": "D",
+  "explanation": "All incidentalomas need evaluation for cortisol excess (and metanephrines if not clearly lipid-rich adenoma). Low HU (10 or less) suggests benign adenoma, so biopsy and surgery are not needed."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Adrenal Incidentaloma: Evaluation Algorithm & Surgical Criteria",
+  "q": "Which adrenal incidentaloma is most likely to warrant surgical removal?",
+  "options": {
+   "A": "6 cm mass with heterogeneous appearance and irregular margins",
+   "B": "1.5 cm, 8 HU, nonfunctioning",
+   "C": "2 cm mass with 10 HU, stable at 12 months",
+   "D": "3 cm lipid-rich adenoma without hormone excess"
+  },
+  "correct": "A",
+  "explanation": "Size over 4 cm with suspicious imaging features raises concern for adrenocortical carcinoma, warranting adrenalectomy. Small, lipid-rich, nonfunctioning adenomas are observed."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Adrenal Incidentaloma: Evaluation Algorithm & Surgical Criteria",
+  "q": "Before biopsy of an adrenal incidentaloma in a patient with known lung cancer, which test must be done?",
+  "options": {
+   "A": "Serum cortisol only",
+   "B": "Plasma or urine metanephrines",
+   "C": "Serum DHEA-S",
+   "D": "ACTH level"
+  },
+  "correct": "B",
+  "explanation": "Pheochromocytoma must be excluded before biopsy to avoid hypertensive crisis. Biopsy is only considered when it would change management, such as suspected metastasis."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "MEN1 Syndrome: Parathyroid, Pituitary & Pancreas (3 P's)",
+  "q": "A 32-year-old man has recurrent peptic ulcers, hypercalcemia with elevated PTH, and a pituitary prolactinoma. Which gene is mutated?",
+  "options": {
+   "A": "RET",
+   "B": "CDKN1B only",
+   "C": "MEN1 (menin)",
+   "D": "VHL"
+  },
+  "correct": "C",
+  "explanation": "MEN1 (menin, tumor suppressor, chromosome 11q13) causes parathyroid hyperplasia, pancreatic NETs (gastrinoma), and pituitary adenomas. RET mutation causes MEN2."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "MEN1 Syndrome: Parathyroid, Pituitary & Pancreas (3 P's)",
+  "q": "What is the most common and usually first manifestation of MEN1?",
+  "options": {
+   "A": "Pituitary adenoma",
+   "B": "Insulinoma",
+   "C": "Medullary thyroid carcinoma",
+   "D": "Primary hyperparathyroidism"
+  },
+  "correct": "D",
+  "explanation": "Primary hyperparathyroidism from multigland hyperplasia occurs in nearly 100% of patients and often presents first, usually by age 20-25."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "MEN1 Syndrome: Parathyroid, Pituitary & Pancreas (3 P's)",
+  "q": "A patient with MEN1 has refractory ulcers and a fasting gastrin level markedly elevated with low gastric pH. Which tumor is the cause?",
+  "options": {
+   "A": "Gastrinoma",
+   "B": "Insulinoma",
+   "C": "VIPoma",
+   "D": "Glucagonoma"
+  },
+  "correct": "A",
+  "explanation": "Gastrinoma (Zollinger-Ellison) is the most common functional pancreatic/duodenal NET in MEN1. Elevated gastrin with gastric acid hypersecretion causes ulcers."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "MEN2A & MEN2B: RET Mutation, MTC & Pheochromocytoma",
+  "q": "A 25-year-old man with a thyroid nodule has elevated calcitonin, and his mother had pheochromocytoma and hypercalcemia. Which syndrome is likely?",
+  "options": {
+   "A": "MEN1",
+   "B": "MEN2A",
+   "C": "MEN2B",
+   "D": "Familial hypocalciuric hypercalcemia"
+  },
+  "correct": "B",
+  "explanation": "MTC, pheochromocytoma, and primary hyperparathyroidism define MEN2A, caused by RET gain-of-function mutation."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "MEN2A & MEN2B: RET Mutation, MTC & Pheochromocytoma",
+  "q": "A 6-year-old boy has mucosal neuromas, marfanoid habitus, and medullary thyroid carcinoma. What is the most appropriate management principle?",
+  "options": {
+   "A": "Observation until adulthood",
+   "B": "Radioactive iodine ablation",
+   "C": "Early prophylactic total thyroidectomy in infancy or early childhood",
+   "D": "Annual calcium screening only"
+  },
+  "correct": "C",
+  "explanation": "MEN2B has the most aggressive MTC (RET M918T), requiring prophylactic thyroidectomy within the first year of life. MTC does not take up iodine so RAI is ineffective."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "MEN2A & MEN2B: RET Mutation, MTC & Pheochromocytoma",
+  "q": "In a patient with MEN2A who has both MTC and pheochromocytoma, which sequence is correct?",
+  "options": {
+   "A": "Thyroidectomy first",
+   "B": "Parathyroidectomy first",
+   "C": "Simultaneous without blockade",
+   "D": "Adrenalectomy first after alpha-blockade"
+  },
+  "correct": "D",
+  "explanation": "Pheochromocytoma should be resected first to avoid a catecholamine crisis during thyroid surgery."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Primary Hyperparathyroidism: Calcium↑, PTH↑ & Parathyroidectomy Criteria",
+  "q": "A 58-year-old woman has calcium 11.2 mg/dL, PTH 95 pg/mL (elevated), and low phosphate. What is the most likely diagnosis?",
+  "options": {
+   "A": "Primary hyperparathyroidism",
+   "B": "Malignancy-related hypercalcemia",
+   "C": "Vitamin D intoxication",
+   "D": "Sarcoidosis"
+  },
+  "correct": "A",
+  "explanation": "Hypercalcemia with inappropriately elevated PTH is primary hyperparathyroidism, most often from a single adenoma. PTH is suppressed in the other causes."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Primary Hyperparathyroidism: Calcium↑, PTH↑ & Parathyroidectomy Criteria",
+  "q": "Which finding is an indication for parathyroidectomy in asymptomatic primary hyperparathyroidism?",
+  "options": {
+   "A": "Serum calcium 0.5 mg/dL above upper limit",
+   "B": "Calcium more than 1 mg/dL above upper limit of normal",
+   "C": "Age 55 years",
+   "D": "Mild fatigue alone"
+  },
+  "correct": "B",
+  "explanation": "Surgical criteria include calcium greater than 1 mg/dL above normal, osteoporosis (T-score -2.5 or less) or fragility fracture, age under 50, CrCl under 60, or kidney stones. Calcium of 0.5 mg/dL above normal, age 55, and mild fatigue alone do not meet criteria."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Primary Hyperparathyroidism: Calcium↑, PTH↑ & Parathyroidectomy Criteria",
+  "q": "A patient with primary hyperparathyroidism has a bone mineral density showing the greatest loss at which site?",
+  "options": {
+   "A": "Lumbar spine",
+   "B": "Femoral neck",
+   "C": "Distal one-third radius",
+   "D": "Skull"
+  },
+  "correct": "C",
+  "explanation": "PTH preferentially affects cortical bone, so the distal radius is most affected while trabecular lumbar spine is relatively preserved."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypoparathyroidism: Post-surgical & Pseudohypoparathyroidism",
+  "q": "A patient 2 days after total thyroidectomy has perioral numbness and carpopedal spasm. Which finding is expected?",
+  "options": {
+   "A": "High calcium, high PTH",
+   "B": "Low calcium, high PTH",
+   "C": "High phosphate with high PTH",
+   "D": "Low calcium, low PTH"
+  },
+  "correct": "D",
+  "explanation": "Accidental removal or devascularization of parathyroids causes hypoparathyroidism with hypocalcemia, low PTH, and high phosphate."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypoparathyroidism: Post-surgical & Pseudohypoparathyroidism",
+  "q": "A 10-year-old with short stature, round face, short fourth metacarpals, and hypocalcemia with elevated PTH most likely has which defect?",
+  "options": {
+   "A": "End-organ resistance to PTH (GNAS mutation)",
+   "B": "Parathyroid agenesis",
+   "C": "Vitamin D receptor mutation",
+   "D": "Calcium-sensing receptor activating mutation"
+  },
+  "correct": "A",
+  "explanation": "Albright hereditary osteodystrophy with PTH resistance (pseudohypoparathyroidism type 1a) has high PTH, low calcium, and high phosphate."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Hypoparathyroidism: Post-surgical & Pseudohypoparathyroidism",
+  "q": "Which is the appropriate treatment for symptomatic acute hypocalcemia with tetany?",
+  "options": {
+   "A": "Oral calcium carbonate only",
+   "B": "IV calcium gluconate",
+   "C": "Oral phosphate binders",
+   "D": "Thiazide diuretic"
+  },
+  "correct": "B",
+  "explanation": "Symptomatic acute hypocalcemia requires IV calcium gluconate with ECG monitoring. Chronic therapy is oral calcium and calcitriol."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Vitamin D Deficiency & Insufficiency: Supplementation Guidelines",
+  "q": "Which serum level is the best measure of a patient's vitamin D status?",
+  "options": {
+   "A": "1,25-dihydroxyvitamin D",
+   "B": "PTH",
+   "C": "25-hydroxyvitamin D",
+   "D": "Alkaline phosphatase"
+  },
+  "correct": "C",
+  "explanation": "25-OH vitamin D is the major circulating form with a long half-life, so it reflects stores. 1,25-OH2 D may be normal or high in deficiency."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Vitamin D Deficiency & Insufficiency: Supplementation Guidelines",
+  "q": "A 65-year-old woman has 25-OH vitamin D of 12 ng/mL. Which is a typical regimen?",
+  "options": {
+   "A": "400 IU daily for 1 week",
+   "B": "Calcitriol 0.25 mcg daily indefinitely",
+   "C": "No treatment needed",
+   "D": "Vitamin D 50,000 IU weekly for 8 weeks, then maintenance"
+  },
+  "correct": "D",
+  "explanation": "Deficiency (less than 20 ng/mL) is treated with high-dose D2 or D3 repletion followed by maintenance 1,000-2,000 IU daily."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Vitamin D Deficiency & Insufficiency: Supplementation Guidelines",
+  "q": "Which biochemical pattern is characteristic of osteomalacia from vitamin D deficiency?",
+  "options": {
+   "A": "Low or normal calcium, low phosphate, high PTH, high ALP",
+   "B": "High calcium, low PTH",
+   "C": "High phosphate, low ALP",
+   "D": "Normal calcium, normal PTH, high ALP"
+  },
+  "correct": "A",
+  "explanation": "Vitamin D deficiency causes secondary hyperparathyroidism with phosphaturia, low phosphate, and high ALP with impaired mineralization."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Osteoporosis: FRAX Score, DXA & Bisphosphonate, Denosumab, Teriparatide",
+  "q": "A postmenopausal woman has a T-score of -2.7 at the femoral neck. Which is the first-line therapy?",
+  "options": {
+   "A": "Estrogen alone",
+   "B": "Oral alendronate",
+   "C": "Calcitonin",
+   "D": "Raloxifene alone"
+  },
+  "correct": "B",
+  "explanation": "Oral bisphosphonates are first-line for most patients with osteoporosis, inhibiting osteoclast-mediated resorption."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Osteoporosis: FRAX Score, DXA & Bisphosphonate, Denosumab, Teriparatide",
+  "q": "A 70-year-old woman with severe osteoporosis and multiple vertebral fractures has failed bisphosphonates. Which anabolic agent is appropriate?",
+  "options": {
+   "A": "Denosumab",
+   "B": "Zoledronic acid",
+   "C": "Teriparatide",
+   "D": "Raloxifene"
+  },
+  "correct": "C",
+  "explanation": "Teriparatide (PTH analog) is anabolic and used for severe osteoporosis; the others are antiresorptive. Use is limited to 2 years."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Osteoporosis: FRAX Score, DXA & Bisphosphonate, Denosumab, Teriparatide",
+  "q": "A patient on denosumab stops therapy abruptly. What is the main risk?",
+  "options": {
+   "A": "Osteonecrosis of the jaw only",
+   "B": "Hypercalcemia",
+   "C": "Atypical femoral fractures only",
+   "D": "Rebound bone loss and multiple vertebral fractures"
+  },
+  "correct": "D",
+  "explanation": "Discontinuing denosumab causes rebound increase in bone turnover; follow with a bisphosphonate."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Paget's Disease of Bone: ALP↑, Mosaic Pattern & Bisphosphonates",
+  "q": "A 68-year-old man has bone pain, increased hat size, and hearing loss. ALP is markedly elevated with normal calcium and phosphate. What is the diagnosis?",
+  "options": {
+   "A": "Paget disease of bone",
+   "B": "Osteomalacia",
+   "C": "Primary hyperparathyroidism",
+   "D": "Multiple myeloma"
+  },
+  "correct": "A",
+  "explanation": "Paget disease causes elevated ALP with normal calcium and phosphate; skull involvement may cause hearing loss from ossicular or cranial nerve VIII compression."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Paget's Disease of Bone: ALP↑, Mosaic Pattern & Bisphosphonates",
+  "q": "Which is the treatment of choice for symptomatic Paget disease?",
+  "options": {
+   "A": "Calcitriol",
+   "B": "Bisphosphonate (e.g., zoledronic acid)",
+   "C": "Glucocorticoids",
+   "D": "Teriparatide"
+  },
+  "correct": "B",
+  "explanation": "Bisphosphonates suppress osteoclast activity and normalize ALP; zoledronic acid is highly effective."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Paget's Disease of Bone: ALP↑, Mosaic Pattern & Bisphosphonates",
+  "q": "A patient with long-standing Paget disease develops sudden pain and swelling over the femur with rapid growth. Which complication is most concerning?",
+  "options": {
+   "A": "Stress fracture",
+   "B": "Osteomyelitis",
+   "C": "Osteosarcoma",
+   "D": "Gout"
+  },
+  "correct": "C",
+  "explanation": "Secondary osteosarcoma is a rare but serious complication of Paget disease, presenting with new pain and swelling."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Male Hypogonadism: Primary vs Secondary, Testosterone Therapy",
+  "q": "A 30-year-old man has low libido, small firm testes, low testosterone, elevated LH and FSH. What is the most likely cause?",
+  "options": {
+   "A": "Kallmann syndrome",
+   "B": "Pituitary adenoma",
+   "C": "Hyperprolactinemia",
+   "D": "Klinefelter syndrome"
+  },
+  "correct": "D",
+  "explanation": "High gonadotropins with low testosterone indicate primary testicular failure; 47,XXY Klinefelter has small firm testes."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Male Hypogonadism: Primary vs Secondary, Testosterone Therapy",
+  "q": "A man with low testosterone, low LH, and low FSH has anosmia. What is the diagnosis?",
+  "options": {
+   "A": "Kallmann syndrome",
+   "B": "Klinefelter syndrome",
+   "C": "Mumps orchitis",
+   "D": "Noonan syndrome"
+  },
+  "correct": "A",
+  "explanation": "Kallmann syndrome is GnRH deficiency with anosmia due to impaired migration of GnRH neurons."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Male Hypogonadism: Primary vs Secondary, Testosterone Therapy",
+  "q": "Which is a contraindication to testosterone therapy?",
+  "options": {
+   "A": "Low libido",
+   "B": "Hematocrit above 54% or untreated prostate cancer",
+   "C": "Osteopenia",
+   "D": "Mild anemia"
+  },
+  "correct": "B",
+  "explanation": "Testosterone is contraindicated in prostate cancer and polycythemia; hematocrit should be monitored."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Polycystic Ovary Syndrome: Insulin Resistance & Metformin",
+  "q": "A 24-year-old woman has oligomenorrhea, hirsutism, BMI 33, and polycystic ovaries. Which is the underlying mechanism?",
+  "options": {
+   "A": "Hypoprolactinemia",
+   "B": "Premature ovarian failure",
+   "C": "Insulin resistance with hyperandrogenism",
+   "D": "Hypothyroidism"
+  },
+  "correct": "C",
+  "explanation": "Hyperinsulinemia stimulates ovarian theca androgen production and reduces SHBG; LH:FSH ratio is often elevated."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Polycystic Ovary Syndrome: Insulin Resistance & Metformin",
+  "q": "A woman with PCOS wants to conceive. What is the first-line ovulation induction agent?",
+  "options": {
+   "A": "Metformin alone",
+   "B": "Combined oral contraceptive",
+   "C": "Spironolactone",
+   "D": "Letrozole"
+  },
+  "correct": "D",
+  "explanation": "Letrozole is first-line for ovulation induction in PCOS, with higher live-birth rates than clomiphene. Spironolactone is teratogenic."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Polycystic Ovary Syndrome: Insulin Resistance & Metformin",
+  "q": "A woman with PCOS who does not desire pregnancy has irregular menses and hirsutism. Which is first-line therapy?",
+  "options": {
+   "A": "Combined oral contraceptive pills",
+   "B": "Clomiphene",
+   "C": "Finasteride only",
+   "D": "Oophorectomy"
+  },
+  "correct": "A",
+  "explanation": "COCs regulate menses, protect endometrium, and reduce androgens."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Carcinoid Tumor: 5-HIAA, Flushing & Octreotide",
+  "q": "A 55-year-old man with episodic flushing, diarrhea, and wheezing has multiple liver lesions. Which test confirms the diagnosis?",
+  "options": {
+   "A": "Serum gastrin",
+   "B": "24-hr urinary 5-HIAA",
+   "C": "Plasma metanephrines",
+   "D": "Serum VIP"
+  },
+  "correct": "B",
+  "explanation": "Carcinoid syndrome results from serotonin released by liver metastases, producing urinary 5-HIAA."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Carcinoid Tumor: 5-HIAA, Flushing & Octreotide",
+  "q": "Which drug is used to control symptoms of carcinoid syndrome?",
+  "options": {
+   "A": "Propranolol",
+   "B": "Omeprazole",
+   "C": "Octreotide",
+   "D": "Cyproheptadine only"
+  },
+  "correct": "C",
+  "explanation": "Somatostatin analogs inhibit hormone release and relieve flushing and diarrhea."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Carcinoid Tumor: 5-HIAA, Flushing & Octreotide",
+  "q": "Which cardiac lesion is typical of carcinoid heart disease?",
+  "options": {
+   "A": "Left-sided mitral stenosis",
+   "B": "Aortic regurgitation",
+   "C": "Hypertrophic cardiomyopathy",
+   "D": "Right-sided valve fibrosis (tricuspid regurgitation, pulmonic stenosis)"
+  },
+  "correct": "D",
+  "explanation": "Serotonin is inactivated by the lungs, so plaques occur on right-sided valves."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Neuroendocrine Tumors (NETs): Grading & Somatostatin Receptor Scintigraphy",
+  "q": "Neuroendocrine tumor grade is determined primarily by which feature?",
+  "options": {
+   "A": "Ki-67 proliferation index and mitotic count",
+   "B": "Tumor size only",
+   "C": "Serum chromogranin A",
+   "D": "Hormone secretion"
+  },
+  "correct": "A",
+  "explanation": "WHO grading (G1-G3) uses mitotic rate and Ki-67 index."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Neuroendocrine Tumors (NETs): Grading & Somatostatin Receptor Scintigraphy",
+  "q": "Which imaging is most sensitive for well-differentiated NETs that express somatostatin receptors?",
+  "options": {
+   "A": "FDG-PET alone",
+   "B": "68Ga-DOTATATE PET/CT",
+   "C": "Plain radiograph",
+   "D": "Ultrasound"
+  },
+  "correct": "B",
+  "explanation": "Somatostatin receptor imaging detects well-differentiated NETs; FDG is better for high-grade tumors."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Neuroendocrine Tumors (NETs): Grading & Somatostatin Receptor Scintigraphy",
+  "q": "Which serum marker is commonly used for general NET monitoring?",
+  "options": {
+   "A": "CA 19-9",
+   "B": "AFP",
+   "C": "Chromogranin A",
+   "D": "CEA"
+  },
+  "correct": "C",
+  "explanation": "Chromogranin A is a general NET marker, secreted by neuroendocrine cells."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Obesity: Pathophysiology, BMI Classification & Bariatric Surgery Criteria",
+  "q": "Which patient meets standard criteria for bariatric surgery?",
+  "options": {
+   "A": "BMI 27 without comorbidities",
+   "B": "BMI 29 with hypertension",
+   "C": "BMI 31 with no complications",
+   "D": "BMI 36 with type 2 diabetes"
+  },
+  "correct": "D",
+  "explanation": "Surgery is indicated for BMI 40 or higher, or 35 or higher with obesity-related comorbidity (e.g., T2DM)."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Obesity: Pathophysiology, BMI Classification & Bariatric Surgery Criteria",
+  "q": "Which hormone secreted by adipocytes signals satiety and is low in lipodystrophy?",
+  "options": {
+   "A": "Leptin",
+   "B": "Ghrelin",
+   "C": "Insulin",
+   "D": "Cortisol"
+  },
+  "correct": "A",
+  "explanation": "Leptin is produced by fat cells and decreases appetite; ghrelin is gastric and stimulates hunger."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Lipodystrophy: Congenital vs Acquired",
+  "q": "A child with generalized loss of subcutaneous fat, severe insulin resistance, hypertriglyceridemia, and hepatic steatosis most likely has which condition?",
+  "options": {
+   "A": "Familial partial lipodystrophy",
+   "B": "Congenital generalized lipodystrophy",
+   "C": "Cushing syndrome",
+   "D": "Kwashiorkor"
+  },
+  "correct": "B",
+  "explanation": "Berardinelli-Seip syndrome (AGPAT2 or BSCL2) causes generalized fat loss with metabolic complications."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Lipodystrophy: Congenital vs Acquired",
+  "q": "Which agent is approved for metabolic complications of generalized lipodystrophy?",
+  "options": {
+   "A": "Octreotide",
+   "B": "Orlistat",
+   "C": "Metreleptin",
+   "D": "Levothyroxine"
+  },
+  "correct": "C",
+  "explanation": "Recombinant leptin improves insulin resistance and triglycerides in leptin-deficient lipodystrophy."
+ },
+ {
+  "specialty": "Endocrinology",
+  "topic": "Lipodystrophy: Congenital vs Acquired",
+  "q": "A patient on antiretroviral therapy develops peripheral fat loss, central fat accumulation, and dyslipidemia. This is an example of which category?",
+  "options": {
+   "A": "Congenital lipodystrophy",
+   "B": "Familial partial lipodystrophy",
+   "C": "Simple obesity",
+   "D": "Acquired lipodystrophy"
+  },
+  "correct": "D",
+  "explanation": "HIV-associated lipodystrophy is an acquired form related to protease inhibitors and NRTIs."
+ }
+]

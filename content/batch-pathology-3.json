@@ -1,0 +1,639 @@
+[
+ {
+  "specialty": "Pathology",
+  "topic": "Lymphoma Pathology: Hodgkin (Reed-Sternberg) vs Non-Hodgkin",
+  "q": "A 24-year-old man has painless cervical lymphadenopathy, fever, and night sweats. Lymph node biopsy shows large binucleate cells with owl-eye nucleoli in a background of eosinophils and lymphocytes. Which immunophenotype is expected on these large cells?",
+  "options": {
+   "A": "CD5+, CD23+, CD20+",
+   "B": "CD20+, CD15-, CD30-",
+   "C": "CD15+, CD30+, CD20-",
+   "D": "CD3+, CD4+, CD8-"
+  },
+  "correct": "C",
+  "explanation": "Reed-Sternberg cells of classic Hodgkin lymphoma are CD15+ and CD30+ and usually CD20 negative. Diffuse large B-cell lymphoma would be CD20+, and CD5/CD23 positivity suggests CLL/SLL."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Multiple Myeloma: Plasma Cells, Rouleaux & Monoclonal Spike",
+  "q": "A 66-year-old man has back pain, anemia, and creatinine of 2.4 mg/dL. Peripheral smear shows RBCs stacked like coins. Which finding best explains this smear appearance?",
+  "options": {
+   "A": "Absence of central pallor from spectrin deficiency",
+   "B": "Cold agglutinin-mediated RBC clumping",
+   "C": "Fibrin strands shearing RBCs",
+   "D": "Increased serum immunoglobulin coating RBC surfaces and reducing their charge"
+  },
+  "correct": "D",
+  "explanation": "Rouleaux in myeloma results from excess monoclonal immunoglobulin neutralizing RBC surface negative charge. Cold agglutinins cause clumping, not stacking, and fibrin strands cause schistocytes."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Multiple Myeloma: Plasma Cells, Rouleaux & Monoclonal Spike",
+  "q": "A 70-year-old woman has bone pain, hypercalcemia, and anemia. Serum protein electrophoresis shows a sharp spike in the gamma region. Bone marrow biopsy would most likely show which finding?",
+  "options": {
+   "A": "Sheets of lymphoblasts with TdT positivity",
+   "B": "Clonal plasma cells greater than 10% of marrow cellularity",
+   "C": "Reed-Sternberg cells with fibrosis",
+   "D": "Hypocellular marrow replaced by fat"
+  },
+  "correct": "B",
+  "explanation": "Multiple myeloma is diagnosed with 10% or more clonal plasma cells (with myeloma-defining events) and a monoclonal protein. Lymphoblasts indicate ALL."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Multiple Myeloma: Plasma Cells, Rouleaux & Monoclonal Spike",
+  "q": "A patient with multiple myeloma has renal failure. Urine dipstick for protein is negative, but sulfosalicylic acid test is strongly positive. Which substance accounts for this renal injury?",
+  "options": {
+   "A": "Myoglobin pigment casts",
+   "B": "Uric acid crystals in collecting ducts",
+   "C": "Monoclonal free light chains forming casts in distal tubules",
+   "D": "Immune complex deposition in glomerular basement membrane"
+  },
+  "correct": "C",
+  "explanation": "Bence Jones proteins (free light chains) are not detected by dipstick (albumin-sensitive) but by sulfosalicylic acid; they cause cast nephropathy. Immune complex disease would not explain the dipstick-negative proteinuria."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Coagulation Disorder Pathology: DIC, TTP & HUS",
+  "q": "A 35-year-old woman with placental abruption develops bleeding from IV sites. Labs show prolonged PT and aPTT, low platelets, low fibrinogen, and elevated D-dimer. Smear shows schistocytes. What is the underlying mechanism?",
+  "options": {
+   "A": "Shiga toxin-mediated endothelial injury",
+   "B": "Widespread activation of coagulation with consumption of factors and platelets",
+   "C": "ADAMTS13 deficiency causing ultra-large vWF multimers",
+   "D": "Antibodies against platelet factor 4"
+  },
+  "correct": "B",
+  "explanation": "DIC from obstetric tissue factor release causes systemic thrombin generation with consumption of platelets and fibrinogen, prolonging PT and aPTT. In TTP, PT and aPTT are normal."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Coagulation Disorder Pathology: DIC, TTP & HUS",
+  "q": "A 28-year-old woman has fever, confusion, thrombocytopenia, microangiopathic hemolytic anemia, and renal dysfunction. PT and aPTT are normal. Which is the most appropriate initial treatment?",
+  "options": {
+   "A": "Heparin infusion",
+   "B": "Intravenous cryoprecipitate alone",
+   "C": "Plasma exchange",
+   "D": "Platelet transfusion"
+  },
+  "correct": "C",
+  "explanation": "This is TTP (ADAMTS13 deficiency), treated urgently with plasma exchange plus immunosuppression. Platelet transfusion may worsen microthrombi."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Coagulation Disorder Pathology: DIC, TTP & HUS",
+  "q": "A 4-year-old boy has bloody diarrhea for 3 days, followed by pallor, oliguria, and petechiae. Labs show hemolytic anemia with schistocytes, thrombocytopenia, and elevated creatinine. Which organism is most likely responsible?",
+  "options": {
+   "A": "Campylobacter jejuni",
+   "B": "Clostridioides difficile",
+   "C": "Salmonella typhi",
+   "D": "Escherichia coli O157:H7"
+  },
+  "correct": "D",
+  "explanation": "Typical HUS follows STEC (O157:H7) infection with Shiga toxin damaging endothelium, causing the triad of MAHA, thrombocytopenia, and AKI. Campylobacter is associated with Guillain-Barre, not HUS."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Bone & Soft Tissue Tumors: Osteosarcoma, Ewing Sarcoma, Chondrosarcoma",
+  "q": "A 15-year-old boy has knee pain and swelling. Radiograph of the distal femur shows a sunburst pattern with periosteal elevation (Codman triangle). Biopsy would most likely show which finding?",
+  "options": {
+   "A": "Multinucleated giant cells with stromal cells",
+   "B": "Malignant spindle cells producing osteoid",
+   "C": "Atypical chondrocytes in hyaline cartilage matrix",
+   "D": "Small round blue cells with glycogen-rich cytoplasm"
+  },
+  "correct": "B",
+  "explanation": "Osteosarcoma is defined by malignant cells producing osteoid and arises in the metaphysis of long bones. Small round blue cells indicate Ewing sarcoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Bone & Soft Tissue Tumors: Osteosarcoma, Ewing Sarcoma, Chondrosarcoma",
+  "q": "A 12-year-old boy has fever, leukocytosis, and pain in the mid-femur. Radiograph shows an lytic lesion with onion-skin periosteal reaction. Which translocation is characteristic of this tumor?",
+  "options": {
+   "A": "t(9;22)",
+   "B": "t(8;14)",
+   "C": "t(11;22)",
+   "D": "t(X;18)"
+  },
+  "correct": "C",
+  "explanation": "Ewing sarcoma carries t(11;22) producing EWS-FLI1 fusion; it resembles osteomyelitis clinically. t(X;18) is synovial sarcoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Bone & Soft Tissue Tumors: Osteosarcoma, Ewing Sarcoma, Chondrosarcoma",
+  "q": "A 58-year-old man has a slowly enlarging mass of the pelvis. Radiograph shows a lesion with popcorn-like calcifications. Biopsy reveals atypical chondrocytes with hyperchromatic nuclei in a cartilaginous matrix. What is the most likely diagnosis?",
+  "options": {
+   "A": "Osteochondroma",
+   "B": "Osteoid osteoma",
+   "C": "Giant cell tumor",
+   "D": "Chondrosarcoma"
+  },
+  "correct": "D",
+  "explanation": "Chondrosarcoma is a malignant cartilage-forming tumor typically in adults in the axial skeleton or pelvis. Osteochondroma is benign and occurs in adolescents."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "CNS Pathology: Astrocytoma, Glioblastoma (Pseudopalisading), Meningioma",
+  "q": "A 62-year-old man has headaches and a rapidly progressive hemiparesis. MRI shows a ring-enhancing frontal mass crossing the corpus callosum. Histology shows necrosis surrounded by pseudopalisading tumor cells. What is the diagnosis?",
+  "options": {
+   "A": "Pilocytic astrocytoma",
+   "B": "Glioblastoma",
+   "C": "Meningioma",
+   "D": "Oligodendroglioma"
+  },
+  "correct": "B",
+  "explanation": "Glioblastoma shows pseudopalisading necrosis and microvascular proliferation and often forms a butterfly lesion across the corpus callosum. Oligodendroglioma shows fried-egg cells."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "CNS Pathology: Astrocytoma, Glioblastoma (Pseudopalisading), Meningioma",
+  "q": "A 55-year-old woman has a slowly progressive headache and seizure. CT shows an extra-axial dural-based mass with a dural tail. Histology shows whorled cells with psammoma bodies. Which factor is most strongly associated with this tumor?",
+  "options": {
+   "A": "Mutation of RB1",
+   "B": "Mutation of VHL",
+   "C": "Mutation of TSC1",
+   "D": "Loss of NF2 gene function"
+  },
+  "correct": "D",
+  "explanation": "Meningiomas are associated with NF2 (merlin) loss and with prior radiation; they are typically benign, extra-axial, and show whorls with psammoma bodies."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "CNS Pathology: Astrocytoma, Glioblastoma (Pseudopalisading), Meningioma",
+  "q": "A 7-year-old child has ataxia and a cystic cerebellar mass with a mural nodule. Biopsy shows bipolar cells with Rosenthal fibers. What is the likely behavior of this tumor?",
+  "options": {
+   "A": "Spread to lungs",
+   "B": "Frequent drop metastases via CSF",
+   "C": "Benign, with good prognosis after resection",
+   "D": "Highly aggressive with rapid death"
+  },
+  "correct": "C",
+  "explanation": "Pilocytic astrocytoma (Rosenthal fibers, cystic with mural nodule) is a low-grade WHO grade 1 tumor with excellent prognosis after resection. Medulloblastoma is the one with drop metastases."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Prion Diseases: Spongiform Encephalopathy & Florid Plaques",
+  "q": "A 60-year-old man has rapidly progressive dementia, myoclonus, and ataxia over 3 months. EEG shows periodic sharp wave complexes. Brain biopsy would most likely show which finding?",
+  "options": {
+   "A": "Neurofibrillary tangles and amyloid plaques",
+   "B": "Perivascular lymphocytic cuffing",
+   "C": "Spongiform vacuolation of cortical neurons without inflammation",
+   "D": "Lewy bodies in substantia nigra"
+  },
+  "correct": "C",
+  "explanation": "Sporadic Creutzfeldt-Jakob disease shows spongiform change, neuronal loss, and gliosis without inflammatory infiltrates. Perivascular lymphocytes suggest viral encephalitis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Prion Diseases: Spongiform Encephalopathy & Florid Plaques",
+  "q": "A 28-year-old man in the United Kingdom has psychiatric symptoms, then ataxia and dementia. Brain histology shows kuru-like amyloid plaques surrounded by vacuoles. Which variant is most likely?",
+  "options": {
+   "A": "Sporadic Creutzfeldt-Jakob disease",
+   "B": "Progressive multifocal leukoencephalopathy",
+   "C": "Gerstmann-Straussler-Scheinker disease",
+   "D": "Variant Creutzfeldt-Jakob disease"
+  },
+  "correct": "D",
+  "explanation": "Variant CJD, linked to bovine spongiform encephalopathy, affects younger patients with psychiatric onset and shows florid plaques. Sporadic CJD usually occurs in older adults."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Prion Diseases: Spongiform Encephalopathy & Florid Plaques",
+  "q": "Which statement best describes the pathogenic agent of Creutzfeldt-Jakob disease?",
+  "options": {
+   "A": "Misfolded protein with increased beta-pleated sheet content that is protease resistant",
+   "B": "Slow DNA virus that integrates into neurons",
+   "C": "Gram-positive bacillus",
+   "D": "Autoantibody against neuronal NMDA receptors"
+  },
+  "correct": "A",
+  "explanation": "Prion disease results from conversion of PrPc (alpha-helix) to PrPsc (beta-sheet), which is protease resistant and propagates by templating. It contains no nucleic acid."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Neuropathology: Alzheimer (Plaques & Tangles), Parkinson (Lewy Bodies)",
+  "q": "A 74-year-old woman has progressive memory loss. Autopsy brain shows cortical atrophy, extracellular plaques, and intraneuronal flame-shaped inclusions. What is the major component of the extracellular plaques?",
+  "options": {
+   "A": "Beta-amyloid",
+   "B": "TDP-43",
+   "C": "Alpha-synuclein",
+   "D": "Hyperphosphorylated tau"
+  },
+  "correct": "A",
+  "explanation": "Senile plaques are composed of beta-amyloid derived from APP, whereas neurofibrillary tangles are hyperphosphorylated tau. Alpha-synuclein forms Lewy bodies."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Neuropathology: Alzheimer (Plaques & Tangles), Parkinson (Lewy Bodies)",
+  "q": "A 68-year-old man has resting tremor, bradykinesia, and rigidity. Pathology of the midbrain would likely show which finding?",
+  "options": {
+   "A": "Spongiform change",
+   "B": "Loss of pigmented neurons in substantia nigra pars compacta with Lewy bodies",
+   "C": "Atrophy of caudate with neuronal loss",
+   "D": "Pick bodies in frontal lobes"
+  },
+  "correct": "B",
+  "explanation": "Parkinson disease features loss of dopaminergic neurons in the substantia nigra pars compacta with alpha-synuclein-containing Lewy bodies. Caudate atrophy is Huntington disease."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Neuropathology: Alzheimer (Plaques & Tangles), Parkinson (Lewy Bodies)",
+  "q": "A 45-year-old man with Down syndrome develops dementia. Which gene location explains the increased early risk of Alzheimer disease in this condition?",
+  "options": {
+   "A": "Tau gene on chromosome 17",
+   "B": "APP gene on chromosome 21",
+   "C": "ApoE4 on chromosome 19",
+   "D": "Presenilin 1 on chromosome 14"
+  },
+  "correct": "B",
+  "explanation": "The APP gene lies on chromosome 21, so trisomy leads to overproduction of beta-amyloid. ApoE4 is a risk factor in sporadic disease but does not explain Down syndrome."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Skin Pathology: Melanoma Breslow Thickness, BCC vs SCC Histology",
+  "q": "A 55-year-old man has a pigmented lesion removed from his back. Which histologic feature is the most important prognostic factor for localized melanoma?",
+  "options": {
+   "A": "Patient age",
+   "B": "Degree of pigmentation",
+   "C": "Lesion diameter",
+   "D": "Breslow thickness"
+  },
+  "correct": "D",
+  "explanation": "Breslow depth, measured from the granular layer to the deepest tumor cell, is the strongest prognostic factor for localized melanoma. Pigmentation is not prognostic."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Skin Pathology: Melanoma Breslow Thickness, BCC vs SCC Histology",
+  "q": "A 65-year-old farmer has a pearly papule with telangiectasias on the nose. Biopsy shows nests of basaloid cells with peripheral palisading and retraction artifact. What is the most likely behavior?",
+  "options": {
+   "A": "Locally invasive and rarely metastasizes",
+   "B": "Hematogenous spread to lungs",
+   "C": "Frequent early lymph node metastasis",
+   "D": "Rapid progression to death"
+  },
+  "correct": "A",
+  "explanation": "Basal cell carcinoma is locally invasive and very rarely metastasizes. SCC has a higher metastatic potential."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Skin Pathology: Melanoma Breslow Thickness, BCC vs SCC Histology",
+  "q": "A 70-year-old man has a scaly ulcerated lesion on the lower lip. Biopsy shows atypical squamous cells with keratin pearls and intercellular bridges. What is this lesion?",
+  "options": {
+   "A": "Basal cell carcinoma",
+   "B": "Squamous cell carcinoma",
+   "C": "Actinic keratosis",
+   "D": "Melanoma"
+  },
+  "correct": "B",
+  "explanation": "Keratin pearls and intercellular bridges characterize squamous cell carcinoma; actinic keratosis lacks full-thickness invasion into the dermis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Gynecologic Pathology: CIN Grading, Endometrial Hyperplasia & Cancer",
+  "q": "A 29-year-old woman has a Pap smear showing HSIL. Colposcopic biopsy shows dysplastic cells in the basal two thirds of epithelium. How is this lesion graded?",
+  "options": {
+   "A": "Invasive carcinoma",
+   "B": "CIN 1",
+   "C": "CIN 3",
+   "D": "CIN 2"
+  },
+  "correct": "D",
+  "explanation": "CIN 2 involves up to two thirds of epithelial thickness; CIN 1 involves the lower third and CIN 3 involves full thickness. The basement membrane is intact so it is not invasive."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Gynecologic Pathology: CIN Grading, Endometrial Hyperplasia & Cancer",
+  "q": "A 56-year-old obese postmenopausal woman has vaginal bleeding. Endometrial biopsy shows glands with cytologic atypia and crowded architecture. What is the most important risk factor driving this process?",
+  "options": {
+   "A": "Tamoxifen-induced hypoestrogenism",
+   "B": "Unopposed estrogen exposure",
+   "C": "Multiparity",
+   "D": "Progestin therapy"
+  },
+  "correct": "B",
+  "explanation": "Atypical endometrial hyperplasia arises from prolonged unopposed estrogen (obesity peripheral aromatization), and is a precursor to endometrioid carcinoma. Progestins are protective."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Gynecologic Pathology: CIN Grading, Endometrial Hyperplasia & Cancer",
+  "q": "Which gene abnormality is most commonly found in endometrioid endometrial carcinoma?",
+  "options": {
+   "A": "BRCA1 mutation",
+   "B": "PTEN inactivation",
+   "C": "TP53 mutation as the major early event",
+   "D": "RB1 deletion"
+  },
+  "correct": "B",
+  "explanation": "Type I endometrioid carcinoma commonly involves PTEN loss and microsatellite instability. TP53 mutation is typical of serous carcinoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Breast Cancer Pathology: DCIS, IDC & Molecular Subtypes (ER, PR, HER2)",
+  "q": "A 52-year-old woman has a mammographic finding of clustered microcalcifications. Biopsy shows malignant cells filling ducts with comedonecrosis and an intact basement membrane. What is the diagnosis?",
+  "options": {
+   "A": "Paget disease",
+   "B": "Invasive ductal carcinoma",
+   "C": "Lobular carcinoma in situ",
+   "D": "Ductal carcinoma in situ"
+  },
+  "correct": "D",
+  "explanation": "DCIS with comedonecrosis and calcifications is confined within the basement membrane. Invasive carcinoma needs stromal invasion."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Breast Cancer Pathology: DCIS, IDC & Molecular Subtypes (ER, PR, HER2)",
+  "q": "A 48-year-old woman has breast cancer that is ER-negative, PR-negative, and HER2-negative. Which is the molecular subtype?",
+  "options": {
+   "A": "Triple-negative (basal-like)",
+   "B": "Luminal A",
+   "C": "HER2-enriched",
+   "D": "Luminal B"
+  },
+  "correct": "A",
+  "explanation": "Triple-negative cancers lack ER, PR, and HER2 and are associated with BRCA1 mutations; they do not respond to endocrine or HER2-targeted therapy."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Prostate Cancer: Gleason Score & Grading Groups",
+  "q": "A 68-year-old man has prostate adenocarcinoma on biopsy with a primary Gleason pattern 3 and secondary pattern 4. What is the Gleason score and grade group?",
+  "options": {
+   "A": "7 (3+4); Grade Group 2",
+   "B": "6; Grade Group 1",
+   "C": "8; Grade Group 4",
+   "D": "9; Grade Group 5"
+  },
+  "correct": "A",
+  "explanation": "Primary 3 plus secondary 4 equals 7 (3+4), grade group 2. A score of 4+3 would be grade group 3."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Prostate Cancer: Gleason Score & Grading Groups",
+  "q": "Which is the lowest Gleason score currently assigned to a biopsy-proven prostate adenocarcinoma, corresponding to Grade Group 1?",
+  "options": {
+   "A": "4",
+   "B": "2",
+   "C": "7",
+   "D": "6"
+  },
+  "correct": "D",
+  "explanation": "Current practice no longer assigns scores below 6; Gleason 6 (3+3) is Grade Group 1."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Prostate Cancer: Gleason Score & Grading Groups",
+  "q": "A 70-year-old man has prostate cancer. Which histologic finding is characteristic of adenocarcinoma rather than benign hyperplasia?",
+  "options": {
+   "A": "Papillary infoldings with two cell layers",
+   "B": "Absence of basal cell layer in glands",
+   "C": "Corpora amylacea",
+   "D": "Stromal and glandular proliferation with intact basal cells"
+  },
+  "correct": "B",
+  "explanation": "Malignant prostatic glands lack basal cells (negative for p63/high molecular weight cytokeratin); benign glands retain the basal layer."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Testicular Tumors: Seminoma vs Non-seminoma",
+  "q": "A 26-year-old man has a painless testicular mass. Biopsy shows sheets of uniform cells with clear cytoplasm and fibrous septa with lymphocytes. Serum AFP is normal. What is the diagnosis?",
+  "options": {
+   "A": "Teratoma",
+   "B": "Yolk sac tumor",
+   "C": "Embryonal carcinoma",
+   "D": "Seminoma"
+  },
+  "correct": "D",
+  "explanation": "Seminoma shows fried-egg cells in lobules with lymphocytic septa and is highly radiosensitive. Yolk sac tumor raises AFP."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Testicular Tumors: Seminoma vs Non-seminoma",
+  "q": "A 3-year-old boy has a testicular mass and elevated AFP. Histology shows Schiller-Duval bodies. What is the diagnosis?",
+  "options": {
+   "A": "Yolk sac tumor",
+   "B": "Seminoma",
+   "C": "Choriocarcinoma",
+   "D": "Leydig cell tumor"
+  },
+  "correct": "A",
+  "explanation": "Yolk sac tumor, the most common prepubertal testicular tumor, produces AFP and displays Schiller-Duval bodies. Choriocarcinoma elevates hCG."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Testicular Tumors: Seminoma vs Non-seminoma",
+  "q": "A 24-year-old man has hemoptysis and a testicular mass. Labs show markedly elevated beta-hCG. Histology would likely show which finding?",
+  "options": {
+   "A": "Mature tissues from three germ layers",
+   "B": "Fried-egg cells",
+   "C": "Cytotrophoblasts and syncytiotrophoblasts with hemorrhage",
+   "D": "Glandular cells with papillary pattern"
+  },
+  "correct": "C",
+  "explanation": "Choriocarcinoma consists of cytotrophoblast and syncytiotrophoblast, is hemorrhagic, and spreads early hematogenously to lungs."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Immunohistochemistry Panels: Common Tumor Markers (PSA, CEA, AFP, CA-125)",
+  "q": "A woman has a pelvic mass. Which tumor marker is most useful for monitoring recurrence of ovarian serous cystadenocarcinoma?",
+  "options": {
+   "A": "CEA",
+   "B": "PSA",
+   "C": "CA-125",
+   "D": "AFP"
+  },
+  "correct": "C",
+  "explanation": "CA-125 is used to monitor epithelial ovarian cancer response and recurrence but is not suitable for screening."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cytopathology: Pap Test Bethesda System & FNA Adequacy",
+  "q": "Which Bethesda category is applied to a Pap smear showing koilocytes and mild nuclear enlargement involving the squamous cells?",
+  "options": {
+   "A": "High-grade squamous intraepithelial lesion",
+   "B": "Atypical glandular cells",
+   "C": "Low-grade squamous intraepithelial lesion",
+   "D": "Squamous cell carcinoma"
+  },
+  "correct": "C",
+  "explanation": "Koilocytes with mild atypia indicate HPV effect classified as LSIL, corresponding to CIN 1."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cytopathology: Pap Test Bethesda System & FNA Adequacy",
+  "q": "A thyroid nodule FNA contains only a few follicular cells with abundant blood. How is this specimen categorized?",
+  "options": {
+   "A": "Benign",
+   "B": "Follicular neoplasm",
+   "C": "Nondiagnostic and requires repeat FNA",
+   "D": "Malignant"
+  },
+  "correct": "C",
+  "explanation": "Specimens with insufficient follicular cells are nondiagnostic (Bethesda I) and warrant repeat FNA, usually under ultrasound guidance."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cytopathology: Pap Test Bethesda System & FNA Adequacy",
+  "q": "What is the main advantage of liquid-based cytology over conventional Pap smear?",
+  "options": {
+   "A": "Reduced unsatisfactory slides and permits HPV testing from the same sample",
+   "B": "Eliminates need for cytotechnologist",
+   "C": "Cheaper cost",
+   "D": "Higher specificity than histology"
+  },
+  "correct": "A",
+  "explanation": "Liquid-based preparations give cleaner slides with fewer obscuring elements and allow reflex HPV testing."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Molecular Pathology: Mutation Analysis, FISH & NGS in Cancer",
+  "q": "A lung adenocarcinoma biopsy is tested and found to have an EGFR exon 19 deletion. Which therapy is indicated?",
+  "options": {
+   "A": "Imatinib",
+   "B": "Trastuzumab",
+   "C": "Vemurafenib",
+   "D": "Tyrosine kinase inhibitor such as osimertinib"
+  },
+  "correct": "D",
+  "explanation": "EGFR-mutant non-small cell lung cancer responds to EGFR tyrosine kinase inhibitors. Vemurafenib targets BRAF V600E."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Molecular Pathology: Mutation Analysis, FISH & NGS in Cancer",
+  "q": "Which technique uses fluorescent probes to detect HER2 gene amplification in breast tumor tissue?",
+  "options": {
+   "A": "FISH",
+   "B": "Western blot",
+   "C": "Flow cytometry",
+   "D": "Sanger sequencing of mRNA"
+  },
+  "correct": "A",
+  "explanation": "Fluorescence in situ hybridization detects gene amplification and translocations in tissue sections, used to confirm equivocal HER2 IHC."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Molecular Pathology: Mutation Analysis, FISH & NGS in Cancer",
+  "q": "What is the main advantage of next-generation sequencing in oncology compared with single-gene PCR?",
+  "options": {
+   "A": "Simultaneously evaluates many genes for actionable mutations",
+   "B": "Is faster than IHC for all markers",
+   "C": "Requires no tumor DNA",
+   "D": "Detects only protein expression"
+  },
+  "correct": "A",
+  "explanation": "NGS panels assess numerous genes in parallel, allowing detection of multiple actionable alterations from limited tissue."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Forensic Pathology: Time of Death, Injury Patterns & Cause vs Manner of Death",
+  "q": "A body is found with rigidity that is fully established in the jaw and upper limbs, with livor mortis that does not blanch with pressure. Approximately how long ago did death occur?",
+  "options": {
+   "A": "About 8-12 hours",
+   "B": "More than 48 hours",
+   "C": "Less than 1 hour",
+   "D": "About 20 minutes"
+  },
+  "correct": "A",
+  "explanation": "Livor mortis becomes fixed at around 8-12 hours, and rigor mortis is fully developed by about 12 hours, starting in small muscles."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Forensic Pathology: Time of Death, Injury Patterns & Cause vs Manner of Death",
+  "q": "A man with a known heart condition collapses and dies when assaulted and frightened by a robber. On the death certificate, what is the manner of death?",
+  "options": {
+   "A": "Undetermined",
+   "B": "Accident",
+   "C": "Homicide",
+   "D": "Natural"
+  },
+  "correct": "C",
+  "explanation": "Death precipitated by another person's act is classified as homicide even if underlying disease contributed; the cause of death would be cardiac arrhythmia."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Forensic Pathology: Time of Death, Injury Patterns & Cause vs Manner of Death",
+  "q": "Which finding at autopsy indicates a wound was inflicted before death (antemortem)?",
+  "options": {
+   "A": "Waxy skin",
+   "B": "Dry parchment-like margin",
+   "C": "Vital reaction with hemorrhage and inflammation",
+   "D": "Absence of bleeding"
+  },
+  "correct": "C",
+  "explanation": "Antemortem injuries show hemorrhage and vital inflammatory reaction, while postmortem injuries show little bleeding and dry margins."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Autopsy Technique & Gross Organ Examination",
+  "q": "During autopsy, which organ weight is considered as heart enlargement in adults, suggestive of hypertrophy?",
+  "options": {
+   "A": "About 250 g",
+   "B": "Greater than 100 g",
+   "C": "Greater than 400 g",
+   "D": "Greater than 150 g"
+  },
+  "correct": "C",
+  "explanation": "Normal adult heart weighs roughly 250-350 g; weights above about 400 g indicate cardiomegaly."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Autopsy Technique & Gross Organ Examination",
+  "q": "What is the typical purpose of the Y-shaped or I-shaped incision at autopsy?",
+  "options": {
+   "A": "Allow access to thoracic and abdominal organs for en bloc removal",
+   "B": "Perform spinal exam",
+   "C": "Take blood cultures",
+   "D": "Preserve brain specimens"
+  },
+  "correct": "A",
+  "explanation": "The Y or I incision exposes the chest and abdomen so organs can be removed and examined, while the head is entered via coronal scalp incision."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Autopsy Technique & Gross Organ Examination",
+  "q": "Which gross appearance of the liver would suggest nutmeg liver at autopsy?",
+  "options": {
+   "A": "Diffusely nodular small shrunken liver",
+   "B": "Uniformly yellow enlargement",
+   "C": "Multiple white nodules",
+   "D": "Alternating pale and dark red mottling from chronic passive congestion"
+  },
+  "correct": "D",
+  "explanation": "Nutmeg liver reflects centrilobular congestion in right heart failure. Yellow enlargement indicates steatosis; shrunken nodular indicates cirrhosis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Laboratory Quality Control & Pre-analytical Variables",
+  "q": "A serum sample for potassium is drawn from a patient with a hemolyzed specimen. How will the result likely be affected?",
+  "options": {
+   "A": "Falsely elevated potassium",
+   "B": "Falsely lowered potassium",
+   "C": "Falsely lowered sodium and calcium only",
+   "D": "No change"
+  },
+  "correct": "A",
+  "explanation": "Hemolysis releases intracellular potassium, producing spuriously high values; the sample should be redrawn."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Laboratory Quality Control & Pre-analytical Variables",
+  "q": "A laboratory control value falls outside 3 standard deviations from the mean on a single run. What is the appropriate action?",
+  "options": {
+   "A": "Recalibrate mean",
+   "B": "Reject the run and investigate before reporting patient results",
+   "C": "Average with the next control",
+   "D": "Report results and continue"
+  },
+  "correct": "B",
+  "explanation": "A 1-3s violation is a Westgard rejection rule indicating random error or a significant problem, so patient results should be withheld pending investigation."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Laboratory Quality Control & Pre-analytical Variables",
+  "q": "Which pre-analytical error will most likely falsely prolong coagulation times in a citrate tube?",
+  "options": {
+   "A": "Underfilled tube causing excess citrate to blood ratio",
+   "B": "Overly short tourniquet time",
+   "C": "Correct 9:1 blood to citrate ratio",
+   "D": "Gentle inversion"
+  },
+  "correct": "A",
+  "explanation": "Underfilling creates excess citrate relative to blood, binding added calcium in the assay and prolonging PT/aPTT."
+ }
+]

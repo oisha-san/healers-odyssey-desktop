@@ -1,0 +1,652 @@
+[
+ {
+  "specialty": "Psychiatry",
+  "topic": "Mental Status Examination (MSE): Components & Documentation",
+  "q": "During an interview, a clinician asks a patient what he would do if he found a stamped, addressed envelope lying on the street. Which component of the mental status examination is being assessed?",
+  "options": {
+   "A": "Insight",
+   "B": "Judgment",
+   "C": "Abstract thinking",
+   "D": "Orientation"
+  },
+  "correct": "B",
+  "explanation": "Asking how a person would act in a hypothetical social situation tests judgment. Insight concerns awareness of one's own illness, and abstract thinking is tested with proverbs or similarities."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Mental Status Examination (MSE): Components & Documentation",
+  "q": "A 40-year-old man says he has felt 'sad all the time' for weeks. During the interview his face shows little expression and does not change with topic. Which documentation is most accurate?",
+  "options": {
+   "A": "Mood: sad (subjective); affect: flat",
+   "B": "Mood: flat; affect: sad",
+   "C": "Mood: sad; affect: euthymic and broad",
+   "D": "Mood: euthymic; affect: labile"
+  },
+  "correct": "A",
+  "explanation": "Mood is the patient's sustained subjective emotional state, whereas affect is the clinician's observation of expressed emotion. Here mood is sad and affect is flat or restricted."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Mental Status Examination (MSE): Components & Documentation",
+  "q": "A 33-year-old man tells the interviewer that his neighbors are poisoning his food through the ventilation system. He speaks in a logical, goal-directed manner. Under which MSE heading should this belief be recorded?",
+  "options": {
+   "A": "Thought process",
+   "B": "Perception",
+   "C": "Thought content",
+   "D": "Cognition"
+  },
+  "correct": "C",
+  "explanation": "A fixed false belief is a delusion and is recorded under thought content. Thought process describes the form of thinking (for example, loose associations or flight of ideas), which is intact here."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychiatric Interview Techniques & Therapeutic Alliance",
+  "q": "A 29-year-old woman hesitates while describing an assault. The clinician says, 'It sounds like that experience was terribly painful for you.' Which interviewing technique is this?",
+  "options": {
+   "A": "Confrontation",
+   "B": "Interpretation",
+   "C": "Premature reassurance",
+   "D": "Empathic reflection (validation)"
+  },
+  "correct": "D",
+  "explanation": "Naming and acknowledging the patient's emotion is empathic reflection, which builds therapeutic alliance. Confrontation points out inconsistencies, and interpretation offers unconscious meaning."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychiatric Interview Techniques & Therapeutic Alliance",
+  "q": "A 45-year-old man with persecutory delusions is guarded and distrustful on interview. Which approach best supports rapport?",
+  "options": {
+   "A": "Remain calm and respectful, acknowledge his distress, and neither argue with nor endorse the delusion",
+   "B": "Tell him firmly that his beliefs are false",
+   "C": "Agree that he is being persecuted to gain trust",
+   "D": "Sit very close and use frequent touch to reassure him"
+  },
+  "correct": "A",
+  "explanation": "Paranoid patients respond to honesty, respect and neutrality without colluding with or directly challenging delusions. Arguing or agreeing both damage the alliance."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Psychiatric Interview Techniques & Therapeutic Alliance",
+  "q": "A clinician needs to assess suicide risk in a patient with depression. Which approach is most appropriate?",
+  "options": {
+   "A": "Avoid the topic unless the patient raises it",
+   "B": "Use euphemisms to avoid upsetting the patient",
+   "C": "Ask directly and nonjudgmentally about suicidal thoughts, plans and intent",
+   "D": "Ask only family members about suicidal thoughts"
+  },
+  "correct": "C",
+  "explanation": "Asking directly about suicide does not increase risk and gives the most accurate information. Avoidance or euphemisms may leave risk undetected."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Major Depressive Disorder: DSM-5 Criteria & Treatment Algorithm",
+  "q": "A 28-year-old man reports 3 weeks of depressed mood, loss of interest, insomnia, fatigue, guilt, poor concentration and an 8-lb weight loss. TSH and drug screen are normal and he has never had manic symptoms. What is the diagnosis?",
+  "options": {
+   "A": "Major depressive disorder",
+   "B": "Persistent depressive disorder",
+   "C": "Bipolar II disorder",
+   "D": "Adjustment disorder with depressed mood"
+  },
+  "correct": "A",
+  "explanation": "DSM-5 requires at least 5 symptoms for 2 weeks, including depressed mood or anhedonia, with functional impairment. Persistent depressive disorder requires 2 years, and there is no history of hypomania."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Major Depressive Disorder: DSM-5 Criteria & Treatment Algorithm",
+  "q": "A 35-year-old woman with moderate major depressive disorder and no medical comorbidities wants medication. Which is the most appropriate first-line agent?",
+  "options": {
+   "A": "Amitriptyline",
+   "B": "Phenelzine",
+   "C": "Lithium",
+   "D": "Sertraline"
+  },
+  "correct": "D",
+  "explanation": "SSRIs are first-line for major depression because of efficacy, tolerability and safety in overdose. TCAs and MAOIs are reserved for later lines, and lithium is not a monotherapy for unipolar depression."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Major Depressive Disorder: DSM-5 Criteria & Treatment Algorithm",
+  "q": "A 72-year-old man with severe depression, mood-congruent delusions of bodily decay and suicidal intent has stopped eating and drinking. Which treatment is most appropriate?",
+  "options": {
+   "A": "Increase the dose of an SSRI and reassess in 6 weeks",
+   "B": "Electroconvulsive therapy",
+   "C": "Start a benzodiazepine alone",
+   "D": "Outpatient supportive psychotherapy"
+  },
+  "correct": "B",
+  "explanation": "ECT is rapidly effective and is indicated for psychotic depression with high suicide risk or food refusal. Waiting weeks for an SSRI is unsafe."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Persistent Depressive Disorder (Dysthymia)",
+  "q": "A 30-year-old man reports 3 years of depressed mood on most days, low energy, poor self-esteem and hopelessness. He has never been symptom-free for more than 2 months and still works. What is the diagnosis?",
+  "options": {
+   "A": "Major depressive disorder, single episode",
+   "B": "Cyclothymic disorder",
+   "C": "Persistent depressive disorder",
+   "D": "Adjustment disorder"
+  },
+  "correct": "C",
+  "explanation": "Depressed mood for most days for at least 2 years in adults, with no symptom-free interval longer than 2 months, defines persistent depressive disorder. Fewer symptoms are needed than for major depression."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Persistent Depressive Disorder (Dysthymia)",
+  "q": "Which is the most appropriate first-line pharmacotherapy for persistent depressive disorder?",
+  "options": {
+   "A": "An SSRI such as sertraline",
+   "B": "Alprazolam",
+   "C": "Lithium monotherapy",
+   "D": "Haloperidol"
+  },
+  "correct": "A",
+  "explanation": "SSRIs (alone or with psychotherapy such as CBT) are first-line for persistent depressive disorder. Benzodiazepines do not treat depression and carry dependence risk."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Persistent Depressive Disorder (Dysthymia)",
+  "q": "A 40-year-old woman with a 4-year history of low-grade depression develops 5 weeks of worse mood, anhedonia, insomnia and suicidal thoughts. Which diagnosis best describes this?",
+  "options": {
+   "A": "Bipolar II disorder",
+   "B": "Cyclothymic disorder",
+   "C": "Normal bereavement",
+   "D": "Major depressive episode superimposed on persistent depressive disorder (double depression)"
+  },
+  "correct": "D",
+  "explanation": "A full major depressive episode occurring on top of chronic dysthymia is called double depression. Nothing suggests hypomania, so bipolar II is unlikely."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Bipolar I Disorder: Manic Episode Criteria & Mood Stabilizers",
+  "q": "A 26-year-old man is brought in after 3 days of elevated mood, markedly decreased need for sleep, pressured speech, grandiosity and reckless spending. He was aggressive and required hospitalization. What is the diagnosis?",
+  "options": {
+   "A": "Bipolar II disorder",
+   "B": "Bipolar I disorder, current manic episode",
+   "C": "Cyclothymic disorder",
+   "D": "Schizophreniform disorder"
+  },
+  "correct": "B",
+  "explanation": "A manic episode normally lasts 1 week but any duration qualifies if hospitalization is needed. A single manic episode establishes bipolar I disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Bipolar I Disorder: Manic Episode Criteria & Mood Stabilizers",
+  "q": "A 45-year-old man stable on lithium for bipolar I disorder starts hydrochlorothiazide and develops coarse tremor, vomiting and ataxia. What is the most likely mechanism?",
+  "options": {
+   "A": "Induction of hepatic CYP enzymes",
+   "B": "Displacement from plasma protein binding",
+   "C": "Reduced renal lithium clearance",
+   "D": "Increased gastrointestinal absorption"
+  },
+  "correct": "C",
+  "explanation": "Thiazides cause sodium depletion and increase proximal tubular lithium reabsorption, which raises serum levels and causes toxicity. ACE inhibitors and NSAIDs do the same."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Bipolar II Disorder: Hypomania vs Mania",
+  "q": "A 29-year-old woman with prior major depressive episodes has 5 days of elevated mood, decreased sleep, increased energy and talkativeness. She is observed to be productive, with no psychosis, no hospitalization and no marked impairment. What is the diagnosis?",
+  "options": {
+   "A": "Bipolar II disorder",
+   "B": "Bipolar I disorder",
+   "C": "Cyclothymic disorder",
+   "D": "Major depressive disorder"
+  },
+  "correct": "A",
+  "explanation": "Hypomania lasts at least 4 days without psychosis, hospitalization or marked impairment. Together with a major depressive episode, this defines bipolar II."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Bipolar II Disorder: Hypomania vs Mania",
+  "q": "A patient with bipolar II disorder is in a major depressive episode. Which is the most appropriate initial pharmacotherapy?",
+  "options": {
+   "A": "Fluoxetine monotherapy",
+   "B": "Amitriptyline monotherapy",
+   "C": "Alprazolam",
+   "D": "Quetiapine"
+  },
+  "correct": "D",
+  "explanation": "Quetiapine has evidence for bipolar depression. Antidepressant monotherapy can precipitate hypomania or rapid cycling."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Cyclothymic Disorder",
+  "q": "A 24-year-old woman reports 2 years of numerous periods of hypomanic symptoms and numerous periods of depressive symptoms, none meeting full criteria for an episode. She has never been symptom-free for more than 2 months. What is the diagnosis?",
+  "options": {
+   "A": "Bipolar II disorder",
+   "B": "Cyclothymic disorder",
+   "C": "Persistent depressive disorder",
+   "D": "Borderline personality disorder"
+  },
+  "correct": "B",
+  "explanation": "Cyclothymic disorder involves 2 years of fluctuating subthreshold hypomanic and depressive symptoms. Full hypomanic or major depressive episodes would indicate bipolar II."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Cyclothymic Disorder",
+  "q": "Patients with cyclothymic disorder are at increased risk of developing which condition later?",
+  "options": {
+   "A": "Schizophrenia",
+   "B": "Obsessive-compulsive disorder",
+   "C": "Bipolar I or bipolar II disorder",
+   "D": "Delusional disorder"
+  },
+  "correct": "C",
+  "explanation": "A substantial minority of patients with cyclothymia progress to bipolar I or II disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Cyclothymic Disorder",
+  "q": "A 27-year-old with cyclothymic disorder is started on sertraline monotherapy and 3 weeks later has increased energy, decreased need for sleep and irritability. What is the best next step?",
+  "options": {
+   "A": "Stop sertraline and start a mood stabilizer",
+   "B": "Increase the sertraline dose",
+   "C": "Add a benzodiazepine and continue sertraline",
+   "D": "Add methylphenidate"
+  },
+  "correct": "A",
+  "explanation": "Antidepressant monotherapy can induce hypomania or rapid cycling in the bipolar spectrum. A mood stabilizer is the appropriate treatment."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Schizophrenia: Positive, Negative & Cognitive Symptoms",
+  "q": "Which of the following is a negative symptom of schizophrenia?",
+  "options": {
+   "A": "Disorganized speech",
+   "B": "Auditory hallucinations",
+   "C": "Delusions of reference",
+   "D": "Alogia"
+  },
+  "correct": "D",
+  "explanation": "Negative symptoms include alogia, avolition, anhedonia and flat affect, representing loss of normal function. Hallucinations, delusions and disorganized speech are positive symptoms."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Schizophrenia: Positive, Negative & Cognitive Symptoms",
+  "q": "A 22-year-old man has had 8 months of auditory hallucinations, persecutory delusions, disorganized speech and social withdrawal. There is no substance use or mood episode. What is the diagnosis?",
+  "options": {
+   "A": "Schizophrenia",
+   "B": "Schizophreniform disorder",
+   "C": "Brief psychotic disorder",
+   "D": "Delusional disorder"
+  },
+  "correct": "A",
+  "explanation": "Schizophrenia requires continuous signs for at least 6 months with at least 1 month of active symptoms. A shorter course would be schizophreniform disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Schizophrenia: Positive, Negative & Cognitive Symptoms",
+  "q": "Hypoactivity in which dopamine pathway is thought to underlie the negative and cognitive symptoms of schizophrenia?",
+  "options": {
+   "A": "Mesolimbic",
+   "B": "Mesocortical",
+   "C": "Nigrostriatal",
+   "D": "Tuberoinfundibular"
+  },
+  "correct": "B",
+  "explanation": "Decreased mesocortical dopamine is linked to negative and cognitive symptoms, while excess mesolimbic dopamine causes positive symptoms."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Schizoaffective Disorder",
+  "q": "A 30-year-old man has a 1-year illness with hallucinations and delusions. He has had two 6-week major depressive episodes during this time and also had 4 weeks of hallucinations with no mood symptoms. What is the diagnosis?",
+  "options": {
+   "A": "Major depressive disorder with psychotic features",
+   "B": "Schizophrenia",
+   "C": "Schizoaffective disorder, depressive type",
+   "D": "Bipolar I disorder with psychotic features"
+  },
+  "correct": "C",
+  "explanation": "Schizoaffective disorder requires at least 2 weeks of psychosis without a major mood episode, with mood episodes present for most of the illness. In mood disorders with psychotic features, psychosis occurs only during mood episodes."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Schizoaffective Disorder",
+  "q": "A 28-year-old with schizoaffective disorder, depressive type, has persistent psychosis and a current major depressive episode. Which regimen is most appropriate?",
+  "options": {
+   "A": "An antipsychotic plus an antidepressant",
+   "B": "An antidepressant alone",
+   "C": "Lithium alone",
+   "D": "A benzodiazepine alone"
+  },
+  "correct": "A",
+  "explanation": "Treatment combines an antipsychotic for psychosis with an antidepressant (depressive type) or mood stabilizer (bipolar type). An antidepressant alone would not treat the psychosis."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Schizoaffective Disorder",
+  "q": "Compared with schizophrenia and mood disorders, what is the typical prognosis of schizoaffective disorder?",
+  "options": {
+   "A": "Worse than schizophrenia",
+   "B": "Equal to mood disorders",
+   "C": "Better than both",
+   "D": "Better than schizophrenia but worse than mood disorders"
+  },
+  "correct": "D",
+  "explanation": "Outcomes in schizoaffective disorder fall between those of schizophrenia and mood disorders."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Delusional Disorder: Types (Persecutory, Erotomanic, Grandiose)",
+  "q": "A 40-year-old woman is convinced that her married cardiologist is secretly in love with her and sends him daily letters. She otherwise functions normally. What type of delusional disorder is this?",
+  "options": {
+   "A": "Erotomanic type",
+   "B": "Grandiose type",
+   "C": "Persecutory type",
+   "D": "Jealous type"
+  },
+  "correct": "A",
+  "explanation": "Erotomanic delusions involve the belief that another person, often of higher status, is in love with the patient."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Delusional Disorder: Types (Persecutory, Erotomanic, Grandiose)",
+  "q": "A 50-year-old man has believed for 1 year that federal agents are following him. He works normally, has no prominent hallucinations and no mood episode. What is the most likely diagnosis?",
+  "options": {
+   "A": "Schizophrenia",
+   "B": "Delusional disorder, persecutory type",
+   "C": "Paranoid personality disorder",
+   "D": "Brief psychotic disorder"
+  },
+  "correct": "B",
+  "explanation": "Non-bizarre delusions of at least 1 month with relatively intact functioning and no prominent hallucinations indicate delusional disorder. Schizophrenia would show other psychotic features and decline in functioning."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Delusional Disorder: Types (Persecutory, Erotomanic, Grandiose)",
+  "q": "A 55-year-old man believes he has discovered a cure for cancer and writes to institutions demanding recognition. He has no insight and refuses treatment. Which initial approach is best?",
+  "options": {
+   "A": "Build a trusting alliance without confronting the delusion",
+   "B": "Directly argue against the belief",
+   "C": "Involuntary long-term hospitalization",
+   "D": "Start a high-dose benzodiazepine"
+  },
+  "correct": "A",
+  "explanation": "Patients with delusional disorder rarely accept treatment, so a nonconfrontational alliance is the starting point, with antipsychotics if needed. Direct confrontation causes disengagement."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Brief Psychotic Disorder & Schizophreniform Disorder",
+  "q": "A 28-year-old woman suddenly develops delusions and disorganized speech after her mother's death. Symptoms resolve completely after 10 days. What is the diagnosis?",
+  "options": {
+   "A": "Schizophreniform disorder",
+   "B": "Brief psychotic disorder",
+   "C": "Schizophrenia",
+   "D": "Schizoaffective disorder"
+  },
+  "correct": "B",
+  "explanation": "Brief psychotic disorder lasts at least 1 day but less than 1 month with full return to baseline."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Brief Psychotic Disorder & Schizophreniform Disorder",
+  "q": "A 21-year-old man has had hallucinations, delusions and disorganized speech for 3 months with no mood episode or substance cause. What is the diagnosis?",
+  "options": {
+   "A": "Brief psychotic disorder",
+   "B": "Schizophrenia",
+   "C": "Schizophreniform disorder",
+   "D": "Delusional disorder"
+  },
+  "correct": "C",
+  "explanation": "Schizophreniform disorder has the symptoms of schizophrenia lasting 1 to 6 months."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Brief Psychotic Disorder & Schizophreniform Disorder",
+  "q": "A patient diagnosed with schizophreniform disorder continues to have symptoms 7 months after onset. How should the diagnosis be revised?",
+  "options": {
+   "A": "Schizophrenia",
+   "B": "Brief psychotic disorder",
+   "C": "Delusional disorder",
+   "D": "Schizoaffective disorder"
+  },
+  "correct": "A",
+  "explanation": "Once symptoms persist beyond 6 months, the diagnosis becomes schizophrenia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Obsessive-Compulsive Disorder (OCD): ERP & SSRI Treatment",
+  "q": "A 30-year-old woman with OCD has had a partial response after 12 weeks of maximally tolerated SSRI plus exposure and response prevention. Which is the best next step?",
+  "options": {
+   "A": "Add alprazolam",
+   "B": "Switch to lithium monotherapy",
+   "C": "Add methylphenidate",
+   "D": "Augment with a low-dose antipsychotic such as risperidone"
+  },
+  "correct": "D",
+  "explanation": "Augmentation with a dopamine-blocking antipsychotic is evidence-based for SSRI-resistant OCD. Benzodiazepines and stimulants do not treat OCD."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Body Dysmorphic Disorder",
+  "q": "A 22-year-old woman spends hours daily checking her nose in mirrors, believing it is deformed, though others see no flaw. She avoids social events and seeks rhinoplasty. What is the diagnosis?",
+  "options": {
+   "A": "Body dysmorphic disorder",
+   "B": "Social anxiety disorder",
+   "C": "Delusional disorder, somatic type",
+   "D": "Anorexia nervosa"
+  },
+  "correct": "A",
+  "explanation": "Preoccupation with a perceived or slight flaw with repetitive behaviors such as mirror checking defines body dysmorphic disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Body Dysmorphic Disorder",
+  "q": "A patient with body dysmorphic disorder asks for rhinoplasty. What is the best recommendation?",
+  "options": {
+   "A": "Refer for cosmetic surgery",
+   "B": "An SSRI plus cognitive behavioral therapy",
+   "C": "Start an antipsychotic alone",
+   "D": "Reassure that no flaw exists"
+  },
+  "correct": "B",
+  "explanation": "SSRIs and CBT are first-line. Cosmetic procedures seldom relieve symptoms and often worsen preoccupation, and reassurance is ineffective."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Body Dysmorphic Disorder",
+  "q": "A 28-year-old man is absolutely convinced his ears are grossly deformed, with no insight, though they look normal. He has no other psychotic symptoms. What is the diagnosis?",
+  "options": {
+   "A": "Delusional disorder, somatic type",
+   "B": "Illness anxiety disorder",
+   "C": "Body dysmorphic disorder with absent insight",
+   "D": "Schizophrenia"
+  },
+  "correct": "C",
+  "explanation": "DSM-5 classifies delusional-intensity beliefs about appearance as body dysmorphic disorder with absent insight or delusional beliefs, rather than delusional disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Hoarding Disorder",
+  "q": "A 68-year-old woman's home is so cluttered that she cannot use her kitchen or bed. She becomes very distressed at the idea of discarding items. What is the diagnosis?",
+  "options": {
+   "A": "Hoarding disorder",
+   "B": "Obsessive-compulsive personality disorder",
+   "C": "Obsessive-compulsive disorder",
+   "D": "Major neurocognitive disorder"
+  },
+  "correct": "A",
+  "explanation": "Persistent difficulty discarding possessions due to a perceived need to save them, with cluttered living spaces, defines hoarding disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Hoarding Disorder",
+  "q": "Which is the most appropriate first-line treatment for hoarding disorder?",
+  "options": {
+   "A": "Benzodiazepines",
+   "B": "Electroconvulsive therapy",
+   "C": "Forced clean-out of the home",
+   "D": "Cognitive behavioral therapy specific to hoarding"
+  },
+  "correct": "D",
+  "explanation": "CBT focusing on discarding, organization and motivation is first-line, with an SSRI as a possible adjunct. Forced clean-outs are ineffective because the clutter recurs."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Hoarding Disorder",
+  "q": "A 55-year-old man keeps a large, neatly organized stamp collection in a dedicated room. He enjoys it, has no distress and his living space is unaffected. What is the diagnosis?",
+  "options": {
+   "A": "No disorder (normal collecting)",
+   "B": "Hoarding disorder",
+   "C": "Obsessive-compulsive disorder",
+   "D": "Obsessive-compulsive personality disorder"
+  },
+  "correct": "A",
+  "explanation": "Collecting is organized, intentional and does not compromise living space or cause impairment, unlike hoarding."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Panic Disorder: Diagnosis & SSRI/Benzodiazepine Use",
+  "q": "A 27-year-old woman has recurrent unexpected episodes of palpitations, sweating, chest tightness and fear of dying, peaking within 10 minutes. She has worried about further attacks for 2 months. ECG and TSH are normal. What is the diagnosis?",
+  "options": {
+   "A": "Generalized anxiety disorder",
+   "B": "Panic disorder",
+   "C": "Pheochromocytoma",
+   "D": "Specific phobia"
+  },
+  "correct": "B",
+  "explanation": "Recurrent unexpected panic attacks followed by at least 1 month of worry or behavior change define panic disorder. Normal ECG and TSH reduce suspicion for organic causes."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Panic Disorder: Diagnosis & SSRI/Benzodiazepine Use",
+  "q": "Which is the best choice for long-term pharmacotherapy in panic disorder?",
+  "options": {
+   "A": "Sertraline",
+   "B": "Alprazolam",
+   "C": "Propranolol",
+   "D": "Buspirone"
+  },
+  "correct": "A",
+  "explanation": "SSRIs are first-line for sustained treatment of panic disorder. Benzodiazepines relieve symptoms quickly but carry dependence risk."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Panic Disorder: Diagnosis & SSRI/Benzodiazepine Use",
+  "q": "A patient with panic disorder starts an SSRI and becomes more anxious during the first week. Which is the best short-term adjunct?",
+  "options": {
+   "A": "Bupropion",
+   "B": "Lithium",
+   "C": "Clonazepam",
+   "D": "Trazodone"
+  },
+  "correct": "C",
+  "explanation": "A scheduled long-acting benzodiazepine can bridge the delay in SSRI response and reduce initial activation, then be tapered."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Agoraphobia",
+  "q": "A 35-year-old woman is afraid to use public transportation, stand in lines or leave home alone, fearing she cannot escape or get help if panic symptoms occur. This has lasted 8 months. What is the diagnosis?",
+  "options": {
+   "A": "Agoraphobia",
+   "B": "Social anxiety disorder",
+   "C": "Specific phobia",
+   "D": "Generalized anxiety disorder"
+  },
+  "correct": "A",
+  "explanation": "Marked fear or avoidance of multiple situations in which escape or help might be unavailable, lasting at least 6 months, defines agoraphobia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Agoraphobia",
+  "q": "Which treatment component is most important in cognitive behavioral therapy for agoraphobia?",
+  "options": {
+   "A": "Free association",
+   "B": "Psychoanalytic interpretation",
+   "C": "Supportive listening only",
+   "D": "Graded in vivo exposure"
+  },
+  "correct": "D",
+  "explanation": "Gradual exposure to avoided situations is the key behavioral element in treating agoraphobia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Agoraphobia",
+  "q": "DSM-5 diagnosis of agoraphobia requires fear or anxiety about at least how many of five situation types (public transport, open spaces, enclosed places, lines or crowds, being outside alone)?",
+  "options": {
+   "A": "One",
+   "B": "Two",
+   "C": "Three",
+   "D": "Four"
+  },
+  "correct": "B",
+  "explanation": "Fear of two or more of these five situation types is required, lasting 6 months or more."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Social Anxiety Disorder",
+  "q": "A 19-year-old man has had 8 months of intense fear of being scrutinized at gatherings, blushing, and avoidance of class presentations, leading to failing grades. What is the diagnosis?",
+  "options": {
+   "A": "Panic disorder",
+   "B": "Avoidant personality disorder",
+   "C": "Social anxiety disorder",
+   "D": "Agoraphobia"
+  },
+  "correct": "C",
+  "explanation": "Marked fear of social or performance situations with fear of negative evaluation lasting 6 months or more defines social anxiety disorder."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Social Anxiety Disorder",
+  "q": "A violinist has anxiety, tremor and palpitations only before solo performances, and otherwise functions well. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Propranolol taken before performances",
+   "B": "Daily alprazolam",
+   "C": "Lithium",
+   "D": "Haloperidol"
+  },
+  "correct": "A",
+  "explanation": "Beta blockers blunt autonomic symptoms in performance-only anxiety. Daily benzodiazepines carry dependence risk and are not needed."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Social Anxiety Disorder",
+  "q": "A 30-year-old woman has generalized social anxiety disorder across many situations. Which is the best long-term pharmacotherapy?",
+  "options": {
+   "A": "Propranolol daily",
+   "B": "Alprazolam",
+   "C": "Buspirone",
+   "D": "Sertraline"
+  },
+  "correct": "D",
+  "explanation": "SSRIs (and SNRIs such as venlafaxine) are first-line for generalized social anxiety disorder, often with CBT. Beta blockers help only performance anxiety."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Specific Phobias",
+  "q": "A 30-year-old woman has had 2 years of intense fear of flying, so she avoids air travel despite job consequences. She recognizes the fear is excessive. What is the diagnosis?",
+  "options": {
+   "A": "Specific phobia, situational type",
+   "B": "Panic disorder",
+   "C": "Agoraphobia",
+   "D": "Social anxiety disorder"
+  },
+  "correct": "A",
+  "explanation": "Marked fear of a specific object or situation, with avoidance for 6 months or more, defines specific phobia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Specific Phobias",
+  "q": "Which is the most effective treatment for specific phobia?",
+  "options": {
+   "A": "Long-term benzodiazepines",
+   "B": "Exposure therapy",
+   "C": "Psychodynamic psychotherapy",
+   "D": "Lithium"
+  },
+  "correct": "B",
+  "explanation": "Graded exposure (systematic desensitization) is the treatment of choice for specific phobias."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Specific Phobias",
+  "q": "A 25-year-old woman faints at the sight of blood. Which technique is specifically used for blood-injection-injury phobia?",
+  "options": {
+   "A": "Progressive relaxation alone",
+   "B": "Propranolol before exposure",
+   "C": "Applied tension",
+   "D": "Flooding with relaxation training"
+  },
+  "correct": "C",
+  "explanation": "Blood-injection-injury phobia causes a vasovagal response with hypotension and fainting, so applied muscle tension raises blood pressure. Relaxation may worsen fainting."
+ }
+]

@@ -1,0 +1,496 @@
+[
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "ICU Admission Criteria & Triage",
+  "q": "The ICU has one available bed. Which patient should be prioritized for admission?",
+  "options": {
+   "A": "A 78-year-old with end-stage dementia and aspiration pneumonia, stable on 2 L oxygen",
+   "B": "A 55-year-old with septic shock and MAP 55 mmHg despite 30 mL/kg crystalloid, previously independent",
+   "C": "A 62-year-old post-elective hernia repair, hemodynamically stable, needing routine monitoring",
+   "D": "A 70-year-old with metastatic cancer, brain death confirmed, family declining donation"
+  },
+  "correct": "B",
+  "explanation": "Patients who are critically ill, have reversible disease, and are likely to benefit from ICU-level interventions get priority; fluid-refractory septic shock needing vasopressors fits. Stable patients (A, C) are too well to need the ICU, and a brain-dead patient (D) cannot benefit."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Vasopressors: Norepinephrine, Vasopressin, Phenylephrine & Epinephrine",
+  "q": "A 60-year-old man in septic shock remains hypotensive (MAP 58 mmHg) after 30 mL/kg crystalloid. Which is the first-line vasopressor?",
+  "options": {
+   "A": "Dopamine",
+   "B": "Phenylephrine",
+   "C": "Vasopressin",
+   "D": "Norepinephrine"
+  },
+  "correct": "D",
+  "explanation": "Surviving Sepsis Campaign recommends norepinephrine as first-line vasopressor in septic shock, with vasopressin added if MAP remains inadequate. Dopamine carries more arrhythmias and is reserved for selected patients with low tachyarrhythmia risk."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Inotropes: Dobutamine, Milrinone & Levosimendan",
+  "q": "A 66-year-old with acute decompensated heart failure and low-output state is on chronic metoprolol. He remains hypotensive-borderline with poor perfusion. Which inotrope is preferred because its effect is independent of beta-receptors?",
+  "options": {
+   "A": "Milrinone",
+   "B": "Dobutamine",
+   "C": "Isoproterenol",
+   "D": "Phenylephrine"
+  },
+  "correct": "A",
+  "explanation": "Milrinone is a phosphodiesterase-3 inhibitor that raises cAMP independent of beta-adrenergic receptors, so it works despite beta-blockade. Dobutamine acts on beta-1 receptors and is blunted by beta-blockers; phenylephrine is a pure vasoconstrictor without inotropy."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Ventilator-Induced Lung Injury (VILI): Volutrauma, Barotrauma & Atelectrauma",
+  "q": "A patient with ARDS has recurrent alveolar collapse and re-expansion with each breath on low PEEP, causing shear injury. Which VILI mechanism is this, and which intervention best reduces it?",
+  "options": {
+   "A": "Volutrauma; reduce tidal volume to 4 mL/kg",
+   "B": "Barotrauma; reduce peak airway pressure with deeper sedation",
+   "C": "Biotrauma; administer corticosteroids",
+   "D": "Atelectrauma; apply adequate PEEP"
+  },
+  "correct": "D",
+  "explanation": "Cyclic opening and closing of unstable alveoli causes atelectrauma, which is minimized by adequate PEEP to keep alveoli open. Volutrauma results from alveolar overdistension by excessive tidal volume, which is addressed by lung-protective volumes of 6 mL/kg predicted body weight."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Weaning & Extubation: SBT, RSBI & Spontaneous Breathing Trials",
+  "q": "A patient intubated for pneumonia is improving, with FiO2 0.35, PEEP 5, and adequate cough, off vasopressors. During a 30-minute spontaneous breathing trial, RR is 28/min and tidal volume is 250 mL. What is the RSBI and its interpretation?",
+  "options": {
+   "A": "About 112; predicts weaning failure",
+   "B": "About 70; predicts weaning success",
+   "C": "About 112; predicts weaning success",
+   "D": "About 7; predicts weaning failure"
+  },
+  "correct": "A",
+  "explanation": "RSBI = RR / tidal volume in liters = 28 / 0.25 = 112 breaths/min/L. Values above about 105 predict weaning failure, whereas values below 105 suggest success."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Post-Extubation Failure: HFNC vs NIV",
+  "q": "A 68-year-old with severe COPD and chronic hypercapnia was extubated after a 5-day course. Two hours later he has RR 32, accessory muscle use, and ABG pH 7.28, PaCO2 70 mmHg. Which is the most appropriate next step?",
+  "options": {
+   "A": "High-flow nasal cannula only",
+   "B": "Immediate reintubation",
+   "C": "Noninvasive ventilation (BiPAP)",
+   "D": "IV doxapram"
+  },
+  "correct": "C",
+  "explanation": "Hypercapnic respiratory failure after extubation in a COPD patient is best treated with NIV, which reduces work of breathing and reintubation risk. HFNC is preferred for hypoxemic failure without hypercapnia, and reintubation is reserved for NIV failure."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Refractory Hypoxemia: VV-ECMO Indications",
+  "q": "A 30-year-old with H1N1 pneumonia has severe ARDS. Despite prone positioning, neuromuscular blockade, and optimized lung-protective ventilation, PaO2/FiO2 is 55 mmHg for 8 hours with normal cardiac function. Which is the most appropriate next step?",
+  "options": {
+   "A": "Venovenous ECMO",
+   "B": "Venoarterial ECMO",
+   "C": "Intra-aortic balloon pump",
+   "D": "Inhaled nitric oxide as definitive therapy"
+  },
+  "correct": "A",
+  "explanation": "VV-ECMO supports gas exchange in severe refractory ARDS (for example P/F below 80 despite optimal therapy) when cardiac function is preserved. VA-ECMO is for cardiac or combined cardiopulmonary failure, and iNO does not improve survival."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Cardiogenic Shock: Swan-Ganz, IABP & Impella",
+  "q": "A patient with anterior STEMI develops cardiogenic shock. A pulmonary artery catheter shows low cardiac index, elevated PCWP, and high systemic vascular resistance. Which pattern is expected, and what does an IABP do?",
+  "options": {
+   "A": "Low PCWP; IABP decreases coronary perfusion",
+   "B": "High PCWP; IABP inflates in systole to augment afterload",
+   "C": "High PCWP; IABP inflates in diastole to augment coronary perfusion and deflates before systole to reduce afterload",
+   "D": "Low CI with low SVR; IABP increases venous return"
+  },
+  "correct": "C",
+  "explanation": "Cardiogenic shock shows low CI, high PCWP, and high SVR. The IABP inflates during diastole to increase coronary perfusion and deflates just before systole to lower afterload."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Hemorrhagic Shock: Damage Control Resuscitation, MTP & TEG",
+  "q": "A trauma patient with hypotension and ongoing hemorrhage is receiving massive transfusion. Which approach best reflects damage control resuscitation?",
+  "options": {
+   "A": "Large volume of crystalloid first to restore MAP above 90 mmHg",
+   "B": "Balanced transfusion of red cells, plasma, and platelets in about 1:1:1 ratio, with early tranexamic acid",
+   "C": "Packed red cells alone until hemoglobin exceeds 10 g/dL",
+   "D": "Delay surgical control until normotension is achieved"
+  },
+  "correct": "B",
+  "explanation": "Damage control resuscitation uses balanced blood products (about 1:1:1), permissive hypotension, early hemorrhage control, and early TXA to prevent dilutional coagulopathy. Large crystalloid volumes worsen coagulopathy, acidosis, and hypothermia."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Neurogenic Shock vs Spinal Shock",
+  "q": "A 24-year-old man has a C6 spinal cord injury after diving. BP is 78/40 mmHg, HR 48/min, and his skin is warm and dry. Which best explains his hemodynamics?",
+  "options": {
+   "A": "Loss of sympathetic tone with unopposed vagal activity",
+   "B": "Hemorrhage from associated splenic laceration",
+   "C": "Cardiac tamponade",
+   "D": "Transient loss of reflexes below the lesion level"
+  },
+  "correct": "A",
+  "explanation": "Neurogenic shock from high cord injury (above T6) causes loss of sympathetic outflow, producing hypotension with bradycardia and warm extremities. Spinal shock refers to the transient loss of reflexes and flaccid paralysis below the lesion, not a hemodynamic state."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Obstructive Shock: Tension Pneumothorax & Cardiac Tamponade",
+  "q": "A 28-year-old man with a stab wound to the left chest is hypotensive with distended neck veins, muffled heart sounds, and clear, equal breath sounds bilaterally. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Tension pneumothorax",
+   "B": "Massive hemothorax",
+   "C": "Cardiac tamponade",
+   "D": "Hypovolemic shock from abdominal bleeding"
+  },
+  "correct": "C",
+  "explanation": "Beck's triad (hypotension, JVD, muffled heart sounds) with equal breath sounds indicates cardiac tamponade. Tension pneumothorax shows unilateral absent breath sounds with tracheal deviation, and hemothorax would have flat neck veins."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Acute Kidney Injury in ICU: CRRT Initiation Criteria",
+  "q": "A 55-year-old with septic shock and AKI is oliguric with K+ 7.2 mEq/L and ECG changes despite calcium, insulin-dextrose, and albuterol. He is hemodynamically unstable. Which renal replacement modality is preferred?",
+  "options": {
+   "A": "Continuous renal replacement therapy",
+   "B": "Intermittent hemodialysis in an unstable patient without modification",
+   "C": "Peritoneal dialysis through a Tenckhoff catheter",
+   "D": "Furosemide infusion alone"
+  },
+  "correct": "A",
+  "explanation": "Refractory hyperkalemia is an urgent indication for renal replacement, and CRRT is better tolerated in hemodynamically unstable patients because of slow, continuous fluid and solute removal. Conventional intermittent dialysis risks worsening hypotension."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "ICU Fluid Strategy: Crystalloid vs Colloid, Hyperchloremia Risk",
+  "q": "A critically ill patient receives several liters of 0.9% saline and develops a non-anion gap metabolic acidosis with serum chloride 118 mEq/L. Which fluid is preferred for ongoing resuscitation?",
+  "options": {
+   "A": "Hydroxyethyl starch",
+   "B": "Balanced crystalloid such as lactated Ringer's",
+   "C": "More 0.9% saline",
+   "D": "5% dextrose in water"
+  },
+  "correct": "B",
+  "explanation": "Large-volume saline causes hyperchloremic non-anion gap acidosis, and balanced crystalloids are preferred in critically ill patients. Hydroxyethyl starch is associated with AKI and mortality, and D5W is hypotonic and inappropriate for resuscitation."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Electrolyte Management: Hypo/Hyperkalemia, Hypo/Hypernatremia, Hypomagnesemia",
+  "q": "A patient has persistent hypokalemia (K+ 2.8 mEq/L) despite repeated potassium replacement and has recurrent torsades de pointes. Which electrolyte abnormality should be corrected?",
+  "options": {
+   "A": "Hypermagnesemia",
+   "B": "Hypomagnesemia",
+   "C": "Hypernatremia",
+   "D": "Hypophosphatemia"
+  },
+  "correct": "B",
+  "explanation": "Hypomagnesemia causes refractory hypokalemia (renal potassium wasting) and predisposes to torsades de pointes. Magnesium repletion is required for potassium correction to succeed, and IV magnesium treats torsades."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "DIC Management: Fresh Frozen Plasma, Platelets & Fibrinogen",
+  "q": "A patient with septic DIC has active bleeding from IV sites. Labs show platelets 20,000/uL, INR 2.4, and fibrinogen 80 mg/dL. Which is the most appropriate management?",
+  "options": {
+   "A": "Treat underlying sepsis and transfuse platelets, FFP, and cryoprecipitate",
+   "B": "Therapeutic heparin infusion alone",
+   "C": "Prophylactic platelet transfusion without treating sepsis",
+   "D": "Vitamin K alone"
+  },
+  "correct": "A",
+  "explanation": "Management of DIC centers on treating the underlying cause, with blood product replacement (platelets, FFP, cryoprecipitate or fibrinogen) when there is bleeding. Vitamin K alone is inadequate because the coagulopathy is consumptive rather than a deficiency."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Severe TBI Management: ICP Monitoring, CPP Goals & Osmotherapy",
+  "q": "A 25-year-old with severe TBI (GCS 6) has ICP 28 mmHg and MAP 85 mmHg despite head elevation and sedation. Which is the most appropriate next step, and what is the CPP?",
+  "options": {
+   "A": "Hypertonic saline or mannitol; CPP is 57 mmHg",
+   "B": "Hyperventilation to PaCO2 15 mmHg as long-term therapy; CPP is 113 mmHg",
+   "C": "Corticosteroids; CPP is 57 mmHg",
+   "D": "Hypotonic fluid; CPP is 113 mmHg"
+  },
+  "correct": "A",
+  "explanation": "CPP = MAP - ICP = 85 - 28 = 57 mmHg, below the target of about 60-70 mmHg. Osmotherapy with hypertonic saline or mannitol lowers ICP, whereas steroids are harmful in TBI and prolonged aggressive hyperventilation causes ischemia."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Status Epilepticus: Refractory & Super-refractory Management",
+  "q": "A patient continues to seize after IV lorazepam and a loading dose of IV levetiracetam. What is the most appropriate next step?",
+  "options": {
+   "A": "Repeat lorazepam alone indefinitely",
+   "B": "Start anesthetic infusion such as propofol or midazolam with continuous EEG monitoring",
+   "C": "Oral carbamazepine",
+   "D": "Observe and recheck in 1 hour"
+  },
+  "correct": "B",
+  "explanation": "Seizures persisting after first- and second-line agents are refractory status epilepticus, requiring intubation and continuous anesthetic infusion (propofol, midazolam, or pentobarbital) guided by continuous EEG. Oral drugs are inadequate in an acutely seizing patient."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Subarachnoid Hemorrhage: Vasospasm (DCI), Nimodipine & Triple-H",
+  "q": "A patient is on day 6 after aneurysmal subarachnoid hemorrhage and develops new focal weakness. CT shows no new bleed. Which drug started at admission reduces poor outcomes from delayed cerebral ischemia?",
+  "options": {
+   "A": "Nimodipine",
+   "B": "Nicardipine",
+   "C": "Phenytoin",
+   "D": "Mannitol"
+  },
+  "correct": "A",
+  "explanation": "Oral nimodipine, a calcium channel blocker, improves neurologic outcomes after SAH and is given for 21 days; it does not reliably reduce angiographic vasospasm. Triple-H therapy is no longer recommended, with euvolemia and induced hypertension in DCI being preferred."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Intracerebral Hemorrhage: BP Control & Surgical Decompression",
+  "q": "A 65-year-old with a spontaneous cerebellar hemorrhage 4 cm in diameter becomes drowsy, and CT shows brainstem compression and hydrocephalus. What is the most appropriate management?",
+  "options": {
+   "A": "Antihypertensives alone",
+   "B": "Anticoagulation to prevent clot propagation",
+   "C": "Observation with serial CT scans",
+   "D": "Emergent surgical evacuation"
+  },
+  "correct": "D",
+  "explanation": "Cerebellar hemorrhage over 3 cm with neurologic deterioration, brainstem compression, or hydrocephalus requires emergent surgical decompression. Medical management alone risks fatal herniation."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Delirium in ICU: ICDSC, CAM-ICU & ABCDEF Bundle",
+  "q": "A mechanically ventilated patient is inattentive with a fluctuating course and disorganized thinking, with RASS of 0. Which tool is validated to diagnose delirium in this setting?",
+  "options": {
+   "A": "Glasgow Coma Scale",
+   "B": "CAM-ICU",
+   "C": "Mini-Mental State Examination",
+   "D": "Ramsay Sedation Scale"
+  },
+  "correct": "B",
+  "explanation": "The CAM-ICU is validated for delirium detection in ventilated ICU patients, assessing acute onset/fluctuation, inattention, and altered consciousness or disorganized thinking. The GCS and Ramsay scales measure consciousness or sedation, not delirium."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "ICU Sedation & Analgesia: RASS, CPOT & Dexmedetomidine vs Propofol",
+  "q": "A mechanically ventilated patient is agitated with a RASS of +3. Which is the most appropriate first step according to the analgesia-first approach?",
+  "options": {
+   "A": "Assess and treat pain with an opioid, then add light sedation as needed",
+   "B": "Start deep benzodiazepine sedation",
+   "C": "Start physical restraints alone",
+   "D": "Increase propofol to RASS of -5"
+  },
+  "correct": "A",
+  "explanation": "Guidelines recommend analgesia-first sedation: treat pain, then use light sedation (often propofol or dexmedetomidine rather than benzodiazepines). Deep sedation and benzodiazepines increase delirium and prolong ventilation."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Neuromuscular Blockade in ICU: Cisatracurium for ARDS",
+  "q": "A patient with severe ARDS (P/F 85) remains dyssynchronous on the ventilator despite deep sedation. Why is cisatracurium the preferred neuromuscular blocker?",
+  "options": {
+   "A": "It has hepatic metabolism that causes accumulation in liver failure",
+   "B": "It is renally excreted and accumulates in AKI",
+   "C": "It undergoes Hofmann elimination, independent of renal and hepatic function",
+   "D": "It causes histamine-mediated tachycardia"
+  },
+  "correct": "C",
+  "explanation": "Cisatracurium is eliminated by organ-independent Hofmann degradation, making it suitable for patients with renal or hepatic dysfunction. Early short-course paralysis may be used in severe ARDS with ventilator dyssynchrony."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "ICU-Acquired Weakness: Polyneuromyopathy Prevention",
+  "q": "Which intervention best reduces ICU-acquired weakness in a mechanically ventilated patient with sepsis?",
+  "options": {
+   "A": "Prolonged deep sedation with continuous neuromuscular blockade",
+   "B": "Strict bed rest",
+   "C": "Daily high-dose corticosteroids",
+   "D": "Early mobilization, minimizing sedation, and glycemic control"
+  },
+  "correct": "D",
+  "explanation": "Early mobilization and rehabilitation, minimal sedation, and avoiding prolonged neuromuscular blockade and high-dose steroids reduce ICU-acquired weakness. Bed rest and deep sedation promote muscle atrophy and weakness."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Nutrition in ICU: Early Enteral Feeding & Permissive Underfeeding",
+  "q": "A hemodynamically stable ventilated patient with pneumonia has a functioning gut. When should nutrition be started?",
+  "options": {
+   "A": "Early enteral nutrition within 24-48 hours",
+   "B": "Parenteral nutrition on day 1 for all patients",
+   "C": "Delay feeding until day 10",
+   "D": "Wait until bowel sounds are loud"
+  },
+  "correct": "A",
+  "explanation": "Early enteral nutrition (within 24-48 hours) is recommended in critically ill patients with a functional GI tract, preserving gut integrity and reducing infection. Early parenteral nutrition does not improve outcomes in well-nourished patients."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Stress Ulcer Prophylaxis: PPI vs H2 Blocker Evidence",
+  "q": "A 60-year-old ventilated for more than 48 hours with coagulopathy is admitted. What is the best stress ulcer prophylaxis?",
+  "options": {
+   "A": "Sucralfate only",
+   "B": "No prophylaxis",
+   "C": "Antacids hourly",
+   "D": "IV pantoprazole (PPI)"
+  },
+  "correct": "D",
+  "explanation": "Mechanical ventilation over 48 hours and coagulopathy are major risk factors for stress ulcer bleeding, so prophylaxis with a PPI or H2 blocker is indicated; PPIs are more effective at reducing clinically important GI bleeding. Sucralfate is less effective and interferes with other drug absorption."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "DVT Prophylaxis: Pharmacologic vs Mechanical in ICU",
+  "q": "A critically ill patient with sepsis and an eGFR of 20 mL/min needs VTE prophylaxis with no active bleeding. Which is the most appropriate agent?",
+  "options": {
+   "A": "Unfractionated heparin subcutaneously",
+   "B": "Full-dose enoxaparin",
+   "C": "Aspirin",
+   "D": "Warfarin"
+  },
+  "correct": "A",
+  "explanation": "Unfractionated heparin is preferred in severe renal impairment because it is not renally cleared, whereas enoxaparin accumulates. Mechanical prophylaxis is used when pharmacologic prophylaxis is contraindicated by bleeding."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Hepatic Failure in ICU: Coagulopathy, Lactulose & NAC",
+  "q": "A patient has acute liver failure after acetaminophen overdose, with INR 4.0 and grade 3 encephalopathy, no bleeding. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Prophylactic FFP to correct INR",
+   "B": "Hold N-acetylcysteine because the ingestion occurred more than 24 hours ago",
+   "C": "Lactulose alone",
+   "D": "IV N-acetylcysteine and consideration of transplant listing"
+  },
+  "correct": "D",
+  "explanation": "N-acetylcysteine benefits acetaminophen toxicity even late and improves outcomes in acute liver failure. Prophylactic FFP is avoided without bleeding because INR is used to monitor prognosis and transplant decisions."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Acute Pancreatitis (Severe): Necrosis, Infected Necrosis & Step-Up Approach",
+  "q": "A patient with necrotizing pancreatitis develops fever and a leukocytosis 3 weeks into the illness, and CT shows gas within the necrosis. Which is the best management?",
+  "options": {
+   "A": "Immediate open necrosectomy",
+   "B": "Antibiotics and delayed minimally invasive drainage/debridement (step-up approach)",
+   "C": "Repeat ERCP only",
+   "D": "Prophylactic antifungals only"
+  },
+  "correct": "B",
+  "explanation": "Infected necrosis is managed with antibiotics and a step-up approach: percutaneous or endoscopic drainage first, then minimally invasive necrosectomy if needed, preferably delayed (about 4 weeks). This lowers complications compared with early open necrosectomy."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Diabetic Ketoacidosis (Severe): Insulin Drip, K+ Replacement",
+  "q": "A patient with DKA has serum K+ 2.9 mEq/L at presentation. What is the correct next step?",
+  "options": {
+   "A": "Start insulin infusion immediately",
+   "B": "Give bicarbonate and then insulin",
+   "C": "Replace potassium first and delay insulin until K+ is at least 3.3 mEq/L",
+   "D": "Stop IV fluids"
+  },
+  "correct": "C",
+  "explanation": "Insulin drives potassium into cells and can cause fatal arrhythmia if K+ is below 3.3 mEq/L, so potassium is repleted first. Insulin is started once K+ is at least 3.3 mEq/L."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Toxic Ingestion: Multi-Organ Failure & Supportive Care",
+  "q": "A patient presents after an unknown ingestion with hypotension, wide-complex tachycardia, and seizures. ECG shows QRS 140 ms and a terminal R wave in aVR. Which is the most appropriate therapy?",
+  "options": {
+   "A": "Physostigmine",
+   "B": "Flumazenil",
+   "C": "Sodium bicarbonate",
+   "D": "Atropine"
+  },
+  "correct": "C",
+  "explanation": "These findings suggest tricyclic antidepressant toxicity with sodium channel blockade; IV sodium bicarbonate treats QRS widening, arrhythmia, and hypotension. Flumazenil can precipitate seizures and physostigmine is contraindicated with a wide QRS."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Septic Shock in Pregnancy: Physiologic Differences",
+  "q": "A 28-week pregnant woman is in septic shock from pyelonephritis. Which statement is correct regarding resuscitation?",
+  "options": {
+   "A": "Place patient supine to maximize venous return",
+   "B": "Avoid vasopressors because they harm the fetus",
+   "C": "Delay antibiotics until blood cultures result",
+   "D": "Use left lateral positioning, early antibiotics and fluids, with norepinephrine if needed"
+  },
+  "correct": "D",
+  "explanation": "Left lateral tilt avoids aortocaval compression; management follows standard sepsis care with early antibiotics, fluids, and norepinephrine as the first-line vasopressor. Maternal resuscitation is the best fetal therapy."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "End-of-Life Care in ICU: Withdrawal of Care, Comfort Measures, Futility",
+  "q": "The surrogate of a ventilated patient with irreversible devastating brain injury requests comfort-focused care, consistent with the patient's prior wishes. Which is the most appropriate approach to withdrawal of ventilation?",
+  "options": {
+   "A": "Withdraw ventilation with titrated opioids and benzodiazepines for symptom relief",
+   "B": "Withdraw ventilation after giving neuromuscular blockers to prevent distress",
+   "C": "Refuse because withdrawal is equivalent to euthanasia",
+   "D": "Continue life support indefinitely against the surrogate's wishes"
+  },
+  "correct": "A",
+  "explanation": "Withdrawal of life-sustaining treatment is ethically acceptable when it follows patient values; opioids and sedatives are titrated to relieve dyspnea and distress. Neuromuscular blockers mask distress and should not be used."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Organ Donation: Brain Death Criteria & DCD Protocol",
+  "q": "Before brain death testing in a comatose patient, which prerequisite must be satisfied?",
+  "options": {
+   "A": "Core body temperature above 36 C with no confounding drugs or metabolic derangements",
+   "B": "Presence of spinal reflexes is excluded",
+   "C": "A normal EEG",
+   "D": "Absence of mechanical ventilation"
+  },
+  "correct": "A",
+  "explanation": "Brain death evaluation requires a known irreversible cause of catastrophic brain injury and exclusion of confounders (hypothermia, sedatives, severe metabolic or endocrine disturbance, hypotension). Spinal reflexes may persist, and the apnea test is performed on the ventilator."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Family Communication in ICU: Structured Goals-of-Care Meetings",
+  "q": "Which approach best structures an ICU family meeting about goals of care?",
+  "options": {
+   "A": "Provide prognosis immediately without asking what the family understands",
+   "B": "Ask what the family understands, then share information, explore patient values, and make a recommendation",
+   "C": "Avoid discussing code status until arrest occurs",
+   "D": "Let the physician decide without family input"
+  },
+  "correct": "B",
+  "explanation": "Structured communication (such as VALUE or REMAP) elicits family understanding, explores patient values, shares prognosis empathetically, and makes a recommendation. Avoiding the discussion or being paternalistic undermines shared decision-making."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Tracheostomy: Timing, Techniques & Decannulation",
+  "q": "A patient has needed mechanical ventilation for 10 days after severe pneumonia and is expected to need it for several more weeks. A prolonged requirement for ventilation is the main indication for which procedure?",
+  "options": {
+   "A": "Cricothyrotomy",
+   "B": "Tracheostomy",
+   "C": "Nasotracheal intubation",
+   "D": "Mediastinoscopy"
+  },
+  "correct": "B",
+  "explanation": "Tracheostomy is indicated when prolonged ventilation is anticipated (generally beyond 10-14 days), improving comfort, facilitating weaning, and reducing sedation needs. Cricothyrotomy is an emergency airway."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Central Venous Access: IJV, SC, Femoral \u2014 Technique & Complications",
+  "q": "Which central venous site has the lowest risk of catheter-related infection but the highest risk of pneumothorax?",
+  "options": {
+   "A": "Right internal jugular vein",
+   "B": "Femoral vein",
+   "C": "Subclavian vein",
+   "D": "Basilic PICC"
+  },
+  "correct": "C",
+  "explanation": "The subclavian site has the lowest infection (and thrombosis) risk but the highest pneumothorax risk, and it is not compressible if bleeding occurs. The femoral site has the highest infection and thrombosis risk."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Arterial Line Placement: Radial & Femoral Technique",
+  "q": "Before cannulating the radial artery for an arterial line, which finding is most important to confirm?",
+  "options": {
+   "A": "Absence of a palpable pulse",
+   "B": "Ulnar artery perfusion to the hand",
+   "C": "Presence of venous distension",
+   "D": "Normal serum creatinine"
+  },
+  "correct": "B",
+  "explanation": "Adequate collateral flow via the ulnar artery to the hand should be confirmed (modified Allen test or ultrasound/Doppler) to reduce risk of ischemia. The radial artery must have a palpable pulse to cannulate."
+ },
+ {
+  "specialty": "Critical Care Medicine",
+  "topic": "Point-of-Care Ultrasound (POCUS): FAST, Echo & Lung US in ICU",
+  "q": "A patient develops sudden hypoxia after central line placement. Lung ultrasound shows absence of lung sliding with a lung point. What is the diagnosis?",
+  "options": {
+   "A": "Pulmonary edema",
+   "B": "Pneumothorax",
+   "C": "Pleural effusion",
+   "D": "Pulmonary embolism"
+  },
+  "correct": "B",
+  "explanation": "Absence of lung sliding with a lung point is highly specific for pneumothorax. B-lines suggest pulmonary edema, and effusion appears as an anechoic pleural collection."
+ }
+]

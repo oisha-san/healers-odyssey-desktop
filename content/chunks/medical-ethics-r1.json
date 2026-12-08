@@ -1,0 +1,130 @@
+{
+"specialty": "Medical Ethics",
+"topics": [
+{
+"topic": "Four Principles of Bioethics: Autonomy, Beneficence, Non-maleficence, Justice",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Decision-Making Capacity vs Competency: Assessment Tools",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Surrogate Decision Making: Hierarchy & Best Interest Standard",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Advance Directives: Living Will, Healthcare Proxy & POLST",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Truth-Telling: Disclosure of Diagnosis & Prognostic Uncertainty",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Breaking Confidentiality: Public Health Reporting & Child Abuse",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Consent for Minors: Mature Minor Doctrine & Emancipated Minors",
+"have": 0,
+"need": 1
+},
+{
+"topic": "End-of-Life Ethics: Withdrawing vs Withholding Treatment",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Do Not Resuscitate Orders: Physician Orders & Patient Wishes",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Medical Futility: Definition, Process & Institutional Policy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Physician-Assisted Death: MAID Laws & Eligibility Criteria",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Organ Transplant Ethics: Allocation Principles & UNOS Policy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Randomized Controlled Trials: Equipoise, Placebo Use & Stopping Rules",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Vulnerable Populations in Research: Prisoners, Children & Pregnant Women",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Conflicts of Interest: Pharmaceutical Industry & Disclosure Requirements",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Crisis Standards of Care: Pandemic Triage Frameworks",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Social Justice in Medicine: Health Disparities & Structural Racism",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cultural Competency: Interpreter Services & Culturally Sensitive Care",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Ethical Issues in Psychiatry: Involuntary Commitment & Restraint Use",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Pediatric Ethics: Parental Rights vs Child Welfare",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Adolescent Confidentiality: STI, Substance Abuse & Reproductive Health",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Reproductive Ethics: Abortion, Contraception & Assisted Reproduction",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Genetic Testing Ethics: Privacy, Discrimination & Incidental Findings",
+"have": 0,
+"need": 1
+},
+{
+"topic": "AI & Technology Ethics in Medicine: Bias, Privacy & Decision Support",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Global Health Ethics: Research in Low-Income Countries & Standard of Care",
+"have": 0,
+"need": 1
+}
+]
+}

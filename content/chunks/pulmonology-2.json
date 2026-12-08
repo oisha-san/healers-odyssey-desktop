@@ -1,0 +1,85 @@
+{
+"specialty": "Pulmonology",
+"topics": [
+{
+"topic": "Tuberculosis: Primary, Reactivation, Miliary & LTBI",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Multidrug-Resistant TB (MDR-TB) & Extensively Drug-Resistant TB",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Nontuberculous Mycobacteria: MAC, M. abscessus",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Histoplasmosis, Coccidioidomycosis & Blastomycosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Invasive Aspergillosis: Halo Sign & Voriconazole",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Idiopathic Pulmonary Fibrosis (IPF): UIP Pattern & Antifibrotics",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Nonspecific Interstitial Pneumonia (NSIP): CTD-ILD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypersensitivity Pneumonitis: Acute, Subacute & Chronic",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Cryptogenic Organizing Pneumonia (COP)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sarcoidosis: Pulmonary Staging & Steroid Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Langerhans Cell Histiocytosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lymphangioleiomyomatosis (LAM): TSC Association & Sirolimus",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Pulmonary Alveolar Proteinosis: Whole Lung Lavage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Eosinophilic Lung Diseases: Loeffler, CEP, AEP",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Occupational Lung Diseases: Asbestosis, Silicosis, Berylliosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pleural Effusion: Light's Criteria — Exudate vs Transudate",
+"have": 1,
+"need": 2
+}
+]
+}

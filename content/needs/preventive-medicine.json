@@ -1,0 +1,150 @@
+{
+"specialty": "Preventive Medicine",
+"topics": [
+{
+"topic": "Levels of Prevention: Primordial, Primary, Secondary & Tertiary",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epidemiology Basics: Incidence, Prevalence, Sensitivity & Specificity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Screening Test Evaluation: PPV, NPV, ROC Curves & Likelihood Ratios",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lung Cancer Screening: LDCT Eligibility (USPSTF Criteria)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prostate Cancer Screening: PSA Shared Decision Making",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiovascular Risk Reduction: Statin Therapy, Aspirin & Blood Pressure Control",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetes Prevention: Lifestyle Modification & Metformin (DPP Trial)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Tobacco Control: Cessation Strategies, NRT & Policy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alcohol Screening: AUDIT-C & Brief Intervention (5 A's)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obesity Prevention: Diet, Physical Activity & Bariatric Surgical Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Childhood Vaccination Programs: EPI Schedule & Cold Chain",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adult Immunization Schedule: Influenza, Pneumococcal, Tdap, Zoster, HPV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Travel Medicine: Pre-travel Consultation, Vaccines & Malaria Prophylaxis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Occupational Health: Workplace Hazards, OSHA Standards & Workers' Comp",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Environmental Health: Lead, Mercury, Arsenic & Pesticide Toxicity",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Reproductive Health: Contraceptive Counseling & Preconception Care",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sexual Health Screening: HIV, STI Testing Frequency & PrEP",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mental Health Prevention: Depression Screening (PHQ-9) & Suicide Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Injury Prevention: Seat Belts, Helmets, Fall Prevention in Elderly",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Infectious Disease Surveillance: Reportable Diseases & Outbreak Investigation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Global Burden of Disease: DALYs & Leading Causes of Mortality",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Social Determinants of Health: Income, Education, Environment & Health Outcomes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Health Disparities: Race, Ethnicity, Gender & Socioeconomic Status",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Biostatistics: Study Designs — RCT, Cohort, Case-Control & Cross-Sectional",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bias & Confounding: Types & Controlling in Study Design",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Evidence-Based Medicine: Systematic Review, Meta-analysis & NNT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Health Literacy & Communicating Risk to Patients",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Climate Change & Health: Heat-Related Illness, Respiratory & Mental Health Impacts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "One Health Approach: Human, Animal & Environmental Health Interface",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,95 @@
+{
+"specialty": "Emergency Medicine",
+"topics": [
+{
+"topic": "Tricyclic Antidepressant Overdose: Sodium Bicarbonate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Organophosphate Poisoning: SLUDGE & Atropine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Carbon Monoxide Poisoning: Cherry-Red Skin & Hyperbaric O2",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Electrolyte Emergencies: Severe Hyperkalemia, Hyponatremia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Kidney Injury: ER Evaluation & Indications for Dialysis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Heatstroke: Exertional vs Classic & Rapid Cooling",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypothermia & Frostbite Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drowning & Near-Drowning",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Electric Injury & Lightning Strike",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Testicular Torsion: Doppler US & Surgical Emergency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Urinary Retention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ectopic Pregnancy: B-hCG & Transvaginal Ultrasound",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Emergencies: Fever Without Source, Dehydration, Stridor",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epistaxis Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Foreign Body Aspiration & Ingestion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Procedural Sedation & Analgesia in the ER",
+"have": 0,
+"need": 3
+},
+{
+"topic": "FAST Exam & Point-of-Care Ultrasound",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mass Casualty Triage: START & JumpSTART",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,85 @@
+{
+"specialty": "Radiology",
+"topics": [
+{
+"topic": "Radiographic Physics: X-ray Production & Image Formation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Radiation Safety, Dose Units & ALARA Principle",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Contrast Agents: Types, Indications & Adverse Reactions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chest X-Ray Interpretation: Normal Anatomy & Systematic Approach",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chest X-Ray: Pneumonia Patterns — Lobar, Interstitial & Airspace",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chest X-Ray: Pleural Effusion, Pneumothorax & Mediastinal Shifts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chest X-Ray: Cardiomegaly, Pulmonary Vascular Congestion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chest X-Ray: Pulmonary Nodules, Masses & Cavities",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Abdominal X-Ray: Bowel Gas Patterns, Obstruction & Free Air",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Skeletal Radiography: Fracture Classification & Arthritis Patterns",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bone Tumors on Radiograph: Benign vs Malignant Patterns",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Physics: Hounsfield Units & Window/Level Settings",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Head: Stroke — Ischemic (Hypodensity) vs Hemorrhagic (Hyperdensity)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Head: Epidural & Subdural Hematoma, SAH",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Head: Brain Tumors, Abscess & Herniation Patterns",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Head: Hydrocephalus & Midline Shift",
+"have": 0,
+"need": 3
+}
+]
+}

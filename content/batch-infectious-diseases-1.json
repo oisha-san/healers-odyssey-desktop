@@ -1,0 +1,626 @@
+[
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Principles of Antibiotic Stewardship & De-escalation",
+  "q": "A 68-year-old man hospitalized with pneumonia is on day 3 of vancomycin plus cefepime. Blood and sputum cultures grow penicillin-susceptible Streptococcus pneumoniae. He is improving. What is the best next step in antibiotic management?",
+  "options": {
+   "A": "Continue vancomycin plus cefepime to complete the course",
+   "B": "Change to meropenem",
+   "C": "Narrow to IV penicillin G or ampicillin",
+   "D": "Add azithromycin and continue current therapy"
+  },
+  "correct": "C",
+  "explanation": "De-escalation to the narrowest effective agent once culture and susceptibility data are available is a core stewardship principle. Continuing broad-spectrum therapy or escalating to a carbapenem adds resistance pressure without benefit."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Principles of Antibiotic Stewardship & De-escalation",
+  "q": "A 82-year-old woman with a chronic indwelling urinary catheter has a routine urine culture growing >100,000 CFU/mL of E. coli. She is afebrile, hemodynamically stable, and has no urinary or systemic symptoms. What is the most appropriate management?",
+  "options": {
+   "A": "No antibiotic treatment",
+   "B": "Oral ciprofloxacin for 7 days",
+   "C": "IV ceftriaxone for 3 days",
+   "D": "Nitrofurantoin for 5 days"
+  },
+  "correct": "A",
+  "explanation": "Asymptomatic bacteriuria, including in catheterized patients, should not be treated or screened for, as treatment promotes resistance and C. difficile without benefit. The distractors treat a positive culture rather than a patient with infection."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Principles of Antibiotic Stewardship & De-escalation",
+  "q": "A 45-year-old man with community-acquired pneumonia has been treated with antibiotics for 5 days. He has been afebrile for 48 hours, with normal respiratory rate, oxygen saturation, and blood pressure, and is eating normally. What is the most appropriate step?",
+  "options": {
+   "A": "Continue for a total of 14 days",
+   "B": "Extend to 10 days for safety",
+   "C": "Switch to a broader agent to prevent relapse",
+   "D": "Stop antibiotics at 5 days"
+  },
+  "correct": "D",
+  "explanation": "In uncomplicated CAP, a minimum of 5 days of therapy is adequate if the patient is afebrile for 48 hours and clinically stable. Longer courses increase adverse effects and resistance without improving outcomes."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Blood Culture Interpretation & Bacteremia Management",
+  "q": "A 55-year-old man with fever has two sets of blood cultures drawn. One of the four bottles grows coagulase-negative staphylococci at 30 hours; the others are negative. He has no prosthetic material or indwelling lines. How should this result be interpreted?",
+  "options": {
+   "A": "True bacteremia requiring IV vancomycin for 14 days",
+   "B": "Likely contaminant; no treatment needed",
+   "C": "Endocarditis requiring transesophageal echocardiography",
+   "D": "Catheter infection requiring line removal"
+  },
+  "correct": "B",
+  "explanation": "A single positive bottle of coagulase-negative staphylococci without prosthetic material is usually skin contamination. Treatment is reserved for repeated positives or patients with hardware or lines."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Blood Culture Interpretation & Bacteremia Management",
+  "q": "A 60-year-old man has Staphylococcus aureus in one of two blood culture sets. He is hemodynamically stable. Which is the most appropriate next step?",
+  "options": {
+   "A": "Repeat blood cultures, start effective therapy, and obtain echocardiography",
+   "B": "Disregard as contaminant and repeat cultures only if fever persists",
+   "C": "Treat orally with cephalexin for 7 days",
+   "D": "Stop antibiotics once he is afebrile for 24 hours"
+  },
+  "correct": "A",
+  "explanation": "S. aureus in blood is never considered a contaminant. Follow-up cultures document clearance, and echocardiography looks for endocarditis and guides duration of therapy."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Blood Culture Interpretation & Bacteremia Management",
+  "q": "A 72-year-old man presents with fever and a new murmur. Blood cultures grow Streptococcus gallolyticus (S. bovis). Beyond treating endocarditis, which evaluation is most important?",
+  "options": {
+   "A": "Upper endoscopy for peptic ulcer disease",
+   "B": "Bone marrow biopsy",
+   "C": "Colonoscopy",
+   "D": "Renal ultrasound"
+  },
+  "correct": "C",
+  "explanation": "S. gallolyticus bacteremia and endocarditis are strongly associated with colonic neoplasia, so colonoscopy is indicated. The other tests do not address this association."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Fever of Unknown Origin: Diagnostic Approach",
+  "q": "A 74-year-old woman has had fever for 5 weeks with new headache, jaw pain on chewing, and an ESR of 110 mm/h. Cultures are negative. What is the most appropriate next step?",
+  "options": {
+   "A": "Empiric antituberculous therapy",
+   "B": "Start high-dose glucocorticoids and arrange temporal artery biopsy",
+   "C": "Wait for biopsy before any treatment",
+   "D": "Start empiric broad-spectrum antibiotics for 6 weeks"
+  },
+  "correct": "B",
+  "explanation": "Giant cell arteritis is a leading cause of FUO in the elderly. Steroids should not be delayed because of the risk of vision loss, and biopsy remains diagnostic for weeks after starting therapy."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Fever of Unknown Origin: Diagnostic Approach",
+  "q": "A 58-year-old man is treated for endocarditis with a beta-lactam. After defervescing, fever recurs on day 12 with a new maculopapular rash and mild eosinophilia. He looks well and repeat cultures are negative. What is the best next step?",
+  "options": {
+   "A": "Add a second antibiotic",
+   "B": "Start high-dose steroids",
+   "C": "Order bone marrow biopsy",
+   "D": "Discontinue or change the suspected offending drug"
+  },
+  "correct": "D",
+  "explanation": "Recurrent fever with rash and eosinophilia in a well-appearing patient on a new drug suggests drug fever, which resolves after withdrawal of the agent. Escalating antimicrobials or steroids is not appropriate first."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Fever of Unknown Origin: Diagnostic Approach",
+  "q": "A 45-year-old man has had daily fevers above 38.3 C for 4 weeks. History, examination, CBC, CRP, cultures, HIV test, and CT of chest, abdomen, and pelvis are nondiagnostic. What is the most appropriate next investigation?",
+  "options": {
+   "A": "FDG-PET/CT",
+   "B": "Empiric prednisone trial",
+   "C": "Exploratory laparotomy",
+   "D": "Empiric antituberculous therapy"
+  },
+  "correct": "A",
+  "explanation": "When initial evaluation of classic FUO is unrevealing, FDG-PET/CT is a useful next step to localize inflammation, infection, or malignancy. Empiric steroid or antituberculous trials and exploratory surgery are discouraged."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Sepsis: SOFA Score, Source Control & Antibiotic Selection",
+  "q": "According to the Sepsis-3 definition, sepsis is best described as which of the following?",
+  "options": {
+   "A": "Suspected infection with two or more SIRS criteria",
+   "B": "Infection with hypotension unresponsive to fluids",
+   "C": "Life-threatening organ dysfunction from a dysregulated host response to infection, with an acute SOFA increase of 2 or more",
+   "D": "Positive blood cultures with fever"
+  },
+  "correct": "C",
+  "explanation": "Sepsis-3 defines sepsis by infection plus acute organ dysfunction, identified by a SOFA score rise of at least 2. SIRS criteria are no longer used for the definition, and fluid-refractory hypotension describes septic shock."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Sepsis: SOFA Score, Source Control & Antibiotic Selection",
+  "q": "A 66-year-old man has fever, flank pain, and hypotension. CT shows a 7-mm obstructing ureteral stone with hydronephrosis and perinephric stranding. He receives fluids and broad-spectrum antibiotics. What is the most important next intervention?",
+  "options": {
+   "A": "Urgent urinary decompression with stent or nephrostomy",
+   "B": "Continue antibiotics and delay intervention until stable",
+   "C": "Outpatient lithotripsy next week",
+   "D": "Add antifungal therapy"
+  },
+  "correct": "A",
+  "explanation": "Obstructive pyelonephritis with sepsis requires prompt source control by decompression; antibiotics alone fail because the infected system cannot drain. Definitive stone treatment is done after the infection resolves."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Sepsis: SOFA Score, Source Control & Antibiotic Selection",
+  "q": "A 70-year-old man hospitalized for 8 days develops septic shock from ventilator-associated pneumonia. He has known MRSA colonization. Which empiric regimen is most appropriate?",
+  "options": {
+   "A": "Ceftriaxone alone",
+   "B": "Vancomycin plus piperacillin-tazobactam",
+   "C": "Azithromycin alone",
+   "D": "Ertapenem alone"
+  },
+  "correct": "B",
+  "explanation": "Hospital-onset sepsis with MRSA colonization requires empiric coverage of MRSA and Pseudomonas, given within an hour. Ceftriaxone, azithromycin, and ertapenem lack reliable coverage for both."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV/AIDS: CD4 Count, Viral Load, WHO Staging & ART Initiation",
+  "q": "A 30-year-old man has a reactive HIV-1/2 fourth-generation antigen/antibody screening test. What is the recommended next step?",
+  "options": {
+   "A": "Repeat the same screening test in 6 months",
+   "B": "Western blot only",
+   "C": "HIV-1/HIV-2 antibody differentiation immunoassay",
+   "D": "Start ART and confirm later"
+  },
+  "correct": "C",
+  "explanation": "The CDC algorithm confirms a reactive fourth-generation screen with an HIV-1/HIV-2 differentiation immunoassay, followed by HIV-1 RNA if discordant. Western blot is no longer used as the confirmatory step."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV/AIDS: CD4 Count, Viral Load, WHO Staging & ART Initiation",
+  "q": "A 26-year-old woman is newly diagnosed with HIV. She is asymptomatic, with a CD4 count of 650 cells/mm3 and a viral load of 40,000 copies/mL. When should antiretroviral therapy be started?",
+  "options": {
+   "A": "As soon as possible, regardless of CD4 count",
+   "B": "When CD4 falls below 500",
+   "C": "When CD4 falls below 350",
+   "D": "Only after an opportunistic infection develops"
+  },
+  "correct": "A",
+  "explanation": "Current guidelines recommend ART for all people with HIV regardless of CD4 count, ideally started promptly, to improve outcomes and prevent transmission. CD4-threshold approaches are obsolete."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV/AIDS: CD4 Count, Viral Load, WHO Staging & ART Initiation",
+  "q": "Which of the following conditions is classified as WHO clinical stage 4 HIV disease?",
+  "options": {
+   "A": "Herpes zoster",
+   "B": "Pulmonary tuberculosis",
+   "C": "Oral hairy leukoplakia",
+   "D": "Esophageal candidiasis"
+  },
+  "correct": "D",
+  "explanation": "Esophageal candidiasis is an AIDS-defining stage 4 condition. Herpes zoster is stage 2, while pulmonary TB and oral hairy leukoplakia are stage 3."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV Opportunistic Infections: CD4 Thresholds & Prophylaxis",
+  "q": "A 35-year-old man with newly diagnosed HIV has a CD4 count of 150 cells/mm3 and no symptoms. Which prophylaxis is indicated?",
+  "options": {
+   "A": "Azithromycin",
+   "B": "Trimethoprim-sulfamethoxazole",
+   "C": "Fluconazole",
+   "D": "Valganciclovir"
+  },
+  "correct": "B",
+  "explanation": "Prophylaxis against Pneumocystis jirovecii is indicated when CD4 is below 200 cells/mm3, and TMP-SMX is first-line. The other agents are not recommended as primary prophylaxis at this CD4 level."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV Opportunistic Infections: CD4 Thresholds & Prophylaxis",
+  "q": "A 40-year-old man with HIV, CD4 count of 70 cells/mm3, and positive Toxoplasma IgG has not been taking prophylaxis. Which regimen provides prophylaxis against both Pneumocystis and Toxoplasma?",
+  "options": {
+   "A": "Atovaquone alone",
+   "B": "Azithromycin weekly",
+   "C": "TMP-SMX double-strength daily",
+   "D": "Pentamidine inhalation monthly"
+  },
+  "correct": "C",
+  "explanation": "Toxoplasma prophylaxis is indicated in seropositive patients with CD4 below 100, and daily TMP-SMX covers both pathogens. Inhaled pentamidine protects only against PCP."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV Opportunistic Infections: CD4 Thresholds & Prophylaxis",
+  "q": "A 38-year-old woman with HIV has been on effective ART for 8 months. Her CD4 count has remained above 250 cells/mm3 for the last 4 months and viral load is suppressed. She is still taking TMP-SMX for PCP prophylaxis. What should be done?",
+  "options": {
+   "A": "Continue prophylaxis lifelong",
+   "B": "Switch to dapsone",
+   "C": "Continue until CD4 exceeds 1000",
+   "D": "Discontinue PCP prophylaxis"
+  },
+  "correct": "D",
+  "explanation": "Primary PCP prophylaxis can be stopped when CD4 is above 200 for more than 3 months on ART. Continuing it exposes the patient to drug toxicity without benefit."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "PCP, Toxoplasma, CMV Retinitis, Cryptococcus & MAC in HIV",
+  "q": "A 42-year-old man with HIV (CD4 50 cells/mm3) has 1 week of dry cough and dyspnea. PaO2 is 62 mmHg on room air, LDH is elevated, and chest radiograph shows bilateral interstitial infiltrates. Which treatment is best?",
+  "options": {
+   "A": "TMP-SMX plus adjunctive prednisone",
+   "B": "TMP-SMX alone",
+   "C": "Azithromycin",
+   "D": "Fluconazole"
+  },
+  "correct": "A",
+  "explanation": "Moderate to severe PCP (PaO2 below 70 mmHg) is treated with TMP-SMX plus corticosteroids to reduce respiratory failure and mortality. TMP-SMX alone omits the adjunct, and the others do not treat Pneumocystis."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "PCP, Toxoplasma, CMV Retinitis, Cryptococcus & MAC in HIV",
+  "q": "A 36-year-old man with HIV (CD4 40 cells/mm3, Toxoplasma IgG positive) presents with headache, right hemiparesis, and multiple ring-enhancing brain lesions on MRI. What is the best initial management?",
+  "options": {
+   "A": "Immediate brain biopsy",
+   "B": "Empiric pyrimethamine, sulfadiazine, and leucovorin",
+   "C": "Liposomal amphotericin B",
+   "D": "Whole-brain radiation"
+  },
+  "correct": "B",
+  "explanation": "Multiple ring-enhancing lesions in a Toxoplasma-seropositive patient with advanced HIV are treated empirically for toxoplasmosis, with biopsy reserved for non-response after about 2 weeks."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "PCP, Toxoplasma, CMV Retinitis, Cryptococcus & MAC in HIV",
+  "q": "A 33-year-old man with HIV (CD4 25 cells/mm3) has 2 weeks of headache and fever. Opening pressure is 38 cm H2O and India ink stain of CSF is positive. What is the best induction therapy?",
+  "options": {
+   "A": "Fluconazole alone",
+   "B": "Caspofungin",
+   "C": "Liposomal amphotericin B plus flucytosine",
+   "D": "Voriconazole alone"
+  },
+  "correct": "C",
+  "explanation": "Cryptococcal meningitis is induced with amphotericin B plus flucytosine, followed by fluconazole, with therapeutic lumbar punctures for raised pressure. Echinocandins have no cryptococcal activity."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Antiretroviral Therapy: Drug Classes, Combinations & Side Effects",
+  "q": "A 45-year-old man on a regimen containing tenofovir disoproxil fumarate develops glycosuria with normal blood glucose, hypophosphatemia, and a rising creatinine. Which drug is the most likely cause?",
+  "options": {
+   "A": "Tenofovir disoproxil fumarate",
+   "B": "Dolutegravir",
+   "C": "Abacavir",
+   "D": "Rilpivirine"
+  },
+  "correct": "A",
+  "explanation": "Tenofovir disoproxil causes proximal tubular dysfunction (Fanconi syndrome) and bone loss, which is why tenofovir alafenamide is often preferred. The distractors are not typically associated with this pattern."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Antiretroviral Therapy: Drug Classes, Combinations & Side Effects",
+  "q": "A 32-year-old man is about to start an ART regimen containing abacavir. Which test must be performed before starting?",
+  "options": {
+   "A": "G6PD level",
+   "B": "HLA-B*5701 testing",
+   "C": "HLA-B*1502 testing",
+   "D": "Tropism assay"
+  },
+  "correct": "B",
+  "explanation": "HLA-B*5701 positivity predicts abacavir hypersensitivity, so patients who test positive must not receive it. Tropism testing is for maraviroc."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Antiretroviral Therapy: Drug Classes, Combinations & Side Effects",
+  "q": "Low-dose ritonavir is commonly combined with darunavir. What is the main purpose of ritonavir in this combination?",
+  "options": {
+   "A": "To inhibit HIV integrase",
+   "B": "To induce CYP3A4 and speed clearance",
+   "C": "To inhibit CYP3A4 and raise darunavir levels",
+   "D": "To block CCR5 entry"
+  },
+  "correct": "C",
+  "explanation": "Ritonavir is a potent CYP3A4 inhibitor used as a pharmacokinetic booster, increasing exposure and half-life of the protease inhibitor. It is not used for its own antiviral effect at low dose."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV Drug Resistance & Tropism Testing",
+  "q": "A 40-year-old man on ART has a viral load of 8,000 copies/mL after good adherence is confirmed. When should a genotypic resistance assay be performed?",
+  "options": {
+   "A": "After stopping all drugs for 3 months",
+   "B": "Only after switching regimens",
+   "C": "Only if CD4 count declines",
+   "D": "While he is still taking the failing regimen"
+  },
+  "correct": "D",
+  "explanation": "Genotyping should be done while on the failing regimen or within 4 weeks of stopping, since resistant variants revert to wild type if drugs are withdrawn longer."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV Drug Resistance & Tropism Testing",
+  "q": "A treatment-experienced patient with HIV is being considered for maraviroc. Which test is required first?",
+  "options": {
+   "A": "Viral coreceptor tropism assay",
+   "B": "HLA-B*5701",
+   "C": "Hepatitis C genotype",
+   "D": "CD8 count"
+  },
+  "correct": "A",
+  "explanation": "Maraviroc blocks CCR5 and is effective only against CCR5-tropic virus, so a tropism assay must exclude CXCR4 or dual-tropic virus before use."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HIV Drug Resistance & Tropism Testing",
+  "q": "A genotype in a patient with virologic failure shows the K103N mutation. Which drug is most likely to have lost activity?",
+  "options": {
+   "A": "Darunavir",
+   "B": "Dolutegravir",
+   "C": "Efavirenz",
+   "D": "Tenofovir"
+  },
+  "correct": "C",
+  "explanation": "K103N is a classic NNRTI mutation that confers high-level resistance to efavirenz and nevirapine. Protease inhibitors, integrase inhibitors, and NRTIs are not affected by it."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "PrEP & PEP: Indications & Regimens",
+  "q": "A 28-year-old man who has sex with men and has multiple partners tests negative on HIV Ag/Ab testing and has normal renal function. Which PrEP regimen is appropriate?",
+  "options": {
+   "A": "Zidovudine/lamivudine daily",
+   "B": "Emtricitabine/tenofovir daily",
+   "C": "Raltegravir alone",
+   "D": "Tenofovir alone on demand only after exposure"
+  },
+  "correct": "B",
+  "explanation": "Daily emtricitabine plus tenofovir (disoproxil or alafenamide) is a recommended oral PrEP regimen. Zidovudine-based or single-agent regimens are not recommended."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "PrEP & PEP: Indications & Regimens",
+  "q": "A nurse sustains a needlestick from a patient with detectable HIV viremia. It is 2 hours after exposure. Which management is correct?",
+  "options": {
+   "A": "Dolutegravir plus tenofovir/emtricitabine for 28 days",
+   "B": "Single-dose nevirapine",
+   "C": "Observation with testing at 6 weeks only",
+   "D": "Zidovudine alone for 7 days"
+  },
+  "correct": "A",
+  "explanation": "PEP should begin as soon as possible, within 72 hours, with a three-drug regimen such as dolutegravir with tenofovir/emtricitabine, for 28 days. Monotherapy or observation is inadequate."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "PrEP & PEP: Indications & Regimens",
+  "q": "A 30-year-old man is taking daily PrEP. Which monitoring is recommended every 3 months?",
+  "options": {
+   "A": "CD4 count",
+   "B": "HLA-B*5701",
+   "C": "HIV test and STI screening",
+   "D": "Hepatitis A vaccination titers"
+  },
+  "correct": "C",
+  "explanation": "Patients on PrEP need HIV testing and risk counseling at least every 3 months, with STI screening, to avoid resistance from unrecognized infection."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Tuberculosis: RIPE Therapy, Monitoring & DOT",
+  "q": "A 50-year-old man on rifampin, isoniazid, pyrazinamide, and ethambutol for tuberculosis reports blurred vision and difficulty distinguishing red from green. Which drug is most likely responsible?",
+  "options": {
+   "A": "Isoniazid",
+   "B": "Pyrazinamide",
+   "C": "Rifampin",
+   "D": "Ethambutol"
+  },
+  "correct": "D",
+  "explanation": "Ethambutol causes dose-related optic neuritis with decreased acuity and red-green color blindness, so baseline and monthly visual checks are advised. Isoniazid causes neuropathy and hepatitis."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Latent TB Infection (LTBI): Indications for Treatment (INH, 3HP)",
+  "q": "A 30-year-old healthcare worker has a positive IGRA, normal chest radiograph, no symptoms, and no TB exposure risks beyond work. Which regimen is preferred for treatment?",
+  "options": {
+   "A": "Isoniazid plus rifapentine weekly for 12 weeks (3HP)",
+   "B": "Isoniazid daily for 9 months as the only option",
+   "C": "Rifampin, isoniazid, pyrazinamide, and ethambutol for 6 months",
+   "D": "Pyrazinamide plus ethambutol for 6 months"
+  },
+  "correct": "A",
+  "explanation": "Short rifamycin-based regimens such as 3HP are preferred for LTBI because of better completion and fewer hepatotoxic events than 9 months of isoniazid. Four-drug therapy is for active disease."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Latent TB Infection (LTBI): Indications for Treatment (INH, 3HP)",
+  "q": "A 27-year-old pregnant woman with latent TB infection starts isoniazid. Which supplement should be added?",
+  "options": {
+   "A": "Folic acid only",
+   "B": "Pyridoxine (vitamin B6)",
+   "C": "Vitamin K",
+   "D": "Vitamin D"
+  },
+  "correct": "B",
+  "explanation": "Isoniazid impairs pyridoxine metabolism and causes peripheral neuropathy, so B6 is given to patients at risk, including pregnant women, those with HIV, diabetes, alcohol use, or malnutrition."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Multidrug-Resistant TB: DST-Guided Regimen",
+  "q": "Which definition identifies multidrug-resistant tuberculosis?",
+  "options": {
+   "A": "Resistance to isoniazid alone",
+   "B": "Resistance to rifampin and ethambutol only",
+   "C": "Resistance to at least isoniazid and rifampin",
+   "D": "Resistance to pyrazinamide alone"
+  },
+  "correct": "C",
+  "explanation": "MDR-TB is defined as resistance to at least isoniazid and rifampin, the two most potent first-line drugs."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Multidrug-Resistant TB: DST-Guided Regimen",
+  "q": "A 35-year-old man has pulmonary TB resistant to rifampin and isoniazid, but susceptible to fluoroquinolones. Which regimen is preferred by current WHO guidance?",
+  "options": {
+   "A": "6-month regimen of bedaquiline, pretomanid, linezolid, and moxifloxacin",
+   "B": "Standard 6-month RIPE therapy",
+   "C": "24-month regimen with injectable agents only",
+   "D": "Isoniazid and ethambutol for 12 months"
+  },
+  "correct": "A",
+  "explanation": "The WHO-recommended all-oral BPaLM regimen for 6 months is preferred for MDR/RR-TB without fluoroquinolone resistance. Standard first-line drugs are ineffective against resistant organisms."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Multidrug-Resistant TB: DST-Guided Regimen",
+  "q": "A patient on a bedaquiline, pretomanid, linezolid, and moxifloxacin regimen develops anemia and thrombocytopenia in week 6. Which drug is most likely responsible?",
+  "options": {
+   "A": "Bedaquiline",
+   "B": "Linezolid",
+   "C": "Moxifloxacin",
+   "D": "Pretomanid"
+  },
+  "correct": "B",
+  "explanation": "Prolonged linezolid use causes myelosuppression, and also neuropathy and optic neuritis, requiring monitoring of blood counts. Bedaquiline mainly prolongs the QT interval."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Healthcare-Associated Infections: CLABSI, CAUTI, VAP, SSI",
+  "q": "A patient with a central venous catheter has fever. Catheter-drawn blood culture turns positive at 12 hours and peripheral culture at 18 hours. How is this interpreted?",
+  "options": {
+   "A": "Contaminated catheter culture",
+   "B": "Excludes catheter infection",
+   "C": "Suggests catheter-related bloodstream infection",
+   "D": "Indicates endocarditis"
+  },
+  "correct": "C",
+  "explanation": "A catheter culture becoming positive at least 2 hours before the peripheral culture suggests the catheter is the source. This differential time to positivity supports CRBSI."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Healthcare-Associated Infections: CLABSI, CAUTI, VAP, SSI",
+  "q": "Which measure is most effective for preventing catheter-associated urinary tract infection?",
+  "options": {
+   "A": "Removing the catheter as soon as it is no longer needed",
+   "B": "Routine bladder irrigation with antibiotics",
+   "C": "Prophylactic oral antibiotics while catheterized",
+   "D": "Scheduled catheter exchange every 3 days"
+  },
+  "correct": "A",
+  "explanation": "Duration of catheterization is the major risk factor, so prompt removal and avoiding unnecessary catheters is the key prevention strategy."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Healthcare-Associated Infections: CLABSI, CAUTI, VAP, SSI",
+  "q": "A patient is undergoing elective colon surgery. When should prophylactic cefazolin be administered?",
+  "options": {
+   "A": "After wound closure",
+   "B": "Within 60 minutes before incision",
+   "C": "24 hours before surgery",
+   "D": "Only if the wound becomes infected"
+  },
+  "correct": "B",
+  "explanation": "Prophylactic antibiotics should be infused within 60 minutes before incision (120 minutes for vancomycin or fluoroquinolones) so tissue levels are adequate."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "MRSA: Vancomycin, Daptomycin & Linezolid",
+  "q": "A 62-year-old man has MRSA pneumonia. Which agent should be avoided because it is inactivated by pulmonary surfactant?",
+  "options": {
+   "A": "Linezolid",
+   "B": "Vancomycin",
+   "C": "Ceftaroline",
+   "D": "Daptomycin"
+  },
+  "correct": "D",
+  "explanation": "Daptomycin binds surfactant and fails in pneumonia, though it is effective for bacteremia and skin infections. Linezolid and vancomycin are standard options."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "MRSA: Vancomycin, Daptomycin & Linezolid",
+  "q": "A 55-year-old man develops flushing, pruritus, and erythema of the face and upper trunk during a rapid vancomycin infusion. What is the best management?",
+  "options": {
+   "A": "Slow the infusion rate and give an antihistamine",
+   "B": "Permanently discontinue vancomycin as anaphylaxis",
+   "C": "Give epinephrine and avoid all glycopeptides",
+   "D": "Switch to linezolid"
+  },
+  "correct": "A",
+  "explanation": "Vancomycin infusion reaction results from non-IgE-mediated histamine release and is managed by slowing the infusion and antihistamines; therapy can usually continue."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "MRSA: Vancomycin, Daptomycin & Linezolid",
+  "q": "A 60-year-old woman taking sertraline is given linezolid for MRSA and develops agitation, tremor, clonus, and hyperthermia. What is the mechanism?",
+  "options": {
+   "A": "Reversible inhibition of monoamine oxidase causing serotonin excess",
+   "B": "Inhibition of CYP3A4",
+   "C": "Direct nephrotoxicity",
+   "D": "Histamine release"
+  },
+  "correct": "A",
+  "explanation": "Linezolid is a weak reversible MAO inhibitor and can cause serotonin syndrome with serotonergic drugs such as SSRIs."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "VRE: Linezolid & Daptomycin",
+  "q": "A 65-year-old man has bacteremia with Enterococcus faecium resistant to ampicillin and vancomycin. Which therapy is appropriate?",
+  "options": {
+   "A": "Vancomycin",
+   "B": "Linezolid or high-dose daptomycin",
+   "C": "Cefazolin",
+   "D": "Ampicillin-sulbactam"
+  },
+  "correct": "B",
+  "explanation": "VRE faecium is treated with linezolid or daptomycin. Vancomycin and beta-lactams are ineffective given resistance."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "VRE: Linezolid & Daptomycin",
+  "q": "What is the mechanism of VanA-mediated vancomycin resistance in enterococci?",
+  "options": {
+   "A": "Beta-lactamase production",
+   "B": "Efflux pump",
+   "C": "Replacement of D-Ala-D-Ala with D-Ala-D-Lac in peptidoglycan precursors",
+   "D": "Ribosomal methylation"
+  },
+  "correct": "C",
+  "explanation": "VanA changes the cell wall precursor terminus to D-Ala-D-Lac, greatly reducing vancomycin binding affinity."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "VRE: Linezolid & Daptomycin",
+  "q": "A patient colonized with VRE is admitted. Which infection control measure is appropriate?",
+  "options": {
+   "A": "Contact precautions with gown and gloves",
+   "B": "Airborne isolation with N95",
+   "C": "Droplet precautions only",
+   "D": "No precautions"
+  },
+  "correct": "A",
+  "explanation": "VRE spreads by contact, so contact precautions and dedicated equipment are indicated."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Gram-Negative MDR: ESBL, CRE & Carbapenem-Sparing Strategies",
+  "q": "A 58-year-old man has E. coli bacteremia from a urinary source. The isolate is an ESBL producer, susceptible to carbapenems and resistant to ceftriaxone. Which treatment is best?",
+  "options": {
+   "A": "Meropenem",
+   "B": "Ceftriaxone",
+   "C": "Piperacillin-tazobactam",
+   "D": "Cefepime"
+  },
+  "correct": "A",
+  "explanation": "Carbapenems are the treatment of choice for serious ESBL infections; piperacillin-tazobactam had higher mortality than meropenem in ESBL bacteremia."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Gram-Negative MDR: ESBL, CRE & Carbapenem-Sparing Strategies",
+  "q": "A 64-year-old man has bacteremia from KPC-producing Klebsiella pneumoniae. Which agent is appropriate?",
+  "options": {
+   "A": "Ceftriaxone",
+   "B": "Ertapenem",
+   "C": "Aztreonam alone",
+   "D": "Ceftazidime-avibactam"
+  },
+  "correct": "D",
+  "explanation": "Avibactam inhibits KPC carbapenemases, restoring ceftazidime activity. KPC hydrolyzes ertapenem, ceftriaxone, and aztreonam."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Gram-Negative MDR: ESBL, CRE & Carbapenem-Sparing Strategies",
+  "q": "A 32-year-old woman has uncomplicated cystitis due to ESBL E. coli, susceptible to nitrofurantoin and resistant to cephalosporins, fluoroquinolones, and TMP-SMX. Which carbapenem-sparing option is best?",
+  "options": {
+   "A": "Cefpodoxime",
+   "B": "Nitrofurantoin",
+   "C": "Ciprofloxacin",
+   "D": "TMP-SMX"
+  },
+  "correct": "B",
+  "explanation": "Nitrofurantoin is an oral carbapenem-sparing option for susceptible uncomplicated cystitis. The other agents are ineffective due to documented resistance."
+ }
+]

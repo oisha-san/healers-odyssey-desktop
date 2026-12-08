@@ -1,0 +1,95 @@
+{
+"specialty": "Psychiatry",
+"topics": [
+{
+"topic": "Mental Status Examination (MSE): Components & Documentation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Psychiatric Interview Techniques & Therapeutic Alliance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Major Depressive Disorder: DSM-5 Criteria & Treatment Algorithm",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Persistent Depressive Disorder (Dysthymia)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bipolar I Disorder: Manic Episode Criteria & Mood Stabilizers",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Bipolar II Disorder: Hypomania vs Mania",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Cyclothymic Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Schizophrenia: Positive, Negative & Cognitive Symptoms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Schizoaffective Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Delusional Disorder: Types (Persecutory, Erotomanic, Grandiose)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Brief Psychotic Disorder & Schizophreniform Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obsessive-Compulsive Disorder (OCD): ERP & SSRI Treatment",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Body Dysmorphic Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hoarding Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Panic Disorder: Diagnosis & SSRI/Benzodiazepine Use",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Agoraphobia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Social Anxiety Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Specific Phobias",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,165 @@
+{
+"specialty": "Biochemistry",
+"topics": [
+{
+"topic": "Carbohydrate Metabolism: Glycolysis & Pyruvate Dehydrogenase",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Gluconeogenesis & Glycogenolysis",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Glycogen Synthesis (Glycogenesis) & Storage Disorders",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Oxidative Phosphorylation & Electron Transport Chain",
+"have": 0,
+"need": 1
+},
+{
+"topic": "ATP Synthesis: Chemiosmotic Theory",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Fatty Acid Oxidation (Beta-Oxidation)",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Fatty Acid Synthesis & Lipogenesis",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Ketogenesis & Ketone Body Utilization",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cholesterol Synthesis (Mevalonate Pathway) & Regulation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Lipoprotein Metabolism: VLDL, LDL, HDL",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Amino Acid Metabolism: Transamination & Oxidative Deamination",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Purine Synthesis & Degradation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Hemoglobin Structure, Oxygen-Binding Curve & Cooperativity",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Hemoglobin Variants: HbS, HbC, HbF",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Porphyrin Synthesis & Heme Degradation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Bilirubin Metabolism & Jaundice Types",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Collagen Synthesis & Disorders (Scurvy, OI, EDS)",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Enzyme Kinetics: Michaelis-Menten & Inhibition Types",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Vitamins: Fat-Soluble (A, D, E, K) — Roles & Deficiencies",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Vitamins: Water-Soluble B-Complex — Roles & Deficiencies",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Vitamin C (Ascorbic Acid): Collagen Synthesis & Scurvy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "DNA Structure, Replication & Repair Mechanisms",
+"have": 0,
+"need": 1
+},
+{
+"topic": "RNA Transcription & Processing",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Translation: Ribosomes, tRNA & Post-translational Modification",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Gene Regulation: Promoters, Enhancers & Transcription Factors",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Recombinant DNA Technology: PCR, Cloning & CRISPR",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Inborn Errors of Metabolism: PKU, Homocystinuria, Maple Syrup Urine Disease",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Lysosomal Storage Diseases: Gaucher, Niemann-Pick, Tay-Sachs, Fabry",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Glycogen Storage Diseases: Pompe, Von Gierke, McArdle",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Peroxisomal Disorders: Zellweger Syndrome",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Free Radical Biology & Antioxidant Systems",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Signal Transduction: cAMP, IP3/DAG, MAPK, JAK-STAT Pathways",
+"have": 0,
+"need": 1
+}
+]
+}

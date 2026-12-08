@@ -1,0 +1,95 @@
+{
+"specialty": "General Surgery",
+"topics": [
+{
+"topic": "Thyroidectomy: Total vs Hemithyroidectomy & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Parathyroidectomy: Primary Hyperparathyroidism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenalectomy: Indications (Pheochromocytoma, Conn's, Cushing's)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Splenectomy: Trauma, Hematologic & Vaccination Requirements",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Liver Resection: Hepatocellular Carcinoma & Metastases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Liver Transplantation: Indications & MELD Score",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Esophagectomy: Esophageal Cancer & Technique",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastrectomy: Gastric Cancer, Billroth I & II",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bariatric Surgery: RYGB, Sleeve Gastrectomy & Band",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Abdominal Trauma: FAST Exam, Damage Control Surgery",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thoracic Trauma: Rib Fractures, Pneumothorax & Hemothorax",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vascular Surgery: AAA Repair, Carotid Endarterectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peripheral Vascular Disease: Bypass Surgery & Amputation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin & Soft Tissue: Cysts, Lipomas, Melanoma Excision",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Necrotizing Fasciitis: Surgical Debridement Emergency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drain & Ostomy Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laparoscopic Principles & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Robotic Surgery: Da Vinci System & Applications",
+"have": 0,
+"need": 3
+}
+]
+}

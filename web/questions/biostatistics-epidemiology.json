@@ -1,0 +1,455 @@
+{
+ "specialty": "Biostatistics & Epidemiology",
+ "questions": [
+  {
+   "id": "q_6580db5d",
+   "topics": [
+    "Measures of Disease Frequency: Incidence, Prevalence & Their Relationship"
+   ],
+   "q": "A new therapy for a chronic, incurable disease reduces mortality without curing it. What is the expected effect on incidence and prevalence?",
+   "options": {
+    "A": "Prevalence falls; incidence is unchanged",
+    "B": "Both incidence and prevalence rise",
+    "C": "Incidence rises; prevalence is unchanged",
+    "D": "Prevalence rises; incidence is unchanged"
+   },
+   "correct": "D",
+   "explanation": "Patients live longer with the disease (longer duration), so prevalence ≈ incidence × duration increases; the rate of new cases is unaffected."
+  },
+  {
+   "id": "q_70c04ded",
+   "topics": [
+    "Measures of Disease Frequency: Incidence, Prevalence & Their Relationship"
+   ],
+   "q": "A town has 10,000 people; 200 already have a chronic disease on 1 January. Over the year 100 new cases occur among the 9,800 initially disease-free. What is the cumulative incidence for the year?",
+   "options": {
+    "A": "About 0.5%",
+    "B": "About 2.0%",
+    "C": "About 1.0%",
+    "D": "About 3.0%"
+   },
+   "correct": "C",
+   "explanation": "Cumulative incidence = new cases ÷ population at risk at the start = 100/9,800 ≈ 1.0%. Prevalent cases are not at risk and are excluded."
+  },
+  {
+   "id": "q_143b2ca5",
+   "topics": [
+    "Measures of Association: Relative Risk, Odds Ratio & Hazard Ratio"
+   ],
+   "q": "Which measure of association can be calculated directly from a case-control study?",
+   "options": {
+    "A": "Odds ratio",
+    "B": "Relative risk",
+    "C": "Incidence rate ratio",
+    "D": "Attributable risk"
+   },
+   "correct": "A",
+   "explanation": "Case-control studies sample by outcome, so incidence cannot be calculated; the odds ratio is the valid measure and approximates RR for rare disease."
+  },
+  {
+   "id": "q_eb6a2c42",
+   "topics": [
+    "Measures of Association: Relative Risk, Odds Ratio & Hazard Ratio"
+   ],
+   "q": "A cohort study follows 1,000 smokers and 1,000 non-smokers. Lung cancer develops in 30 smokers and 10 non-smokers. What is the relative risk?",
+   "options": {
+    "A": "0.33",
+    "B": "3.0",
+    "C": "20",
+    "D": "2.0"
+   },
+   "correct": "B",
+   "explanation": "RR = (30/1,000) ÷ (10/1,000) = 3.0; smokers have three times the risk."
+  },
+  {
+   "id": "q_1a480a56",
+   "topics": [
+    "Measures of Impact: ARR, RRR, NNT & Attributable Risk"
+   ],
+   "q": "In a trial the event rate is 20% in controls and 15% in the treatment group. What is the number needed to treat?",
+   "options": {
+    "A": "4",
+    "B": "20",
+    "C": "25",
+    "D": "5"
+   },
+   "correct": "B",
+   "explanation": "ARR = 20% − 15% = 5% = 0.05; NNT = 1/ARR = 20."
+  },
+  {
+   "id": "q_e644e31a",
+   "topics": [
+    "Measures of Impact: ARR, RRR, NNT & Attributable Risk"
+   ],
+   "q": "A drug reduces stroke risk with a relative risk reduction of 25%. Which additional information is needed to calculate the NNT?",
+   "options": {
+    "A": "The width of the confidence interval",
+    "B": "The p-value",
+    "C": "The sample size",
+    "D": "The baseline (control group) event rate"
+   },
+   "correct": "D",
+   "explanation": "ARR = RRR × baseline risk, and NNT = 1/ARR; the same RRR gives a very different NNT at different baseline risks."
+  },
+  {
+   "id": "q_40b214c1",
+   "topics": [
+    "Study Designs: RCT, Cohort, Case-Control & Cross-Sectional"
+   ],
+   "q": "Researchers want to study several prior exposures in patients with a rare disease as efficiently as possible. Which design is best?",
+   "options": {
+    "A": "Randomised controlled trial",
+    "B": "Prospective cohort study",
+    "C": "Cross-sectional survey",
+    "D": "Case-control study"
+   },
+   "correct": "D",
+   "explanation": "Case-control studies start with cases and matched controls, making them efficient for rare outcomes and multiple exposures."
+  },
+  {
+   "id": "q_0ef2900c",
+   "topics": [
+    "Study Designs: RCT, Cohort, Case-Control & Cross-Sectional"
+   ],
+   "q": "Which design can measure incidence and establish temporal sequence but is inefficient for rare outcomes and vulnerable to loss to follow-up?",
+   "options": {
+    "A": "Case series",
+    "B": "Case-control study",
+    "C": "Prospective cohort study",
+    "D": "Cross-sectional study"
+   },
+   "correct": "C",
+   "explanation": "Following exposed and unexposed groups forward in time gives incidence and temporality but needs large numbers and long follow-up for rare outcomes."
+  },
+  {
+   "id": "q_bbb28be2",
+   "topics": [
+    "Sensitivity, Specificity & Predictive Values"
+   ],
+   "q": "A screening test is meant to rule out a serious disease while missing as few cases as possible. Which property is most important?",
+   "options": {
+    "A": "High prevalence",
+    "B": "High sensitivity",
+    "C": "High specificity",
+    "D": "High positive predictive value"
+   },
+   "correct": "B",
+   "explanation": "A highly sensitive test has few false negatives, so a negative result rules disease out (SnNout)."
+  },
+  {
+   "id": "q_52b669ba",
+   "topics": [
+    "Sensitivity, Specificity & Predictive Values"
+   ],
+   "q": "A test has sensitivity 90% and specificity 80%. In 1,000 people with 10% prevalence, how many false-positive results are expected?",
+   "options": {
+    "A": "180",
+    "B": "10",
+    "C": "720",
+    "D": "90"
+   },
+   "correct": "A",
+   "explanation": "900 people are disease-free; 20% (1 − specificity) test positive = 180 false positives."
+  },
+  {
+   "id": "q_b00291f4",
+   "topics": [
+    "Likelihood Ratios, ROC Curves & Choosing a Cut-off"
+   ],
+   "q": "On an ROC curve, which test discriminates best overall?",
+   "options": {
+    "A": "The one with an area under the curve of 0.5",
+    "B": "The one with the lowest sensitivity",
+    "C": "The one closest to the diagonal line",
+    "D": "The one with the largest area under the curve"
+   },
+   "correct": "D",
+   "explanation": "The area under the curve summarises discrimination: 1.0 is perfect and 0.5 (the diagonal) is no better than chance."
+  },
+  {
+   "id": "q_a40ba244",
+   "topics": [
+    "Likelihood Ratios, ROC Curves & Choosing a Cut-off"
+   ],
+   "q": "The positive likelihood ratio is calculated as:",
+   "options": {
+    "A": "Specificity ÷ (1 − sensitivity)",
+    "B": "Sensitivity ÷ specificity",
+    "C": "(1 − sensitivity) ÷ specificity",
+    "D": "Sensitivity ÷ (1 − specificity)"
+   },
+   "correct": "D",
+   "explanation": "LR+ = sensitivity/(1 − specificity); it shows how much a positive result raises the odds of disease."
+  },
+  {
+   "id": "q_65076a5d",
+   "topics": [
+    "Hypothesis Testing: Type I & II Errors and Statistical Power"
+   ],
+   "q": "A trial concludes that a drug works, but in reality there is no true difference from placebo. Which error occurred?",
+   "options": {
+    "A": "Type I error (false positive)",
+    "B": "Type II error (false negative)",
+    "C": "Confounding",
+    "D": "Lead-time bias"
+   },
+   "correct": "A",
+   "explanation": "Rejecting a true null hypothesis is a type I (alpha) error."
+  },
+  {
+   "id": "q_17edd61e",
+   "topics": [
+    "Hypothesis Testing: Type I & II Errors and Statistical Power"
+   ],
+   "q": "Which change would increase a study's statistical power?",
+   "options": {
+    "A": "Lowering alpha from 0.05 to 0.01",
+    "B": "Increasing the sample size",
+    "C": "Aiming to detect a smaller effect size",
+    "D": "Increasing variability in the outcome measure"
+   },
+   "correct": "B",
+   "explanation": "Power = 1 − beta rises with larger samples, larger effect sizes, higher alpha and lower variability."
+  },
+  {
+   "id": "q_9839ce88",
+   "topics": [
+    "P-values & Confidence Intervals: Interpretation"
+   ],
+   "q": "A study reports a relative risk of 0.85 with a 95% CI of 0.70–1.04. What is the appropriate conclusion?",
+   "options": {
+    "A": "The study proves there is no effect",
+    "B": "The treatment significantly reduces risk",
+    "C": "The result is not statistically significant at the 0.05 level",
+    "D": "The treatment significantly increases risk"
+   },
+   "correct": "C",
+   "explanation": "A 95% CI for a ratio that includes 1 corresponds to p > 0.05; absence of significance is not proof of no effect."
+  },
+  {
+   "id": "q_7d417a89",
+   "topics": [
+    "P-values & Confidence Intervals: Interpretation"
+   ],
+   "q": "Which statement best describes p = 0.03?",
+   "options": {
+    "A": "If the null hypothesis were true, data this extreme would occur about 3% of the time",
+    "B": "There is a 97% chance the treatment works",
+    "C": "There is a 3% chance the null hypothesis is true",
+    "D": "The effect size is 3%"
+   },
+   "correct": "A",
+   "explanation": "A p-value is the probability of data at least as extreme as observed assuming the null hypothesis is true; it is not the probability the hypothesis is true."
+  },
+  {
+   "id": "q_524ba00e",
+   "topics": [
+    "Choosing a Statistical Test: t-test, ANOVA, Chi-square & Correlation"
+   ],
+   "q": "Which test compares mean blood pressure across three independent treatment groups?",
+   "options": {
+    "A": "Pearson correlation",
+    "B": "ANOVA",
+    "C": "Chi-square test",
+    "D": "Paired t-test"
+   },
+   "correct": "B",
+   "explanation": "ANOVA compares means of three or more groups; a t-test handles two."
+  },
+  {
+   "id": "q_3a792ed5",
+   "topics": [
+    "Choosing a Statistical Test: t-test, ANOVA, Chi-square & Correlation"
+   ],
+   "q": "Which test compares the proportion of patients having an MI between a treatment and placebo group?",
+   "options": {
+    "A": "Pearson correlation",
+    "B": "Unpaired t-test",
+    "C": "Chi-square test",
+    "D": "ANOVA"
+   },
+   "correct": "C",
+   "explanation": "Categorical outcomes in independent groups are compared with chi-square (or Fisher exact for small counts)."
+  },
+  {
+   "id": "q_6dc3ebcd",
+   "topics": [
+    "Distributions: Normal Curve, Standard Deviation vs Standard Error"
+   ],
+   "q": "In a normal distribution, about what percentage of values lie within 2 standard deviations of the mean?",
+   "options": {
+    "A": "95%",
+    "B": "50%",
+    "C": "99.7%",
+    "D": "68%"
+   },
+   "correct": "A",
+   "explanation": "The empirical rule: ±1 SD ≈ 68%, ±2 SD ≈ 95%, ±3 SD ≈ 99.7%."
+  },
+  {
+   "id": "q_1bf4e51b",
+   "topics": [
+    "Distributions: Normal Curve, Standard Deviation vs Standard Error"
+   ],
+   "q": "How does the standard error of the mean differ from the standard deviation?",
+   "options": {
+    "A": "It equals SD/√n and shrinks as sample size grows",
+    "B": "It does not change with sample size",
+    "C": "It describes the spread of individual values",
+    "D": "It is always larger than the SD"
+   },
+   "correct": "A",
+   "explanation": "SEM measures the precision of the sample mean and falls with larger n, while SD describes variability among individuals."
+  },
+  {
+   "id": "q_d2df7f78",
+   "topics": [
+    "Bias: Selection, Recall, Lead-time & Length-time"
+   ],
+   "q": "Screening detects a cancer earlier so patients seem to survive longer from diagnosis, but the date of death is unchanged. Which bias is this?",
+   "options": {
+    "A": "Selection bias",
+    "B": "Recall bias",
+    "C": "Length-time bias",
+    "D": "Lead-time bias"
+   },
+   "correct": "D",
+   "explanation": "Earlier detection lengthens apparent survival without altering the outcome: lead-time bias."
+  },
+  {
+   "id": "q_75fc2cb3",
+   "topics": [
+    "Bias: Selection, Recall, Lead-time & Length-time"
+   ],
+   "q": "In a case-control study of birth defects, mothers of affected infants recall medication use more completely than control mothers. Which bias is this?",
+   "options": {
+    "A": "Recall bias",
+    "B": "Lead-time bias",
+    "C": "Berkson bias",
+    "D": "Observer expectancy bias"
+   },
+   "correct": "A",
+   "explanation": "Differential recall between cases and controls is recall bias, a type of information bias."
+  },
+  {
+   "id": "q_a7067514",
+   "topics": [
+    "Confounding, Effect Modification & Randomisation"
+   ],
+   "q": "Coffee drinking is associated with lung cancer, but the association disappears after stratifying by smoking. Smoking is a:",
+   "options": {
+    "A": "Confounder",
+    "B": "Source of random error",
+    "C": "Mediator",
+    "D": "Effect modifier"
+   },
+   "correct": "A",
+   "explanation": "A confounder is associated with both exposure and outcome and distorts their apparent relationship."
+  },
+  {
+   "id": "q_3813c795",
+   "topics": [
+    "Confounding, Effect Modification & Randomisation"
+   ],
+   "q": "Which design feature best controls for both known and unknown confounders?",
+   "options": {
+    "A": "Randomisation",
+    "B": "Stratified analysis",
+    "C": "Multivariate regression",
+    "D": "Matching"
+   },
+   "correct": "A",
+   "explanation": "Randomisation balances known and unknown confounders between groups; the other methods address only measured variables."
+  },
+  {
+   "id": "q_d131eb63",
+   "topics": [
+    "Survival Analysis: Kaplan-Meier Curves & Censoring"
+   ],
+   "q": "In a Kaplan–Meier analysis, how are patients still alive at study end or lost to follow-up handled?",
+   "options": {
+    "A": "They are counted as survivors indefinitely",
+    "B": "They are counted as deaths",
+    "C": "They are censored",
+    "D": "They are excluded entirely"
+   },
+   "correct": "C",
+   "explanation": "Censored patients contribute person-time until their last observation and are then removed from the risk set."
+  },
+  {
+   "id": "q_cdb7901c",
+   "topics": [
+    "Survival Analysis: Kaplan-Meier Curves & Censoring"
+   ],
+   "q": "Which test is commonly used to compare survival curves of two treatment groups?",
+   "options": {
+    "A": "Student t-test",
+    "B": "Pearson correlation",
+    "C": "Log-rank test",
+    "D": "McNemar test"
+   },
+   "correct": "C",
+   "explanation": "The log-rank test compares Kaplan–Meier curves over the whole follow-up period."
+  },
+  {
+   "id": "q_21f5004c",
+   "topics": [
+    "Systematic Reviews, Meta-analysis & Heterogeneity"
+   ],
+   "q": "A meta-analysis forest plot reports I² = 85%. What does this indicate?",
+   "options": {
+    "A": "Low heterogeneity",
+    "B": "Substantial heterogeneity between studies",
+    "C": "Publication bias",
+    "D": "No heterogeneity"
+   },
+   "correct": "B",
+   "explanation": "I² estimates the percentage of variability due to heterogeneity rather than chance; above about 75% is considered high."
+  },
+  {
+   "id": "q_98f299a4",
+   "topics": [
+    "Systematic Reviews, Meta-analysis & Heterogeneity"
+   ],
+   "q": "An asymmetric funnel plot suggests:",
+   "options": {
+    "A": "Perfectly homogeneous studies",
+    "B": "Confounding in each study",
+    "C": "Publication bias or small-study effects",
+    "D": "A type II error"
+   },
+   "correct": "C",
+   "explanation": "Missing small negative studies produce an asymmetric funnel plot."
+  },
+  {
+   "id": "q_1d0152ac",
+   "topics": [
+    "Trial Conduct: Intention-to-Treat, Blinding & Allocation Concealment"
+   ],
+   "q": "Analysing patients in the groups to which they were originally randomised, regardless of adherence, is called:",
+   "options": {
+    "A": "As-treated analysis",
+    "B": "Subgroup analysis",
+    "C": "Intention-to-treat analysis",
+    "D": "Per-protocol analysis"
+   },
+   "correct": "C",
+   "explanation": "ITT preserves randomisation and avoids bias from non-compliance and crossover."
+  },
+  {
+   "id": "q_f1183ebb",
+   "topics": [
+    "Trial Conduct: Intention-to-Treat, Blinding & Allocation Concealment"
+   ],
+   "q": "Which trial feature prevents selection bias at enrolment by hiding the upcoming assignment from recruiters?",
+   "options": {
+    "A": "Blinding of outcome assessors",
+    "B": "Allocation concealment",
+    "C": "Stratification",
+    "D": "Crossover design"
+   },
+   "correct": "B",
+   "explanation": "Allocation concealment keeps recruiters from knowing or influencing the next assignment; blinding occurs after allocation."
+  }
+ ]
+}

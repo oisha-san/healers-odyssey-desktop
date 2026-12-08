@@ -1,0 +1,704 @@
+[
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Hypothyroidism Screening",
+  "q": "A 3-week-old term infant has prolonged jaundice, constipation, poor feeding, a hoarse cry, a large posterior fontanelle, and an umbilical hernia. The newborn screen was not obtained. What is the most appropriate next step to confirm the diagnosis?",
+  "options": {
+   "A": "Serum 17-hydroxyprogesterone",
+   "B": "Serum TSH and free T4",
+   "C": "Karyotype",
+   "D": "Thyroid peroxidase antibodies in the infant"
+  },
+  "correct": "B",
+  "explanation": "Primary congenital hypothyroidism is confirmed by elevated TSH with low free T4. 17-OHP screens for CAH, which presents with salt wasting or ambiguous genitalia rather than this picture."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Hypothyroidism Screening",
+  "q": "Newborn screening shows a markedly elevated TSH and low T4 in a 10-day-old term infant. Which is the most likely underlying cause in an iodine-sufficient country?",
+  "options": {
+   "A": "Thyroid dysgenesis (ectopic gland or agenesis)",
+   "B": "Dyshormonogenesis due to peroxidase defect",
+   "C": "Transplacental TSH-receptor blocking antibodies",
+   "D": "Maternal iodine excess"
+  },
+  "correct": "A",
+  "explanation": "Thyroid dysgenesis accounts for about 80-85% of permanent congenital hypothyroidism. Dyshormonogenesis and transient antibody-mediated disease are less common, and central hypothyroidism would show low or normal TSH."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Congenital Hypothyroidism Screening",
+  "q": "A 12-day-old infant has a repeat screening TSH of 85 mU/L with a low free T4. The mother asks whether to wait for a thyroid scan before starting treatment. What is the best management?",
+  "options": {
+   "A": "Wait for a thyroid scan, then treat",
+   "B": "Repeat the screen in 3 months",
+   "C": "Start liothyronine alone",
+   "D": "Start levothyroxine now without waiting for imaging"
+  },
+  "correct": "D",
+  "explanation": "Treatment with levothyroxine should begin as soon as the diagnosis is confirmed, ideally within the first 2 weeks, because delay causes irreversible intellectual disability. Imaging is optional and must not delay therapy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Galactosemia",
+  "q": "A 6-day-old breastfed neonate has vomiting, jaundice, hepatomegaly, poor feeding, and bilateral cataracts. Blood culture grows E. coli. Which enzyme is deficient?",
+  "options": {
+   "A": "Galactokinase",
+   "B": "Fructose-1-phosphate aldolase B",
+   "C": "Galactose-1-phosphate uridyltransferase",
+   "D": "Glucose-6-phosphatase"
+  },
+  "correct": "C",
+  "explanation": "Classic galactosemia (GALT deficiency) presents after lactose exposure with liver disease, cataracts, and susceptibility to E. coli sepsis. Galactokinase deficiency causes cataracts alone."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Galactosemia",
+  "q": "A neonate with suspected classic galactosemia is jaundiced and vomiting while on breast milk. What is the most appropriate immediate management?",
+  "options": {
+   "A": "Continue breastfeeding and add phototherapy only",
+   "B": "Stop breast milk and start a lactose-free (soy-based) formula",
+   "C": "Switch to a fructose-free diet",
+   "D": "Restrict leucine, isoleucine, and valine"
+  },
+  "correct": "B",
+  "explanation": "Lactose (glucose plus galactose) must be eliminated immediately, including breast milk. Dietary restriction of galactose is lifelong."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Galactosemia",
+  "q": "A girl with classic galactosemia has been strictly adherent to a galactose-free diet since infancy. Which long-term complication is she still at increased risk for?",
+  "options": {
+   "A": "Primary ovarian insufficiency",
+   "B": "Hypertrophic cardiomyopathy",
+   "C": "Hearing loss",
+   "D": "Hypertension"
+  },
+  "correct": "A",
+  "explanation": "Despite dietary therapy, females with classic galactosemia commonly develop primary ovarian insufficiency, along with speech and cognitive difficulties. The other options are not typical."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Maple Syrup Urine Disease",
+  "q": "A 5-day-old full-term infant is lethargic with poor feeding, alternating hypertonia and hypotonia, and urine and cerumen that smell sweet like maple syrup. Plasma amino acids show elevated leucine. What is the most likely diagnosis?",
+  "options": {
+   "A": "Phenylketonuria",
+   "B": "Classic homocystinuria",
+   "C": "Isovaleric acidemia",
+   "D": "Maple syrup urine disease"
+  },
+  "correct": "D",
+  "explanation": "MSUD results from impaired branched-chain amino acid catabolism and presents with encephalopathy and a maple syrup odor in the first week. Isovaleric acidemia gives a sweaty feet odor."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Maple Syrup Urine Disease",
+  "q": "Which of the following best describes the enzymatic defect in maple syrup urine disease?",
+  "options": {
+   "A": "Deficient phenylalanine hydroxylase, requiring tetrahydrobiopterin",
+   "B": "Deficient cystathionine beta-synthase, requiring pyridoxine",
+   "C": "Deficient branched-chain alpha-ketoacid dehydrogenase complex, requiring thiamine as a cofactor",
+   "D": "Deficient fumarylacetoacetate hydrolase"
+  },
+  "correct": "C",
+  "explanation": "BCKD complex deficiency blocks decarboxylation of leucine, isoleucine, and valine ketoacids. Thiamine pyrophosphate is a cofactor, and some patients respond to thiamine."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Maple Syrup Urine Disease",
+  "q": "An infant with MSUD presents in metabolic decompensation with encephalopathy and ketoacidosis during a viral illness. Which is the most appropriate management?",
+  "options": {
+   "A": "Increase dietary protein to support anabolism",
+   "B": "Stop protein intake, provide high-calorie nutrition, and consider dialysis for severe cases",
+   "C": "Give sodium phenylbutyrate",
+   "D": "Start a high-fat ketogenic diet"
+  },
+  "correct": "B",
+  "explanation": "Decompensation requires halting intake of branched-chain amino acids, providing calories to reverse catabolism, and hemodialysis or hemofiltration if severe. Long-term care is dietary restriction of leucine, isoleucine, and valine."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Measles (Rubeola): Koplik Spots & Complications",
+  "q": "An unvaccinated 4-year-old has 3 days of high fever, cough, coryza, and conjunctivitis. Examination shows small white spots on an erythematous buccal mucosa opposite the molars. A maculopapular rash then spreads from the face downward. What is the most likely diagnosis?",
+  "options": {
+   "A": "Measles",
+   "B": "Rubella",
+   "C": "Roseola infantum",
+   "D": "Scarlet fever"
+  },
+  "correct": "A",
+  "explanation": "Koplik spots are pathognomonic for measles and precede a cephalocaudal confluent rash. Rubella has milder illness with postauricular lymphadenopathy and no Koplik spots."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Measles (Rubeola): Koplik Spots & Complications",
+  "q": "A hospitalized 2-year-old with measles pneumonia is being treated. Which adjunctive therapy is recommended?",
+  "options": {
+   "A": "Oral acyclovir",
+   "B": "Systemic corticosteroids",
+   "C": "Ribavirin as routine therapy",
+   "D": "Vitamin A"
+  },
+  "correct": "D",
+  "explanation": "Vitamin A reduces morbidity and mortality in children with measles. There is no routine antiviral therapy for measles; care is otherwise supportive."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Measles (Rubeola): Koplik Spots & Complications",
+  "q": "An 11-year-old boy had measles at 9 months of age. He now has progressive decline in school performance, personality change, and myoclonic jerks. EEG shows periodic high-voltage complexes. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute disseminated encephalomyelitis",
+   "B": "Herpes simplex encephalitis",
+   "C": "Subacute sclerosing panencephalitis",
+   "D": "Creutzfeldt-Jakob disease"
+  },
+  "correct": "C",
+  "explanation": "SSPE is a late fatal complication of persistent measles virus infection in the CNS, appearing years after infection, especially with infection in infancy. Elevated CSF measles antibody confirms it."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Mumps: Parotitis & Orchitis",
+  "q": "A 7-year-old unvaccinated boy has fever and painful bilateral parotid swelling with earache for 2 days. Examination is otherwise normal and he is well hydrated. What is the most appropriate management?",
+  "options": {
+   "A": "Oral acyclovir",
+   "B": "Supportive care and respiratory isolation",
+   "C": "Intravenous antibiotics",
+   "D": "Surgical drainage"
+  },
+  "correct": "B",
+  "explanation": "Mumps is a self-limited paramyxovirus infection treated supportively with analgesia and isolation for 5 days after onset of parotitis. Antivirals and antibiotics are not indicated."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Mumps: Parotitis & Orchitis",
+  "q": "A 17-year-old unvaccinated male develops fever and unilateral painful testicular swelling 5 days after parotitis. Which is the most common extrasalivary complication in postpubertal males?",
+  "options": {
+   "A": "Orchitis",
+   "B": "Pancreatitis",
+   "C": "Aseptic meningitis",
+   "D": "Myocarditis"
+  },
+  "correct": "A",
+  "explanation": "Orchitis occurs in up to a third of postpubertal males with mumps and is usually unilateral. Aseptic meningitis is common in general but more frequent in children, and sterility is rare."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Mumps: Parotitis & Orchitis",
+  "q": "Mumps is the cause of which of the following complications?",
+  "options": {
+   "A": "Cataracts",
+   "B": "Conductive hearing loss from otosclerosis",
+   "C": "Optic neuritis",
+   "D": "Unilateral sensorineural hearing loss"
+  },
+  "correct": "D",
+  "explanation": "Mumps is a classic cause of acquired unilateral sensorineural hearing loss in children. Cataracts and patent ductus arteriosus point to congenital rubella."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Rubella & Congenital Rubella Syndrome",
+  "q": "A 16-year-old with low-grade fever has tender postauricular and suboccipital lymphadenopathy, a pink maculopapular rash spreading from the face that clears within 3 days, and wrist arthralgias. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Measles",
+   "B": "Fifth disease",
+   "C": "Rubella",
+   "D": "Scarlet fever"
+  },
+  "correct": "C",
+  "explanation": "Rubella causes mild illness with posterior lymphadenopathy, a rapidly fading rash, and arthralgia in adolescent and adult females. Measles is more severe with Koplik spots and a confluent rash."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Rubella & Congenital Rubella Syndrome",
+  "q": "A newborn has blueberry muffin skin lesions, bilateral cataracts, sensorineural deafness, and a continuous machinery murmur. Which is the most likely cardiac lesion?",
+  "options": {
+   "A": "Tetralogy of Fallot",
+   "B": "Patent ductus arteriosus",
+   "C": "Ebstein anomaly",
+   "D": "Transposition of the great arteries"
+  },
+  "correct": "B",
+  "explanation": "Congenital rubella syndrome features PDA and pulmonary artery stenosis, cataracts, and sensorineural deafness. Ebstein anomaly is associated with maternal lithium."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Rubella & Congenital Rubella Syndrome",
+  "q": "A pregnant woman at 8 weeks gestation is found nonimmune to rubella on prenatal screening. What is the most appropriate management?",
+  "options": {
+   "A": "Give MMR vaccine postpartum",
+   "B": "Give MMR vaccine now",
+   "C": "Give rubella immune globulin now",
+   "D": "Recommend termination of pregnancy"
+  },
+  "correct": "A",
+  "explanation": "MMR is a live vaccine and is contraindicated in pregnancy. Nonimmune women should be vaccinated postpartum and counseled to avoid exposure."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Varicella (Chickenpox) & Complications",
+  "q": "A 5-year-old has pruritic vesicles on an erythematous base ('dewdrops on a rose petal') in different stages of healing on the trunk, along with fever. The parents ask about fever control. Which medication should be avoided?",
+  "options": {
+   "A": "Acetaminophen",
+   "B": "Ibuprofen",
+   "C": "Diphenhydramine for itching",
+   "D": "Aspirin"
+  },
+  "correct": "D",
+  "explanation": "Aspirin use during varicella or influenza is associated with Reye syndrome, which causes hepatic failure and encephalopathy. Acetaminophen is preferred."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Varicella (Chickenpox) & Complications",
+  "q": "A 3-year-old with varicella on day 5 has new high fever and a painful, rapidly spreading, warm, erythematous area on the thigh at the site of excoriated lesions. Which organism is the most likely cause?",
+  "options": {
+   "A": "Pseudomonas aeruginosa",
+   "B": "Varicella-zoster virus alone",
+   "C": "Streptococcus pyogenes",
+   "D": "Haemophilus influenzae type b"
+  },
+  "correct": "C",
+  "explanation": "Secondary bacterial skin and soft tissue infection, most often group A Streptococcus or S. aureus, is the most common complication of varicella and can progress to necrotizing fasciitis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Varicella (Chickenpox) & Complications",
+  "q": "A woman develops a varicella rash 2 days before delivery. Her newborn is healthy. What is the most appropriate step for the neonate?",
+  "options": {
+   "A": "Reassurance only",
+   "B": "Administer varicella-zoster immune globulin",
+   "C": "Varicella vaccine at birth",
+   "D": "Oral valacyclovir only after symptoms"
+  },
+  "correct": "B",
+  "explanation": "Neonates whose mothers develop varicella from 5 days before to 2 days after delivery lack protective maternal antibody and should receive VariZIG. Live vaccine is not given at birth."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pertussis (Whooping Cough): Paroxysmal Cough",
+  "q": "A 10-week-old unvaccinated infant has 2 weeks of paroxysmal coughing with post-tussive vomiting and episodes of apnea with cyanosis. WBC is 32,000/uL with 70% lymphocytes. Which test is most appropriate to confirm the diagnosis?",
+  "options": {
+   "A": "PCR of a nasopharyngeal swab or aspirate",
+   "B": "Blood culture",
+   "C": "Monospot test",
+   "D": "Chest radiograph"
+  },
+  "correct": "A",
+  "explanation": "Bordetella pertussis is confirmed by PCR (or culture) of nasopharyngeal specimens. Marked lymphocytosis is typical because pertussis toxin inhibits lymphocyte egress."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pertussis (Whooping Cough): Paroxysmal Cough",
+  "q": "A 6-week-old infant is diagnosed with pertussis. Which is the most appropriate antibiotic?",
+  "options": {
+   "A": "Amoxicillin",
+   "B": "Ceftriaxone",
+   "C": "Doxycycline",
+   "D": "Azithromycin"
+  },
+  "correct": "D",
+  "explanation": "Macrolides, preferably azithromycin in young infants, are first-line, and early treatment reduces transmission. Amoxicillin does not eradicate B. pertussis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pertussis (Whooping Cough): Paroxysmal Cough",
+  "q": "A woman is 30 weeks pregnant. What is the best strategy to protect her future infant from pertussis?",
+  "options": {
+   "A": "DTaP given to the infant at birth",
+   "B": "Tdap only if she is unvaccinated in childhood",
+   "C": "Tdap vaccine during each pregnancy, at 27 to 36 weeks",
+   "D": "Azithromycin prophylaxis for the infant"
+  },
+  "correct": "C",
+  "explanation": "Maternal Tdap in every pregnancy between 27 and 36 weeks gives transplacental antibodies that protect the infant until its own vaccine series."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Scarlet Fever",
+  "q": "A 7-year-old has sore throat, fever, a sandpaper-like erythematous rash sparing the area around the mouth, a strawberry tongue, and linear petechiae in the antecubital folds. Which virulence factor is responsible for the rash?",
+  "options": {
+   "A": "M protein",
+   "B": "Erythrogenic (pyrogenic) exotoxin",
+   "C": "Streptolysin O",
+   "D": "Hyaluronic acid capsule"
+  },
+  "correct": "B",
+  "explanation": "Scarlet fever results from phage-encoded streptococcal pyrogenic exotoxins. M protein mediates antiphagocytosis and is linked to rheumatic fever."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Scarlet Fever",
+  "q": "A 6-year-old has scarlet fever with positive rapid strep antigen test. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Penicillin V or amoxicillin for 10 days",
+   "B": "Azithromycin for 1 day",
+   "C": "Cefuroxime for 3 days",
+   "D": "Supportive care only"
+  },
+  "correct": "A",
+  "explanation": "A full 10-day course of penicillin or amoxicillin eradicates group A Streptococcus and prevents acute rheumatic fever."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Scarlet Fever",
+  "q": "A child treated promptly with penicillin for scarlet fever is at reduced risk of which complication?",
+  "options": {
+   "A": "Poststreptococcal glomerulonephritis",
+   "B": "Reactive arthritis from Salmonella",
+   "C": "Kawasaki disease",
+   "D": "Acute rheumatic fever"
+  },
+  "correct": "D",
+  "explanation": "Timely antibiotics prevent rheumatic fever but have not been shown to prevent poststreptococcal glomerulonephritis."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Roseola Infantum (HHV-6)",
+  "q": "A 14-month-old had a fever of 40 C for 3 days with no other findings. The fever resolved suddenly, and then a pink maculopapular rash appeared on the trunk and spread to the neck and extremities. The child is playful. What is the most likely diagnosis?",
+  "options": {
+   "A": "Measles",
+   "B": "Rubella",
+   "C": "Roseola infantum",
+   "D": "Fifth disease"
+  },
+  "correct": "C",
+  "explanation": "Roseola (HHV-6, less often HHV-7) is characterized by high fever for 3-5 days followed by rash as fever abates in a well-appearing toddler."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Roseola Infantum (HHV-6)",
+  "q": "Which is the most common complication of roseola infantum?",
+  "options": {
+   "A": "Pneumonia",
+   "B": "Febrile seizure",
+   "C": "Encephalitis",
+   "D": "Aplastic crisis"
+  },
+  "correct": "B",
+  "explanation": "The high fever often triggers a simple febrile seizure. Encephalitis is rare."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Roseola Infantum (HHV-6)",
+  "q": "A 12-month-old has had fever for 3 days, appears well, and now has a new truncal rash as the fever has resolved. Which is the most appropriate management?",
+  "options": {
+   "A": "Supportive care and parental reassurance",
+   "B": "Oral acyclovir",
+   "C": "Empiric amoxicillin",
+   "D": "Intravenous immunoglobulin"
+  },
+  "correct": "A",
+  "explanation": "Roseola is self-limited and managed supportively. Antibiotics are unnecessary and may cause confusion with a drug rash."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Fifth Disease (Erythema Infectiosum, Parvovirus B19)",
+  "q": "A 6-year-old has low-grade fever followed by bright red facial erythema ('slapped cheeks') and a lacy, reticular rash on the extremities. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Scarlet fever",
+   "B": "Measles",
+   "C": "Kawasaki disease",
+   "D": "Erythema infectiosum"
+  },
+  "correct": "D",
+  "explanation": "Parvovirus B19 causes erythema infectiosum with slapped-cheek facies and a lacy rash that can recur with heat or sun exposure."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Fifth Disease (Erythema Infectiosum, Parvovirus B19)",
+  "q": "A 9-year-old with sickle cell disease has pallor, fatigue, and fatigue after a febrile illness. Hemoglobin is 4 g/dL and the reticulocyte count is nearly 0%. Which is the most likely cause?",
+  "options": {
+   "A": "Splenic sequestration",
+   "B": "Acute chest syndrome",
+   "C": "Parvovirus B19 infection of erythroid progenitors",
+   "D": "Hemolytic crisis"
+  },
+  "correct": "C",
+  "explanation": "Parvovirus B19 infects erythroid precursors by binding P antigen, causing transient aplastic crisis in patients with chronic hemolysis. Sequestration shows a high reticulocyte count and splenomegaly."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Fifth Disease (Erythema Infectiosum, Parvovirus B19)",
+  "q": "A pregnant teacher at 14 weeks is exposed to a child with fifth disease. Which fetal complication is she at risk of?",
+  "options": {
+   "A": "Cataracts and deafness",
+   "B": "Nonimmune hydrops fetalis",
+   "C": "Limb hypoplasia and skin scarring",
+   "D": "Chorioretinitis with hydrocephalus"
+  },
+  "correct": "B",
+  "explanation": "Fetal infection with B19 suppresses erythropoiesis, causing severe anemia, high-output heart failure, and hydrops. Skin scarring suggests congenital varicella."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hand, Foot & Mouth Disease (Coxsackievirus A16)",
+  "q": "A 3-year-old has 2 days of low-grade fever, refusal to drink, painful oral ulcers, and vesicles on the palms and soles. He is mildly dehydrated. What is the most appropriate management?",
+  "options": {
+   "A": "Supportive care with analgesics and oral hydration",
+   "B": "Oral acyclovir",
+   "C": "Oral penicillin V",
+   "D": "Topical corticosteroids"
+  },
+  "correct": "A",
+  "explanation": "HFMD is self-limited and treated supportively. Pain from oral lesions limiting fluids is the main reason for dehydration."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hand, Foot & Mouth Disease (Coxsackievirus A16)",
+  "q": "Coxsackievirus A16, the usual cause of hand, foot, and mouth disease, belongs to which category of virus?",
+  "options": {
+   "A": "Enveloped double-stranded DNA virus",
+   "B": "Enveloped negative-sense RNA virus",
+   "C": "Nonenveloped double-stranded DNA virus",
+   "D": "Nonenveloped positive-sense single-stranded RNA virus"
+  },
+  "correct": "D",
+  "explanation": "Coxsackieviruses are enteroviruses in the Picornaviridae family. They are nonenveloped ssRNA(+) viruses spread by the fecal-oral route."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Hand, Foot & Mouth Disease (Coxsackievirus A16)",
+  "q": "A 2-year-old with hand, foot, and mouth disease from enterovirus A71 develops myoclonic jerks, ataxia, and tachycardia. Which complication is most likely?",
+  "options": {
+   "A": "Guillain-Barre syndrome",
+   "B": "Reye syndrome",
+   "C": "Brainstem encephalitis",
+   "D": "Bacterial meningitis"
+  },
+  "correct": "C",
+  "explanation": "EV-A71 is associated with brainstem encephalitis, aseptic meningitis, and neurogenic pulmonary edema. Coxsackie A16 disease is typically mild."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric HIV: Vertical Transmission & Prophylaxis",
+  "q": "A pregnant woman with HIV is on antiretroviral therapy but at 36 weeks has a viral load of 5,000 copies/mL. Which is the best additional intervention to lower perinatal transmission?",
+  "options": {
+   "A": "Vaginal delivery with no changes",
+   "B": "Scheduled cesarean delivery at 38 weeks with intravenous zidovudine",
+   "C": "Stop antiretrovirals to avoid fetal exposure",
+   "D": "Induction at 41 weeks"
+  },
+  "correct": "B",
+  "explanation": "With a viral load above 1,000 copies/mL near delivery, scheduled cesarean at 38 weeks plus intravenous zidovudine is recommended while continuing ART."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric HIV: Vertical Transmission & Prophylaxis",
+  "q": "A 6-month-old born to an HIV-positive mother has no symptoms. Which test is best for determining the infant's HIV status?",
+  "options": {
+   "A": "HIV nucleic acid amplification test (DNA or RNA PCR)",
+   "B": "HIV-1/2 antibody ELISA",
+   "C": "Western blot",
+   "D": "CD4 percentage"
+  },
+  "correct": "A",
+  "explanation": "Maternal IgG crosses the placenta and persists up to 18 months, so antibody tests are unreliable in infants. Virologic NAT is used."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric HIV: Vertical Transmission & Prophylaxis",
+  "q": "An HIV-exposed infant is 6 weeks old and has negative virologic testing so far. Which prophylaxis should be given until HIV infection is excluded?",
+  "options": {
+   "A": "Isoniazid",
+   "B": "Fluconazole",
+   "C": "Azithromycin for Mycobacterium avium complex",
+   "D": "Trimethoprim-sulfamethoxazole for Pneumocystis jirovecii pneumonia"
+  },
+  "correct": "D",
+  "explanation": "HIV-exposed infants start PJP prophylaxis at 4-6 weeks until HIV is presumptively excluded. Infants with HIV have peak PJP incidence at 3-6 months."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Child Abuse & Neglect: Recognition & Mandatory Reporting",
+  "q": "A 7-month-old nonambulatory infant is brought in with a femur fracture. The father says the infant rolled off the couch. Examination is otherwise unremarkable. What is the most appropriate next step?",
+  "options": {
+   "A": "Reassure and discharge with cast care",
+   "B": "Bone scan only",
+   "C": "Skeletal survey",
+   "D": "Genetic testing for osteogenesis imperfecta"
+  },
+  "correct": "C",
+  "explanation": "A fracture inconsistent with developmental stage raises concern for abuse, and a skeletal survey is indicated in children under 2 years to look for other occult injuries."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Child Abuse & Neglect: Recognition & Mandatory Reporting",
+  "q": "A 4-month-old is irritable and vomiting with a bulging fontanelle. CT shows subdural hematomas, and fundoscopy shows extensive retinal hemorrhages. The caregiver reports a short fall from a couch. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Vitamin K deficiency bleeding",
+   "B": "Abusive head trauma",
+   "C": "Bacterial meningitis",
+   "D": "Hemophilia A"
+  },
+  "correct": "B",
+  "explanation": "Subdural hematoma with retinal hemorrhages and a history inconsistent with the injury suggests abusive head trauma. Short household falls rarely cause these findings."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Child Abuse & Neglect: Recognition & Mandatory Reporting",
+  "q": "A pediatrician suspects physical abuse in a child with multiple injuries in different stages of healing. The parents deny abuse. What is the physician's legal obligation?",
+  "options": {
+   "A": "Report to child protective services based on reasonable suspicion",
+   "B": "Obtain proof of abuse before reporting",
+   "C": "Obtain parental consent before reporting",
+   "D": "Report only after law enforcement confirms"
+  },
+  "correct": "A",
+  "explanation": "Clinicians are mandated reporters and must report suspected abuse; certainty is not required and parental consent is not needed."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Sudden Infant Death Syndrome (SIDS): Risk Reduction",
+  "q": "A new mother asks how to position her healthy term newborn for sleep. Which is the best advice to reduce SIDS risk?",
+  "options": {
+   "A": "Prone with the head turned",
+   "B": "Side-lying with a rolled blanket support",
+   "C": "Supine in an adult bed with pillows",
+   "D": "Supine on a firm, flat sleep surface"
+  },
+  "correct": "D",
+  "explanation": "Back sleeping on a firm flat surface in the infant's own crib or bassinet, with no soft bedding, is the most effective measure."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Sudden Infant Death Syndrome (SIDS): Risk Reduction",
+  "q": "Parents ask where their 2-month-old should sleep. Which recommendation is most consistent with SIDS risk reduction?",
+  "options": {
+   "A": "Bed sharing with parents",
+   "B": "Sleeping alone in a separate room from birth",
+   "C": "Room sharing without bed sharing",
+   "D": "Sleeping on the couch with a parent"
+  },
+  "correct": "C",
+  "explanation": "AAP recommends room sharing, ideally for the first 6 months, in the infant's own sleep surface, and not bed sharing."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Sudden Infant Death Syndrome (SIDS): Risk Reduction",
+  "q": "Parents of a newborn ask whether a home cardiorespiratory monitor will prevent SIDS. Which is the best response?",
+  "options": {
+   "A": "Monitors reduce SIDS risk by 50%",
+   "B": "Monitors have not been shown to reduce SIDS and are not recommended for that purpose",
+   "C": "Monitors are recommended for all newborns",
+   "D": "Monitors replace the need for supine sleeping"
+  },
+  "correct": "B",
+  "explanation": "There is no evidence that commercial monitors reduce SIDS. Supine sleep and a safe sleep environment are the proven strategies."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Failure to Thrive: Organic vs Non-organic",
+  "q": "A 10-month-old has weight dropping from the 50th to the 3rd percentile. During a 5-day hospitalization with supervised feeding, the infant gains weight rapidly. Which is most likely?",
+  "options": {
+   "A": "Nonorganic failure to thrive from inadequate caloric intake",
+   "B": "Cystic fibrosis",
+   "C": "Celiac disease",
+   "D": "Congenital heart disease"
+  },
+  "correct": "A",
+  "explanation": "Rapid catch-up growth with adequate feeding suggests inadequate intake rather than a chronic organic illness, which would not resolve with hospital feeding alone."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Failure to Thrive: Organic vs Non-organic",
+  "q": "A 9-month-old is referred for poor weight gain. Growth chart shows a weight crossing two percentile lines downward while length and head circumference are preserved. What is the best initial step?",
+  "options": {
+   "A": "Brain MRI",
+   "B": "Extensive laboratory testing",
+   "C": "Sweat chloride test",
+   "D": "Detailed dietary history and observation of a feeding"
+  },
+  "correct": "D",
+  "explanation": "Most FTT is due to inadequate calories, so history, feeding observation, and a growth chart review come first. Broad testing has a low yield."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Failure to Thrive: Organic vs Non-organic",
+  "q": "A 7-month-old has poor weight gain, bulky foul-smelling stools, recurrent pneumonia, and a salty taste when kissed. Which test is most appropriate?",
+  "options": {
+   "A": "Serum TSH",
+   "B": "Stool for ova and parasites",
+   "C": "Sweat chloride test",
+   "D": "Upper GI series"
+  },
+  "correct": "C",
+  "explanation": "Poor growth with steatorrhea and recurrent respiratory infections suggests cystic fibrosis, diagnosed by elevated sweat chloride."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Obesity & Metabolic Complications",
+  "q": "A 10-year-old girl has a BMI at the 97th percentile for age and sex. She has normal height for age, no dysmorphic features, and a normal exam. Which is the correct classification?",
+  "options": {
+   "A": "Overweight",
+   "B": "Obesity",
+   "C": "Normal weight",
+   "D": "Severe obesity"
+  },
+  "correct": "B",
+  "explanation": "Obesity in children is BMI at or above the 95th percentile; overweight is the 85th to below the 95th percentile. Severe obesity is 120% of the 95th percentile or BMI of at least 35."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Obesity & Metabolic Complications",
+  "q": "A 12-year-old boy with BMI at the 98th percentile has dark velvety plaques on the neck and axillae. Which is the most appropriate screening test?",
+  "options": {
+   "A": "Fasting glucose or hemoglobin A1c",
+   "B": "Serum cortisol",
+   "C": "Karyotype",
+   "D": "Serum TSH only"
+  },
+  "correct": "A",
+  "explanation": "Acanthosis nigricans signals insulin resistance and increases risk of type 2 diabetes, so screening for dysglycemia is indicated. Exogenous obesity usually is accompanied by normal or tall stature, not an endocrine cause."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Pediatric Obesity & Metabolic Complications",
+  "q": "A 14-year-old with obesity has elevated ALT and increased hepatic echogenicity on ultrasound. Viral hepatitis and other causes are excluded. What is the primary treatment?",
+  "options": {
+   "A": "Ursodeoxycholic acid",
+   "B": "Liver biopsy in all cases",
+   "C": "Metformin as first-line therapy",
+   "D": "Lifestyle modification to achieve weight loss"
+  },
+  "correct": "D",
+  "explanation": "Metabolic dysfunction-associated steatotic liver disease is the most common pediatric chronic liver disease, and lifestyle modification with weight loss is the first-line therapy."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Enuresis (Bedwetting) & Encopresis",
+  "q": "A 7-year-old boy has nocturnal bedwetting 4 nights per week. He has never been consistently dry, has normal urinalysis and exam, and no daytime symptoms. Which is the most effective initial long-term treatment?",
+  "options": {
+   "A": "Imipramine",
+   "B": "Desmopressin nightly indefinitely",
+   "C": "Enuresis alarm",
+   "D": "Oxybutynin"
+  },
+  "correct": "C",
+  "explanation": "Alarm therapy has the highest long-term cure rate for primary monosymptomatic nocturnal enuresis. Desmopressin works faster but relapse is common after stopping."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Enuresis (Bedwetting) & Encopresis",
+  "q": "A 9-year-old with nocturnal enuresis is started on desmopressin for an upcoming camp. Which adverse effect should the family be counseled about?",
+  "options": {
+   "A": "Hyperkalemia",
+   "B": "Hyponatremia from water intoxication",
+   "C": "Urinary retention",
+   "D": "Hypoglycemia"
+  },
+  "correct": "B",
+  "explanation": "Desmopressin acts on V2 receptors to concentrate urine, so excess evening fluids can cause hyponatremia and seizures."
+ },
+ {
+  "specialty": "Pediatrics",
+  "topic": "Enuresis (Bedwetting) & Encopresis",
+  "q": "A 5-year-old has daily soiling of underwear with liquid stool, abdominal distention, and a palpable left-sided fecal mass. Rectal exam shows a large stool-filled vault. What is the best initial management?",
+  "options": {
+   "A": "Disimpaction followed by maintenance polyethylene glycol",
+   "B": "Daily enemas indefinitely",
+   "C": "Dietary fiber restriction",
+   "D": "Stimulant laxatives only without disimpaction"
+  },
+  "correct": "A",
+  "explanation": "Functional constipation with overflow incontinence requires disimpaction first, then maintenance laxatives and toilet training. Rectal biopsy is reserved for suspected Hirschsprung disease."
+ }
+]

@@ -1,0 +1,85 @@
+{
+"specialty": "Hematology & Oncology",
+"topics": [
+{
+"topic": "von Willebrand Disease: Types I–III & DDAVP",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypercoagulable States: Factor V Leiden, Protein C/S Deficiency, Antithrombin III",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anticoagulation Management: Bridging, Reversal & Peri-procedural Holding",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Blood Transfusion: Compatibility, Reactions & Maximum Surgical Blood Order",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hematopoietic Stem Cell Transplantation: Autologous vs Allogeneic, Conditioning",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Graft-vs-Host Disease (GVHD): Acute vs Chronic, Prophylaxis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Oncologic Emergencies: Febrile Neutropenia, SVC Syndrome, Hypercalcemia, SVCS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tumor Lysis Syndrome: Rasburicase & Allopurinol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spinal Cord Compression: Dexamethasone & Radiation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cancer Screening: Breast, Cervical, Colorectal, Prostate & Lung",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tumor Markers: CEA, CA-19-9, CA-125, AFP, PSA, Beta-hCG",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chemotherapy Toxicities: Bone Marrow Suppression, Cardiotoxicity, Neurotoxicity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunotherapy: Checkpoint Inhibitors (PD-1, PD-L1, CTLA-4) & irAEs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Targeted Therapy: Kinase Inhibitors, Monoclonal Antibodies & Resistance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CAR-T Cell Therapy: CRS & Neurotoxicity Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Palliative Care in Oncology: Symptom Management & Goals of Care",
+"have": 0,
+"need": 3
+}
+]
+}

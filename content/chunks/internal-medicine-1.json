@@ -1,0 +1,90 @@
+{
+"specialty": "Internal Medicine",
+"topics": [
+{
+"topic": "Hypertension: Classification, Diagnosis & Management",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Type 2 Diabetes Mellitus: Diagnosis & Initial Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperlipidemia & Dyslipidemia Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coronary Artery Disease: Risk Factors & Pathophysiology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stable Angina: Diagnosis & Medical Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Heart Failure: Basic CHF Diagnosis & Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COPD: Diagnosis, Staging & Exacerbation Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Asthma: Diagnosis, Severity Classification & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Community-Acquired Pneumonia: Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinary Tract Infection: Uncomplicated & Complicated",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pyelonephritis: Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Iron Deficiency Anemia: Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vitamin B12 & Folate Deficiency Anemia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypothyroidism: Diagnosis & Levothyroxine Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperthyroidism: Graves' Disease & Toxic Nodular Goiter",
+"have": 0,
+"need": 3
+},
+{
+"topic": "GERD: Diagnosis, Lifestyle Modifications & PPIs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peptic Ulcer Disease: H. pylori & NSAID-Induced",
+"have": 0,
+"need": 3
+}
+]
+}

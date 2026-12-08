@@ -1,0 +1,90 @@
+{
+"specialty": "Internal Medicine",
+"topics": [
+{
+"topic": "Acute Gastroenteritis: Viral & Bacterial",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Irritable Bowel Syndrome: Diagnosis & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Bronchitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Sinusitis: Viral vs Bacterial",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Pharyngitis: Strep vs Viral",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Influenza: Diagnosis, Treatment & Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Common Cold: Rhinovirus & Supportive Care",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mononucleosis: EBV, Monospot & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cellulitis: Diagnosis & Antibiotic Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Erysipelas",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin Abscess: Incision & Drainage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Migraine: Diagnosis, Acute & Preventive Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tension-Type Headache",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Paroxysmal Positional Vertigo (BPPV)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Low Back Pain: Mechanical vs Radicular",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoarthritis: Diagnosis & Conservative Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoporosis: Screening, Prevention & Treatment",
+"have": 0,
+"need": 3
+}
+]
+}

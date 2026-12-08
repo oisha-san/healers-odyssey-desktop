@@ -1,0 +1,105 @@
+{
+"specialty": "Endocrinology",
+"topics": [
+{
+"topic": "Hypothalamic-Pituitary Axis: Hormone Loops & Feedback",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pituitary MRI: Microadenoma vs Macroadenoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prolactinoma: Dopamine Agonists (Cabergoline) & Fertility",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acromegaly: IGF-1, GH Suppression Test & Somatostatin Analogues",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Panhypopituitarism: Causes & Hormone Replacement Priority",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetes Insipidus: Central vs Nephrogenic, Water Deprivation Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "SIADH: Euvolemic Hyponatremia, Causes & Tolvaptan vs Fluid Restriction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Type 1 Diabetes Mellitus: Autoimmune, GAD Antibodies & Insulin Types",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Type 2 Diabetes Mellitus: Advanced Pathophysiology & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Ketoacidosis: Anion Gap Acidosis, Potassium Management & Insulin Drip",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperosmolar Hyperglycemic State: No Ketones, Profound Dehydration",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoglycemia: Insulinoma, Factitious & Reactive",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Microvascular Complications: Retinopathy, Nephropathy & Neuropathy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Macrovascular Complications: CAD, PAD & Stroke Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Foot: Neuropathic vs Ischemic Ulcer, Charcot Foot",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypothyroidism: Primary (TSH↑), Secondary & Myxedema Coma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperthyroidism: Graves' Disease, Toxic Adenoma & Jod-Basedow Phenomenon",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Storm: Burch-Wartofsky Score & PTU/Beta-Blocker/Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Nodule Evaluation: ACE TI-RADS, FNA Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Cancer: Papillary (Most Common), Follicular, Medullary & Anaplastic",
+"have": 1,
+"need": 2
+}
+]
+}

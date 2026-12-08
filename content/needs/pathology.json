@@ -1,0 +1,295 @@
+{
+"specialty": "Pathology",
+"topics": [
+{
+"topic": "Cell Injury: Causes, Reversible vs Irreversible, Apoptosis vs Necrosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Necrosis Types: Coagulative, Liquefactive, Caseous, Fat, Fibrinoid, Gangrenous",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Inflammation: Acute (Vascular, Cellular) & Cardinal Signs",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Chronic Inflammation: Granuloma Formation (TB, Sarcoid, Foreign Body)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Wound Healing: Primary vs Secondary Intention, Keloid vs Hypertrophic Scar",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cellular Adaptations: Hypertrophy, Hyperplasia, Atrophy, Metaplasia, Dysplasia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neoplasia: Benign vs Malignant, Grading & Staging (TNM)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Carcinogenesis: Oncogenes (RAS, MYC), Tumor Suppressor Genes (p53, RB, BRCA)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tumor Invasion & Metastasis Mechanisms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunopathology: Hypersensitivity Types I–IV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Autoimmune Disease Mechanisms: Molecular Mimicry & Epitope Spreading",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Transplant Rejection: Hyperacute, Acute & Chronic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Amyloidosis: AL, AA & Organ Involvement",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemodynamic Disorders: Edema, Thrombosis, Embolism, Infarction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Shock: Classification, Pathophysiology & Morphologic Changes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiovascular Pathology: Atherosclerosis Pathogenesis & Plaque Rupture",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Myocardial Infarction: Gross & Microscopic Timeline of Changes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiomyopathy Pathology: Dilated, Hypertrophic & Restrictive",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Endocarditis Pathology: Vegetations on Valves",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Pathology: Emphysema, Chronic Bronchitis & Histologic Differences",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pneumonia Pathology: Lobar (Stages), Bronchopneumonia & Interstitial",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lung Cancer Pathology: Adenocarcinoma, SCC, SCLC & Large Cell",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pleural & Mediastinal Pathology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastrointestinal Pathology: Peptic Ulcer, IBD vs IBS Histology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colorectal Adenoma-Carcinoma Sequence: FAP & HNPCC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatic Pathology: Liver Fibrosis Stages, Cirrhosis & Portal Hypertension",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Viral Hepatitis Histology: Ballooning, Ground-Glass Hepatocytes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "NAFLD/NASH Pathology: Steatosis vs Steatohepatitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatocellular Carcinoma Pathology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pancreatic Pathology: Adenocarcinoma, Cystic Tumors & Insulinoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Pathology: Glomerular Diseases by Light, IF & EM Patterns",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nephrotic vs Nephritic Pattern Diseases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Cell Carcinoma: Clear Cell, Papillary & Chromophobe Types",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urothelial (Transitional Cell) Carcinoma: Bladder & Upper Tract",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Endocrine Pathology: Thyroid Nodule Classification & Bethesda System",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Cancer: Papillary (Psamomma Bodies), Follicular, Medullary, Anaplastic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenal Pathology: Pheochromocytoma, Neuroblastoma, Adrenocortical Carcinoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pituitary Adenoma Types & Hormonal Syndromes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hematopathology: Acute Leukemia (ALL vs AML) — Morphology & Flow Cytometry",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Leukemia: CML (Philadelphia Chromosome) & CLL",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lymphoma Pathology: Hodgkin (Reed-Sternberg) vs Non-Hodgkin",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Multiple Myeloma: Plasma Cells, Rouleaux & Monoclonal Spike",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coagulation Disorder Pathology: DIC, TTP & HUS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bone & Soft Tissue Tumors: Osteosarcoma, Ewing Sarcoma, Chondrosarcoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CNS Pathology: Astrocytoma, Glioblastoma (Pseudopalisading), Meningioma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prion Diseases: Spongiform Encephalopathy & Florid Plaques",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuropathology: Alzheimer (Plaques & Tangles), Parkinson (Lewy Bodies)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin Pathology: Melanoma Breslow Thickness, BCC vs SCC Histology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gynecologic Pathology: CIN Grading, Endometrial Hyperplasia & Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Breast Cancer Pathology: DCIS, IDC & Molecular Subtypes (ER, PR, HER2)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Prostate Cancer: Gleason Score & Grading Groups",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Testicular Tumors: Seminoma vs Non-seminoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunohistochemistry Panels: Common Tumor Markers (PSA, CEA, AFP, CA-125)",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Cytopathology: Pap Test Bethesda System & FNA Adequacy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Molecular Pathology: Mutation Analysis, FISH & NGS in Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Forensic Pathology: Time of Death, Injury Patterns & Cause vs Manner of Death",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Autopsy Technique & Gross Organ Examination",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laboratory Quality Control & Pre-analytical Variables",
+"have": 0,
+"need": 3
+}
+]
+}

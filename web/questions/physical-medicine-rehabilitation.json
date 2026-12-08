@@ -1,0 +1,701 @@
+{
+ "specialty": "Physical Medicine & Rehabilitation",
+ "questions": [
+  {
+   "id": "q_7cf6d4fb",
+   "topics": [],
+   "q": "A 68-year-old man has a left middle cerebral artery stroke. He has right hemiplegia and expressive aphasia. 3 weeks post-stroke, what is the MOST important predictor of functional outcome?",
+   "options": {
+    "A": "Age at onset",
+    "B": "Degree of neurological deficit at 72 hours",
+    "C": "Pre-morbid functional status",
+    "D": "Lesion size on CT"
+   },
+   "correct": "B",
+   "explanation": "Neurological deficit severity at 72 hours (NIHSS score) is the strongest predictor of functional outcome after ischaemic stroke. Pre-morbid status matters but severity of acute deficit outweighs it. Lesion size correlates but is less predictive than clinical deficit. Age is a weak independent predictor."
+  },
+  {
+   "id": "q_7dc46501",
+   "topics": [],
+   "q": "A 25-year-old has C5 complete SCI after a diving accident. His biceps are 4/5 but wrist extensors are 0/5. What is his ASIA level?",
+   "options": {
+    "A": "C4 complete",
+    "B": "C5 complete",
+    "C": "C6 complete",
+    "D": "C7 complete"
+   },
+   "correct": "B",
+   "explanation": "ASIA impairment scale: the neurological level is the LOWEST level with at least grade 3 motor function (against gravity). Key myotomes: C5 = elbow flexion, C6 = wrist extension, C7 = elbow extension. Wrist extensors (C6) are 0/5 so neurological level = C5. Complete (ASIA A) = no motor/sensory below injury level."
+  },
+  {
+   "id": "q_80feb9da",
+   "topics": [],
+   "q": "A 55-year-old woman with rheumatoid arthritis has morning stiffness lasting >1 hour, MCP swelling, and grip weakness. Which splint is most appropriate?",
+   "options": {
+    "A": "Resting hand splint at night",
+    "B": "Dynamic extension splint",
+    "C": "Thumb spica splint",
+    "D": "Cylinder cast"
+   },
+   "correct": "A",
+   "explanation": "RA hand: resting hand splints (worn at night) place the wrist at 20-30° extension, MCPs at 45° flexion, and PIPs/DIPs at neutral — reducing synovitis and deformity progression. Dynamic extension splints are for extensor lag. Thumb spica is for CMC osteoarthritis or De Quervain's."
+  },
+  {
+   "id": "q_1f93f45b",
+   "topics": [],
+   "q": "A 55-year-old man has a C6 complete spinal cord injury. Bilateral elbow flexion 4/5 but absent wrist extension. Expected functional outcome?",
+   "options": {
+    "A": "No upper limb function — 24h personal care",
+    "B": "Independent with manual wheelchair and some self-care using tenodesis grip",
+    "C": "Fully independent ambulation with orthoses",
+    "D": "Dependent on powered wheelchair only"
+   },
+   "correct": "B",
+   "explanation": "C6 SCI: tenodesis grip (passive finger flexion from wrist extension) enables light manipulation. Independent with pressure relief, short manual wheelchair propulsion, and some ADLs with adaptive equipment. C7 (wrist extension intact): near-full wheelchair independence."
+  },
+  {
+   "id": "q_75541129",
+   "topics": [
+    "Spasticity Management: Baclofen, Botulinum Toxin & Intrathecal Pump"
+   ],
+   "q": "A 45-year-old woman 6 months post-stroke has Modified Ashworth Scale 3 spasticity in the calf limiting gait. Most appropriate spasticity management?",
+   "options": {
+    "A": "Oral baclofen as first-line",
+    "B": "Focal intramuscular botulinum toxin A injection combined with physiotherapy",
+    "C": "Surgical tenotomy immediately",
+    "D": "Diazepam TDS"
+   },
+   "correct": "B",
+   "explanation": "BoNT-A is gold standard for focal spasticity — reduces tone for 3-4 months, most effective combined with physiotherapy. Oral baclofen for generalised spasticity. Diazepam is sedating and not preferred.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_92ca70d8",
+   "topics": [
+    "Autonomic Dysreflexia: BP Crisis in SCI & Emergency Management"
+   ],
+   "q": "A 30-year-old man with T10 paraplegia develops sudden severe headache (9/10), profuse sweating above T10, BP 200/110, HR 48. Catheter has not drained. Diagnosis and treatment?",
+   "options": {
+    "A": "Hypertensive crisis — oral antihypertensive",
+    "B": "Autonomic dysreflexia — identify and remove trigger (blocked catheter) IMMEDIATELY; sit upright; antihypertensive if BP remains elevated",
+    "C": "SAH — CT head",
+    "D": "Anxiety attack"
+   },
+   "correct": "B",
+   "explanation": "Autonomic dysreflexia: medical emergency in SCI ≥T6. Massive sympathetic discharge from noxious stimulus below injury (most common: blocked catheter). Treatment: sit upright, unblock catheter, then sublingual nifedipine or GTN if BP remains elevated. Can be fatal (stroke, MI).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_890cacad",
+   "topics": [
+    "Pulmonary Rehabilitation: 6-Minute Walk Test & Dyspnea Management"
+   ],
+   "q": "A 70-year-old man with severe COPD is deconditioned post-hospitalisation with MRC grade 4 breathlessness. Intervention with strongest evidence for improving exercise tolerance?",
+   "options": {
+    "A": "Long-term oxygen therapy",
+    "B": "Pulmonary rehabilitation",
+    "C": "Increased inhaled corticosteroids",
+    "D": "Daily oral prednisolone"
+   },
+   "correct": "B",
+   "explanation": "Pulmonary rehabilitation: Grade A evidence. Improves 6MWT by ~50m, quality of life, reduces hospitalisation and anxiety. NICE NG115 and GOLD recommend PR for MRC ≥3 or after recent exacerbation.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_915674a7",
+   "topics": [],
+   "q": "A 40-year-old woman has CRPS type 1 in her right hand post-Colles' fracture (allodynia, swelling, disproportionate pain, colour changes). Diagnostic tool?",
+   "options": {
+    "A": "McGill Pain Questionnaire alone",
+    "B": "Budapest Criteria",
+    "C": "VAS score >7",
+    "D": "Three-phase bone scan alone"
+   },
+   "correct": "B",
+   "explanation": "Budapest Criteria: continuing disproportionate pain + ≥1 symptom in 3 of 4 categories + ≥2 signs at evaluation. Categories: sensory, vasomotor, sudomotor/oedema, motor/trophic. Treatment: graded motor imagery, mirror therapy, physiotherapy."
+  },
+  {
+   "id": "q_c073804e",
+   "topics": [],
+   "q": "A 28-year-old sprinter has a grade II acute hamstring strain. Optimal initial management in first 48 hours?",
+   "options": {
+    "A": "RICE alone",
+    "B": "PEACE & LOVE (Protect, Elevate, Avoid anti-inflammatories, Compress, Educate + Load, Optimism, Vascularisation, Exercise)",
+    "C": "Immediate surgical repair",
+    "D": "Corticosteroid injection at injury site"
+   },
+   "correct": "B",
+   "explanation": "PEACE & LOVE (2019): NSAIDs are now discouraged in acute muscle injury (may blunt inflammatory healing response). Progressive loading in the subacute phase. RICE is outdated."
+  },
+  {
+   "id": "q_228921d2",
+   "topics": [],
+   "q": "A patient has T1 ulnar nerve injury with ring/little finger clawing. Most appropriate splint?",
+   "options": {
+    "A": "Cock-up (wrist extension) splint",
+    "B": "Lumbrical blocking (anti-claw) splint with MCP flexion stop",
+    "C": "Thumb spica splint",
+    "D": "Dynamic extension splint for all fingers"
+   },
+   "correct": "B",
+   "explanation": "Low ulnar nerve injury: intrinsic paralysis causes clawing (MCP hyperextension, IP flexion). Anti-claw splint blocks MCP hyperextension, restoring intrinsic-plus position. Cock-up splint = radial nerve palsy."
+  },
+  {
+   "id": "q_9afd7c5f",
+   "topics": [
+    "Autonomic Dysreflexia: BP Crisis in SCI & Emergency Management"
+   ],
+   "q": "A 65-year-old man with SCI ≥T6 develops autonomic dysreflexia regularly. What is the key to long-term prevention?",
+   "options": {
+    "A": "Prophylactic antihypertensives daily",
+    "B": "Regular bladder and bowel management programme to prevent triggering stimuli",
+    "C": "Permanent indwelling catheter for all SCI patients",
+    "D": "Avoidance of all physical activity"
+   },
+   "correct": "B",
+   "explanation": "Prevention of autonomic dysreflexia centres on eliminating triggering noxious stimuli. Regular intermittent catheterisation (preferred over indwelling catheter), bowel programme, skin inspection, and pressure care prevent the most common triggers.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a24a4fd1",
+   "topics": [],
+   "q": "A 60-year-old man has had a stroke 4 months ago with dense right hemiplegia and global aphasia. His family asks about the maximum recovery window. What is most accurate?",
+   "options": {
+    "A": "All recovery happens within 3 months",
+    "B": "Maximum recovery occurs in the first 3-6 months but neuroplasticity allows meaningful gains up to 2+ years with intensive rehabilitation; aphasia recovery continues the longest",
+    "C": "No recovery is expected after 1 month",
+    "D": "Recovery only happens in the first 2 weeks"
+   },
+   "correct": "B",
+   "explanation": "Stroke recovery: most rapid in first 1-3 months (spontaneous biological recovery + neuroplasticity). Intensive rehabilitation (CIMT, NMES, robot-assisted, speech therapy) can produce gains beyond 6 months — neuroplasticity is sustained. Aphasia: most prolonged recovery (2-3+ years). Prognostic factors: stroke severity, age, initial disability, early physiotherapy, motivation. Discharge to community therapy, not discharge from rehabilitation."
+  },
+  {
+   "id": "q_165cb637",
+   "topics": [],
+   "q": "A 40-year-old man with incomplete T12 spinal cord injury (ASIA B) is in rehabilitation. He can feel light touch in the S4-5 dermatome. According to the ASIA Impairment Scale, what does ASIA B mean?",
+   "options": {
+    "A": "Complete injury — no motor or sensory function below the level of injury",
+    "B": "Sensory incomplete — sensory but not motor function preserved below the neurological level, including sacral segments (S4-5)",
+    "C": "Motor incomplete — motor function preserved below neurological level, majority of key muscles grade <3",
+    "D": "Motor incomplete — majority of key muscles grade ≥3"
+   },
+   "correct": "B",
+   "explanation": "ASIA Impairment Scale (AIS): A = Complete (no sensory/motor in S4-5). B = Sensory incomplete (sensory preserved below NLI including S4-5, no motor). C = Motor incomplete (motor preserved below NLI, >50% key muscles <3/5). D = Motor incomplete (≥50% key muscles ≥3/5). E = Normal. S4-5 preservation (sacral sparing) = incomplete injury and is prognostically important — indicates some cord continuity."
+  },
+  {
+   "id": "q_8e34b40e",
+   "topics": [],
+   "q": "A 55-year-old man has a C6 complete spinal cord injury. He has antigravity elbow flexion but absent wrist extension. What functional outcome is realistic with rehabilitation?",
+   "options": {
+    "A": "No upper limb function — 24-hour personal care for all activities",
+    "B": "Independent in a manual wheelchair for short distances and some ADLs using tenodesis grip (passive finger flexion from wrist extension) with adaptive equipment",
+    "C": "Fully independent ambulation with orthoses",
+    "D": "Dependent on a powered wheelchair for all mobility"
+   },
+   "correct": "B",
+   "explanation": "C6 SCI: wrist extensors absent. Tenodesis grip (passive finger flexion when wrist extended) allows light manipulation. Independent with pressure relief, manual wheelchair propulsion for short distances, and some ADLs with adaptive equipment. C7 (wrist extension intact): near-full wheelchair independence. C5: can only propel manual chair for very short distances."
+  },
+  {
+   "id": "q_2ffd9cc4",
+   "topics": [
+    "Autonomic Dysreflexia: BP Crisis in SCI & Emergency Management"
+   ],
+   "q": "A 30-year-old man with T10 paraplegia develops sudden severe headache (NRS 9/10), sweating above T10, facial flushing, and BP 200/110 with HR 48. His urinary catheter has not drained. Diagnosis and immediate treatment?",
+   "options": {
+    "A": "Hypertensive emergency — start oral antihypertensive",
+    "B": "Autonomic dysreflexia — medical emergency; sit the patient upright immediately; identify and remove the triggering stimulus (blocked catheter as first priority); antihypertensive (sublingual nifedipine or GTN) if BP remains elevated after removing the trigger",
+    "C": "Subarachnoid haemorrhage — urgent CT head",
+    "D": "Anxiety attack — reassurance and benzodiazepine"
+   },
+   "correct": "B",
+   "explanation": "Autonomic dysreflexia: medical emergency in SCI at T6 or above. Unmodulated sympathetic discharge from noxious stimulus below injury. Most common trigger: bladder distension or blocked catheter. IMMEDIATE: sit upright (reduces BP via gravity), then find and remove trigger. If BP persists after trigger removal: sublingual nifedipine or GTN spray. Can cause stroke or myocardial infarction if untreated.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_54d5ef7d",
+   "topics": [],
+   "q": "A 40-year-old woman has CRPS type 1 in her right hand after a Colles' fracture (allodynia, disproportionate pain, swelling, and skin colour changes). Which validated diagnostic criteria are used?",
+   "options": {
+    "A": "McGill Pain Questionnaire score above 7 alone",
+    "B": "Budapest Criteria — continuing pain disproportionate to inciting event plus at least 1 symptom in 3 of 4 categories and at least 2 signs at time of evaluation (sensory, vasomotor, sudomotor/oedema, motor/trophic)",
+    "C": "VAS pain score above 7 is sufficient",
+    "D": "Three-phase bone scan alone is diagnostic"
+   },
+   "correct": "B",
+   "explanation": "Budapest Criteria (2003, validated 2007): continuing disproportionate pain + symptoms in ≥3 of 4 categories (sensory, vasomotor, sudomotor/oedema, motor/trophic) + signs (abnormal findings on examination) in ≥2 categories. Three-phase bone scan has low sensitivity and specificity. Treatment: graded motor imagery, mirror therapy, physiotherapy, vitamin C, amitriptyline, gabapentin."
+  },
+  {
+   "id": "q_55ee15e5",
+   "topics": [
+    "Pulmonary Rehabilitation: 6-Minute Walk Test & Dyspnea Management"
+   ],
+   "q": "A 70-year-old man with severe COPD (MRC grade 4 breathlessness) has just been discharged from hospital after an exacerbation. Which intervention has the strongest evidence for improving exercise tolerance and quality of life?",
+   "options": {
+    "A": "Long-term oxygen therapy alone",
+    "B": "Pulmonary rehabilitation — Grade A evidence; improves 6-minute walk distance by approximately 50 metres, quality of life, reduces exacerbation-related hospitalisation, and reduces anxiety and depression. NICE NG115 recommends PR for MRC ≥3 and after recent exacerbation",
+    "C": "Increasing inhaled corticosteroids",
+    "D": "Daily oral prednisolone maintenance"
+   },
+   "correct": "B",
+   "explanation": "Pulmonary rehabilitation: structured exercise training plus education. Grade A evidence from multiple RCTs. Improves 6MWT by ~50m, SGRQ quality-of-life score, reduces exacerbation hospitalisations, anxiety, and depression. NICE and GOLD recommend PR for all COPD patients with MRC ≥3 or after any hospitalisation for exacerbation. LTOT (if pO2 <7.3 kPa on air) improves survival but not exercise capacity.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_fd3a4108",
+   "topics": [],
+   "q": "A 45-year-old woman 6 months after stroke has Modified Ashworth Scale 3 spasticity in the calf (considerable increase in tone, passive movement difficult) limiting her gait. Best management?",
+   "options": {
+    "A": "Oral baclofen 10 mg three times daily as first-line for focal spasticity",
+    "B": "Focal intramuscular botulinum toxin A injection into the hyperactive calf muscles, combined with physiotherapy (stretching, splinting, strengthening)",
+    "C": "Immediate surgical tenotomy",
+    "D": "Diazepam 5 mg three times daily"
+   },
+   "correct": "B",
+   "explanation": "Botulinum toxin type A (BoNT-A): gold standard for focal spasticity. Inhibits acetylcholine release at NMJ → reduces tone for 3-4 months. Most effective when combined with physiotherapy. Oral baclofen is used for generalised spasticity (significant side effects: sedation, weakness). Intrathecal baclofen for severe generalised spasticity refractory to oral medications."
+  },
+  {
+   "id": "q_4e522c4c",
+   "topics": [],
+   "q": "A 28-year-old sprinter has an acute grade II right hamstring strain. What is the current evidence-based initial management in the first 48 hours?",
+   "options": {
+    "A": "RICE alone (Rest, Ice, Compression, Elevation)",
+    "B": "PEACE and LOVE: Protect, Elevate, Avoid anti-inflammatories (NSAIDs impair acute muscle healing), Compress, Educate; then Load progressively, Optimism, Vascularisation, and Exercise",
+    "C": "Immediate surgical repair of the partial tear",
+    "D": "Corticosteroid injection directly into the tear site"
+   },
+   "correct": "B",
+   "explanation": "PEACE and LOVE (2019 update replacing RICE): NSAIDs are now discouraged in acute muscle injury — they may blunt the inflammatory healing response. Initial phase (1-3 days): protect, elevate, avoid NSAIDs, compress, educate. Subacute phase: progressive loading, optimism, aerobic exercise for vascularisation, sport-specific exercise. Corticosteroid injection is contraindicated in acute muscle tears."
+  },
+  {
+   "id": "q_6b50df15",
+   "topics": [],
+   "q": "A 65-year-old man has post-stroke dysphagia with silent aspiration of thin liquids on videofluoroscopy. He is alert and medically stable. Management?",
+   "options": {
+    "A": "Nil by mouth permanently",
+    "B": "Nasogastric tube feeding short-term; IDDSI texture-modified diet (thickened liquids, minced food) per SLT recommendations; review swallowing at 2-4 weeks; PEG only if swallowing does not recover after 2-4 weeks (not on day 1)",
+    "C": "PEG tube insertion on day 1 post-stroke",
+    "D": "Continue normal oral diet — aspiration risk is acceptable"
+   },
+   "correct": "B",
+   "explanation": "Post-stroke dysphagia: NG feeding within 24 hours if swallowing is unsafe (FOOD trial). SLT assessment + VFSS/FEES for definitive evaluation. IDDSI texture-modified diet if residual dysphagia. PEG only if dysfunction persists >2-4 weeks (not immediately — most post-stroke dysphagia resolves within 2-3 weeks). Silent aspiration carries highest pneumonia risk. Oral hygiene is essential to reduce aspiration pneumonia."
+  },
+  {
+   "id": "q_e4204fa9",
+   "topics": [],
+   "q": "A 60-year-old man has an incomplete C5 spinal cord injury (ASIA C). Intensive rehabilitation is planned. What principle of neuroplasticity maximises functional recovery?",
+   "options": {
+    "A": "Rest is the most important factor — activity may cause further harm",
+    "B": "High-dose, high-repetition, task-specific training drives activity-dependent neuroplasticity and cortical reorganisation — more practice produces greater cortical map expansion and stronger motor outputs",
+    "C": "Only passive movements are beneficial in incomplete SCI",
+    "D": "Neuroplasticity and rehabilitation are only relevant in the first 3 months post-injury"
+   },
+   "correct": "B",
+   "explanation": "Activity-dependent neuroplasticity: task-specific training recruits relevant cortical maps. High-dose therapy (>60 minutes per day) is superior to low-dose. CIMT (constraint-induced movement therapy) forces use of the weaker limb. Robotic-assisted therapy (Lokomat, Armeo) delivers high-repetition task-specific training. Early intensive rehabilitation after SCI, particularly in incomplete injuries, significantly improves long-term functional outcomes."
+  },
+  {
+   "id": "q_d8930d97",
+   "topics": [
+    "Rehabilitation Assessment: FIM, Barthel Index & Goal Setting"
+   ],
+   "q": "A 66-year-old man recovering from a stroke dresses himself using only setup and standby supervision from a nurse; no physical contact is needed. On the Functional Independence Measure, what score does this item receive?",
+   "options": {
+    "A": "3",
+    "B": "5",
+    "C": "7",
+    "D": "6"
+   },
+   "correct": "B",
+   "explanation": "FIM scores range from 1 to 7. A score of 5 denotes supervision or setup, whereas 6 denotes modified independence (device or extra time) and 7 complete independence."
+  },
+  {
+   "id": "q_9c092b62",
+   "topics": [
+    "Stroke Rehabilitation: Upper & Lower Limb Motor Recovery Principles"
+   ],
+   "q": "A 58-year-old man is 6 weeks post right MCA stroke. He has left arm weakness but can actively extend the wrist about 20 degrees and extend the fingers. Which intervention is most likely to improve spontaneous use of the affected arm?",
+   "options": {
+    "A": "Passive range of motion only until strength returns",
+    "B": "Constraint-induced movement therapy with intensive task-specific practice",
+    "C": "Sling immobilization of the affected arm",
+    "D": "Training to perform all tasks with the unaffected arm"
+   },
+   "correct": "B",
+   "explanation": "Constraint-induced movement therapy is effective in patients with some preserved wrist and finger extension, forcing repetitive task-specific use of the paretic limb. Compensation with the unaffected arm promotes learned non-use."
+  },
+  {
+   "id": "q_a99d8c72",
+   "topics": [
+    "Traumatic Brain Injury Rehabilitation: Rancho Scale & Cognitive Retraining"
+   ],
+   "q": "A 24-year-old man after severe TBI is awake but disoriented, shouting, pulling at his IV, and striking staff. He cannot follow commands consistently or retain new information. Which Rancho Los Amigos level best describes him?",
+   "options": {
+    "A": "Level IV (confused-agitated)",
+    "B": "Level VI (confused-appropriate)",
+    "C": "Level V (confused-inappropriate, non-agitated)",
+    "D": "Level III (localized response)"
+   },
+   "correct": "A",
+   "explanation": "Level IV is characterized by heightened activity, bizarre behavior, agitation, and absent short-term memory. Level V is confused but non-agitated with inappropriate responses."
+  },
+  {
+   "id": "q_bfefdb1f",
+   "topics": [
+    "Spinal Cord Injury Rehabilitation: ASIA Grade & Functional Levels"
+   ],
+   "q": "A 30-year-old man after a diving injury has a C6 injury. He has preserved light touch at S4-S5 but no voluntary anal contraction and no voluntary motor function below the neurologic level. What is his ASIA Impairment Scale grade?",
+   "options": {
+    "A": "C",
+    "B": "D",
+    "C": "B",
+    "D": "A"
+   },
+   "correct": "C",
+   "explanation": "Grade B is sensory incomplete: sensory but not motor function is preserved below the neurologic level, including the sacral segments. Grade A has no sacral sparing at all."
+  },
+  {
+   "id": "q_51f26f1d",
+   "topics": [
+    "Neurogenic Bladder & Bowel Management in SCI"
+   ],
+   "q": "A 28-year-old man with a T6 complete spinal cord injury has detrusor overactivity with detrusor-sphincter dyssynergia, high bladder pressures, and early hydronephrosis. Which management best protects the upper tracts?",
+   "options": {
+    "A": "Credé maneuver with an alpha-agonist",
+    "B": "Clean intermittent catheterization with an antimuscarinic agent",
+    "C": "Long-term indwelling urethral catheter alone",
+    "D": "Timed voiding with no medication"
+   },
+   "correct": "B",
+   "explanation": "Intermittent catheterization plus antimuscarinics lowers detrusor pressure and protects the kidneys. Credé maneuver raises intravesical pressure against a dyssynergic sphincter and is harmful."
+  },
+  {
+   "id": "q_e3d07faf",
+   "topics": [
+    "Pressure Ulcer Prevention & Management in SCI"
+   ],
+   "q": "A 35-year-old man with paraplegia has a sacral pressure injury with full-thickness skin loss, visible subcutaneous fat, and slough. No fascia, muscle, or bone is exposed. What is the stage?",
+   "options": {
+    "A": "Stage 3",
+    "B": "Stage 1",
+    "C": "Stage 2",
+    "D": "Stage 4"
+   },
+   "correct": "A",
+   "explanation": "Stage 3 is full-thickness skin loss with visible adipose tissue; slough may be present but fascia, muscle, tendon, and bone are not exposed. Stage 4 involves exposed muscle, tendon, or bone."
+  },
+  {
+   "id": "q_abb566df",
+   "topics": [
+    "Amputee Rehabilitation: Prosthetic Prescription & Gait Training"
+   ],
+   "q": "A 62-year-old diabetic man is 2 weeks after a transtibial amputation with a healing incision. Which measure is most important now to reduce edema and shape the residual limb for prosthetic fitting?",
+   "options": {
+    "A": "Elastic compression with a shrinker or bandage",
+    "B": "Immediate full weight bearing on the residual limb",
+    "C": "Pillow placed under the knee for comfort",
+    "D": "Dependent positioning of the limb in a wheelchair"
+   },
+   "correct": "A",
+   "explanation": "Compression with a shrinker or elastic wrap controls edema and shapes a conical limb. A pillow under the knee promotes knee flexion contracture, and dependent positioning increases edema."
+  },
+  {
+   "id": "q_e840fa49",
+   "topics": [
+    "Lower Limb Prosthetics: Trans-tibial vs Trans-femoral & K-Levels"
+   ],
+   "q": "A 45-year-old man with a transfemoral amputation walks in the community at variable cadence and can negotiate most environmental barriers, but he does not do high-impact activity. What is his Medicare functional (K) level?",
+   "options": {
+    "A": "K4",
+    "B": "K2",
+    "C": "K1",
+    "D": "K3"
+   },
+   "correct": "D",
+   "explanation": "K3 is the community ambulator with variable cadence who can cross most environmental barriers. K2 is a limited community ambulator, and K4 includes high-impact, athletic, or child activity."
+  },
+  {
+   "id": "q_f9ae47af",
+   "topics": [
+    "Upper Limb Prosthetics: Body-Powered vs Myoelectric"
+   ],
+   "q": "A 28-year-old manual laborer with a transradial amputation works in wet, dusty environments and needs a durable, low-cost, low-maintenance prosthesis. Which is the best choice?",
+   "options": {
+    "A": "Myoelectric prosthesis with a battery",
+    "B": "Pattern-recognition myoelectric hand",
+    "C": "Passive cosmetic hand only",
+    "D": "Body-powered prosthesis with a harness and terminal hook"
+   },
+   "correct": "D",
+   "explanation": "Body-powered devices are cable-driven, rugged, inexpensive, and give proprioceptive feedback, suiting hostile work conditions. Myoelectric devices are costlier, heavier, and vulnerable to moisture and dirt."
+  },
+  {
+   "id": "q_8c0c4de5",
+   "topics": [
+    "Orthotic Devices: AFO, KAFO, TLSO & Wrist Splints"
+   ],
+   "q": "A 60-year-old man with post-polio syndrome has knee buckling from 2/5 quadriceps weakness and weak ankle dorsiflexors, causing foot drop. Which orthosis best stabilizes his gait?",
+   "options": {
+    "A": "Resting wrist splint",
+    "B": "KAFO",
+    "C": "Posterior leaf-spring AFO",
+    "D": "TLSO"
+   },
+   "correct": "B",
+   "explanation": "A KAFO provides knee stability in addition to ankle control for quadriceps weakness with foot drop. An AFO alone cannot prevent knee buckling."
+  },
+  {
+   "id": "q_2ab16161",
+   "topics": [
+    "Parkinson's Disease Rehabilitation: LSVT LOUD & BIG"
+   ],
+   "q": "A 68-year-old man with Parkinson's disease has soft, monotone speech and is often asked to repeat himself. Which therapy is the best evidence-based treatment?",
+   "options": {
+    "A": "LSVT LOUD",
+    "B": "Mendelsohn maneuver",
+    "C": "Melodic intonation therapy",
+    "D": "Constraint-induced language therapy"
+   },
+   "correct": "A",
+   "explanation": "LSVT LOUD is intensive, high-effort speech therapy that increases vocal loudness and treats hypophonia in Parkinson's disease. Melodic intonation therapy is used for nonfluent aphasia, and the Mendelsohn maneuver for dysphagia."
+  },
+  {
+   "id": "q_9c20331e",
+   "topics": [
+    "Multiple Sclerosis Rehabilitation: Fatigue Management & Spasticity"
+   ],
+   "q": "A 38-year-old woman with relapsing-remitting MS reports afternoon fatigue that worsens in hot weather. Which initial approach is most appropriate?",
+   "options": {
+    "A": "Hot-tub soaks to relax muscles",
+    "B": "High-intensity exercise outdoors in hot weather",
+    "C": "Energy conservation and pacing with cooling strategies",
+    "D": "Strict bed rest during the day"
+   },
+   "correct": "C",
+   "explanation": "Energy conservation, pacing, and cooling address heat-sensitive MS fatigue (Uhthoff phenomenon). Heat exposure worsens conduction block and symptoms, and prolonged rest causes deconditioning."
+  },
+  {
+   "id": "q_a524402a",
+   "topics": [
+    "Cerebral Palsy: Gross Motor Function Classification System (GMFCS)"
+   ],
+   "q": "A 6-year-old child with spastic diplegic cerebral palsy walks indoors with a posterior walker, climbs stairs holding a rail, and uses a manual wheelchair for community distances. What is the GMFCS level?",
+   "options": {
+    "A": "Level I",
+    "B": "Level V",
+    "C": "Level III",
+    "D": "Level II"
+   },
+   "correct": "C",
+   "explanation": "GMFCS III describes walking with a hand-held mobility device indoors and wheelchair use for longer distances. Level II walks without devices in most settings, and Level V is transported in a wheelchair."
+  },
+  {
+   "id": "q_1b85973d",
+   "topics": [
+    "Chronic Pain Rehabilitation: Biopsychosocial Model & Interdisciplinary Program"
+   ],
+   "q": "A 45-year-old woman with 2 years of chronic widespread pain has high fear-avoidance beliefs, depressed mood, and work disability despite normal imaging. Which approach is best?",
+   "options": {
+    "A": "Bed rest until pain resolves",
+    "B": "Interdisciplinary program combining graded activity, CBT, and education",
+    "C": "Repeat advanced imaging and surgical referral",
+    "D": "Escalating long-term opioid doses"
+   },
+   "correct": "B",
+   "explanation": "The biopsychosocial model supports interdisciplinary rehabilitation aimed at function, addressing psychological and social factors. Opioid escalation and rest worsen disability."
+  },
+  {
+   "id": "q_7bb0a476",
+   "topics": [
+    "Chronic Low Back Pain: McKenzie Method, Pilates & Core Stabilization"
+   ],
+   "q": "A 35-year-old man has low back pain radiating to the buttock. Repeated prone press-ups centralize the pain, while flexion peripheralizes it. Which exercise is most appropriate?",
+   "options": {
+    "A": "McKenzie extension exercises",
+    "B": "Repeated forward-bending lifting",
+    "C": "Prolonged bed rest in a flexed position",
+    "D": "Williams flexion exercises"
+   },
+   "correct": "A",
+   "explanation": "In the McKenzie method, the directional preference is the movement that centralizes pain, here extension. Flexion peripheralizes the symptoms and would be inappropriate."
+  },
+  {
+   "id": "q_f407de19",
+   "topics": [
+    "Neck Pain & Whiplash: Cervical Collar & Graded Exposure"
+   ],
+   "q": "A 32-year-old woman has neck pain 3 days after a rear-end collision. She has no neurologic deficit and meets low-risk criteria for no imaging. Which management is best?",
+   "options": {
+    "A": "Rigid collar for 6 weeks",
+    "B": "Bed rest with neck immobilization",
+    "C": "Reassurance, early active neck motion, and return to usual activity",
+    "D": "Cervical MRI before any movement"
+   },
+   "correct": "C",
+   "explanation": "Whiplash-associated disorder grade I-II is managed with education and early mobilization; prolonged collar use delays recovery. Collars are not recommended beyond a very short period."
+  },
+  {
+   "id": "q_78aa9621",
+   "topics": [
+    "Shoulder Rehabilitation: Rotator Cuff Exercises & Proprioception"
+   ],
+   "q": "A 55-year-old man has painful arc and rotator cuff tendinopathy with subacromial impingement, without a full-thickness tear. Which rehabilitation program is most appropriate?",
+   "options": {
+    "A": "Heavy overhead lifting to tolerance",
+    "B": "Three months of sling immobilization",
+    "C": "Monthly repeated subacromial steroid injections",
+    "D": "Rotator cuff and scapular stabilizer strengthening with posterior capsule stretching"
+   },
+   "correct": "D",
+   "explanation": "Strengthening of the rotator cuff and scapular stabilizers restores dynamic humeral head centering and reduces impingement. Prolonged immobilization causes stiffness and atrophy."
+  },
+  {
+   "id": "q_8dc3c650",
+   "topics": [
+    "Knee Rehabilitation: ACL Reconstruction Return-to-Sport Protocol"
+   ],
+   "q": "A 22-year-old soccer player is 5 months after ACL reconstruction. He is pain-free and wants to return to competition. Which is the most appropriate recommendation?",
+   "options": {
+    "A": "Delay return until about 9 months or later and achieve at least 90% limb symmetry on strength and hop testing",
+    "B": "Return now because he is pain-free",
+    "C": "Return at 3 months with a brace",
+    "D": "Return once full range of motion is regained"
+   },
+   "correct": "A",
+   "explanation": "Return to sport should be criteria-based (no effusion, full ROM, limb symmetry index at least 90%, psychological readiness) and generally not before 9 months, which lowers reinjury risk."
+  },
+  {
+   "id": "q_2c57bc1d",
+   "topics": [
+    "Lymphedema Management: Complete Decongestive Therapy"
+   ],
+   "q": "A 55-year-old woman has unilateral arm lymphedema 2 years after breast cancer surgery with axillary dissection. Which treatment is the cornerstone?",
+   "options": {
+    "A": "Restriction of all arm exercise",
+    "B": "Long-term loop diuretics",
+    "C": "Primary surgical debulking",
+    "D": "Complete decongestive therapy with manual lymphatic drainage and multilayer compression bandaging"
+   },
+   "correct": "D",
+   "explanation": "Complete decongestive therapy (manual lymphatic drainage, compression, exercise, and skin care) is first-line. Diuretics are ineffective because lymphedema is protein-rich, not simple fluid overload."
+  },
+  {
+   "id": "q_07f15022",
+   "topics": [
+    "Cardiac Rehabilitation: Phase I–IV & Exercise Prescription"
+   ],
+   "q": "A 58-year-old man with recent MI is in outpatient cardiac rehabilitation and takes a beta-blocker. Heart rate response is blunted. Which method best guides exercise intensity?",
+   "options": {
+    "A": "Borg RPE of about 11 to 14",
+    "B": "Heart rate above 220 minus age",
+    "C": "Target of 85% of age-predicted maximum heart rate",
+    "D": "Pulse oximetry readings"
+   },
+   "correct": "A",
+   "explanation": "Beta-blockers blunt heart rate, so perceived exertion (RPE 11-14 on the 6-20 Borg scale, moderate intensity) is preferred. Age-predicted heart rate targets are unreliable on beta-blockers."
+  },
+  {
+   "id": "q_a9e24a7a",
+   "topics": [
+    "Cancer Rehabilitation: Fatigue, Neuropathy & Deconditioning"
+   ],
+   "q": "A 52-year-old woman receiving adjuvant chemotherapy for breast cancer has persistent fatigue. Hemoglobin and TSH are normal. Which intervention has the best evidence?",
+   "options": {
+    "A": "Prolonged bed rest",
+    "B": "Erythropoietin",
+    "C": "Moderate aerobic and resistance exercise program",
+    "D": "Long-term corticosteroids"
+   },
+   "correct": "C",
+   "explanation": "Exercise is the best-supported treatment for cancer-related fatigue. Erythropoietin is only indicated for chemotherapy-induced anemia, and bed rest worsens deconditioning."
+  },
+  {
+   "id": "q_40e817b9",
+   "topics": [
+    "Geriatric Rehabilitation: Frailty Phenotype & Fall Prevention"
+   ],
+   "q": "A 78-year-old woman reports 5 kg unintentional weight loss over the past year and has weak grip strength and slow gait speed. She denies exhaustion and is active. By the Fried phenotype, how is she classified?",
+   "options": {
+    "A": "Frail",
+    "B": "Sarcopenic obese",
+    "C": "Robust",
+    "D": "Pre-frail"
+   },
+   "correct": "A",
+   "explanation": "Fried frailty requires at least 3 of 5 criteria (weight loss, exhaustion, weakness, slowness, low activity); she meets 3 and is frail. Pre-frail means 1 or 2 criteria."
+  },
+  {
+   "id": "q_58669a84",
+   "topics": [
+    "Electrodiagnosis: EMG/NCS in Radiculopathy, Neuropathy & Myopathy"
+   ],
+   "q": "A 48-year-old man has foot drop. EMG shows fibrillation potentials in tibialis anterior, gluteus medius, and lumbar paraspinal muscles. The superficial peroneal sensory response is normal. What is the most likely diagnosis?",
+   "options": {
+    "A": "Common peroneal neuropathy at the fibular head",
+    "B": "L5 radiculopathy",
+    "C": "Sciatic neuropathy",
+    "D": "Lumbosacral plexopathy"
+   },
+   "correct": "B",
+   "explanation": "Paraspinal denervation with a normal SNAP (lesion proximal to the dorsal root ganglion) and gluteus medius involvement point to L5 radiculopathy. A peroneal neuropathy would not affect the gluteus medius or paraspinals."
+  },
+  {
+   "id": "q_39e73921",
+   "topics": [
+    "Musculoskeletal Ultrasound: Guided Injections & Dynamic Assessment"
+   ],
+   "q": "During musculoskeletal ultrasound of the biceps tendon, a hypoechoic area appears when the probe is tilted but resolves when the beam is perpendicular to the tendon. What is this artifact called?",
+   "options": {
+    "A": "Posterior acoustic enhancement",
+    "B": "Anisotropy",
+    "C": "Reverberation",
+    "D": "Acoustic shadowing"
+   },
+   "correct": "B",
+   "explanation": "Anisotropy makes fibrillar tendons appear falsely hypoechoic when the beam is not perpendicular, mimicking tendinopathy or tear. Adjusting probe angle resolves it."
+  },
+  {
+   "id": "q_dc31657f",
+   "topics": [
+    "Trigger Point Injections & Dry Needling"
+   ],
+   "q": "A 40-year-old woman with myofascial pain has a taut band in the upper trapezius with a local twitch response. Which is the most serious potential complication of a trigger point injection here?",
+   "options": {
+    "A": "Hypercalcemia",
+    "B": "Osteonecrosis",
+    "C": "Compartment syndrome",
+    "D": "Pneumothorax"
+   },
+   "correct": "D",
+   "explanation": "The apex of the lung lies just deep to the upper trapezius, so a deep needle can cause pneumothorax. Needle depth and direction should be controlled."
+  },
+  {
+   "id": "q_7fee3962",
+   "topics": [
+    "Occupational Therapy: ADL Assessment & Adaptive Equipment"
+   ],
+   "q": "A 64-year-old man with left hemiparesis after a stroke is learning one-handed dressing from occupational therapy. Which technique is correct?",
+   "options": {
+    "A": "Dress and undress the unaffected limb first",
+    "B": "Dress the affected limb first and undress the unaffected limb first",
+    "C": "Dress the unaffected limb first and undress the affected limb first",
+    "D": "Dress and undress the affected limb first"
+   },
+   "correct": "B",
+   "explanation": "The paretic limb goes into the garment first when dressing, since the stronger arm has more freedom to finish; undressing starts with the unaffected limb."
+  },
+  {
+   "id": "q_18dafad2",
+   "topics": [
+    "Speech & Language Therapy: Aphasia, Dysphagia & AAC Devices"
+   ],
+   "q": "A 70-year-old man, 4 days after a left MCA stroke, coughs after drinking thin liquids. Which is the best next step to define aspiration and guide diet modification?",
+   "options": {
+    "A": "Videofluoroscopic swallow study",
+    "B": "Barium esophagram",
+    "C": "Upper endoscopy",
+    "D": "Immediate PEG tube placement"
+   },
+   "correct": "A",
+   "explanation": "A videofluoroscopic (modified barium) swallow study visualizes the oropharyngeal phase and silent aspiration and tests compensatory strategies. PEG is not indicated before swallow evaluation."
+  }
+ ]
+}

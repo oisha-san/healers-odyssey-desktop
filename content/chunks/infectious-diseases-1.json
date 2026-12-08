@@ -1,0 +1,90 @@
+{
+"specialty": "Infectious Diseases",
+"topics": [
+{
+"topic": "Principles of Antibiotic Stewardship & De-escalation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Blood Culture Interpretation & Bacteremia Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fever of Unknown Origin: Diagnostic Approach",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sepsis: SOFA Score, Source Control & Antibiotic Selection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HIV/AIDS: CD4 Count, Viral Load, WHO Staging & ART Initiation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HIV Opportunistic Infections: CD4 Thresholds & Prophylaxis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "PCP, Toxoplasma, CMV Retinitis, Cryptococcus & MAC in HIV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiretroviral Therapy: Drug Classes, Combinations & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HIV Drug Resistance & Tropism Testing",
+"have": 0,
+"need": 3
+},
+{
+"topic": "PrEP & PEP: Indications & Regimens",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tuberculosis: RIPE Therapy, Monitoring & DOT",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Latent TB Infection (LTBI): Indications for Treatment (INH, 3HP)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Multidrug-Resistant TB: DST-Guided Regimen",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Healthcare-Associated Infections: CLABSI, CAUTI, VAP, SSI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRSA: Vancomycin, Daptomycin & Linezolid",
+"have": 0,
+"need": 3
+},
+{
+"topic": "VRE: Linezolid & Daptomycin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gram-Negative MDR: ESBL, CRE & Carbapenem-Sparing Strategies",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,210 @@
+{
+"specialty": "Critical Care Medicine",
+"topics": [
+{
+"topic": "ICU Admission Criteria & Triage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vasopressors: Norepinephrine, Vasopressin, Phenylephrine & Epinephrine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Inotropes: Dobutamine, Milrinone & Levosimendan",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mechanical Ventilation: ARDSnet Protocol, Driving Pressure & PEEP Optimization",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Ventilator-Induced Lung Injury (VILI): Volutrauma, Barotrauma & Atelectrauma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prone Positioning: ARDS Mortality Benefit",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Weaning & Extubation: SBT, RSBI & Spontaneous Breathing Trials",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Post-Extubation Failure: HFNC vs NIV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Refractory Hypoxemia: VV-ECMO Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiogenic Shock: Swan-Ganz, IABP & Impella",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemorrhagic Shock: Damage Control Resuscitation, MTP & TEG",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neurogenic Shock vs Spinal Shock",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obstructive Shock: Tension Pneumothorax & Cardiac Tamponade",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Kidney Injury in ICU: CRRT Initiation Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ICU Fluid Strategy: Crystalloid vs Colloid, Hyperchloremia Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Electrolyte Management: Hypo/Hyperkalemia, Hypo/Hypernatremia, Hypomagnesemia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "DIC Management: Fresh Frozen Plasma, Platelets & Fibrinogen",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Severe TBI Management: ICP Monitoring, CPP Goals & Osmotherapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Status Epilepticus: Refractory & Super-refractory Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Subarachnoid Hemorrhage: Vasospasm (DCI), Nimodipine & Triple-H",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intracerebral Hemorrhage: BP Control & Surgical Decompression",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Post-Cardiac Arrest: TTM, Neurologic Prognostication",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Delirium in ICU: ICDSC, CAM-ICU & ABCDEF Bundle",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ICU Sedation & Analgesia: RASS, CPOT & Dexmedetomidine vs Propofol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuromuscular Blockade in ICU: Cisatracurium for ARDS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ICU-Acquired Weakness: Polyneuromyopathy Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nutrition in ICU: Early Enteral Feeding & Permissive Underfeeding",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stress Ulcer Prophylaxis: PPI vs H2 Blocker Evidence",
+"have": 0,
+"need": 3
+},
+{
+"topic": "DVT Prophylaxis: Pharmacologic vs Mechanical in ICU",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatic Failure in ICU: Coagulopathy, Lactulose & NAC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Pancreatitis (Severe): Necrosis, Infected Necrosis & Step-Up Approach",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Ketoacidosis (Severe): Insulin Drip, K+ Replacement",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Toxic Ingestion: Multi-Organ Failure & Supportive Care",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Septic Shock in Pregnancy: Physiologic Differences",
+"have": 0,
+"need": 3
+},
+{
+"topic": "End-of-Life Care in ICU: Withdrawal of Care, Comfort Measures, Futility",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Organ Donation: Brain Death Criteria & DCD Protocol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Family Communication in ICU: Structured Goals-of-Care Meetings",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tracheostomy: Timing, Techniques & Decannulation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Central Venous Access: IJV, SC, Femoral — Technique & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Arterial Line Placement: Radial & Femoral Technique",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Point-of-Care Ultrasound (POCUS): FAST, Echo & Lung US in ICU",
+"have": 0,
+"need": 3
+}
+]
+}

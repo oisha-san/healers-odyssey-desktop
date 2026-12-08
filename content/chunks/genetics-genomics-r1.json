@@ -1,0 +1,130 @@
+{
+"specialty": "Genetics & Genomics",
+"topics": [
+{
+"topic": "Mendelian Inheritance Patterns: Autosomal Dominant, Recessive, X-linked",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Mitochondrial Inheritance: Maternal Transmission & Heteroplasmy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Chromosomal Disorders: Trisomy 21, 18, 13, Turner & Klinefelter Syndromes",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Chromosomal Microarray & Copy Number Variants",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Pedigree Analysis: Risk Calculation & Recurrence Risk",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Hardy-Weinberg Equilibrium: Carrier Frequency Calculation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Population Genetics: Founder Effects, Genetic Drift & Consanguinity",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cancer Genetics: Somatic vs Germline Mutations, Two-Hit Hypothesis",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Hereditary Diffuse Gastric Cancer: CDH1 & Prophylactic Gastrectomy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Hereditary Cardiomyopathies: MYBPC3, MYH7 & Genetic Cascade Screening",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Heritable Aortic Disease: FBN1 (Marfan), SMAD3 (Loeys-Dietz), ELN",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Channelopathies: Long QT (SCN5A, KCNQ1), Brugada & CPVT",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Neurodegenerative Genetics: APOE4 (Alzheimer's), LRRK2 (Parkinson's), HTT (HD)",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Hemoglobinopathies: HbS, HbE, Alpha & Beta Thalassemia",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Pharmacogenomics: CYP2D6, CYP2C19 & TPMT — Clinical Applications",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Next-Generation Sequencing (NGS): WES, WGS & Targeted Panels",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Variant Classification: Pathogenic, Likely Pathogenic, VUS, Benign",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Incidental Findings & Secondary Findings (ACMG SF List)",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Genetic Counseling: Pre & Post-test Counseling Principles",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Prenatal Genetic Testing: NIPT, Amniocentesis, CVS",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Newborn Screening Programs: Tandem Mass Spectrometry & Expanded Panels",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Lysosomal Storage Diseases: Gaucher, Fabry, Pompe & Enzyme Replacement",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Inborn Errors of Metabolism: Newborn Screening & Dietary Management",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Connective Tissue Disorders: Marfan, EDS, OI & Pseudoxanthoma Elasticum",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis & VHL",
+"have": 0,
+"need": 1
+}
+]
+}

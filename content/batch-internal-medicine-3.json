@@ -1,0 +1,613 @@
+[
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Gout: Acute Attacks & Urate-Lowering Therapy",
+  "q": "A 55-year-old man has sudden severe pain, swelling, and redness of the first MTP joint after a night of heavy beer drinking. Joint aspiration is performed. Which finding is most characteristic of this condition?",
+  "options": {
+   "A": "Rhomboid, positively birefringent crystals",
+   "B": "Needle-shaped, negatively birefringent crystals",
+   "C": "Gram-positive cocci in clusters",
+   "D": "Cholesterol crystals with no birefringence"
+  },
+  "correct": "B",
+  "explanation": "Gout shows needle-shaped monosodium urate crystals that are negatively birefringent under polarized light. Rhomboid positively birefringent crystals indicate pseudogout (CPPD)."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Gout: Acute Attacks & Urate-Lowering Therapy",
+  "q": "A 62-year-old man with CKD stage 4 (eGFR 22) and a history of peptic ulcer bleeding presents with an acute gout flare in the knee. Which is the most appropriate initial therapy?",
+  "options": {
+   "A": "Indomethacin",
+   "B": "Naproxen",
+   "C": "Intra-articular or oral glucocorticoid",
+   "D": "Allopurinol 300 mg daily started now"
+  },
+  "correct": "C",
+  "explanation": "Glucocorticoids avoid the renal and GI toxicity of NSAIDs, making them the best choice in CKD with prior ulcer bleeding. Starting allopurinol during an acute flare does not treat it and may prolong it."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Gout: Acute Attacks & Urate-Lowering Therapy",
+  "q": "A 48-year-old man has had three gout flares in the past year, and serum uric acid is 9.5 mg/dL. He is currently flare-free. Which is the most appropriate long-term therapy, given with flare prophylaxis at initiation?",
+  "options": {
+   "A": "Allopurinol",
+   "B": "Probenecid at a dose to treat acute attacks",
+   "C": "Colchicine alone indefinitely as urate-lowering therapy",
+   "D": "Aspirin daily"
+  },
+  "correct": "A",
+  "explanation": "Xanthine oxidase inhibitors such as allopurinol are first-line urate-lowering therapy, started low with colchicine or NSAID prophylaxis because initiation can trigger flares. Colchicine prevents flares but does not lower urate."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Obesity: BMI Classification & Management Approach",
+  "q": "A 40-year-old woman is 1.65 m tall and weighs 85 kg. What is her BMI category?",
+  "options": {
+   "A": "Overweight",
+   "B": "Obesity class I",
+   "C": "Obesity class II",
+   "D": "Obesity class III"
+  },
+  "correct": "B",
+  "explanation": "BMI = 85 / (1.65^2) = about 31.2 kg/m2, which falls in class I obesity (30 to 34.9). Overweight is 25 to 29.9."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Obesity: BMI Classification & Management Approach",
+  "q": "A 45-year-old man has a BMI of 33 kg/m2, hypertension, and prediabetes. He has not lost weight after 6 months of supervised lifestyle modification. Which is the most appropriate next step?",
+  "options": {
+   "A": "Add pharmacotherapy such as a GLP-1 receptor agonist",
+   "B": "Refer immediately for sleeve gastrectomy",
+   "C": "Prescribe phentermine as monotherapy for life",
+   "D": "Continue lifestyle changes alone for 5 more years"
+  },
+  "correct": "A",
+  "explanation": "Adults with BMI of 30 or more (or 27 or more with comorbidity) who fail lifestyle modification are candidates for anti-obesity medication, such as semaglutide. Bariatric surgery is generally reserved for BMI of 40 or more, or 35 or more with comorbidities."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Obesity: BMI Classification & Management Approach",
+  "q": "Which patient most clearly meets standard criteria for bariatric surgery referral?",
+  "options": {
+   "A": "BMI 27 with no comorbidities",
+   "B": "BMI 32 with no comorbidities",
+   "C": "BMI 36 with type 2 diabetes and OSA",
+   "D": "BMI 29 with hypertension"
+  },
+  "correct": "C",
+  "explanation": "Bariatric surgery is indicated for BMI of 40 or more, or 35 or more with obesity-related comorbidities such as diabetes or OSA. The other patients fall below these thresholds."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Metabolic Syndrome",
+  "q": "Which combination meets the criteria for metabolic syndrome (any three of five)?",
+  "options": {
+   "A": "Waist 90 cm in a man, LDL 150, BP 118/76",
+   "B": "Triglycerides 180 mg/dL, HDL 35 mg/dL in a man, fasting glucose 110 mg/dL",
+   "C": "HDL 55 mg/dL, glucose 90, BP 125/78",
+   "D": "LDL 190, BMI 24, glucose 95"
+  },
+  "correct": "B",
+  "explanation": "Triglycerides of 150 or more, low HDL (under 40 in men), and fasting glucose of 100 or more are three criteria. LDL cholesterol is not a component of the definition."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Metabolic Syndrome",
+  "q": "A 50-year-old man has a waist circumference of 112 cm, BP 142/90 mmHg, fasting glucose 108 mg/dL, and TG 220 mg/dL. What is the underlying pathophysiologic abnormality thought to unify his condition?",
+  "options": {
+   "A": "Insulin resistance",
+   "B": "Cortisol excess from an adrenal adenoma",
+   "C": "Primary hypothyroidism",
+   "D": "Growth hormone deficiency"
+  },
+  "correct": "A",
+  "explanation": "Insulin resistance with central adiposity is the central mechanism of metabolic syndrome. Cushing syndrome can mimic features but is not the typical cause."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Metabolic Syndrome",
+  "q": "A 52-year-old woman with metabolic syndrome asks about the best initial management. Which is most appropriate?",
+  "options": {
+   "A": "Lifestyle modification with weight loss and exercise",
+   "B": "Start metformin in all patients regardless of glucose",
+   "C": "Start a fibrate for all patients",
+   "D": "Start low-dose aspirin for primary prevention in all"
+  },
+  "correct": "A",
+  "explanation": "Weight loss, diet, and physical activity are first-line treatment and address the underlying insulin resistance. Drug therapy targets individual components when indicated."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Depression: PHQ-9 Screening & Antidepressant Therapy",
+  "q": "A 34-year-old woman reports 4 weeks of low mood, anhedonia, poor sleep, and fatigue. Her PHQ-9 score is 17. How is this score classified?",
+  "options": {
+   "A": "Minimal depression",
+   "B": "Mild depression",
+   "C": "Moderately severe depression",
+   "D": "Severe depression"
+  },
+  "correct": "C",
+  "explanation": "PHQ-9 scores: 0-4 minimal, 5-9 mild, 10-14 moderate, 15-19 moderately severe, 20-27 severe. A score of 17 is moderately severe."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Depression: PHQ-9 Screening & Antidepressant Therapy",
+  "q": "A 29-year-old man with moderate major depression is started on an SSRI. His mood is unchanged after 1 week. What is the best counseling statement?",
+  "options": {
+   "A": "Therapeutic response typically takes 2 to 6 weeks",
+   "B": "The drug has failed and should be stopped now",
+   "C": "Double the dose immediately to the maximum",
+   "D": "Switch to a benzodiazepine"
+  },
+  "correct": "A",
+  "explanation": "Antidepressants generally take 2 to 6 weeks for effect, so early lack of response does not indicate failure. Benzodiazepines do not treat depression."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Depression: PHQ-9 Screening & Antidepressant Therapy",
+  "q": "A 45-year-old woman on sertraline for depression is started on tramadol for back pain and develops agitation, tremor, diaphoresis, hyperreflexia, and clonus. What is the most likely diagnosis?",
+  "options": {
+   "A": "Serotonin syndrome",
+   "B": "Neuroleptic malignant syndrome",
+   "C": "Anticholinergic toxicity",
+   "D": "Malignant hyperthermia"
+  },
+  "correct": "A",
+  "explanation": "Combining serotonergic drugs (SSRI plus tramadol) causes serotonin syndrome with clonus, hyperreflexia, and autonomic instability. NMS involves lead-pipe rigidity with hyporeflexia after dopamine antagonists."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Generalized Anxiety Disorder: GAD-7 & Management",
+  "q": "A 31-year-old woman has 8 months of excessive worry about multiple everyday matters, muscle tension, irritability, and poor sleep. Her GAD-7 score is 14. What is the most likely diagnosis?",
+  "options": {
+   "A": "Generalized anxiety disorder",
+   "B": "Panic disorder",
+   "C": "Social anxiety disorder",
+   "D": "Adjustment disorder"
+  },
+  "correct": "A",
+  "explanation": "Excessive worry about many topics lasting 6 months or more with somatic symptoms defines GAD; GAD-7 of 10 or more suggests it. Panic disorder involves discrete attacks."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Generalized Anxiety Disorder: GAD-7 & Management",
+  "q": "Which is first-line pharmacotherapy for long-term treatment of generalized anxiety disorder?",
+  "options": {
+   "A": "Alprazolam",
+   "B": "An SSRI or SNRI",
+   "C": "Propranolol",
+   "D": "Haloperidol"
+  },
+  "correct": "B",
+  "explanation": "SSRIs and SNRIs, along with CBT, are first-line for GAD. Benzodiazepines are reserved for short-term use due to dependence risk."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Generalized Anxiety Disorder: GAD-7 & Management",
+  "q": "A 38-year-old woman with GAD is started on sertraline. Which medication might be used for short-term bridging until it takes effect, with its main risk being what?",
+  "options": {
+   "A": "Buspirone is never useful",
+   "B": "A short course of a benzodiazepine, with risk of dependence",
+   "C": "Zolpidem, with risk of serotonin syndrome",
+   "D": "Lithium, with risk of hyperthyroidism"
+  },
+  "correct": "B",
+  "explanation": "A brief benzodiazepine course can bridge SSRI onset but carries dependence, sedation, and withdrawal risks. The other options are not standard for this purpose."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Insomnia: Evaluation & Cognitive Behavioral Therapy",
+  "q": "A 42-year-old man has trouble falling asleep 4 nights per week for 5 months, causing daytime fatigue. Which is the most appropriate first-line treatment?",
+  "options": {
+   "A": "Cognitive behavioral therapy for insomnia",
+   "B": "Zolpidem nightly",
+   "C": "Diphenhydramine nightly",
+   "D": "Alprazolam nightly"
+  },
+  "correct": "A",
+  "explanation": "CBT-I is first-line for chronic insomnia and has durable benefit. Hypnotics are second-line and short term."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Insomnia: Evaluation & Cognitive Behavioral Therapy",
+  "q": "Which component is part of CBT for insomnia?",
+  "options": {
+   "A": "Stimulus control and sleep restriction",
+   "B": "Daytime napping to compensate",
+   "C": "Using the bed for reading and television",
+   "D": "Late evening alcohol as a sleep aid"
+  },
+  "correct": "A",
+  "explanation": "CBT-I includes stimulus control, sleep restriction, relaxation, and cognitive restructuring. Naps, in-bed activities, and alcohol worsen insomnia."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Insomnia: Evaluation & Cognitive Behavioral Therapy",
+  "q": "A 60-year-old obese man reports loud snoring, witnessed apneas, and non-restorative sleep with daytime sleepiness. What is the best next step in evaluation?",
+  "options": {
+   "A": "Polysomnography",
+   "B": "Start zolpidem",
+   "C": "Trial of melatonin only",
+   "D": "Reassurance"
+  },
+  "correct": "A",
+  "explanation": "Suspected obstructive sleep apnea requires sleep study confirmation. Sedative hypnotics may worsen OSA."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Atopic Dermatitis: Diagnosis & Topical Management",
+  "q": "A 6-month-old infant has an itchy, erythematous, weepy rash on the cheeks and extensor surfaces. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Atopic dermatitis",
+   "B": "Seborrheic dermatitis",
+   "C": "Scabies",
+   "D": "Psoriasis"
+  },
+  "correct": "A",
+  "explanation": "Infantile atopic dermatitis affects the cheeks and extensor surfaces with intense pruritus. Scabies typically involves web spaces."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Atopic Dermatitis: Diagnosis & Topical Management",
+  "q": "A 20-year-old with atopic dermatitis has a mild flare on the flexural areas. Besides emollients and trigger avoidance, which is the best topical therapy?",
+  "options": {
+   "A": "Topical corticosteroid of appropriate potency",
+   "B": "Oral isotretinoin",
+   "C": "Topical antifungal",
+   "D": "Topical benzoyl peroxide"
+  },
+  "correct": "A",
+  "explanation": "Topical corticosteroids are the mainstay for flares, with emollients as baseline. Calcineurin inhibitors are alternatives in sensitive sites."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Atopic Dermatitis: Diagnosis & Topical Management",
+  "q": "A patient with atopic dermatitis suddenly develops grouped punched-out vesicles and fever over the affected skin. What is the most likely complication?",
+  "options": {
+   "A": "Eczema herpeticum",
+   "B": "Contact dermatitis",
+   "C": "Impetigo",
+   "D": "Urticaria"
+  },
+  "correct": "A",
+  "explanation": "Eczema herpeticum is disseminated HSV infection in atopic skin and needs prompt acyclovir. Impetigo causes honey-colored crusts."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Seasonal Allergic Rhinitis: Antihistamines & Steroids",
+  "q": "A 25-year-old woman has sneezing, watery rhinorrhea, and itchy eyes each spring. Which is the most effective single agent for persistent moderate to severe symptoms?",
+  "options": {
+   "A": "Intranasal corticosteroid",
+   "B": "Oral pseudoephedrine",
+   "C": "Intranasal oxymetazoline",
+   "D": "Oral first-generation antihistamine"
+  },
+  "correct": "A",
+  "explanation": "Intranasal corticosteroids are the most effective monotherapy for allergic rhinitis. Oxymetazoline causes rhinitis medicamentosa with prolonged use."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Seasonal Allergic Rhinitis: Antihistamines & Steroids",
+  "q": "Why are second-generation antihistamines such as loratadine preferred over diphenhydramine for allergic rhinitis?",
+  "options": {
+   "A": "Less sedation and anticholinergic effects",
+   "B": "Greater anti-inflammatory potency",
+   "C": "Longer-lasting vasoconstriction",
+   "D": "They treat nasal congestion better"
+  },
+  "correct": "A",
+  "explanation": "Second-generation agents are less lipophilic and cause less sedation and anticholinergic effects. Their effect on congestion is modest."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Seasonal Allergic Rhinitis: Antihistamines & Steroids",
+  "q": "A 30-year-old man using oxymetazoline daily for 3 weeks has worsening nasal congestion. What is the diagnosis and management?",
+  "options": {
+   "A": "Rhinitis medicamentosa; stop the decongestant and start a nasal steroid",
+   "B": "Allergic rhinitis; increase oxymetazoline",
+   "C": "Sinus tumor; CT then biopsy",
+   "D": "Viral URI; antibiotics"
+  },
+  "correct": "A",
+  "explanation": "Prolonged topical decongestant use causes rebound congestion. Stopping it and using an intranasal steroid is appropriate."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Conjunctivitis: Bacterial, Viral & Allergic",
+  "q": "A 24-year-old has bilateral watery discharge, follicles on the palpebral conjunctiva, and preauricular lymphadenopathy after a cold. What is the most likely cause?",
+  "options": {
+   "A": "Adenovirus",
+   "B": "Staphylococcus aureus",
+   "C": "Chlamydia trachomatis",
+   "D": "Pollen allergy"
+  },
+  "correct": "A",
+  "explanation": "Adenoviral conjunctivitis causes watery discharge, follicles, and tender preauricular nodes, and is highly contagious. Allergic type lacks nodes."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Conjunctivitis: Bacterial, Viral & Allergic",
+  "q": "A 9-year-old with seasonal allergies has bilateral intensely itchy eyes with stringy discharge and cobblestone papillae. Which is the best treatment?",
+  "options": {
+   "A": "Topical antihistamine/mast cell stabilizer drops",
+   "B": "Topical fluoroquinolone",
+   "C": "Topical corticosteroid by primary care",
+   "D": "Oral antivirals"
+  },
+  "correct": "A",
+  "explanation": "Allergic conjunctivitis responds to dual-action antihistamine/mast cell stabilizers. Antibiotics are not indicated."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Conjunctivitis: Bacterial, Viral & Allergic",
+  "q": "A newborn develops purulent conjunctival discharge on day 2 of life. Which organism is most likely?",
+  "options": {
+   "A": "Neisseria gonorrhoeae",
+   "B": "Chlamydia trachomatis",
+   "C": "Herpes simplex virus",
+   "D": "Adenovirus"
+  },
+  "correct": "A",
+  "explanation": "Onset in the first 2 to 5 days with copious purulent discharge suggests gonococcal ophthalmia neonatorum. Chlamydia typically appears at 5 to 14 days."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Benign Prostatic Hyperplasia: Diagnosis & Management",
+  "q": "A 68-year-old man has weak stream, nocturia, and hesitancy. Digital rectal exam shows a smooth, symmetric, enlarged prostate. What is the most likely diagnosis?",
+  "options": {
+   "A": "Benign prostatic hyperplasia",
+   "B": "Prostate cancer",
+   "C": "Acute prostatitis",
+   "D": "Urethral stricture"
+  },
+  "correct": "A",
+  "explanation": "A smooth, symmetric, nontender enlarged prostate with obstructive symptoms points to BPH. Cancer is typically hard and nodular."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Benign Prostatic Hyperplasia: Diagnosis & Management",
+  "q": "A 65-year-old man with bothersome BPH symptoms and a very large prostate (over 50 g) is started on finasteride. What is its mechanism?",
+  "options": {
+   "A": "Inhibition of 5-alpha-reductase",
+   "B": "Blockade of alpha-1 receptors",
+   "C": "Inhibition of PDE-5",
+   "D": "Antagonism of muscarinic receptors"
+  },
+  "correct": "A",
+  "explanation": "Finasteride inhibits 5-alpha-reductase, decreasing DHT and shrinking prostate size. Alpha blockers relax smooth muscle."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Benign Prostatic Hyperplasia: Diagnosis & Management",
+  "q": "A 70-year-old man with BPH starts tamsulosin. Which adverse effect should he be warned about before cataract surgery?",
+  "options": {
+   "A": "Intraoperative floppy iris syndrome",
+   "B": "Corneal ulceration",
+   "C": "Angle-closure glaucoma",
+   "D": "Retinal detachment"
+  },
+  "correct": "A",
+  "explanation": "Alpha-1 blockers can cause intraoperative floppy iris syndrome. Ophthalmologists should be informed."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Erectile Dysfunction",
+  "q": "A 58-year-old diabetic man has gradual erectile dysfunction, but still has normal morning erections. Which is the first-line treatment?",
+  "options": {
+   "A": "PDE-5 inhibitor such as sildenafil",
+   "B": "Testosterone injection for all",
+   "C": "Intracavernosal alprostadil first",
+   "D": "Penile prosthesis"
+  },
+  "correct": "A",
+  "explanation": "PDE-5 inhibitors are first-line for ED. Testosterone is given only when hypogonadism is documented."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Erectile Dysfunction",
+  "q": "A man with angina using sublingual nitroglycerin asks about sildenafil. What is the main concern?",
+  "options": {
+   "A": "Profound hypotension with nitrates",
+   "B": "Priapism with nitrates",
+   "C": "Hyperkalemia",
+   "D": "Bradycardia only"
+  },
+  "correct": "A",
+  "explanation": "PDE-5 inhibitors are contraindicated with nitrates because of life-threatening hypotension from cGMP potentiation."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Erectile Dysfunction",
+  "q": "A 28-year-old man has sudden loss of erections only with intercourse but has normal nocturnal and morning erections. What is the most likely cause?",
+  "options": {
+   "A": "Psychogenic",
+   "B": "Peripheral vascular disease",
+   "C": "Diabetic neuropathy",
+   "D": "Hypogonadism"
+  },
+  "correct": "A",
+  "explanation": "Preserved nocturnal erections suggest a psychogenic cause. Organic causes impair all erections."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Chronic Kidney Disease: Staging & Risk Factors",
+  "q": "Which GFR value defines CKD stage 3b?",
+  "options": {
+   "A": "45 to 59 mL/min/1.73 m2",
+   "B": "30 to 44 mL/min/1.73 m2",
+   "C": "15 to 29 mL/min/1.73 m2",
+   "D": "60 to 89 mL/min/1.73 m2"
+  },
+  "correct": "B",
+  "explanation": "Stage 3b CKD is GFR of 30 to 44. Stage 3a is 45 to 59, stage 4 is 15 to 29."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Chronic Kidney Disease: Staging & Risk Factors",
+  "q": "What is the leading cause of CKD in the United States?",
+  "options": {
+   "A": "Diabetes mellitus",
+   "B": "Polycystic kidney disease",
+   "C": "Glomerulonephritis",
+   "D": "Obstructive uropathy"
+  },
+  "correct": "A",
+  "explanation": "Diabetic kidney disease is the most common cause of CKD and ESRD, followed by hypertension."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Chronic Kidney Disease: Staging & Risk Factors",
+  "q": "A 55-year-old man with type 2 diabetes and CKD has albuminuria and an eGFR of 48. Which drug class slows CKD progression?",
+  "options": {
+   "A": "SGLT2 inhibitors",
+   "B": "Sulfonylureas",
+   "C": "Thiazolidinediones",
+   "D": "Loop diuretics"
+  },
+  "correct": "A",
+  "explanation": "SGLT2 inhibitors reduce CKD progression and cardiovascular events; ACE inhibitors or ARBs are also used for albuminuria."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Smoking Cessation: NRT, Varenicline & Counseling",
+  "q": "A smoker who has tried quitting several times wants the most effective single pharmacotherapy. Which agent has the highest efficacy?",
+  "options": {
+   "A": "Varenicline",
+   "B": "Nicotine gum alone",
+   "C": "Placebo",
+   "D": "Bupropion only"
+  },
+  "correct": "A",
+  "explanation": "Varenicline, a partial alpha4beta2 nicotinic agonist, is the most effective single agent for cessation."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Smoking Cessation: NRT, Varenicline & Counseling",
+  "q": "A smoker who has quit asks about nicotine patch use. Which is true about combination NRT?",
+  "options": {
+   "A": "Patch plus short-acting NRT is more effective than either alone",
+   "B": "Combination NRT is contraindicated",
+   "C": "Patch alone is preferred over combination",
+   "D": "NRT must be avoided after MI"
+  },
+  "correct": "A",
+  "explanation": "Combining long-acting patch with short-acting gum or lozenge improves quit rates."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Adult Immunization Schedule",
+  "q": "An otherwise healthy 66-year-old woman asks which vaccines she needs. Which is recommended for all adults 65 and older?",
+  "options": {
+   "A": "Pneumococcal conjugate vaccine",
+   "B": "BCG",
+   "C": "Oral polio",
+   "D": "Yellow fever"
+  },
+  "correct": "A",
+  "explanation": "Pneumococcal vaccination is recommended for older adults, along with annual influenza, Td/Tdap boosters, and recombinant zoster."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Adult Immunization Schedule",
+  "q": "Which vaccine is a live attenuated vaccine and is contraindicated in pregnancy?",
+  "options": {
+   "A": "MMR",
+   "B": "Inactivated influenza",
+   "C": "Tdap",
+   "D": "Recombinant zoster"
+  },
+  "correct": "A",
+  "explanation": "MMR is live attenuated and contraindicated in pregnancy and severe immunosuppression. Tdap is given in each pregnancy."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Adult Immunization Schedule",
+  "q": "A 52-year-old man asks about herpes zoster prevention. What is the recommended vaccine?",
+  "options": {
+   "A": "Recombinant zoster vaccine, 2 doses, for adults 50 and older",
+   "B": "Live zoster vaccine only",
+   "C": "Single-dose varicella for all",
+   "D": "No vaccine exists"
+  },
+  "correct": "A",
+  "explanation": "Recombinant zoster vaccine (Shingrix) is recommended as two doses for adults 50 and older, including immunocompromised adults 19 and older."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Preventive Care & Cancer Screening Guidelines",
+  "q": "At what age does the USPSTF recommend starting average-risk colorectal cancer screening?",
+  "options": {
+   "A": "45",
+   "B": "35",
+   "C": "55",
+   "D": "65"
+  },
+  "correct": "A",
+  "explanation": "The USPSTF recommends screening from age 45 to 75 in average-risk adults."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Preventive Care & Cancer Screening Guidelines",
+  "q": "A 55-year-old woman asks about breast cancer screening. What does the USPSTF recommend?",
+  "options": {
+   "A": "Biennial mammography from age 40 to 74",
+   "B": "No screening until 70",
+   "C": "Annual MRI",
+   "D": "Breast self-exam only"
+  },
+  "correct": "A",
+  "explanation": "The USPSTF recommends biennial mammography for women aged 40 to 74."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Preventive Care & Cancer Screening Guidelines",
+  "q": "A 62-year-old man with a 40 pack-year smoking history who quit 5 years ago asks about lung cancer screening. What is recommended?",
+  "options": {
+   "A": "Annual low-dose CT",
+   "B": "Chest radiograph annually",
+   "C": "No screening",
+   "D": "Sputum cytology"
+  },
+  "correct": "A",
+  "explanation": "Annual LDCT is recommended for ages 50 to 80 with 20 or more pack-years who currently smoke or quit within 15 years."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Alcohol Use Disorder: AUDIT Screening & Brief Intervention",
+  "q": "Which tool is a 10-item screening questionnaire designed to identify hazardous alcohol use?",
+  "options": {
+   "A": "AUDIT",
+   "B": "CAGE-AID only",
+   "C": "PHQ-9",
+   "D": "CIWA-Ar"
+  },
+  "correct": "A",
+  "explanation": "AUDIT is a 10-item WHO screening tool for hazardous and harmful alcohol use. CIWA-Ar assesses withdrawal severity."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Alcohol Use Disorder: AUDIT Screening & Brief Intervention",
+  "q": "A patient with moderate alcohol use disorder has completed detoxification and wants to stay abstinent. He has no liver disease and takes no opioids. Which medication is appropriate?",
+  "options": {
+   "A": "Naltrexone",
+   "B": "Disulfiram only if he is opioid dependent",
+   "C": "Lorazepam long-term",
+   "D": "Buprenorphine"
+  },
+  "correct": "A",
+  "explanation": "Naltrexone reduces cravings and is first-line; it is contraindicated with opioid use. Benzodiazepines are not for maintenance."
+ },
+ {
+  "specialty": "Internal Medicine",
+  "topic": "Alcohol Use Disorder: AUDIT Screening & Brief Intervention",
+  "q": "A 40-year-old man screens positive for risky drinking but has no dependence. What is the best intervention?",
+  "options": {
+   "A": "Brief intervention with counseling",
+   "B": "Inpatient detox",
+   "C": "Immediate disulfiram",
+   "D": "No action"
+  },
+  "correct": "A",
+  "explanation": "SBIRT-style brief intervention is effective for risky drinking without dependence."
+ }
+]

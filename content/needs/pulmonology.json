@@ -1,0 +1,240 @@
+{
+"specialty": "Pulmonology",
+"topics": [
+{
+"topic": "Pulmonary Function Tests: Spirometry, DLCO & Interpretation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ABG Interpretation: Acid-Base Disorders & Oxygenation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COPD: GOLD Staging, Phenotypes & Escalating Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COPD Exacerbation: Antibiotic Criteria & NIV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Asthma: Step Therapy, Severe Asthma & Biologic Agents",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Exercise-Induced Bronchoconstriction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bronchiectasis: CF vs Non-CF, Imaging & Airway Clearance",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Cystic Fibrosis: CFTR Modulators (Ivacaftor, Elexacaftor-Tezacaftor)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Embolism: Risk Stratification, Catheter-Directed Therapy",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chronic Thromboembolic Pulmonary Hypertension (CTEPH)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Arterial Hypertension: ERA, PDE5 Inhibitors & Prostacyclins",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ARDS: Berlin Definition, Ventilator Strategy & Prone Positioning",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Community-Acquired Pneumonia: PSI/PORT Score & CURB-65",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hospital-Acquired & Ventilator-Associated Pneumonia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aspiration Pneumonia & Pneumonitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pneumocystis Pneumonia (PCP): BAL Diagnosis & TMP-SMX",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tuberculosis: Primary, Reactivation, Miliary & LTBI",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Multidrug-Resistant TB (MDR-TB) & Extensively Drug-Resistant TB",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Nontuberculous Mycobacteria: MAC, M. abscessus",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Histoplasmosis, Coccidioidomycosis & Blastomycosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Invasive Aspergillosis: Halo Sign & Voriconazole",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Idiopathic Pulmonary Fibrosis (IPF): UIP Pattern & Antifibrotics",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Nonspecific Interstitial Pneumonia (NSIP): CTD-ILD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypersensitivity Pneumonitis: Acute, Subacute & Chronic",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Cryptogenic Organizing Pneumonia (COP)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sarcoidosis: Pulmonary Staging & Steroid Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Langerhans Cell Histiocytosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lymphangioleiomyomatosis (LAM): TSC Association & Sirolimus",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Pulmonary Alveolar Proteinosis: Whole Lung Lavage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Eosinophilic Lung Diseases: Loeffler, CEP, AEP",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Occupational Lung Diseases: Asbestosis, Silicosis, Berylliosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pleural Effusion: Light's Criteria — Exudate vs Transudate",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Pleural Empyema: Drainage Indications & Fibrinolysis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Malignant Pleural Effusion & Mesothelioma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spontaneous Pneumothorax: Primary vs Secondary, PSP Guidelines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obstructive Sleep Apnea: AHI, CPAP Titration & Cardiovascular Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obesity Hypoventilation Syndrome: CPAP vs BiPAP",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Central Sleep Apnea & Cheyne-Stokes Respiration",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lung Cancer: Small Cell vs Non-Small Cell, Staging & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lung Nodule Work-Up: Fleischner Guidelines & PET/CT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bronchoscopy: Diagnostic & Therapeutic Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "EBUS & Navigational Bronchoscopy for Staging",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thoracentesis: Technique, LDH/Protein Criteria",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chest Tube: Indications, Types & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mechanical Ventilation: Volume vs Pressure Control, Weaning",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Non-Invasive Ventilation: CPAP, BiPAP & HFNC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Rehabilitation: Exercise Prescription & Outcomes",
+"have": 0,
+"need": 3
+}
+]
+}

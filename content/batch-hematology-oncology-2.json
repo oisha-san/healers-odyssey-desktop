@@ -1,0 +1,626 @@
+[
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Chronic Lymphocytic Leukemia (CLL): Rai Staging, BTK Inhibitors (Ibrutinib)",
+  "q": "A 68-year-old man has an incidental absolute lymphocyte count of 40,000/uL with smudge cells on smear. Examination shows nontender cervical lymphadenopathy but no hepatosplenomegaly. Hemoglobin is 13.5 g/dL and platelets are 190,000/uL. What is the Rai stage?",
+  "options": {
+   "A": "Stage III",
+   "B": "Stage 0",
+   "C": "Stage II",
+   "D": "Stage I"
+  },
+  "correct": "D",
+  "explanation": "Lymphocytosis alone is Rai 0; lymphocytosis plus lymphadenopathy is Rai I. Stage II adds splenomegaly/hepatomegaly, III anemia (Hgb <11), and IV thrombocytopenia (<100,000)."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Chronic Lymphocytic Leukemia (CLL): Rai Staging, BTK Inhibitors (Ibrutinib)",
+  "q": "A 70-year-old man with CLL and del(17p) is started on ibrutinib. Which adverse effect should be specifically monitored for during therapy?",
+  "options": {
+   "A": "Hand-foot syndrome",
+   "B": "Hemorrhagic cystitis",
+   "C": "Atrial fibrillation",
+   "D": "Pulmonary fibrosis"
+  },
+  "correct": "C",
+  "explanation": "Ibrutinib inhibits Bruton tyrosine kinase and is associated with atrial fibrillation and bleeding. Hemorrhagic cystitis is a cyclophosphamide toxicity and pulmonary fibrosis is typical of bleomycin."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hairy Cell Leukemia: BRAF V600E & Cladribine",
+  "q": "A 55-year-old man has fatigue, left upper quadrant fullness, and pancytopenia. Examination shows massive splenomegaly without lymphadenopathy. Bone marrow aspiration yields a dry tap, and biopsy shows lymphocytes with cytoplasmic projections that are TRAP positive. Which mutation is most characteristic?",
+  "options": {
+   "A": "BRAF V600E",
+   "B": "JAK2 V617F",
+   "C": "BCR-ABL1 fusion",
+   "D": "MYD88 L265P"
+  },
+  "correct": "A",
+  "explanation": "BRAF V600E is present in nearly all classic hairy cell leukemia. MYD88 L265P is typical of Waldenstrom macroglobulinemia and JAK2 V617F of myeloproliferative neoplasms."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hairy Cell Leukemia: BRAF V600E & Cladribine",
+  "q": "A 58-year-old man with hairy cell leukemia has symptomatic neutropenia and anemia. Which is the most appropriate first-line therapy?",
+  "options": {
+   "A": "Cladribine",
+   "B": "All-trans retinoic acid",
+   "C": "R-CHOP",
+   "D": "Imatinib"
+  },
+  "correct": "A",
+  "explanation": "Purine analogs such as cladribine (or pentostatin) produce durable remissions in most patients with hairy cell leukemia. R-CHOP is used for aggressive B-cell lymphomas, and imatinib targets BCR-ABL1."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hairy Cell Leukemia: BRAF V600E & Cladribine",
+  "q": "Flow cytometry of a neoplastic B-cell population shows CD19+, CD20+, CD11c+, CD25+, and CD103+. Which diagnosis is most likely?",
+  "options": {
+   "A": "Hairy cell leukemia",
+   "B": "Multiple myeloma",
+   "C": "Mantle cell lymphoma",
+   "D": "Chronic lymphocytic leukemia"
+  },
+  "correct": "A",
+  "explanation": "CD11c, CD25, and CD103 co-expression defines hairy cell leukemia. CLL is CD5+ and CD23+, and mantle cell lymphoma is CD5+ with cyclin D1."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hodgkin Lymphoma: Reed-Sternberg Cells, ABVD & PET-Guided Therapy",
+  "q": "A 24-year-old woman has painless cervical and mediastinal lymphadenopathy, night sweats, and pruritus. Node biopsy shows binucleate cells with owl-eye nucleoli in a mixed inflammatory background. What is the characteristic immunophenotype of these cells?",
+  "options": {
+   "A": "CD5+, CD23+, CD20 dim",
+   "B": "CD20+, CD10+, CD30-",
+   "C": "CD3+, CD30+, ALK+",
+   "D": "CD15+, CD30+, CD20-"
+  },
+  "correct": "D",
+  "explanation": "Reed-Sternberg cells of classical Hodgkin lymphoma are CD15+ and CD30+ and usually lack CD20 and CD45. The other profiles correspond to other lymphoproliferative disorders."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hodgkin Lymphoma: Reed-Sternberg Cells, ABVD & PET-Guided Therapy",
+  "q": "A 30-year-old man receiving ABVD for Hodgkin lymphoma develops dry cough, exertional dyspnea, and a reduced DLCO after the fourth cycle. Which agent is the most likely cause?",
+  "options": {
+   "A": "Bleomycin",
+   "B": "Doxorubicin",
+   "C": "Dacarbazine",
+   "D": "Vinblastine"
+  },
+  "correct": "A",
+  "explanation": "Bleomycin causes dose-related pulmonary fibrosis with reduced DLCO. Doxorubicin causes cardiomyopathy instead."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hodgkin Lymphoma: Reed-Sternberg Cells, ABVD & PET-Guided Therapy",
+  "q": "A 35-year-old man with stage III classical Hodgkin lymphoma has a negative interim PET scan (Deauville 1-3) after 2 cycles of ABVD. Which is the best approach to limit pulmonary toxicity without compromising efficacy?",
+  "options": {
+   "A": "Add consolidative radiation to all sites",
+   "B": "Stop all chemotherapy and observe",
+   "C": "Escalate to BEACOPP",
+   "D": "Omit bleomycin and continue with AVD"
+  },
+  "correct": "D",
+  "explanation": "In PET-adapted trials such as RATHL, bleomycin could be omitted after a negative interim PET with similar efficacy and less lung toxicity. Escalation is reserved for PET-positive disease, and stopping early risks relapse."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Non-Hodgkin Lymphoma: B-Cell vs T-Cell, Aggressive vs Indolent",
+  "q": "A 62-year-old woman has had painless waxing and waning lymphadenopathy for 3 years. LDH is normal. Biopsy shows a B-cell lymphoma with a nodular architecture. How is this best classified?",
+  "options": {
+   "A": "Aggressive B-cell non-Hodgkin lymphoma",
+   "B": "Aggressive T-cell non-Hodgkin lymphoma",
+   "C": "Classical Hodgkin lymphoma",
+   "D": "Indolent B-cell non-Hodgkin lymphoma"
+  },
+  "correct": "D",
+  "explanation": "A long, waxing-waning course with nodular histology fits an indolent B-cell lymphoma such as follicular lymphoma. Aggressive lymphomas present with rapidly enlarging masses and high LDH."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Non-Hodgkin Lymphoma: B-Cell vs T-Cell, Aggressive vs Indolent",
+  "q": "Which is the most common subtype of non-Hodgkin lymphoma in adults in the United States?",
+  "options": {
+   "A": "Burkitt lymphoma",
+   "B": "Follicular lymphoma",
+   "C": "Diffuse large B-cell lymphoma",
+   "D": "Mantle cell lymphoma"
+  },
+  "correct": "C",
+  "explanation": "DLBCL accounts for roughly one third of NHL cases. Follicular lymphoma is the most common indolent subtype but is second overall."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Non-Hodgkin Lymphoma: B-Cell vs T-Cell, Aggressive vs Indolent",
+  "q": "A 50-year-old man with a bulky abdominal high-grade lymphoma and LDH of 2,000 U/L is about to begin chemotherapy. Which is the most appropriate prophylaxis against tumor lysis syndrome?",
+  "options": {
+   "A": "Oral phosphate supplementation",
+   "B": "Aggressive IV hydration with allopurinol or rasburicase",
+   "C": "IV calcium gluconate",
+   "D": "Potassium supplementation"
+  },
+  "correct": "B",
+  "explanation": "High tumor burden predicts tumor lysis, which is prevented by vigorous hydration and uric acid-lowering therapy. Phosphate and potassium supplements would worsen the electrolyte derangements."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Diffuse Large B-Cell Lymphoma (DLBCL): R-CHOP & CNS Prophylaxis",
+  "q": "A 64-year-old man has rapidly enlarging cervical nodes, fever, and weight loss. Excisional biopsy shows sheets of large CD20+ lymphoid cells. Which is the standard first-line regimen?",
+  "options": {
+   "A": "ABVD",
+   "B": "Rituximab monotherapy",
+   "C": "Watchful waiting",
+   "D": "R-CHOP"
+  },
+  "correct": "D",
+  "explanation": "R-CHOP (rituximab plus cyclophosphamide, doxorubicin, vincristine, prednisone) is standard for DLBCL. ABVD is used for Hodgkin lymphoma, and observation is for indolent lymphoma."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Diffuse Large B-Cell Lymphoma (DLBCL): R-CHOP & CNS Prophylaxis",
+  "q": "A 60-year-old man with DLBCL involving the testis is treated with R-CHOP. Which addition best reduces the risk of CNS relapse?",
+  "options": {
+   "A": "Intrathecal rituximab",
+   "B": "Intrathecal or high-dose IV methotrexate",
+   "C": "Prophylactic dexamethasone",
+   "D": "Prophylactic cranial irradiation alone"
+  },
+  "correct": "B",
+  "explanation": "Testicular, renal/adrenal, and multiple extranodal sites are high risk for CNS relapse, and methotrexate-based prophylaxis is used. Rituximab does not reliably cross into the CSF."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Follicular Lymphoma: Grade I\u2013III, Watchful Waiting & Rituximab",
+  "q": "A 58-year-old woman has follicular lymphoma. Tumor cells show overexpression of BCL2 due to t(14;18). What is the effect of this abnormality?",
+  "options": {
+   "A": "Inhibition of apoptosis",
+   "B": "Constitutive tyrosine kinase activity",
+   "C": "Impaired DNA mismatch repair",
+   "D": "Increased cell cycle progression through cyclin D1"
+  },
+  "correct": "A",
+  "explanation": "The IgH-BCL2 translocation places BCL2 under the heavy chain enhancer, blocking apoptosis. Cyclin D1 overexpression is seen in mantle cell lymphoma (t(11;14))."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Follicular Lymphoma: Grade I\u2013III, Watchful Waiting & Rituximab",
+  "q": "A 60-year-old man has stage III grade 1-2 follicular lymphoma found incidentally. He has painless small nodes, normal LDH, no B symptoms, and normal blood counts. Which is the best management?",
+  "options": {
+   "A": "Autologous stem cell transplantation",
+   "B": "Involved-site radiation to all nodal areas",
+   "C": "R-CHOP",
+   "D": "Watchful waiting"
+  },
+  "correct": "D",
+  "explanation": "Asymptomatic, low tumor burden follicular lymphoma is observed because early treatment does not improve survival. Therapy (e.g., rituximab-based) begins when symptoms or high tumor burden develop."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Follicular Lymphoma: Grade I\u2013III, Watchful Waiting & Rituximab",
+  "q": "A 65-year-old man with follicular lymphoma has a rapidly enlarging inguinal node, new night sweats, and a rising LDH. What is the best next step?",
+  "options": {
+   "A": "Biopsy of the enlarging node",
+   "B": "Repeat bone marrow biopsy only",
+   "C": "Rituximab monotherapy without biopsy",
+   "D": "Observation for 6 months"
+  },
+  "correct": "A",
+  "explanation": "Rapid growth with elevated LDH suggests transformation to DLBCL, which must be confirmed histologically before changing therapy. Transformed disease requires aggressive regimens such as R-CHOP."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Mantle Cell Lymphoma: CD5+, Cyclin D1 & BTK Inhibitors",
+  "q": "A 66-year-old man has lymphadenopathy and multiple polyps on colonoscopy. Biopsy shows small to medium lymphoid cells. Which translocation is most likely?",
+  "options": {
+   "A": "t(9;22)",
+   "B": "t(14;18)",
+   "C": "t(8;14)",
+   "D": "t(11;14)"
+  },
+  "correct": "D",
+  "explanation": "Mantle cell lymphoma carries t(11;14), placing cyclin D1 under the IgH promoter, and can present as lymphomatous polyposis. t(14;18) is follicular and t(8;14) is Burkitt lymphoma."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Mantle Cell Lymphoma: CD5+, Cyclin D1 & BTK Inhibitors",
+  "q": "Flow cytometry shows a CD5+ clonal B-cell population. Which finding best distinguishes mantle cell lymphoma from CLL?",
+  "options": {
+   "A": "CD23 negativity",
+   "B": "CD19 positivity",
+   "C": "CD20 positivity",
+   "D": "CD5 positivity"
+  },
+  "correct": "A",
+  "explanation": "Both are CD5+ B-cell neoplasms, but mantle cell lymphoma is typically CD23-negative (and cyclin D1+), whereas CLL is CD23+."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Mantle Cell Lymphoma: CD5+, Cyclin D1 & BTK Inhibitors",
+  "q": "A 72-year-old man with relapsed mantle cell lymphoma is not a candidate for intensive therapy. Which agent is most appropriate?",
+  "options": {
+   "A": "Imatinib",
+   "B": "Vemurafenib",
+   "C": "All-trans retinoic acid",
+   "D": "Ibrutinib"
+  },
+  "correct": "D",
+  "explanation": "BTK inhibitors (ibrutinib, acalabrutinib, zanubrutinib) are effective in relapsed mantle cell lymphoma. Imatinib, ATRA, and vemurafenib target BCR-ABL, PML-RARA, and BRAF."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Burkitt Lymphoma: MYC, Starry Sky Pattern & Intensive Chemo",
+  "q": "An 8-year-old boy from sub-Saharan Africa has a rapidly growing jaw mass. Biopsy shows a very high Ki-67 index and EBV positivity. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Hodgkin lymphoma",
+   "B": "Endemic Burkitt lymphoma",
+   "C": "Follicular lymphoma",
+   "D": "Mantle cell lymphoma"
+  },
+  "correct": "B",
+  "explanation": "Jaw masses with EBV association in African children are classic for endemic Burkitt lymphoma. Biopsy shows a starry sky pattern from macrophages ingesting apoptotic cells."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Burkitt Lymphoma: MYC, Starry Sky Pattern & Intensive Chemo",
+  "q": "Which is the most appropriate treatment for newly diagnosed Burkitt lymphoma?",
+  "options": {
+   "A": "Rituximab monotherapy",
+   "B": "Watchful waiting",
+   "C": "Short-course intensive multiagent chemotherapy with CNS prophylaxis",
+   "D": "ABVD"
+  },
+  "correct": "C",
+  "explanation": "Burkitt lymphoma is highly proliferative and requires dose-intense regimens with intrathecal CNS prophylaxis, and tumor lysis must be prevented. Observation is for indolent disease and ABVD for Hodgkin lymphoma."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Burkitt Lymphoma: MYC, Starry Sky Pattern & Intensive Chemo",
+  "q": "Which mechanism best explains the pathogenesis of Burkitt lymphoma?",
+  "options": {
+   "A": "Cyclin D1 overexpression from the IgH promoter",
+   "B": "BCL2 overexpression blocking apoptosis",
+   "C": "MYC juxtaposed to the immunoglobulin heavy chain enhancer, driving proliferation",
+   "D": "Constitutive BCR-ABL tyrosine kinase activity"
+  },
+  "correct": "C",
+  "explanation": "t(8;14) places the MYC transcription factor gene next to the Ig heavy chain locus, causing dysregulated proliferation. BCL2 and cyclin D1 describe follicular and mantle cell lymphomas."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "T-Cell Lymphomas: Anaplastic Large Cell, Angioimmunoblastic",
+  "q": "A 20-year-old man has fever and lymphadenopathy. Biopsy shows large pleomorphic cells with horseshoe-shaped nuclei that are CD30+. Which translocation is most likely present?",
+  "options": {
+   "A": "t(2;5)",
+   "B": "t(14;18)",
+   "C": "t(8;14)",
+   "D": "t(11;14)"
+  },
+  "correct": "A",
+  "explanation": "Anaplastic large cell lymphoma commonly has t(2;5) NPM-ALK, and ALK positivity portends a favorable prognosis. The others correspond to follicular, mantle cell, and Burkitt lymphoma."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "T-Cell Lymphomas: Anaplastic Large Cell, Angioimmunoblastic",
+  "q": "A 70-year-old man has fever, generalized lymphadenopathy, a diffuse rash, polyclonal hypergammaglobulinemia, and Coombs-positive hemolytic anemia. Node biopsy shows a polymorphous infiltrate with proliferating high endothelial venules. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Classical Hodgkin lymphoma",
+   "B": "Mycosis fungoides",
+   "C": "Angioimmunoblastic T-cell lymphoma",
+   "D": "Follicular lymphoma"
+  },
+  "correct": "C",
+  "explanation": "AIT lymphoma arises from T follicular helper cells and features systemic symptoms, rash, autoimmune phenomena, and hypergammaglobulinemia. Mycosis fungoides is a skin-limited T-cell lymphoma."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "T-Cell Lymphomas: Anaplastic Large Cell, Angioimmunoblastic",
+  "q": "A patient with relapsed CD30+ anaplastic large cell lymphoma is treated with brentuximab vedotin. What is the target of this antibody-drug conjugate?",
+  "options": {
+   "A": "CD30",
+   "B": "CD38",
+   "C": "CD52",
+   "D": "CD20"
+  },
+  "correct": "A",
+  "explanation": "Brentuximab vedotin is an anti-CD30 antibody linked to monomethyl auristatin E. Rituximab targets CD20, alemtuzumab CD52, and daratumumab CD38."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Primary CNS Lymphoma: HIV Association, MRI & Methotrexate",
+  "q": "A 34-year-old man with HIV and a CD4 count of 40/uL has headaches and confusion. MRI shows a single periventricular enhancing lesion. CSF EBV PCR is positive and Toxoplasma IgG is negative. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Cryptococcoma",
+   "B": "Primary CNS lymphoma",
+   "C": "Cerebral toxoplasmosis",
+   "D": "Progressive multifocal leukoencephalopathy"
+  },
+  "correct": "B",
+  "explanation": "Primary CNS lymphoma in advanced HIV is EBV-driven and presents with solitary periventricular enhancing lesions. Toxoplasmosis typically gives multiple ring-enhancing lesions in seropositive patients."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Primary CNS Lymphoma: HIV Association, MRI & Methotrexate",
+  "q": "A 66-year-old immunocompetent man is diagnosed with primary CNS lymphoma by stereotactic biopsy. Which is the backbone of initial treatment?",
+  "options": {
+   "A": "Complete surgical resection",
+   "B": "High-dose methotrexate-based chemotherapy",
+   "C": "Whole-brain radiation alone",
+   "D": "R-CHOP"
+  },
+  "correct": "B",
+  "explanation": "High-dose IV methotrexate crosses the blood-brain barrier and is the cornerstone of therapy. R-CHOP penetrates the CNS poorly, and whole-brain RT alone has poor durability."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Primary CNS Lymphoma: HIV Association, MRI & Methotrexate",
+  "q": "A patient has a solitary enhancing brain lesion suspicious for primary CNS lymphoma but is neurologically stable. Which should be withheld until tissue is obtained, if possible?",
+  "options": {
+   "A": "Levetiracetam",
+   "B": "Dexamethasone",
+   "C": "Ondansetron",
+   "D": "Pantoprazole"
+  },
+  "correct": "B",
+  "explanation": "Corticosteroids are lymphocytolytic and can shrink the tumor, rendering biopsy nondiagnostic. The other drugs do not affect histology."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Multiple Myeloma: CRAB Criteria, MGUS vs SMM vs MM, Proteasome Inhibitors",
+  "q": "A 68-year-old man has an incidental serum M-spike of 2.0 g/dL. Bone marrow biopsy shows 15% clonal plasma cells. Calcium, creatinine, hemoglobin, and skeletal survey are normal. What is the diagnosis?",
+  "options": {
+   "A": "Waldenstrom macroglobulinemia",
+   "B": "Smoldering multiple myeloma",
+   "C": "Multiple myeloma",
+   "D": "MGUS"
+  },
+  "correct": "B",
+  "explanation": "Smoldering myeloma has an M protein of at least 3 g/dL or 10-60% marrow plasma cells without CRAB features or myeloma-defining events. MGUS requires under 10% plasma cells."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Multiple Myeloma: CRAB Criteria, MGUS vs SMM vs MM, Proteasome Inhibitors",
+  "q": "A 62-year-old man with newly diagnosed multiple myeloma is treated with bortezomib. Which adverse effect is most characteristic?",
+  "options": {
+   "A": "Venous thromboembolism",
+   "B": "Teratogenicity",
+   "C": "Hemorrhagic cystitis",
+   "D": "Peripheral neuropathy"
+  },
+  "correct": "D",
+  "explanation": "Bortezomib, a proteasome inhibitor, commonly causes peripheral neuropathy, and zoster prophylaxis is given. VTE and teratogenicity are characteristic of immunomodulatory drugs such as thalidomide and lenalidomide."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Waldenstr\u00f6m Macroglobulinemia: IgM Spike, Hyperviscosity & Ibrutinib",
+  "q": "A 72-year-old man has fatigue, epistaxis, and blurred vision. Serum IgM is 4.5 g/dL, and marrow shows lymphoplasmacytic infiltration without lytic bone lesions. Which mutation is found in over 90% of cases of this disease?",
+  "options": {
+   "A": "MYD88 L265P",
+   "B": "BRAF V600E",
+   "C": "JAK2 V617F",
+   "D": "BCR-ABL1"
+  },
+  "correct": "A",
+  "explanation": "MYD88 L265P is present in most Waldenstrom macroglobulinemia. BRAF V600E marks hairy cell leukemia."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Waldenstr\u00f6m Macroglobulinemia: IgM Spike, Hyperviscosity & Ibrutinib",
+  "q": "A patient with Waldenstrom macroglobulinemia has headache, visual blurring, and bleeding with a markedly elevated serum IgM. What is the best immediate treatment?",
+  "options": {
+   "A": "Plasmapheresis",
+   "B": "Loop diuretics",
+   "C": "Red blood cell transfusion",
+   "D": "Rituximab as monotherapy"
+  },
+  "correct": "A",
+  "explanation": "Symptomatic hyperviscosity requires urgent plasmapheresis to remove IgM. Transfusion raises viscosity, and rituximab can cause an IgM flare that worsens it."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Waldenstr\u00f6m Macroglobulinemia: IgM Spike, Hyperviscosity & Ibrutinib",
+  "q": "A patient with symptomatic Waldenstrom macroglobulinemia but no hyperviscosity needs systemic therapy. Which targeted agent is appropriate?",
+  "options": {
+   "A": "All-trans retinoic acid",
+   "B": "Vemurafenib",
+   "C": "Ibrutinib",
+   "D": "Imatinib"
+  },
+  "correct": "C",
+  "explanation": "BTK inhibitors such as ibrutinib are effective because MYD88 signaling depends on BTK. The other agents act on BCR-ABL, PML-RARA, and BRAF."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Immune Thrombocytopenic Purpura (ITP): Antiplatelet Antibodies & Eltrombopag",
+  "q": "A 28-year-old woman has petechiae and gum bleeding. Platelets are 15,000/uL, with large platelets on smear and normal hemoglobin and WBC. What is the underlying mechanism?",
+  "options": {
+   "A": "Antibodies against PF4-heparin complexes",
+   "B": "IgG autoantibodies against GPIIb/IIIa with splenic destruction",
+   "C": "Consumption of platelets by microthrombi from tissue factor",
+   "D": "Deficiency of ADAMTS13"
+  },
+  "correct": "B",
+  "explanation": "Primary ITP is caused by antiplatelet IgG, mainly against GPIIb/IIIa, with clearance by splenic macrophages. ADAMTS13 deficiency causes TTP and DIC arises from tissue factor release."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Immune Thrombocytopenic Purpura (ITP): Antiplatelet Antibodies & Eltrombopag",
+  "q": "A 35-year-old woman with newly diagnosed ITP has platelets of 18,000/uL and mucosal bleeding. Which is the best initial therapy?",
+  "options": {
+   "A": "Eltrombopag",
+   "B": "Glucocorticoids",
+   "C": "Splenectomy",
+   "D": "Rituximab"
+  },
+  "correct": "B",
+  "explanation": "Glucocorticoids are first-line for newly diagnosed ITP with significant bleeding or severe thrombocytopenia, with IVIG added for urgent bleeding. Splenectomy and TPO agonists are second line."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Immune Thrombocytopenic Purpura (ITP): Antiplatelet Antibodies & Eltrombopag",
+  "q": "A patient with chronic ITP has relapsed after steroids. Eltrombopag is started. What is its mechanism?",
+  "options": {
+   "A": "Thrombopoietin receptor agonist",
+   "B": "Complement C5 inhibitor",
+   "C": "Anti-CD20 monoclonal antibody",
+   "D": "Anti-CD38 monoclonal antibody"
+  },
+  "correct": "A",
+  "explanation": "Eltrombopag and romiplostim stimulate the TPO receptor to increase platelet production. Eltrombopag requires liver enzyme monitoring."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Thrombotic Thrombocytopenic Purpura (TTP): ADAMTS13 Deficiency & Plasmapheresis",
+  "q": "A 34-year-old woman with TTP is treated with plasma exchange and glucocorticoids. Which agent, a nanobody directed at von Willebrand factor, can be added to block platelet adhesion?",
+  "options": {
+   "A": "Eltrombopag",
+   "B": "Caplacizumab",
+   "C": "Eculizumab",
+   "D": "Emicizumab"
+  },
+  "correct": "B",
+  "explanation": "Caplacizumab blocks the vWF A1 domain, preventing platelet binding to ultralarge multimers. Eculizumab inhibits C5 (aHUS) and emicizumab mimics factor VIII."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hemolytic Uremic Syndrome (HUS): STEC & Eculizumab for aHUS",
+  "q": "A 4-year-old boy has bloody diarrhea after eating undercooked beef. Five days later he is pale and oliguric with schistocytes, thrombocytopenia, and elevated creatinine. Which treatment should be avoided?",
+  "options": {
+   "A": "Red cell transfusion if needed",
+   "B": "Antibiotics",
+   "C": "Isotonic IV fluids",
+   "D": "Dialysis if indicated"
+  },
+  "correct": "B",
+  "explanation": "Antibiotics in STEC infection may increase Shiga toxin release and HUS risk. Care is supportive."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hemolytic Uremic Syndrome (HUS): STEC & Eculizumab for aHUS",
+  "q": "A 25-year-old woman has recurrent microangiopathic hemolytic anemia, thrombocytopenia, and renal failure without diarrhea. STEC testing is negative and ADAMTS13 activity is normal. Which treatment is most appropriate?",
+  "options": {
+   "A": "Platelet transfusion",
+   "B": "Eculizumab",
+   "C": "Rituximab",
+   "D": "Ciprofloxacin"
+  },
+  "correct": "B",
+  "explanation": "Atypical HUS results from complement dysregulation and responds to C5 inhibition with eculizumab (meningococcal vaccination needed). Platelet transfusion may worsen thrombosis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Heparin-Induced Thrombocytopenia (HIT): 4T Score & Argatroban",
+  "q": "A 66-year-old man on unfractionated heparin after cardiac surgery has a platelet drop from 250,000 to 90,000/uL on day 7, with no bleeding or thrombosis. What is the best next step?",
+  "options": {
+   "A": "Switch to enoxaparin",
+   "B": "Transfuse platelets",
+   "C": "Stop heparin and start argatroban",
+   "D": "Continue heparin and monitor platelets"
+  },
+  "correct": "C",
+  "explanation": "A high 4T score warrants stopping all heparin and starting a non-heparin anticoagulant such as argatroban. LMWH cross-reacts and platelet transfusion is avoided."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Heparin-Induced Thrombocytopenia (HIT): 4T Score & Argatroban",
+  "q": "Which complication is the greatest concern in a patient with heparin-induced thrombocytopenia?",
+  "options": {
+   "A": "Major hemorrhage",
+   "B": "Splenic rupture",
+   "C": "Intravascular hemolysis",
+   "D": "Arterial and venous thrombosis"
+  },
+  "correct": "D",
+  "explanation": "Anti-PF4/heparin antibodies activate platelets, causing a prothrombotic state despite thrombocytopenia. Bleeding is uncommon."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Heparin-Induced Thrombocytopenia (HIT): 4T Score & Argatroban",
+  "q": "A patient with HIT is stable on argatroban. When should warfarin be started?",
+  "options": {
+   "A": "With enoxaparin bridging",
+   "B": "Immediately as monotherapy",
+   "C": "Only after platelets normalize with no anticoagulation",
+   "D": "After platelets recover, overlapping with a non-heparin anticoagulant"
+  },
+  "correct": "D",
+  "explanation": "Early warfarin lowers protein C and can cause venous limb gangrene, so it is begun after platelet recovery with overlap. LMWH must be avoided."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Disseminated Intravascular Coagulation (DIC): Consumptive Coagulopathy",
+  "q": "A 45-year-old woman with septic shock develops oozing from IV sites and petechiae. Smear shows schistocytes. Which laboratory pattern is expected?",
+  "options": {
+   "A": "Normal platelets, prolonged PT only",
+   "B": "Normal platelets, isolated prolonged aPTT corrected by mixing",
+   "C": "Low platelets, normal PT and aPTT, low ADAMTS13",
+   "D": "Low platelets, prolonged PT and aPTT, low fibrinogen, elevated D-dimer"
+  },
+  "correct": "D",
+  "explanation": "DIC causes consumption of platelets and clotting factors with fibrinolysis. TTP has normal coagulation studies."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Disseminated Intravascular Coagulation (DIC): Consumptive Coagulopathy",
+  "q": "A woman with placental abruption develops DIC with active bleeding, platelets 20,000/uL and fibrinogen 80 mg/dL. Which product best replaces fibrinogen?",
+  "options": {
+   "A": "Packed red cells only",
+   "B": "Tranexamic acid alone",
+   "C": "Cryoprecipitate",
+   "D": "Vitamin K alone"
+  },
+  "correct": "C",
+  "explanation": "Cryoprecipitate is rich in fibrinogen and indicated for bleeding with fibrinogen below 100 mg/dL. Antifibrinolytics are generally avoided in DIC."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Disseminated Intravascular Coagulation (DIC): Consumptive Coagulopathy",
+  "q": "What initiates DIC in sepsis?",
+  "options": {
+   "A": "Factor VIII deficiency",
+   "B": "Tissue factor expression activating the extrinsic pathway",
+   "C": "Antibodies against PF4-heparin complexes",
+   "D": "ADAMTS13 deficiency"
+  },
+  "correct": "B",
+  "explanation": "Endotoxin and cytokines induce tissue factor, causing widespread thrombin generation and consumption of platelets and factors."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hemophilia A (FVIII) & B (FIX): Factor Replacement & Emicizumab",
+  "q": "A 3-year-old boy has recurrent hemarthroses with prolonged aPTT and normal PT. His maternal uncle had a similar disorder. What is the inheritance pattern?",
+  "options": {
+   "A": "Autosomal recessive",
+   "B": "Mitochondrial",
+   "C": "X-linked recessive",
+   "D": "Autosomal dominant"
+  },
+  "correct": "C",
+  "explanation": "Hemophilia A and B are X-linked recessive, affecting males and transmitted by carrier mothers."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hemophilia A (FVIII) & B (FIX): Factor Replacement & Emicizumab",
+  "q": "An 8-year-old boy with severe hemophilia A presents with acute knee hemarthrosis. Which is the best treatment?",
+  "options": {
+   "A": "Factor VIII concentrate",
+   "B": "Fresh frozen plasma",
+   "C": "Vitamin K",
+   "D": "Desmopressin alone"
+  },
+  "correct": "A",
+  "explanation": "Severe hemophilia A requires factor VIII replacement. Desmopressin suffices only for mild disease."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hemophilia A (FVIII) & B (FIX): Factor Replacement & Emicizumab",
+  "q": "A 6-year-old boy with severe hemophilia A has FVIII inhibitors and recurrent bleeding. Which agent is appropriate for prophylaxis?",
+  "options": {
+   "A": "Emicizumab",
+   "B": "Vitamin K",
+   "C": "Higher-dose factor VIII",
+   "D": "Desmopressin"
+  },
+  "correct": "A",
+  "explanation": "Emicizumab is a bispecific antibody mimicking factor VIII by bridging FIXa and FX, and works despite inhibitors."
+ }
+]

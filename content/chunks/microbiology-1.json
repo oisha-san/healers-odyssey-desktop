@@ -1,0 +1,95 @@
+{
+"specialty": "Microbiology",
+"topics": [
+{
+"topic": "Bacterial Structure & Gram Staining Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacterial Growth, Metabolism & Culture Media",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacterial Genetics: Transformation, Transduction & Conjugation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacterial Virulence Factors: Toxins, Adhesins & Capsules",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antibiotic Mechanisms of Action",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antibiotic Resistance Mechanisms (MRSA, ESBL, VRE, CRE)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sterilization, Disinfection & Antisepsis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Staphylococcus aureus & MRSA: Toxin-Mediated Diseases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coagulase-Negative Staphylococci: S. epidermidis, S. saprophyticus",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Streptococcus pyogenes (Group A Strep): Pharyngitis, Impetigo, Rheumatic Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Streptococcus pneumoniae: Pneumonia, Meningitis, Otitis Media",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Streptococcus agalactiae (Group B Strep): Neonatal Sepsis & Meningitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Enterococcus faecalis & faecium: VRE",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridium perfringens: Gas Gangrene & Food Poisoning",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridium tetani: Tetanus & Toxoid Immunization",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridium botulinum: Botulism Toxin Mechanism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridioides difficile: Pseudomembranous Colitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacillus anthracis: Cutaneous, Inhalation & GI Anthrax",
+"have": 0,
+"need": 3
+}
+]
+}

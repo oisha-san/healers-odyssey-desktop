@@ -1,0 +1,105 @@
+{
+"specialty": "Pathology",
+"topics": [
+{
+"topic": "Cell Injury: Causes, Reversible vs Irreversible, Apoptosis vs Necrosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Necrosis Types: Coagulative, Liquefactive, Caseous, Fat, Fibrinoid, Gangrenous",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Inflammation: Acute (Vascular, Cellular) & Cardinal Signs",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Chronic Inflammation: Granuloma Formation (TB, Sarcoid, Foreign Body)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Wound Healing: Primary vs Secondary Intention, Keloid vs Hypertrophic Scar",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cellular Adaptations: Hypertrophy, Hyperplasia, Atrophy, Metaplasia, Dysplasia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neoplasia: Benign vs Malignant, Grading & Staging (TNM)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Carcinogenesis: Oncogenes (RAS, MYC), Tumor Suppressor Genes (p53, RB, BRCA)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tumor Invasion & Metastasis Mechanisms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunopathology: Hypersensitivity Types I–IV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Autoimmune Disease Mechanisms: Molecular Mimicry & Epitope Spreading",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Transplant Rejection: Hyperacute, Acute & Chronic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Amyloidosis: AL, AA & Organ Involvement",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemodynamic Disorders: Edema, Thrombosis, Embolism, Infarction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Shock: Classification, Pathophysiology & Morphologic Changes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiovascular Pathology: Atherosclerosis Pathogenesis & Plaque Rupture",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Myocardial Infarction: Gross & Microscopic Timeline of Changes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiomyopathy Pathology: Dilated, Hypertrophic & Restrictive",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Endocarditis Pathology: Vegetations on Valves",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Pathology: Emphysema, Chronic Bronchitis & Histologic Differences",
+"have": 0,
+"need": 3
+}
+]
+}

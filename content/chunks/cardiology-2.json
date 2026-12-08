@@ -1,0 +1,100 @@
+{
+"specialty": "Cardiology",
+"topics": [
+{
+"topic": "Constrictive Pericarditis vs Restrictive Cardiomyopathy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Myocarditis: Viral Causes, Dallas Criteria & MRI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thoracic Aortic Aneurysm",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Abdominal Aortic Aneurysm: Screening & Endovascular Repair",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Hypertension: WHO Classification I–V & Targeted Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peripheral Artery Disease: ABI, Rutherford Classification & Revascularization",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Familial Hypercholesterolemia: LDL-C Thresholds & PCSK9 Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Metabolic Syndrome & Cardiovascular Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adult Congenital Heart Disease: Eisenmenger Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Channelopathies: Long QT, Brugada & CPVT Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiac Sarcoidosis & Cardiac Amyloidosis (ATTR & AL)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiovascular Risk Assessment: Pooled Cohort Equations",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Echocardiography: TTE vs TEE, Valvular & Function Assessment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiac MRI: Viability, Cardiomyopathy & Pericardium",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coronary Angiography & PCI: Drug-Eluting Stents & Restenosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "TAVR & Transcatheter Structural Interventions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiac Resynchronization Therapy & ICD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Heart Transplantation & Mechanical Circulatory Support (LVAD)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiac Rehabilitation & Secondary Prevention",
+"have": 0,
+"need": 3
+}
+]
+}

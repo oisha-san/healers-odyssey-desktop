@@ -1,0 +1,613 @@
+[
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Clostridioides difficile: Severity Classification, Fidaxomicin & Fecal Microbiota Transplant",
+  "q": "A 70-year-old man on clindamycin develops watery diarrhea with 9 stools daily. Stool C. difficile toxin and PCR are positive. WBC is 18,000/uL and serum creatinine is 1.0 mg/dL. How is this episode classified by IDSA criteria?",
+  "options": {
+   "A": "Non-severe, because creatinine is below 1.5 mg/dL",
+   "B": "Fulminant, because the WBC exceeds 15,000/uL",
+   "C": "Severe, because WBC is 15,000/uL or higher",
+   "D": "Non-severe, because the patient has no fever"
+  },
+  "correct": "C",
+  "explanation": "IDSA defines severe CDI as WBC >=15,000/uL or creatinine >1.5 mg/dL. Fulminant CDI requires hypotension, shock, ileus, or megacolon, which are absent here."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Clostridioides difficile: Severity Classification, Fidaxomicin & Fecal Microbiota Transplant",
+  "q": "Fidaxomicin has lower recurrence rates than oral vancomycin for C. difficile infection. What is its mechanism of action?",
+  "options": {
+   "A": "Inhibition of bacterial RNA polymerase (macrocyclic, narrow-spectrum)",
+   "B": "Binding of D-Ala-D-Ala terminus to block cell wall synthesis",
+   "C": "Inhibition of DNA gyrase",
+   "D": "Generation of toxic nitro radicals that damage DNA"
+  },
+  "correct": "A",
+  "explanation": "Fidaxomicin is a narrow-spectrum macrocyclic that inhibits RNA polymerase, sparing normal flora. Vancomycin binds D-Ala-D-Ala and metronidazole forms nitro radicals."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Clostridioides difficile: Severity Classification, Fidaxomicin & Fecal Microbiota Transplant",
+  "q": "A 66-year-old woman has a third episode of C. difficile infection. The first recurrence was treated with a tapered-pulsed vancomycin regimen and the second with fidaxomicin. Symptoms recur 3 weeks later. Which is the most appropriate next step?",
+  "options": {
+   "A": "Repeat a 10-day course of metronidazole",
+   "B": "Total abdominal colectomy",
+   "C": "Long-term loperamide",
+   "D": "Fecal microbiota transplantation"
+  },
+  "correct": "D",
+  "explanation": "FMT is recommended for patients with multiple recurrences (at least 2) who have failed appropriate antibiotic courses. Metronidazole is no longer recommended for recurrent disease, and colectomy is for fulminant disease."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Staphylococcal Bacteremia: Echocardiography Indications & Duration",
+  "q": "A 45-year-old woman has MSSA bacteremia from a peripheral IV catheter. She has no murmur and no prosthetic material. Which of the following features would most strongly favor TEE over TTE alone?",
+  "options": {
+   "A": "Defervescence within 48 hours",
+   "B": "Presence of a prosthetic heart valve",
+   "C": "Age under 50 years",
+   "D": "Cultures cleared by 72 hours"
+  },
+  "correct": "B",
+  "explanation": "Prosthetic valves, persistent bacteremia, or intracardiac devices make TTE inadequate, so TEE is preferred. Echocardiography is recommended for all patients with S. aureus bacteremia."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Staphylococcal Bacteremia: Echocardiography Indications & Duration",
+  "q": "A 52-year-old man has S. aureus bacteremia from an infected IV site. TEE shows no vegetation, he has no prosthetic devices, blood cultures cleared within 3 days, he defervesced by 72 hours, and there are no metastatic foci. What is the minimum duration of IV antibiotics?",
+  "options": {
+   "A": "7 days",
+   "B": "At least 4 to 6 weeks",
+   "C": "At least 14 days from the first negative blood culture",
+   "D": "3 days after defervescence"
+  },
+  "correct": "C",
+  "explanation": "Uncomplicated S. aureus bacteremia needs at least 14 days of IV therapy when all criteria are met. Any failure of criteria (endocarditis, prosthesis, persistent bacteremia, metastatic focus) mandates 4 to 6 weeks."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Staphylococcal Bacteremia: Echocardiography Indications & Duration",
+  "q": "A 70-year-old man with bacteremia is on vancomycin. Blood cultures grow methicillin-susceptible S. aureus. He is clinically stable. What is the best change in therapy?",
+  "options": {
+   "A": "Switch to cefazolin or nafcillin",
+   "B": "Continue vancomycin alone",
+   "C": "Add rifampin to vancomycin",
+   "D": "Switch to linezolid"
+  },
+  "correct": "A",
+  "explanation": "Beta-lactams (nafcillin, oxacillin, cefazolin) are superior to vancomycin for MSSA bacteremia. Rifampin adds no benefit in bacteremia without prosthetic material."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Infective Endocarditis: Modified Duke Criteria & Surgical Indications",
+  "q": "A 34-year-old man who injects drugs has fever. Two sets of blood cultures drawn 12 hours apart grow S. aureus. Which finding would count as an additional major criterion in the modified Duke criteria?",
+  "options": {
+   "A": "Osler nodes",
+   "B": "Temperature of 38.5 C",
+   "C": "History of injection drug use",
+   "D": "New valvular regurgitation on echocardiography"
+  },
+  "correct": "D",
+  "explanation": "Major criteria are typical organisms in blood cultures, echocardiographic evidence of endocardial involvement (vegetation, abscess, new regurgitation), and Coxiella burnetii. Osler nodes, fever, and predisposing conditions are minor criteria."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Infective Endocarditis: Modified Duke Criteria & Surgical Indications",
+  "q": "A 58-year-old man with aortic valve endocarditis develops acute severe aortic regurgitation, pulmonary edema, and hypotension despite IV antibiotics. What is the most appropriate management?",
+  "options": {
+   "A": "Continue antibiotics for 6 weeks and then reassess",
+   "B": "Urgent valve surgery",
+   "C": "Add therapeutic anticoagulation",
+   "D": "Repeat TEE in 1 week before deciding"
+  },
+  "correct": "B",
+  "explanation": "Heart failure due to valve dysfunction is the strongest indication for early surgery in left-sided endocarditis. Delaying for completion of antibiotics risks death from hemodynamic collapse."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Septic Arthritis: Joint Aspiration & Arthrocentesis",
+  "q": "A 55-year-old woman has a 2-day history of a hot, swollen, painful right knee and fever. There is no trauma. What is the best next step?",
+  "options": {
+   "A": "Arthrocentesis with synovial fluid cell count, Gram stain, culture, and crystals",
+   "B": "Start NSAIDs and reassess in 48 hours",
+   "C": "MRI of the knee before any aspiration",
+   "D": "Plain radiograph of the knee, then antibiotics for 48 hours before aspiration"
+  },
+  "correct": "A",
+  "explanation": "Acute monoarthritis with fever requires prompt arthrocentesis to diagnose septic arthritis. Imaging does not establish the diagnosis, and aspiration should not be delayed by empiric treatment."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Septic Arthritis: Joint Aspiration & Arthrocentesis",
+  "q": "A 68-year-old man has an acutely swollen knee. Synovial fluid shows WBC 48,000/uL and negatively birefringent needle-shaped crystals. What is the best interpretation?",
+  "options": {
+   "A": "Gout is confirmed and infection is excluded",
+   "B": "Septic arthritis is excluded because WBC is below 50,000/uL",
+   "C": "Crystals do not exclude concurrent infection, so Gram stain and culture are still required",
+   "D": "Pseudogout is the diagnosis"
+  },
+  "correct": "C",
+  "explanation": "Gout and septic arthritis can coexist, and crystals do not rule out infection. Negatively birefringent needle crystals indicate monosodium urate, not pseudogout."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Septic Arthritis: Joint Aspiration & Arthrocentesis",
+  "q": "A 22-year-old sexually active woman has migratory polyarthralgia, tenosynovitis of the wrist, and a few vesiculopustular skin lesions on the extremities. Synovial fluid is mildly purulent. What is the most likely causative organism?",
+  "options": {
+   "A": "Staphylococcus aureus",
+   "B": "Neisseria gonorrhoeae",
+   "C": "Streptococcus pyogenes",
+   "D": "Borrelia burgdorferi"
+  },
+  "correct": "B",
+  "explanation": "Disseminated gonococcal infection presents with the arthritis-dermatitis triad (tenosynovitis, migratory polyarthralgia, pustular rash) in sexually active young adults. Synovial cultures are often negative."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Osteomyelitis: Hematogenous vs Contiguous, Imaging & Bone Biopsy",
+  "q": "A 58-year-old man who injects drugs has 3 weeks of fever and back pain, ESR 90 mm/h. Spine radiographs are normal. Which is the best imaging study?",
+  "options": {
+   "A": "MRI of the spine with gadolinium",
+   "B": "Repeat plain radiographs in 6 months",
+   "C": "Technetium bone scan alone",
+   "D": "Ultrasound of the paraspinal tissues"
+  },
+  "correct": "A",
+  "explanation": "MRI is the most sensitive and specific test for vertebral osteomyelitis and shows early marrow and disc changes. Plain films lag by 2 to 3 weeks."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Osteomyelitis: Hematogenous vs Contiguous, Imaging & Bone Biopsy",
+  "q": "A 61-year-old diabetic man has a chronic plantar ulcer that probes to bone. ESR is 110 mm/h. What is the best way to establish the microbiologic diagnosis?",
+  "options": {
+   "A": "Superficial swab of the ulcer base",
+   "B": "Blood cultures only",
+   "C": "Repeat the foot radiograph in 2 days",
+   "D": "Bone biopsy for culture and histology"
+  },
+  "correct": "D",
+  "explanation": "Bone biopsy gives the true pathogens in contiguous osteomyelitis. Superficial swabs often grow colonizers and do not predict bone flora."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Osteomyelitis: Hematogenous vs Contiguous, Imaging & Bone Biopsy",
+  "q": "A 12-year-old boy has foot pain and fever 10 days after stepping on a nail through a rubber-soled sneaker. Which organism is classically associated with this injury?",
+  "options": {
+   "A": "Salmonella enterica",
+   "B": "Neisseria gonorrhoeae",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Streptococcus agalactiae"
+  },
+  "correct": "C",
+  "explanation": "Puncture wounds through athletic shoes classically cause Pseudomonas osteochondritis of the foot. Salmonella is associated with sickle cell disease."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Community-Acquired Pneumonia: CURB-65, Pathogen Selection & Outpatient vs Inpatient",
+  "q": "A 68-year-old man has cough and fever. He is confused, RR is 28/min, BP is 130/80 mm Hg, and BUN is 15 mg/dL. What is his CURB-65 score and the appropriate disposition?",
+  "options": {
+   "A": "Score 2; hospital ward admission",
+   "B": "Score 0; outpatient oral therapy",
+   "C": "Score 2; outpatient therapy with close follow-up",
+   "D": "Score 4; ICU admission"
+  },
+  "correct": "A",
+  "explanation": "Confusion and age 65 or older give 2 points (RR is below 30, BUN not above 19 mg/dL, BP normal). A score of 2 suggests inpatient treatment."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Community-Acquired Pneumonia: CURB-65, Pathogen Selection & Outpatient vs Inpatient",
+  "q": "A healthy 35-year-old woman with no comorbidities or recent antibiotic use has mild community-acquired pneumonia and is treated as an outpatient. Which is the recommended therapy?",
+  "options": {
+   "A": "Levofloxacin",
+   "B": "Amoxicillin 1 g three times daily",
+   "C": "IV ceftriaxone plus azithromycin",
+   "D": "Intravenous vancomycin"
+  },
+  "correct": "B",
+  "explanation": "For healthy outpatients, ATS/IDSA recommends amoxicillin (or doxycycline). Fluoroquinolones are reserved for those with comorbidities because of adverse effects."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Influenza: Oseltamivir Criteria, Resistance & Vaccination",
+  "q": "A 66-year-old man is hospitalized with respiratory distress. Nasopharyngeal PCR is positive for influenza A, and symptoms began 4 days ago. What is the best management?",
+  "options": {
+   "A": "Withhold antiviral therapy because symptoms exceed 48 hours",
+   "B": "Start amantadine",
+   "C": "Start oseltamivir now",
+   "D": "Start inhaled zanamivir"
+  },
+  "correct": "C",
+  "explanation": "Hospitalized patients with influenza should receive oseltamivir regardless of symptom duration. Amantadine is not used because of widespread resistance, and inhaled zanamivir is avoided in severe illness."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Influenza: Oseltamivir Criteria, Resistance & Vaccination",
+  "q": "Which describes the mechanism of oseltamivir?",
+  "options": {
+   "A": "Blocking the M2 ion channel",
+   "B": "Inhibition of the cap-dependent endonuclease",
+   "C": "Inhibition of viral RNA-dependent RNA polymerase by ribavirin-like activity",
+   "D": "Inhibition of viral neuraminidase, preventing release of virions"
+  },
+  "correct": "D",
+  "explanation": "Oseltamivir inhibits neuraminidase; resistance arises with mutations like H275Y. M2 blockers are not used due to resistance, and baloxavir inhibits the endonuclease."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Influenza: Oseltamivir Criteria, Resistance & Vaccination",
+  "q": "An 8-year-old boy developed hives after eating scrambled eggs. He is due for influenza vaccination. What is the best advice?",
+  "options": {
+   "A": "He may receive any age-appropriate influenza vaccine",
+   "B": "Defer vaccination permanently",
+   "C": "Use only an egg-free vaccine",
+   "D": "Perform skin testing before any vaccine"
+  },
+  "correct": "A",
+  "explanation": "Egg allergy is not a contraindication to influenza vaccination. Only a severe allergic reaction to a previous dose or vaccine component is a contraindication."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "COVID-19: Remdesivir, Paxlovid, Dexamethasone & Anticoagulation Criteria",
+  "q": "A 60-year-old man is hospitalized on day 7 of COVID-19 with SpO2 88% on room air and requires 4 L/min nasal cannula. Which therapy has a proven mortality benefit?",
+  "options": {
+   "A": "Dexamethasone 6 mg daily for up to 10 days",
+   "B": "Azithromycin",
+   "C": "Convalescent plasma",
+   "D": "Hydroxychloroquine"
+  },
+  "correct": "A",
+  "explanation": "Dexamethasone reduces mortality in hospitalized COVID-19 patients requiring supplemental oxygen. Azithromycin and hydroxychloroquine have no benefit."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "COVID-19: Remdesivir, Paxlovid, Dexamethasone & Anticoagulation Criteria",
+  "q": "A 70-year-old unvaccinated man with COPD has mild COVID-19, symptom onset 2 days ago. He takes simvastatin, metformin, lisinopril, and levothyroxine. Nirmatrelvir-ritonavir is planned. Which medication should be held?",
+  "options": {
+   "A": "Metformin",
+   "B": "Lisinopril",
+   "C": "Simvastatin",
+   "D": "Levothyroxine"
+  },
+  "correct": "C",
+  "explanation": "Ritonavir strongly inhibits CYP3A4, raising simvastatin levels and risk of rhabdomyolysis. The others have no significant interaction."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "COVID-19: Remdesivir, Paxlovid, Dexamethasone & Anticoagulation Criteria",
+  "q": "A 55-year-old man is hospitalized with COVID-19 requiring 3 L/min oxygen. D-dimer is elevated and he has no bleeding risk. Which is the best anticoagulation strategy?",
+  "options": {
+   "A": "Prophylactic-dose heparin",
+   "B": "Therapeutic-dose heparin",
+   "C": "Aspirin only",
+   "D": "No anticoagulation"
+  },
+  "correct": "B",
+  "explanation": "In non-ICU hospitalized patients with elevated D-dimer and low bleeding risk, therapeutic heparin improved outcomes. In critically ill patients, prophylactic dosing is preferred."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Meningitis: LP Interpretation, Empiric Coverage & Dexamethasone",
+  "q": "A 30-year-old man has fever, headache, and neck stiffness. Which CSF profile is most consistent with bacterial meningitis?",
+  "options": {
+   "A": "WBC 1800/uL (90% neutrophils), glucose 25 mg/dL, protein 250 mg/dL",
+   "B": "WBC 150/uL (lymphocytes), glucose 60 mg/dL, protein 60 mg/dL",
+   "C": "WBC 80/uL (lymphocytes), glucose normal, protein 40 mg/dL",
+   "D": "WBC 3/uL, glucose 65 mg/dL, protein 30 mg/dL"
+  },
+  "correct": "A",
+  "explanation": "Bacterial meningitis shows neutrophilic pleocytosis, low glucose, and high protein. The lymphocytic profile with normal glucose suggests viral meningitis."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Meningitis: LP Interpretation, Empiric Coverage & Dexamethasone",
+  "q": "A 68-year-old man presents with fever, confusion, and neck stiffness. LP is performed. Which empiric regimen is best?",
+  "options": {
+   "A": "Ceftriaxone alone",
+   "B": "Vancomycin and ceftriaxone without dexamethasone",
+   "C": "Vancomycin, ceftriaxone, ampicillin, and dexamethasone",
+   "D": "Gentamicin and clindamycin"
+  },
+  "correct": "C",
+  "explanation": "Adults over 50 need Listeria coverage with ampicillin in addition to vancomycin and a third-generation cephalosporin. Dexamethasone given with or before the first antibiotic dose reduces mortality in pneumococcal disease."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Encephalitis: HSV (Temporal Lobe) PCR & Acyclovir",
+  "q": "A 40-year-old man has fever, personality change, and a seizure. MRI shows temporal lobe hyperintensity. CSF shows lymphocytic pleocytosis with red blood cells. What is the best confirmatory test?",
+  "options": {
+   "A": "CSF bacterial culture",
+   "B": "CSF HSV PCR",
+   "C": "Serum HSV IgM",
+   "D": "EEG"
+  },
+  "correct": "B",
+  "explanation": "CSF PCR for HSV is the diagnostic test of choice with high sensitivity and specificity. Serum serology and EEG are nonspecific."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Encephalitis: HSV (Temporal Lobe) PCR & Acyclovir",
+  "q": "A patient with HSV encephalitis is treated with high-dose IV acyclovir. Aggressive IV hydration is given to prevent which adverse effect?",
+  "options": {
+   "A": "Hemorrhagic cystitis",
+   "B": "Pancytopenia",
+   "C": "Ototoxicity",
+   "D": "Crystal nephropathy"
+  },
+  "correct": "D",
+  "explanation": "Acyclovir precipitates in renal tubules, causing crystalline nephropathy, so hydration is needed. Pancytopenia is a ganciclovir effect."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, LGV & PID",
+  "q": "A 25-year-old man has a painless, indurated genital ulcer. RPR is positive at 1:16 and FTA-ABS is positive. What is the treatment?",
+  "options": {
+   "A": "Benzathine penicillin G 2.4 million units IM once",
+   "B": "Doxycycline for 7 days",
+   "C": "Ceftriaxone 500 mg IM once",
+   "D": "Azithromycin 1 g orally once"
+  },
+  "correct": "A",
+  "explanation": "Primary syphilis is treated with a single IM dose of benzathine penicillin G. Azithromycin is not recommended due to resistance."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, LGV & PID",
+  "q": "A 24-year-old man has purulent urethral discharge with Gram-negative intracellular diplococci on Gram stain. Chlamydia testing is pending. What is the best treatment?",
+  "options": {
+   "A": "Ciprofloxacin 500 mg orally once",
+   "B": "Azithromycin 1 g orally alone",
+   "C": "Penicillin G IM",
+   "D": "Ceftriaxone 500 mg IM plus doxycycline 100 mg twice daily for 7 days"
+  },
+  "correct": "D",
+  "explanation": "CDC recommends ceftriaxone 500 mg IM for gonorrhea, with doxycycline if chlamydia is not excluded. Fluoroquinolones are no longer used due to resistance."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, LGV & PID",
+  "q": "A 28-year-old man who has sex with men has proctitis and painful, matted inguinal lymphadenopathy with a groove sign. What is the most likely causative organism?",
+  "options": {
+   "A": "Chlamydia trachomatis serovars L1 to L3",
+   "B": "Haemophilus ducreyi",
+   "C": "Klebsiella granulomatis",
+   "D": "Herpes simplex virus type 2"
+  },
+  "correct": "A",
+  "explanation": "Lymphogranuloma venereum is caused by C. trachomatis L1-L3 and is treated with doxycycline for 21 days. H. ducreyi causes painful chancroid."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Herpes Genitalis: Primary vs Recurrent & Suppressive Therapy",
+  "q": "A 22-year-old woman has fever, dysuria, bilateral painful genital vesicles, and tender inguinal adenopathy lasting 2 weeks, the first such episode. Which feature best distinguishes primary from recurrent genital herpes?",
+  "options": {
+   "A": "Systemic symptoms with bilateral, longer-lasting lesions",
+   "B": "Prodromal tingling at the same site",
+   "C": "A few unilateral lesions healing in a week",
+   "D": "Lesions triggered by sun exposure"
+  },
+  "correct": "A",
+  "explanation": "Primary infection causes systemic symptoms, bilateral lesions, and prolonged healing (2 to 3 weeks). Recurrences are milder, localized, and often preceded by a prodrome."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Herpes Genitalis: Primary vs Recurrent & Suppressive Therapy",
+  "q": "What is the most sensitive test to confirm genital herpes from an unroofed vesicle?",
+  "options": {
+   "A": "Tzanck smear",
+   "B": "HSV PCR of the lesion swab",
+   "C": "Serum HSV IgM",
+   "D": "Dark-field microscopy"
+  },
+  "correct": "B",
+  "explanation": "PCR from the lesion is the most sensitive diagnostic test. Tzanck smear is insensitive and nonspecific, and IgM serology is unreliable."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Herpes Genitalis: Primary vs Recurrent & Suppressive Therapy",
+  "q": "A 30-year-old woman has 7 symptomatic genital herpes recurrences in the last year. What is the most appropriate management?",
+  "options": {
+   "A": "Episodic acyclovir only at prodrome",
+   "B": "Topical acyclovir cream",
+   "C": "Daily suppressive valacyclovir",
+   "D": "HSV vaccination"
+  },
+  "correct": "C",
+  "explanation": "Frequent recurrences (6 or more per year) are an indication for daily suppressive therapy, which reduces recurrences by 70 to 80%. No HSV vaccine is available, and topical therapy is ineffective."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HPV: Genital Warts, Cervical Cancer Prevention & Vaccination",
+  "q": "A 24-year-old woman has soft, cauliflower-like vulvar lesions. Which HPV types are most commonly responsible?",
+  "options": {
+   "A": "6 and 11",
+   "B": "16 and 18",
+   "C": "31 and 33",
+   "D": "1 and 2"
+  },
+  "correct": "A",
+  "explanation": "Condylomata acuminata are caused by low-risk HPV types 6 and 11. Types 16 and 18 are high risk for cervical cancer."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HPV: Genital Warts, Cervical Cancer Prevention & Vaccination",
+  "q": "A 32-year-old woman has normal cytology and a negative HPV test on co-testing. When should she next be screened?",
+  "options": {
+   "A": "In 5 years",
+   "B": "In 1 year",
+   "C": "In 3 years",
+   "D": "In 10 years"
+  },
+  "correct": "A",
+  "explanation": "Women 30 to 65 with negative co-testing can be rescreened in 5 years. Cytology alone is repeated every 3 years."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "HPV: Genital Warts, Cervical Cancer Prevention & Vaccination",
+  "q": "A 16-year-old girl has never received an HPV vaccine. How many doses does she need?",
+  "options": {
+   "A": "One dose",
+   "B": "Three doses",
+   "C": "Two doses",
+   "D": "Four doses"
+  },
+  "correct": "B",
+  "explanation": "Vaccine series started at age 15 or older requires 3 doses at 0, 1 to 2, and 6 months. Those starting before 15 need 2 doses."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Urinary Tract Infections: Uncomplicated, Complicated & Catheter-Associated",
+  "q": "A 26-year-old nonpregnant woman has dysuria and frequency for 2 days without fever or flank pain. Which is a first-line therapy?",
+  "options": {
+   "A": "Nitrofurantoin for 5 days",
+   "B": "Ciprofloxacin for 14 days",
+   "C": "Amoxicillin for 3 days",
+   "D": "IV ceftriaxone for 10 days"
+  },
+  "correct": "A",
+  "explanation": "Nitrofurantoin, TMP-SMX, or fosfomycin are first-line for uncomplicated cystitis. Fluoroquinolones are reserved because of adverse effects, and amoxicillin has high resistance."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Urinary Tract Infections: Uncomplicated, Complicated & Catheter-Associated",
+  "q": "A 24-year-old woman at 10 weeks of gestation has no urinary symptoms. Urine culture grows more than 100,000 CFU/mL of E. coli. What is the best management?",
+  "options": {
+   "A": "No treatment because she is asymptomatic",
+   "B": "Treat only if she develops symptoms",
+   "C": "Treat with a 5 to 7 day course of an appropriate antibiotic",
+   "D": "Repeat culture after delivery"
+  },
+  "correct": "C",
+  "explanation": "Asymptomatic bacteriuria in pregnancy should be treated to prevent pyelonephritis and preterm labor. Screening is routine at the first prenatal visit."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Urinary Tract Infections: Uncomplicated, Complicated & Catheter-Associated",
+  "q": "A 78-year-old man with an indwelling urinary catheter for 3 weeks develops fever and suprapubic pain. What is the best management step?",
+  "options": {
+   "A": "Obtain culture from the existing catheter bag",
+   "B": "Irrigate the bladder with antibiotics",
+   "C": "Start antibiotics only and keep the catheter",
+   "D": "Replace the catheter, obtain culture from the new catheter, and start antibiotics"
+  },
+  "correct": "D",
+  "explanation": "For CAUTI with a catheter in place over 2 weeks, replace the catheter and culture from the new one to avoid biofilm contamination. Samples from the collection bag are unreliable."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Intra-Abdominal Infections: Peritonitis, Liver Abscess & Empiric Coverage",
+  "q": "A 55-year-old man with cirrhosis has ascites, fever, and abdominal pain. Paracentesis shows 600 neutrophils/uL. Besides ceftriaxone, which additional therapy reduces renal failure and mortality?",
+  "options": {
+   "A": "IV albumin",
+   "B": "Fluid restriction",
+   "C": "Large-volume diuresis",
+   "D": "Prophylactic vancomycin"
+  },
+  "correct": "A",
+  "explanation": "IV albumin given with antibiotics reduces hepatorenal syndrome and mortality in SBP. Diuretics worsen renal function."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Intra-Abdominal Infections: Peritonitis, Liver Abscess & Empiric Coverage",
+  "q": "A 35-year-old man has fever and RUQ pain. CT shows a single right-lobe liver abscess, and serology for Entamoeba histolytica is positive. What is the treatment?",
+  "options": {
+   "A": "Ceftriaxone alone",
+   "B": "Metronidazole followed by a luminal agent",
+   "C": "Albendazole",
+   "D": "Praziquantel"
+  },
+  "correct": "B",
+  "explanation": "Amebic liver abscess responds to metronidazole, followed by paromomycin to eradicate intestinal cysts. Albendazole and praziquantel treat helminths."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Intra-Abdominal Infections: Peritonitis, Liver Abscess & Empiric Coverage",
+  "q": "A 60-year-old man has perforated diverticulitis with purulent peritonitis. Which empiric regimen provides adequate coverage?",
+  "options": {
+   "A": "Ceftriaxone plus metronidazole",
+   "B": "Ceftriaxone alone",
+   "C": "Gentamicin alone",
+   "D": "Vancomycin alone"
+  },
+  "correct": "A",
+  "explanation": "Secondary peritonitis requires coverage of enteric Gram-negatives and anaerobes such as B. fragilis. Ceftriaxone alone lacks anaerobic activity."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Skin & Soft Tissue Infections: Cellulitis, Abscess, Necrotizing Fasciitis",
+  "q": "A 30-year-old man has a 4 cm fluctuant forearm abscess without fever or systemic signs. What is the most important treatment?",
+  "options": {
+   "A": "Incision and drainage",
+   "B": "Oral cephalexin alone",
+   "C": "IV vancomycin alone",
+   "D": "Warm compresses only"
+  },
+  "correct": "A",
+  "explanation": "Incision and drainage is the primary treatment for a simple abscess. Antibiotics are added only for systemic signs or other risk factors."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Skin & Soft Tissue Infections: Cellulitis, Abscess, Necrotizing Fasciitis",
+  "q": "A 50-year-old diabetic man has severe thigh pain out of proportion to exam, bullae, crepitus, and hypotension. What is the best next step?",
+  "options": {
+   "A": "Emergent surgical exploration and debridement with broad-spectrum antibiotics",
+   "B": "MRI before any intervention",
+   "C": "Oral antibiotics and outpatient follow-up",
+   "D": "Hyperbaric oxygen as sole therapy"
+  },
+  "correct": "A",
+  "explanation": "Necrotizing fasciitis is a surgical emergency, and delay increases mortality. Broad antibiotics (vancomycin, piperacillin-tazobactam, clindamycin) should accompany surgery."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Skin & Soft Tissue Infections: Cellulitis, Abscess, Necrotizing Fasciitis",
+  "q": "A 55-year-old woman has a warm, erythematous, tender lower leg with no purulence or drainage and is afebrile. What is the best oral therapy?",
+  "options": {
+   "A": "Cephalexin",
+   "B": "TMP-SMX alone",
+   "C": "IV vancomycin",
+   "D": "Metronidazole"
+  },
+  "correct": "A",
+  "explanation": "Nonpurulent cellulitis is mainly caused by streptococci, so a beta-lactam is first-line. TMP-SMX alone has unreliable streptococcal coverage."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Tick-Borne Diseases: Lyme, RMSF, Ehrlichiosis & Anaplasmosis",
+  "q": "A 35-year-old man from Connecticut has an expanding 8 cm annular rash with central clearing after a tick bite. Which is the best management?",
+  "options": {
+   "A": "Doxycycline for 10 days without serologic testing",
+   "B": "Wait for serology before treatment",
+   "C": "IV ceftriaxone for 28 days",
+   "D": "No treatment, as the rash is self-limited"
+  },
+  "correct": "A",
+  "explanation": "Erythema migrans is diagnosed clinically and treated with doxycycline. Serology is often negative early."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Tick-Borne Diseases: Lyme, RMSF, Ehrlichiosis & Anaplasmosis",
+  "q": "A 10-year-old boy has fever, headache, and a petechial rash beginning on the wrists and ankles and spreading centrally. Labs show hyponatremia and thrombocytopenia. What is the next step?",
+  "options": {
+   "A": "Start doxycycline immediately",
+   "B": "Wait for serologic confirmation",
+   "C": "Start ceftriaxone",
+   "D": "Start azithromycin only"
+  },
+  "correct": "A",
+  "explanation": "Rocky Mountain spotted fever carries high mortality if untreated, so empiric doxycycline is given regardless of age. Serology is positive only after 7 to 10 days."
+ },
+ {
+  "specialty": "Infectious Diseases",
+  "topic": "Tick-Borne Diseases: Lyme, RMSF, Ehrlichiosis & Anaplasmosis",
+  "q": "A 50-year-old man in the upper Midwest has fever, leukopenia, and elevated LFTs after a tick bite. Smear shows morulae within neutrophils. What is the organism?",
+  "options": {
+   "A": "Anaplasma phagocytophilum",
+   "B": "Ehrlichia chaffeensis",
+   "C": "Babesia microti",
+   "D": "Rickettsia rickettsii"
+  },
+  "correct": "A",
+  "explanation": "Morulae in granulocytes indicate Anaplasma transmitted by Ixodes ticks. Ehrlichia chaffeensis forms morulae in monocytes."
+ }
+]

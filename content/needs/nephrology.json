@@ -1,0 +1,225 @@
+{
+"specialty": "Nephrology",
+"topics": [
+{
+"topic": "GFR Calculation: CKD-EPI & MDRD Formulas",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinalysis Interpretation: Casts, Protein, Hematuria & Microscopy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "AKI: KDIGO Classification & Pre-renal, Intrinsic, Post-renal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "AKI: ATN Pathophysiology, Muddy Brown Casts & Recovery",
+"have": 0,
+"need": 3
+},
+{
+"topic": "AKI: Contrast-Induced Nephropathy Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CKD: KDIGO Staging (GFR & Albuminuria), Complications & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CKD-MBD: Calcium, Phosphorus, PTH Dysregulation & Renal Osteodystrophy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypertension in CKD: RAAS Blockade & Blood Pressure Targets",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Nephropathy: Microalbuminuria, GFR Decline & SGLT2 Inhibitors",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Nephrotic Syndrome: Edema, Hypoalbuminemia, Proteinuria & Hyperlipidemia",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Minimal Change Disease: Steroid Response & Relapse",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Focal Segmental Glomerulosclerosis (FSGS): Primary vs Secondary",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Membranous Nephropathy: PLA2R Antibody & Rituximab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Membranoproliferative GN: Type I, II & III",
+"have": 0,
+"need": 3
+},
+{
+"topic": "IgA Nephropathy: Macroscopic Hematuria after URI & Oxford Classification",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Henoch-Schönlein Purpura Nephritis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Post-Streptococcal GN: Hump-Shaped Deposits & Full-House IF in Lupus Nephritis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lupus Nephritis: ISN/RPS Class I–VI & Hydroxychloroquine",
+"have": 2,
+"need": 1
+},
+{
+"topic": "ANCA-Associated Vasculitis: GPA, MPA & EGPA — Pauci-Immune GN",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anti-GBM Disease (Goodpasture): Linear IgG & Pulmonary Hemorrhage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rapidly Progressive GN (RPGN): Crescentic GN Pattern",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tubulointerstitial Nephritis: Drug-Induced & Sarcoid",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polycystic Kidney Disease: ADPKD (PKD1/PKD2) & Tolvaptan",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renovascular Hypertension: Renal Artery Stenosis & Fibromuscular Dysplasia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thrombotic Microangiopathy: TTP, HUS & aHUS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rhabdomyolysis: Pigmented Casts & Aggressive Hydration",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyponatremia: Hypovolemic, Euvolemic (SIADH) & Hypervolemic Causes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypernatremia: Free Water Deficit & Correction Rate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypokalemia: ECG Changes & Causes (GI, Renal, Redistribution)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperkalemia: ECG Changes, Kayexalate, Patiromer & Emergency Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypocalcemia: Hypoparathyroidism, Vitamin D Deficiency & Trousseau Sign",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypercalcemia: Malignancy vs Hyperparathyroidism & Bisphosphonates",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acid-Base: Anion Gap & Non-Anion Gap Metabolic Acidosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Metabolic Alkalosis: Saline-Responsive vs Saline-Resistant",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Respiratory Acidosis & Alkalosis: Primary & Compensatory Changes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Calculi: Types (Calcium Oxalate, Uric Acid, Struvite, Cystine), Imaging & Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Cell Carcinoma: Clear Cell, VHL Mutation & Targeted Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bladder Cancer: Transitional Cell, Grading & TURBT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemodialysis: Adequacy (Kt/V), Vascular Access & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peritoneal Dialysis: CAPD vs APD, Peritonitis Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Continuous Renal Replacement Therapy (CRRT): CVVHD vs CVVHDF",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Kidney Transplantation: UNOS Criteria, HLA Matching & Rejection Types",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunosuppression Post-Transplant: Calcineurin Inhibitors & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Dosing Adjustments in Renal Impairment",
+"have": 0,
+"need": 3
+}
+]
+}

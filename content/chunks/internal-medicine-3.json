@@ -1,0 +1,85 @@
+{
+"specialty": "Internal Medicine",
+"topics": [
+{
+"topic": "Gout: Acute Attacks & Urate-Lowering Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obesity: BMI Classification & Management Approach",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Metabolic Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Depression: PHQ-9 Screening & Antidepressant Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Generalized Anxiety Disorder: GAD-7 & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Insomnia: Evaluation & Cognitive Behavioral Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Atopic Dermatitis: Diagnosis & Topical Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Seasonal Allergic Rhinitis: Antihistamines & Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Conjunctivitis: Bacterial, Viral & Allergic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Prostatic Hyperplasia: Diagnosis & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Erectile Dysfunction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Kidney Disease: Staging & Risk Factors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Smoking Cessation: NRT, Varenicline & Counseling",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Adult Immunization Schedule",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Preventive Care & Cancer Screening Guidelines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alcohol Use Disorder: AUDIT Screening & Brief Intervention",
+"have": 0,
+"need": 3
+}
+]
+}

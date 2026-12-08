@@ -1,0 +1,2573 @@
+{
+ "specialty": "Neurology",
+ "questions": [
+  {
+   "id": "q_17d8e863",
+   "topics": [],
+   "q": "A 67-year-old woman develops sudden severe headache described as 'the worst headache of my life'. She has no focal deficits. CT head is normal. What is the next step?",
+   "options": {
+    "A": "MRI brain with contrast",
+    "B": "Lumbar puncture",
+    "C": "Observation and analgesia",
+    "D": "Cerebral angiography"
+   },
+   "correct": "B",
+   "explanation": "Thunderclap headache with normal CT: CT misses ~2% of subarachnoid haemorrhages. LP should be performed at least 6 hours after headache onset to look for xanthochromia (yellow CSF from Hb breakdown) — more specific than RBCs for SAH."
+  },
+  {
+   "id": "q_39583296",
+   "topics": [
+    "Parkinson's Disease: Bradykinesia, Rigidity, Tremor, Postural Instability & Levodopa"
+   ],
+   "q": "A 75-year-old man presents with a 6-month history of resting tremor, cogwheel rigidity, bradykinesia, and postural instability. Which finding would suggest a diagnosis other than idiopathic Parkinson's disease?",
+   "options": {
+    "A": "Resting tremor",
+    "B": "Asymmetric onset",
+    "C": "Early falls and dementia",
+    "D": "Response to levodopa"
+   },
+   "correct": "C",
+   "explanation": "Early falls + early dementia suggests atypical Parkinsonism (MSA, PSP, LBD). Idiopathic PD typically: asymmetric onset, resting tremor, excellent levodopa response, slow progression. Early falls (PSP), autonomic failure (MSA), or hallucinations (LBD) are red flags against IPD.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_6ba02dac",
+   "topics": [],
+   "q": "A 25-year-old woman presents with sudden unilateral visual loss, described as 'a curtain coming down'. Fundoscopy shows a cherry-red spot at the macula with surrounding pallor. What is the diagnosis?",
+   "options": {
+    "A": "Central retinal vein occlusion",
+    "B": "Central retinal artery occlusion",
+    "C": "Retinal detachment",
+    "D": "Acute angle-closure glaucoma"
+   },
+   "correct": "B",
+   "explanation": "CRAO: sudden painless monocular visual loss. Cherry-red spot: the fovea retains its blood supply from the choroid while the surrounding retina becomes pale/oedematous from ischaemia. Emergency: eye massage, IOP reduction, thrombolysis (controversial). Embolic cause common."
+  },
+  {
+   "id": "q_d3fcf5f8",
+   "topics": [
+    "Normal Pressure Hydrocephalus: Wet, Wobbly & Wacky Triad",
+    "Lumbar Puncture: Indications, Technique & CSF Analysis"
+   ],
+   "q": "A 65-year-old man presents with progressive difficulty walking, urinary incontinence, and cognitive decline over 6 months. MRI brain shows hydrocephalus with enlarged ventricles disproportionate to sulcal atrophy. Lumbar puncture removes 50mL CSF and his gait temporarily improves. Diagnosis?",
+   "options": {
+    "A": "Alzheimer's dementia",
+    "B": "Normal pressure hydrocephalus",
+    "C": "Multi-infarct dementia",
+    "D": "Subdural haematoma"
+   },
+   "correct": "B",
+   "explanation": "Normal pressure hydrocephalus: Hakim's triad — wet (incontinence), wobbly (gait apraxia), and wacky (cognitive decline). MRI: hydrocephalus out of proportion to atrophy. Temporary gait improvement after large-volume LP confirms likely benefit from VP shunt. Different from Alzheimer's: gait and incontinence early.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_415263be",
+   "topics": [],
+   "q": "A 28-year-old woman has relapsing visual loss, limb weakness, sensory disturbance × 3 years. MRI: periventricular white matter lesions. CSF: oligoclonal bands. First-line disease-modifying therapy?",
+   "options": {
+    "A": "Natalizumab",
+    "B": "Interferon-beta or glatiramer acetate",
+    "C": "Alemtuzumab",
+    "D": "IV methylprednisolone"
+   },
+   "correct": "B",
+   "explanation": "RRMS: IFN-beta or glatiramer acetate are first-line (30-40% relapse reduction). High-efficacy agents (natalizumab, alemtuzumab) reserved for aggressive disease. Methylprednisolone treats relapses but doesn't modify disease."
+  },
+  {
+   "id": "q_0c594589",
+   "topics": [],
+   "q": "A 65-year-old has sudden severe vertigo, ipsilateral Horner's, ipsilateral facial sensory loss, contralateral limb sensory loss, dysphagia. Lesion location?",
+   "options": {
+    "A": "Left cerebellum",
+    "B": "Lateral medulla — Wallenberg syndrome",
+    "C": "Right pons",
+    "D": "Left internal capsule"
+   },
+   "correct": "B",
+   "explanation": "Wallenberg (lateral medullary) syndrome: PICA occlusion. Crossed sensory = ipsilateral face, contralateral body. Ipsilateral Horner's, dysphagia, dysarthria, nystagmus, ipsilateral cerebellar signs. Classic crossed deficits = brainstem lesion."
+  },
+  {
+   "id": "q_450d76d8",
+   "topics": [],
+   "q": "A 65-year-old woman wakes with right arm weakness and aphasia. Symptoms resolve completely in 40 minutes. MRI brain: no acute infarct. ABCD2 score is 6. Diagnosis and immediate management?",
+   "options": {
+    "A": "TIA — aspirin + dipyridamole, urgent neurology assessment within 24h",
+    "B": "Migraine with aura — sumatriptan",
+    "C": "Partial seizure — anticonvulsant",
+    "D": "Functional neurological disorder"
+   },
+   "correct": "A",
+   "explanation": "TIA: focal neurological symptoms from vascular cause resolving within 24h (by ABCD2 criteria). ABCD2 ≥4 = high short-term stroke risk (up to 8% at 2 days). Immediate management (NICE NG128): aspirin 300 mg immediately → dual antiplatelet (aspirin + clopidogrel or aspirin + dipyridamole), urgent specialist assessment within 24h, brain/vascular imaging, carotid Doppler if anterior circulation TIA."
+  },
+  {
+   "id": "q_acc4cfb1",
+   "topics": [],
+   "q": "A 40-year-old woman has relapsing-remitting visual loss, limb weakness, and paraesthesiae occurring at different times and locations. MRI shows periventricular white matter lesions (Dawson fingers). CSF: oligoclonal bands. Diagnosis?",
+   "options": {
+    "A": "CNS vasculitis",
+    "B": "Multiple sclerosis (MS)",
+    "C": "Neuromyelitis optica spectrum disorder (NMOSD)",
+    "D": "Progressive multifocal leukoencephalopathy"
+   },
+   "correct": "B",
+   "explanation": "MS: demyelinating disease, dissemination in time and space (McDonald criteria). MRI: Dawson fingers (periventricular lesions perpendicular to corpus callosum), juxtacortical, infratentorial. CSF: oligoclonal bands (IgG) in 95%. Treatment: acute relapse — IV methylprednisolone. Disease-modifying therapy (DMT): natalizumab, ocrelizumab, alemtuzumab, fingolimod, dimethyl fumarate, interferon-beta, glatiramer acetate."
+  },
+  {
+   "id": "q_b4b43f87",
+   "topics": [
+    "Parkinson's Disease: Bradykinesia, Rigidity, Tremor, Postural Instability & Levodopa"
+   ],
+   "q": "A 70-year-old man has a 3-year history of resting pill-rolling tremor (right hand), bradykinesia, and rigidity. He stoops and has a festinant gait. Diagnosis and the pathological finding at autopsy?",
+   "options": {
+    "A": "Essential tremor — absence of specific pathology",
+    "B": "Parkinson's disease — Lewy bodies (alpha-synuclein aggregates) in substantia nigra pars compacta dopaminergic neurons",
+    "C": "Huntington's disease — caudate nucleus degeneration",
+    "D": "Corticobasal syndrome — tau deposits"
+   },
+   "correct": "B",
+   "explanation": "Parkinson's disease: dopaminergic neuron loss in SNpc + Lewy bodies (intraneuronal aggregates of misfolded alpha-synuclein). TRAP: Tremor (resting, 4-6 Hz, pill-rolling), Rigidity (cogwheel/lead pipe), Akinesia/bradykinesia, Postural instability. Treatment: levodopa + carbidopa (gold standard), MAO-B inhibitors (selegiline, rasagiline), dopamine agonists (pramipexole, ropinirole).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_521fc7ae",
+   "topics": [
+    "Lumbar Puncture: Indications, Technique & CSF Analysis"
+   ],
+   "q": "A 25-year-old woman has a severe headache ('worst of her life'), vomiting, and photophobia. CT head is normal. Lumbar puncture (performed 14 hours after headache onset) shows xanthochromic CSF. Diagnosis?",
+   "options": {
+    "A": "Bacterial meningitis",
+    "B": "Subarachnoid haemorrhage (SAH)",
+    "C": "Benign intracranial hypertension",
+    "D": "Migraine"
+   },
+   "correct": "B",
+   "explanation": "SAH: sudden severe headache (thunderclap), xanthochromia (yellow CSF due to oxyhaemoglobin/bilirubin from haemolysis) on LP ≥12h after onset. CT is 98% sensitive in first 6h but sensitivity declines after 24h — LP is essential if CT negative. Most common cause: ruptured berry (saccular) aneurysm. Management: CT angiography to identify aneurysm → coiling (endovascular) or surgical clipping. IV nimodipine (prevents vasospasm).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_19eb14bc",
+   "topics": [],
+   "q": "A 55-year-old man develops weakness starting in his lower limbs ascending to his arms and respiratory muscles over 2 weeks, preceded by Campylobacter jejuni gastroenteritis 3 weeks ago. CSF: albuminocytological dissociation (elevated protein, normal WCC). Diagnosis?",
+   "options": {
+    "A": "Multiple sclerosis",
+    "B": "Guillain-Barré syndrome (GBS) — acute inflammatory demyelinating polyneuropathy (AIDP)",
+    "C": "Botulism",
+    "D": "Myasthenia gravis"
+   },
+   "correct": "B",
+   "explanation": "GBS: acute immune-mediated polyneuropathy. Ascending flaccid paralysis, areflexia, autonomic dysfunction. CSF: albuminocytological dissociation (high protein, normal cells) in 90% by week 2. Anti-ganglioside antibodies (anti-GQ1b in Miller Fisher). Treatment: IVIg 2g/kg or plasmapheresis (equivalent). Monitor FVC — intubate if FVC <1.5L or falling rapidly. Most recover; 5-10% have residual disability."
+  },
+  {
+   "id": "q_063eb7bd",
+   "topics": [
+    "Myasthenia Gravis: AChR Antibodies, Edrophonium Test & Thymectomy"
+   ],
+   "q": "A 45-year-old woman has intermittent diplopia and ptosis, worse in the evening, that improve after rest. Ice pack test is positive. Anti-AChR antibodies are elevated. Diagnosis and treatment?",
+   "options": {
+    "A": "Horner syndrome — workup for apical lung tumour",
+    "B": "Myasthenia gravis — pyridostigmine + immunosuppression (prednisolone + azathioprine)",
+    "C": "MS — DMT",
+    "D": "Lambert-Eaton syndrome — 3,4-DAP"
+   },
+   "correct": "B",
+   "explanation": "Myasthenia gravis: anti-AChR antibodies (85% generalised MG) → reduced ACh binding → fatigable weakness. Worse with exertion/evening, better after rest. Ocular MG (50% initially). Treatment: pyridostigmine (anticholinesterase, symptomatic), steroids, azathioprine. Thymectomy if thymoma or generalised MG <60 years. Myasthenic crisis: intubation + IVIg/plasmapheresis. Ice pack test: cold slows AChE → improves ptosis temporarily.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_c5c7bc1d",
+   "topics": [
+    "Cluster Headache: Suicidal Headache, O2 & Verapamil Prophylaxis"
+   ],
+   "q": "A 30-year-old woman has severe unilateral periorbital pain with ipsilateral lacrimation, conjunctival injection, nasal congestion, and partial ptosis lasting 45 minutes, occurring daily for 3 weeks. Diagnosis?",
+   "options": {
+    "A": "Migraine with aura",
+    "B": "Cluster headache",
+    "C": "Tension headache",
+    "D": "Trigeminal neuralgia"
+   },
+   "correct": "B",
+   "explanation": "Cluster headache: unilateral severe orbital/periorbital pain, autonomic features (lacrimation, rhinorrhoea, Horner syndrome, conjunctival injection), attacks 15-180 min, 1-8/day in clusters of weeks to months. Predominantly male, nocturnal. Acute treatment: 100% oxygen (15 L/min × 15 min) + subcutaneous sumatriptan. Prevention: verapamil (first-line), short courses of prednisolone, lithium, topiramate.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ffe89e33",
+   "topics": [
+    "Alzheimer's Disease: Amyloid Cascade, Biomarkers & Cholinesterase Inhibitors"
+   ],
+   "q": "A 70-year-old woman has had worsening memory for 2 years, difficulty with language, and visuospatial problems. MMSE is 18/30. MRI shows hippocampal and parietal atrophy. CSF: reduced Aβ42, elevated tau and phospho-tau. Diagnosis?",
+   "options": {
+    "A": "Vascular dementia — aspirin + risk factor control",
+    "B": "Alzheimer's disease — acetylcholinesterase inhibitor (donepezil, rivastigmine, galantamine) for moderate disease",
+    "C": "Lewy body dementia — avoidance of antipsychotics",
+    "D": "FTD — SSRI for behavioural symptoms"
+   },
+   "correct": "B",
+   "explanation": "Alzheimer's disease: most common dementia. Biomarkers: reduced CSF Aβ42 (deposits in plaques), elevated total/phospho-tau (neurofibrillary tangles). Amyloid PET confirms. Treatment: AChE inhibitors (donepezil, rivastigmine, galantamine) for mild-moderate; memantine (NMDA antagonist) for moderate-severe or AChE inhibitor intolerance. Lecanemab/donanemab (anti-amyloid mAbs) now approved for early AD.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_f9756a04",
+   "topics": [
+    "Amyotrophic Lateral Sclerosis (ALS): UMN + LMN Signs & Riluzole"
+   ],
+   "q": "A 50-year-old man has mixed upper and lower motor neuron signs across multiple regions without any sensory involvement. Diagnosis?",
+   "options": {
+    "A": "Multiple sclerosis",
+    "B": "Amyotrophic lateral sclerosis (ALS/MND) — combined UMN and LMN degeneration without sensory involvement. Riluzole provides modest survival benefit",
+    "C": "Cervical myelopathy",
+    "D": "Syringomyelia"
+   },
+   "correct": "B",
+   "explanation": "ALS/MND: degeneration of both UMN (brisk reflexes, spasticity, Babinski) and LMN (wasting, fasciculations) in multiple regions WITHOUT sensory involvement. Progressive, fatal (median survival 3-5 years). Riluzole (NMDA antagonist) provides ~3 months survival benefit.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_c02132bb",
+   "topics": [],
+   "q": "A 30-year-old woman has a thunderclap headache and a CN III palsy with a fixed dilated pupil and eye deviated down and out. Most likely cause?",
+   "options": {
+    "A": "Diabetic third nerve palsy (pupil-sparing)",
+    "B": "Posterior communicating artery aneurysm compressing the external pupillomotor fibres of CN III — surgical emergency requiring CT angiography",
+    "C": "Myasthenia gravis",
+    "D": "Cavernous sinus thrombosis"
+   },
+   "correct": "B",
+   "explanation": "CN III palsy with pupil involvement: pupillomotor fibres run on the outside of CN III and are compressed first by external pressure (aneurysm). PComm aneurysm: thunderclap headache + fixed dilated pupil = sentinel bleed → emergency CTA."
+  },
+  {
+   "id": "q_02773882",
+   "topics": [
+    "Neurological Examination: Mental Status, Cranial Nerves, Motor, Sensory, Reflexes",
+    "Trigeminal Neuralgia: Lancinating Pain & Carbamazepine"
+   ],
+   "q": "A 45-year-old woman has electric-shock-like facial pain in V2/V3 lasting seconds, triggered by eating or touching the cheek. Neurological examination is normal. Diagnosis?",
+   "options": {
+    "A": "Cluster headache — verapamil prophylaxis",
+    "B": "Trigeminal neuralgia — carbamazepine first-line (80% initial response); microvascular decompression if drug-resistant",
+    "C": "Postherpetic neuralgia — gabapentin",
+    "D": "Atypical facial pain — amitriptyline"
+   },
+   "correct": "B",
+   "explanation": "Trigeminal neuralgia: unilateral lancinating pain in V2/V3, triggered by light touch or eating, normal neurological exam. Most common cause: microvascular compression of CN V. Carbamazepine 200-400 mg BD is first-line. MVD for drug-resistant cases.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ed0a69cf",
+   "topics": [],
+   "q": "A 65-year-old man has left arm and leg weakness, left hemineglect, and conjugate eye deviation to the right. Which vessel territory is affected?",
+   "options": {
+    "A": "Left anterior cerebral artery",
+    "B": "Right middle cerebral artery — contralateral hemiplegia (arm greater than leg), hemineglect, gaze deviation towards the lesion",
+    "C": "Right posterior cerebral artery",
+    "D": "Basilar artery"
+   },
+   "correct": "B",
+   "explanation": "Right MCA stroke: contralateral (left) arm > leg weakness and sensory loss, left hemineglect (non-dominant parietal lobe), conjugate gaze deviation towards the right (frontal eye fields push eyes ipsilaterally)."
+  },
+  {
+   "id": "q_b7d46e4f",
+   "topics": [],
+   "q": "A 70-year-old woman has urinary incontinence, gait disturbance, and cognitive impairment. CT shows dilated ventricles disproportionate to sulcal atrophy. Diagnosis?",
+   "options": {
+    "A": "Alzheimer's disease — donepezil",
+    "B": "Normal pressure hydrocephalus (NPH) — LP tap test (remove 30-50 mL CSF); if gait improves → ventriculoperitoneal shunt",
+    "C": "Chronic subdural haematoma",
+    "D": "Multi-infarct dementia"
+   },
+   "correct": "B",
+   "explanation": "NPH: Hakim's triad (wet, wobbly, wacky). Communicating hydrocephalus from impaired CSF drainage at arachnoid granulations. Evan's ratio >0.3, DESH pattern. LP tap test: improvement in gait after CSF removal predicts shunt response."
+  },
+  {
+   "id": "q_0201310c",
+   "topics": [],
+   "q": "A 55-year-old man has ascending flaccid paralysis and areflexia after Campylobacter gastroenteritis 3 weeks ago. CSF shows elevated protein with normal white cell count. Diagnosis?",
+   "options": {
+    "A": "Multiple sclerosis",
+    "B": "Guillain-Barré syndrome (GBS) — AIDP; treat with IVIg 2g/kg or plasmapheresis; monitor FVC closely for respiratory failure requiring intubation",
+    "C": "Botulism",
+    "D": "Myasthenia gravis"
+   },
+   "correct": "B",
+   "explanation": "GBS: acute immune-mediated polyneuropathy. Ascending flaccid paralysis, areflexia, autonomic dysfunction. CSF: albuminocytological dissociation (high protein, normal cells) by week 2. Treatment: IVIg or plasmapheresis (equivalent efficacy). Monitor FVC — intubate if FVC <1.5 L."
+  },
+  {
+   "id": "q_46ba434b",
+   "topics": [
+    "Alzheimer's Disease: Amyloid Cascade, Biomarkers & Cholinesterase Inhibitors"
+   ],
+   "q": "A 70-year-old woman has 2 years of worsening memory. MRI shows hippocampal and parietal atrophy. CSF shows low Abeta42 and elevated tau. Diagnosis and treatment?",
+   "options": {
+    "A": "Vascular dementia — aspirin and risk factor control",
+    "B": "Alzheimer's disease — acetylcholinesterase inhibitor (donepezil, rivastigmine, galantamine) for mild to moderate; memantine for moderate to severe; lecanemab for early AD",
+    "C": "Lewy body dementia — avoid antipsychotics",
+    "D": "Frontotemporal dementia — SSRI for behavioural symptoms"
+   },
+   "correct": "B",
+   "explanation": "Alzheimer's disease: low CSF Abeta42 (deposits in plaques) + elevated tau (neurofibrillary tangles). AChE inhibitors for mild-moderate; memantine for moderate-severe. Lecanemab (anti-amyloid protofibril antibody): approved for early AD, modestly slows clinical decline.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_886ca99d",
+   "topics": [],
+   "q": "A 40-year-old man has sudden loss of muscle tone triggered by laughter without losing consciousness, plus excessive daytime sleepiness. Sleep latency test shows multiple SOREMPs. Diagnosis?",
+   "options": {
+    "A": "Epilepsy requiring antiepileptic drugs",
+    "B": "Narcolepsy with cataplexy — sodium oxybate is most effective for both sleepiness and cataplexy; modafinil for sleepiness alone; SSRIs or venlafaxine for cataplexy alone",
+    "C": "Drop attacks from vertebrobasilar insufficiency",
+    "D": "Panic attacks with hyperventilation"
+   },
+   "correct": "B",
+   "explanation": "Narcolepsy type 1: cataplexy (sudden bilateral muscle tone loss triggered by strong emotion) + excessive daytime sleepiness. Loss of hypothalamic orexin neurons (autoimmune). MSLT: mean sleep latency <8 min + ≥2 SOREMPs. HLA-DQB1*06:02 in 98%."
+  },
+  {
+   "id": "q_88da07fa",
+   "topics": [
+    "Neurological Examination: Mental Status, Cranial Nerves, Motor, Sensory, Reflexes"
+   ],
+   "q": "A 45-year-old man has neck pain radiating to the lateral forearm and thumb. Examination shows weak wrist extension and a diminished brachioradialis reflex. Which nerve root is most likely compressed?",
+   "options": {
+    "A": "C7",
+    "B": "C8",
+    "C": "C5",
+    "D": "C6"
+   },
+   "correct": "D",
+   "explanation": "C6 supplies wrist extension, the brachioradialis/biceps reflexes, and sensation of the thumb. C7 radiculopathy would reduce the triceps reflex and affect the middle finger."
+  },
+  {
+   "id": "q_47c9d8c0",
+   "topics": [
+    "Neurological Examination: Mental Status, Cranial Nerves, Motor, Sensory, Reflexes"
+   ],
+   "q": "A 50-year-old man has left-sided hearing loss. A 512-Hz tuning fork placed on the vertex is heard louder in the left ear, and on the left side bone conduction is louder than air conduction. What is the most likely finding?",
+   "options": {
+    "A": "Left sensorineural hearing loss",
+    "B": "Right conductive hearing loss",
+    "C": "Right sensorineural hearing loss",
+    "D": "Left conductive hearing loss"
+   },
+   "correct": "D",
+   "explanation": "In conductive loss Weber lateralizes to the affected ear and Rinne is abnormal (BC > AC). In sensorineural loss Weber lateralizes to the normal ear and Rinne remains normal."
+  },
+  {
+   "id": "q_3f1b8e9a",
+   "topics": [
+    "Localization of Lesions: Cortex, Capsule, Brainstem, Cerebellum, SC, PNS"
+   ],
+   "q": "A 66-year-old man has sudden weakness of the right face, arm, and leg that are equally affected. He has no aphasia, neglect, visual field defect, or sensory loss. Where is the lesion most likely located?",
+   "options": {
+    "A": "Posterior limb of the left internal capsule",
+    "B": "Right cerebellar hemisphere",
+    "C": "Left medial frontal cortex",
+    "D": "Left MCA cortical territory"
+   },
+   "correct": "A",
+   "explanation": "Dense, equal face-arm-leg weakness without cortical signs indicates a small lesion where motor fibers are tightly packed, such as the internal capsule (lacunar pure motor stroke). Cortical lesions typically produce aphasia, neglect, or unequal weakness."
+  },
+  {
+   "id": "q_163c9df1",
+   "topics": [
+    "Localization of Lesions: Cortex, Capsule, Brainstem, Cerebellum, SC, PNS"
+   ],
+   "q": "A 30-year-old man is stabbed in the back, injuring the right half of the spinal cord at T8. Which finding is expected?",
+   "options": {
+    "A": "Flaccid paralysis of the left leg",
+    "B": "Loss of pain and temperature on the right below the lesion",
+    "C": "Loss of pain and temperature sensation on the left below the level of the lesion",
+    "D": "Loss of vibration sense on the left below the lesion"
+   },
+   "correct": "C",
+   "explanation": "Brown-Sequard syndrome causes ipsilateral weakness and loss of proprioception/vibration, and contralateral loss of pain and temperature since spinothalamic fibers cross near their level of entry."
+  },
+  {
+   "id": "q_8b6f5635",
+   "topics": [
+    "Localization of Lesions: Cortex, Capsule, Brainstem, Cerebellum, SC, PNS"
+   ],
+   "q": "A 55-year-old man with chronic alcohol use has a wide-based, staggering gait and cannot tandem walk. Finger-to-nose and heel-to-shin testing are normal, and there is no nystagmus. Which structure is most likely affected?",
+   "options": {
+    "A": "Cerebellar hemisphere",
+    "B": "Dorsal columns",
+    "C": "Posterior limb of internal capsule",
+    "D": "Cerebellar vermis"
+   },
+   "correct": "D",
+   "explanation": "Truncal and gait ataxia with preserved limb coordination localizes to the midline vermis (alcohol-related degeneration of the anterior vermis). Hemispheric lesions cause ipsilateral limb dysmetria. Dorsal column loss would produce a positive Romberg with impaired position sense."
+  },
+  {
+   "id": "q_fa2d7731",
+   "topics": [
+    "Acute Ischemic Stroke: Vascular Territories & NIHSS"
+   ],
+   "q": "A 60-year-old man has sudden vertigo, hoarseness, and dysphagia. Examination shows right Horner syndrome, loss of pain and temperature on the right face, and loss of pain and temperature on the left body. Which artery is most likely occluded?",
+   "options": {
+    "A": "Right anterior inferior cerebellar artery",
+    "B": "Basilar artery",
+    "C": "Right posterior inferior cerebellar artery (or vertebral artery)",
+    "D": "Right posterior cerebral artery"
+   },
+   "correct": "C",
+   "explanation": "This is lateral medullary (Wallenberg) syndrome from PICA or vertebral artery occlusion. AICA occlusion causes a lateral pontine syndrome with facial paralysis and hearing loss."
+  },
+  {
+   "id": "q_eff81aa2",
+   "topics": [
+    "Acute Ischemic Stroke: Vascular Territories & NIHSS"
+   ],
+   "q": "A 72-year-old woman has sudden left leg weakness greater than arm weakness, with abulia and urinary incontinence. Face and speech are normal. Which artery is most likely involved?",
+   "options": {
+    "A": "Right middle cerebral artery",
+    "B": "Right posterior cerebral artery",
+    "C": "Right lenticulostriate branches",
+    "D": "Right anterior cerebral artery"
+   },
+   "correct": "D",
+   "explanation": "ACA supplies the medial frontal and parietal lobes, which carry the leg motor/sensory areas and frontal-lobe functions (abulia, incontinence). MCA strokes produce face/arm greater than leg weakness."
+  },
+  {
+   "id": "q_c8fbdc1b",
+   "topics": [
+    "Acute Ischemic Stroke: Vascular Territories & NIHSS"
+   ],
+   "q": "Which statement about the National Institutes of Health Stroke Scale (NIHSS) is correct?",
+   "options": {
+    "A": "Scores range from 0 to 15, with higher scores indicating a more severe stroke",
+    "B": "It is scored only from CT findings",
+    "C": "Scores range from 0 to 42, with higher scores indicating a more severe stroke",
+    "D": "Scores range from 0 to 100, with higher scores indicating a milder stroke"
+   },
+   "correct": "C",
+   "explanation": "The NIHSS is a bedside 15-item clinical score from 0 to 42; higher scores indicate greater severity and predict outcome and large vessel occlusion. It is not based on imaging."
+  },
+  {
+   "id": "q_b6b08a7e",
+   "topics": [
+    "Stroke Management: tPA Criteria, Thrombectomy Window & Secondary Prevention"
+   ],
+   "q": "A 68-year-old man presents 90 minutes after sudden left hemiparesis and slurred speech. CT head shows no hemorrhage. Which history is an absolute contraindication to IV alteplase?",
+   "options": {
+    "A": "Blood pressure of 175/95 mmHg",
+    "B": "Age of 82 years",
+    "C": "Apixaban taken 12 hours ago",
+    "D": "Ischemic stroke 8 months ago"
+   },
+   "correct": "C",
+   "explanation": "A DOAC dose within the previous 48 hours (with normal renal function) precludes thrombolysis. BP below 185/110, age over 80 within the 3-hour window, and stroke more than 3 months ago are not contraindications."
+  },
+  {
+   "id": "q_9b2e1e18",
+   "topics": [
+    "Stroke Management: tPA Criteria, Thrombectomy Window & Secondary Prevention"
+   ],
+   "q": "A 70-year-old woman has right hemiparesis and aphasia, last known well 10 hours ago. NIHSS is 16. CT shows no hemorrhage and a small early infarct; CT angiography shows left M1 occlusion, and perfusion imaging shows a large salvageable penumbra. What is the best next step?",
+   "options": {
+    "A": "IV alteplase",
+    "B": "IV heparin infusion",
+    "C": "Mechanical thrombectomy",
+    "D": "Aspirin and observation"
+   },
+   "correct": "C",
+   "explanation": "Thrombectomy is indicated for large vessel occlusion up to 24 hours in patients selected by perfusion or MRI mismatch (DAWN/DEFUSE-3). She is outside the window for IV thrombolysis (4.5 hours)."
+  },
+  {
+   "id": "q_e065c6d4",
+   "topics": [
+    "Stroke Management: tPA Criteria, Thrombectomy Window & Secondary Prevention"
+   ],
+   "q": "A 66-year-old man with newly diagnosed atrial fibrillation has a cardioembolic ischemic stroke. Which is the best long-term secondary prevention strategy?",
+   "options": {
+    "A": "Clopidogrel alone",
+    "B": "Aspirin alone",
+    "C": "Aspirin plus clopidogrel indefinitely",
+    "D": "Oral anticoagulation with a DOAC such as apixaban"
+   },
+   "correct": "D",
+   "explanation": "Cardioembolic stroke from AF is prevented by anticoagulation, with DOACs preferred over warfarin. Antiplatelets are far less effective for this mechanism."
+  },
+  {
+   "id": "q_391230b3",
+   "topics": [
+    "Hemorrhagic Stroke: ICH Score & Hypertension Management"
+   ],
+   "q": "An 82-year-old man has an acute intracerebral hemorrhage. GCS is 14, hematoma volume is 35 mL, there is intraventricular extension, and the hemorrhage is supratentorial. What is his ICH score?",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "2",
+    "D": "4"
+   },
+   "correct": "B",
+   "explanation": "One point each for age 80 or older, volume 30 mL or more, and IVH; GCS 13-15 and supratentorial location score 0. Total is 3."
+  },
+  {
+   "id": "q_b7e74ff1",
+   "topics": [
+    "Hemorrhagic Stroke: ICH Score & Hypertension Management"
+   ],
+   "q": "A 60-year-old man has an acute spontaneous intracerebral hemorrhage with BP 220/120 mmHg. Which approach is recommended?",
+   "options": {
+    "A": "Lower SBP below 100 mmHg within 1 hour",
+    "B": "Permissive hypertension up to 220 mmHg",
+    "C": "Withhold all antihypertensives for 48 hours",
+    "D": "Lower SBP promptly to a target around 130-150 mmHg with IV nicardipine or labetalol"
+   },
+   "correct": "D",
+   "explanation": "Acute BP lowering to about 130-150 mmHg is safe and reduces hematoma expansion risk; avoiding excessively low SBP prevents hypoperfusion. Permissive hypertension applies to ischemic stroke without thrombolysis."
+  },
+  {
+   "id": "q_295e6282",
+   "topics": [
+    "Hemorrhagic Stroke: ICH Score & Hypertension Management"
+   ],
+   "q": "A 74-year-old man taking warfarin has an acute intracerebral hemorrhage. INR is 4.2. Which is the best reversal strategy?",
+   "options": {
+    "A": "Fresh frozen plasma alone",
+    "B": "Platelet transfusion",
+    "C": "Protamine sulfate",
+    "D": "IV four-factor prothrombin complex concentrate plus IV vitamin K"
+   },
+   "correct": "D",
+   "explanation": "PCC rapidly corrects the INR with low volume, and vitamin K sustains the correction. FFP is slower and volume-heavy; protamine reverses heparin."
+  },
+  {
+   "id": "q_49e4d2a8",
+   "topics": [
+    "Subarachnoid Hemorrhage: Hunt & Hess Grade, CT Head & Angiography"
+   ],
+   "q": "A 40-year-old woman has a sudden, severe headache, the worst of her life, that began 2 hours ago, with neck stiffness. Neurologic examination is normal. What is the best next step?",
+   "options": {
+    "A": "MRI brain with gadolinium",
+    "B": "Noncontrast CT of the head",
+    "C": "EEG",
+    "D": "Lumbar puncture"
+   },
+   "correct": "B",
+   "explanation": "Noncontrast CT is the first test for suspected SAH and is highly sensitive within 6 hours of onset. LP is reserved for a negative CT when suspicion remains."
+  },
+  {
+   "id": "q_714709b2",
+   "topics": [
+    "Subarachnoid Hemorrhage: Hunt & Hess Grade, CT Head & Angiography"
+   ],
+   "q": "A 52-year-old woman with SAH is drowsy and confused with a mild focal deficit. Which Hunt and Hess grade fits best?",
+   "options": {
+    "A": "Grade 1",
+    "B": "Grade 2",
+    "C": "Grade 3",
+    "D": "Grade 5"
+   },
+   "correct": "C",
+   "explanation": "Grade 3 is drowsiness, confusion, or mild focal deficit. Grade 2 is moderate-severe headache with nuchal rigidity and at most cranial nerve palsy; grade 5 is coma."
+  },
+  {
+   "id": "q_be4aaf37",
+   "topics": [
+    "Subarachnoid Hemorrhage: Hunt & Hess Grade, CT Head & Angiography"
+   ],
+   "q": "A 55-year-old man is diagnosed with aneurysmal SAH. Which medication reduces the risk of poor outcome from delayed cerebral ischemia?",
+   "options": {
+    "A": "Aspirin",
+    "B": "Intravenous mannitol",
+    "C": "Oral nimodipine",
+    "D": "Prophylactic IV phenytoin"
+   },
+   "correct": "C",
+   "explanation": "Nimodipine, a calcium channel blocker, improves outcomes after aneurysmal SAH by reducing delayed ischemic deficits from vasospasm. Antiplatelets are avoided due to rebleeding risk."
+  },
+  {
+   "id": "q_44d657de",
+   "topics": [
+    "Transient Ischemic Attack: ABCD2 Score & Dual Antiplatelet"
+   ],
+   "q": "A 72-year-old diabetic man has 20 minutes of slurred speech without weakness. BP is 150/90 mmHg. What is his ABCD2 score?",
+   "options": {
+    "A": "4",
+    "B": "6",
+    "C": "5",
+    "D": "3"
+   },
+   "correct": "C",
+   "explanation": "Age 60 or older (1), BP 140/90 or higher (1), speech disturbance without weakness (1), duration 10-59 minutes (1), diabetes (1) gives 5."
+  },
+  {
+   "id": "q_cd51bdd3",
+   "topics": [
+    "Transient Ischemic Attack: ABCD2 Score & Dual Antiplatelet"
+   ],
+   "q": "A 60-year-old woman has a TIA with ABCD2 score of 5. She has no contraindication to antiplatelets and no cause requiring anticoagulation. What is the best treatment?",
+   "options": {
+    "A": "Aspirin plus clopidogrel for 21 days, then single antiplatelet therapy",
+    "B": "Aspirin alone lifelong without other therapy",
+    "C": "Aspirin plus clopidogrel indefinitely",
+    "D": "Warfarin with INR target 2-3"
+   },
+   "correct": "A",
+   "explanation": "Short-term dual antiplatelet therapy started within 24 hours reduces early recurrent stroke in high-risk TIA (CHANCE/POINT). Longer duration increases bleeding without added benefit."
+  },
+  {
+   "id": "q_68971eee",
+   "topics": [
+    "Transient Ischemic Attack: ABCD2 Score & Dual Antiplatelet"
+   ],
+   "q": "A 64-year-old man has 30 minutes of left hand weakness that resolved fully. MRI shows restricted diffusion in the right precentral gyrus. What is the most accurate diagnosis?",
+   "options": {
+    "A": "Focal seizure with Todd paralysis",
+    "B": "Transient ischemic attack",
+    "C": "Ischemic stroke",
+    "D": "Migraine with aura"
+   },
+   "correct": "C",
+   "explanation": "By the tissue-based definition, a TIA has no acute infarct on imaging. Restricted diffusion indicates infarction, so this is an ischemic stroke despite resolved symptoms."
+  },
+  {
+   "id": "q_0dc4a948",
+   "topics": [
+    "Cerebral Venous Sinus Thrombosis: D-dimer, MRV & Anticoagulation"
+   ],
+   "q": "A 26-year-old woman taking oral contraceptives has 5 days of headache, papilledema, and a generalized seizure. Noncontrast CT is unremarkable. Which test is best to confirm the diagnosis?",
+   "options": {
+    "A": "Transcranial Doppler",
+    "B": "MR venography",
+    "C": "Digital subtraction angiography of the carotids",
+    "D": "Lumbar puncture"
+   },
+   "correct": "B",
+   "explanation": "Cerebral venous sinus thrombosis is confirmed with MR or CT venography; noncontrast CT is often normal. LP is not diagnostic and is risky before imaging with papilledema."
+  },
+  {
+   "id": "q_d250e34d",
+   "topics": [
+    "Cerebral Venous Sinus Thrombosis: D-dimer, MRV & Anticoagulation"
+   ],
+   "q": "A 30-year-old woman postpartum has cerebral venous sinus thrombosis with a small hemorrhagic venous infarct. What is the best initial treatment?",
+   "options": {
+    "A": "IV alteplase",
+    "B": "Observation until hemorrhage resolves",
+    "C": "Anticoagulation with heparin",
+    "D": "Aspirin alone"
+   },
+   "correct": "C",
+   "explanation": "Anticoagulation (LMWH or UFH) is first-line in CVST, even with hemorrhagic infarction, to promote recanalization and prevent propagation."
+  },
+  {
+   "id": "q_a8ede2e1",
+   "topics": [
+    "Cerebral Venous Sinus Thrombosis: D-dimer, MRV & Anticoagulation"
+   ],
+   "q": "A 28-year-old woman has headache and weakness of both legs. MRI shows bilateral parasagittal hemorrhagic infarcts. Which venous structure is most likely thrombosed?",
+   "options": {
+    "A": "Straight sinus",
+    "B": "Sigmoid sinus",
+    "C": "Superior sagittal sinus",
+    "D": "Cavernous sinus"
+   },
+   "correct": "C",
+   "explanation": "Superior sagittal sinus thrombosis impairs drainage of the parasagittal cortex, producing bilateral leg-predominant deficits and hemorrhagic infarcts. Cavernous sinus thrombosis presents with ophthalmoplegia and proptosis."
+  },
+  {
+   "id": "q_e0d31104",
+   "topics": [
+    "Carotid Artery Disease: Endarterectomy vs Stenting Criteria"
+   ],
+   "q": "A 65-year-old man has a transient episode of right arm weakness. Carotid duplex and CTA show 80% stenosis of the left internal carotid artery. What is the best management?",
+   "options": {
+    "A": "Carotid endarterectomy within 2 weeks plus medical therapy",
+    "B": "Aspirin alone",
+    "C": "Anticoagulation with warfarin only",
+    "D": "Observation with repeat duplex in 1 year"
+   },
+   "correct": "A",
+   "explanation": "Symptomatic carotid stenosis of 70-99% benefits substantially from endarterectomy (NASCET), ideally within 2 weeks of the event."
+  },
+  {
+   "id": "q_c9fde602",
+   "topics": [
+    "Carotid Artery Disease: Endarterectomy vs Stenting Criteria"
+   ],
+   "q": "A 64-year-old man with a recent TIA has 80% symptomatic left ICA stenosis. He had radiation to the neck for laryngeal cancer. Which revascularization is preferred?",
+   "options": {
+    "A": "Carotid artery stenting",
+    "B": "Subclavian-carotid bypass",
+    "C": "Carotid endarterectomy",
+    "D": "Medical therapy only"
+   },
+   "correct": "A",
+   "explanation": "Prior neck radiation (hostile neck) increases surgical risk and favors stenting in symptomatic patients; endarterectomy is otherwise preferred, particularly after age 70."
+  },
+  {
+   "id": "q_36f546af",
+   "topics": [
+    "Carotid Artery Disease: Endarterectomy vs Stenting Criteria"
+   ],
+   "q": "A 62-year-old man has a TIA. Imaging shows 40% stenosis of the ipsilateral internal carotid artery. What is the best management?",
+   "options": {
+    "A": "Intensive medical therapy with antiplatelet and high-intensity statin",
+    "B": "Anticoagulation for life",
+    "C": "Carotid stenting",
+    "D": "Carotid endarterectomy"
+   },
+   "correct": "A",
+   "explanation": "Revascularization benefits symptomatic patients with 50% or greater stenosis; below 50%, medical therapy alone is recommended."
+  },
+  {
+   "id": "q_5c14b86e",
+   "topics": [
+    "Epilepsy: Classification — Focal, Generalized & Unknown Onset"
+   ],
+   "q": "A 30-year-old man has 1 minute of rhythmic jerking of his left hand while fully awake and able to respond. Which classification is most accurate?",
+   "options": {
+    "A": "Absence seizure",
+    "B": "Focal aware motor-onset seizure",
+    "C": "Focal impaired awareness seizure",
+    "D": "Generalized tonic-clonic seizure"
+   },
+   "correct": "B",
+   "explanation": "Localized motor activity with preserved awareness is a focal aware seizure under the ILAE classification. Impaired awareness or bilateral involvement would change the label."
+  },
+  {
+   "id": "q_8164c57d",
+   "topics": [
+    "Epilepsy: Classification — Focal, Generalized & Unknown Onset"
+   ],
+   "q": "A 25-year-old man is found by his roommate convulsing with generalized tonic-clonic activity. No one witnessed the onset, and the EEG is normal. How is this seizure best classified?",
+   "options": {
+    "A": "Generalized-onset tonic-clonic seizure",
+    "B": "Unknown-onset tonic-clonic seizure",
+    "C": "Focal to bilateral tonic-clonic seizure",
+    "D": "Focal impaired awareness seizure"
+   },
+   "correct": "B",
+   "explanation": "When onset is not observed or known, the ILAE classification uses unknown onset. Generalized or focal origin cannot be assigned without evidence."
+  },
+  {
+   "id": "q_104cf206",
+   "topics": [
+    "Epilepsy: Classification — Focal, Generalized & Unknown Onset"
+   ],
+   "q": "A 22-year-old woman reports a rising epigastric sensation, followed by loss of consciousness and generalized convulsions. How is this seizure classified?",
+   "options": {
+    "A": "Generalized tonic-clonic seizure",
+    "B": "Focal to bilateral tonic-clonic seizure",
+    "C": "Unknown-onset seizure",
+    "D": "Myoclonic seizure"
+   },
+   "correct": "B",
+   "explanation": "The aura (rising epigastric sensation) indicates a focal onset that then spreads to both hemispheres, which is a focal to bilateral tonic-clonic seizure."
+  },
+  {
+   "id": "q_d2ebc67d",
+   "topics": [
+    "Seizure Semiology: Tonic-Clonic, Absence, Myoclonic & Focal with Impaired Awareness"
+   ],
+   "q": "An 8-year-old girl has brief staring spells lasting about 10 seconds with eyelid fluttering, provoked by hyperventilation. What is the expected EEG finding?",
+   "options": {
+    "A": "Generalized 3-Hz spike-and-wave discharges",
+    "B": "Periodic sharp wave complexes",
+    "C": "Hypsarrhythmia",
+    "D": "Focal temporal spikes"
+   },
+   "correct": "A",
+   "explanation": "Childhood absence epilepsy shows generalized 3-Hz spike-and-wave on EEG. Hypsarrhythmia is seen in infantile spasms."
+  },
+  {
+   "id": "q_bc4bca0d",
+   "topics": [
+    "Seizure Semiology: Tonic-Clonic, Absence, Myoclonic & Focal with Impaired Awareness"
+   ],
+   "q": "A 16-year-old boy has morning myoclonic jerks and an occasional generalized tonic-clonic seizure after sleep deprivation. Which is the best drug?",
+   "options": {
+    "A": "Ethosuximide",
+    "B": "Valproate",
+    "C": "Carbamazepine",
+    "D": "Phenytoin"
+   },
+   "correct": "B",
+   "explanation": "Juvenile myoclonic epilepsy is treated with valproate (or levetiracetam). Carbamazepine and phenytoin can worsen myoclonic and absence seizures; ethosuximide does not cover tonic-clonic seizures."
+  },
+  {
+   "id": "q_11fc92ad",
+   "topics": [
+    "Seizure Semiology: Tonic-Clonic, Absence, Myoclonic & Focal with Impaired Awareness"
+   ],
+   "q": "A 28-year-old woman has episodes of rising epigastric sensation, deja vu, then staring, lip smacking, and automatisms for 90 seconds, followed by confusion. Where does the seizure most likely originate?",
+   "options": {
+    "A": "Primary motor cortex",
+    "B": "Mesial temporal lobe",
+    "C": "Parietal lobe",
+    "D": "Occipital lobe"
+   },
+   "correct": "B",
+   "explanation": "Epigastric aura, deja vu, oral automatisms, and impaired awareness with postictal confusion are characteristic of mesial temporal lobe epilepsy."
+  },
+  {
+   "id": "q_76ea9de2",
+   "topics": [
+    "Status Epilepticus: Benzodiazepine → Fosphenytoin → Propofol"
+   ],
+   "q": "A 30-year-old man is brought in actively convulsing for 8 minutes. No IV access is available. Which is the best initial treatment?",
+   "options": {
+    "A": "Oral levetiracetam",
+    "B": "Intravenous phenytoin",
+    "C": "Intramuscular midazolam",
+    "D": "Intravenous propofol infusion"
+   },
+   "correct": "C",
+   "explanation": "First-line therapy is a benzodiazepine; IM midazolam is as effective as IV lorazepam when IV access is unavailable (RAMPART)."
+  },
+  {
+   "id": "q_afcfe1f9",
+   "topics": [
+    "Status Epilepticus: Benzodiazepine → Fosphenytoin → Propofol"
+   ],
+   "q": "A 40-year-old woman continues to seize 15 minutes after receiving two adequate doses of IV lorazepam. What is the next best step?",
+   "options": {
+    "A": "Repeat benzodiazepine indefinitely only",
+    "B": "IV fosphenytoin loading dose",
+    "C": "IV propofol infusion as the next agent",
+    "D": "Oral lamotrigine"
+   },
+   "correct": "B",
+   "explanation": "Status epilepticus second-line treatment is an IV antiseizure drug such as fosphenytoin (levetiracetam or valproate are alternatives). Anesthetic infusions such as propofol are reserved for refractory status."
+  },
+  {
+   "id": "q_f23efed2",
+   "topics": [
+    "Status Epilepticus: Benzodiazepine → Fosphenytoin → Propofol"
+   ],
+   "q": "A 35-year-old man's convulsions stop after treatment for status epilepticus but he remains comatose 2 hours later. What is the best next step?",
+   "options": {
+    "A": "Continuous EEG monitoring",
+    "B": "Discontinue antiseizure medications",
+    "C": "Observe without further testing",
+    "D": "Lumbar puncture for opening pressure only"
+   },
+   "correct": "A",
+   "explanation": "Persistent unresponsiveness after convulsive status may reflect nonconvulsive status epilepticus, which requires EEG for diagnosis."
+  },
+  {
+   "id": "q_b9d10c0f",
+   "topics": [
+    "Epilepsy Surgery: Pre-surgical Evaluation & Outcomes"
+   ],
+   "q": "A 32-year-old woman continues to have disabling focal seizures despite adequate trials of two tolerated and appropriately chosen antiseizure drugs. What is the best next step?",
+   "options": {
+    "A": "Add a third antiseizure drug and continue to observe",
+    "B": "Reassurance and lifestyle modification only",
+    "C": "Referral to a comprehensive epilepsy center for presurgical evaluation",
+    "D": "Vagus nerve stimulation first without evaluation"
+   },
+   "correct": "C",
+   "explanation": "Failure of two appropriate drugs defines drug-resistant epilepsy, and these patients should be evaluated for surgery with video-EEG and MRI."
+  },
+  {
+   "id": "q_0c69176c",
+   "topics": [
+    "Epilepsy Surgery: Pre-surgical Evaluation & Outcomes"
+   ],
+   "q": "A 29-year-old man has drug-resistant focal impaired awareness seizures. MRI shows left hippocampal sclerosis concordant with video-EEG findings. Which treatment offers the highest chance of seizure freedom?",
+   "options": {
+    "A": "Corpus callosotomy",
+    "B": "Vagus nerve stimulation",
+    "C": "Functional hemispherectomy",
+    "D": "Anterior temporal lobectomy"
+   },
+   "correct": "D",
+   "explanation": "Resection of a concordant mesial temporal focus gives seizure freedom in about two-thirds of patients, much higher than continued medical therapy. Callosotomy and VNS are palliative."
+  },
+  {
+   "id": "q_d710be6e",
+   "topics": [
+    "Epilepsy Surgery: Pre-surgical Evaluation & Outcomes"
+   ],
+   "q": "Before left temporal lobectomy, a patient undergoes an intracarotid amobarbital (Wada) test. What is its main purpose?",
+   "options": {
+    "A": "To localize the seizure focus",
+    "B": "To lateralize language and memory function",
+    "C": "To identify cortical dysplasia",
+    "D": "To measure cerebral blood flow"
+   },
+   "correct": "B",
+   "explanation": "The Wada test temporarily anesthetizes one hemisphere to determine language dominance and assess contralateral memory reserve before surgery."
+  },
+  {
+   "id": "q_67f725ed",
+   "topics": [
+    "Migraine: Pathophysiology, Triptan Use & CGRP Antagonists"
+   ],
+   "q": "A 24-year-old woman has a scintillating visual disturbance that spreads over 20 minutes and is followed by headache. Which mechanism underlies the aura?",
+   "options": {
+    "A": "Epileptic discharges in the occipital cortex",
+    "B": "Cerebral vasoconstriction causing infarction",
+    "C": "Cortical spreading depression",
+    "D": "Increased intracranial pressure"
+   },
+   "correct": "C",
+   "explanation": "Migraine aura is caused by a slowly propagating wave of neuronal and glial depolarization (cortical spreading depression), not by ischemia or seizure."
+  },
+  {
+   "id": "q_5b185daa",
+   "topics": [
+    "Migraine: Pathophysiology, Triptan Use & CGRP Antagonists"
+   ],
+   "q": "A 52-year-old man with a prior myocardial infarction has an acute migraine attack. Which drug should be avoided?",
+   "options": {
+    "A": "Naproxen",
+    "B": "Ubrogepant",
+    "C": "Sumatriptan",
+    "D": "Metoclopramide"
+   },
+   "correct": "C",
+   "explanation": "Triptans are 5-HT1B/1D agonists causing vasoconstriction and are contraindicated in coronary artery disease. Gepants do not cause vasoconstriction."
+  },
+  {
+   "id": "q_175531fb",
+   "topics": [
+    "Migraine: Pathophysiology, Triptan Use & CGRP Antagonists"
+   ],
+   "q": "A 34-year-old woman has 8 migraine days per month despite adequate trials of topiramate, propranolol, and amitriptyline. Which preventive therapy is most appropriate?",
+   "options": {
+    "A": "Daily oxycodone",
+    "B": "Daily sumatriptan",
+    "C": "Erenumab",
+    "D": "Daily ergotamine"
+   },
+   "correct": "C",
+   "explanation": "CGRP pathway monoclonal antibodies such as erenumab (CGRP receptor) are indicated after other preventives fail. Daily acute agents and opioids cause medication-overuse headache."
+  },
+  {
+   "id": "q_274900e6",
+   "topics": [
+    "Cluster Headache: Suicidal Headache, O2 & Verapamil Prophylaxis"
+   ],
+   "q": "A 35-year-old male smoker has nightly attacks of severe left periorbital pain lasting 1 hour with tearing, nasal congestion, and ptosis. Which is the best acute treatment?",
+   "options": {
+    "A": "Oral sumatriptan",
+    "B": "IV morphine",
+    "C": "Oral ibuprofen",
+    "D": "High-flow 100% oxygen by non-rebreather mask"
+   },
+   "correct": "D",
+   "explanation": "High-flow oxygen aborts most cluster attacks within minutes. Oral triptans and NSAIDs act too slowly for brief, severe attacks."
+  },
+  {
+   "id": "q_df100f31",
+   "topics": [
+    "Cluster Headache: Suicidal Headache, O2 & Verapamil Prophylaxis"
+   ],
+   "q": "A man with cluster headache is started on verapamil prophylaxis. Which test is most important before and during dose escalation?",
+   "options": {
+    "A": "Liver function tests",
+    "B": "Echocardiogram for ejection fraction",
+    "C": "Electroencephalogram",
+    "D": "Electrocardiogram"
+   },
+   "correct": "D",
+   "explanation": "High-dose verapamil can prolong the PR interval and cause heart block, so ECG is required at baseline and with dose increases."
+  },
+  {
+   "id": "q_461efa21",
+   "topics": [
+    "Idiopathic Intracranial Hypertension (Pseudotumor Cerebri): Papilledema & Acetazolamide"
+   ],
+   "q": "A 28-year-old obese woman has daily headaches, transient visual obscurations, and pulsatile tinnitus. Fundoscopy shows bilateral papilledema. MRI and MR venography are normal. Lumbar puncture opening pressure is 36 cm H2O with normal CSF composition. What is the diagnosis?",
+   "options": {
+    "A": "Cerebral venous sinus thrombosis",
+    "B": "Idiopathic intracranial hypertension",
+    "C": "Chronic meningitis",
+    "D": "Brain tumor"
+   },
+   "correct": "B",
+   "explanation": "Papilledema with elevated opening pressure, normal CSF, and normal imaging in an obese young woman defines IIH."
+  },
+  {
+   "id": "q_f652fb8e",
+   "topics": [
+    "Idiopathic Intracranial Hypertension (Pseudotumor Cerebri): Papilledema & Acetazolamide"
+   ],
+   "q": "A 30-year-old obese woman with IIH has mild visual field enlargement of the blind spot. What is the best initial pharmacotherapy?",
+   "options": {
+    "A": "Prednisone",
+    "B": "Mannitol",
+    "C": "Levetiracetam",
+    "D": "Acetazolamide"
+   },
+   "correct": "D",
+   "explanation": "Acetazolamide reduces CSF production and, with weight loss, is first-line for IIH. Steroids are not recommended and can cause weight gain."
+  },
+  {
+   "id": "q_2e397bbb",
+   "topics": [
+    "Idiopathic Intracranial Hypertension (Pseudotumor Cerebri): Papilledema & Acetazolamide"
+   ],
+   "q": "A 30-year-old woman with IIH has worsening visual field loss despite maximal acetazolamide dosing. What is the next best step?",
+   "options": {
+    "A": "Reassure and repeat in 6 months",
+    "B": "Increase fluid intake",
+    "C": "Add oral prednisone and observe",
+    "D": "Optic nerve sheath fenestration or CSF shunting"
+   },
+   "correct": "D",
+   "explanation": "Progressive vision loss despite medical therapy warrants urgent surgical intervention (ONSF or shunt) to preserve vision."
+  },
+  {
+   "id": "q_592aa3f1",
+   "topics": [
+    "Giant Cell Arteritis: Temporal Artery Biopsy, ESR & Immediate Steroids"
+   ],
+   "q": "A 74-year-old woman has new temporal headache, jaw claudication, ESR of 98 mm/h, and sudden vision loss in the right eye. What is the best next step?",
+   "options": {
+    "A": "Start high-dose glucocorticoids immediately, then arrange temporal artery biopsy",
+    "B": "Start aspirin only and reassess in 1 week",
+    "C": "Start methotrexate monotherapy",
+    "D": "Wait for temporal artery biopsy results before treatment"
+   },
+   "correct": "A",
+   "explanation": "Giant cell arteritis with visual symptoms is an emergency; steroids should not be delayed for biopsy, which remains positive for days to weeks after starting treatment."
+  },
+  {
+   "id": "q_fa2e8da9",
+   "topics": [
+    "Giant Cell Arteritis: Temporal Artery Biopsy, ESR & Immediate Steroids"
+   ],
+   "q": "Temporal artery biopsy of a patient with giant cell arteritis most likely shows which finding?",
+   "options": {
+    "A": "Transmural fibrinoid necrosis with microaneurysms",
+    "B": "Eosinophil-rich necrotizing granulomas of small vessels",
+    "C": "Small-vessel leukocytoclastic vasculitis",
+    "D": "Granulomatous inflammation with multinucleated giant cells and fragmented internal elastic lamina"
+   },
+   "correct": "D",
+   "explanation": "GCA is a granulomatous vasculitis of medium and large arteries. Fibrinoid necrosis with microaneurysms is typical of polyarteritis nodosa."
+  },
+  {
+   "id": "q_c10ff184",
+   "topics": [
+    "Giant Cell Arteritis: Temporal Artery Biopsy, ESR & Immediate Steroids"
+   ],
+   "q": "A 78-year-old woman with giant cell arteritis has sudden painless monocular vision loss. Fundoscopy shows a pale, swollen optic disc. What is the most likely cause?",
+   "options": {
+    "A": "Arteritic anterior ischemic optic neuropathy",
+    "B": "Vitreous hemorrhage",
+    "C": "Retinal detachment",
+    "D": "Optic neuritis"
+   },
+   "correct": "A",
+   "explanation": "Inflammatory occlusion of the posterior ciliary arteries causes ischemia of the optic nerve head, producing a pale swollen disc. Optic neuritis is usually painful and occurs in younger patients."
+  },
+  {
+   "id": "q_0926e9c6",
+   "topics": [
+    "Alzheimer's Disease: Amyloid Cascade, Biomarkers & Cholinesterase Inhibitors"
+   ],
+   "q": "A 74-year-old woman has progressive memory loss. Which CSF biomarker profile supports Alzheimer disease?",
+   "options": {
+    "A": "Decreased glucose with elevated protein",
+    "B": "Elevated 14-3-3 protein with normal tau",
+    "C": "Decreased amyloid beta-42 with elevated phosphorylated tau",
+    "D": "Elevated amyloid beta-42 with decreased tau"
+   },
+   "correct": "C",
+   "explanation": "Alzheimer disease shows reduced CSF Abeta42 (sequestered in plaques) and increased total and phosphorylated tau. Elevated 14-3-3 suggests Creutzfeldt-Jakob disease."
+  },
+  {
+   "id": "q_28cb6e3d",
+   "topics": [
+    "Vascular Dementia: Stepwise Progression & CV Risk Control"
+   ],
+   "q": "A 72-year-old man with hypertension, diabetes, and prior lacunar stroke has abrupt decline in executive function and gait after each of two events over 18 months, with plateaus between. MRI shows multiple subcortical white-matter lesions and lacunes. What is the most likely diagnosis?",
+   "options": {
+    "A": "Alzheimer disease",
+    "B": "Vascular dementia",
+    "C": "Creutzfeldt-Jakob disease",
+    "D": "Normal pressure hydrocephalus"
+   },
+   "correct": "B",
+   "explanation": "Stepwise decline with vascular risk factors and multiple infarcts/white-matter disease indicates vascular dementia. Alzheimer disease shows gradual, steady progression with early memory loss."
+  },
+  {
+   "id": "q_bd9fdd85",
+   "topics": [
+    "Vascular Dementia: Stepwise Progression & CV Risk Control"
+   ],
+   "q": "A 75-year-old woman has vascular dementia confirmed on MRI. She has hypertension, atrial fibrillation, and hyperlipidemia. Which intervention is most important to slow progression?",
+   "options": {
+    "A": "Memantine alone",
+    "B": "Aggressive vascular risk factor control, including BP management and anticoagulation for AF",
+    "C": "Vitamin E supplementation",
+    "D": "Ginkgo biloba"
+   },
+   "correct": "B",
+   "explanation": "Treating vascular risk factors (BP, lipids, anticoagulation for AF, glucose) is the mainstay to prevent further infarcts. Cognitive enhancers have only modest benefit and do not replace risk control."
+  },
+  {
+   "id": "q_563e163c",
+   "topics": [
+    "Vascular Dementia: Stepwise Progression & CV Risk Control"
+   ],
+   "q": "Which pattern of small-vessel disease is the most common pathologic substrate of subcortical vascular dementia?",
+   "options": {
+    "A": "Arteriolosclerosis causing lacunes and diffuse white-matter ischemia",
+    "B": "Cortical watershed infarcts from hypotension",
+    "C": "Spongiform change of the cortex",
+    "D": "Neurofibrillary tangles in the entorhinal cortex"
+   },
+   "correct": "A",
+   "explanation": "Hypertensive arteriolosclerosis causes lacunar infarcts and white-matter ischemia (Binswanger disease). Tangles and spongiform change belong to Alzheimer and prion disease."
+  },
+  {
+   "id": "q_659a4ea4",
+   "topics": [
+    "Lewy Body Dementia: Visual Hallucinations & DaTscan"
+   ],
+   "q": "A 74-year-old man has fluctuating confusion, well-formed visual hallucinations of children in the house, and mild parkinsonism. He had severe sensitivity to haloperidol in the past. What is the most likely diagnosis?",
+   "options": {
+    "A": "Vascular dementia",
+    "B": "Frontotemporal dementia",
+    "C": "Alzheimer disease",
+    "D": "Dementia with Lewy bodies"
+   },
+   "correct": "D",
+   "explanation": "Fluctuating cognition, recurrent well-formed visual hallucinations, parkinsonism, and neuroleptic sensitivity define DLB. Alzheimer disease typically lacks early hallucinations and parkinsonism."
+  },
+  {
+   "id": "q_4bb2dd89",
+   "topics": [
+    "Lewy Body Dementia: Visual Hallucinations & DaTscan"
+   ],
+   "q": "A patient with suspected dementia with Lewy bodies undergoes DaTscan (123I-ioflupane SPECT). Which finding supports the diagnosis?",
+   "options": {
+    "A": "Bilateral temporal atrophy only",
+    "B": "Increased striatal dopamine transporter uptake",
+    "C": "Reduced striatal dopamine transporter uptake",
+    "D": "Occipital hypometabolism only with normal striatum"
+   },
+   "correct": "C",
+   "explanation": "DLB shows reduced dopamine transporter uptake in the basal ganglia, distinguishing it from Alzheimer disease, which has normal uptake. Occipital hypometabolism is on FDG-PET, not DaTscan."
+  },
+  {
+   "id": "q_82ea4284",
+   "topics": [
+    "Lewy Body Dementia: Visual Hallucinations & DaTscan"
+   ],
+   "q": "A 78-year-old man with dementia with Lewy bodies has distressing visual hallucinations. Which is the most appropriate initial pharmacologic approach?",
+   "options": {
+    "A": "Benztropine",
+    "B": "Diazepam",
+    "C": "Rivastigmine or another cholinesterase inhibitor",
+    "D": "Haloperidol"
+   },
+   "correct": "C",
+   "explanation": "Cholinesterase inhibitors improve cognition and hallucinations in DLB. Typical antipsychotics such as haloperidol risk severe sensitivity reactions."
+  },
+  {
+   "id": "q_6b5735ff",
+   "topics": [
+    "Frontotemporal Dementia: Behavioral vs Language Variants"
+   ],
+   "q": "A 58-year-old man has a 2-year history of disinhibition, compulsive eating of sweets, apathy, and loss of empathy. Memory is relatively preserved. MRI shows frontal and anterior temporal atrophy. What is the most likely diagnosis?",
+   "options": {
+    "A": "Behavioral variant frontotemporal dementia",
+    "B": "Vascular dementia",
+    "C": "Alzheimer disease",
+    "D": "Dementia with Lewy bodies"
+   },
+   "correct": "A",
+   "explanation": "Early personality change, disinhibition, hyperorality, and apathy with frontotemporal atrophy indicate bvFTD. Alzheimer disease presents with early memory loss."
+  },
+  {
+   "id": "q_a1b03e13",
+   "topics": [
+    "Frontotemporal Dementia: Behavioral vs Language Variants"
+   ],
+   "q": "A 63-year-old woman has progressive effortful, halting, agrammatic speech with preserved single-word comprehension. Which diagnosis fits best?",
+   "options": {
+    "A": "Semantic variant primary progressive aphasia",
+    "B": "Conduction aphasia",
+    "C": "Nonfluent/agrammatic variant primary progressive aphasia",
+    "D": "Wernicke aphasia from stroke"
+   },
+   "correct": "C",
+   "explanation": "Effortful, agrammatic speech with preserved word comprehension is nonfluent/agrammatic PPA, an FTD language variant. Semantic variant has fluent speech with loss of word meaning."
+  },
+  {
+   "id": "q_a78fda43",
+   "topics": [
+    "Frontotemporal Dementia: Behavioral vs Language Variants"
+   ],
+   "q": "A 60-year-old man with frontotemporal dementia and motor neuron disease signs (fasciculations, atrophy) most likely has which genetic abnormality?",
+   "options": {
+    "A": "C9orf72 hexanucleotide repeat expansion",
+    "B": "PSEN1 mutation",
+    "C": "APOE e4 homozygosity",
+    "D": "HTT CAG expansion"
+   },
+   "correct": "A",
+   "explanation": "C9orf72 repeat expansion is the most common genetic cause of familial FTD and FTD-ALS overlap. APOE e4 and PSEN1 relate to Alzheimer disease."
+  },
+  {
+   "id": "q_d0dc50ef",
+   "topics": [
+    "Parkinson's Disease: Bradykinesia, Rigidity, Tremor, Postural Instability & Levodopa"
+   ],
+   "q": "A 68-year-old man with Parkinson disease on levodopa/carbidopa develops unpredictable on-off fluctuations and peak-dose dyskinesias after 6 years of treatment. Which add-on is most appropriate for dyskinesias?",
+   "options": {
+    "A": "Haloperidol",
+    "B": "Amantadine",
+    "C": "Phenytoin",
+    "D": "Benztropine"
+   },
+   "correct": "B",
+   "explanation": "Amantadine reduces levodopa-induced dyskinesias. Haloperidol would worsen parkinsonism, and anticholinergics do not help dyskinesia."
+  },
+  {
+   "id": "q_6795cdb6",
+   "topics": [
+    "Parkinson's Plus Syndromes: PSP, MSA & CBS"
+   ],
+   "q": "A 66-year-old man has frequent backward falls, vertical gaze palsy (downgaze first), axial rigidity, and poor levodopa response. What is the most likely diagnosis?",
+   "options": {
+    "A": "Progressive supranuclear palsy",
+    "B": "Essential tremor",
+    "C": "Multiple system atrophy",
+    "D": "Parkinson disease"
+   },
+   "correct": "A",
+   "explanation": "Early falls, vertical supranuclear gaze palsy, and axial rigidity with levodopa unresponsiveness indicate PSP. Midbrain atrophy (hummingbird sign) supports it."
+  },
+  {
+   "id": "q_98d4a95c",
+   "topics": [
+    "Parkinson's Plus Syndromes: PSP, MSA & CBS"
+   ],
+   "q": "A 60-year-old man has parkinsonism, severe orthostatic hypotension, urinary incontinence, and erectile dysfunction within 2 years of onset, with poor levodopa response. What is the most likely diagnosis?",
+   "options": {
+    "A": "Dementia with Lewy bodies",
+    "B": "Multiple system atrophy",
+    "C": "Normal pressure hydrocephalus",
+    "D": "Idiopathic Parkinson disease"
+   },
+   "correct": "B",
+   "explanation": "Early prominent autonomic failure with parkinsonism suggests MSA. The pathologic hallmark is alpha-synuclein glial cytoplasmic inclusions."
+  },
+  {
+   "id": "q_f9d02bbb",
+   "topics": [
+    "Parkinson's Plus Syndromes: PSP, MSA & CBS"
+   ],
+   "q": "A 70-year-old woman has asymmetric rigidity, apraxia, and an 'alien limb' in the right arm, with cortical sensory loss. What is the most likely diagnosis?",
+   "options": {
+    "A": "Huntington disease",
+    "B": "Wilson disease",
+    "C": "Corticobasal syndrome",
+    "D": "Essential tremor"
+   },
+   "correct": "C",
+   "explanation": "Asymmetric rigidity, apraxia, alien limb phenomenon, and cortical sensory deficits are characteristic of corticobasal syndrome, typically with a tauopathy and asymmetric parietal atrophy."
+  },
+  {
+   "id": "q_4d78d8eb",
+   "topics": [
+    "Huntington's Disease: CAG Repeat, Chorea & Psychiatric Features"
+   ],
+   "q": "A 40-year-old man has chorea, irritability, depression, and cognitive decline. His father died with similar symptoms. Genetic testing would most likely show which abnormality?",
+   "options": {
+    "A": "Mutation in ATP7B",
+    "B": "CAG trinucleotide repeat expansion in HTT on chromosome 4",
+    "C": "CGG repeat in FMR1",
+    "D": "GAA repeat in frataxin"
+   },
+   "correct": "B",
+   "explanation": "Huntington disease is an autosomal dominant CAG repeat expansion in HTT on chromosome 4. FMR1 CGG is fragile X, GAA is Friedreich ataxia, and ATP7B is Wilson disease."
+  },
+  {
+   "id": "q_f2816b9e",
+   "topics": [
+    "Huntington's Disease: CAG Repeat, Chorea & Psychiatric Features"
+   ],
+   "q": "MRI in a patient with Huntington disease most characteristically shows which finding?",
+   "options": {
+    "A": "Atrophy of the caudate nuclei with enlarged frontal horns",
+    "B": "Midbrain atrophy with hummingbird sign",
+    "C": "Bilateral mesial temporal sclerosis",
+    "D": "Hot cross bun sign in the pons"
+   },
+   "correct": "A",
+   "explanation": "Caudate atrophy leads to ex vacuo enlargement of the lateral ventricles' frontal horns. Hummingbird and hot cross bun signs are in PSP and MSA."
+  },
+  {
+   "id": "q_c43c9e95",
+   "topics": [
+    "Huntington's Disease: CAG Repeat, Chorea & Psychiatric Features"
+   ],
+   "q": "Which phenomenon explains earlier and more severe disease in successive generations of a family with Huntington disease, especially with paternal transmission?",
+   "options": {
+    "A": "Imprinting",
+    "B": "Anticipation",
+    "C": "Mosaicism",
+    "D": "Heteroplasmy"
+   },
+   "correct": "B",
+   "explanation": "CAG repeats expand during transmission, especially through spermatogenesis, causing anticipation with earlier onset in later generations."
+  },
+  {
+   "id": "q_c54c4ad2",
+   "topics": [
+    "Essential Tremor: Intention vs Rest & Propranolol"
+   ],
+   "q": "A 55-year-old woman has bilateral postural and action hand tremor that improves with alcohol and runs in her family. There is no rigidity or bradykinesia. Which is the first-line drug?",
+   "options": {
+    "A": "Benztropine",
+    "B": "Propranolol",
+    "C": "Levodopa",
+    "D": "Haloperidol"
+   },
+   "correct": "B",
+   "explanation": "Essential tremor responds to propranolol or primidone. Levodopa is for Parkinson disease."
+  },
+  {
+   "id": "q_488bfb03",
+   "topics": [
+    "Essential Tremor: Intention vs Rest & Propranolol"
+   ],
+   "q": "Which feature best distinguishes essential tremor from Parkinson disease tremor?",
+   "options": {
+    "A": "Postural/kinetic tremor that worsens with sustained posture or action",
+    "B": "Tremor present at rest and decreased with movement",
+    "C": "Pill-rolling quality",
+    "D": "Associated bradykinesia"
+   },
+   "correct": "A",
+   "explanation": "Essential tremor is a postural/action tremor, whereas Parkinson tremor is at rest and reduces with movement. Pill-rolling and bradykinesia indicate Parkinson disease."
+  },
+  {
+   "id": "q_da6bcb1b",
+   "topics": [
+    "Essential Tremor: Intention vs Rest & Propranolol"
+   ],
+   "q": "A 62-year-old man with essential tremor has asthma, so propranolol is contraindicated. Which alternative is appropriate?",
+   "options": {
+    "A": "Ropinirole",
+    "B": "Primidone",
+    "C": "Carbidopa/levodopa",
+    "D": "Trihexyphenidyl"
+   },
+   "correct": "B",
+   "explanation": "Primidone is first-line alternative therapy for essential tremor. Dopaminergic drugs are not effective."
+  },
+  {
+   "id": "q_2932f52f",
+   "topics": [
+    "Dystonia: Focal (Torticollis), Segmental & Generalized"
+   ],
+   "q": "A 38-year-old woman has involuntary neck turning to the right with sustained contraction, which improves when she touches her chin lightly. What is the diagnosis and best treatment?",
+   "options": {
+    "A": "Tardive dyskinesia; benztropine",
+    "B": "Myasthenia gravis; pyridostigmine",
+    "C": "Cervical dystonia; botulinum toxin injections",
+    "D": "Parkinson disease; levodopa"
+   },
+   "correct": "C",
+   "explanation": "Sensory trick (geste antagoniste) with sustained neck contraction is cervical dystonia, and botulinum toxin is first-line for focal dystonia."
+  },
+  {
+   "id": "q_242b68f4",
+   "topics": [
+    "Dystonia: Focal (Torticollis), Segmental & Generalized"
+   ],
+   "q": "A 22-year-old man has generalized dystonia beginning in a leg at age 8 with a mutation in TOR1A (DYT1). What is the inheritance pattern?",
+   "options": {
+    "A": "Mitochondrial",
+    "B": "Autosomal recessive",
+    "C": "Autosomal dominant with reduced penetrance",
+    "D": "X-linked recessive"
+   },
+   "correct": "C",
+   "explanation": "DYT1 early-onset generalized dystonia is autosomal dominant with about 30% penetrance."
+  },
+  {
+   "id": "q_ace84f52",
+   "topics": [
+    "Dystonia: Focal (Torticollis), Segmental & Generalized"
+   ],
+   "q": "A 12-year-old boy has dystonia with marked diurnal variation, worse in the evening, and dramatic improvement with low-dose levodopa. What is the diagnosis?",
+   "options": {
+    "A": "Huntington disease",
+    "B": "Wilson disease",
+    "C": "Dopa-responsive dystonia (Segawa)",
+    "D": "Tardive dystonia"
+   },
+   "correct": "C",
+   "explanation": "Dopa-responsive dystonia shows diurnal fluctuation and a dramatic, sustained response to low-dose levodopa."
+  },
+  {
+   "id": "q_fe34dd68",
+   "topics": [
+    "Multiple Sclerosis: McDonald Criteria, Relapsing-Remitting & DMTs"
+   ],
+   "q": "A 28-year-old woman has episodes of unilateral optic neuritis and, 8 months later, numbness of the legs. MRI shows periventricular and juxtacortical T2 lesions, with new enhancing lesions on the follow-up scan. CSF has oligoclonal bands. What is the most likely diagnosis?",
+   "options": {
+    "A": "Relapsing-remitting multiple sclerosis",
+    "B": "CNS lupus",
+    "C": "Neuromyelitis optica",
+    "D": "Acute disseminated encephalomyelitis"
+   },
+   "correct": "A",
+   "explanation": "Attacks separated in time and space with typical lesions and oligoclonal bands indicate MS per McDonald criteria. Typical lesions are periventricular, juxtacortical, infratentorial, or spinal cord."
+  },
+  {
+   "id": "q_f5c94a24",
+   "topics": [
+    "Multiple Sclerosis: McDonald Criteria, Relapsing-Remitting & DMTs"
+   ],
+   "q": "Which of the following is a monoclonal antibody against CD20 approved for relapsing and primary progressive multiple sclerosis?",
+   "options": {
+    "A": "Fingolimod",
+    "B": "Interferon beta",
+    "C": "Natalizumab",
+    "D": "Ocrelizumab"
+   },
+   "correct": "D",
+   "explanation": "Ocrelizumab is an anti-CD20 antibody used in relapsing and primary progressive MS. Natalizumab targets alpha-4 integrin and fingolimod is an S1P modulator."
+  },
+  {
+   "id": "q_5a77a828",
+   "topics": [
+    "Multiple Sclerosis: McDonald Criteria, Relapsing-Remitting & DMTs"
+   ],
+   "q": "A patient with MS receiving natalizumab develops subacute progressive weakness, visual changes, and new white-matter lesions on MRI without enhancement. Which test confirms the complication?",
+   "options": {
+    "A": "CSF JC virus PCR",
+    "B": "HIV viral load",
+    "C": "Serum AQP4-IgG",
+    "D": "CSF VDRL"
+   },
+   "correct": "A",
+   "explanation": "Natalizumab increases the risk of PML, a JC virus infection; CSF JC virus PCR supports the diagnosis."
+  },
+  {
+   "id": "q_85ea886e",
+   "topics": [
+    "Neuromyelitis Optica (Devic's): AQP4-IgG & MOGAD"
+   ],
+   "q": "A 35-year-old woman has bilateral visual loss and a longitudinally extensive transverse myelitis spanning 4 vertebral segments. Which test is most specific?",
+   "options": {
+    "A": "Oligoclonal bands",
+    "B": "ANA",
+    "C": "Serum aquaporin-4 IgG",
+    "D": "ACE level"
+   },
+   "correct": "C",
+   "explanation": "Optic neuritis plus longitudinally extensive transverse myelitis suggests NMOSD, confirmed by AQP4-IgG. Oligoclonal bands are usually absent in NMO."
+  },
+  {
+   "id": "q_a02fd041",
+   "topics": [
+    "Neuromyelitis Optica (Devic's): AQP4-IgG & MOGAD"
+   ],
+   "q": "Which treatment should be avoided in neuromyelitis optica spectrum disorder because it may worsen disease?",
+   "options": {
+    "A": "Inebilizumab",
+    "B": "Interferon beta",
+    "C": "Rituximab",
+    "D": "Eculizumab"
+   },
+   "correct": "B",
+   "explanation": "Interferon beta and other MS disease-modifying drugs such as fingolimod and natalizumab may worsen NMOSD. Eculizumab, inebilizumab, satralizumab, and rituximab are used."
+  },
+  {
+   "id": "q_5c113a99",
+   "topics": [
+    "Neuromyelitis Optica (Devic's): AQP4-IgG & MOGAD"
+   ],
+   "q": "A child has optic neuritis and acute disseminated encephalomyelitis-like illness with AQP4-IgG negative and positive anti-MOG antibodies. What is the diagnosis?",
+   "options": {
+    "A": "Classic MS",
+    "B": "MOG antibody-associated disease",
+    "C": "Susac syndrome",
+    "D": "Neurosarcoidosis"
+   },
+   "correct": "B",
+   "explanation": "MOGAD is defined by MOG-IgG positivity and often occurs in children with ADEM-like presentations and optic neuritis. It is usually AQP4-negative."
+  },
+  {
+   "id": "q_a0b9dc9c",
+   "topics": [
+    "Guillain-Barré Syndrome: Ascending Paralysis, CSF Albumin-Cell Dissociation & IVIG"
+   ],
+   "q": "A 30-year-old man develops ascending symmetric leg weakness and areflexia 2 weeks after Campylobacter jejuni gastroenteritis. CSF shows protein 120 mg/dL with 2 cells/uL. What is the most likely diagnosis?",
+   "options": {
+    "A": "Myasthenia gravis",
+    "B": "Guillain-Barré syndrome",
+    "C": "Transverse myelitis",
+    "D": "Poliomyelitis"
+   },
+   "correct": "B",
+   "explanation": "Ascending weakness, areflexia after infection, and albuminocytologic dissociation indicate GBS. Campylobacter is the most common trigger."
+  },
+  {
+   "id": "q_e42e7c16",
+   "topics": [
+    "Guillain-Barré Syndrome: Ascending Paralysis, CSF Albumin-Cell Dissociation & IVIG"
+   ],
+   "q": "A patient with Guillain-Barré syndrome is unable to walk. Which is the most appropriate treatment?",
+   "options": {
+    "A": "IVIG or plasma exchange",
+    "B": "Pyridostigmine",
+    "C": "Oral prednisone",
+    "D": "Riluzole"
+   },
+   "correct": "A",
+   "explanation": "IVIG or plasmapheresis shortens recovery in GBS. Corticosteroids are not effective."
+  },
+  {
+   "id": "q_6c4fb1e7",
+   "topics": [
+    "Guillain-Barré Syndrome: Ascending Paralysis, CSF Albumin-Cell Dissociation & IVIG"
+   ],
+   "q": "Which is the most important parameter to monitor in a hospitalized patient with Guillain-Barré syndrome to detect impending respiratory failure?",
+   "options": {
+    "A": "Serum CK",
+    "B": "Pulse oximetry alone",
+    "C": "Forced vital capacity",
+    "D": "Deep tendon reflexes"
+   },
+   "correct": "C",
+   "explanation": "FVC and negative inspiratory force detect respiratory muscle weakness; intubation is considered when FVC falls below about 20 mL/kg. Oximetry drops late."
+  },
+  {
+   "id": "q_68a4e45d",
+   "topics": [
+    "CIDP: Steroid vs IVIG vs Plasmapheresis"
+   ],
+   "q": "A 50-year-old man has progressive symmetric proximal and distal weakness with areflexia over 4 months. EMG shows demyelination, and CSF protein is elevated. What is the most likely diagnosis?",
+   "options": {
+    "A": "Chronic inflammatory demyelinating polyneuropathy",
+    "B": "ALS",
+    "C": "Myasthenia gravis",
+    "D": "Guillain-Barré syndrome"
+   },
+   "correct": "A",
+   "explanation": "Progression for more than 8 weeks with demyelinating features distinguishes CIDP from GBS."
+  },
+  {
+   "id": "q_d239651f",
+   "topics": [
+    "CIDP: Steroid vs IVIG vs Plasmapheresis"
+   ],
+   "q": "Which treatments are first-line for CIDP?",
+   "options": {
+    "A": "Pyridostigmine only",
+    "B": "Corticosteroids, IVIG, or plasma exchange",
+    "C": "Natalizumab",
+    "D": "Riluzole only"
+   },
+   "correct": "B",
+   "explanation": "Steroids, IVIG, and plasmapheresis are all effective first-line options in CIDP. In contrast to GBS, corticosteroids work."
+  },
+  {
+   "id": "q_1aca5f2e",
+   "topics": [
+    "CIDP: Steroid vs IVIG vs Plasmapheresis"
+   ],
+   "q": "A patient with CIDP is also found to have a serum monoclonal IgM paraprotein with anti-MAG antibodies. Why does this matter for management?",
+   "options": {
+    "A": "Distal sensory neuropathy with anti-MAG often responds poorly to IVIG and steroids",
+    "B": "It confirms GBS",
+    "C": "It predicts excellent steroid response",
+    "D": "It indicates myasthenia gravis"
+   },
+   "correct": "A",
+   "explanation": "Anti-MAG neuropathy is a paraproteinemic neuropathy that responds poorly to standard CIDP therapies; rituximab may be used."
+  },
+  {
+   "id": "q_05d3271a",
+   "topics": [
+    "Myasthenia Gravis: AChR Antibodies, Edrophonium Test & Thymectomy"
+   ],
+   "q": "A 24-year-old woman has ptosis and diplopia worsening by evening and with sustained upgaze. Which antibody is most likely found?",
+   "options": {
+    "A": "Anti-VGCC antibody",
+    "B": "Anti-acetylcholine receptor antibody",
+    "C": "Anti-Hu antibody",
+    "D": "Anti-GAD antibody"
+   },
+   "correct": "B",
+   "explanation": "Fatigable ocular weakness is myasthenia gravis, most often with anti-AChR antibodies."
+  },
+  {
+   "id": "q_3f1ed91b",
+   "topics": [
+    "Myasthenia Gravis: AChR Antibodies, Edrophonium Test & Thymectomy"
+   ],
+   "q": "A 32-year-old woman with generalized myasthenia gravis and AChR antibodies has a thymoma on CT. What is the best management?",
+   "options": {
+    "A": "Rituximab only",
+    "B": "Observation",
+    "C": "Radiation only",
+    "D": "Thymectomy"
+   },
+   "correct": "D",
+   "explanation": "Thymectomy is indicated for thymoma, and for AChR-positive generalized MG in patients under about 60."
+  },
+  {
+   "id": "q_186afada",
+   "topics": [
+    "Lambert-Eaton Syndrome: VGCC Antibodies & Paraneoplastic"
+   ],
+   "q": "A 62-year-old smoker has proximal leg weakness that improves after repeated contraction, dry mouth, and hyporeflexia. Which tumor is most strongly associated?",
+   "options": {
+    "A": "Adenocarcinoma of colon",
+    "B": "Thymoma",
+    "C": "Squamous cell lung cancer",
+    "D": "Small cell lung cancer"
+   },
+   "correct": "D",
+   "explanation": "Lambert-Eaton syndrome is paraneoplastic in about half of cases, usually small cell lung cancer."
+  },
+  {
+   "id": "q_324360cf",
+   "topics": [
+    "Lambert-Eaton Syndrome: VGCC Antibodies & Paraneoplastic"
+   ],
+   "q": "Which is the underlying mechanism of Lambert-Eaton myasthenic syndrome?",
+   "options": {
+    "A": "Antibodies against MuSK",
+    "B": "Antibodies against presynaptic voltage-gated calcium channels reducing acetylcholine release",
+    "C": "Botulinum toxin cleaving SNARE proteins",
+    "D": "Antibodies against postsynaptic AChR"
+   },
+   "correct": "B",
+   "explanation": "P/Q-type VGCC antibodies decrease presynaptic ACh release. AChR antibodies cause myasthenia gravis."
+  },
+  {
+   "id": "q_1c7cf3f1",
+   "topics": [
+    "Lambert-Eaton Syndrome: VGCC Antibodies & Paraneoplastic"
+   ],
+   "q": "What is the typical repetitive nerve stimulation finding in Lambert-Eaton syndrome?",
+   "options": {
+    "A": "Normal response",
+    "B": "Fibrillation potentials",
+    "C": "Decremental response at low-frequency stimulation only",
+    "D": "Incremental response at high-frequency stimulation"
+   },
+   "correct": "D",
+   "explanation": "LEMS shows low baseline CMAP and a marked increment with high-frequency stimulation or after brief exercise."
+  },
+  {
+   "id": "q_a3c4324e",
+   "topics": [
+    "Amyotrophic Lateral Sclerosis (ALS): UMN + LMN Signs & Riluzole"
+   ],
+   "q": "A 58-year-old man has progressive hand weakness with fasciculations, atrophy, hyperreflexia in the legs, and a positive Babinski sign. Sensation and sphincter function are normal. What is the diagnosis?",
+   "options": {
+    "A": "Spinal muscular atrophy",
+    "B": "Cervical spondylotic myelopathy",
+    "C": "Amyotrophic lateral sclerosis",
+    "D": "Multiple sclerosis"
+   },
+   "correct": "C",
+   "explanation": "Combined UMN and LMN signs without sensory loss is ALS."
+  },
+  {
+   "id": "q_f017e195",
+   "topics": [
+    "Amyotrophic Lateral Sclerosis (ALS): UMN + LMN Signs & Riluzole"
+   ],
+   "q": "Which is the mechanism of riluzole in ALS?",
+   "options": {
+    "A": "Increases dopamine",
+    "B": "Reduces glutamate release / inhibits glutamatergic transmission",
+    "C": "Inhibits complement",
+    "D": "Blocks acetylcholinesterase"
+   },
+   "correct": "B",
+   "explanation": "Riluzole modestly prolongs survival by reducing glutamate excitotoxicity."
+  },
+  {
+   "id": "q_0581ec1d",
+   "topics": [
+    "Spinal Muscular Atrophy: SMN1 Deletion & Nusinersen"
+   ],
+   "q": "An infant has hypotonia, tongue fasciculations, areflexia, and preserved cognition and alertness. Genetic testing shows homozygous SMN1 deletion. What is the diagnosis and inheritance?",
+   "options": {
+    "A": "Congenital myasthenia; autosomal dominant",
+    "B": "Spinal muscular atrophy; autosomal recessive",
+    "C": "Duchenne dystrophy; X-linked recessive",
+    "D": "Pompe disease; X-linked"
+   },
+   "correct": "B",
+   "explanation": "SMA type 1 is caused by SMN1 deletion on chromosome 5q with autosomal recessive inheritance and anterior horn cell loss."
+  },
+  {
+   "id": "q_ec498777",
+   "topics": [
+    "Spinal Muscular Atrophy: SMN1 Deletion & Nusinersen"
+   ],
+   "q": "Which treatment for spinal muscular atrophy is an antisense oligonucleotide that modifies SMN2 splicing?",
+   "options": {
+    "A": "Riluzole",
+    "B": "Nusinersen",
+    "C": "Edaravone",
+    "D": "Eteplirsen"
+   },
+   "correct": "B",
+   "explanation": "Nusinersen is given intrathecally to increase full-length SMN protein from SMN2. Eteplirsen is for Duchenne."
+  },
+  {
+   "id": "q_62eb864a",
+   "topics": [
+    "Spinal Muscular Atrophy: SMN1 Deletion & Nusinersen"
+   ],
+   "q": "Disease severity in SMA correlates with which factor?",
+   "options": {
+    "A": "SMN2 copy number",
+    "B": "CAG repeat length",
+    "C": "Dystrophin level",
+    "D": "AChR titer"
+   },
+   "correct": "A",
+   "explanation": "More SMN2 copies yield more functional SMN protein and a milder phenotype."
+  },
+  {
+   "id": "q_c1374c7a",
+   "topics": [
+    "Peripheral Neuropathy: Axonal vs Demyelinating, Length-Dependent"
+   ],
+   "q": "A nerve conduction study shows reduced amplitudes with preserved conduction velocities and distal latencies. What type of neuropathy is this?",
+   "options": {
+    "A": "Neuromuscular junction disorder",
+    "B": "Axonal",
+    "C": "Myopathy",
+    "D": "Demyelinating"
+   },
+   "correct": "B",
+   "explanation": "Axonal neuropathy reduces amplitude; demyelinating neuropathy slows velocity and prolongs latency."
+  },
+  {
+   "id": "q_e280e0bc",
+   "topics": [
+    "Peripheral Neuropathy: Axonal vs Demyelinating, Length-Dependent"
+   ],
+   "q": "Why do length-dependent neuropathies present with a stocking-glove pattern?",
+   "options": {
+    "A": "Dorsal root ganglia are infarcted",
+    "B": "Longest axons are most vulnerable to metabolic or toxic injury",
+    "C": "Neuromuscular junction is blocked",
+    "D": "Anterior horn cells are destroyed"
+   },
+   "correct": "B",
+   "explanation": "The longest axons, supplying the feet, fail first, giving distal-to-proximal progression."
+  },
+  {
+   "id": "q_ce35dfef",
+   "topics": [
+    "Peripheral Neuropathy: Axonal vs Demyelinating, Length-Dependent"
+   ],
+   "q": "A 45-year-old alcoholic has painful burning feet and distal sensory loss with a low serum vitamin B1 level. Which treatment is most appropriate?",
+   "options": {
+    "A": "Prednisone",
+    "B": "Thiamine",
+    "C": "IVIG",
+    "D": "Pyridoxine in high doses"
+   },
+   "correct": "B",
+   "explanation": "Thiamine deficiency causes axonal polyneuropathy in alcohol use. High-dose pyridoxine itself causes neuropathy."
+  },
+  {
+   "id": "q_8981824c",
+   "topics": [
+    "Diabetic Peripheral Neuropathy: Painful & Loss of Protective Sensation"
+   ],
+   "q": "A 58-year-old man with type 2 diabetes has burning pain in both feet at night. Which is first-line for painful diabetic neuropathy?",
+   "options": {
+    "A": "Duloxetine, pregabalin, or gabapentin",
+    "B": "Acetaminophen",
+    "C": "Opioids",
+    "D": "NSAIDs"
+   },
+   "correct": "A",
+   "explanation": "Duloxetine, pregabalin, gabapentin, and TCAs are first-line; opioids are not recommended."
+  },
+  {
+   "id": "q_7362b03c",
+   "topics": [
+    "Diabetic Peripheral Neuropathy: Painful & Loss of Protective Sensation"
+   ],
+   "q": "At a routine diabetic visit, which test best screens for loss of protective sensation?",
+   "options": {
+    "A": "Serum B12",
+    "B": "CT scan",
+    "C": "Ankle-brachial index",
+    "D": "10-g monofilament testing"
+   },
+   "correct": "D",
+   "explanation": "Annual monofilament testing identifies feet at risk for ulceration. ABI assesses vascular disease."
+  },
+  {
+   "id": "q_692ebabf",
+   "topics": [
+    "Diabetic Peripheral Neuropathy: Painful & Loss of Protective Sensation"
+   ],
+   "q": "A man with diabetes presents with sudden-onset severe thigh pain and weakness with quadriceps wasting. What is this condition?",
+   "options": {
+    "A": "Length-dependent distal polyneuropathy",
+    "B": "Femoral hernia",
+    "C": "Guillain-Barré syndrome",
+    "D": "Diabetic amyotrophy"
+   },
+   "correct": "D",
+   "explanation": "Diabetic amyotrophy (lumbosacral radiculoplexus neuropathy) causes asymmetric proximal pain and weakness."
+  },
+  {
+   "id": "q_72c3353e",
+   "topics": [
+    "Carpal Tunnel Syndrome: Median Nerve Entrapment"
+   ],
+   "q": "A 50-year-old woman who types all day has nocturnal tingling of the thumb, index and middle fingers that improves when she shakes her hand. Sensation over the thenar eminence is normal. What best explains the preserved thenar sensation?",
+   "options": {
+    "A": "The palmar cutaneous branch of the median nerve arises proximal to the flexor retinaculum",
+    "B": "The recurrent motor branch carries cutaneous fibers to the thenar skin",
+    "C": "The superficial radial nerve supplies the thenar eminence",
+    "D": "The ulnar nerve supplies the thenar eminence"
+   },
+   "correct": "A",
+   "explanation": "The palmar cutaneous branch leaves the median nerve before the carpal tunnel and passes superficial to the retinaculum, so thenar skin sensation is spared in carpal tunnel syndrome. The ulnar nerve supplies the hypothenar region, not the thenar eminence."
+  },
+  {
+   "id": "q_bbac4b14",
+   "topics": [
+    "Carpal Tunnel Syndrome: Median Nerve Entrapment"
+   ],
+   "q": "A 38-year-old man has intermittent numbness of the radial three and a half digits, worse at night, for 2 months. Examination shows a positive Phalen test and no thenar atrophy or weakness. What is the most appropriate initial management?",
+   "options": {
+    "A": "Cervical collar and traction",
+    "B": "Neutral-position wrist splint at night",
+    "C": "Oral gabapentin as monotherapy",
+    "D": "Immediate surgical release of the flexor retinaculum"
+   },
+   "correct": "B",
+   "explanation": "Mild to moderate carpal tunnel syndrome without motor deficit is treated first with night splinting in neutral position, with or without a corticosteroid injection. Surgery is reserved for refractory disease, thenar atrophy or severe axonal loss."
+  },
+  {
+   "id": "q_68dbe907",
+   "topics": [
+    "Carpal Tunnel Syndrome: Median Nerve Entrapment"
+   ],
+   "q": "A 45-year-old woman with suspected carpal tunnel syndrome undergoes nerve conduction studies. Which finding is most consistent with the diagnosis?",
+   "options": {
+    "A": "Reduced ulnar sensory amplitude with slowing across the elbow",
+    "B": "Normal sensory potentials with paraspinal fibrillations",
+    "C": "Decremental response on repetitive stimulation",
+    "D": "Prolonged median distal sensory and motor latencies across the wrist with normal ulnar studies"
+   },
+   "correct": "D",
+   "explanation": "Focal slowing of median conduction across the wrist, with normal ulnar studies, localizes the lesion to the carpal tunnel. Normal sensory potentials with paraspinal denervation suggest radiculopathy, and a decrement suggests neuromuscular junction disease."
+  },
+  {
+   "id": "q_f4e87ca1",
+   "topics": [
+    "Bell's Palsy: LMN Facial Palsy & Steroids"
+   ],
+   "q": "A 32-year-old man wakes with right facial droop, inability to close the right eye and drooling. The forehead cannot be wrinkled on the right. What finding best distinguishes this from a stroke?",
+   "options": {
+    "A": "Loss of the nasolabial fold",
+    "B": "Drooping of the mouth corner",
+    "C": "Paralysis of the forehead on the affected side",
+    "D": "Drooling from the affected side"
+   },
+   "correct": "C",
+   "explanation": "Forehead muscles receive bilateral cortical input, so an upper motor neuron lesion spares the forehead. Involvement of the forehead indicates a lower motor neuron (facial nerve) lesion such as Bell's palsy. The other findings occur in both."
+  },
+  {
+   "id": "q_cf4c3d0b",
+   "topics": [
+    "Bell's Palsy: LMN Facial Palsy & Steroids"
+   ],
+   "q": "A 40-year-old woman presents 24 hours after onset of unilateral lower motor neuron facial palsy with no rash or ear vesicles. What is the most appropriate treatment?",
+   "options": {
+    "A": "Oral prednisone started within 72 hours of onset, plus eye protection",
+    "B": "Surgical decompression of the facial canal",
+    "C": "Intravenous immunoglobulin",
+    "D": "Observation alone with no medication"
+   },
+   "correct": "A",
+   "explanation": "Early corticosteroids improve the likelihood of complete recovery in Bell's palsy, and eye lubrication and taping protect the cornea. Surgical decompression is not routine, and antivirals alone are not recommended."
+  },
+  {
+   "id": "q_41fab5f6",
+   "topics": [
+    "Bell's Palsy: LMN Facial Palsy & Steroids"
+   ],
+   "q": "Four months after Bell's palsy, a patient notes tearing of the affected eye whenever she eats. What is the mechanism?",
+   "options": {
+    "A": "Damage to the greater petrosal nerve causing reduced tearing",
+    "B": "Persistent denervation of the orbicularis oculi",
+    "C": "Aberrant regeneration with misdirected salivatory fibers reaching the lacrimal gland",
+    "D": "Involvement of the trigeminal ophthalmic division"
+   },
+   "correct": "C",
+   "explanation": "Crocodile tears result from misdirected regrowth of parasympathetic fibers originally destined for the salivary glands onto the lacrimal gland. Reduced tearing would be expected with a proximal lesion, not tearing with eating."
+  },
+  {
+   "id": "q_80fb5ae1",
+   "topics": [
+    "Trigeminal Neuralgia: Lancinating Pain & Carbamazepine"
+   ],
+   "q": "A 62-year-old woman has brief, electric shock-like pains in the right cheek triggered by chewing and light touch. Neurologic exam is normal. What is the most common underlying cause?",
+   "options": {
+    "A": "Cavernous sinus thrombosis",
+    "B": "Demyelinating plaque in the trigeminal nucleus",
+    "C": "Herpes zoster reactivation in the Gasserian ganglion",
+    "D": "Vascular compression of the trigeminal root near the pons, often by the superior cerebellar artery"
+   },
+   "correct": "D",
+   "explanation": "Classic trigeminal neuralgia is usually caused by vascular compression of the root entry zone with focal demyelination. Secondary causes such as MS or tumor are more likely in younger patients or when sensory deficits are present."
+  },
+  {
+   "id": "q_b7406d9f",
+   "topics": [
+    "Trigeminal Neuralgia: Lancinating Pain & Carbamazepine"
+   ],
+   "q": "A 29-year-old woman has episodic lancinating pain in the left V2 distribution. She also had an episode of optic neuritis last year. What is the most appropriate next step?",
+   "options": {
+    "A": "Immediate microvascular decompression",
+    "B": "Start carbamazepine and reassess in 1 year without imaging",
+    "C": "Lumbar puncture only",
+    "D": "MRI of the brain"
+   },
+   "correct": "D",
+   "explanation": "Trigeminal neuralgia in a young patient or with prior neurologic symptoms should prompt MRI to look for multiple sclerosis or a structural lesion. Carbamazepine may be started for pain, but imaging is needed to establish the cause."
+  },
+  {
+   "id": "q_44e73056",
+   "topics": [
+    "Brachial Plexus Injuries: Erb's & Klumpke's Palsy"
+   ],
+   "q": "A newborn delivered after shoulder dystocia holds the right arm adducted, internally rotated, with the elbow extended and the forearm pronated. Which roots are injured?",
+   "options": {
+    "A": "C8-T1",
+    "B": "T1 only",
+    "C": "C7-C8",
+    "D": "C5-C6"
+   },
+   "correct": "D",
+   "explanation": "Erb's palsy affects the upper trunk (C5-C6), weakening deltoid, supraspinatus, infraspinatus and biceps, producing the waiter's tip posture. Lower root injury causes hand weakness."
+  },
+  {
+   "id": "q_2e124fec",
+   "topics": [
+    "Brachial Plexus Injuries: Erb's & Klumpke's Palsy"
+   ],
+   "q": "A man grabs a branch while falling from a tree. He develops weakness of the intrinsic hand muscles, a claw hand, sensory loss on the medial forearm and ipsilateral ptosis with miosis. Which roots are involved?",
+   "options": {
+    "A": "C8-T1",
+    "B": "C4-C5",
+    "C": "C5-C6",
+    "D": "C6-C7"
+   },
+   "correct": "A",
+   "explanation": "Klumpke's palsy involves the lower trunk (C8-T1) from hyperabduction traction. T1 involvement damages sympathetic fibers, producing Horner syndrome."
+  },
+  {
+   "id": "q_f6b59f7e",
+   "topics": [
+    "Brachial Plexus Injuries: Erb's & Klumpke's Palsy"
+   ],
+   "q": "A 2-week-old infant has a right Erb's palsy with no fractures. What is the best management?",
+   "options": {
+    "A": "Immobilization in a rigid cast for 6 weeks",
+    "B": "Immediate nerve grafting in the first week",
+    "C": "Physical therapy with observation, and surgical referral if there is no antigravity biceps function by about 3 months",
+    "D": "High-dose corticosteroids"
+   },
+   "correct": "C",
+   "explanation": "Most neonatal brachial plexus palsies recover spontaneously. Failure of biceps recovery by about 3 months suggests root avulsion or severe injury and is an indication for surgical exploration."
+  },
+  {
+   "id": "q_11e96f93",
+   "topics": [
+    "Cervical & Lumbar Radiculopathy: Nerve Root Levels & MRI"
+   ],
+   "q": "A 45-year-old man has neck pain radiating down the posterior arm to the middle finger, with weak elbow extension and a diminished triceps reflex. Which root is most likely affected?",
+   "options": {
+    "A": "C7",
+    "B": "C6",
+    "C": "C8",
+    "D": "C5"
+   },
+   "correct": "A",
+   "explanation": "C7 radiculopathy causes triceps weakness, a reduced triceps reflex and middle finger sensory loss. C6 affects biceps and brachioradialis reflexes and the thumb, and C8 affects finger flexors and the little finger."
+  },
+  {
+   "id": "q_cfa3aa70",
+   "topics": [
+    "Cervical & Lumbar Radiculopathy: Nerve Root Levels & MRI"
+   ],
+   "q": "A 50-year-old man has sciatica radiating to the lateral foot, weak plantar flexion and an absent ankle jerk. Which root is most likely compressed?",
+   "options": {
+    "A": "S1",
+    "B": "L5",
+    "C": "L3",
+    "D": "L4"
+   },
+   "correct": "A",
+   "explanation": "S1 radiculopathy produces weak plantar flexion, lateral foot sensory loss and a lost ankle reflex. L5 causes foot drop and dorsal foot numbness with a preserved ankle jerk, and L4 reduces the knee jerk."
+  },
+  {
+   "id": "q_967eface",
+   "topics": [
+    "Cervical & Lumbar Radiculopathy: Nerve Root Levels & MRI"
+   ],
+   "q": "A 42-year-old man has had 3 weeks of low back pain radiating below the knee with a positive straight-leg raise. Strength, reflexes, bladder and bowel function are normal, and there is no fever or history of cancer. What is the best next step?",
+   "options": {
+    "A": "Lumbar puncture",
+    "B": "Conservative management with NSAIDs and staying active, without MRI",
+    "C": "Immediate surgical discectomy",
+    "D": "Urgent lumbar MRI"
+   },
+   "correct": "B",
+   "explanation": "Uncomplicated lumbar radiculopathy without red flags or progressive deficit usually improves with conservative care. MRI is reserved for cauda equina features, progressive weakness, suspected infection or malignancy, or persistent symptoms beyond about 6 weeks."
+  },
+  {
+   "id": "q_5d63c5b3",
+   "topics": [
+    "CNS Infections: Bacterial Meningitis, Viral Encephalitis, Brain Abscess"
+   ],
+   "q": "A 68-year-old man has fever, headache, neck stiffness and confusion. CSF shows neutrophilic pleocytosis, low glucose and high protein. Which empiric regimen is most appropriate?",
+   "options": {
+    "A": "Acyclovir alone",
+    "B": "Ceftriaxone and vancomycin without ampicillin",
+    "C": "Ceftriaxone, vancomycin and ampicillin, with dexamethasone",
+    "D": "Ceftriaxone alone"
+   },
+   "correct": "C",
+   "explanation": "Patients over 50 need ampicillin added to cover Listeria monocytogenes, along with ceftriaxone and vancomycin for pneumococcus and meningococcus. Dexamethasone is given with or before the first antibiotic dose."
+  },
+  {
+   "id": "q_f3bb5f8a",
+   "topics": [
+    "CNS Infections: Bacterial Meningitis, Viral Encephalitis, Brain Abscess"
+   ],
+   "q": "A 35-year-old man with cyanotic congenital heart disease has headache, low-grade fever and left hemiparesis. Contrast CT shows a ring-enhancing lesion. Which organism is most likely responsible?",
+   "options": {
+    "A": "Viridans group streptococci",
+    "B": "Cryptococcus neoformans",
+    "C": "Toxoplasma gondii",
+    "D": "Streptococcus agalactiae"
+   },
+   "correct": "A",
+   "explanation": "Right-to-left shunts bypass pulmonary filtration and allow bacteria into the brain, where Streptococcus species cause abscesses. Toxoplasma and Cryptococcus occur mainly in advanced HIV."
+  },
+  {
+   "id": "q_4ef4f74e",
+   "topics": [
+    "CNS Infections: Bacterial Meningitis, Viral Encephalitis, Brain Abscess"
+   ],
+   "q": "A 24-year-old man has 3 days of fever, headache and confusion. CSF: 120 WBC/uL (90% lymphocytes), normal glucose, protein mildly elevated. Which CSF profile best matches the condition?",
+   "options": {
+    "A": "Neutrophilic pleocytosis with markedly low glucose",
+    "B": "Lymphocytic pleocytosis with markedly low glucose and very high protein",
+    "C": "Normal cell count with markedly elevated protein",
+    "D": "Lymphocytic pleocytosis with normal glucose and mildly elevated protein"
+   },
+   "correct": "D",
+   "explanation": "Viral encephalitis and meningitis typically show a lymphocytic pleocytosis with normal glucose and mildly raised protein. Low glucose suggests bacterial, tuberculous or fungal infection, and albuminocytologic dissociation suggests Guillain-Barre syndrome."
+  },
+  {
+   "id": "q_eee5a4f1",
+   "topics": [
+    "Herpes Encephalitis: Temporal Lobe, PCR & Acyclovir"
+   ],
+   "q": "A 45-year-old man has fever, behavioral change, olfactory hallucinations and a focal seizure. MRI shows T2/FLAIR hyperintensity in the medial temporal lobe. Which test best confirms the diagnosis?",
+   "options": {
+    "A": "Serum HSV IgM",
+    "B": "CSF HSV PCR",
+    "C": "CSF viral culture",
+    "D": "Brain biopsy as first-line test"
+   },
+   "correct": "B",
+   "explanation": "HSV-1 encephalitis involves the temporal and orbitofrontal lobes, and CSF PCR is highly sensitive and specific. Culture is insensitive, and biopsy is reserved for rare diagnostic dilemmas."
+  },
+  {
+   "id": "q_3566edc7",
+   "topics": [
+    "Herpes Encephalitis: Temporal Lobe, PCR & Acyclovir"
+   ],
+   "q": "A 55-year-old woman with fever, confusion and temporal lobe changes on CT is awaiting lumbar puncture results. What is the most appropriate action now?",
+   "options": {
+    "A": "Wait for CSF PCR before starting treatment",
+    "B": "Start high-dose corticosteroids alone",
+    "C": "Start intravenous acyclovir immediately",
+    "D": "Start oral valacyclovir"
+   },
+   "correct": "C",
+   "explanation": "Delay in acyclovir increases mortality and morbidity in HSV encephalitis, so treatment is begun empirically and continued until PCR is negative. Oral therapy is inadequate for CNS disease."
+  },
+  {
+   "id": "q_e5567d3c",
+   "topics": [
+    "Herpes Encephalitis: Temporal Lobe, PCR & Acyclovir"
+   ],
+   "q": "A patient receiving IV acyclovir for HSV encephalitis develops a rising creatinine. What is the mechanism and best prevention?",
+   "options": {
+    "A": "Crystal precipitation in renal tubules, prevented by adequate hydration",
+    "B": "Afferent arteriolar vasoconstriction, prevented by NSAIDs",
+    "C": "Hemolytic uremic syndrome, prevented by plasma exchange",
+    "D": "Immune-complex glomerulonephritis, prevented by steroids"
+   },
+   "correct": "A",
+   "explanation": "IV acyclovir can crystallize in renal tubules causing obstructive nephropathy, so patients should be well hydrated and doses adjusted for renal function."
+  },
+  {
+   "id": "q_b84f9eed",
+   "topics": [
+    "Cryptococcal Meningitis: India Ink, Cryptococcal Antigen & Amphotericin"
+   ],
+   "q": "A 38-year-old man with HIV (CD4 40/uL) has 2 weeks of headache. CSF India ink shows encapsulated yeast. Opening pressure is 38 cm H2O and he has severe headache. What is the best next step in addition to antifungal therapy?",
+   "options": {
+    "A": "Repeated therapeutic lumbar punctures",
+    "B": "Dexamethasone",
+    "C": "Immediate ART initiation",
+    "D": "Acetazolamide"
+   },
+   "correct": "A",
+   "explanation": "Raised intracranial pressure is common and is managed by serial therapeutic lumbar punctures. Steroids worsen outcomes, acetazolamide is not recommended, and ART is delayed for several weeks to reduce IRIS."
+  },
+  {
+   "id": "q_bbcd7311",
+   "topics": [
+    "Cryptococcal Meningitis: India Ink, Cryptococcal Antigen & Amphotericin"
+   ],
+   "q": "What is the recommended induction therapy for cryptococcal meningitis in an HIV-infected patient?",
+   "options": {
+    "A": "Voriconazole alone",
+    "B": "Caspofungin plus flucytosine",
+    "C": "Fluconazole alone for 2 weeks",
+    "D": "Liposomal amphotericin B plus flucytosine for 2 weeks, followed by fluconazole"
+   },
+   "correct": "D",
+   "explanation": "Amphotericin B with flucytosine is the preferred induction regimen, followed by fluconazole consolidation and maintenance. Echinocandins have no activity against Cryptococcus."
+  },
+  {
+   "id": "q_5c8f7f60",
+   "topics": [
+    "Cryptococcal Meningitis: India Ink, Cryptococcal Antigen & Amphotericin"
+   ],
+   "q": "An HIV-positive patient with subacute headache and fever has a negative India ink stain, but suspicion for cryptococcosis remains high. Which test is most sensitive?",
+   "options": {
+    "A": "CSF cryptococcal antigen",
+    "B": "Repeat India ink after concentrating",
+    "C": "Serum beta-D-glucan",
+    "D": "CSF Gram stain"
+   },
+   "correct": "A",
+   "explanation": "Cryptococcal antigen by latex agglutination or lateral flow assay is more sensitive than India ink, which can miss low fungal burdens. Beta-D-glucan is not useful because Cryptococcus has little beta-glucan."
+  },
+  {
+   "id": "q_90230195",
+   "topics": [
+    "Neuro-syphilis & Neuro-HIV Complications"
+   ],
+   "q": "A 55-year-old man has lightning pains in the legs, a broad-based ataxic gait, absent ankle reflexes, a positive Romberg sign and small irregular pupils that accommodate but do not react to light. Which structures are primarily affected?",
+   "options": {
+    "A": "Anterior horn cells",
+    "B": "Lateral corticospinal tracts",
+    "C": "Cerebellar vermis",
+    "D": "Dorsal columns and dorsal roots"
+   },
+   "correct": "D",
+   "explanation": "Tabes dorsalis results from degeneration of the dorsal roots and posterior columns, causing sensory ataxia, lancinating pains and loss of reflexes. Argyll Robertson pupils accompany it."
+  },
+  {
+   "id": "q_3208732a",
+   "topics": [
+    "Neuro-syphilis & Neuro-HIV Complications"
+   ],
+   "q": "CSF VDRL is positive in a patient with confirmed neurosyphilis. Which treatment is recommended?",
+   "options": {
+    "A": "Oral doxycycline for 7 days",
+    "B": "Oral azithromycin single dose",
+    "C": "Single IM dose of benzathine penicillin",
+    "D": "IV aqueous penicillin G for 10-14 days"
+   },
+   "correct": "D",
+   "explanation": "Neurosyphilis requires IV aqueous crystalline penicillin G for 10-14 days to achieve CNS penetration. Benzathine penicillin does not reach adequate CSF levels."
+  },
+  {
+   "id": "q_bbe047ea",
+   "topics": [
+    "Neuro-syphilis & Neuro-HIV Complications"
+   ],
+   "q": "A 40-year-old man with HIV and a CD4 count of 50/uL has progressive left hemiparesis and visual field loss over weeks. MRI shows non-enhancing white matter lesions without mass effect. CSF PCR is positive for JC virus. What is the diagnosis?",
+   "options": {
+    "A": "Cerebral toxoplasmosis",
+    "B": "Primary CNS lymphoma",
+    "C": "HIV-associated dementia",
+    "D": "Progressive multifocal leukoencephalopathy"
+   },
+   "correct": "D",
+   "explanation": "PML is caused by JC virus infection of oligodendrocytes in severely immunosuppressed patients, producing non-enhancing demyelinating lesions. Toxoplasmosis and lymphoma enhance and cause mass effect."
+  },
+  {
+   "id": "q_838c1e3b",
+   "topics": [
+    "CNS Tumors: Glioblastoma (Temozolomide), Meningioma, Metastases"
+   ],
+   "q": "A 62-year-old man has seizures and a butterfly-shaped, ring-enhancing frontal mass with central necrosis crossing the corpus callosum. Biopsy shows pseudopalisading necrosis. What is the standard treatment after maximal safe resection?",
+   "options": {
+    "A": "Radiation with concurrent temozolomide",
+    "B": "Whole-brain radiation only",
+    "C": "Observation",
+    "D": "Radiation alone"
+   },
+   "correct": "A",
+   "explanation": "Glioblastoma is treated with resection followed by radiotherapy plus temozolomide, an alkylating agent. MGMT promoter methylation predicts better response."
+  },
+  {
+   "id": "q_5a595355",
+   "topics": [
+    "CNS Tumors: Glioblastoma (Temozolomide), Meningioma, Metastases"
+   ],
+   "q": "A 58-year-old woman has slowly progressive headaches. MRI shows an extra-axial dural-based enhancing mass with a dural tail. Which histologic feature is most characteristic?",
+   "options": {
+    "A": "Fried-egg cells with chicken-wire capillaries",
+    "B": "Pseudopalisading necrosis",
+    "C": "Perivascular rosettes",
+    "D": "Psammoma bodies in whorled cells"
+   },
+   "correct": "D",
+   "explanation": "Meningiomas arise from arachnoid cap cells and show whorled patterns with psammoma bodies. Pseudopalisading necrosis characterizes glioblastoma, and fried-egg cells characterize oligodendroglioma."
+  },
+  {
+   "id": "q_b419c49d",
+   "topics": [
+    "CNS Tumors: Glioblastoma (Temozolomide), Meningioma, Metastases"
+   ],
+   "q": "A 60-year-old smoker has headaches and multiple ring-enhancing lesions at the gray-white junction on MRI. Which primary site is the most common source of brain metastases?",
+   "options": {
+    "A": "Colon",
+    "B": "Prostate",
+    "C": "Ovary",
+    "D": "Lung"
+   },
+   "correct": "D",
+   "explanation": "Lung cancer is the most common primary source of brain metastases, followed by breast cancer and melanoma. Metastases are typically multiple and found at the gray-white junction."
+  },
+  {
+   "id": "q_c84bd897",
+   "topics": [
+    "Spinal Cord Tumors: Intramedullary vs Extramedullary"
+   ],
+   "q": "A 38-year-old man has progressive bilateral loss of pain and temperature sensation and hand weakness. MRI shows an expansile enhancing intramedullary mass in the cervical cord with an associated syrinx. What is the most likely tumor?",
+   "options": {
+    "A": "Vertebral metastasis",
+    "B": "Schwannoma",
+    "C": "Ependymoma",
+    "D": "Meningioma"
+   },
+   "correct": "C",
+   "explanation": "Ependymoma is the most common intramedullary tumor in adults, while astrocytoma is more common in children. Meningioma and schwannoma are extramedullary."
+  },
+  {
+   "id": "q_04630414",
+   "topics": [
+    "Spinal Cord Tumors: Intramedullary vs Extramedullary"
+   ],
+   "q": "Which clinical feature favors an extramedullary spinal tumor over an intramedullary tumor?",
+   "options": {
+    "A": "Early bowel and bladder dysfunction with minimal pain",
+    "B": "Symmetric lower motor neuron weakness at the lesion level",
+    "C": "Early radicular pain with asymmetric weakness and a Brown-Sequard pattern",
+    "D": "Early dissociated sensory loss with sacral sensory sparing"
+   },
+   "correct": "C",
+   "explanation": "Extramedullary tumors compress roots and the cord from the side, causing radicular pain and asymmetric deficits. Intramedullary lesions cause dissociated sensory loss and sacral sparing."
+  },
+  {
+   "id": "q_d48c3921",
+   "topics": [
+    "Spinal Cord Tumors: Intramedullary vs Extramedullary"
+   ],
+   "q": "A 62-year-old woman with breast cancer has new thoracic back pain worse when lying down and leg weakness. What is the best next step?",
+   "options": {
+    "A": "Outpatient MRI in 2 weeks",
+    "B": "Lumbar puncture",
+    "C": "IV dexamethasone and urgent MRI of the whole spine",
+    "D": "NSAIDs and bed rest"
+   },
+   "correct": "C",
+   "explanation": "Suspected metastatic epidural spinal cord compression is an emergency. High-dose corticosteroids and urgent MRI guide radiotherapy or surgical decompression, and lumbar puncture risks deterioration."
+  },
+  {
+   "id": "q_d993c484",
+   "topics": [
+    "Syringomyelia: Cape-Like Sensory Loss & Chiari Association"
+   ],
+   "q": "A 28-year-old man has burned his hands without feeling pain. Examination shows loss of pain and temperature sensation over the shoulders and arms in a cape distribution, with preserved light touch and vibration. Which pathway is damaged?",
+   "options": {
+    "A": "Posterior spinocerebellar tract",
+    "B": "Lateral corticospinal tract",
+    "C": "Crossing spinothalamic fibers in the anterior white commissure",
+    "D": "Dorsal columns"
+   },
+   "correct": "C",
+   "explanation": "A central cavity damages the decussating spinothalamic fibers, causing bilateral segmental loss of pain and temperature with preserved touch and proprioception, called dissociated sensory loss."
+  },
+  {
+   "id": "q_80a2b875",
+   "topics": [
+    "Syringomyelia: Cape-Like Sensory Loss & Chiari Association"
+   ],
+   "q": "A 25-year-old woman with a cape-like sensory deficit has headaches on coughing. MRI shows a cervical syrinx. Which associated condition is most likely?",
+   "options": {
+    "A": "Arnold-Chiari type II with meningomyelocele only",
+    "B": "Chiari I malformation",
+    "C": "Dandy-Walker malformation",
+    "D": "Arachnoid cyst"
+   },
+   "correct": "B",
+   "explanation": "Chiari I malformation with tonsillar herniation is the classic association with syringomyelia. Cough-induced headache supports tonsillar descent."
+  },
+  {
+   "id": "q_44512e02",
+   "topics": [
+    "Syringomyelia: Cape-Like Sensory Loss & Chiari Association"
+   ],
+   "q": "A patient with a cervical syrinx develops weakness and wasting of the small muscles of both hands with diminished arm reflexes. Where has the syrinx extended?",
+   "options": {
+    "A": "Lateral spinothalamic tract only",
+    "B": "Posterior columns",
+    "C": "Anterior horn cells",
+    "D": "Cerebellar peduncle"
+   },
+   "correct": "C",
+   "explanation": "Expansion into the ventral horn damages lower motor neurons, causing atrophy and areflexia. Further lateral expansion can affect the corticospinal tracts, causing spasticity of the legs."
+  },
+  {
+   "id": "q_06d38e6a",
+   "topics": [
+    "Normal Pressure Hydrocephalus: Wet, Wobbly & Wacky Triad"
+   ],
+   "q": "A 72-year-old man has a slow magnetic gait, urinary urgency and memory decline. CT shows ventriculomegaly out of proportion to sulcal atrophy. What is the best next step?",
+   "options": {
+    "A": "Immediate ventriculoperitoneal shunt",
+    "B": "Large-volume lumbar puncture with gait assessment before and after",
+    "C": "Start donepezil",
+    "D": "Start levodopa"
+   },
+   "correct": "B",
+   "explanation": "A high-volume tap test predicts shunt responsiveness in suspected NPH. Improved gait after removal of CSF supports shunting."
+  },
+  {
+   "id": "q_408ce0f6",
+   "topics": [
+    "Normal Pressure Hydrocephalus: Wet, Wobbly & Wacky Triad"
+   ],
+   "q": "A patient with normal pressure hydrocephalus improves markedly in gait after a tap test. What is the definitive treatment?",
+   "options": {
+    "A": "Acetazolamide long term",
+    "B": "Radiotherapy",
+    "C": "Repeated daily lumbar punctures",
+    "D": "Ventriculoperitoneal shunt"
+   },
+   "correct": "D",
+   "explanation": "CSF diversion with a ventriculoperitoneal shunt is the definitive treatment and is most effective for gait problems. Acetazolamide and repeated punctures are not durable therapies."
+  },
+  {
+   "id": "q_9512c24d",
+   "topics": [
+    "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis, VHL"
+   ],
+   "q": "A 9-year-old boy has multiple café-au-lait macules, axillary freckling, cutaneous neurofibromas and iris hamartomas. A mutation in which gene product is responsible?",
+   "options": {
+    "A": "Neurofibromin, a negative regulator of Ras",
+    "B": "pVHL",
+    "C": "Hamartin",
+    "D": "Merlin"
+   },
+   "correct": "A",
+   "explanation": "NF1 involves the neurofibromin gene on chromosome 17, which normally inhibits Ras signaling. Merlin is NF2, hamartin is tuberous sclerosis, and pVHL is von Hippel-Lindau."
+  },
+  {
+   "id": "q_34266c43",
+   "topics": [
+    "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis, VHL"
+   ],
+   "q": "A 6-month-old infant has infantile spasms and hypopigmented ash-leaf macules. Echocardiography is most likely to show which tumor?",
+   "options": {
+    "A": "Cardiac myxoma",
+    "B": "Cardiac angiosarcoma",
+    "C": "Papillary fibroelastoma",
+    "D": "Cardiac rhabdomyoma"
+   },
+   "correct": "D",
+   "explanation": "Tuberous sclerosis is associated with cardiac rhabdomyomas, cortical tubers, subependymal nodules, renal angiomyolipomas and infantile spasms."
+  },
+  {
+   "id": "q_72e52a38",
+   "topics": [
+    "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis, VHL"
+   ],
+   "q": "A 30-year-old man has retinal and cerebellar hemangioblastomas. Which associated malignancy requires regular screening?",
+   "options": {
+    "A": "Hepatocellular carcinoma",
+    "B": "Papillary thyroid carcinoma",
+    "C": "Medulloblastoma",
+    "D": "Clear cell renal cell carcinoma"
+   },
+   "correct": "D",
+   "explanation": "Von Hippel-Lindau disease from VHL mutation on chromosome 3 predisposes to hemangioblastomas, clear cell renal cell carcinoma and pheochromocytoma, so patients undergo surveillance imaging."
+  },
+  {
+   "id": "q_6dac7d31",
+   "topics": [
+    "Narcolepsy: Cataplexy, Sleep Paralysis & Orexin Deficiency"
+   ],
+   "q": "A 19-year-old woman has excessive daytime sleepiness and sudden loss of muscle tone when she laughs. What is the underlying pathophysiology?",
+   "options": {
+    "A": "Degeneration of the locus coeruleus only",
+    "B": "Loss of orexin (hypocretin) neurons in the lateral hypothalamus",
+    "C": "Excess GABA in the suprachiasmatic nucleus",
+    "D": "Loss of dopaminergic neurons in the substantia nigra"
+   },
+   "correct": "B",
+   "explanation": "Narcolepsy type 1 with cataplexy results from selective loss of hypothalamic orexin-producing neurons, destabilizing sleep-wake transitions."
+  },
+  {
+   "id": "q_3b9a3615",
+   "topics": [
+    "Narcolepsy: Cataplexy, Sleep Paralysis & Orexin Deficiency"
+   ],
+   "q": "A 22-year-old man with suspected narcolepsy undergoes overnight polysomnography followed by multiple sleep latency testing. Which result is most consistent with the diagnosis?",
+   "options": {
+    "A": "Frequent apneas with oxygen desaturation only",
+    "B": "Mean sleep latency under 8 minutes with at least two sleep-onset REM periods",
+    "C": "Mean sleep latency over 15 minutes",
+    "D": "Slow-wave sleep appearing at sleep onset only"
+   },
+   "correct": "B",
+   "explanation": "Narcolepsy shows short mean sleep latency and multiple sleep-onset REM periods on MLST. Polysomnography first excludes other causes such as sleep apnea."
+  },
+  {
+   "id": "q_4c5ef7e1",
+   "topics": [
+    "Narcolepsy: Cataplexy, Sleep Paralysis & Orexin Deficiency"
+   ],
+   "q": "A patient with narcolepsy reports frequent cataplexy attacks. Which medication is effective for cataplexy?",
+   "options": {
+    "A": "Sodium oxybate",
+    "B": "Zolpidem",
+    "C": "Modafinil",
+    "D": "Melatonin"
+   },
+   "correct": "A",
+   "explanation": "Sodium oxybate reduces cataplexy and improves daytime sleepiness. Modafinil treats sleepiness but not cataplexy."
+  },
+  {
+   "id": "q_8c103cec",
+   "topics": [
+    "EEG Interpretation: Normal, Epileptiform & Encephalopathy Patterns"
+   ],
+   "q": "A 7-year-old girl has frequent 10-second staring spells with eyelid fluttering. Which EEG pattern is expected?",
+   "options": {
+    "A": "Generalized 3 Hz spike-and-wave discharges",
+    "B": "Periodic sharp wave complexes",
+    "C": "Triphasic waves",
+    "D": "Hypsarrhythmia"
+   },
+   "correct": "A",
+   "explanation": "Absence epilepsy shows generalized 3 Hz spike-and-wave activity, often provoked by hyperventilation. Hypsarrhythmia occurs in infantile spasms."
+  },
+  {
+   "id": "q_6ae02222",
+   "topics": [
+    "EEG Interpretation: Normal, Epileptiform & Encephalopathy Patterns"
+   ],
+   "q": "A 58-year-old man with cirrhosis is confused with asterixis. Which EEG finding is typical?",
+   "options": {
+    "A": "Triphasic waves",
+    "B": "3 Hz spike-and-wave",
+    "C": "Hypsarrhythmia",
+    "D": "Posterior alpha rhythm at 10 Hz"
+   },
+   "correct": "A",
+   "explanation": "Triphasic waves are characteristic of metabolic encephalopathies, particularly hepatic encephalopathy. Posterior alpha rhythm is normal."
+  },
+  {
+   "id": "q_ce55f250",
+   "topics": [
+    "EEG Interpretation: Normal, Epileptiform & Encephalopathy Patterns"
+   ],
+   "q": "A 62-year-old man has rapidly progressive dementia with myoclonus over 3 months. Which EEG finding is most characteristic?",
+   "options": {
+    "A": "Triphasic waves",
+    "B": "Periodic sharp wave complexes",
+    "C": "Focal temporal spikes",
+    "D": "Hypsarrhythmia"
+   },
+   "correct": "B",
+   "explanation": "Creutzfeldt-Jakob disease classically shows periodic sharp wave complexes at about 1 Hz on EEG. Triphasic waves suggest metabolic encephalopathy."
+  },
+  {
+   "id": "q_2769ad72",
+   "topics": [
+    "EMG/NCS: Radiculopathy vs Neuropathy vs Myopathy Pattern"
+   ],
+   "q": "A 45-year-old man has leg pain and numbness in the L5 dermatome. Sensory nerve action potentials are normal. Which finding supports radiculopathy over peripheral neuropathy?",
+   "options": {
+    "A": "Decremental response on repetitive stimulation",
+    "B": "Denervation in paraspinal muscles with normal sensory potentials",
+    "C": "Reduced sensory amplitudes in the leg",
+    "D": "Slowed conduction velocity along the peroneal nerve"
+   },
+   "correct": "B",
+   "explanation": "In radiculopathy the lesion is proximal to the dorsal root ganglion, so SNAPs remain normal despite sensory loss, and paraspinal denervation localizes to the root. Peripheral neuropathy reduces SNAPs."
+  },
+  {
+   "id": "q_c6cf5c7f",
+   "topics": [
+    "EMG/NCS: Radiculopathy vs Neuropathy vs Myopathy Pattern"
+   ],
+   "q": "A patient with ascending weakness and areflexia 2 weeks after a diarrheal illness undergoes nerve conduction studies. Which pattern is expected?",
+   "options": {
+    "A": "Prolonged distal latencies, slowed conduction velocities and conduction block",
+    "B": "Reduced amplitudes with normal velocities only",
+    "C": "Normal conduction with short-duration polyphasic potentials",
+    "D": "Decrement on repetitive stimulation"
+   },
+   "correct": "A",
+   "explanation": "Guillain-Barre syndrome in its classic form is demyelinating, producing slowed conduction and conduction block. Axonal neuropathies reduce amplitudes."
+  },
+  {
+   "id": "q_3b838899",
+   "topics": [
+    "EMG/NCS: Radiculopathy vs Neuropathy vs Myopathy Pattern"
+   ],
+   "q": "A 35-year-old woman has proximal muscle weakness and an elevated creatine kinase. Which EMG finding is most consistent with myopathy?",
+   "options": {
+    "A": "Short-duration, low-amplitude polyphasic motor unit potentials with early recruitment",
+    "B": "Fibrillations with reduced recruitment only",
+    "C": "Large-amplitude, long-duration motor unit potentials",
+    "D": "Normal motor unit potentials with conduction block"
+   },
+   "correct": "A",
+   "explanation": "Myopathy shows small, brief polyphasic units with early recruitment, with normal nerve conduction studies. Large, long-duration units indicate chronic reinnervation in neurogenic disease."
+  },
+  {
+   "id": "q_fdbf2ec4",
+   "topics": [
+    "Lumbar Puncture: Indications, Technique & CSF Analysis"
+   ],
+   "q": "A 28-year-old woman develops a headache 2 days after lumbar puncture that worsens on standing and improves on lying down. What is the underlying mechanism?",
+   "options": {
+    "A": "Subarachnoid hemorrhage from the needle",
+    "B": "Persistent CSF leak through the dural puncture causing low intracranial pressure",
+    "C": "Meningitis from contamination",
+    "D": "Cerebral venous sinus thrombosis"
+   },
+   "correct": "B",
+   "explanation": "Post-dural puncture headache results from continued CSF leakage and intracranial hypotension, causing traction on pain-sensitive structures when upright. Refractory cases are treated with an epidural blood patch."
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+"specialty": "Pediatrics",
+"topics": [
+{
+"topic": "Newborn Assessment & APGAR Scoring",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neonatal Resuscitation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Well-Child Visits: Schedule, Growth Charts & Developmental Milestones",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Vaccination Schedule (EPI)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neonatal Jaundice: Physiologic vs Pathologic, Phototherapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neonatal Sepsis: Early-Onset vs Late-Onset",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neonatal Respiratory Distress Syndrome (NRDS) & Surfactant Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Transient Tachypnea of the Newborn (TTN)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Meconium Aspiration Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Necrotizing Enterocolitis (NEC)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Patent Ductus Arteriosus (PDA)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Retinopathy of Prematurity (ROP)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intraventricular Hemorrhage in Premature Infants",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoxic-Ischemic Encephalopathy (HIE)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Congenital Heart Disease: ASD, VSD, TOF, TGA, PDA",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coarctation of the Aorta",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoplastic Left Heart Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bronchiolitis: RSV & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Croup (Laryngotracheobronchitis): Stridor & Dexamethasone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epiglottitis: H. influenzae & Airway Emergency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Asthma: Severity Classification & Step Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cystic Fibrosis: Genetics, Diagnosis & Pulmonary Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Otitis Media: Acute & Chronic, Antibiotic Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Otitis Externa",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Streptococcal Pharyngitis & Tonsillitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peritonsillar Abscess",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Pneumonia: Bacterial & Viral",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastroenteritis & Dehydration: Oral Rehydration Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pyloric Stenosis: Projectile Vomiting & Surgical Correction",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Intussusception: Currant Jelly Stool & Air-Contrast Enema",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Appendicitis in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hirschsprung Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Celiac Disease: Diagnosis & Gluten-Free Diet",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric GERD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Functional Abdominal Pain & Constipation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Febrile Seizures: Simple vs Complex",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epilepsy: Childhood Absence, Juvenile Myoclonic, Infantile Spasms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacterial Meningitis in Children: Neisseria, Strep pneumoniae",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Viral Meningitis & Encephalitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cerebral Palsy: Classification & Rehabilitation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hydrocephalus: Communicating vs Non-communicating",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spina Bifida: Myelomeningocele & Associated Conditions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Kawasaki Disease: Diagnostic Criteria & IVIG",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Henoch-Schönlein Purpura (IgA Vasculitis)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Juvenile Idiopathic Arthritis (JIA): Subtypes & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Systemic Lupus Erythematosus in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Urinary Tract Infection & Vesicoureteral Reflux",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nephrotic Syndrome in Children: Minimal Change Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemolytic Uremic Syndrome (HUS): E. coli O157:H7",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Iron Deficiency Anemia in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sickle Cell Disease: Vaso-Occlusive Crises & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Beta-Thalassemia Major & Intermedia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immune Thrombocytopenic Purpura (ITP) in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemophilia A & B: Diagnosis & Factor Replacement",
+"have": 0,
+"need": 3
+},
+{
+"topic": "von Willebrand Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Lymphoblastic Leukemia (ALL): Most Common Childhood Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wilms Tumor (Nephroblastoma)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuroblastoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Retinoblastoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteosarcoma in Adolescents",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ewing Sarcoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Type 1 Diabetes Mellitus in Children: Diagnosis & Insulin Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Congenital Hypothyroidism: Newborn Screening",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Growth Hormone Deficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Precocious Puberty & Delayed Puberty",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rickets: Vitamin D Deficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Developmental Dysplasia of the Hip (DDH)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Legg-Calvé-Perthes Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Slipped Capital Femoral Epiphysis (SCFE)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteomyelitis in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Septic Arthritis in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Scoliosis: Adolescent Idiopathic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Attention Deficit Hyperactivity Disorder (ADHD): Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Autism Spectrum Disorder: Screening & Early Intervention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intellectual Disability: Etiology & Support",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Down Syndrome (Trisomy 21): Associated Conditions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Turner Syndrome: 45,X & Complications",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Klinefelter Syndrome: 47,XXY",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fragile X Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Phenylketonuria (PKU): Newborn Screening & Diet",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Congenital Hypothyroidism Screening",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Galactosemia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Maple Syrup Urine Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Measles (Rubeola): Koplik Spots & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mumps: Parotitis & Orchitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rubella & Congenital Rubella Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Varicella (Chickenpox) & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pertussis (Whooping Cough): Paroxysmal Cough",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Scarlet Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Roseola Infantum (HHV-6)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fifth Disease (Erythema Infectiosum, Parvovirus B19)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hand, Foot & Mouth Disease (Coxsackievirus A16)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric HIV: Vertical Transmission & Prophylaxis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Child Abuse & Neglect: Recognition & Mandatory Reporting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sudden Infant Death Syndrome (SIDS): Risk Reduction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Failure to Thrive: Organic vs Non-organic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Obesity & Metabolic Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Enuresis (Bedwetting) & Encopresis",
+"have": 0,
+"need": 3
+}
+]
+}

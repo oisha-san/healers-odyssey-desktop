@@ -1,0 +1,180 @@
+{
+"specialty": "Anesthesiology",
+"topics": [
+{
+"topic": "Pre-anesthetic Assessment: ASA Classification & Risk Stratification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Airway Assessment: Mallampati Score, Thyromental Distance & LEMON",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Difficult Airway Management Algorithm: Awake Intubation & LMA",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fasting Guidelines (NPO): Clear Liquids, Solids & ASA Rules",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pharmacology of Inhaled Anesthetics: MAC, Blood-Gas Coefficient & Emergence",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sevoflurane, Desflurane & Isoflurane Comparison",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Total Intravenous Anesthesia (TIVA): Propofol & Remifentanil",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Induction Agents: Propofol, Etomidate, Ketamine & Thiopental",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuromuscular Blocking Agents: Succinylcholine (Fasciculations) vs Rocuronium",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Reversal Agents: Neostigmine + Glycopyrrolate & Sugammadex",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Opioids in Anesthesia: Fentanyl, Sufentanil & Remifentanil",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Regional Anesthesia: Spinal (Intrathecal) vs Epidural Technique",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spinal Anesthesia: Baricity, Spread & Complications (PDPH, High Spinal)",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Epidural Anesthesia: Catheter Placement, Test Dose & Infusion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Combined Spinal-Epidural (CSE) for Labor Analgesia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peripheral Nerve Blocks: Brachial Plexus, Femoral, Sciatic & TAP Block",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Local Anesthetic Systemic Toxicity (LAST): Lipid Emulsion Rescue",
+"have": 1,
+"need": 2
+},
+{
+"topic": "General vs Regional Anesthesia Decision Making",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intraoperative Monitoring: ECG, SpO2, ETCO2, Temperature & NMT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anesthesia Machine: Circuit, Ventilator, Vaporizer & Gas Supply",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Malignant Hyperthermia: Triggering Agents, Dantrolene & MH Protocol",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Anaphylaxis Under Anesthesia: Muscle Relaxants & Latex",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aspiration Pneumonitis: Mendelson Syndrome & Rapid Sequence Induction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Postoperative Nausea & Vomiting (PONV): Apfel Score & Multimodal Prophylaxis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pain Management: Multimodal Analgesia, Opioid-Sparing Strategies & NSAIDs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Patient-Controlled Analgesia (PCA): Dosing & Monitoring",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Postoperative Pain Pathways & Chronic Post-surgical Pain",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Anesthesia: Anatomic Differences, ETT Selection & Inhalation Induction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obstetric Anesthesia: Physiologic Changes, Labor Epidural & Emergency C-section",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiac Anesthesia: CPB, Heparinization & Off-pump CABG",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuroanesthesia: Cerebral Blood Flow, ICP Management & Wake-up Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thoracic Anesthesia: One-Lung Ventilation & Double-Lumen ETT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Recovery Room (PACU): Aldrete Score & Discharge Criteria",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Postoperative Respiratory Complications: Atelectasis, Hypoxia & Reintubation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Awareness Under Anesthesia: BIS Monitoring & Medicolegal Issues",
+"have": 0,
+"need": 3
+}
+]
+}

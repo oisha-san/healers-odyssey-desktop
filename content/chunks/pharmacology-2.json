@@ -1,0 +1,90 @@
+{
+"specialty": "Pharmacology",
+"topics": [
+{
+"topic": "Digoxin: Mechanism, Toxicity & Monitoring",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Nitrates: Mechanism of Action & Tolerance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Statins: HMG-CoA Reductase Inhibition & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiplatelets: Aspirin, Clopidogrel, Ticagrelor & Mechanism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anticoagulants: Heparin, LMWH, Warfarin & DOACs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thrombolytics: tPA, Streptokinase & Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bronchodilators: SABA, LABA, SAMA, LAMA Mechanism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Inhaled Corticosteroids: Mechanism & Use in Asthma/COPD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Leukotriene Modifiers: Montelukast & Zafirlukast",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Proton Pump Inhibitors & H2 Blockers: Mechanism & Comparison",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiemetics: Ondansetron, Metoclopramide, Promethazine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laxatives & Antidiarrheals",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aminosalicylates, Corticosteroids & Biologics for IBD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Insulin Types: Rapid, Short, Intermediate & Long-Acting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Oral Antidiabetics: Metformin, Sulfonylureas, GLP-1 Agonists, SGLT2 Inhibitors, DPP-4 Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Drugs: Levothyroxine, Methimazole & PTU",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Corticosteroids: Systemic Pharmacology, Steroid Equivalents & Side Effects",
+"have": 0,
+"need": 3
+}
+]
+}

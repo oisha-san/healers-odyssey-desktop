@@ -1,0 +1,665 @@
+[
+ {
+  "specialty": "Microbiology",
+  "topic": "Epstein-Barr Virus (EBV): Mononucleosis & Associated Malignancies",
+  "q": "A 7-year-old boy from equatorial Africa presents with a rapidly enlarging jaw mass. Biopsy shows sheets of lymphocytes with a 'starry sky' appearance and a t(8;14) translocation. Which virus is most strongly associated with this tumor?",
+  "options": {
+   "A": "HHV-8",
+   "B": "Epstein-Barr virus",
+   "C": "HTLV-1",
+   "D": "Human papillomavirus"
+  },
+  "correct": "B",
+  "explanation": "This is endemic Burkitt lymphoma, associated with EBV and c-myc translocation. HHV-8 causes Kaposi sarcoma and primary effusion lymphoma; HTLV-1 causes adult T-cell leukemia/lymphoma."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "HHV-6 & HHV-7: Roseola Infantum",
+  "q": "A 14-month-old girl has 3 days of high fever up to 40 C but appears relatively well. On day 4 the fever abruptly resolves and a blanching pink maculopapular rash appears on the trunk and spreads to the neck and face. What is the most likely causative agent?",
+  "options": {
+   "A": "Human herpesvirus 6",
+   "B": "Parvovirus B19",
+   "C": "Rubella virus",
+   "D": "Measles virus"
+  },
+  "correct": "A",
+  "explanation": "This is roseola infantum (exanthem subitum), classically caused by HHV-6 with rash appearing as the fever breaks. Measles and rubella have rash with or during fever, and parvovirus B19 causes slapped-cheek rash without high fever."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "HHV-6 & HHV-7: Roseola Infantum",
+  "q": "A 12-month-old has a sudden high fever and a generalized tonic-clonic seizure lasting 2 minutes. She is alert afterward and has a mild rash on the trunk the next day. Which statement best explains the seizure?",
+  "options": {
+   "A": "Bacterial meningitis with direct CNS invasion",
+   "B": "Febrile seizure triggered by rapid temperature rise in roseola",
+   "C": "Herpes simplex encephalitis",
+   "D": "Subacute sclerosing panencephalitis"
+  },
+  "correct": "B",
+  "explanation": "Roseola is a common cause of febrile seizures in infants due to the abrupt high fever. Meningitis and HSV encephalitis would present with persistent altered mentation, and SSPE is a late measles complication."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "HHV-6 & HHV-7: Roseola Infantum",
+  "q": "A 2-year-old with roseola recovers fully. Which feature of HHV-6 and HHV-7 best explains why they can later cause disease in a hematopoietic stem cell transplant recipient?",
+  "options": {
+   "A": "Integration into the genome as a provirus via reverse transcriptase",
+   "B": "Establishment of latency in T lymphocytes with later reactivation",
+   "C": "Persistence as an episome in neurons only",
+   "D": "Production of toxin that inhibits elongation factor 2"
+  },
+  "correct": "B",
+  "explanation": "HHV-6 and HHV-7 establish latency in T cells (and monocytes) and can reactivate during immunosuppression, causing encephalitis or marrow suppression. They are DNA viruses and do not use reverse transcriptase."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "HHV-8: Kaposi's Sarcoma",
+  "q": "A 34-year-old man with HIV (CD4 count 80/uL) develops multiple violaceous plaques and nodules on the legs and hard palate. Biopsy shows spindle cells with slit-like vascular spaces. Which virus is implicated?",
+  "options": {
+   "A": "HHV-8",
+   "B": "EBV",
+   "C": "HPV",
+   "D": "CMV"
+  },
+  "correct": "A",
+  "explanation": "This is Kaposi sarcoma, caused by HHV-8 (KSHV), a vascular endothelial neoplasm. EBV is linked to lymphomas, HPV to anogenital cancers, and CMV to retinitis and colitis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "HHV-8: Kaposi's Sarcoma",
+  "q": "Which immunohistochemical finding on a Kaposi sarcoma biopsy is most characteristic and confirms HHV-8 involvement?",
+  "options": {
+   "A": "Nuclear staining for LANA-1",
+   "B": "Reed-Sternberg cells staining CD15",
+   "C": "Intranuclear Cowdry A inclusions",
+   "D": "Owl's eye intranuclear inclusions"
+  },
+  "correct": "A",
+  "explanation": "Latency-associated nuclear antigen (LANA-1) staining is the diagnostic marker for HHV-8 infection in KS. Owl's eye inclusions indicate CMV and Cowdry A inclusions indicate HSV."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "HHV-8: Kaposi's Sarcoma",
+  "q": "Besides Kaposi sarcoma, HHV-8 is associated with which of the following conditions?",
+  "options": {
+   "A": "Primary effusion lymphoma",
+   "B": "Hepatocellular carcinoma",
+   "C": "Nasopharyngeal carcinoma",
+   "D": "Cervical carcinoma"
+  },
+  "correct": "A",
+  "explanation": "HHV-8 causes primary effusion lymphoma and multicentric Castleman disease. Nasopharyngeal carcinoma is EBV-related, hepatocellular carcinoma HBV/HCV, and cervical carcinoma HPV."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Influenza A & B: Antigenic Drift, Shift & Treatment",
+  "q": "A new pandemic influenza A strain emerges after reassortment of avian and human viral gene segments in a pig co-infected with both. Which process does this describe, and which feature allows it?",
+  "options": {
+   "A": "Antigenic drift due to point mutations in a single-stranded genome",
+   "B": "Antigenic shift due to reassortment of a segmented genome",
+   "C": "Recombination of a nonsegmented genome",
+   "D": "Phase variation of pili"
+  },
+  "correct": "B",
+  "explanation": "Antigenic shift is major change via reassortment of the 8 segmented RNA segments, causing pandemics. Drift is minor point mutation causing seasonal epidemics."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Influenza A & B: Antigenic Drift, Shift & Treatment",
+  "q": "A 28-year-old unvaccinated man has abrupt fever, myalgias, dry cough, and headache for 24 hours during influenza season. Rapid testing is positive for influenza A. What is the mechanism of oseltamivir?",
+  "options": {
+   "A": "Blocks the M2 ion channel preventing uncoating",
+   "B": "Inhibits neuraminidase preventing release of virions",
+   "C": "Inhibits viral RNA-dependent RNA polymerase as a nucleoside analog",
+   "D": "Blocks hemagglutinin binding to sialic acid at entry"
+  },
+  "correct": "B",
+  "explanation": "Oseltamivir inhibits neuraminidase, blocking release of progeny virions from infected cells, and works best when started within 48 hours. M2 inhibitors (amantadine) are no longer used because of resistance."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Influenza A & B: Antigenic Drift, Shift & Treatment",
+  "q": "Which viral surface protein of influenza mediates attachment to host sialic acid receptors and is the main target of neutralizing antibodies in the vaccine?",
+  "options": {
+   "A": "Neuraminidase",
+   "B": "Hemagglutinin",
+   "C": "Matrix protein M2",
+   "D": "Nucleoprotein"
+  },
+  "correct": "B",
+  "explanation": "Hemagglutinin binds sialic acid and fuses the envelope with the endosome; it is the main target of protective antibody. Neuraminidase cleaves sialic acid to release virions."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Respiratory Syncytial Virus (RSV): Bronchiolitis in Infants",
+  "q": "A 4-month-old has 2 days of rhinorrhea followed by tachypnea, diffuse wheezes and crackles, and nasal flaring in winter. Which pathogen is the most likely cause?",
+  "options": {
+   "A": "Respiratory syncytial virus",
+   "B": "Streptococcus pneumoniae",
+   "C": "Bordetella pertussis",
+   "D": "Parainfluenza virus type 1"
+  },
+  "correct": "A",
+  "explanation": "RSV is the leading cause of bronchiolitis in infants. Parainfluenza causes croup, and pertussis causes paroxysmal cough with whoop."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Respiratory Syncytial Virus (RSV): Bronchiolitis in Infants",
+  "q": "A 3-month-old with moderate RSV bronchiolitis has mild hypoxemia and is feeding poorly. What is the most appropriate management?",
+  "options": {
+   "A": "Supportive care with oxygen, hydration, and nasal suction",
+   "B": "Nebulized albuterol routinely",
+   "C": "Systemic corticosteroids",
+   "D": "Empiric intravenous azithromycin"
+  },
+  "correct": "A",
+  "explanation": "Management of bronchiolitis is supportive. Bronchodilators, steroids, and antibiotics are not routinely recommended."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Respiratory Syncytial Virus (RSV): Bronchiolitis in Infants",
+  "q": "Which feature of RSV explains the formation of multinucleated giant cells in infected respiratory epithelium?",
+  "options": {
+   "A": "Fusion (F) protein",
+   "B": "Hemagglutinin-esterase",
+   "C": "Neuraminidase",
+   "D": "M2 ion channel"
+  },
+  "correct": "A",
+  "explanation": "The F protein causes cell-to-cell fusion forming syncytia and is the target of palivizumab and nirsevimab. Influenza lacks this fusion effect on cell syncytia in this manner."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Parainfluenza Virus: Croup",
+  "q": "A 2-year-old has a barking cough, inspiratory stridor, and hoarseness after 2 days of low-grade fever. A neck radiograph would likely show which finding?",
+  "options": {
+   "A": "Steeple sign",
+   "B": "Thumbprint sign",
+   "C": "Hyperinflation with patchy atelectasis",
+   "D": "Lobar consolidation"
+  },
+  "correct": "A",
+  "explanation": "This is croup (laryngotracheobronchitis) from parainfluenza virus; AP neck film shows subglottic narrowing (steeple sign). Thumbprint sign suggests epiglottitis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Parainfluenza Virus: Croup",
+  "q": "A child with croup has stridor at rest and moderate retractions. Which is the most appropriate initial therapy?",
+  "options": {
+   "A": "Dexamethasone",
+   "B": "Oral amoxicillin",
+   "C": "Ribavirin",
+   "D": "Oseltamivir"
+  },
+  "correct": "A",
+  "explanation": "Corticosteroids (dexamethasone) reduce airway edema and are first-line, with nebulized epinephrine for severe stridor. Antibiotics and antivirals have no role."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Parainfluenza Virus: Croup",
+  "q": "Which statement about parainfluenza virus is correct?",
+  "options": {
+   "A": "It is a segmented negative-sense RNA virus with antigenic shift",
+   "B": "It is a paramyxovirus with a nonsegmented negative-sense RNA genome",
+   "C": "It is a DNA virus with a naked capsid",
+   "D": "It is a positive-sense RNA picornavirus"
+  },
+  "correct": "B",
+  "explanation": "Parainfluenza is a paramyxovirus with nonsegmented negative-sense RNA, so it lacks antigenic shift. Segmented genomes characterize influenza."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Adenovirus: Pharyngoconjunctival Fever & Pneumonia",
+  "q": "A 9-year-old attending a summer camp has fever, sore throat, and bilateral follicular conjunctivitis after swimming in a lake. Which virus is most likely responsible?",
+  "options": {
+   "A": "Adenovirus",
+   "B": "Rhinovirus",
+   "C": "Coxsackievirus A",
+   "D": "Rotavirus"
+  },
+  "correct": "A",
+  "explanation": "Pharyngoconjunctival fever is caused by adenovirus, often spread in swimming pools. Rhinovirus causes the common cold without conjunctivitis."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Adenovirus: Pharyngoconjunctival Fever & Pneumonia",
+  "q": "Which description best matches the adenovirus virion?",
+  "options": {
+   "A": "Naked, linear double-stranded DNA virus",
+   "B": "Enveloped, double-stranded DNA virus",
+   "C": "Naked, single-stranded RNA virus",
+   "D": "Enveloped, segmented RNA virus"
+  },
+  "correct": "A",
+  "explanation": "Adenovirus is a nonenveloped linear dsDNA virus, so it resists ether and survives on surfaces. Herpesviruses are enveloped DNA viruses."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Adenovirus: Pharyngoconjunctival Fever & Pneumonia",
+  "q": "A military recruit has fever, cough, and pneumonia in a crowded barracks. Which prevention strategy has been used specifically for this setting?",
+  "options": {
+   "A": "Live oral adenovirus serotype 4 and 7 vaccine",
+   "B": "Inactivated influenza vaccine alone",
+   "C": "Palivizumab prophylaxis",
+   "D": "Oseltamivir prophylaxis"
+  },
+  "correct": "A",
+  "explanation": "Military recruits receive a live oral adenovirus type 4 and 7 vaccine to prevent outbreaks of acute respiratory disease. Palivizumab targets RSV."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rhinovirus: Most Common Cause of Common Cold",
+  "q": "A 25-year-old has 2 days of sneezing, rhinorrhea, and sore throat without fever. Which virus is the most common cause of this syndrome?",
+  "options": {
+   "A": "Rhinovirus",
+   "B": "Influenza A",
+   "C": "Respiratory syncytial virus",
+   "D": "Adenovirus"
+  },
+  "correct": "A",
+  "explanation": "Rhinovirus is the most common cause of the common cold. Influenza causes more systemic symptoms with fever and myalgias."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rhinovirus: Most Common Cause of Common Cold",
+  "q": "Why is no effective vaccine available against rhinovirus?",
+  "options": {
+   "A": "More than 100 serotypes",
+   "B": "It integrates into host DNA",
+   "C": "It undergoes antigenic shift only in pigs",
+   "D": "It is an obligate intracellular bacterium"
+  },
+  "correct": "A",
+  "explanation": "Over 100 serotypes make vaccination impractical. Rhinovirus does not integrate and is a picornavirus, not a bacterium."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rhinovirus: Most Common Cause of Common Cold",
+  "q": "Rhinovirus replicates best at 33 C. Which feature of this virus explains its typical disease distribution?",
+  "options": {
+   "A": "Acid-labile naked RNA virus that infects the cooler nasal mucosa",
+   "B": "Acid-stable virus that infects the gut",
+   "C": "Enveloped virus infecting alveolar cells at 37 C",
+   "D": "DNA virus infecting lymphocytes"
+  },
+  "correct": "A",
+  "explanation": "Rhinovirus is an acid-labile picornavirus, destroyed by gastric acid, and prefers the cooler upper respiratory tract. Enteroviruses are acid-stable and infect the gut."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "SARS-CoV-2 (COVID-19): Variants, Pathogenesis & Vaccines",
+  "q": "SARS-CoV-2 enters human cells by binding to which receptor via its spike protein?",
+  "options": {
+   "A": "ACE2",
+   "B": "CD4",
+   "C": "ICAM-1",
+   "D": "Sialic acid via hemagglutinin"
+  },
+  "correct": "A",
+  "explanation": "The spike protein binds ACE2 on respiratory epithelium. CD4 is the HIV receptor and ICAM-1 is used by rhinovirus."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "SARS-CoV-2 (COVID-19): Variants, Pathogenesis & Vaccines",
+  "q": "SARS-CoV-2 is best classified as which type of virus?",
+  "options": {
+   "A": "Enveloped positive-sense single-stranded RNA virus",
+   "B": "Naked negative-sense RNA virus",
+   "C": "Enveloped double-stranded DNA virus",
+   "D": "Segmented negative-sense RNA virus"
+  },
+  "correct": "A",
+  "explanation": "SARS-CoV-2 is a coronavirus, an enveloped positive-sense ssRNA virus with a large nonsegmented genome. Influenza is the segmented negative-sense virus."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "SARS-CoV-2 (COVID-19): Variants, Pathogenesis & Vaccines",
+  "q": "Which vaccine platform is used by the BNT162b2 and mRNA-1273 COVID-19 vaccines?",
+  "options": {
+   "A": "Lipid nanoparticle-encapsulated mRNA encoding spike protein",
+   "B": "Live attenuated virus",
+   "C": "Inactivated whole virus",
+   "D": "Recombinant HBsAg-like particle"
+  },
+  "correct": "A",
+  "explanation": "mRNA vaccines deliver spike-encoding mRNA in lipid nanoparticles, producing spike in host cells to induce immunity. They do not alter host DNA."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Measles Virus: Koplik Spots, Rash & SSPE Complication",
+  "q": "A 5-year-old unvaccinated child has 3 days of fever, cough, coryza, and conjunctivitis, followed by a maculopapular rash starting on the face and spreading downward. Which finding is pathognomonic?",
+  "options": {
+   "A": "Koplik spots on the buccal mucosa",
+   "B": "Forchheimer spots on the soft palate",
+   "C": "Strawberry tongue",
+   "D": "Slapped-cheek erythema"
+  },
+  "correct": "A",
+  "explanation": "Koplik spots (white spots on an erythematous buccal mucosa) are pathognomonic for measles. Forchheimer spots are seen in rubella."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Measles Virus: Koplik Spots, Rash & SSPE Complication",
+  "q": "A 12-year-old develops progressive personality change, myoclonus, and seizures. He had measles at age 18 months. EEG shows periodic complexes. What is the likely diagnosis?",
+  "options": {
+   "A": "Subacute sclerosing panencephalitis",
+   "B": "Herpes simplex encephalitis",
+   "C": "Progressive multifocal leukoencephalopathy",
+   "D": "Acute disseminated encephalomyelitis"
+  },
+  "correct": "A",
+  "explanation": "SSPE is a late fatal complication of persistent measles infection occurring years after infection. PML is caused by JC virus in immunocompromised patients."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Measles Virus: Koplik Spots, Rash & SSPE Complication",
+  "q": "A 3-year-old with measles in a developing country should receive which supplement to reduce morbidity and mortality?",
+  "options": {
+   "A": "Vitamin A",
+   "B": "Vitamin C",
+   "C": "Vitamin K",
+   "D": "Zinc only"
+  },
+  "correct": "A",
+  "explanation": "Vitamin A supplementation reduces measles complications and mortality. Treatment is otherwise supportive."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mumps Virus: Parotitis & Orchitis",
+  "q": "A 16-year-old unvaccinated boy has fever and bilateral tender parotid swelling. One week later he develops painful unilateral testicular swelling. Which virus is responsible?",
+  "options": {
+   "A": "Mumps virus",
+   "B": "Coxsackievirus B",
+   "C": "EBV",
+   "D": "Parainfluenza virus"
+  },
+  "correct": "A",
+  "explanation": "Mumps is a paramyxovirus causing parotitis, with orchitis being common in postpubertal males. Sterility is rare because involvement is often unilateral."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mumps Virus: Parotitis & Orchitis",
+  "q": "Which laboratory finding is typical in mumps parotitis?",
+  "options": {
+   "A": "Elevated serum amylase",
+   "B": "Elevated serum lipase only with normal amylase",
+   "C": "Neutropenia only",
+   "D": "Elevated ALP"
+  },
+  "correct": "A",
+  "explanation": "Serum amylase is elevated from salivary gland involvement. Pancreatitis can also occur with mumps."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Mumps Virus: Parotitis & Orchitis",
+  "q": "Which complication of mumps is most common in children?",
+  "options": {
+   "A": "Aseptic meningitis",
+   "B": "Deafness bilateral in most",
+   "C": "Myocarditis in most",
+   "D": "Chronic renal failure"
+  },
+  "correct": "A",
+  "explanation": "Aseptic meningitis is the most common CNS complication, usually self-limited. Sensorineural hearing loss is typically unilateral and rare."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rubella Virus: Congenital Rubella Syndrome",
+  "q": "A newborn has cataracts, a continuous machine-like murmur, and sensorineural deafness. Maternal infection occurred in the first trimester. Which cardiac lesion is most characteristic?",
+  "options": {
+   "A": "Patent ductus arteriosus",
+   "B": "Tetralogy of Fallot",
+   "C": "Ebstein anomaly",
+   "D": "Transposition of the great arteries"
+  },
+  "correct": "A",
+  "explanation": "Congenital rubella syndrome causes PDA and pulmonary artery stenosis, cataracts, and deafness. Ebstein anomaly is linked with lithium."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rubella Virus: Congenital Rubella Syndrome",
+  "q": "A 22-year-old has low-grade fever, postauricular lymphadenopathy, a mild rash spreading from the face, and arthralgias. What is the diagnosis?",
+  "options": {
+   "A": "Rubella",
+   "B": "Measles",
+   "C": "Scarlet fever",
+   "D": "Erythema infectiosum"
+  },
+  "correct": "A",
+  "explanation": "Rubella (German measles) causes mild rash with posterior auricular and suboccipital lymphadenopathy and arthralgia in adult women. Measles causes a more severe prodrome."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Rubella Virus: Congenital Rubella Syndrome",
+  "q": "A woman at 8 weeks of gestation is found to be nonimmune to rubella. What is the appropriate recommendation?",
+  "options": {
+   "A": "Give MMR vaccine after delivery",
+   "B": "Give MMR vaccine now",
+   "C": "Give rubella immunoglobulin routinely",
+   "D": "Start ribavirin"
+  },
+  "correct": "A",
+  "explanation": "Live vaccines are contraindicated in pregnancy, so nonimmune women are vaccinated postpartum. Pregnancy should be avoided for 1 month after vaccination."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Poliovirus: Paralytic Polio & Eradication Efforts",
+  "q": "A 4-year-old unvaccinated child has asymmetric flaccid paralysis of the right leg after a febrile illness. Where does the virus damage the neurons?",
+  "options": {
+   "A": "Anterior horn cells of the spinal cord",
+   "B": "Dorsal root ganglia",
+   "C": "Posterior columns",
+   "D": "Corticospinal tracts"
+  },
+  "correct": "A",
+  "explanation": "Poliovirus destroys lower motor neurons in the anterior horn, causing asymmetric flaccid paralysis with hyporeflexia. Upper motor neuron signs would be spastic."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Poliovirus: Paralytic Polio & Eradication Efforts",
+  "q": "What is the major advantage of the oral Sabin polio vaccine over the Salk vaccine?",
+  "options": {
+   "A": "Induces intestinal mucosal IgA immunity",
+   "B": "It is inactivated and safe in immunodeficiency",
+   "C": "It can never cause disease",
+   "D": "Requires no booster doses ever"
+  },
+  "correct": "A",
+  "explanation": "Oral live vaccine induces mucosal IgA and can spread to contacts. It carries a rare risk of vaccine-associated paralysis and is contraindicated in immunodeficiency."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Poliovirus: Paralytic Polio & Eradication Efforts",
+  "q": "Which statement describes poliovirus?",
+  "options": {
+   "A": "Naked positive-sense ssRNA picornavirus transmitted fecal-orally",
+   "B": "Enveloped DNA virus transmitted by respiratory route",
+   "C": "Segmented RNA virus transmitted by arthropods",
+   "D": "Naked DNA virus spread by sexual contact"
+  },
+  "correct": "A",
+  "explanation": "Poliovirus is a picornavirus, naked positive-sense RNA, spread by the fecal-oral route. It replicates in the oropharynx and gut before viremia."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coxsackievirus A: Hand-Foot-Mouth Disease & Herpangina",
+  "q": "A 3-year-old has fever, painful oral ulcers, and vesicles on the palms and soles. What is the most likely cause?",
+  "options": {
+   "A": "Coxsackievirus A16",
+   "B": "HSV-1",
+   "C": "Varicella-zoster virus",
+   "D": "Measles virus"
+  },
+  "correct": "A",
+  "explanation": "Hand-foot-mouth disease is caused by coxsackievirus A16 and enterovirus 71. HSV gingivostomatitis does not cause palm and sole vesicles."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coxsackievirus A: Hand-Foot-Mouth Disease & Herpangina",
+  "q": "A 5-year-old has sudden fever and sore throat with small vesicles and ulcers on the posterior pharynx and soft palate. Which diagnosis fits?",
+  "options": {
+   "A": "Herpangina",
+   "B": "Herpetic gingivostomatitis",
+   "C": "Diphtheria",
+   "D": "Infectious mononucleosis"
+  },
+  "correct": "A",
+  "explanation": "Herpangina, caused by coxsackievirus A, involves the posterior oropharynx. Herpetic gingivostomatitis involves anterior gingiva and lips."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Coxsackievirus A: Hand-Foot-Mouth Disease & Herpangina",
+  "q": "Which statement about management of hand-foot-mouth disease is correct?",
+  "options": {
+   "A": "Supportive care only",
+   "B": "Acyclovir is first-line",
+   "C": "Penicillin is first-line",
+   "D": "Ribavirin is first-line"
+  },
+  "correct": "A",
+  "explanation": "Treatment is supportive because it is self-limited. Antivirals are not indicated."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis A Virus (HAV): Fecal-Oral, Self-Limited",
+  "q": "A 30-year-old returns from travel abroad with fever, jaundice, and dark urine. AST and ALT are in the thousands. Which marker confirms acute infection?",
+  "options": {
+   "A": "Anti-HAV IgM",
+   "B": "Anti-HAV IgG",
+   "C": "HBsAg",
+   "D": "Anti-HCV"
+  },
+  "correct": "A",
+  "explanation": "Anti-HAV IgM indicates acute hepatitis A; IgG indicates past infection or immunity."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis A Virus (HAV): Fecal-Oral, Self-Limited",
+  "q": "Which statement about hepatitis A is correct?",
+  "options": {
+   "A": "It does not cause chronic infection",
+   "B": "It commonly causes chronic hepatitis",
+   "C": "It is a DNA virus",
+   "D": "It is transmitted by blood"
+  },
+  "correct": "A",
+  "explanation": "HAV is a naked RNA picornavirus transmitted fecal-orally and does not cause chronicity or carrier state. It is not blood-borne typically."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis A Virus (HAV): Fecal-Oral, Self-Limited",
+  "q": "An unvaccinated household contact of a patient with acute HAV is exposed 5 days ago. What is the best postexposure prophylaxis for a healthy 30-year-old?",
+  "options": {
+   "A": "HAV vaccine",
+   "B": "Interferon",
+   "C": "Lamivudine",
+   "D": "Ribavirin"
+  },
+  "correct": "A",
+  "explanation": "Healthy persons 1 to 40 years of age receive the HAV vaccine within 2 weeks of exposure; immune globulin is added for those older than 40 or immunocompromised."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis B Virus (HBV): Serologic Markers & Chronic Disease",
+  "q": "A patient has HBsAg negative, anti-HBs positive, anti-HBc negative. What does this indicate?",
+  "options": {
+   "A": "Vaccination",
+   "B": "Recovery from natural infection",
+   "C": "Chronic infection",
+   "D": "Window period"
+  },
+  "correct": "A",
+  "explanation": "Isolated anti-HBs indicates vaccine immunity because vaccine contains only HBsAg. Natural infection also leaves anti-HBc positive."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis B Virus (HBV): Serologic Markers & Chronic Disease",
+  "q": "Which finding indicates the window period of acute HBV infection?",
+  "options": {
+   "A": "Anti-HBc IgM positive with HBsAg and anti-HBs negative",
+   "B": "HBsAg positive with anti-HBc IgG",
+   "C": "Anti-HBs and anti-HBc IgG positive",
+   "D": "HBeAg positive only"
+  },
+  "correct": "A",
+  "explanation": "During the window, HBsAg has cleared but anti-HBs has not appeared, and IgM anti-HBc is the only marker. Persistence of HBsAg beyond 6 months defines chronic infection."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis C Virus (HCV): Genotypes & DAA Therapy",
+  "q": "Which description best matches hepatitis C virus?",
+  "options": {
+   "A": "Enveloped positive-sense ssRNA flavivirus",
+   "B": "Enveloped partially double-stranded DNA virus",
+   "C": "Naked ssRNA virus",
+   "D": "Defective RNA virus requiring HBsAg"
+  },
+  "correct": "A",
+  "explanation": "HCV is an enveloped positive-sense RNA virus in the Flaviviridae family. The partial dsDNA virus is HBV."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis C Virus (HCV): Genotypes & DAA Therapy",
+  "q": "A 45-year-old with chronic HCV has treatment with sofosbuvir. What is its mechanism?",
+  "options": {
+   "A": "Inhibits NS5B RNA-dependent RNA polymerase",
+   "B": "Inhibits neuraminidase",
+   "C": "Inhibits integrase",
+   "D": "Inhibits DNA polymerase"
+  },
+  "correct": "A",
+  "explanation": "Sofosbuvir is a nucleotide analog that inhibits NS5B polymerase; DAAs achieve cure rates over 95 percent."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis C Virus (HCV): Genotypes & DAA Therapy",
+  "q": "What is the best marker to confirm active HCV infection after a positive anti-HCV antibody?",
+  "options": {
+   "A": "HCV RNA PCR",
+   "B": "Repeat anti-HCV",
+   "C": "HBsAg",
+   "D": "Anti-HAV IgM"
+  },
+  "correct": "A",
+  "explanation": "Antibody indicates exposure, so HCV RNA confirms active viremia. Anti-HCV may persist after clearance."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis D (HDV) & Hepatitis E (HEV)",
+  "q": "A patient with chronic HBV has sudden worsening of hepatitis. Which virus requires HBsAg to replicate and can cause this?",
+  "options": {
+   "A": "Hepatitis D virus",
+   "B": "Hepatitis E virus",
+   "C": "Hepatitis A virus",
+   "D": "Hepatitis C virus"
+  },
+  "correct": "A",
+  "explanation": "HDV is a defective RNA virus that requires HBsAg for its envelope, causing coinfection or superinfection. HEV does not need HBV."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis D (HDV) & Hepatitis E (HEV)",
+  "q": "A pregnant woman returning from South Asia develops acute hepatitis with fulminant liver failure. Which virus is the likely cause?",
+  "options": {
+   "A": "Hepatitis E virus",
+   "B": "Hepatitis A virus",
+   "C": "Hepatitis C virus",
+   "D": "Hepatitis D virus"
+  },
+  "correct": "A",
+  "explanation": "HEV genotype 1 has high mortality in pregnancy and is spread by contaminated water. It does not cause chronic infection in immunocompetent hosts."
+ },
+ {
+  "specialty": "Microbiology",
+  "topic": "Hepatitis D (HDV) & Hepatitis E (HEV)",
+  "q": "Which statement distinguishes HEV from HAV?",
+  "options": {
+   "A": "HEV has high mortality in pregnant women",
+   "B": "HEV has a vaccine in the US",
+   "C": "HEV causes chronic cirrhosis in all patients",
+   "D": "HEV is spread by blood only"
+  },
+  "correct": "A",
+  "explanation": "Both spread fecal-orally and are self-limited, but HEV is particularly dangerous in pregnancy. No HEV vaccine is licensed in the US."
+ }
+]

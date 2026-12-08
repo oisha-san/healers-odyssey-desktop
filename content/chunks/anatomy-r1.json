@@ -1,0 +1,150 @@
+{
+"specialty": "Anatomy",
+"topics": [
+{
+"topic": "Anatomical Terminology, Planes & Regions",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Tissue Types: Epithelial, Connective, Muscle, Nervous",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Integumentary System: Skin Layers, Appendages",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Skeletal System: Bone Classification & Structure",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Axial Skeleton: Skull, Vertebral Column, Thoracic Cage",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Appendicular Skeleton: Limb Bones & Girdles",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Joints: Fibrous, Cartilaginous, Synovial",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Muscular System: Skeletal, Smooth, Cardiac Muscle",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Major Muscle Groups of the Upper Limb",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Major Muscle Groups of the Lower Limb",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Muscles of the Back, Thorax & Abdomen",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cardiovascular System: Heart Chambers, Valves & Vessels",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Coronary Circulation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Pulmonary & Systemic Circulation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Respiratory System: Upper & Lower Airways, Lung Lobes",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Gastrointestinal Tract: Esophagus to Anus",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Accessory Digestive Organs: Liver, Gallbladder, Pancreas",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Renal System: Kidneys, Ureters, Bladder, Urethra",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Male Reproductive Anatomy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Female Reproductive Anatomy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Brain Regions: Cerebrum, Cerebellum, Brainstem",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Spinal Cord: Tracts & Spinal Segments",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cranial Nerves (I–XII): Names & Functions",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Peripheral Nervous System: Plexuses & Major Nerves",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Autonomic Nervous System: Sympathetic & Parasympathetic",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Endocrine Glands: Pituitary, Thyroid, Adrenal, Pancreas",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Lymphatic System: Nodes, Ducts & Spleen",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Eye Anatomy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Ear Anatomy: External, Middle, Inner",
+"have": 0,
+"need": 1
+}
+]
+}

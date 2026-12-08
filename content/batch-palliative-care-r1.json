@@ -1,0 +1,379 @@
+[
+ {
+  "specialty": "Palliative Care",
+  "topic": "Palliative Care Principles: Symptom Management vs Curative Intent",
+  "q": "A 58-year-old man with metastatic pancreatic cancer is starting palliative chemotherapy and has severe pain and nausea. His oncologist asks when palliative care involvement is appropriate. Which statement is most accurate?",
+  "options": {
+   "A": "It should begin only after all chemotherapy has been stopped",
+   "B": "It can be provided alongside disease-directed therapy from the time of diagnosis of a serious illness",
+   "C": "It requires a physician-certified prognosis of 6 months or less",
+   "D": "It is limited to patients who have elected do-not-resuscitate status"
+  },
+  "correct": "B",
+  "explanation": "Palliative care focuses on symptom relief and quality of life and is appropriate concurrently with curative or life-prolonging treatment at any stage. Prognosis of 6 months or less and forgoing treatment are hospice, not palliative care, requirements."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Advance Care Planning: Advance Directives, Living Will & POLST",
+  "q": "An 82-year-old woman with advanced dementia and heart failure lives in a nursing home. Her daughter, her health care agent, confirms that the patient would not want CPR or intubation. The team wants an order that emergency personnel will follow across care settings. Which document is most appropriate?",
+  "options": {
+   "A": "POLST form signed by the clinician and patient or surrogate",
+   "B": "Living will",
+   "C": "Durable power of attorney for health care",
+   "D": "HIPAA authorization form"
+  },
+  "correct": "A",
+  "explanation": "POLST is a portable, actionable medical order for seriously ill patients that EMS and other settings follow. A living will and health care proxy designation are not medical orders and may not be honored by EMS."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Goals of Care Conversations: REMAP & SPIKES Frameworks",
+  "q": "A physician has told a patient that her cancer has progressed and has explored what matters most to her; she says she wants to attend her granddaughter's wedding in 3 months and avoid more hospital stays. The physician now says, 'Given what is most important to you, I would recommend we focus on treatments that help you feel well enough for the wedding.' Which REMAP step is this?",
+  "options": {
+   "A": "Reframe why the status quo is not working",
+   "B": "Expect emotion and respond",
+   "C": "Map out patient goals",
+   "D": "Align with goals"
+  },
+  "correct": "D",
+  "explanation": "In REMAP (Reframe, Expect emotion, Map out goals, Align, Plan), Align links the clinician's recommendations to the goals the patient expressed. Map out is the earlier step of eliciting those goals."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Prognostication: Tools for 6-Month & 12-Month Mortality Prediction",
+  "q": "A hospital wants a quick validated screening question to identify inpatients who would benefit from advance care planning and palliative care referral based on a clinician's estimate of 12-month survival. Which is the best approach?",
+  "options": {
+   "A": "Ask the patient to rate pain on a 0-10 numeric scale",
+   "B": "Calculate the CHA2DS2-VASc score",
+   "C": "The surprise question: 'Would I be surprised if this patient died in the next 12 months?'",
+   "D": "Measure the serum albumin once on admission"
+  },
+  "correct": "C",
+  "explanation": "The surprise question is a simple prognostic screen; a 'no' answer flags patients with higher mortality risk for goals-of-care discussions. The other options do not estimate prognosis in this way."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Cancer Pain Management: WHO Three-Step Analgesic Ladder",
+  "q": "A 64-year-old opioid-naive man with metastatic lung cancer to bone has severe pain (8/10) that is limiting sleep and mobility. Which is the best initial analgesic plan?",
+  "options": {
+   "A": "Start acetaminophen alone and reassess in 1 week",
+   "B": "Start a low-dose oral immediate-release strong opioid such as morphine, with a bowel regimen",
+   "C": "Start oral codeine and escalate only if it fails",
+   "D": "Start a fentanyl patch at 100 mcg/h"
+  },
+  "correct": "B",
+  "explanation": "Under the WHO ladder, moderate-to-severe cancer pain is treated with a strong opioid and need not progress stepwise through weak opioids. A high-dose fentanyl patch is unsafe in an opioid-naive patient."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Opioid Titration: Equianalgesic Conversions & Rotation",
+  "q": "A patient has well-controlled cancer pain on oral morphine but develops intolerable myoclonus and sedation, and the team plans to rotate to oral hydromorphone. After calculating the equianalgesic dose, how should the new opioid dose be set?",
+  "options": {
+   "A": "Reduce the calculated equianalgesic dose by about 25-50% because of incomplete cross-tolerance",
+   "B": "Increase the calculated dose by 25-50% to prevent withdrawal",
+   "C": "Use the full calculated dose without adjustment",
+   "D": "Start at the lowest available dose regardless of prior opioid requirement"
+  },
+  "correct": "A",
+  "explanation": "Cross-tolerance between opioids is incomplete, so when rotating for adverse effects with controlled pain the dose is typically reduced by 25-50% and then titrated. Using the full dose risks toxicity."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Neuropathic Pain: Gabapentinoids, TCAs & SNRIs",
+  "q": "A 70-year-old man has postherpetic neuralgia. He had a myocardial infarction 3 months ago and has BPH and narrow-angle glaucoma. Which is the most appropriate first-line agent?",
+  "options": {
+   "A": "Amitriptyline",
+   "B": "Nortriptyline",
+   "C": "Cyclobenzaprine",
+   "D": "Gabapentin"
+  },
+  "correct": "D",
+  "explanation": "Gabapentinoids are first-line for neuropathic pain and avoid TCA risks. TCAs are relatively contraindicated after recent MI and with glaucoma and urinary retention because of arrhythmogenic and anticholinergic effects."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Incident Pain & Procedural Pain Management",
+  "q": "A man with bone metastases has well-controlled pain at rest on extended-release morphine but severe pain during transfers and dressing changes. Increasing the extended-release dose caused daytime sedation. What is the best next step?",
+  "options": {
+   "A": "Double the extended-release morphine dose",
+   "B": "Add a scheduled benzodiazepine",
+   "C": "Give an immediate-release opioid dose timed 30-60 minutes before the activity",
+   "D": "Stop opioids and use only acetaminophen"
+  },
+  "correct": "C",
+  "explanation": "Incident pain is predictable and brief, so a rapid-acting opioid dosed to peak at the time of the activity avoids oversedation from raising the baseline dose. Benzodiazepines do not treat pain."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Refractory Pain: Ketamine Infusion & Interventional Approaches",
+  "q": "A patient with refractory cancer-related neuropathic pain has had escalating opioid requirements without relief and has developed opioid tolerance. A low-dose ketamine infusion is proposed. Which mechanism underlies its analgesic effect?",
+  "options": {
+   "A": "Agonism at the mu opioid receptor",
+   "B": "Antagonism of the NMDA glutamate receptor",
+   "C": "Blockade of voltage-gated alpha-2-delta calcium channels",
+   "D": "Inhibition of cyclooxygenase-2"
+  },
+  "correct": "B",
+  "explanation": "Ketamine is an NMDA receptor antagonist that can reduce central sensitization and opioid tolerance. Alpha-2-delta blockade is the mechanism of gabapentinoids."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Dyspnea in Advanced Illness: Opioids, Anxiolytics & Fan Therapy",
+  "q": "A 71-year-old man with end-stage COPD has dyspnea at rest despite optimized bronchodilators and is not hypoxemic. Which is the most appropriate next step for symptom relief?",
+  "options": {
+   "A": "Low-dose oral morphine, with a fan directed at the face",
+   "B": "Supplemental oxygen at 4 L/min",
+   "C": "Scheduled lorazepam as sole therapy",
+   "D": "Oral prednisone burst for chronic dyspnea"
+  },
+  "correct": "A",
+  "explanation": "Low-dose opioids are the first-line pharmacologic treatment for refractory dyspnea, and fan therapy helps. Oxygen does not help non-hypoxemic patients, and benzodiazepines are second-line."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Nausea & Vomiting: Haloperidol, Ondansetron & Dexamethasone",
+  "q": "A 55-year-old woman with brain metastases has morning headaches and vomiting that is worse on waking. Which antiemetic is most appropriate?",
+  "options": {
+   "A": "Ondansetron",
+   "B": "Metoclopramide",
+   "C": "Haloperidol",
+   "D": "Dexamethasone"
+  },
+  "correct": "D",
+  "explanation": "Nausea from raised intracranial pressure from brain metastases responds to corticosteroids, which reduce peritumoral edema. Haloperidol and ondansetron act on chemoreceptor trigger zone pathways."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Bowel Obstruction in Advanced Cancer: Medical vs Surgical Management",
+  "q": "A 60-year-old woman with recurrent ovarian cancer, peritoneal carcinomatosis, ascites, and ECOG performance status 3 has a bowel obstruction with multiple levels on CT. Which is the best management?",
+  "options": {
+   "A": "Exploratory laparotomy with bowel resection",
+   "B": "Metoclopramide as a prokinetic",
+   "C": "Medical management with an antisecretory agent such as octreotide, dexamethasone, and antiemetics",
+   "D": "Indefinite total parenteral nutrition with aggressive chemotherapy"
+  },
+  "correct": "C",
+  "explanation": "Diffuse carcinomatosis, ascites, poor performance status, and multilevel obstruction are poor surgical candidates, so symptom control is preferred. Prokinetics are avoided in complete mechanical obstruction."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Malignant Ascites: Palliative Paracentesis & Peritoneal Port",
+  "q": "A 62-year-old woman with ovarian cancer and symptomatic ascites needs paracentesis weekly. Her prognosis is estimated at a few months and she wants to stay at home. Which is the best option?",
+  "options": {
+   "A": "Spironolactone alone",
+   "B": "Tunneled indwelling peritoneal catheter",
+   "C": "Transjugular intrahepatic portosystemic shunt",
+   "D": "Serial paracentesis every 6 months"
+  },
+  "correct": "B",
+  "explanation": "A tunneled peritoneal catheter allows home drainage in recurrent malignant ascites with limited prognosis. Malignant ascites has a low SAAG and responds poorly to diuretics, and TIPS is for portal hypertension."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Fatigue in Cancer: Non-pharmacologic & Methylphenidate Evidence",
+  "q": "A 52-year-old woman finished chemotherapy for breast cancer 6 months ago and has persistent fatigue. Anemia, hypothyroidism, and depression have been excluded. Which is the best-supported initial intervention?",
+  "options": {
+   "A": "A structured aerobic exercise program",
+   "B": "Methylphenidate",
+   "C": "Epoetin alfa",
+   "D": "Megestrol acetate"
+  },
+  "correct": "A",
+  "explanation": "Exercise has the strongest evidence for cancer-related fatigue. Methylphenidate has inconsistent evidence, and epoetin is reserved for chemotherapy-induced anemia."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Cachexia & Anorexia-Cachexia Syndrome",
+  "q": "A 66-year-old man with metastatic cancer has anorexia and weight loss of 12% over 6 months despite oral nutritional supplements. Which best explains why increased caloric intake alone fails to reverse his wasting?",
+  "options": {
+   "A": "Isolated deficiency of vitamin B12",
+   "B": "Mechanical obstruction of the stomach",
+   "C": "Excess insulin secretion causing hypoglycemia",
+   "D": "Cytokine-mediated (TNF-alpha, IL-6) systemic inflammation causing hypermetabolism and muscle catabolism"
+  },
+  "correct": "D",
+  "explanation": "Cancer cachexia is a systemic inflammatory, catabolic syndrome with loss of muscle mass that is not fully reversed by nutrition alone. The other mechanisms do not explain the syndrome."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Depression & Anxiety in Serious Illness: Short-Course Pharmacotherapy",
+  "q": "A 68-year-old man with advanced cancer and an estimated prognosis of about 3 weeks is depressed and fatigued. Which is the most appropriate pharmacotherapy?",
+  "options": {
+   "A": "Sertraline",
+   "B": "Fluoxetine",
+   "C": "Methylphenidate",
+   "D": "Amitriptyline"
+  },
+  "correct": "C",
+  "explanation": "Psychostimulants such as methylphenidate act within days, which suits a short prognosis. SSRIs take weeks to work, and TCAs have more adverse effects."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Delirium in Dying Patients: Non-pharmacologic & Haloperidol",
+  "q": "A dying 75-year-old man has hyperactive delirium with distressing hallucinations and pulling at lines. Non-pharmacologic measures have been tried and reversible causes were addressed. Which is the most appropriate medication?",
+  "options": {
+   "A": "Lorazepam as monotherapy",
+   "B": "Low-dose haloperidol",
+   "C": "Diphenhydramine",
+   "D": "Zolpidem"
+  },
+  "correct": "B",
+  "explanation": "Low-dose haloperidol is first-line pharmacologic treatment for distressing delirium in the dying. Benzodiazepine monotherapy and anticholinergics can worsen delirium."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Existential & Spiritual Distress: Chaplaincy & Meaning-Centered Therapy",
+  "q": "A 59-year-old man with terminal cancer feels his life has been meaningless and that he is a burden. He does not meet criteria for major depression. Which intervention is most appropriate?",
+  "options": {
+   "A": "Meaning-centered psychotherapy or dignity therapy with chaplaincy support",
+   "B": "Electroconvulsive therapy",
+   "C": "Scheduled benzodiazepine",
+   "D": "Exposure therapy"
+  },
+  "correct": "A",
+  "explanation": "Existential distress is addressed with meaning-centered and dignity-based interventions and spiritual care. ECT and benzodiazepines are not indicated without a psychiatric diagnosis."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Communication of Serious News: Breaking Bad News & Emotional Response",
+  "q": "After a physician tells a 48-year-old woman that her biopsy shows metastatic cancer, she begins crying silently. What is the best next response?",
+  "options": {
+   "A": "Immediately present chemotherapy regimens",
+   "B": "Tell her everything will be fine",
+   "C": "Leave the room and return the next day",
+   "D": "Acknowledge the emotion with an empathic statement and allow silence"
+  },
+  "correct": "D",
+  "explanation": "In SPIKES, after the news, the clinician responds to emotion with empathy (naming and acknowledging) before moving to strategy. False reassurance and abandonment damage trust."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Hospice Eligibility: CMS 6-Month Prognosis Criteria & Levels of Care",
+  "q": "A hospice patient has severe pain requiring frequent parenteral opioid titration and monitoring that cannot be provided at home. Which Medicare hospice level of care is most appropriate?",
+  "options": {
+   "A": "Routine home care",
+   "B": "Inpatient respite care",
+   "C": "General inpatient care",
+   "D": "Continuous home care"
+  },
+  "correct": "C",
+  "explanation": "General inpatient care is for pain or symptoms that cannot be managed in other settings. Respite care is for caregiver relief for up to 5 days."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Hospice vs Hospital: Symptom Burden & Family Bereavement",
+  "q": "Compared with bereaved caregivers of patients who die in an ICU, caregivers of patients who die at home with hospice are most likely to show which outcome?",
+  "options": {
+   "A": "Higher rates of post-traumatic stress",
+   "B": "Lower risk of depression and prolonged grief",
+   "C": "Lower satisfaction with care",
+   "D": "More unmet symptom needs reported"
+  },
+  "correct": "B",
+  "explanation": "Studies show that family members of patients who die in the ICU have greater rates of PTSD, depression, and prolonged grief than those whose loved ones die at home with hospice."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Pediatric Palliative Care: Concurrent Care & Sibling Support",
+  "q": "An 8-year-old boy with relapsed leukemia enrolled in Medicaid has a poor prognosis. His parents want to continue chemotherapy while receiving hospice services. Which is correct?",
+  "options": {
+   "A": "Under the Affordable Care Act, children in Medicaid/CHIP may receive hospice and disease-directed therapy concurrently",
+   "B": "He must stop chemotherapy to enroll in hospice",
+   "C": "Hospice is available only if he is older than 12",
+   "D": "Sibling support cannot be provided by hospice"
+  },
+  "correct": "A",
+  "explanation": "ACA section 2302 allows concurrent care for children in Medicaid/CHIP. Hospice teams also support siblings through child life and bereavement services."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Palliative Sedation: Proportionate vs Continuous Deep Sedation",
+  "q": "A dying patient has refractory agitation despite maximal therapy. The family fears sedation will hasten death. Which statement best describes proportionate palliative sedation?",
+  "options": {
+   "A": "It is equivalent to euthanasia",
+   "B": "It is intended to end the patient's life",
+   "C": "It must always be continuous and deep from the outset",
+   "D": "Sedation is titrated to relief of refractory symptoms, with the intent of relieving suffering rather than causing death"
+  },
+  "correct": "D",
+  "explanation": "Palliative sedation is ethically justified under double effect when intent is symptom relief and dosing is proportionate. It differs from euthanasia in intent and means."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Physician-Assisted Death: Legal Status, Ethical Framework & Criteria",
+  "q": "A patient asks about physician-assisted death in a US state where it is legal. Which is a typical requirement?",
+  "options": {
+   "A": "The physician administers an IV injection",
+   "B": "A family member can request it on behalf of an incapacitated patient",
+   "C": "The patient must self-administer the prescribed medication",
+   "D": "Prognosis of 5 years or less qualifies"
+  },
+  "correct": "C",
+  "explanation": "US laws such as Oregon's require a capable adult with terminal illness (6 months or less), two physicians' assessments, and self-administration of an oral drug. Clinician administration is euthanasia, not allowed."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Withdrawal of Life-Sustaining Treatment: Ethical Principles & Process",
+  "q": "The family of a ventilator-dependent patient with severe anoxic brain injury asks to stop the ventilator, which the patient previously said he would not want. They fear they are 'killing him.' Which is the best response?",
+  "options": {
+   "A": "A court order is required",
+   "B": "Withdrawing treatment the patient would refuse is ethically equivalent to withholding it, and the underlying disease causes death",
+   "C": "Ventilator withdrawal is euthanasia",
+   "D": "Ethics committee approval is always legally required"
+  },
+  "correct": "B",
+  "explanation": "Withdrawing and withholding life-sustaining treatment are ethically equivalent and honor patient autonomy. It is not euthanasia."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Last Hours of Life: Mottling, Cheyne-Stokes Breathing & Death Rattle",
+  "q": "A dying patient has noisy, rattling breathing from pooled oropharyngeal secretions. He is unresponsive, and his family is distressed. What is the best intervention?",
+  "options": {
+   "A": "Reposition and give an antimuscarinic such as glycopyrrolate",
+   "B": "Deep oropharyngeal suctioning",
+   "C": "Furosemide",
+   "D": "Empiric broad-spectrum antibiotics"
+  },
+  "correct": "A",
+  "explanation": "Death rattle is treated with positioning and anticholinergics, plus family reassurance. Deep suctioning is usually ineffective and distressing."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Bereavement Support: Complicated Grief & Grief Therapy",
+  "q": "A 62-year-old woman, 14 months after her husband's death, has persistent yearning, identity disruption, and inability to resume life roles. Which is the most appropriate treatment?",
+  "options": {
+   "A": "SSRI monotherapy",
+   "B": "Benzodiazepine as needed",
+   "C": "Reassurance that this is normal grief",
+   "D": "Prolonged grief disorder therapy"
+  },
+  "correct": "D",
+  "explanation": "Prolonged grief disorder (at least 12 months in adults) responds best to targeted grief-focused psychotherapy. SSRIs alone do not address grief symptoms."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Palliative Care in Non-Cancer Illness: HF, COPD, Dementia & ESRD",
+  "q": "A 79-year-old woman with advanced dementia and recurrent aspiration pneumonia has poor oral intake. Her family asks about a feeding tube. What is the best recommendation?",
+  "options": {
+   "A": "Percutaneous gastrostomy to prevent aspiration",
+   "B": "Nasogastric tube to improve survival",
+   "C": "Careful hand feeding, because tube feeding does not improve survival or prevent aspiration in advanced dementia",
+   "D": "Total parenteral nutrition"
+  },
+  "correct": "C",
+  "explanation": "Feeding tubes in advanced dementia do not improve survival, prevent aspiration pneumonia, or heal pressure ulcers. Comfort feeding is recommended."
+ },
+ {
+  "specialty": "Palliative Care",
+  "topic": "Palliative Care Integration: Outpatient, Inpatient & Home-Based Models",
+  "q": "In a randomized trial of patients with metastatic non-small cell lung cancer, early integration of outpatient palliative care with standard oncology care resulted in which outcome?",
+  "options": {
+   "A": "Shorter median survival",
+   "B": "Improved quality of life, less depression, and longer median survival",
+   "C": "More chemotherapy in the last 2 weeks of life",
+   "D": "Worse mood scores"
+  },
+  "correct": "B",
+  "explanation": "Temel et al. found early palliative care improved quality of life and mood, led to less aggressive end-of-life care, and prolonged survival."
+ }
+]

@@ -1,0 +1,717 @@
+[
+ {
+  "specialty": "Dermatology",
+  "topic": "Skin Anatomy: Epidermis, Dermis & Hypodermis",
+  "q": "Which epidermal layer contains the keratinocyte stem cells and the melanocytes that transfer pigment to neighboring keratinocytes?",
+  "options": {
+   "A": "Stratum corneum",
+   "B": "Stratum basale",
+   "C": "Stratum granulosum",
+   "D": "Stratum spinosum"
+  },
+  "correct": "B",
+  "explanation": "The stratum basale is the deepest epidermal layer and contains the proliferating keratinocyte stem cells and melanocytes. The stratum spinosum has desmosomal 'spines' but is not the main proliferative layer."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Dermatologic Terminology: Macule, Papule, Vesicle, Bulla, Plaque, Wheal",
+  "q": "A 30-year-old man develops itchy, transient, pink, edematous lesions that appear within minutes of scratching and resolve within 24 hours without scarring. Which primary lesion best describes these?",
+  "options": {
+   "A": "Wheal",
+   "B": "Vesicle",
+   "C": "Papule",
+   "D": "Plaque"
+  },
+  "correct": "A",
+  "explanation": "A wheal is a transient, edematous, dermal papule or plaque that resolves within 24 hours, as seen in urticaria. A vesicle is a fluid-filled lesion under 1 cm; a papule persists."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Acne Vulgaris: Comedonal, Inflammatory & Nodulocystic",
+  "q": "A 17-year-old boy has numerous open and closed comedones on the forehead and nose without inflamed papules or pustules. What is the most appropriate initial treatment?",
+  "options": {
+   "A": "Oral isotretinoin",
+   "B": "Oral doxycycline",
+   "C": "Oral spironolactone",
+   "D": "Topical retinoid"
+  },
+  "correct": "D",
+  "explanation": "Comedonal acne is treated first with a topical retinoid, which normalizes follicular keratinization. Oral isotretinoin is reserved for severe nodulocystic or refractory disease."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Perioral Dermatitis",
+  "q": "A 26-year-old woman using a topical corticosteroid on her face for 'a rash' develops small papulopustules around the mouth and nose with sparing of the vermilion border. What is the most appropriate first step?",
+  "options": {
+   "A": "Switch to a higher-potency topical corticosteroid",
+   "B": "Start topical ketoconazole",
+   "C": "Discontinue the topical corticosteroid",
+   "D": "Start oral acyclovir"
+  },
+  "correct": "C",
+  "explanation": "Perioral dermatitis is commonly induced or worsened by topical steroids, so stopping them is the first step, followed by topical metronidazole or oral tetracyclines if needed. A stronger steroid would worsen the eruption."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Hidradenitis Suppurativa: Hurley Staging & Biologic Therapy",
+  "q": "A 32-year-old woman has recurrent painful nodules, interconnected sinus tracts, and rope-like scarring in both axillae and the groin (Hurley stage III) despite long-term antibiotics. Which biologic is FDA-approved for this condition?",
+  "options": {
+   "A": "Etanercept",
+   "B": "Adalimumab",
+   "C": "Omalizumab",
+   "D": "Rituximab"
+  },
+  "correct": "B",
+  "explanation": "Adalimumab (TNF-alpha inhibitor) is approved for moderate-to-severe hidradenitis suppurativa. Etanercept has not shown meaningful efficacy."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Psoriatic Arthritis Association",
+  "q": "A 45-year-old man with plaque psoriasis has nail pitting, swelling of the entire right index finger, and asymmetric DIP joint pain; rheumatoid factor is negative. What is the most likely diagnosis?",
+  "options": {
+   "A": "Psoriatic arthritis",
+   "B": "Rheumatoid arthritis",
+   "C": "Osteoarthritis",
+   "D": "Gout"
+  },
+  "correct": "A",
+  "explanation": "Psoriasis with nail disease, dactylitis (sausage digit), DIP involvement, and seronegativity indicates psoriatic arthritis. RA is RF-positive and typically spares the DIP joints."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Contact Dermatitis: Allergic (Type IV) vs Irritant",
+  "q": "A hiker develops linear streaks of pruritic vesicles on the forearms 2 days after brushing against a plant. Which hypersensitivity mechanism underlies this reaction?",
+  "options": {
+   "A": "Type I, IgE mediated",
+   "B": "Type II, antibody mediated",
+   "C": "Type III, immune complex mediated",
+   "D": "Type IV, T-cell mediated"
+  },
+  "correct": "D",
+  "explanation": "Poison ivy dermatitis (urushiol) is allergic contact dermatitis, a delayed type IV reaction mediated by sensitized T cells appearing 24-72 hours after exposure."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Seborrheic Dermatitis: Dandruff & Cradle Cap",
+  "q": "A 55-year-old man has greasy, yellowish scale and erythema in the nasolabial folds, eyebrows, and scalp. Which is the most appropriate initial treatment?",
+  "options": {
+   "A": "Oral terbinafine",
+   "B": "High-potency topical corticosteroid to the face",
+   "C": "Topical ketoconazole",
+   "D": "Topical mupirocin"
+  },
+  "correct": "C",
+  "explanation": "Seborrheic dermatitis is associated with Malassezia and responds to topical antifungals such as ketoconazole. High-potency steroids on the face risk atrophy."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Nummular Dermatitis & Dyshidrotic Eczema",
+  "q": "A 30-year-old woman has recurrent, intensely pruritic, deep-seated tapioca-like vesicles on the palms and lateral fingers bilaterally; KOH preparation is negative. What is the most likely diagnosis?",
+  "options": {
+   "A": "Tinea manuum",
+   "B": "Dyshidrotic eczema",
+   "C": "Scabies",
+   "D": "Allergic contact urticaria"
+  },
+  "correct": "B",
+  "explanation": "Bilateral, deep-seated pruritic vesicles on palms and finger sides with negative KOH indicate dyshidrotic eczema. Tinea manuum is usually unilateral with positive KOH."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Stasis Dermatitis & Venous Leg Ulcers",
+  "q": "A 68-year-old woman with chronic leg edema has a shallow, irregular ulcer with granulation tissue over the medial malleolus and surrounding brown pigmentation. Ankle-brachial index is normal. What is the most appropriate treatment?",
+  "options": {
+   "A": "Compression therapy",
+   "B": "Prophylactic oral antibiotics",
+   "C": "Topical corticosteroid alone",
+   "D": "Immediate split-thickness skin graft"
+  },
+  "correct": "A",
+  "explanation": "Venous leg ulcers result from venous hypertension and heal best with compression therapy once arterial disease is excluded. Antibiotics are used only for clinical infection."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Urticaria: Acute vs Chronic, IgE-Mediated & Physical Triggers",
+  "q": "A 40-year-old woman has had daily itchy wheals for 8 weeks with no identifiable trigger and no angioedema. What is the first-line treatment?",
+  "options": {
+   "A": "Long-term oral prednisone",
+   "B": "Epinephrine autoinjector",
+   "C": "Omalizumab as initial therapy",
+   "D": "Second-generation H1 antihistamine"
+  },
+  "correct": "D",
+  "explanation": "Chronic spontaneous urticaria (>6 weeks) is treated first with non-sedating H1 antihistamines; omalizumab is added if control is inadequate. Long-term steroids are avoided."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Hereditary Angioedema: C1-Inhibitor Deficiency",
+  "q": "A 25-year-old man has recurrent episodes of abdominal pain and facial swelling without urticaria or pruritus, unresponsive to epinephrine and antihistamines. C4 is low. What is the most appropriate treatment for an acute attack?",
+  "options": {
+   "A": "Subcutaneous epinephrine",
+   "B": "Intravenous diphenhydramine",
+   "C": "C1 esterase inhibitor concentrate",
+   "D": "Intravenous methylprednisolone"
+  },
+  "correct": "C",
+  "explanation": "Hereditary angioedema is bradykinin-mediated and treated acutely with C1-INH concentrate (or icatibant/ecallantide). Epinephrine, antihistamines, and steroids are ineffective."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Drug Eruptions: Maculopapular, Urticarial & Fixed Drug Eruption",
+  "q": "A 40-year-old woman repeatedly develops a sharply demarcated, round, dusky red plaque on the same area of her lip after taking trimethoprim-sulfamethoxazole; it leaves residual hyperpigmentation. What is the most likely diagnosis?",
+  "options": {
+   "A": "Erythema multiforme",
+   "B": "Fixed drug eruption",
+   "C": "Stevens-Johnson syndrome",
+   "D": "Acute urticaria"
+  },
+  "correct": "B",
+  "explanation": "Fixed drug eruption recurs at the same site on re-exposure and heals with post-inflammatory hyperpigmentation. Urticarial lesions are transient and migratory."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "DRESS Syndrome (Drug Reaction with Eosinophilia & Systemic Symptoms)",
+  "q": "A 52-year-old man started allopurinol 4 weeks ago and now has fever, facial edema, a diffuse morbilliform rash, eosinophilia, and elevated transaminases. What is the most appropriate management?",
+  "options": {
+   "A": "Stop the drug and start systemic corticosteroids",
+   "B": "Continue the drug and add an antihistamine",
+   "C": "Start empiric intravenous vancomycin only",
+   "D": "Start cyclophosphamide"
+  },
+  "correct": "A",
+  "explanation": "This is DRESS syndrome, a delayed reaction requiring immediate withdrawal of the culprit and systemic corticosteroids for significant organ involvement. Continuing the drug is dangerous."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Erythema Multiforme: HSV-Triggered",
+  "q": "A 22-year-old woman has recurrent target lesions on the palms and forearms, each preceded by an episode of herpes labialis. Which intervention best prevents recurrences?",
+  "options": {
+   "A": "Long-term oral prednisone",
+   "B": "Topical clobetasol",
+   "C": "Avoidance of NSAIDs only",
+   "D": "Continuous oral valacyclovir suppression"
+  },
+  "correct": "D",
+  "explanation": "HSV-associated recurrent erythema multiforme is prevented with continuous antiviral suppression such as valacyclovir or acyclovir."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Lichen Planus: Purple Pruritic Polygonal Papules (6 P's)",
+  "q": "A 50-year-old woman has pruritic violaceous, flat-topped polygonal papules on the wrists with fine white lacy lines (Wickham striae) and oral reticular lesions. Which infection should be screened for?",
+  "options": {
+   "A": "Hepatitis A virus",
+   "B": "Human papillomavirus",
+   "C": "Hepatitis C virus",
+   "D": "Parvovirus B19"
+  },
+  "correct": "C",
+  "explanation": "Lichen planus is associated with hepatitis C, so serologic screening is recommended."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Lichen Sclerosus: Vulvar & Penile",
+  "q": "A 62-year-old woman has intense vulvar pruritus with porcelain-white, atrophic, wrinkled plaques in a figure-of-eight pattern around the vulva and anus. What is the most appropriate treatment?",
+  "options": {
+   "A": "Topical estrogen cream",
+   "B": "Ultra-potent topical corticosteroid (clobetasol)",
+   "C": "Oral fluconazole",
+   "D": "Hydrocortisone 1% cream"
+  },
+  "correct": "B",
+  "explanation": "Vulvar lichen sclerosus is treated with ultra-potent topical steroids such as clobetasol 0.05% and requires follow-up due to a small risk of SCC. Low-potency steroids are inadequate."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Pityriasis Rosea: Herald Patch & Christmas Tree Pattern",
+  "q": "A 20-year-old woman presents with a 3-cm oval salmon-colored plaque with a collarette of scale on the trunk, followed a week later by smaller oval lesions along skin cleavage lines. Palms and soles are spared and she has no high-risk sexual history. What is the best management?",
+  "options": {
+   "A": "Reassurance and symptomatic care",
+   "B": "Oral terbinafine",
+   "C": "Intramuscular benzathine penicillin",
+   "D": "Systemic prednisone"
+  },
+  "correct": "A",
+  "explanation": "Pityriasis rosea is self-limited, resolving in 6-8 weeks; treat symptoms (antihistamines, emollients). Antifungals and penicillin are not indicated without suspicion of tinea or syphilis."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Vitiligo: Autoimmune Depigmentation & Repigmentation Therapies",
+  "q": "A 28-year-old woman has progressive well-demarcated depigmented patches on the face, hands, and trunk covering 30% of her body surface. Which treatment is most appropriate?",
+  "options": {
+   "A": "Oral isotretinoin",
+   "B": "Topical terbinafine",
+   "C": "Oral hydroxychloroquine",
+   "D": "Narrowband UVB phototherapy"
+  },
+  "correct": "D",
+  "explanation": "Narrowband UVB is first-line for widespread vitiligo, stimulating melanocyte repopulation from hair follicles. Antifungals and isotretinoin have no role."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Melasma: Pregnancy Mask & Hydroquinone Treatment",
+  "q": "A woman develops symmetric brown patches on the cheeks and forehead during pregnancy that persist after delivery. Which topical agent is the first-line treatment?",
+  "options": {
+   "A": "Mupirocin",
+   "B": "Clobetasol alone",
+   "C": "Hydroquinone",
+   "D": "Benzoyl peroxide"
+  },
+  "correct": "C",
+  "explanation": "Melasma is treated with strict photoprotection plus hydroquinone, a tyrosinase inhibitor, often combined with tretinoin and a steroid. Benzoyl peroxide and mupirocin do not affect pigment."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Alopecia Areata: Exclamation Mark Hairs & JAK Inhibitors",
+  "q": "A 30-year-old man has more than 50% scalp hair loss from alopecia areata that failed intralesional corticosteroids. Which oral agent is FDA-approved for severe disease?",
+  "options": {
+   "A": "Finasteride",
+   "B": "Baricitinib",
+   "C": "Spironolactone",
+   "D": "Griseofulvin"
+  },
+  "correct": "B",
+  "explanation": "JAK inhibitors such as baricitinib (and ritlecitinib) are approved for severe alopecia areata. Finasteride treats androgenetic alopecia; griseofulvin treats tinea capitis."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Androgenetic Alopecia: Male & Female Pattern",
+  "q": "A 28-year-old man has frontal recession and vertex thinning. Finasteride acts by which mechanism?",
+  "options": {
+   "A": "Inhibition of 5-alpha reductase, reducing conversion of testosterone to DHT",
+   "B": "Blockade of androgen receptors",
+   "C": "Opening of potassium channels causing vasodilation",
+   "D": "Inhibition of aromatase"
+  },
+  "correct": "A",
+  "explanation": "Androgenetic alopecia is driven by DHT, and finasteride inhibits type II 5-alpha reductase. Minoxidil is the potassium channel opener."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Telogen Effluvium: Triggers & Recovery",
+  "q": "A 32-year-old woman has diffuse hair shedding beginning 3 months after delivery. Pull test shows multiple telogen hairs, and the scalp appears normal. What is the best management?",
+  "options": {
+   "A": "Oral finasteride",
+   "B": "Oral griseofulvin",
+   "C": "Intralesional triamcinolone",
+   "D": "Reassurance that hair will regrow"
+  },
+  "correct": "D",
+  "explanation": "Postpartum telogen effluvium is self-limited, with regrowth typically within 6 months after the trigger resolves."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Tinea Infections: Corporis, Pedis, Cruris, Capitis & Unguium",
+  "q": "An 8-year-old boy has a scaly scalp patch with broken-off hairs and posterior cervical lymphadenopathy. KOH is positive. What is the most appropriate treatment?",
+  "options": {
+   "A": "Topical clotrimazole",
+   "B": "Topical nystatin",
+   "C": "Oral griseofulvin",
+   "D": "Oral prednisone"
+  },
+  "correct": "C",
+  "explanation": "Tinea capitis requires systemic antifungal therapy because the drug must penetrate the hair shaft; topical agents alone fail. Nystatin does not treat dermatophytes."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Tinea Versicolor: Malassezia & Selenium Sulfide",
+  "q": "A 24-year-old man has hypopigmented scaly macules on the upper trunk after sun exposure; KOH shows 'spaghetti and meatballs'. What is the causative organism?",
+  "options": {
+   "A": "Trichophyton rubrum",
+   "B": "Malassezia",
+   "C": "Candida albicans",
+   "D": "Corynebacterium minutissimum"
+  },
+  "correct": "B",
+  "explanation": "Tinea versicolor is caused by Malassezia yeast converting to a hyphal form, treated with selenium sulfide or topical azoles."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Cutaneous Candidiasis: Intertrigo & Neonatal Thrush",
+  "q": "An obese diabetic woman has erythematous macerated plaques in the inframammary folds with satellite pustules; KOH shows pseudohyphae. What is the best initial treatment?",
+  "options": {
+   "A": "Topical nystatin or azole with keeping the area dry",
+   "B": "Oral griseofulvin",
+   "C": "Topical mupirocin",
+   "D": "High-potency topical corticosteroid"
+  },
+  "correct": "A",
+  "explanation": "Candidal intertrigo responds to topical antifungals and moisture control. Griseofulvin does not cover Candida."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Viral Warts: Verruca Vulgaris, Plantar & Condyloma Acuminata",
+  "q": "A 25-year-old man has cauliflower-like genital lesions. Which HPV types are most commonly responsible?",
+  "options": {
+   "A": "16 and 18",
+   "B": "1 and 2",
+   "C": "5 and 8",
+   "D": "6 and 11"
+  },
+  "correct": "D",
+  "explanation": "Condyloma acuminata are caused mainly by low-risk HPV 6 and 11. Types 16 and 18 cause high-risk cervical neoplasia; 1 and 2 cause common and plantar warts."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Molluscum Contagiosum",
+  "q": "A 5-year-old child has multiple flesh-colored, dome-shaped papules with central umbilication. What is the causative agent?",
+  "options": {
+   "A": "Human papillomavirus",
+   "B": "Coxsackievirus A16",
+   "C": "Poxvirus",
+   "D": "Varicella-zoster virus"
+  },
+  "correct": "C",
+  "explanation": "Molluscum contagiosum is caused by a poxvirus and is characterized by umbilicated papules with molluscum bodies on histology."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Herpes Simplex (Cutaneous): Orolabial & Genital Recurrences",
+  "q": "A 30-year-old woman has 7 painful genital herpes recurrences in the past year. What is the best strategy to reduce recurrences?",
+  "options": {
+   "A": "Topical acyclovir at each outbreak",
+   "B": "Daily suppressive valacyclovir",
+   "C": "Single-dose azithromycin",
+   "D": "Intramuscular penicillin"
+  },
+  "correct": "B",
+  "explanation": "Patients with frequent recurrences (6 or more per year) benefit from daily suppressive antiviral therapy, which reduces recurrences and transmission."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Folliculitis, Furuncle & Carbuncle",
+  "q": "A 45-year-old diabetic man has a 4-cm tender, fluctuant carbuncle on the neck with multiple draining points. What is the most important step in management?",
+  "options": {
+   "A": "Incision and drainage",
+   "B": "Topical mupirocin alone",
+   "C": "Oral antihistamines",
+   "D": "Warm compresses alone"
+  },
+  "correct": "A",
+  "explanation": "Carbuncles and large furuncles (usually S. aureus) require incision and drainage; antibiotics are adjunctive."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Cellulitis & Erysipelas: Differential & Antibiotic Selection",
+  "q": "A 55-year-old man has unilateral leg erythema, warmth, and swelling without purulence or abscess; he is afebrile and stable. Which is the most appropriate outpatient antibiotic?",
+  "options": {
+   "A": "Trimethoprim-sulfamethoxazole alone",
+   "B": "Metronidazole",
+   "C": "Ciprofloxacin",
+   "D": "Cephalexin"
+  },
+  "correct": "D",
+  "explanation": "Nonpurulent cellulitis is usually caused by beta-hemolytic streptococci, so a beta-lactam such as cephalexin is appropriate. TMP-SMX lacks reliable streptococcal coverage."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Necrotizing Fasciitis: Surgical Emergency & Type I vs II",
+  "q": "A 60-year-old diabetic man has a swollen leg with severe pain out of proportion to findings, bullae, crepitus, and hypotension. What is the most appropriate next step?",
+  "options": {
+   "A": "Oral antibiotics and outpatient follow-up",
+   "B": "MRI before any intervention",
+   "C": "Emergent surgical debridement with broad-spectrum antibiotics",
+   "D": "Elevation and warm compresses"
+  },
+  "correct": "C",
+  "explanation": "Necrotizing fasciitis is a surgical emergency; delay worsens mortality, so immediate debridement plus broad-spectrum antibiotics is required."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Scabies: Burrows, Norwegian Scabies & Permethrin Treatment",
+  "q": "A 10-year-old child has nocturnal pruritus with burrows in the finger webs; his family members are itchy. What is the best treatment?",
+  "options": {
+   "A": "Oral prednisone",
+   "B": "Topical permethrin 5% cream applied to the whole body",
+   "C": "Topical ketoconazole",
+   "D": "Oral cephalexin"
+  },
+  "correct": "B",
+  "explanation": "Scabies is treated with permethrin 5% cream from the neck down (head too in infants), repeated in 1 week, with treatment of close contacts."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Pediculosis Capitis, Corporis & Pubis",
+  "q": "A 7-year-old girl has an itchy scalp with oval white nits cemented to hair shafts near the scalp. What is the first-line treatment?",
+  "options": {
+   "A": "Permethrin 1% lotion",
+   "B": "Oral griseofulvin",
+   "C": "Selenium sulfide shampoo",
+   "D": "Topical clotrimazole"
+  },
+  "correct": "A",
+  "explanation": "Pediculosis capitis is treated with topical pediculicides like permethrin 1%, repeated in about 9 days. Antifungals are ineffective."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Actinic Keratosis: Premalignant Lesion & Field Therapy",
+  "q": "A 70-year-old man has multiple rough erythematous scaly patches on a sun-damaged bald scalp. Which therapy treats the entire affected area (field therapy)?",
+  "options": {
+   "A": "Topical mupirocin",
+   "B": "Topical clobetasol",
+   "C": "Oral isotretinoin",
+   "D": "Topical 5-fluorouracil"
+  },
+  "correct": "D",
+  "explanation": "Actinic keratoses are premalignant, and topical 5-FU treats clinical and subclinical lesions across the field. Cryotherapy treats individual lesions."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Basal Cell Carcinoma: Nodular, Superficial & Morpheaform Types",
+  "q": "A 60-year-old man has a scar-like, waxy plaque with indistinct borders on the nose that biopsy confirms as morpheaform basal cell carcinoma. What is the best treatment?",
+  "options": {
+   "A": "Topical imiquimod",
+   "B": "Cryotherapy",
+   "C": "Mohs micrographic surgery",
+   "D": "Curettage alone"
+  },
+  "correct": "C",
+  "explanation": "Morpheaform BCC on the face is aggressive with subclinical extension, so Mohs surgery gives the best tissue-sparing cure rate."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Squamous Cell Carcinoma: Bowen's Disease & Invasive SCC",
+  "q": "A 70-year-old man has a persistent sharply demarcated scaly erythematous plaque on the forearm; biopsy shows full-thickness epidermal atypia without dermal invasion. What is the diagnosis?",
+  "options": {
+   "A": "Actinic keratosis",
+   "B": "Bowen disease",
+   "C": "Basal cell carcinoma",
+   "D": "Seborrheic keratosis"
+  },
+  "correct": "B",
+  "explanation": "Full-thickness epidermal atypia without invasion defines SCC in situ (Bowen disease). Actinic keratosis shows partial-thickness atypia."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Keratoacanthoma",
+  "q": "A 65-year-old man has a 2-cm dome-shaped nodule with a central keratin plug that grew over 6 weeks on the cheek. What is the best management?",
+  "options": {
+   "A": "Complete surgical excision",
+   "B": "Observation for spontaneous regression",
+   "C": "Topical hydrocortisone",
+   "D": "Oral antibiotics"
+  },
+  "correct": "A",
+  "explanation": "Keratoacanthoma is a well-differentiated SCC variant that can regress, but it is treated as SCC with excision since it cannot be reliably distinguished."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Dysplastic Nevi & Melanoma Risk",
+  "q": "A 28-year-old man has more than 50 atypical nevi and two relatives with melanoma. Which gene is most commonly mutated in familial melanoma?",
+  "options": {
+   "A": "PTCH1",
+   "B": "NF1",
+   "C": "TSC2",
+   "D": "CDKN2A"
+  },
+  "correct": "D",
+  "explanation": "CDKN2A (p16) mutations underlie familial atypical mole and melanoma syndrome. PTCH1 is mutated in Gorlin syndrome."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Seborrheic Keratosis: Stuck-On Appearance",
+  "q": "A 70-year-old woman develops a sudden eruption of numerous itchy seborrheic keratoses over weeks (Leser-Trelat sign). Which condition should be evaluated for?",
+  "options": {
+   "A": "Hepatitis C",
+   "B": "HIV infection",
+   "C": "Gastrointestinal adenocarcinoma",
+   "D": "Type 1 diabetes"
+  },
+  "correct": "C",
+  "explanation": "Leser-Trelat sign is a paraneoplastic eruption most often associated with GI adenocarcinoma."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Dermatofibroma: Dimple Sign",
+  "q": "A 35-year-old woman has a firm brown 6-mm nodule on her leg that dimples inward when pinched laterally. What is the best management?",
+  "options": {
+   "A": "Wide local excision with 2-cm margins",
+   "B": "Reassurance",
+   "C": "Mohs surgery",
+   "D": "Sentinel lymph node biopsy"
+  },
+  "correct": "B",
+  "explanation": "The dimple sign identifies a dermatofibroma, a benign lesion requiring no treatment unless symptomatic."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Epidermal Inclusion Cysts & Pilar Cysts",
+  "q": "A 50-year-old woman has multiple firm, smooth, mobile scalp cysts. The cyst wall shows which feature?",
+  "options": {
+   "A": "Trichilemmal keratinization without a granular layer",
+   "B": "Stratified squamous epithelium with a granular layer",
+   "C": "Ciliated columnar epithelium",
+   "D": "Sebaceous glands lining the wall"
+  },
+  "correct": "A",
+  "explanation": "Pilar (trichilemmal) cysts lack a granular layer; epidermal inclusion cysts have a granular layer."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Lipoma",
+  "q": "A 45-year-old man has a soft, mobile, painless, doughy subcutaneous mass on the back for 3 years. What would histology most likely show?",
+  "options": {
+   "A": "Spindle cells in fascicles",
+   "B": "Lipoblasts with atypia",
+   "C": "Sebaceous glands with hair follicles",
+   "D": "Mature adipocytes within a thin capsule"
+  },
+  "correct": "D",
+  "explanation": "A lipoma is a benign tumor of mature fat cells. Lipoblasts with atypia would suggest liposarcoma."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Vascular Birthmarks: Hemangiomas, Port-Wine Stains, Pyogenic Granuloma",
+  "q": "A 2-month-old infant has a rapidly enlarging bright red plaque on the upper eyelid threatening vision. What is the first-line treatment?",
+  "options": {
+   "A": "Observation only",
+   "B": "Vincristine",
+   "C": "Oral propranolol",
+   "D": "Oral prednisolone as first-line"
+  },
+  "correct": "C",
+  "explanation": "Problematic infantile hemangiomas are treated with oral propranolol, which has replaced corticosteroids as first-line."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Dermatitis Herpetiformis: Celiac Association & Dapsone",
+  "q": "A 30-year-old man has intensely pruritic grouped vesicles on the elbows and knees. Direct immunofluorescence of perilesional skin would most likely show what?",
+  "options": {
+   "A": "Linear IgG along the basement membrane",
+   "B": "Granular IgA deposits in dermal papillae",
+   "C": "IgG in intercellular spaces of the epidermis",
+   "D": "Linear IgA along the basement membrane"
+  },
+  "correct": "B",
+  "explanation": "Dermatitis herpetiformis, associated with celiac disease, shows granular IgA in the dermal papillae and responds to dapsone and gluten avoidance."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Pyoderma Gangrenosum: Pathergy Phenomenon",
+  "q": "A 40-year-old woman with ulcerative colitis develops a rapidly enlarging painful ulcer with a violaceous undermined border after minor trauma; cultures are negative. What is the most appropriate initial therapy?",
+  "options": {
+   "A": "Oral corticosteroids",
+   "B": "Aggressive surgical debridement",
+   "C": "Empiric intravenous vancomycin",
+   "D": "Immediate skin graft"
+  },
+  "correct": "A",
+  "explanation": "Pyoderma gangrenosum shows pathergy, so surgery can worsen it; first-line treatment is systemic corticosteroids or cyclosporine."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Cutaneous Lupus: Discoid & Subacute Types",
+  "q": "A 35-year-old woman has scarring, atrophic plaques with follicular plugging on the scalp and conchal bowl without systemic features. What is the best initial treatment?",
+  "options": {
+   "A": "Intravenous cyclophosphamide",
+   "B": "Oral terbinafine",
+   "C": "Oral isotretinoin as first-line",
+   "D": "High-potency topical corticosteroid plus sun protection"
+  },
+  "correct": "D",
+  "explanation": "Discoid lupus is treated first with potent topical or intralesional steroids and photoprotection, with hydroxychloroquine if extensive."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Systemic Sclerosis Skin Findings: CREST Syndrome",
+  "q": "A 50-year-old woman has Raynaud phenomenon, calcinosis cutis, esophageal dysmotility, sclerodactyly, and telangiectasias. Which autoantibody is most specific?",
+  "options": {
+   "A": "Anti-Scl-70",
+   "B": "Anti-Jo-1",
+   "C": "Anti-centromere",
+   "D": "Anti-dsDNA"
+  },
+  "correct": "C",
+  "explanation": "Limited systemic sclerosis (CREST) is associated with anti-centromere antibodies; anti-Scl-70 is associated with diffuse disease."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Dermatomyositis: Gottron's Papules & Heliotrope Rash",
+  "q": "A 55-year-old woman has a heliotrope rash, Gottron papules, proximal muscle weakness, and an elevated CK. What additional evaluation is most important?",
+  "options": {
+   "A": "Lyme serology",
+   "B": "Age-appropriate malignancy screening",
+   "C": "Hepatitis B serology",
+   "D": "Stool ova and parasites"
+  },
+  "correct": "B",
+  "explanation": "Dermatomyositis in adults is associated with underlying malignancy, so screening is essential."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Diabetic Skin Conditions: Acanthosis Nigricans, NLD, Bullosis Diabeticorum",
+  "q": "A 45-year-old diabetic woman has a well-demarcated yellow-brown atrophic plaque with visible telangiectasias on the shin. What is the diagnosis?",
+  "options": {
+   "A": "Necrobiosis lipoidica",
+   "B": "Pretibial myxedema",
+   "C": "Erythema nodosum",
+   "D": "Stasis dermatitis"
+  },
+  "correct": "A",
+  "explanation": "Necrobiosis lipoidica is associated with diabetes and presents as shiny atrophic yellow-brown pretibial plaques. Pretibial myxedema is associated with Graves disease."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Pressure Ulcers: NPUAP Staging & Prevention",
+  "q": "A bedridden patient has a sacral ulcer with full-thickness skin loss and visible subcutaneous fat but no exposed fascia, muscle, or bone. Which stage is this?",
+  "options": {
+   "A": "Stage 1",
+   "B": "Stage 2",
+   "C": "Stage 4",
+   "D": "Stage 3"
+  },
+  "correct": "D",
+  "explanation": "Stage 3 pressure injury involves full-thickness skin loss with visible fat; stage 4 exposes fascia, muscle, tendon, or bone."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Wound Care & Topical Therapy Principles",
+  "q": "A nursing home resident has a shallow stage 2 pressure ulcer with a pink wound bed and minimal exudate. Which dressing is most appropriate?",
+  "options": {
+   "A": "Dry gauze changed daily",
+   "B": "Wet-to-dry saline gauze",
+   "C": "Hydrocolloid dressing",
+   "D": "Hydrogen peroxide soaks"
+  },
+  "correct": "C",
+  "explanation": "A moist wound environment promotes healing, and hydrocolloid dressings maintain it. Wet-to-dry gauze and hydrogen peroxide damage granulation tissue."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Skin Biopsy Techniques: Shave, Punch & Excisional",
+  "q": "A 50-year-old man has a 7-mm irregularly pigmented lesion on the back clinically suspicious for melanoma. Which biopsy technique is preferred?",
+  "options": {
+   "A": "Superficial shave biopsy",
+   "B": "Narrow-margin excisional biopsy",
+   "C": "Curettage",
+   "D": "Cryotherapy"
+  },
+  "correct": "B",
+  "explanation": "Suspected melanoma should be biopsied by narrow-margin excision so that full thickness (Breslow depth) can be assessed. Superficial shave can transect the lesion."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Topical Corticosteroids: Potency Classification & Side Effects",
+  "q": "A 35-year-old woman has eczema on her eyelids and face. Which topical corticosteroid is most appropriate?",
+  "options": {
+   "A": "Hydrocortisone 1%",
+   "B": "Clobetasol propionate 0.05%",
+   "C": "Halobetasol 0.05%",
+   "D": "Augmented betamethasone dipropionate 0.05%"
+  },
+  "correct": "A",
+  "explanation": "Thin skin on the face and eyelids requires low-potency steroids because potent ones cause atrophy, telangiectasia, and perioral dermatitis."
+ },
+ {
+  "specialty": "Dermatology",
+  "topic": "Biologics in Dermatology: IL-17, IL-23 & TNF Inhibitors",
+  "q": "Which biologic selectively inhibits the p19 subunit of IL-23 and is used for moderate-to-severe plaque psoriasis?",
+  "options": {
+   "A": "Ustekinumab",
+   "B": "Secukinumab",
+   "C": "Adalimumab",
+   "D": "Guselkumab"
+  },
+  "correct": "D",
+  "explanation": "Guselkumab blocks the IL-23 p19 subunit. Ustekinumab targets the shared p40 subunit of IL-12/23, and secukinumab targets IL-17A."
+ }
+]

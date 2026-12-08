@@ -1,0 +1,105 @@
+{
+"specialty": "Pathology",
+"topics": [
+{
+"topic": "Pneumonia Pathology: Lobar (Stages), Bronchopneumonia & Interstitial",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lung Cancer Pathology: Adenocarcinoma, SCC, SCLC & Large Cell",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pleural & Mediastinal Pathology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastrointestinal Pathology: Peptic Ulcer, IBD vs IBS Histology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colorectal Adenoma-Carcinoma Sequence: FAP & HNPCC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatic Pathology: Liver Fibrosis Stages, Cirrhosis & Portal Hypertension",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Viral Hepatitis Histology: Ballooning, Ground-Glass Hepatocytes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "NAFLD/NASH Pathology: Steatosis vs Steatohepatitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatocellular Carcinoma Pathology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pancreatic Pathology: Adenocarcinoma, Cystic Tumors & Insulinoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Pathology: Glomerular Diseases by Light, IF & EM Patterns",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nephrotic vs Nephritic Pattern Diseases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Cell Carcinoma: Clear Cell, Papillary & Chromophobe Types",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urothelial (Transitional Cell) Carcinoma: Bladder & Upper Tract",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Endocrine Pathology: Thyroid Nodule Classification & Bethesda System",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Cancer: Papillary (Psamomma Bodies), Follicular, Medullary, Anaplastic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenal Pathology: Pheochromocytoma, Neuroblastoma, Adrenocortical Carcinoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pituitary Adenoma Types & Hormonal Syndromes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hematopathology: Acute Leukemia (ALL vs AML) — Morphology & Flow Cytometry",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Leukemia: CML (Philadelphia Chromosome) & CLL",
+"have": 0,
+"need": 3
+}
+]
+}

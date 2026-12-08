@@ -1,0 +1,730 @@
+[
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Primary Survey (ABCDE) & Trauma Resuscitation (ATLS)",
+  "q": "A 30-year-old man is brought in after a motor vehicle collision. BP is 80/50 mmHg, HR 132/min, extremities are cool, and FAST shows free fluid in Morison pouch. BP remains low after 1 L of crystalloid. What is the next best step?",
+  "options": {
+   "A": "Begin transfusion of blood products (RBC, plasma, platelets in balanced ratio)",
+   "B": "Infuse another 2 L of crystalloid",
+   "C": "Start a norepinephrine infusion",
+   "D": "Send the patient for CT of the abdomen"
+  },
+  "correct": "A",
+  "explanation": "Hemorrhagic shock not responding to initial crystalloid needs early balanced blood product resuscitation and hemorrhage control. Excess crystalloid worsens dilutional coagulopathy, and the unstable patient should not go to CT."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Primary Survey (ABCDE) & Trauma Resuscitation (ATLS)",
+  "q": "An unconscious trauma patient arrives with snoring respirations and blood in the mouth. Which action is the first priority?",
+  "options": {
+   "A": "Place bilateral large-bore IV lines",
+   "B": "Jaw thrust with in-line cervical spine stabilization and suction",
+   "C": "Obtain a detailed GCS and pupillary exam",
+   "D": "Insert a chest tube"
+  },
+  "correct": "B",
+  "explanation": "Airway with cervical spine protection comes first in the ABCDE primary survey. Snoring indicates partial obstruction; IV access and neurologic assessment follow."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Primary Survey (ABCDE) & Trauma Resuscitation (ATLS)",
+  "q": "Which combination makes up the lethal triad of trauma?",
+  "options": {
+   "A": "Hypothermia, hypoglycemia, and hypotension",
+   "B": "Hypoxia, acidosis, and hyperkalemia",
+   "C": "Hypothermia, acidosis, and coagulopathy",
+   "D": "Hypotension, tachycardia, and oliguria"
+  },
+  "correct": "C",
+  "explanation": "Hypothermia, metabolic acidosis, and coagulopathy form a self-perpetuating cycle in massive hemorrhage, so warming and early blood products are essential. The other combinations are not the recognized triad."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Secondary Survey & AMPLE History",
+  "q": "A 35-year-old man with an open femur fracture needs emergent operative repair. During AMPLE history, why is the time of his last meal important?",
+  "options": {
+   "A": "It predicts the need for tetanus prophylaxis",
+   "B": "It identifies drug allergies",
+   "C": "It estimates the extent of blood loss",
+   "D": "It determines aspiration risk during anesthesia induction"
+  },
+  "correct": "D",
+  "explanation": "The L in AMPLE (last meal) matters because a full stomach increases aspiration risk at induction, influencing airway technique (e.g., RSI). It does not relate to allergies, tetanus, or blood loss."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Secondary Survey & AMPLE History",
+  "q": "At which point in trauma care should the secondary survey begin?",
+  "options": {
+   "A": "After the primary survey is complete and life-threatening problems are addressed with resuscitation underway",
+   "B": "Immediately on arrival, before airway assessment",
+   "C": "Only after full-body CT is completed",
+   "D": "After the patient is admitted to the ward"
+  },
+  "correct": "A",
+  "explanation": "The secondary survey is a head-to-toe examination with history done only after the primary survey and resuscitation have treated immediate life threats. Delaying until admission or imaging risks missed injuries."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Secondary Survey & AMPLE History",
+  "q": "During the secondary survey of a 25-year-old man with a pelvic fracture, you note blood at the urethral meatus and a high-riding prostate. What is the next step?",
+  "options": {
+   "A": "Insert a Foley catheter to monitor urine output",
+   "B": "Retrograde urethrogram before any catheter is placed",
+   "C": "Perform a CT cystogram only after Foley placement",
+   "D": "Obtain a renal ultrasound and discharge"
+  },
+  "correct": "B",
+  "explanation": "These findings suggest urethral injury; blind catheterization can worsen it, so a retrograde urethrogram is done first. A Foley may convert a partial tear to a complete one."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Airway Management: BVM, LMA, RSI & Cricothyrotomy",
+  "q": "A 40-year-old man with extensive burns sustained 3 days ago needs emergent intubation. What is the main risk of using succinylcholine in this patient?",
+  "options": {
+   "A": "Prolonged paralysis from pseudocholinesterase excess",
+   "B": "Hypocalcemia with tetany",
+   "C": "Life-threatening hyperkalemia from upregulated extrajunctional acetylcholine receptors",
+   "D": "Adrenal suppression"
+  },
+  "correct": "C",
+  "explanation": "Burns (beyond roughly 24 hours), crush injury, and denervation upregulate extrajunctional receptors, so succinylcholine causes massive potassium efflux and arrhythmia. Rocuronium is preferred instead."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Airway Management: BVM, LMA, RSI & Cricothyrotomy",
+  "q": "A patient with a facial burn has 3 failed intubation attempts, BVM and supraglottic airway cannot ventilate, and SpO2 is 70%. What is the next step?",
+  "options": {
+   "A": "Another laryngoscopy attempt with a different blade",
+   "B": "Nasotracheal intubation",
+   "C": "Formal tracheostomy in the operating room",
+   "D": "Surgical cricothyrotomy"
+  },
+  "correct": "D",
+  "explanation": "This is a cannot-intubate, cannot-oxygenate situation, which requires an immediate front-of-neck surgical airway. Further attempts or delay for an OR tracheostomy cause hypoxic arrest."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Airway Management: BVM, LMA, RSI & Cricothyrotomy",
+  "q": "A surgical cricothyrotomy is performed by incising the membrane located between which two structures?",
+  "options": {
+   "A": "Thyroid cartilage and cricoid cartilage",
+   "B": "Hyoid bone and thyroid cartilage",
+   "C": "Cricoid cartilage and first tracheal ring",
+   "D": "First and second tracheal rings"
+  },
+  "correct": "A",
+  "explanation": "The cricothyroid membrane lies between the thyroid and cricoid cartilages and is superficial and relatively avascular. The other spaces are not the standard emergency access point."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Mechanical Ventilation: Initiation & Ventilator Settings in ER",
+  "q": "A 45-year-old woman with ARDS from pneumonia is intubated. Which initial tidal volume is most appropriate?",
+  "options": {
+   "A": "10 mL/kg of actual body weight",
+   "B": "6 mL/kg of predicted body weight",
+   "C": "12-15 mL/kg of predicted body weight",
+   "D": "8 mL/kg of actual body weight"
+  },
+  "correct": "B",
+  "explanation": "Low tidal volume ventilation (about 6 mL/kg PBW, plateau pressure below 30 cm H2O) reduces ventilator-induced lung injury and mortality in ARDS. Larger volumes cause alveolar overdistension."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Mechanical Ventilation: Initiation & Ventilator Settings in ER",
+  "q": "A 22-year-old man with status asthmaticus is intubated and develops hypotension with high peak pressures, and exhalation flow does not return to zero before the next breath. What is the best immediate action?",
+  "options": {
+   "A": "Increase the respiratory rate",
+   "B": "Increase the tidal volume",
+   "C": "Disconnect the ventilator briefly and allow full exhalation",
+   "D": "Increase the PEEP"
+  },
+  "correct": "C",
+  "explanation": "This is dynamic hyperinflation with auto-PEEP causing reduced venous return. Briefly disconnecting allows exhalation; then lower the respiratory rate and tidal volume to prolong expiratory time."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Mechanical Ventilation: Initiation & Ventilator Settings in ER",
+  "q": "A ventilated patient has a sudden rise in peak inspiratory pressure to 45 cm H2O while the plateau pressure remains 20 cm H2O. Which is the most likely cause?",
+  "options": {
+   "A": "Pulmonary edema",
+   "B": "Worsening ARDS",
+   "C": "Tension pneumothorax",
+   "D": "Bronchospasm or mucus plugging increasing airway resistance"
+  },
+  "correct": "D",
+  "explanation": "A large gap between peak and plateau pressure reflects increased airway resistance (secretions, bronchospasm, kinked tube). Compliance problems such as edema, ARDS, or pneumothorax raise both pressures."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Cardiac Arrest: BLS & ACLS Algorithms",
+  "q": "A 58-year-old man collapses, is pulseless, and the monitor shows ventricular fibrillation. CPR is under way and a defibrillator is ready. What is the next step?",
+  "options": {
+   "A": "Immediate unsynchronized biphasic defibrillation",
+   "B": "Epinephrine 1 mg IV",
+   "C": "Amiodarone 300 mg IV",
+   "D": "Synchronized cardioversion"
+  },
+  "correct": "A",
+  "explanation": "VF is a shockable rhythm and early defibrillation is the most important intervention; drugs follow later. Synchronized cardioversion is not used in pulseless VF."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Cardiac Arrest: BLS & ACLS Algorithms",
+  "q": "A 60-year-old dialysis patient who missed sessions is in PEA arrest. Prior ECG showed peaked T waves. Besides CPR and epinephrine, which treatment is most appropriate?",
+  "options": {
+   "A": "IV amiodarone",
+   "B": "IV calcium chloride",
+   "C": "IV atropine",
+   "D": "IV furosemide"
+  },
+  "correct": "B",
+  "explanation": "Hyperkalemia is a reversible cause (H's and T's) and IV calcium stabilizes the myocardium; insulin-dextrose and bicarbonate may follow. Amiodarone and atropine are not indicated for PEA."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Cardiac Arrest: BLS & ACLS Algorithms",
+  "q": "Which description of high-quality adult chest compressions is correct?",
+  "options": {
+   "A": "Rate 60-80/min, depth 2 cm, partial recoil",
+   "B": "Rate 140-160/min, depth 8 cm",
+   "C": "Rate 100-120/min, depth at least 5 cm (but not over 6 cm), full chest recoil",
+   "D": "Rate 100-120/min, depth 2-3 cm, leaning on the chest"
+  },
+  "correct": "C",
+  "explanation": "AHA guidance specifies 100-120/min, depth 5-6 cm, full recoil, and minimal interruptions. Too slow or shallow compressions reduce perfusion; leaning prevents venous return."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Post-Cardiac Arrest Care & Targeted Temperature Management",
+  "q": "A comatose adult after ROSC from cardiac arrest is not following commands. What is the recommended temperature management?",
+  "options": {
+   "A": "Cool to 28-30 degrees C for 6 hours",
+   "B": "Allow spontaneous fever to resolve on its own",
+   "C": "Rewarm to 37 degrees C within 1 hour",
+   "D": "Maintain a constant temperature between 32 and 36 degrees C for at least 24 hours"
+  },
+  "correct": "D",
+  "explanation": "Targeted temperature management with a constant target of 32-36 degrees C for at least 24 hours and fever prevention is recommended for comatose survivors. Deeper cooling is not beneficial and rapid rewarming is harmful."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Post-Cardiac Arrest Care & Targeted Temperature Management",
+  "q": "A 62-year-old man is comatose after ROSC. The post-arrest ECG shows ST elevation in V1-V4. What is the best next step?",
+  "options": {
+   "A": "Emergent coronary angiography",
+   "B": "Defer angiography until the patient wakes up",
+   "C": "Administer IV alteplase",
+   "D": "Obtain an outpatient stress test"
+  },
+  "correct": "A",
+  "explanation": "Post-ROSC ST elevation indicates likely acute coronary occlusion, and emergent angiography is indicated regardless of neurologic status. Neurologic prognostication should be delayed, not cardiac care."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Post-Cardiac Arrest Care & Targeted Temperature Management",
+  "q": "After ROSC, a patient has SpO2 100% on FiO2 100%. What is the most appropriate ventilator adjustment?",
+  "options": {
+   "A": "Maintain FiO2 100% for 24 hours",
+   "B": "Titrate FiO2 down to maintain SpO2 92-98%",
+   "C": "Lower the tidal volume to 2 mL/kg",
+   "D": "Target PaCO2 of 20-25 mmHg"
+  },
+  "correct": "B",
+  "explanation": "Hyperoxia after ROSC increases oxidative injury, so oxygen is titrated to SpO2 92-98% with normocapnia. Hyperventilation lowers PaCO2 and causes cerebral vasoconstriction."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Coronary Syndrome in the ER: STEMI & NSTEMI",
+  "q": "A 55-year-old man has 2 hours of chest pain and ST elevation in V2-V5. The nearest PCI-capable center is 3 hours away. What is the best management?",
+  "options": {
+   "A": "Wait for troponin results before deciding",
+   "B": "Observe with serial ECGs for 6 hours",
+   "C": "Fibrinolytic therapy within 30 minutes of arrival",
+   "D": "Start a heparin infusion alone"
+  },
+  "correct": "C",
+  "explanation": "If primary PCI cannot be achieved within 120 minutes of first medical contact, fibrinolysis is indicated within 30 minutes (when no contraindications), followed by transfer. Delay or heparin alone is inadequate."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Coronary Syndrome in the ER: STEMI & NSTEMI",
+  "q": "A 66-year-old man has inferior STEMI, BP 80/50 mmHg, clear lungs, and distended neck veins. ECG V4R shows ST elevation. What is the best next step?",
+  "options": {
+   "A": "Sublingual nitroglycerin",
+   "B": "IV furosemide",
+   "C": "IV morphine",
+   "D": "IV normal saline bolus"
+  },
+  "correct": "D",
+  "explanation": "This is right ventricular infarction, which is preload dependent. Fluids support output, while nitrates, diuretics, and morphine reduce preload and worsen hypotension."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Coronary Syndrome in the ER: STEMI & NSTEMI",
+  "q": "A 70-year-old woman with NSTEMI has ongoing chest pain despite maximal anti-ischemic therapy and new hemodynamic instability. What is the most appropriate management?",
+  "options": {
+   "A": "Immediate coronary angiography (within 2 hours)",
+   "B": "Fibrinolytic therapy",
+   "C": "Exercise stress test",
+   "D": "Early outpatient angiography"
+  },
+  "correct": "A",
+  "explanation": "Refractory angina or hemodynamic instability in NSTE-ACS mandates an immediate invasive strategy. Fibrinolytics are not beneficial in NSTEMI."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Heart Failure & Pulmonary Edema",
+  "q": "A 68-year-old man has acute pulmonary edema, BP 190/105 mmHg, RR 32/min, and SpO2 85%. What is the best initial treatment?",
+  "options": {
+   "A": "IV metoprolol",
+   "B": "Noninvasive positive pressure ventilation plus IV nitroglycerin",
+   "C": "IV normal saline bolus",
+   "D": "IV morphine alone"
+  },
+  "correct": "B",
+  "explanation": "In hypertensive acute pulmonary edema, NIV and vasodilators reduce preload and afterload and improve oxygenation. Beta blockers can worsen acute decompensation and fluids worsen congestion."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Heart Failure & Pulmonary Edema",
+  "q": "A 72-year-old man with chronic HF takes furosemide 40 mg orally daily and presents with volume overload. What is the most appropriate initial diuretic regimen?",
+  "options": {
+   "A": "Oral furosemide at one-quarter the usual dose",
+   "B": "IV furosemide 10 mg once",
+   "C": "IV furosemide at 1 to 2.5 times the home oral daily dose",
+   "D": "IV hydrochlorothiazide alone"
+  },
+  "correct": "C",
+  "explanation": "Guidelines recommend IV loop diuretic at least equal to (up to 2.5 times) the chronic oral dose for decompensated HF. Underdosing delays decongestion."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Heart Failure & Pulmonary Edema",
+  "q": "A 64-year-old man 4 days after an MI develops acute pulmonary edema, hypotension, and a new loud holosystolic murmur at the apex radiating to the axilla. What is the most likely cause?",
+  "options": {
+   "A": "Ventricular septal rupture",
+   "B": "Left ventricular free wall rupture",
+   "C": "Left ventricular aneurysm",
+   "D": "Papillary muscle rupture"
+  },
+  "correct": "D",
+  "explanation": "Papillary muscle rupture causes acute severe mitral regurgitation and pulmonary edema days after infarct. VSD causes a harsh parasternal murmur with an oxygen step-up, and free wall rupture causes tamponade."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypertensive Emergency vs Urgency",
+  "q": "A 55-year-old man has BP 195/115 mmHg, no symptoms, and normal creatinine and ECG. He ran out of his antihypertensives. What is the best management?",
+  "options": {
+   "A": "Resume oral antihypertensives and arrange outpatient follow-up",
+   "B": "IV nicardipine infusion in the ICU",
+   "C": "IV nitroprusside to lower BP by 50%",
+   "D": "Emergent admission for IV labetalol"
+  },
+  "correct": "A",
+  "explanation": "Severely elevated BP without acute end-organ damage is hypertensive urgency and is managed with oral therapy and gradual reduction. IV therapy is reserved for emergencies."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypertensive Emergency vs Urgency",
+  "q": "A 50-year-old woman has BP 230/130 mmHg with severe headache, confusion, and papilledema. What is the recommended initial BP target?",
+  "options": {
+   "A": "Normalize BP to 120/80 within 30 minutes",
+   "B": "Reduce mean arterial pressure by no more than 25% in the first hour",
+   "C": "Reduce systolic BP by 50% over 15 minutes",
+   "D": "Withhold treatment and observe overnight"
+  },
+  "correct": "B",
+  "explanation": "In hypertensive emergency, MAP is lowered by up to 25% in the first hour using titratable IV agents like nicardipine. Overly rapid lowering risks cerebral and renal hypoperfusion."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hypertensive Emergency vs Urgency",
+  "q": "A 40-year-old man with episodic headaches, sweating, and palpitations has BP 240/140 mmHg and an adrenal mass. Which drug should be given first?",
+  "options": {
+   "A": "Propranolol",
+   "B": "Hydrochlorothiazide",
+   "C": "Phentolamine",
+   "D": "Clonidine"
+  },
+  "correct": "C",
+  "explanation": "Pheochromocytoma crisis needs alpha blockade first; unopposed beta blockade can cause paradoxical hypertension. Phentolamine or nicardipine is preferred."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Aortic Dissection: Stanford Classification & Emergency Management",
+  "q": "A 60-year-old man has sudden tearing chest pain radiating to the back, and CT angiography shows a dissection involving the ascending aorta. What is the definitive management?",
+  "options": {
+   "A": "Medical therapy alone with outpatient follow-up",
+   "B": "Thrombolytic therapy",
+   "C": "Endovascular stenting alone",
+   "D": "Emergent surgical repair"
+  },
+  "correct": "D",
+  "explanation": "Stanford type A dissection carries high risk of rupture, tamponade, and aortic regurgitation and requires emergent surgery. Thrombolytics are contraindicated."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Aortic Dissection: Stanford Classification & Emergency Management",
+  "q": "A patient with suspected aortic dissection has BP 190/100 mmHg and HR 105/min. Which initial medication is most appropriate?",
+  "options": {
+   "A": "IV esmolol",
+   "B": "IV nitroprusside alone",
+   "C": "IV hydralazine",
+   "D": "Sublingual nifedipine"
+  },
+  "correct": "A",
+  "explanation": "A beta blocker is given first to reduce HR and aortic wall shear stress (target HR below 60, SBP 100-120) before adding a vasodilator. Vasodilators alone cause reflex tachycardia."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Aortic Dissection: Stanford Classification & Emergency Management",
+  "q": "A 65-year-old hypertensive man has an uncomplicated Stanford type B dissection with no malperfusion and stable vital signs. What is the best management?",
+  "options": {
+   "A": "Emergent open surgical repair",
+   "B": "Medical management with IV antihypertensives",
+   "C": "IV tPA",
+   "D": "No treatment and observation"
+  },
+  "correct": "B",
+  "explanation": "Uncomplicated type B dissection is managed medically with impulse control (beta blocker) and BP control. Surgery or endovascular repair is for complications such as malperfusion or rupture."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Ischemic Stroke: tPA Criteria & Thrombectomy Window",
+  "q": "A 68-year-old man presents 2 hours after acute left hemiparesis. Noncontrast CT shows no hemorrhage. BP is 210/115 mmHg. What is the next step?",
+  "options": {
+   "A": "Give alteplase immediately",
+   "B": "Give aspirin 325 mg and observe",
+   "C": "Lower BP to below 185/110 mmHg with IV labetalol or nicardipine, then give alteplase",
+   "D": "Start heparin infusion"
+  },
+  "correct": "C",
+  "explanation": "BP must be below 185/110 mmHg before thrombolysis to limit hemorrhage risk. Alteplase is appropriate within 4.5 hours once criteria are met."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Ischemic Stroke: tPA Criteria & Thrombectomy Window",
+  "q": "A 72-year-old woman on warfarin (INR 2.4) presents 1 hour after right hemiparesis and aphasia. CTA shows left M1 MCA occlusion. What is the best treatment?",
+  "options": {
+   "A": "IV alteplase",
+   "B": "Aspirin and observation",
+   "C": "IV heparin infusion",
+   "D": "Mechanical thrombectomy"
+  },
+  "correct": "D",
+  "explanation": "Warfarin with INR above 1.7 contraindicates alteplase, but large vessel occlusion is treated with endovascular thrombectomy."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Ischemic Stroke: tPA Criteria & Thrombectomy Window",
+  "q": "A 70-year-old man was last known well 14 hours ago and has a left ICA occlusion with a small infarct core and large salvageable penumbra on CT perfusion. What is the best management?",
+  "options": {
+   "A": "Mechanical thrombectomy",
+   "B": "IV alteplase",
+   "C": "Aspirin and observation only",
+   "D": "Decompressive hemicraniectomy"
+  },
+  "correct": "A",
+  "explanation": "Thrombectomy can be performed up to 24 hours in selected patients with a core-penumbra mismatch (DAWN, DEFUSE 3). Alteplase is beyond its window."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hemorrhagic Stroke: SAH (Thunderclap Headache) & ICH",
+  "q": "A 38-year-old woman has a sudden worst headache of her life 10 hours ago. Noncontrast head CT is normal. What is the next best step?",
+  "options": {
+   "A": "Discharge with analgesics",
+   "B": "Lumbar puncture for xanthochromia",
+   "C": "MRI of the lumbar spine",
+   "D": "Start tPA"
+  },
+  "correct": "B",
+  "explanation": "CT sensitivity for SAH falls after 6 hours, so a negative CT must be followed by LP (or CTA) to detect xanthochromia. Discharge risks missing an aneurysmal bleed."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hemorrhagic Stroke: SAH (Thunderclap Headache) & ICH",
+  "q": "A patient with aneurysmal SAH is admitted. Which medication reduces delayed cerebral ischemia from vasospasm?",
+  "options": {
+   "A": "Phenytoin",
+   "B": "Mannitol",
+   "C": "Nimodipine",
+   "D": "Tranexamic acid for 2 weeks"
+  },
+  "correct": "C",
+  "explanation": "Oral nimodipine, a calcium channel blocker, improves outcomes by reducing delayed ischemia from vasospasm (days 4-14). The other drugs do not address vasospasm."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Hemorrhagic Stroke: SAH (Thunderclap Headache) & ICH",
+  "q": "A 75-year-old man on warfarin has an acute intracerebral hemorrhage with INR 3.5. What is the best reversal?",
+  "options": {
+   "A": "Vitamin K alone orally",
+   "B": "Platelet transfusion",
+   "C": "Protamine sulfate",
+   "D": "4-factor prothrombin complex concentrate plus IV vitamin K"
+  },
+  "correct": "D",
+  "explanation": "PCC rapidly restores clotting factors and vitamin K sustains the effect. Protamine reverses heparin, and platelets do not reverse warfarin."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Transient Ischemic Attack (TIA): ABCD2 Score & Work-Up",
+  "q": "A 72-year-old man has transient left-sided weakness for 30 minutes (resolved), BP 150/90, and diabetes. What is his ABCD2 score?",
+  "options": {
+   "A": "6",
+   "B": "4",
+   "C": "5",
+   "D": "7"
+  },
+  "correct": "A",
+  "explanation": "Age 60 or older 1, BP 140/90 or higher 1, unilateral weakness 2, duration 30 min (10-59) 1, diabetes 1 = 6. This is high risk."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Transient Ischemic Attack (TIA): ABCD2 Score & Work-Up",
+  "q": "A 70-year-old man had transient painless loss of vision in the right eye lasting 5 minutes. What is the most appropriate next test?",
+  "options": {
+   "A": "Lumbar puncture",
+   "B": "Carotid imaging (duplex ultrasound or CTA)",
+   "C": "EEG",
+   "D": "Tilt-table testing"
+  },
+  "correct": "B",
+  "explanation": "Amaurosis fugax suggests retinal ischemia from ipsilateral carotid disease, and carotid imaging is key to detect stenosis needing endarterectomy."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Transient Ischemic Attack (TIA): ABCD2 Score & Work-Up",
+  "q": "A 58-year-old man has a minor stroke or high-risk TIA (ABCD2 5), noncardioembolic. What is the best initiation therapy?",
+  "options": {
+   "A": "Warfarin",
+   "B": "Heparin infusion",
+   "C": "Aspirin plus clopidogrel for 21 days",
+   "D": "No treatment pending outpatient review"
+  },
+  "correct": "C",
+  "explanation": "Short-term dual antiplatelet therapy started within 24 hours (CHANCE, POINT) reduces early recurrent stroke. Anticoagulation is indicated only for cardioembolic sources."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Status Epilepticus: Benzodiazepine & Escalation Protocol",
+  "q": "A 30-year-old man is having a generalized seizure for 6 minutes with no IV access. Which initial treatment is best?",
+  "options": {
+   "A": "IM phenytoin",
+   "B": "Oral levetiracetam",
+   "C": "IV valproate",
+   "D": "IM midazolam 10 mg"
+  },
+  "correct": "D",
+  "explanation": "When IV access is unavailable, IM midazolam is as effective as IV lorazepam (RAMPART). IM phenytoin absorbs erratically and oral drugs are not feasible."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Status Epilepticus: Benzodiazepine & Escalation Protocol",
+  "q": "A man continues seizing 45 minutes after two benzodiazepine doses and a levetiracetam load. What is the next step?",
+  "options": {
+   "A": "Intubate and start continuous infusion of midazolam or propofol",
+   "B": "Repeat lorazepam only",
+   "C": "Oral carbamazepine",
+   "D": "Observe and check glucose"
+  },
+  "correct": "A",
+  "explanation": "Refractory status epilepticus requires anesthetic-level infusion with airway protection and EEG monitoring. Repeating a benzodiazepine alone is inadequate."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Sepsis & Septic Shock: Bundles & Vasopressors",
+  "q": "A 60-year-old man with pneumonia has BP 78/40 mmHg and lactate 5 mmol/L. What is the initial fluid resuscitation?",
+  "options": {
+   "A": "Colloid 5 mL/kg only",
+   "B": "Crystalloid 30 mL/kg within the first 3 hours",
+   "C": "Vasopressor without fluids",
+   "D": "Maintenance fluid only"
+  },
+  "correct": "B",
+  "explanation": "For sepsis-induced hypotension or lactate of 4 mmol/L or higher, 30 mL/kg crystalloid is recommended, with cultures and antibiotics given promptly."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Sepsis & Septic Shock: Bundles & Vasopressors",
+  "q": "A septic patient remains hypotensive after adequate fluids. Which is the first-line vasopressor?",
+  "options": {
+   "A": "Dopamine",
+   "B": "Phenylephrine",
+   "C": "Norepinephrine",
+   "D": "Dobutamine"
+  },
+  "correct": "C",
+  "explanation": "Norepinephrine, targeting MAP of 65 mmHg or higher, is first line. Dopamine has more arrhythmias and dobutamine is not a pressor."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Sepsis & Septic Shock: Bundles & Vasopressors",
+  "q": "A septic patient on norepinephrine 0.3 mcg/kg/min remains hypotensive. Which is the best next addition?",
+  "options": {
+   "A": "Dopamine",
+   "B": "Phenylephrine",
+   "C": "Dobutamine",
+   "D": "Vasopressin"
+  },
+  "correct": "D",
+  "explanation": "Adding vasopressin is recommended to raise MAP and reduce norepinephrine dose. Dopamine increases arrhythmia risk."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Anaphylaxis: Epinephrine & Biphasic Reaction",
+  "q": "A 25-year-old woman develops urticaria, wheezing, and BP 80/50 mmHg after a bee sting. What is the correct initial treatment?",
+  "options": {
+   "A": "IM epinephrine 0.3-0.5 mg into the anterolateral thigh",
+   "B": "IV diphenhydramine",
+   "C": "Inhaled albuterol only",
+   "D": "IV methylprednisolone"
+  },
+  "correct": "A",
+  "explanation": "IM epinephrine in the anterolateral thigh is first-line. Antihistamines and steroids are adjuncts and do not treat shock."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Anaphylaxis: Epinephrine & Biphasic Reaction",
+  "q": "Which best describes a biphasic anaphylactic reaction?",
+  "options": {
+   "A": "Symptoms that never respond to epinephrine",
+   "B": "Recurrence of symptoms after resolution without further allergen exposure",
+   "C": "A delayed contact dermatitis",
+   "D": "A reaction only upon second exposure"
+  },
+  "correct": "B",
+  "explanation": "Biphasic reaction is symptom recurrence after apparent resolution without re-exposure, which is why observation is advised."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Anaphylaxis: Epinephrine & Biphasic Reaction",
+  "q": "A patient on a beta blocker has anaphylaxis refractory to 3 doses of IM epinephrine and fluids. What is the next best drug?",
+  "options": {
+   "A": "IV propranolol",
+   "B": "IV diphenhydramine alone",
+   "C": "IV glucagon",
+   "D": "Oral prednisone"
+  },
+  "correct": "C",
+  "explanation": "Beta blockade can blunt epinephrine; glucagon acts independently of beta receptors. Propranolol would worsen the reaction."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Asthma Exacerbation: Severity & Magnesium Sulfate",
+  "q": "A 24-year-old asthmatic has severe dyspnea, RR 34/min, and ABG pH 7.38, PaCO2 42 mmHg. How should this be interpreted?",
+  "options": {
+   "A": "Mild exacerbation",
+   "B": "Normal finding",
+   "C": "Metabolic acidosis",
+   "D": "Impending respiratory failure"
+  },
+  "correct": "D",
+  "explanation": "In a tachypneic asthmatic, normal PaCO2 should be low; normalization indicates fatigue and imminent failure."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Asthma Exacerbation: Severity & Magnesium Sulfate",
+  "q": "A 28-year-old asthmatic remains severely dyspneic after 3 albuterol-ipratropium nebulizers and steroids. What is the next best step?",
+  "options": {
+   "A": "IV magnesium sulfate 2 g",
+   "B": "IV montelukast",
+   "C": "Antibiotics",
+   "D": "Oral theophylline"
+  },
+  "correct": "A",
+  "explanation": "IV magnesium relaxes bronchial smooth muscle and benefits severe exacerbations poorly responsive to initial therapy."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Acute Asthma Exacerbation: Severity & Magnesium Sulfate",
+  "q": "A 26-year-old asthmatic in respiratory failure needs RSI. Which induction agent is preferred?",
+  "options": {
+   "A": "Etomidate",
+   "B": "Ketamine",
+   "C": "Midazolam",
+   "D": "Fentanyl"
+  },
+  "correct": "B",
+  "explanation": "Ketamine has bronchodilating sympathomimetic effects, making it preferred in severe asthma."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "COPD Exacerbation: NIV & Steroid Therapy",
+  "q": "A COPD patient has RR 30/min, pH 7.28, PaCO2 70 mmHg, and is alert. What is the best treatment?",
+  "options": {
+   "A": "Oxygen by high-flow 100%",
+   "B": "Sedation with benzodiazepines",
+   "C": "Noninvasive ventilation (BiPAP)",
+   "D": "Immediate lung transplant evaluation"
+  },
+  "correct": "C",
+  "explanation": "NIV reduces intubation and mortality in COPD exacerbation with acute hypercapnic acidosis (pH under 7.35)."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "COPD Exacerbation: NIV & Steroid Therapy",
+  "q": "What systemic steroid regimen is recommended for a COPD exacerbation?",
+  "options": {
+   "A": "Prednisone 10 mg for 6 weeks",
+   "B": "Dexamethasone 20 mg for 3 weeks",
+   "C": "No steroids",
+   "D": "Prednisone 40 mg daily for 5 days"
+  },
+  "correct": "D",
+  "explanation": "A 5-day course of prednisone 40 mg improves FEV1 and recovery (GOLD)."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "COPD Exacerbation: NIV & Steroid Therapy",
+  "q": "A COPD patient on 100% nonrebreather is drowsy with rising PaCO2. What is the best oxygen strategy?",
+  "options": {
+   "A": "Titrate oxygen to SpO2 88-92%",
+   "B": "Continue 100% oxygen",
+   "C": "Withhold all oxygen",
+   "D": "Target SpO2 100%"
+  },
+  "correct": "A",
+  "explanation": "Excess oxygen worsens V/Q mismatch and hypercapnia; target 88-92%, e.g., with a Venturi mask."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Tension Pneumothorax: Needle Decompression",
+  "q": "A trauma patient has deviated trachea, absent right breath sounds, distended neck veins, and BP 70/40. What is the best next step?",
+  "options": {
+   "A": "Chest x-ray first",
+   "B": "Immediate needle decompression",
+   "C": "CT chest",
+   "D": "Pericardiocentesis"
+  },
+  "correct": "B",
+  "explanation": "Tension pneumothorax is a clinical diagnosis needing immediate decompression without imaging."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Tension Pneumothorax: Needle Decompression",
+  "q": "During needle decompression, the needle is inserted over the top of the rib to avoid injuring which structures?",
+  "options": {
+   "A": "Phrenic nerve",
+   "B": "Thoracic duct",
+   "C": "Intercostal neurovascular bundle on the inferior rib border",
+   "D": "Internal thoracic artery only"
+  },
+  "correct": "C",
+  "explanation": "The neurovascular bundle runs under each rib, so entry is just above the lower rib."
+ },
+ {
+  "specialty": "Emergency Medicine",
+  "topic": "Tension Pneumothorax: Needle Decompression",
+  "q": "After needle decompression improves a tension pneumothorax, what is the definitive treatment?",
+  "options": {
+   "A": "Repeated needle aspiration",
+   "B": "Observation",
+   "C": "Thoracotomy",
+   "D": "Tube thoracostomy"
+  },
+  "correct": "D",
+  "explanation": "Needle decompression is temporary; a chest tube is placed to re-expand the lung."
+ }
+]

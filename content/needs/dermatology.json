@@ -1,0 +1,320 @@
+{
+"specialty": "Dermatology",
+"topics": [
+{
+"topic": "Skin Anatomy: Epidermis, Dermis & Hypodermis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dermatologic Terminology: Macule, Papule, Vesicle, Bulla, Plaque, Wheal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acne Vulgaris: Comedonal, Inflammatory & Nodulocystic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rosacea: Subtypes & Topical/Oral Management",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Perioral Dermatitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hidradenitis Suppurativa: Hurley Staging & Biologic Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Psoriasis: Plaque, Guttate, Pustular & Erythrodermic Types",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Psoriatic Arthritis Association",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Atopic Dermatitis (Eczema): Pathogenesis, Triggers & Step Therapy",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Contact Dermatitis: Allergic (Type IV) vs Irritant",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Seborrheic Dermatitis: Dandruff & Cradle Cap",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nummular Dermatitis & Dyshidrotic Eczema",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stasis Dermatitis & Venous Leg Ulcers",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urticaria: Acute vs Chronic, IgE-Mediated & Physical Triggers",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hereditary Angioedema: C1-Inhibitor Deficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Eruptions: Maculopapular, Urticarial & Fixed Drug Eruption",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stevens-Johnson Syndrome (SJS) & Toxic Epidermal Necrolysis (TEN)",
+"have": 2,
+"need": 1
+},
+{
+"topic": "DRESS Syndrome (Drug Reaction with Eosinophilia & Systemic Symptoms)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Erythema Multiforme: HSV-Triggered",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lichen Planus: Purple Pruritic Polygonal Papules (6 P's)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lichen Sclerosus: Vulvar & Penile",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pityriasis Rosea: Herald Patch & Christmas Tree Pattern",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vitiligo: Autoimmune Depigmentation & Repigmentation Therapies",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Melasma: Pregnancy Mask & Hydroquinone Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alopecia Areata: Exclamation Mark Hairs & JAK Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Androgenetic Alopecia: Male & Female Pattern",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Telogen Effluvium: Triggers & Recovery",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tinea Infections: Corporis, Pedis, Cruris, Capitis & Unguium",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tinea Versicolor: Malassezia & Selenium Sulfide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cutaneous Candidiasis: Intertrigo & Neonatal Thrush",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Viral Warts: Verruca Vulgaris, Plantar & Condyloma Acuminata",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Molluscum Contagiosum",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Simplex (Cutaneous): Orolabial & Genital Recurrences",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Zoster (Shingles): Dermatomal Distribution & PHN",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Impetigo: Bullous (S. aureus) vs Non-bullous (Strep)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Folliculitis, Furuncle & Carbuncle",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cellulitis & Erysipelas: Differential & Antibiotic Selection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Necrotizing Fasciitis: Surgical Emergency & Type I vs II",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Scabies: Burrows, Norwegian Scabies & Permethrin Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediculosis Capitis, Corporis & Pubis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Actinic Keratosis: Premalignant Lesion & Field Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Basal Cell Carcinoma: Nodular, Superficial & Morpheaform Types",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Squamous Cell Carcinoma: Bowen's Disease & Invasive SCC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Keratoacanthoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Melanoma: ABCDE Criteria, Breslow Thickness & Staging",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Dysplastic Nevi & Melanoma Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Seborrheic Keratosis: Stuck-On Appearance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dermatofibroma: Dimple Sign",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epidermal Inclusion Cysts & Pilar Cysts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lipoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vascular Birthmarks: Hemangiomas, Port-Wine Stains, Pyogenic Granuloma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dermatitis Herpetiformis: Celiac Association & Dapsone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pyoderma Gangrenosum: Pathergy Phenomenon",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cutaneous Lupus: Discoid & Subacute Types",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Systemic Sclerosis Skin Findings: CREST Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dermatomyositis: Gottron's Papules & Heliotrope Rash",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Skin Conditions: Acanthosis Nigricans, NLD, Bullosis Diabeticorum",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pressure Ulcers: NPUAP Staging & Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wound Care & Topical Therapy Principles",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin Biopsy Techniques: Shave, Punch & Excisional",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Topical Corticosteroids: Potency Classification & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Phototherapy: NBUVB & PUVA Indications",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Biologics in Dermatology: IL-17, IL-23 & TNF Inhibitors",
+"have": 0,
+"need": 3
+}
+]
+}

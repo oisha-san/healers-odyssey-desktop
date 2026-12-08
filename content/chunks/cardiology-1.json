@@ -1,0 +1,105 @@
+{
+"specialty": "Cardiology",
+"topics": [
+{
+"topic": "ECG: Rate, Rhythm, Axis, Intervals & Morphology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ECG: Arrhythmia Recognition — AF, SVT, VT, VF, Heart Blocks",
+"have": 0,
+"need": 3
+},
+{
+"topic": "TIMI & GRACE Risk Scores",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Heart Failure with Preserved EF (HFpEF): Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Decompensated Heart Failure: Diuresis & Vasodilators",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiogenic Shock: Inotropes & Mechanical Support",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dilated Cardiomyopathy: Causes & Prognosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Restrictive Cardiomyopathy: Amyloid & Sarcoid Causes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Arrhythmogenic Right Ventricular Dysplasia (ARVD)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Atrial Flutter: Sawtooth Pattern & Catheter Ablation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wolff-Parkinson-White Syndrome: Delta Wave & Accessory Pathway",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Ventricular Tachycardia: Monomorphic vs Polymorphic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Torsades de Pointes: Long QT Causes & Magnesium Treatment",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Ventricular Fibrillation & Sudden Cardiac Death",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Sick Sinus Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aortic Stenosis: Valve Area, Mean Gradient & TAVR vs SAVR",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Mitral Regurgitation: Primary (Myxomatous) vs Secondary",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tricuspid & Pulmonic Valve Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Non-Infective Endocarditis: Libman-Sacks & Marantic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pericardial Effusion & Cardiac Tamponade: Beck's Triad & Pericardiocentesis",
+"have": 1,
+"need": 2
+}
+]
+}

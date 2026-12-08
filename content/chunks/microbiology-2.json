@@ -1,0 +1,95 @@
+{
+"specialty": "Microbiology",
+"topics": [
+{
+"topic": "Corynebacterium diphtheriae: Diphtheritic Membrane & Toxin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Listeria monocytogenes: Neonatal Meningitis & Immunocompromised Host",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mycobacterium tuberculosis: Primary & Reactivation TB",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mycobacterium leprae: Tuberculoid vs Lepromatous Leprosy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nontuberculous Mycobacteria (NTM): MAC, M. marinum, M. kansasii",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neisseria meningitidis: Bacterial Meningitis & Waterhouse-Friderichsen",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neisseria gonorrhoeae: Urethritis, Cervicitis & Disseminated Infection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Escherichia coli: ETEC, EPEC, EHEC (O157:H7), EIEC Pathotypes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Shigella species: Dysentery & Invasive Colitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Salmonella typhi: Typhoid Fever & Rose Spots",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Salmonella non-typhi: Gastroenteritis & Bacteremia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vibrio cholerae: Rice-Water Stools & Cholera Toxin",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Campylobacter jejuni: Diarrhea & Guillain-Barré Association",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Helicobacter pylori: Peptic Ulcer Disease & MALT Lymphoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pseudomonas aeruginosa: Hospital-Acquired Infections & Cystic Fibrosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Klebsiella pneumoniae: Currant Jelly Sputum & ESBL/CRE Strains",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Enterobacter, Serratia & Proteus: Nosocomial Pathogens",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacteroides fragilis: Polymicrobial Abscesses",
+"have": 0,
+"need": 3
+}
+]
+}

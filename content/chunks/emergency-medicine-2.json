@@ -1,0 +1,100 @@
+{
+"specialty": "Emergency Medicine",
+"topics": [
+{
+"topic": "Hemothorax: Chest Tube Insertion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Embolism: WELLS Score, CTA & Thrombolysis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Abdomen: Differential Diagnosis & Surgical Triage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Appendicitis: Alvarado Score & Imaging",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Ketoacidosis (DKA): Fluid, Insulin & Electrolytes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperosmolar Hyperglycemic State (HHS)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoglycemia: Recognition & Dextrose/Glucagon",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Adrenal Crisis: Hydrocortisone Emergency Dosing",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Altered Mental Status: AEIOU-TIPS Approach",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Head Injury: GCS, Concussion to Severe TBI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Increased Intracranial Pressure: Herniation Signs & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spinal Cord Injury: NEXUS Criteria & Immobilization",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fractures & Dislocations: Reduction & Splinting Techniques",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wound Care & Laceration Repair",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Burns: Rule of Nines, Fluid Resuscitation (Parkland Formula)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Crush Injury & Rhabdomyolysis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Overdose & Toxicology: Common Agents & Antidotes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acetaminophen Overdose: NAC Protocol & Rumack-Matthew Nomogram",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Opioid Overdose: Naloxone Dosing",
+"have": 1,
+"need": 2
+}
+]
+}

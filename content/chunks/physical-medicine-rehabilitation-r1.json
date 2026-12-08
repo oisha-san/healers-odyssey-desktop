@@ -1,0 +1,140 @@
+{
+"specialty": "Physical Medicine & Rehabilitation",
+"topics": [
+{
+"topic": "Rehabilitation Assessment: FIM, Barthel Index & Goal Setting",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Stroke Rehabilitation: Upper & Lower Limb Motor Recovery Principles",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Traumatic Brain Injury Rehabilitation: Rancho Scale & Cognitive Retraining",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Spinal Cord Injury Rehabilitation: ASIA Grade & Functional Levels",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Neurogenic Bladder & Bowel Management in SCI",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Pressure Ulcer Prevention & Management in SCI",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Amputee Rehabilitation: Prosthetic Prescription & Gait Training",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Lower Limb Prosthetics: Trans-tibial vs Trans-femoral & K-Levels",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Upper Limb Prosthetics: Body-Powered vs Myoelectric",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Orthotic Devices: AFO, KAFO, TLSO & Wrist Splints",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Parkinson's Disease Rehabilitation: LSVT LOUD & BIG",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Multiple Sclerosis Rehabilitation: Fatigue Management & Spasticity",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cerebral Palsy: Gross Motor Function Classification System (GMFCS)",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Chronic Pain Rehabilitation: Biopsychosocial Model & Interdisciplinary Program",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Chronic Low Back Pain: McKenzie Method, Pilates & Core Stabilization",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Neck Pain & Whiplash: Cervical Collar & Graded Exposure",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Shoulder Rehabilitation: Rotator Cuff Exercises & Proprioception",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Knee Rehabilitation: ACL Reconstruction Return-to-Sport Protocol",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Lymphedema Management: Complete Decongestive Therapy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cardiac Rehabilitation: Phase I–IV & Exercise Prescription",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cancer Rehabilitation: Fatigue, Neuropathy & Deconditioning",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Geriatric Rehabilitation: Frailty Phenotype & Fall Prevention",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Electrodiagnosis: EMG/NCS in Radiculopathy, Neuropathy & Myopathy",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Musculoskeletal Ultrasound: Guided Injections & Dynamic Assessment",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Trigger Point Injections & Dry Needling",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Occupational Therapy: ADL Assessment & Adaptive Equipment",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Speech & Language Therapy: Aphasia, Dysphagia & AAC Devices",
+"have": 0,
+"need": 1
+}
+]
+}

@@ -1,0 +1,743 @@
+[
+ {
+  "specialty": "Pathology",
+  "topic": "Cell Injury: Causes, Reversible vs Irreversible, Apoptosis vs Necrosis",
+  "q": "A 58-year-old man has crushing chest pain for 3 hours. Electron microscopy of ischemic myocardium shows cell swelling and ribosome detachment, but intact nuclei. Which finding would indicate the injury has become irreversible?",
+  "options": {
+   "A": "Amorphous densities in swollen mitochondria",
+   "B": "Cellular swelling",
+   "C": "Loss of microvilli",
+   "D": "Fatty change"
+  },
+  "correct": "A",
+  "explanation": "Mitochondrial amorphous (flocculent) densities, membrane defects and nuclear changes mark the point of no return. Swelling, blebbing and ribosome detachment are reversible."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cell Injury: Causes, Reversible vs Irreversible, Apoptosis vs Necrosis",
+  "q": "A 45-year-old woman has a liver biopsy showing a shrunken hepatocyte with intensely eosinophilic cytoplasm and fragmented nuclear chromatin, with no surrounding inflammation. Which process best explains this?",
+  "options": {
+   "A": "Lysosomal enzyme leakage",
+   "B": "Caspase activation",
+   "C": "Complement-mediated membrane lysis",
+   "D": "Failure of Na+/K+ ATPase pump"
+  },
+  "correct": "B",
+  "explanation": "This is apoptosis, executed by caspases with preserved membrane and no inflammation. Necrosis involves enzymatic digestion or denaturation with inflammation."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cell Injury: Causes, Reversible vs Irreversible, Apoptosis vs Necrosis",
+  "q": "Which cellular change is the earliest reversible consequence of ATP depletion from ischemia?",
+  "options": {
+   "A": "Nuclear pyknosis",
+   "B": "Plasma membrane rupture",
+   "C": "Failure of the Na+/K+ ATPase pump causing cell swelling",
+   "D": "Lysosomal rupture"
+  },
+  "correct": "C",
+  "explanation": "Reduced ATP impairs the Na+/K+ pump, causing sodium and water influx and cellular swelling. Pyknosis and membrane rupture are irreversible changes."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Necrosis Types: Coagulative, Liquefactive, Caseous, Fat, Fibrinoid, Gangrenous",
+  "q": "A 62-year-old man dies 4 days after a myocardial infarction. The infarcted myocardium is firm and pale with preserved tissue architecture and ghost outlines of cells. Which type of necrosis is this?",
+  "options": {
+   "A": "Liquefactive necrosis",
+   "B": "Caseous necrosis",
+   "C": "Fat necrosis",
+   "D": "Coagulative necrosis"
+  },
+  "correct": "D",
+  "explanation": "Ischemic infarcts of solid organs (except brain) show coagulative necrosis with preserved architecture because denatured proteins block proteolysis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Necrosis Types: Coagulative, Liquefactive, Caseous, Fat, Fibrinoid, Gangrenous",
+  "q": "A 30-year-old man has a brain abscess. The lesion is a soft, fluid-filled cavity filled with pus. Which necrosis type best describes this?",
+  "options": {
+   "A": "Liquefactive necrosis",
+   "B": "Coagulative necrosis",
+   "C": "Fibrinoid necrosis",
+   "D": "Caseous necrosis"
+  },
+  "correct": "A",
+  "explanation": "Bacterial infections and brain ischemia cause liquefactive necrosis because of hydrolytic enzymes from neutrophils or microglia digesting tissue."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Necrosis Types: Coagulative, Liquefactive, Caseous, Fat, Fibrinoid, Gangrenous",
+  "q": "A 40-year-old woman with a history of hypertensive emergency has renal arterioles showing homogeneous, bright pink, amorphous deposits in the vessel wall on H&E. What is the finding?",
+  "options": {
+   "A": "Caseous necrosis",
+   "B": "Fibrinoid necrosis",
+   "C": "Fat necrosis",
+   "D": "Dry gangrene"
+  },
+  "correct": "B",
+  "explanation": "Fibrinoid necrosis shows immune complex and fibrin deposition in vessel walls, seen in malignant hypertension and vasculitis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Inflammation: Acute (Vascular, Cellular) & Cardinal Signs",
+  "q": "A 6-year-old boy has a swollen, red, painful, warm knee after a skin infection. Which mediator is primarily responsible for the immediate transient increase in vascular permeability via endothelial contraction in venules?",
+  "options": {
+   "A": "IL-1",
+   "B": "Nitric oxide",
+   "C": "Histamine",
+   "D": "Prostaglandin E2 (PGE2)"
+  },
+  "correct": "C",
+  "explanation": "Histamine causes rapid, short-lived endothelial contraction in postcapillary venules. IL-1 acts later and PGE2 mediates vasodilation and pain more than permeability."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Chronic Inflammation: Granuloma Formation (TB, Sarcoid, Foreign Body)",
+  "q": "A 35-year-old woman has bilateral hilar lymphadenopathy. A lymph node biopsy shows non-caseating granulomas. Which cell type mediates granuloma formation via IFN-gamma?",
+  "options": {
+   "A": "CD8+ cytotoxic T cells",
+   "B": "Neutrophils",
+   "C": "Eosinophils",
+   "D": "CD4+ Th1 cells"
+  },
+  "correct": "D",
+  "explanation": "Th1 cells secrete IFN-gamma, activating macrophages into epithelioid cells and giant cells, forming granulomas."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Chronic Inflammation: Granuloma Formation (TB, Sarcoid, Foreign Body)",
+  "q": "A 50-year-old man from an endemic region has cough and weight loss. Biopsy shows granulomas with central necrosis that is cheesy and amorphous. This is best described as:",
+  "options": {
+   "A": "Caseating granuloma of tuberculosis",
+   "B": "Non-caseating sarcoid granuloma",
+   "C": "Foreign body granuloma",
+   "D": "Fibrinoid necrosis"
+  },
+  "correct": "A",
+  "explanation": "Caseating granulomas with central caseous necrosis are characteristic of Mycobacterium tuberculosis, unlike non-caseating sarcoid granulomas."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Wound Healing: Primary vs Secondary Intention, Keloid vs Hypertrophic Scar",
+  "q": "A 25-year-old woman has a clean surgical incision with edges approximated by sutures. Which is the main feature of healing by primary intention compared with secondary intention?",
+  "options": {
+   "A": "Extensive wound contraction",
+   "B": "Minimal granulation tissue and a small scar",
+   "C": "Large amount of granulation tissue",
+   "D": "Wide tissue defect filled by scar"
+  },
+  "correct": "B",
+  "explanation": "Primary intention involves approximated edges, little granulation tissue and a small scar; secondary intention has larger defects, more granulation and contraction."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Wound Healing: Primary vs Secondary Intention, Keloid vs Hypertrophic Scar",
+  "q": "A 22-year-old African American woman develops a raised, firm scar after ear piercing that extends beyond the original wound margins. What is the characteristic histologic feature?",
+  "options": {
+   "A": "Increased type III collagen only",
+   "B": "Excess granulation tissue with neutrophils",
+   "C": "Disorganized thick bundles of type I collagen",
+   "D": "Fibrinoid necrosis"
+  },
+  "correct": "C",
+  "explanation": "Keloids have excess disorganized type I collagen that extends beyond the wound borders; hypertrophic scars stay within wound margins and may regress."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Wound Healing: Primary vs Secondary Intention, Keloid vs Hypertrophic Scar",
+  "q": "In a healing skin wound, which cell type is mainly responsible for wound contraction in secondary intention?",
+  "options": {
+   "A": "Neutrophils",
+   "B": "Keratinocytes",
+   "C": "Mast cells",
+   "D": "Myofibroblasts"
+  },
+  "correct": "D",
+  "explanation": "Myofibroblasts contain alpha-smooth muscle actin and contract the wound, reducing the defect size."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cellular Adaptations: Hypertrophy, Hyperplasia, Atrophy, Metaplasia, Dysplasia",
+  "q": "A 55-year-old man with long-standing hypertension has a left ventricle with increased wall thickness. What is the cellular mechanism of the increase in heart size?",
+  "options": {
+   "A": "Increased cell size from more structural proteins",
+   "B": "Increased cell number through mitotic division",
+   "C": "Replacement of one cell type with another",
+   "D": "Disordered cell growth"
+  },
+  "correct": "A",
+  "explanation": "Cardiac myocytes are permanent cells; they respond to pressure overload by hypertrophy, not hyperplasia."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cellular Adaptations: Hypertrophy, Hyperplasia, Atrophy, Metaplasia, Dysplasia",
+  "q": "A 60-year-old man with chronic gastroesophageal reflux has biopsy of the distal esophagus showing intestinal-type columnar epithelium with goblet cells replacing squamous epithelium. This is:",
+  "options": {
+   "A": "Hyperplasia",
+   "B": "Metaplasia",
+   "C": "Dysplasia",
+   "D": "Anaplasia"
+  },
+  "correct": "B",
+  "explanation": "Barrett esophagus is metaplasia, a reversible replacement of one mature cell type by another, and predisposes to adenocarcinoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cellular Adaptations: Hypertrophy, Hyperplasia, Atrophy, Metaplasia, Dysplasia",
+  "q": "A 28-year-old woman has a Pap smear showing epithelial cells with increased nuclear-cytoplasmic ratio, hyperchromasia and disordered maturation confined to the lower third of the epithelium. Which term applies?",
+  "options": {
+   "A": "Metaplasia",
+   "B": "Atrophy",
+   "C": "Dysplasia",
+   "D": "Hypertrophy"
+  },
+  "correct": "C",
+  "explanation": "Disordered growth with cytologic atypia but no invasion is dysplasia, a preneoplastic change."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Neoplasia: Benign vs Malignant, Grading & Staging (TNM)",
+  "q": "A pathologist examining a colon mass notes a well-circumscribed tumor with a fibrous capsule composed of well-differentiated cells with few mitoses, which has not invaded surrounding tissue. Which feature best defines a malignant tumor rather than a benign one?",
+  "options": {
+   "A": "Well differentiated cells",
+   "B": "Slow growth",
+   "C": "Encapsulation",
+   "D": "Invasion and metastasis"
+  },
+  "correct": "D",
+  "explanation": "Only invasion and metastasis definitively distinguish malignant from benign neoplasms."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Neoplasia: Benign vs Malignant, Grading & Staging (TNM)",
+  "q": "A 52-year-old woman has breast carcinoma 3 cm in size with 2 ipsilateral movable axillary lymph node metastases and no distant spread. What does the staging system primarily assess?",
+  "options": {
+   "A": "Tumor size, nodal involvement, and metastasis",
+   "B": "Degree of cellular differentiation",
+   "C": "Mitotic rate",
+   "D": "Nuclear pleomorphism"
+  },
+  "correct": "A",
+  "explanation": "TNM staging reflects anatomic extent: tumor size, lymph node status and distant metastasis. Grading assesses differentiation."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Neoplasia: Benign vs Malignant, Grading & Staging (TNM)",
+  "q": "Which of the following best distinguishes tumor grade from tumor stage?",
+  "options": {
+   "A": "Grade reflects spread; stage reflects differentiation",
+   "B": "Grade reflects differentiation; stage reflects spread",
+   "C": "Both reflect extent of spread",
+   "D": "Both reflect histologic appearance"
+  },
+  "correct": "B",
+  "explanation": "Grade is based on histologic differentiation and anaplasia; stage is based on size and spread, and is the better prognostic indicator."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Carcinogenesis: Oncogenes (RAS, MYC), Tumor Suppressor Genes (p53, RB, BRCA)",
+  "q": "A 65-year-old smoker has pancreatic adenocarcinoma with an activating point mutation in a gene encoding a GTP-binding protein that is stuck in the GTP-bound state. Which gene is most likely mutated?",
+  "options": {
+   "A": "RB1",
+   "B": "TP53",
+   "C": "KRAS",
+   "D": "BRCA1"
+  },
+  "correct": "C",
+  "explanation": "RAS is a GTPase signal transducer; mutations impair GTP hydrolysis, producing constitutive activation. KRAS is mutated in most pancreatic cancers."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Carcinogenesis: Oncogenes (RAS, MYC), Tumor Suppressor Genes (p53, RB, BRCA)",
+  "q": "A 10-year-old boy has an endemic Burkitt lymphoma with a t(8;14) translocation. The overexpressed oncogene encodes:",
+  "options": {
+   "A": "A GTPase (RAS)",
+   "B": "A tyrosine kinase (ABL)",
+   "C": "An anti-apoptotic protein (BCL2)",
+   "D": "A transcription factor (MYC)"
+  },
+  "correct": "D",
+  "explanation": "t(8;14) places MYC under the Ig heavy chain promoter, overexpressing a transcription factor. BCL2 is the t(14;18) of follicular lymphoma."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Carcinogenesis: Oncogenes (RAS, MYC), Tumor Suppressor Genes (p53, RB, BRCA)",
+  "q": "A 30-year-old woman has a family history of multiple early cancers: sarcoma, breast cancer and brain tumors. Which gene, known as the guardian of the genome, is most likely mutated?",
+  "options": {
+   "A": "TP53",
+   "B": "BRCA2",
+   "C": "RB1",
+   "D": "APC"
+  },
+  "correct": "A",
+  "explanation": "Li-Fraumeni syndrome is due to germline TP53 mutation; p53 induces cell-cycle arrest and apoptosis after DNA damage."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Tumor Invasion & Metastasis Mechanisms",
+  "q": "A 55-year-old woman has breast cancer cells losing E-cadherin expression. What does this change facilitate?",
+  "options": {
+   "A": "Angiogenesis",
+   "B": "Detachment from neighboring tumor cells",
+   "C": "Evasion of apoptosis",
+   "D": "Telomere elongation"
+  },
+  "correct": "B",
+  "explanation": "Loss of E-cadherin reduces cell-cell adhesion, the first step of invasion."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Tumor Invasion & Metastasis Mechanisms",
+  "q": "During tumor invasion through the basement membrane, which enzyme family degrades type IV collagen?",
+  "options": {
+   "A": "Telomerases",
+   "B": "Tyrosine kinases",
+   "C": "Matrix metalloproteinases",
+   "D": "Caspases"
+  },
+  "correct": "C",
+  "explanation": "Tumor cells secrete MMPs, such as MMP-2 and MMP-9, that degrade type IV collagen in the basement membrane."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Tumor Invasion & Metastasis Mechanisms",
+  "q": "A 60-year-old man has colorectal cancer. Which organ is the most likely first site of hematogenous metastasis?",
+  "options": {
+   "A": "Brain",
+   "B": "Bone",
+   "C": "Adrenal gland",
+   "D": "Liver"
+  },
+  "correct": "D",
+  "explanation": "Colorectal cancer drains via the portal vein to the liver, making it the most common site of metastasis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Immunopathology: Hypersensitivity Types I–IV",
+  "q": "A 24-year-old man develops urticaria, wheezing and hypotension minutes after a bee sting. Which mediator-binding molecule is responsible for the initial event?",
+  "options": {
+   "A": "IgE bound to mast cells",
+   "B": "IgG-antigen immune complexes",
+   "C": "Sensitized T cells",
+   "D": "Complement C5a"
+  },
+  "correct": "A",
+  "explanation": "Type I hypersensitivity is IgE on mast cells triggering degranulation upon re-exposure to antigen."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Immunopathology: Hypersensitivity Types I–IV",
+  "q": "A 35-year-old woman develops hemolytic anemia after a drug; direct Coombs test is positive. Which hypersensitivity type is this?",
+  "options": {
+   "A": "Type I",
+   "B": "Type II",
+   "C": "Type III",
+   "D": "Type IV"
+  },
+  "correct": "B",
+  "explanation": "Type II is antibody directed at cell-surface antigens, causing cell destruction through complement or opsonization."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Immunopathology: Hypersensitivity Types I–IV",
+  "q": "A 28-year-old nurse has an indurated, erythematous skin reaction 48 hours after intradermal PPD injection. Which mechanism is responsible?",
+  "options": {
+   "A": "IgE mediated mast cell degranulation",
+   "B": "Immune complex deposition",
+   "C": "T-cell mediated delayed hypersensitivity",
+   "D": "Antibody binding to cell surface antigens"
+  },
+  "correct": "C",
+  "explanation": "The tuberculin reaction is type IV hypersensitivity mediated by sensitized Th1 cells and macrophages."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Autoimmune Disease Mechanisms: Molecular Mimicry & Epitope Spreading",
+  "q": "A 12-year-old boy develops rheumatic fever two weeks after untreated streptococcal pharyngitis. Which mechanism explains it?",
+  "options": {
+   "A": "Bystander activation by viral superantigen",
+   "B": "Polyclonal B-cell activation",
+   "C": "Failure of clonal deletion in the thymus",
+   "D": "Molecular mimicry between streptococcal M protein and cardiac proteins"
+  },
+  "correct": "D",
+  "explanation": "Cross-reactivity of antibodies to M protein with myocardial and joint antigens is molecular mimicry."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Autoimmune Disease Mechanisms: Molecular Mimicry & Epitope Spreading",
+  "q": "In an autoimmune disease, immune response initially directed at one epitope expands over time to target additional epitopes on the same and other self-proteins. What is this called?",
+  "options": {
+   "A": "Epitope spreading",
+   "B": "Molecular mimicry",
+   "C": "Anergy",
+   "D": "Clonal deletion"
+  },
+  "correct": "A",
+  "explanation": "Epitope spreading follows tissue damage that exposes new antigens, broadening the response."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Autoimmune Disease Mechanisms: Molecular Mimicry & Epitope Spreading",
+  "q": "A 22-year-old man develops reactive arthritis after Chlamydia infection and is HLA-B27 positive. The proposed mechanism for post-infectious autoimmunity is:",
+  "options": {
+   "A": "Inherited complement deficiency",
+   "B": "Cross-reactive microbial and self antigens",
+   "C": "Loss of Treg cells due to FOXP3 mutation",
+   "D": "Defective apoptosis due to FAS mutation"
+  },
+  "correct": "B",
+  "explanation": "Cross-reactivity between microbial antigens and self tissue is molecular mimicry; FOXP3 mutation causes IPEX."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Transplant Rejection: Hyperacute, Acute & Chronic",
+  "q": "A 45-year-old man receives a kidney transplant. Minutes after anastomosis, the kidney becomes cyanotic and mottled. Which is the underlying mechanism?",
+  "options": {
+   "A": "Cytotoxic T-cell attack",
+   "B": "Immune complex deposition",
+   "C": "Preformed anti-donor antibodies",
+   "D": "Chronic vascular intimal proliferation"
+  },
+  "correct": "C",
+  "explanation": "Hyperacute rejection is due to preformed antibodies against donor HLA or ABO antigens, causing thrombosis and fibrinoid necrosis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Transplant Rejection: Hyperacute, Acute & Chronic",
+  "q": "A 40-year-old woman has a rise in creatinine one week post kidney transplant. Biopsy shows lymphocytic tubulitis. Which treatment is most appropriate?",
+  "options": {
+   "A": "Retransplantation",
+   "B": "Plasma exchange only",
+   "C": "Stopping all immunosuppressants",
+   "D": "Increased immunosuppression with steroids"
+  },
+  "correct": "D",
+  "explanation": "Acute cellular rejection is T-cell mediated and typically responds to increased immunosuppression."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Transplant Rejection: Hyperacute, Acute & Chronic",
+  "q": "A kidney transplant recipient 2 years post-transplant has gradually worsening renal function. Biopsy shows vascular intimal fibrosis and interstitial fibrosis. This is:",
+  "options": {
+   "A": "Chronic rejection",
+   "B": "Hyperacute rejection",
+   "C": "Acute cellular rejection",
+   "D": "Graft-versus-host disease"
+  },
+  "correct": "A",
+  "explanation": "Chronic rejection shows fibrosis, vascular intimal thickening and atrophy, over months to years."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Amyloidosis: AL, AA & Organ Involvement",
+  "q": "A 68-year-old man with multiple myeloma develops macroglossia and nephrotic syndrome. Congo red staining of biopsy shows apple-green birefringence. The amyloid protein is derived from:",
+  "options": {
+   "A": "Serum amyloid A",
+   "B": "Immunoglobulin light chains",
+   "C": "Transthyretin",
+   "D": "Beta2-microglobulin"
+  },
+  "correct": "B",
+  "explanation": "AL amyloidosis derives from immunoglobulin light chains from plasma cell disorders."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Amyloidosis: AL, AA & Organ Involvement",
+  "q": "A 55-year-old woman with long-standing rheumatoid arthritis develops proteinuria. Which amyloid precursor protein is responsible?",
+  "options": {
+   "A": "Immunoglobulin light chain",
+   "B": "Amyloid beta",
+   "C": "Serum amyloid-associated (SAA) protein",
+   "D": "Calcitonin"
+  },
+  "correct": "C",
+  "explanation": "AA amyloidosis is secondary to chronic inflammation, derived from acute-phase protein SAA, commonly affecting the kidney."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Amyloidosis: AL, AA & Organ Involvement",
+  "q": "Which stain demonstrates apple-green birefringence under polarized light in amyloid deposits?",
+  "options": {
+   "A": "PAS",
+   "B": "Prussian blue",
+   "C": "Masson trichrome",
+   "D": "Congo red"
+  },
+  "correct": "D",
+  "explanation": "Congo red binds the beta-pleated sheet configuration, giving apple-green birefringence."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hemodynamic Disorders: Edema, Thrombosis, Embolism, Infarction",
+  "q": "A 50-year-old woman on a long flight develops unilateral calf swelling and later sudden dyspnea. Which factor of Virchow's triad is most directly responsible for her condition?",
+  "options": {
+   "A": "Stasis",
+   "B": "Endothelial injury",
+   "C": "Hypercoagulability from inherited mutation",
+   "D": "Turbulence"
+  },
+  "correct": "A",
+  "explanation": "Prolonged immobility causes venous stasis, predisposing to deep vein thrombosis."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hemodynamic Disorders: Edema, Thrombosis, Embolism, Infarction",
+  "q": "A 30-year-old man has a femur fracture and develops respiratory distress, petechiae and confusion 2 days later. What is the most likely embolus?",
+  "options": {
+   "A": "Air embolus",
+   "B": "Fat embolus",
+   "C": "Thromboembolus",
+   "D": "Amniotic fluid embolus"
+  },
+  "correct": "B",
+  "explanation": "Long bone fracture triggers fat embolism syndrome with the triad of hypoxemia, neurologic signs and petechial rash."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Hemodynamic Disorders: Edema, Thrombosis, Embolism, Infarction",
+  "q": "A 70-year-old woman has an acute occlusion of the middle cerebral artery. The brain infarct is typically which type?",
+  "options": {
+   "A": "Red (hemorrhagic), coagulative",
+   "B": "Pale, coagulative",
+   "C": "Pale (anemic), liquefactive",
+   "D": "Red, liquefactive"
+  },
+  "correct": "C",
+  "explanation": "Brain infarcts undergo liquefactive necrosis and are typically pale in end-arterial circulation."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Shock: Classification, Pathophysiology & Morphologic Changes",
+  "q": "A 65-year-old man has hypotension after severe myocardial infarction, with cool clammy skin, elevated JVP and elevated pulmonary capillary wedge pressure. What type of shock?",
+  "options": {
+   "A": "Hypovolemic",
+   "B": "Septic",
+   "C": "Neurogenic",
+   "D": "Cardiogenic"
+  },
+  "correct": "D",
+  "explanation": "Pump failure with elevated filling pressures defines cardiogenic shock."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Shock: Classification, Pathophysiology & Morphologic Changes",
+  "q": "A 20-year-old man has hypotension after a stab wound with a flat jugular venous pressure and cold extremities. What happens to systemic vascular resistance?",
+  "options": {
+   "A": "Increased",
+   "B": "Decreased",
+   "C": "Unchanged",
+   "D": "Initially decreased then normal"
+  },
+  "correct": "A",
+  "explanation": "Hypovolemic shock reduces preload and cardiac output, with compensatory vasoconstriction increasing SVR."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Shock: Classification, Pathophysiology & Morphologic Changes",
+  "q": "A 55-year-old woman in septic shock has warm flushed skin and widely dilated vessels. Which mediator contributes most to vasodilation?",
+  "options": {
+   "A": "Endothelin",
+   "B": "Nitric oxide",
+   "C": "Angiotensin II",
+   "D": "Thromboxane A2"
+  },
+  "correct": "B",
+  "explanation": "Septic shock involves cytokine release (TNF, IL-1) and nitric oxide-mediated vasodilation, with warm extremities early."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cardiovascular Pathology: Atherosclerosis Pathogenesis & Plaque Rupture",
+  "q": "A 55-year-old man with LDL-C elevation has a coronary atheroma. Which is the initiating event in atherogenesis?",
+  "options": {
+   "A": "Smooth muscle proliferation",
+   "B": "Foam cell necrosis",
+   "C": "Endothelial injury",
+   "D": "Calcification"
+  },
+  "correct": "C",
+  "explanation": "Endothelial injury and dysfunction lead to LDL entry, oxidation and monocyte recruitment."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cardiovascular Pathology: Atherosclerosis Pathogenesis & Plaque Rupture",
+  "q": "Foam cells in an atherosclerotic plaque are primarily derived from:",
+  "options": {
+   "A": "Neutrophils",
+   "B": "Smooth muscle cells that ingested chylomicrons",
+   "C": "Endothelial cells",
+   "D": "Macrophages that ingested oxidized LDL"
+  },
+  "correct": "D",
+  "explanation": "Monocytes become macrophages and take up oxidized LDL via scavenger receptors, forming foam cells."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cardiovascular Pathology: Atherosclerosis Pathogenesis & Plaque Rupture",
+  "q": "A 62-year-old man dies suddenly. Autopsy shows coronary thrombus overlying a ruptured plaque. Which plaque feature predisposes to rupture?",
+  "options": {
+   "A": "Thin fibrous cap with a large lipid core",
+   "B": "Thick fibrous cap",
+   "C": "Heavy calcification",
+   "D": "Small lipid core"
+  },
+  "correct": "A",
+  "explanation": "Vulnerable plaques have a thin fibrous cap and large necrotic lipid core, with inflammation weakening the cap."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Myocardial Infarction: Gross & Microscopic Timeline of Changes",
+  "q": "A 60-year-old man dies 2 days after myocardial infarction. Which microscopic finding is expected?",
+  "options": {
+   "A": "Granulation tissue",
+   "B": "Coagulative necrosis with neutrophilic infiltrate beginning",
+   "C": "Collagen scar",
+   "D": "Macrophages removing debris"
+  },
+  "correct": "B",
+  "explanation": "Neutrophil infiltration begins at 12-24 hours and peaks at 1-3 days after MI."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Myocardial Infarction: Gross & Microscopic Timeline of Changes",
+  "q": "A 55-year-old man dies 10 days after MI of ventricular free wall rupture. Which histologic finding is expected at this time?",
+  "options": {
+   "A": "Intact myocytes with contraction bands",
+   "B": "Dense collagenous scar",
+   "C": "Granulation tissue with macrophages",
+   "D": "Wavy fibers only"
+  },
+  "correct": "C",
+  "explanation": "Rupture occurs at 3-7 days to 2 weeks, when necrotic myocardium is softened and granulation tissue is forming."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Myocardial Infarction: Gross & Microscopic Timeline of Changes",
+  "q": "Examination of the heart 2 months after MI shows what?",
+  "options": {
+   "A": "Neutrophils",
+   "B": "Coagulative necrosis",
+   "C": "Granulation tissue",
+   "D": "Dense collagen scar"
+  },
+  "correct": "D",
+  "explanation": "Scar formation is complete by about 2 months."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cardiomyopathy Pathology: Dilated, Hypertrophic & Restrictive",
+  "q": "A 35-year-old man has heart failure with a dilated, globular heart and reduced ejection fraction after years of heavy alcohol use. What is the most likely diagnosis?",
+  "options": {
+   "A": "Dilated cardiomyopathy",
+   "B": "Hypertrophic cardiomyopathy",
+   "C": "Restrictive cardiomyopathy",
+   "D": "Takotsubo cardiomyopathy"
+  },
+  "correct": "A",
+  "explanation": "Alcohol is a classic cause of dilated cardiomyopathy with systolic dysfunction."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cardiomyopathy Pathology: Dilated, Hypertrophic & Restrictive",
+  "q": "A 19-year-old athlete collapses during exercise. Autopsy shows asymmetric septal hypertrophy with myocyte disarray. Which gene is most commonly mutated?",
+  "options": {
+   "A": "Dystrophin",
+   "B": "Beta-myosin heavy chain",
+   "C": "Titin",
+   "D": "Desmoplakin"
+  },
+  "correct": "B",
+  "explanation": "HCM is an autosomal dominant sarcomere protein disorder, most commonly beta-myosin heavy chain."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Cardiomyopathy Pathology: Dilated, Hypertrophic & Restrictive",
+  "q": "A 60-year-old man has heart failure with preserved ejection fraction and low-voltage ECG. Echo shows thickened walls with sparkling appearance. Biopsy shows apple-green birefringence on Congo red. Most likely diagnosis?",
+  "options": {
+   "A": "Dilated cardiomyopathy",
+   "B": "Hypertrophic cardiomyopathy",
+   "C": "Restrictive cardiomyopathy due to amyloidosis",
+   "D": "Constrictive pericarditis"
+  },
+  "correct": "C",
+  "explanation": "Cardiac amyloidosis is a leading cause of restrictive cardiomyopathy, with low voltage despite thick walls."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Endocarditis Pathology: Vegetations on Valves",
+  "q": "A 30-year-old IV drug user has fever and a new tricuspid regurgitation murmur. Which organism most commonly causes this?",
+  "options": {
+   "A": "Streptococcus viridans",
+   "B": "Enterococcus",
+   "C": "Candida",
+   "D": "Staphylococcus aureus"
+  },
+  "correct": "D",
+  "explanation": "IV drug use typically causes right-sided endocarditis from S. aureus."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Endocarditis Pathology: Vegetations on Valves",
+  "q": "A 55-year-old woman with colon cancer has multiple small sterile vegetations on mitral valve leaflets with no inflammation. What is the diagnosis?",
+  "options": {
+   "A": "Nonbacterial thrombotic endocarditis",
+   "B": "Libman-Sacks endocarditis",
+   "C": "Rheumatic valvulitis",
+   "D": "Infective endocarditis"
+  },
+  "correct": "A",
+  "explanation": "Marantic endocarditis is associated with hypercoagulable malignancy, with sterile bland vegetations."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Endocarditis Pathology: Vegetations on Valves",
+  "q": "A 25-year-old woman with SLE has verrucous vegetations on both surfaces of the mitral valve. Which is correct?",
+  "options": {
+   "A": "Marantic endocarditis",
+   "B": "Libman-Sacks endocarditis",
+   "C": "Subacute bacterial endocarditis",
+   "D": "Rheumatic heart disease"
+  },
+  "correct": "B",
+  "explanation": "Libman-Sacks lesions are sterile vegetations on both sides of the valve in SLE."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pulmonary Pathology: Emphysema, Chronic Bronchitis & Histologic Differences",
+  "q": "A 65-year-old smoker has dyspnea and pursed-lip breathing, barrel chest and thin build. Which histologic finding is associated with centriacinar emphysema?",
+  "options": {
+   "A": "Destruction of all acini in lower lobes",
+   "B": "Mucous gland hyperplasia",
+   "C": "Destruction of respiratory bronchioles in upper lobes",
+   "D": "Granulomas"
+  },
+  "correct": "C",
+  "explanation": "Smoking leads to centriacinar emphysema in the upper lobes; alpha-1 antitrypsin deficiency causes panacinar lower lobe disease."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pulmonary Pathology: Emphysema, Chronic Bronchitis & Histologic Differences",
+  "q": "A 50-year-old smoker has productive cough for 3 consecutive months over 2 consecutive years. Which finding is characteristic?",
+  "options": {
+   "A": "Decreased Reid index",
+   "B": "Destruction of alveolar walls",
+   "C": "Increased lung compliance",
+   "D": "Increased Reid index"
+  },
+  "correct": "D",
+  "explanation": "Chronic bronchitis shows mucous gland hypertrophy and an increased Reid index above 50%."
+ },
+ {
+  "specialty": "Pathology",
+  "topic": "Pulmonary Pathology: Emphysema, Chronic Bronchitis & Histologic Differences",
+  "q": "A 40-year-old nonsmoking man has early-onset emphysema and liver disease. Which pattern is expected?",
+  "options": {
+   "A": "Panacinar emphysema in lower lobes",
+   "B": "Centriacinar in upper lobes",
+   "C": "Paraseptal emphysema",
+   "D": "Bronchiectasis"
+  },
+  "correct": "A",
+  "explanation": "Alpha-1 antitrypsin deficiency causes panacinar emphysema, lower lobe predominant, and PAS-positive globules in hepatocytes."
+ }
+]

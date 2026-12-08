@@ -1,0 +1,95 @@
+{
+"specialty": "Microbiology",
+"topics": [
+{
+"topic": "Epstein-Barr Virus (EBV): Mononucleosis & Associated Malignancies",
+"have": 2,
+"need": 1
+},
+{
+"topic": "HHV-6 & HHV-7: Roseola Infantum",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HHV-8: Kaposi's Sarcoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Influenza A & B: Antigenic Drift, Shift & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Respiratory Syncytial Virus (RSV): Bronchiolitis in Infants",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Parainfluenza Virus: Croup",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adenovirus: Pharyngoconjunctival Fever & Pneumonia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rhinovirus: Most Common Cause of Common Cold",
+"have": 0,
+"need": 3
+},
+{
+"topic": "SARS-CoV-2 (COVID-19): Variants, Pathogenesis & Vaccines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Measles Virus: Koplik Spots, Rash & SSPE Complication",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mumps Virus: Parotitis & Orchitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rubella Virus: Congenital Rubella Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Poliovirus: Paralytic Polio & Eradication Efforts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coxsackievirus A: Hand-Foot-Mouth Disease & Herpangina",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatitis A Virus (HAV): Fecal-Oral, Self-Limited",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatitis B Virus (HBV): Serologic Markers & Chronic Disease",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Hepatitis C Virus (HCV): Genotypes & DAA Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatitis D (HDV) & Hepatitis E (HEV)",
+"have": 0,
+"need": 3
+}
+]
+}

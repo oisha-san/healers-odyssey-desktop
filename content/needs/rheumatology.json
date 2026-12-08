@@ -1,0 +1,205 @@
+{
+"specialty": "Rheumatology",
+"topics": [
+{
+"topic": "Rheumatologic History & Physical Exam: Synovitis, Enthesitis & Tenosynovitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Joint Aspiration & Synovial Fluid Analysis: Inflammatory vs Non-inflammatory",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rheumatoid Arthritis: ACR/EULAR Criteria, RF, Anti-CCP & DMARD Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "RA Complications: Felty Syndrome, Caplan Syndrome & Extra-articular",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Systemic Lupus Erythematosus: ACR/EULAR 2019 Criteria & ANA Subtypes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "SLE Complications: Lupus Nephritis, Libman-Sacks, Antiphospholipid",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiphospholipid Syndrome: Clot Risk, Livedo Reticularis & Hydroxychloroquine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sjögren's Syndrome: Sicca Symptoms, Anti-Ro/La & Lymphoma Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Systemic Sclerosis (Scleroderma): CREST Syndrome & Anti-centromere",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Diffuse Systemic Sclerosis: Anti-Scl-70 & Lung/Renal/Cardiac Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polymyositis & Dermatomyositis: CK, Anti-Jo-1 & ILD Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Inclusion Body Myositis: Distal Weakness & IBM Resistance to Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mixed Connective Tissue Disease (MCTD): Anti-U1-RNP",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Undifferentiated CTD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gout: Urate Crystal Deposition, Tophi & Urate-Lowering Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pseudogout (CPPD): Calcium Pyrophosphate Crystals & Chondrocalcinosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Reactive Arthritis (Formerly Reiter's): Triggered by STI or GI Infection",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Psoriatic Arthritis: CASPAR Criteria, Dactylitis & Enthesitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ankylosing Spondylitis: HLA-B27, Bamboo Spine & Anti-TNF",
+"have": 2,
+"need": 1
+},
+{
+"topic": "IBD-Associated Arthropathy: Peripheral vs Axial",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoarthritis: Cartilage Degradation, Osteophytes & Intra-articular Injections",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Crystalline Arthropathies: Acute vs Intercritical vs Chronic Tophaceous Gout",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polymyalgia Rheumatica: Shoulder/Hip Girdle Stiffness & Rapid Steroid Response",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Giant Cell Arteritis: Ischemic Vision Loss Emergency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Takayasu Arteritis: Pulseless Disease & Subclavian Steal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polyarteritis Nodosa: Medium Vessel, Hepatitis B Association",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ANCA-Associated Vasculitis: GPA, MPA & EGPA — Organ Involvement",
+"have": 0,
+"need": 3
+},
+{
+"topic": "IgA Vasculitis (HSP): Purpura, Nephritis, Joint & GI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cryoglobulinemia: Type I, II & III — Hepatitis C Association",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Behçet's Disease: Oral & Genital Ulcers, Uveitis & Pathergy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Still's Disease: Adult-Onset, Salmon Rash & Quotidian Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fibromyalgia: Widespread Pain, Tender Points & Non-restorative Sleep",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Raynaud's Phenomenon: Primary vs Secondary (CTD)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Osteoporosis & Fragility Fractures in Rheumatic Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Corticosteroid-Induced Osteoporosis & Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "DMARDs: MTX, HCQ, SSZ, LEF — Mechanism & Monitoring",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Biologic DMARDs: TNF-α, IL-6, IL-17, IL-23, JAK Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Biologic Screening: TB, HBV & PCP Prophylaxis Before Starting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antinuclear Antibody Panel Interpretation: ANA, Anti-dsDNA, Anti-Sm, Anti-Ro",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Complement (C3, C4, CH50): Consumption in SLE & MPGN",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,455 @@
+{
+ "specialty": "Family Medicine",
+ "questions": [
+  {
+   "id": "q_63a826d5",
+   "topics": [
+    "Continuity of Care & the Patient-Centred Medical Home"
+   ],
+   "q": "Which core principle of family medicine is the long-term relationship with one clinician or team across illnesses and life stages?",
+   "options": {
+    "A": "Episodic care",
+    "B": "Specialisation",
+    "C": "Gatekeeping",
+    "D": "Continuity of care"
+   },
+   "correct": "D",
+   "explanation": "Continuity underpins trust and improves outcomes in primary care."
+  },
+  {
+   "id": "q_5a7e8dfd",
+   "topics": [
+    "Continuity of Care & the Patient-Centred Medical Home"
+   ],
+   "q": "A patient with several chronic conditions sees five specialists who each give separate advice. Who should coordinate overall care?",
+   "options": {
+    "A": "The most recent specialist",
+    "B": "The family physician or primary care team",
+    "C": "The patient alone",
+    "D": "The pharmacist alone"
+   },
+   "correct": "B",
+   "explanation": "Care coordination across providers is a core role of the primary care team."
+  },
+  {
+   "id": "q_b562a420",
+   "topics": [
+    "Well-Child Visits: Growth, Milestones & Developmental Screening"
+   ],
+   "q": "A child walks independently, says 2–3 words with meaning, and tries to use a spoon. Which age is most consistent?",
+   "options": {
+    "A": "About 6 months",
+    "B": "About 9 months",
+    "C": "About 30 months",
+    "D": "About 15 months"
+   },
+   "correct": "D",
+   "explanation": "Independent walking, a few words and spoon use fit about 12–18 months."
+  },
+  {
+   "id": "q_ea8af0b0",
+   "topics": [
+    "Well-Child Visits: Growth, Milestones & Developmental Screening"
+   ],
+   "q": "At which age is routine screening for autism spectrum disorder with a standardised tool such as M-CHAT first recommended?",
+   "options": {
+    "A": "5 years",
+    "B": "6 months",
+    "C": "18 months",
+    "D": "9 months"
+   },
+   "correct": "C",
+   "explanation": "The AAP recommends autism-specific screening at 18 and 24 months, plus general developmental screening at 9, 18 and 30 months."
+  },
+  {
+   "id": "q_1e00e3f2",
+   "topics": [
+    "Adolescent Health: HEADSS Assessment & Confidentiality"
+   ],
+   "q": "What does the HEADSS adolescent assessment cover?",
+   "options": {
+    "A": "History, examination, assessment, diagnosis, support, safety",
+    "B": "Home, education, activities, drugs, sexuality, suicide/depression",
+    "C": "Height, eating, allergies, diabetes, sleep, stress",
+    "D": "Headache, energy, appetite, digestion, skin, sleep"
+   },
+   "correct": "B",
+   "explanation": "HEADSS is a structured psychosocial interview for teenagers."
+  },
+  {
+   "id": "q_3fdf7be1",
+   "topics": [
+    "Adolescent Health: HEADSS Assessment & Confidentiality"
+   ],
+   "q": "A 16-year-old who is sexually active asks that her parents not be told. What is most appropriate?",
+   "options": {
+    "A": "Decline to discuss sexual health",
+    "B": "Refuse care without parental consent",
+    "C": "Offer confidential care and explain the limits, such as risk of serious harm",
+    "D": "Tell the parents first"
+   },
+   "correct": "C",
+   "explanation": "Confidentiality encourages adolescents to seek care; it is limited only by serious safety concerns and local law."
+  },
+  {
+   "id": "q_09722c7d",
+   "topics": [
+    "Adult Health Maintenance: Screening & Immunisations"
+   ],
+   "q": "If a normal average-risk screening colonoscopy is done, what is the usual repeat interval?",
+   "options": {
+    "A": "10 years",
+    "B": "3 years",
+    "C": "5 years",
+    "D": "1 year"
+   },
+   "correct": "A",
+   "explanation": "Average-risk adults with a normal colonoscopy repeat it at 10 years."
+  },
+  {
+   "id": "q_1cd88d0e",
+   "topics": [
+    "Adult Health Maintenance: Screening & Immunisations"
+   ],
+   "q": "Which vaccine is recommended for adults aged 50 and older as a two-dose series?",
+   "options": {
+    "A": "Yellow fever vaccine",
+    "B": "Live varicella vaccine",
+    "C": "Recombinant zoster vaccine",
+    "D": "BCG"
+   },
+   "correct": "C",
+   "explanation": "Recombinant zoster vaccine (2 doses) is recommended from age 50 and is non-live."
+  },
+  {
+   "id": "q_a7eeb0f2",
+   "topics": [
+    "Hypertension in Primary Care: Diagnosis & Stepwise Treatment"
+   ],
+   "q": "A 45-year-old with type 2 diabetes and albuminuria has BP 150/95. Which first-line agent is preferred?",
+   "options": {
+    "A": "Alpha-blocker",
+    "B": "ACE inhibitor or ARB",
+    "C": "Loop diuretic",
+    "D": "Beta-blocker"
+   },
+   "correct": "B",
+   "explanation": "ACE inhibitors and ARBs reduce albuminuria and progression of diabetic kidney disease."
+  },
+  {
+   "id": "q_18cd5069",
+   "topics": [
+    "Hypertension in Primary Care: Diagnosis & Stepwise Treatment"
+   ],
+   "q": "A single clinic reading is 150/92 mmHg in an asymptomatic adult. What is the best next step?",
+   "options": {
+    "A": "Confirm with ambulatory or home BP monitoring",
+    "B": "Start two drugs immediately",
+    "C": "Diagnose hypertension from this one reading",
+    "D": "Order echocardiography"
+   },
+   "correct": "A",
+   "explanation": "Hypertension should be confirmed with out-of-office measurement to avoid white-coat misdiagnosis."
+  },
+  {
+   "id": "q_6071531f",
+   "topics": [
+    "Type 2 Diabetes in Primary Care: Targets, Monitoring & Complication Screening"
+   ],
+   "q": "Which test should be done at least annually in type 2 diabetes to screen for nephropathy?",
+   "options": {
+    "A": "Urine pregnancy test",
+    "B": "Urine albumin-to-creatinine ratio and eGFR",
+    "C": "Plasma ammonia",
+    "D": "Serum sodium"
+   },
+   "correct": "B",
+   "explanation": "Annual UACR and eGFR detect early diabetic kidney disease."
+  },
+  {
+   "id": "q_589d2c7c",
+   "topics": [
+    "Type 2 Diabetes in Primary Care: Targets, Monitoring & Complication Screening"
+   ],
+   "q": "What is the general HbA1c target for most non-pregnant adults with type 2 diabetes?",
+   "options": {
+    "A": "Below 5.5%",
+    "B": "About 9%",
+    "C": "About 11%",
+    "D": "About 7%"
+   },
+   "correct": "D",
+   "explanation": "Around 7% balances complication prevention with hypoglycaemia risk; targets are relaxed in frail patients."
+  },
+  {
+   "id": "q_fbc29d83",
+   "topics": [
+    "Dyslipidaemia & Cardiovascular Risk Assessment"
+   ],
+   "q": "A 58-year-old man without cardiovascular disease has LDL 135 mg/dL and an intermediate 10-year ASCVD risk. What is a reasonable next step?",
+   "options": {
+    "A": "No treatment",
+    "B": "Start niacin",
+    "C": "Discuss and start a moderate-intensity statin",
+    "D": "Start a fibrate"
+   },
+   "correct": "C",
+   "explanation": "Statins are recommended for intermediate-risk adults after a risk discussion."
+  },
+  {
+   "id": "q_5ef96cdc",
+   "topics": [
+    "Dyslipidaemia & Cardiovascular Risk Assessment"
+   ],
+   "q": "Which patient should receive a high-intensity statin regardless of baseline LDL?",
+   "options": {
+    "A": "A healthy 30-year-old with BMI 31",
+    "B": "A 40-year-old with isolated low HDL",
+    "C": "A 50-year-old with LDL 110 and no risk factors",
+    "D": "A 62-year-old after a myocardial infarction"
+   },
+   "correct": "D",
+   "explanation": "Secondary prevention in established ASCVD calls for high-intensity statin therapy."
+  },
+  {
+   "id": "q_e695ed65",
+   "topics": [
+    "Acute Cough & Sore Throat: Antibiotic Stewardship"
+   ],
+   "q": "A 22-year-old has sore throat, fever, tonsillar exudate and tender anterior cervical nodes, with no cough. What is the best next step?",
+   "options": {
+    "A": "Rapid streptococcal antigen test",
+    "B": "Oral corticosteroids",
+    "C": "Start azithromycin",
+    "D": "Chest X-ray"
+   },
+   "correct": "A",
+   "explanation": "With high Centor scores, test for group A streptococcus before treating."
+  },
+  {
+   "id": "q_bfa54141",
+   "topics": [
+    "Acute Cough & Sore Throat: Antibiotic Stewardship"
+   ],
+   "q": "A 30-year-old has 5 days of cough with clear sputum, normal vital signs and a normal chest exam. What is best?",
+   "options": {
+    "A": "Amoxicillin",
+    "B": "Symptomatic care without antibiotics",
+    "C": "Azithromycin",
+    "D": "Oral prednisolone"
+   },
+   "correct": "B",
+   "explanation": "Uncomplicated acute bronchitis is usually viral; antibiotics do not help and add harm."
+  },
+  {
+   "id": "q_58a5d8df",
+   "topics": [
+    "Low Back Pain: Red Flags & Conservative Management"
+   ],
+   "q": "Which finding is a red flag for low back pain needing urgent assessment?",
+   "options": {
+    "A": "Saddle anaesthesia with urinary retention",
+    "B": "Pain worse after prolonged sitting",
+    "C": "Pain beginning after lifting 3 days ago",
+    "D": "Paraspinal muscle spasm"
+   },
+   "correct": "A",
+   "explanation": "This suggests cauda equina syndrome, a surgical emergency."
+  },
+  {
+   "id": "q_5fd97ec0",
+   "topics": [
+    "Low Back Pain: Red Flags & Conservative Management"
+   ],
+   "q": "A 35-year-old has 5 days of mechanical low back pain with no red flags. What is best?",
+   "options": {
+    "A": "Immediate MRI",
+    "B": "Bed rest for 2 weeks",
+    "C": "Opioids long term",
+    "D": "Reassure, advise staying active and use NSAIDs; no imaging"
+   },
+   "correct": "D",
+   "explanation": "Non-specific back pain without red flags improves with activity and simple analgesia; early imaging is not helpful."
+  },
+  {
+   "id": "q_f63c35e8",
+   "topics": [
+    "Undifferentiated Symptoms: Dizziness, Fatigue & Unintentional Weight Loss"
+   ],
+   "q": "Brief spinning episodes lasting under a minute are triggered by turning in bed. Which diagnosis is most likely?",
+   "options": {
+    "A": "Meniere disease",
+    "B": "Vestibular neuritis",
+    "C": "Benign paroxysmal positional vertigo",
+    "D": "Posterior circulation stroke"
+   },
+   "correct": "C",
+   "explanation": "BPPV causes brief positional vertigo, confirmed by the Dix–Hallpike manoeuvre."
+  },
+  {
+   "id": "q_a511141d",
+   "topics": [
+    "Undifferentiated Symptoms: Dizziness, Fatigue & Unintentional Weight Loss"
+   ],
+   "q": "An older adult has unintentional loss of more than 5% body weight over 6 months. What is the best initial approach?",
+   "options": {
+    "A": "Reassurance only",
+    "B": "Stepwise history, examination and basic investigations",
+    "C": "Supplement drinks alone",
+    "D": "Start appetite stimulants"
+   },
+   "correct": "B",
+   "explanation": "Unintentional weight loss needs evaluation for malignancy, depression, endocrine and other causes before symptomatic treatment."
+  },
+  {
+   "id": "q_2c5d4960",
+   "topics": [
+    "Depression & Anxiety: Screening and Stepped Care"
+   ],
+   "q": "Which tool is commonly used to screen for depression in primary care?",
+   "options": {
+    "A": "PHQ-9",
+    "B": "GAD-7",
+    "C": "AUDIT-C",
+    "D": "MMSE"
+   },
+   "correct": "A",
+   "explanation": "The PHQ-2 and PHQ-9 are standard depression screens."
+  },
+  {
+   "id": "q_ed57bc2e",
+   "topics": [
+    "Depression & Anxiety: Screening and Stepped Care"
+   ],
+   "q": "What is first-line pharmacological treatment for generalised anxiety disorder?",
+   "options": {
+    "A": "An SSRI or SNRI",
+    "B": "Typical antipsychotic",
+    "C": "Beta-blocker only",
+    "D": "Long-term benzodiazepine"
+   },
+   "correct": "A",
+   "explanation": "SSRIs/SNRIs, often with CBT, are first line; benzodiazepines are for short-term use only."
+  },
+  {
+   "id": "q_e9f564f1",
+   "topics": [
+    "Smoking Cessation: Stages of Change & Pharmacotherapy"
+   ],
+   "q": "A smoker says he plans to quit within the next 6 months but not now. Which stage of change is this?",
+   "options": {
+    "A": "Preparation",
+    "B": "Action",
+    "C": "Contemplation",
+    "D": "Pre-contemplation"
+   },
+   "correct": "C",
+   "explanation": "Contemplation means being aware of the problem and considering change without a firm commitment."
+  },
+  {
+   "id": "q_b0fbac91",
+   "topics": [
+    "Smoking Cessation: Stages of Change & Pharmacotherapy"
+   ],
+   "q": "Which medication is among the most effective single options for smoking cessation?",
+   "options": {
+    "A": "Varenicline",
+    "B": "Naltrexone",
+    "C": "Clonidine",
+    "D": "Buspirone"
+   },
+   "correct": "A",
+   "explanation": "Varenicline, a partial nicotine receptor agonist, outperforms single nicotine replacement and bupropion in trials."
+  },
+  {
+   "id": "q_c8374094",
+   "topics": [
+    "Preconception, Antenatal & Postnatal Primary Care"
+   ],
+   "q": "Which supplement should be advised for all women planning pregnancy to reduce neural tube defects?",
+   "options": {
+    "A": "Vitamin A in high dose",
+    "B": "Vitamin K",
+    "C": "Folic acid",
+    "D": "Iron alone"
+   },
+   "correct": "C",
+   "explanation": "Folic acid before conception and in early pregnancy lowers neural tube defect risk."
+  },
+  {
+   "id": "q_ed60aa0b",
+   "topics": [
+    "Preconception, Antenatal & Postnatal Primary Care"
+   ],
+   "q": "Which contraceptive is generally avoided in the first weeks postpartum in a breastfeeding woman?",
+   "options": {
+    "A": "Progestogen-only pill",
+    "B": "Etonogestrel implant",
+    "C": "Levonorgestrel IUD",
+    "D": "Combined oral contraceptive pill"
+   },
+   "correct": "D",
+   "explanation": "Oestrogen raises venous thrombosis risk postpartum and may reduce milk supply."
+  },
+  {
+   "id": "q_f7b7d304",
+   "topics": [
+    "Older Adults: Polypharmacy, Deprescribing & Falls"
+   ],
+   "q": "Which tool helps identify potentially inappropriate medications in older adults?",
+   "options": {
+    "A": "Wells score",
+    "B": "Beers criteria",
+    "C": "CHA2DS2-VASc",
+    "D": "CURB-65"
+   },
+   "correct": "B",
+   "explanation": "The Beers criteria list drugs to avoid or use with caution in the elderly."
+  },
+  {
+   "id": "q_f2527afb",
+   "topics": [
+    "Older Adults: Polypharmacy, Deprescribing & Falls"
+   ],
+   "q": "Which drug class should be reviewed first in an elderly patient with recurrent falls?",
+   "options": {
+    "A": "Stable-dose levothyroxine",
+    "B": "Benzodiazepines and other sedatives",
+    "C": "Metformin",
+    "D": "Statins"
+   },
+   "correct": "B",
+   "explanation": "Sedative-hypnotics impair balance and cognition and are a leading modifiable fall risk."
+  },
+  {
+   "id": "q_9c705525",
+   "topics": [
+    "Shared Decision-Making & Knowing When to Refer"
+   ],
+   "q": "What is the key feature of shared decision-making?",
+   "options": {
+    "A": "The clinician decides alone",
+    "B": "The family decides without the patient",
+    "C": "The clinician presents options with benefits and harms and elicits patient values to decide together",
+    "D": "The patient is given no options"
+   },
+   "correct": "C",
+   "explanation": "SDM combines clinical evidence with the patient's preferences."
+  },
+  {
+   "id": "q_e5c8e3c2",
+   "topics": [
+    "Shared Decision-Making & Knowing When to Refer"
+   ],
+   "q": "Which patient needs urgent specialist referral rather than routine primary care follow-up?",
+   "options": {
+    "A": "A 45-year-old with stable mild eczema",
+    "B": "A 60-year-old with new painless visible haematuria",
+    "C": "A 50-year-old with controlled hypertension",
+    "D": "A 30-year-old with monthly tension headaches"
+   },
+   "correct": "B",
+   "explanation": "Painless visible haematuria in an older adult may indicate urological cancer and needs urgent evaluation."
+  }
+ ]
+}

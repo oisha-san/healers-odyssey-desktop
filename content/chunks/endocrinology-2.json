@@ -1,0 +1,105 @@
+{
+"specialty": "Endocrinology",
+"topics": [
+{
+"topic": "Radioactive Iodine (RAI) Therapy: Indications & Precautions",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Primary Adrenal Insufficiency (Addison's Disease): Low Cortisol & ACTH Stimulation Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Secondary & Tertiary Adrenal Insufficiency",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Adrenal Crisis: Stress Dosing & IV Hydrocortisone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cushing's Syndrome: Biochemical Testing Algorithm",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Pheochromocytoma: 24-hr Urine Catecholamines, Alpha-Block Before Beta-Block",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenal Incidentaloma: Evaluation Algorithm & Surgical Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MEN1 Syndrome: Parathyroid, Pituitary & Pancreas (3 P's)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MEN2A & MEN2B: RET Mutation, MTC & Pheochromocytoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Hyperparathyroidism: Calcium↑, PTH↑ & Parathyroidectomy Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoparathyroidism: Post-surgical & Pseudohypoparathyroidism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vitamin D Deficiency & Insufficiency: Supplementation Guidelines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoporosis: FRAX Score, DXA & Bisphosphonate, Denosumab, Teriparatide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Paget's Disease of Bone: ALP↑, Mosaic Pattern & Bisphosphonates",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Male Hypogonadism: Primary vs Secondary, Testosterone Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polycystic Ovary Syndrome: Insulin Resistance & Metformin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Carcinoid Tumor: 5-HIAA, Flushing & Octreotide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuroendocrine Tumors (NETs): Grading & Somatostatin Receptor Scintigraphy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obesity: Pathophysiology, BMI Classification & Bariatric Surgery Criteria",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Lipodystrophy: Congenital vs Acquired",
+"have": 0,
+"need": 3
+}
+]
+}

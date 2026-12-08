@@ -1,0 +1,205 @@
+{
+"specialty": "Orthopedics",
+"topics": [
+{
+"topic": "Fracture Classification: AO/OTA System & Open Fracture Gustilo Grade",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Compartment Syndrome: Pressure Thresholds & Emergency Fasciotomy",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Femoral Neck Fracture: Garden Classification & Hip Arthroplasty",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Intertrochanteric & Subtrochanteric Fractures: IM Nail vs Plate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Distal Radius Fracture: Colles', Smith's & Barton's",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Scaphoid Fracture: AVN Risk & Immobilization vs Surgery",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Clavicle & Proximal Humerus Fractures",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tibial Plateau Fracture: Schatzker Classification",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Pilon & Ankle Fractures: Weber Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vertebral Compression Fractures: Osteoporotic vs Malignant",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Traumatic Spinal Injury: ASIA Impairment Scale & Stabilization",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hip Dislocation: Posterior (Dashboard Injury) & Reduction Technique",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Knee Dislocation: Vascular & Nerve Injury Screening",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acromioclavicular Joint Injury: Rockwood Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rotator Cuff Tears: Supraspinatus, MRI & Surgical Repair Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Frozen Shoulder (Adhesive Capsulitis): Stages & Physical Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "SLAP Tear & Biceps Tendon Pathology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ACL Tear: Lachman Test, Pivot Shift & Reconstruction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "PCL, MCL & LCL Injuries",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Meniscal Tears: McMurray Test, Types & Partial Meniscectomy vs Repair",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Patellar Dislocation & Patellofemoral Pain Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoarthritis: THA & TKA Indications & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Avascular Necrosis (Osteonecrosis): Risk Factors, Ficat Staging",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Osteomyelitis: Cierny-Mader Classification & Debridement",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Septic Arthritis: Kocher Criteria & Emergent Washout",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rheumatoid Arthritis: Surgical Complications & Joint Reconstruction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Fractures: Salter-Harris Classification & Physeal Injuries",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Scoliosis: Cobb Angle, Bracing vs Surgical Fusion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spondylolysis & Spondylolisthesis: Meyerding Grade",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cervical Spondylosis & Myelopathy: Surgical Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lumbar Stenosis & Disc Herniation: Cauda Equina Syndrome Emergency",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Tennis Elbow (Lateral Epicondylitis) & Golfer's Elbow",
+"have": 0,
+"need": 3
+},
+{
+"topic": "de Quervain Tenosynovitis: Finkelstein Test & Steroid Injection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dupuytren's Contracture: Collagenase Injection vs Fasciectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bone Tumors: Osteosarcoma, Giant Cell Tumor, Enchondroma, Metastases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Soft Tissue Sarcomas: MRI Staging & Wide Excision",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Paget's Disease of Bone: Mosaic Pattern & Bisphosphonates",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stress Fractures: Navicular, Tibial Shaft & Femoral Neck",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Periprosthetic Joint Infection: Synovial WBC Criteria & Two-Stage Revision",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Amputation Levels & Prosthetic Rehabilitation",
+"have": 0,
+"need": 3
+}
+]
+}

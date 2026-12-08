@@ -1,0 +1,80 @@
+{
+"specialty": "Pharmacology",
+"topics": [
+{
+"topic": "Beta-Lactam Antibiotics: Penicillins, Cephalosporins & Carbapenems",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vancomycin: MRSA Coverage, Infusion Reactions & Monitoring",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Macrolides, Tetracyclines & Aminoglycosides",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fluoroquinolones, Metronidazole & Clindamycin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Trimethoprim-Sulfamethoxazole (TMP-SMX)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antitubercular Drugs: RIPE Regimen & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antifungals: Azoles, Polyenes & Echinocandins",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antivirals: Acyclovir, Oseltamivir, Antiretrovirals (HAART Classes)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiparasitics: Chloroquine, Metronidazole, Albendazole & Ivermectin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cancer Chemotherapy: Alkylating Agents, Antimetabolites & Toxicities",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Targeted Cancer Therapy: Imatinib, Trastuzumab, Bevacizumab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunosuppressants: Cyclosporine, Tacrolimus, Azathioprine, mTOR Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Biologics: TNF-alpha Inhibitors, IL Inhibitors & Mechanism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunoglobulins: IVIG Uses & Rh Immune Globulin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Toxicology: Acetaminophen, Salicylate, Digoxin & TCA Overdose",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,150 @@
+{
+"specialty": "Physiology",
+"topics": [
+{
+"topic": "Cell Membrane: Transport Mechanisms & Ion Channels",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Resting Membrane Potential & Action Potentials",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Homeostasis & Negative/Positive Feedback Loops",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cardiac Cycle: Systole, Diastole & Heart Sounds",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Blood Pressure Regulation: Baroreceptors & RAAS",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Starling's Law of the Heart",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Microcirculation & Capillary Exchange",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Respiratory Mechanics: Compliance, Resistance & Lung Volumes",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Pulmonary Gas Exchange: V/Q Ratio & Diffusion",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Oxygen & Carbon Dioxide Transport in Blood",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Acid-Base Balance: Buffer Systems & Compensation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Renal Filtration: GFR, Tubular Reabsorption & Secretion",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Renal Concentration & Dilution of Urine",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Fluid & Electrolyte Balance: Sodium, Potassium, Calcium",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Gastrointestinal Motility: Peristalsis & Segmentation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "GI Secretion: Saliva, Gastric Acid, Bile, Pancreatic Enzymes",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Digestion & Absorption: Carbohydrates, Proteins, Fats",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Synaptic Transmission & Neurotransmitters",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Somatosensory System: Mechanoreception, Pain, Temperature",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Motor System: Upper & Lower Motor Neurons, Reflexes",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Skeletal Muscle Contraction: Cross-Bridge Cycle",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Smooth Muscle Contraction & Regulation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Endocrine System: Hormone Classes & Signaling Mechanisms",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Hypothalamic-Pituitary Axis",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Thyroid Hormone Synthesis & Action",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Adrenal Cortex & Medulla Hormones",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Glucose Regulation: Insulin & Glucagon",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Innate Immunity: Phagocytes, Complement, Natural Killer Cells",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Adaptive Immunity: B Cells, T Cells & Antibodies",
+"have": 0,
+"need": 1
+}
+]
+}

@@ -1,0 +1,95 @@
+{
+"specialty": "Hematology & Oncology",
+"topics": [
+{
+"topic": "Complete Blood Count Interpretation: Anemia, Leukocytosis & Thrombocytopenia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Iron Deficiency Anemia: Ferritin, TIBC & IV Iron Infusion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anemia of Chronic Disease: Hepcidin & EPO Levels",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Megaloblastic Anemia: B12 vs Folate, Schilling Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemolytic Anemia: Direct Coombs, LDH & Haptoglobin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hereditary Spherocytosis: MCHC Elevated & Splenectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency: Heinz Bodies",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sickle Cell Disease: HbSS Complications & Hydroxyurea",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Thalassemia: Alpha vs Beta, MCV & Hemoglobin Electrophoresis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aplastic Anemia: Hypocellular Marrow, Stem Cell Transplant & ATG",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polycythemia Vera: JAK2 V617F, Phlebotomy & Hydroxyurea",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Essential Thrombocythemia: JAK2, Calreticulin & Thrombotic Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Myelofibrosis: Teardrop Cells & Ruxolitinib",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Myelodysplastic Syndrome (MDS): Dysplasia, Ringed Sideroblasts & IPSS-R",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Myeloid Leukemia (AML): FAB Classification, Auer Rods & Induction Chemo",
+"have": 0,
+"need": 3
+},
+{
+"topic": "AML with Favorable Genetics: APL (PML-RARA) & ATRA/Arsenic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Lymphoblastic Leukemia (ALL): Philadelphia Chromosome & Rituximab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Myeloid Leukemia (CML): BCR-ABL, TKIs & Treatment-Free Remission",
+"have": 1,
+"need": 2
+}
+]
+}

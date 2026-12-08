@@ -1,0 +1,85 @@
+{
+"specialty": "Obstetrics & Gynecology",
+"topics": [
+{
+"topic": "Placenta Accreta Spectrum: Accreta, Increta & Percreta",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ectopic Pregnancy: Diagnosis, Medical (Methotrexate) vs Surgical",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Spontaneous Abortion: Threatened, Inevitable, Incomplete, Complete & Missed",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Recurrent Pregnancy Loss: Evaluation & Causes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gestational Trophoblastic Disease: Hydatidiform Mole & Choriocarcinoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Multiple Gestations: Twin Types, Complications & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Oligohydramnios & Polyhydramnios",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fetal Monitoring: Non-Stress Test & Biophysical Profile",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intrapartum Fetal Heart Rate Interpretation: Categories I–III",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Normal Labor: Stages & Active Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dystocia: Causes & Oxytocin Augmentation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Shoulder Dystocia: McRoberts & HELPERR Maneuvers",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Umbilical Cord Prolapse",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cesarean Delivery: Indications, Types & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "VBAC (Vaginal Birth After Cesarean): Eligibility & Risks",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Assisted Vaginal Delivery: Forceps & Vacuum",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,105 @@
+{
+"specialty": "Pediatrics",
+"topics": [
+{
+"topic": "Pediatric Asthma: Severity Classification & Step Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cystic Fibrosis: Genetics, Diagnosis & Pulmonary Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Otitis Media: Acute & Chronic, Antibiotic Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Otitis Externa",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Streptococcal Pharyngitis & Tonsillitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peritonsillar Abscess",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Pneumonia: Bacterial & Viral",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastroenteritis & Dehydration: Oral Rehydration Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pyloric Stenosis: Projectile Vomiting & Surgical Correction",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Intussusception: Currant Jelly Stool & Air-Contrast Enema",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Appendicitis in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hirschsprung Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Celiac Disease: Diagnosis & Gluten-Free Diet",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric GERD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Functional Abdominal Pain & Constipation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Febrile Seizures: Simple vs Complex",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epilepsy: Childhood Absence, Juvenile Myoclonic, Infantile Spasms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacterial Meningitis in Children: Neisseria, Strep pneumoniae",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Viral Meningitis & Encephalitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cerebral Palsy: Classification & Rehabilitation",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,360 @@
+{
+"specialty": "Psychiatry",
+"topics": [
+{
+"topic": "Mental Status Examination (MSE): Components & Documentation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Psychiatric Interview Techniques & Therapeutic Alliance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Major Depressive Disorder: DSM-5 Criteria & Treatment Algorithm",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Persistent Depressive Disorder (Dysthymia)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bipolar I Disorder: Manic Episode Criteria & Mood Stabilizers",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Bipolar II Disorder: Hypomania vs Mania",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Cyclothymic Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Schizophrenia: Positive, Negative & Cognitive Symptoms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Schizoaffective Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Delusional Disorder: Types (Persecutory, Erotomanic, Grandiose)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Brief Psychotic Disorder & Schizophreniform Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obsessive-Compulsive Disorder (OCD): ERP & SSRI Treatment",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Body Dysmorphic Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hoarding Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Panic Disorder: Diagnosis & SSRI/Benzodiazepine Use",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Agoraphobia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Social Anxiety Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Specific Phobias",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Generalized Anxiety Disorder: GAD-7 & CBT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "PTSD: DSM-5 Criteria, EMDR & Prazosin for Nightmares",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Stress Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adjustment Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Somatic Symptom Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Illness Anxiety Disorder (Hypochondriasis)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Functional Neurological Symptom Disorder (Conversion Disorder)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Factitious Disorder & Malingering",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dissociative Identity Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dissociative Amnesia & Fugue",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Depersonalization-Derealization Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anorexia Nervosa: Restricting vs Binge-Purge Subtypes",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Bulimia Nervosa: DSM-5 Criteria & CBT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Binge Eating Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Avoidant/Restrictive Food Intake Disorder (ARFID)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Insomnia Disorder: CBT-I & Sleep Hygiene",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obstructive Sleep Apnea: Psychiatric Implications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Narcolepsy: Cataplexy & Orexin Deficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Restless Legs Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alcohol Use Disorder: CAGE, AUDIT & Withdrawal (CIWA)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Opioid Use Disorder: COWS Scale, Methadone & Buprenorphine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stimulant Use Disorder: Cocaine, Amphetamines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cannabis Use Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sedative-Hypnotic Use Disorder: Benzodiazepine Withdrawal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nicotine Dependence & Cessation Pharmacotherapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Personality Disorders: Cluster A (Paranoid, Schizoid, Schizotypal)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Personality Disorders: Cluster B (Antisocial, Borderline, Histrionic, Narcissistic)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Personality Disorders: Cluster C (Avoidant, Dependent, OC PD)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Borderline Personality Disorder: DBT Framework",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Delirium: Hyperactive vs Hypoactive, ICU & Elderly",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dementia: Alzheimer's, Vascular, Lewy Body, Frontotemporal",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Mild Cognitive Impairment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intellectual Disability",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Autism Spectrum Disorder: Adult Presentation & Support",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ADHD in Adults: Stimulant & Non-stimulant Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tourette's Disorder & Tic Disorders",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuroleptic Malignant Syndrome (NMS): Fever, Rigidity & CK",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Serotonin Syndrome: Hunter Criteria & Cyproheptadine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antidepressant Discontinuation Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lithium Toxicity: Monitoring & Management",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Tardive Dyskinesia: Valbenazine & VMAT2 Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Suicidal Ideation & Risk Assessment: Columbia Protocol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Homicidal Ideation & Violence Risk: Tarasoff Duty to Warn",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Electroconvulsive Therapy (ECT): Indications & Procedure",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Transcranial Magnetic Stimulation (TMS)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ketamine & Esketamine for Treatment-Resistant Depression",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Psychotherapy Modalities: CBT, DBT, Psychodynamic, ACT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Psychiatric Emergencies: Agitation Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Involuntary Holds & Competency Assessment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Forensic Psychiatry: Insanity Defense & Criminal Responsibility",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Consultation-Liaison Psychiatry",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Geriatric Psychiatry: Depression, Delirium & Dementia in Elderly",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Child & Adolescent Psychiatry Overview",
+"have": 0,
+"need": 3
+}
+]
+}

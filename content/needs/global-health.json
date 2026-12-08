@@ -1,0 +1,130 @@
+{
+"specialty": "Global Health",
+"topics": [
+{
+"topic": "Global Burden of Disease: DALYs, YLLs & Leading Causes by Region",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Millennium Development Goals vs Sustainable Development Goals (SDGs)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Universal Health Coverage (UHC): Equity, Quality & Financial Protection",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Maternal Mortality: Global MMR, Causes & Reduction Strategies",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Child Mortality: Under-5 Mortality Rate & IMCI Framework",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vaccine-Preventable Diseases: EPI Coverage & Eradication Progress (Polio, Measles)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "HIV/AIDS: UNAIDS 95-95-95 Targets & Treatment Access",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Malaria: Artemisinin-Based Combination Therapy, Bed Nets & RTS,S Vaccine",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Tuberculosis: WHO End TB Strategy & Drug-Resistant TB Burden",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neglected Tropical Diseases: Mass Drug Administration & WASH",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Non-Communicable Disease Burden: Cardiovascular, Diabetes, Cancer in LMICs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mental Health Gap: Global Shortage of Psychiatrists & Task-Shifting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nutrition Security: Stunting, Wasting, Micronutrient Deficiencies & CMAM",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Water, Sanitation & Hygiene (WASH): Cholera, Typhoid & Diarrheal Diseases",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Disaster Response Medicine: Sphere Standards & Humanitarian Coordination",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Refugee & Displaced Population Health: Specific Vulnerabilities",
+"have": 1,
+"need": 2
+},
+{
+"topic": "One Health: Zoonotic Diseases, Antimicrobial Resistance & Environmental Health",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antimicrobial Resistance: Global Action Plan & Surveillance (GLASS)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Climate Change & Health: Heat-Related Illness, Vector Expansion & Malnutrition",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Health Systems Strengthening: Community Health Workers & Primary Care",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Health Financing: OOP Expenditure, Health Insurance Models",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Telemedicine & mHealth in Resource-Limited Settings",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Essential Medicines List: WHO Selection Criteria & Access",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Research Ethics in Global Health: Standard of Care Debates & CIOMS Guidelines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Equity in Clinical Trials: Representation & Benefit Sharing",
+"have": 0,
+"need": 3
+}
+]
+}

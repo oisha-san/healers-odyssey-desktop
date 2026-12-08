@@ -1,0 +1,95 @@
+{
+"specialty": "General Surgery",
+"topics": [
+{
+"topic": "Preoperative Assessment & Risk Stratification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Surgical Asepsis & Sterile Technique",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Suturing Techniques & Wound Closure",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wound Healing: Primary, Secondary & Tertiary Intention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Surgical Site Infections: Prevention, Classification & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Postoperative Complications: Fever, DVT, Ileus, Anastomotic Leak",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Postoperative Pain Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fluid & Electrolyte Management in Surgical Patients",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nutritional Support: Enteral vs Parenteral Nutrition",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Blood Transfusion: Indications, Types & Reactions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Appendicitis: Diagnosis, Alvarado Score & Laparoscopic Appendectomy",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Cholecystitis & Cholelithiasis: Diagnosis & Laparoscopic Cholecystectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Choledocholithiasis & Cholangitis: ERCP Indications",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Acute Pancreatitis: Ranson & Revised Atlanta Classification",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chronic Pancreatitis: Alcohol, Pain Management & Exocrine Insufficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pancreatic Cancer: Whipple Procedure (Pancreaticoduodenectomy)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peptic Ulcer Disease: Perforation & Surgical Repair",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Small Bowel Obstruction: Adhesions, Hernia & Conservative vs Surgical",
+"have": 1,
+"need": 2
+}
+]
+}

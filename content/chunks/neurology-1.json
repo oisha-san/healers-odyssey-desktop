@@ -1,0 +1,95 @@
+{
+"specialty": "Neurology",
+"topics": [
+{
+"topic": "Neurological Examination: Mental Status, Cranial Nerves, Motor, Sensory, Reflexes",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Localization of Lesions: Cortex, Capsule, Brainstem, Cerebellum, SC, PNS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Ischemic Stroke: Vascular Territories & NIHSS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stroke Management: tPA Criteria, Thrombectomy Window & Secondary Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemorrhagic Stroke: ICH Score & Hypertension Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Subarachnoid Hemorrhage: Hunt & Hess Grade, CT Head & Angiography",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Transient Ischemic Attack: ABCD2 Score & Dual Antiplatelet",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cerebral Venous Sinus Thrombosis: D-dimer, MRV & Anticoagulation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Carotid Artery Disease: Endarterectomy vs Stenting Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epilepsy: Classification — Focal, Generalized & Unknown Onset",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Seizure Semiology: Tonic-Clonic, Absence, Myoclonic & Focal with Impaired Awareness",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Status Epilepticus: Benzodiazepine → Fosphenytoin → Propofol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epilepsy Surgery: Pre-surgical Evaluation & Outcomes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Migraine: Pathophysiology, Triptan Use & CGRP Antagonists",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cluster Headache: Suicidal Headache, O2 & Verapamil Prophylaxis",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Idiopathic Intracranial Hypertension (Pseudotumor Cerebri): Papilledema & Acetazolamide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Giant Cell Arteritis: Temporal Artery Biopsy, ESR & Immediate Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alzheimer's Disease: Amyloid Cascade, Biomarkers & Cholinesterase Inhibitors",
+"have": 2,
+"need": 1
+}
+]
+}

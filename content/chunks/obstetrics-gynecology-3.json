@@ -1,0 +1,85 @@
+{
+"specialty": "Obstetrics & Gynecology",
+"topics": [
+{
+"topic": "Postpartum Hemorrhage: TONE Causes & Uterotonic Agents",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Uterine Atony: Risk Factors & Bimanual Massage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Postpartum Infections: Endometritis, Wound Infection, Mastitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Postpartum Depression & Psychosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Breastfeeding: Benefits, Technique & Common Problems",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Menstrual Cycle: Follicular, Ovulation & Luteal Phases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dysmenorrhea: Primary vs Secondary (Endometriosis)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Abnormal Uterine Bleeding: PALM-COEIN Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Menorrhagia: Evaluation & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polycystic Ovary Syndrome (PCOS): Rotterdam Criteria & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Endometriosis: Diagnosis by Laparoscopy & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Uterine Fibroids: Symptoms, Imaging & Management Options",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ovarian Cysts: Functional vs Pathologic, ADNEX Model",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ovarian Torsion: Diagnosis & Surgical Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pelvic Inflammatory Disease (PID): Criteria & Antibiotic Regimens",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vaginitis: Bacterial Vaginosis, Candidiasis & Trichomoniasis",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,743 @@
+[
+ {
+  "specialty": "Cardiology",
+  "topic": "Constrictive Pericarditis vs Restrictive Cardiomyopathy",
+  "q": "A 58-year-old man with a history of tuberculosis presents with progressive leg edema, ascites, and exertional dyspnea. Examination shows elevated JVP that rises with inspiration and a diastolic pericardial knock. Chest radiograph shows pericardial calcification. What is the most likely diagnosis?",
+  "options": {
+   "A": "Constrictive pericarditis",
+   "B": "Restrictive cardiomyopathy",
+   "C": "Cardiac tamponade",
+   "D": "Right ventricular infarction"
+  },
+  "correct": "A",
+  "explanation": "Pericardial knock, Kussmaul sign, and pericardial calcification after TB indicate constrictive pericarditis. Restrictive cardiomyopathy lacks calcified pericardium and a knock."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Constrictive Pericarditis vs Restrictive Cardiomyopathy",
+  "q": "A patient with heart failure symptoms and normal LV systolic function undergoes echocardiography and catheterization. Which finding most strongly favors constrictive pericarditis over restrictive cardiomyopathy?",
+  "options": {
+   "A": "Marked biatrial enlargement with thickened ventricular walls",
+   "B": "Marked respiratory variation in ventricular filling with ventricular interdependence (septal bounce)",
+   "C": "Markedly elevated BNP",
+   "D": "Pulmonary artery systolic pressure above 60 mmHg"
+  },
+  "correct": "B",
+  "explanation": "Constriction isolates the heart from intrathoracic pressure changes, producing exaggerated respirophasic septal shift and ventricular interdependence. Restriction shows biatrial enlargement, high BNP, and higher pulmonary pressures."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Constrictive Pericarditis vs Restrictive Cardiomyopathy",
+  "q": "A 63-year-old man with chronic constrictive pericarditis confirmed by cardiac catheterization has persistent NYHA class III symptoms and refractory edema despite maximal diuretic therapy. What is the definitive treatment?",
+  "options": {
+   "A": "Pericardiocentesis",
+   "B": "Colchicine alone",
+   "C": "Pericardiectomy",
+   "D": "Heart transplantation"
+  },
+  "correct": "C",
+  "explanation": "Pericardiectomy is the definitive therapy for chronic, symptomatic constrictive pericarditis not controlled by diuretics. Pericardiocentesis treats effusion, not a rigid fibrotic pericardium."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Myocarditis: Viral Causes, Dallas Criteria & MRI",
+  "q": "A 24-year-old man develops chest pain and dyspnea 1 week after a flu-like illness. ECG shows diffuse ST elevation, troponin is elevated, and coronary angiography is normal. Which pathogen is the classic cause of this condition in North America?",
+  "options": {
+   "A": "Trypanosoma cruzi",
+   "B": "Coxsackievirus B",
+   "C": "Corynebacterium diphtheriae",
+   "D": "Toxoplasma gondii"
+  },
+  "correct": "B",
+  "explanation": "Enteroviruses, especially coxsackievirus B, are the classic cause of viral myocarditis in developed countries. T. cruzi is a cause in endemic Latin America, and diphtheria toxin is now rare."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Myocarditis: Viral Causes, Dallas Criteria & MRI",
+  "q": "Endomyocardial biopsy is performed in a patient with fulminant myocarditis. According to the Dallas criteria, which finding establishes the diagnosis?",
+  "options": {
+   "A": "Inflammatory infiltrate with adjacent myocyte necrosis or degeneration not typical of ischemic injury",
+   "B": "Normal myocytes with only interstitial fibrosis",
+   "C": "Eosinophilic myocyte staining with coagulative necrosis and neutrophils",
+   "D": "Intracellular amyloid deposition on Congo red staining"
+  },
+  "correct": "B",
+  "explanation": "The Dallas criteria require a lymphocytic infiltrate with myocyte necrosis or degeneration not typical of ischemic damage. Fibrosis alone, ischemic coagulative necrosis, and amyloid do not meet it."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Myocarditis: Viral Causes, Dallas Criteria & MRI",
+  "q": "A hemodynamically stable 28-year-old with suspected acute myocarditis and normal coronary arteries undergoes cardiac MRI. Which finding is most characteristic?",
+  "options": {
+   "A": "Subepicardial or midwall late gadolinium enhancement of the lateral wall",
+   "B": "Transmural late gadolinium enhancement in a single coronary territory",
+   "C": "Subendocardial enhancement confined to the septum with delayed nulling failure",
+   "D": "Isolated pericardial thickening exceeding 4 mm without myocardial change"
+  },
+  "correct": "A",
+  "explanation": "Myocarditis typically shows patchy subepicardial or midwall LGE with edema (Lake Louise criteria). Subendocardial or transmural enhancement in a coronary distribution indicates infarction."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Thoracic Aortic Aneurysm",
+  "q": "A 22-year-old tall man with arachnodactyly, pectus excavatum, and lens subluxation is found to have an aortic root diameter of 4.6 cm. What is the underlying molecular defect?",
+  "options": {
+   "A": "Mutation in the fibrillin-1 gene (FBN1)",
+   "B": "Mutation in COL3A1",
+   "C": "Mutation in COL1A1",
+   "D": "Mutation in the elastin gene"
+  },
+  "correct": "A",
+  "explanation": "Marfan syndrome results from FBN1 mutations, leading to excess TGF-beta signaling and aortic root dilation. COL3A1 causes vascular Ehlers-Danlos and COL1A1 causes osteogenesis imperfecta."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Thoracic Aortic Aneurysm",
+  "q": "A 62-year-old man with an untreated genital ulcer decades ago has an ascending aortic aneurysm with linear calcification on chest radiograph. Which histologic process is most likely responsible?",
+  "options": {
+   "A": "Obliterative endarteritis of the vasa vasorum",
+   "B": "Cystic medial degeneration",
+   "C": "Granulomatous inflammation with giant cells",
+   "D": "Atherosclerotic intimal plaque"
+  },
+  "correct": "A",
+  "explanation": "Tertiary syphilis causes endarteritis of the vasa vasorum with medial ischemia, scarring, and ascending aortic aneurysm. Cystic medial degeneration is seen in Marfan syndrome and aging."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Thoracic Aortic Aneurysm",
+  "q": "A 45-year-old man with a bicuspid aortic valve is found to have an asymptomatic 5.7 cm ascending aortic aneurysm. What is the most appropriate management?",
+  "options": {
+   "A": "Elective surgical repair",
+   "B": "Annual imaging with beta-blocker only",
+   "C": "Repeat CT in 6 months",
+   "D": "Thoracic endovascular aortic repair (TEVAR)"
+  },
+  "correct": "A",
+  "explanation": "Ascending aortic aneurysms of 5.5 cm or more warrant surgical repair, with an even lower threshold in high-risk patients. TEVAR is used for descending thoracic disease, not the ascending aorta."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Abdominal Aortic Aneurysm: Screening & Endovascular Repair",
+  "q": "A 67-year-old man with a 30-pack-year smoking history has no symptoms. What is the recommended AAA screening strategy?",
+  "options": {
+   "A": "One-time abdominal ultrasonography",
+   "B": "Contrast CT angiography every 5 years",
+   "C": "Annual abdominal ultrasonography",
+   "D": "No screening is indicated"
+  },
+  "correct": "A",
+  "explanation": "USPSTF recommends one-time ultrasound screening in men aged 65 to 75 who have ever smoked. CT is not used for screening because of radiation and cost."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Abdominal Aortic Aneurysm: Screening & Endovascular Repair",
+  "q": "A 70-year-old man presents with sudden severe back pain, hypotension (80/50 mmHg), and a pulsatile abdominal mass. What is the next best step?",
+  "options": {
+   "A": "Immediate transfer to the operating room for repair",
+   "B": "CT angiography of the abdomen",
+   "C": "Abdominal ultrasonography then observation",
+   "D": "Intravenous beta-blocker alone"
+  },
+  "correct": "A",
+  "explanation": "A ruptured AAA with instability requires emergent surgical or endovascular repair without delay for imaging. CT is reserved for stable patients."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Abdominal Aortic Aneurysm: Screening & Endovascular Repair",
+  "q": "Six months after endovascular aneurysm repair, a patient has an enlarging aneurysm sac on surveillance CT. Contrast fills the sac from retrograde flow via a lumbar artery. Which type of endoleak is this, and is it the most common?",
+  "options": {
+   "A": "Type II endoleak, the most common type",
+   "B": "Type I endoleak at the graft attachment site",
+   "C": "Type III endoleak from graft component separation",
+   "D": "Type IV endoleak from graft porosity"
+  },
+  "correct": "A",
+  "explanation": "Type II endoleaks, from retrograde flow via lumbar or inferior mesenteric branches, are the most common after EVAR. Type I and III leaks are high-pressure and need prompt repair."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Pulmonary Hypertension: WHO Classification I\u2013V & Targeted Therapy",
+  "q": "A 65-year-old man with severe COPD and chronic hypoxemia has a mean pulmonary artery pressure of 38 mmHg and normal wedge pressure. Which WHO group applies?",
+  "options": {
+   "A": "Group 1",
+   "B": "Group 2",
+   "C": "Group 3",
+   "D": "Group 4"
+  },
+  "correct": "C",
+  "explanation": "Pulmonary hypertension due to chronic lung disease or hypoxia is WHO group 3. Group 2 is left heart disease and group 4 is chronic thromboembolic disease."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Pulmonary Hypertension: WHO Classification I\u2013V & Targeted Therapy",
+  "q": "A 50-year-old woman with prior pulmonary emboli has persistent dyspnea. V/Q scan shows multiple mismatched segmental defects and right heart catheterization confirms pulmonary hypertension. What is the treatment of choice if she is operable?",
+  "options": {
+   "A": "Pulmonary thromboendarterectomy",
+   "B": "Sildenafil monotherapy",
+   "C": "Continuous IV epoprostenol",
+   "D": "Heart-lung transplantation"
+  },
+  "correct": "A",
+  "explanation": "CTEPH (group 4) is potentially curable with pulmonary thromboendarterectomy plus lifelong anticoagulation. PAH drugs are used only for inoperable disease."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Pulmonary Hypertension: WHO Classification I\u2013V & Targeted Therapy",
+  "q": "A 28-year-old woman with pulmonary arterial hypertension is stable on therapy and wishes to become pregnant. Which of her medications is contraindicated because of teratogenicity?",
+  "options": {
+   "A": "Bosentan",
+   "B": "Sildenafil",
+   "C": "Treprostinil",
+   "D": "Epoprostenol"
+  },
+  "correct": "A",
+  "explanation": "Endothelin receptor antagonists such as bosentan are teratogenic and contraindicated in pregnancy. Pregnancy is itself high-risk in PAH and should be avoided."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Peripheral Artery Disease: ABI, Rutherford Classification & Revascularization",
+  "q": "A 70-year-old diabetic man with calf claudication has an ABI of 1.45 bilaterally. What is the best next test?",
+  "options": {
+   "A": "Toe-brachial index",
+   "B": "Repeat ABI at rest",
+   "C": "Conventional angiography",
+   "D": "No further testing; PAD is excluded"
+  },
+  "correct": "A",
+  "explanation": "An ABI above 1.40 indicates noncompressible calcified vessels and is unreliable. The toe-brachial index is the next test because digital arteries are usually spared."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Peripheral Artery Disease: ABI, Rutherford Classification & Revascularization",
+  "q": "A 66-year-old smoker has exertional calf pain relieved by rest and an ABI of 0.70. In addition to antiplatelet therapy, statin, and smoking cessation, which is the best initial therapy to improve walking distance?",
+  "options": {
+   "A": "Supervised exercise therapy",
+   "B": "Femoral-popliteal bypass",
+   "C": "Percutaneous angioplasty with stenting",
+   "D": "Warfarin"
+  },
+  "correct": "A",
+  "explanation": "Supervised exercise is first-line therapy for claudication and improves walking distance. Revascularization is reserved for lifestyle-limiting claudication after failure of exercise and medical therapy."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Peripheral Artery Disease: ABI, Rutherford Classification & Revascularization",
+  "q": "A 70-year-old man with atrial fibrillation off anticoagulation develops a sudden painful, pale, cold leg with sensory loss and mild muscle weakness; arterial Doppler signals are absent (Rutherford IIb). What is the next step?",
+  "options": {
+   "A": "Intravenous unfractionated heparin and emergent revascularization",
+   "B": "Oral aspirin and outpatient follow-up",
+   "C": "CT scan and observation for 24 hours",
+   "D": "Immediate amputation"
+  },
+  "correct": "A",
+  "explanation": "Rutherford IIb acute limb ischemia is immediately threatened but salvageable, requiring heparin and urgent embolectomy or thrombolysis. Delay risks irreversible ischemia."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Familial Hypercholesterolemia: LDL-C Thresholds & PCSK9 Inhibitors",
+  "q": "A 40-year-old asymptomatic man has an LDL-C of 215 mg/dL on repeat testing, no diabetes, and a low calculated 10-year risk. What is the best management?",
+  "options": {
+   "A": "Start a high-intensity statin",
+   "B": "Lifestyle modification alone for 6 months",
+   "C": "Start ezetimibe monotherapy",
+   "D": "Defer treatment until the risk score exceeds 7.5%"
+  },
+  "correct": "A",
+  "explanation": "LDL-C of 190 mg/dL or higher suggests familial hypercholesterolemia and warrants a high-intensity statin regardless of risk score."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Familial Hypercholesterolemia: LDL-C Thresholds & PCSK9 Inhibitors",
+  "q": "A 30-year-old man has LDL-C 260 mg/dL, Achilles tendon xanthomas, and a father who had MI at age 45. What is the most common genetic defect?",
+  "options": {
+   "A": "LDL receptor gene mutation",
+   "B": "Apolipoprotein C-II deficiency",
+   "C": "Lipoprotein lipase deficiency",
+   "D": "Apolipoprotein E2 homozygosity"
+  },
+  "correct": "A",
+  "explanation": "Familial hypercholesterolemia is most commonly due to loss-of-function LDLR mutations. The other options cause hypertriglyceridemia or dysbetalipoproteinemia."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Familial Hypercholesterolemia: LDL-C Thresholds & PCSK9 Inhibitors",
+  "q": "A 55-year-old man with heterozygous FH and prior MI has LDL-C 118 mg/dL despite maximally tolerated high-intensity statin plus ezetimibe. Which is the best next addition?",
+  "options": {
+   "A": "Niacin",
+   "B": "PCSK9 inhibitor (evolocumab or alirocumab)",
+   "C": "Fenofibrate",
+   "D": "Cholestyramine"
+  },
+  "correct": "B",
+  "explanation": "In very high-risk ASCVD with LDL-C above threshold on statin plus ezetimibe, PCSK9 monoclonal antibodies lower LDL-C by about 50-60% and reduce events. Niacin and fibrates lack such benefit."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Metabolic Syndrome & Cardiovascular Risk",
+  "q": "A 50-year-old man has waist 106 cm, triglycerides 180 mg/dL, HDL 38 mg/dL, BP 128/82 mmHg, and fasting glucose 96 mg/dL. Which statement is correct?",
+  "options": {
+   "A": "He meets criteria for metabolic syndrome with 3 of 5 findings",
+   "B": "He does not qualify; fasting glucose of 126 or more is required",
+   "C": "He does not qualify; at least 4 criteria are required",
+   "D": "He does not qualify because blood pressure is below 130/80"
+  },
+  "correct": "A",
+  "explanation": "Metabolic syndrome requires any 3 of 5: waist, TG 150 or above, low HDL, BP 130/85 or above or treated, fasting glucose 100 or above. He meets waist, TG, and HDL."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Metabolic Syndrome & Cardiovascular Risk",
+  "q": "Which underlying process is considered central to the pathogenesis of metabolic syndrome?",
+  "options": {
+   "A": "Insulin resistance with visceral adiposity",
+   "B": "Excess ACTH-driven cortisol production",
+   "C": "Autoimmune destruction of pancreatic beta cells",
+   "D": "Primary hyperaldosteronism"
+  },
+  "correct": "A",
+  "explanation": "Visceral adiposity and insulin resistance drive the dyslipidemia, hypertension, and hyperglycemia of metabolic syndrome. It raises both diabetes and cardiovascular risk."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Metabolic Syndrome & Cardiovascular Risk",
+  "q": "A 45-year-old woman with metabolic syndrome and BMI 33 kg/m2 has normal fasting glucose. What is the best initial management?",
+  "options": {
+   "A": "Lifestyle modification with weight loss, diet, and exercise",
+   "B": "Metformin",
+   "C": "Statin plus fibrate",
+   "D": "Bariatric surgery"
+  },
+  "correct": "A",
+  "explanation": "Lifestyle change is first-line for metabolic syndrome and lowers progression to diabetes and CVD. Drugs target individual components later if needed."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Adult Congenital Heart Disease: Eisenmenger Syndrome",
+  "q": "A 28-year-old woman with an unrepaired large VSD since childhood now has cyanosis, clubbing, and a loud single S2. What best explains her cyanosis?",
+  "options": {
+   "A": "Pulmonary vascular resistance exceeding systemic resistance, reversing the shunt to right-to-left",
+   "B": "Progressive pulmonary valve stenosis",
+   "C": "Left ventricular outflow obstruction",
+   "D": "Anomalous pulmonary venous drainage"
+  },
+  "correct": "A",
+  "explanation": "Chronic left-to-right flow causes pulmonary vascular remodeling; when PVR exceeds systemic, the shunt reverses (Eisenmenger syndrome)."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Adult Congenital Heart Disease: Eisenmenger Syndrome",
+  "q": "A woman with Eisenmenger syndrome has headache, visual blurring, and fatigue. Hematocrit is 68% and she is iron-replete and euvolemic. What is the best treatment?",
+  "options": {
+   "A": "Routine daily aspirin",
+   "B": "Closure of the shunt defect",
+   "C": "Phlebotomy with isovolumic fluid replacement",
+   "D": "Loop diuretics"
+  },
+  "correct": "C",
+  "explanation": "Secondary erythrocytosis can cause hyperviscosity symptoms; isovolumic phlebotomy relieves symptoms. Defect closure is contraindicated in established Eisenmenger syndrome."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Adult Congenital Heart Disease: Eisenmenger Syndrome",
+  "q": "A 26-year-old woman with Eisenmenger syndrome asks about pregnancy. What is the appropriate counseling?",
+  "options": {
+   "A": "Pregnancy is contraindicated because of very high maternal mortality",
+   "B": "Pregnancy is safe with prophylactic anticoagulation",
+   "C": "Pregnancy is safe after closing the defect",
+   "D": "Pregnancy is safe if bosentan is continued"
+  },
+  "correct": "A",
+  "explanation": "Pregnancy in Eisenmenger syndrome carries maternal mortality of roughly 30-50%, and it should be avoided; contraception and termination counseling are advised."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Channelopathies: Long QT, Brugada & CPVT Syndrome",
+  "q": "A 60-year-old woman on haloperidol and ondansetron has a QTc of 540 ms and develops brief episodes of polymorphic VT with twisting QRS morphology while stable. What is the best treatment?",
+  "options": {
+   "A": "Intravenous magnesium sulfate",
+   "B": "Intravenous procainamide",
+   "C": "Intravenous amiodarone",
+   "D": "Synchronized cardioversion routinely"
+  },
+  "correct": "A",
+  "explanation": "Torsades de pointes is treated with IV magnesium and removal of QT-prolonging drugs. Procainamide and amiodarone further prolong QT."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Channelopathies: Long QT, Brugada & CPVT Syndrome",
+  "q": "A 38-year-old man of Southeast Asian descent has syncope and an ECG with coved ST elevation in V1-V2 with right bundle branch pattern. What is the best management?",
+  "options": {
+   "A": "Implantable cardioverter-defibrillator",
+   "B": "Beta-blocker therapy",
+   "C": "Catheter ablation of the AV node",
+   "D": "Class IC antiarrhythmic therapy"
+  },
+  "correct": "A",
+  "explanation": "Brugada syndrome with syncope warrants an ICD. Class IC drugs unmask the pattern, and beta-blockers do not prevent arrhythmia here."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Channelopathies: Long QT, Brugada & CPVT Syndrome",
+  "q": "A 12-year-old boy has syncope during exertion. Resting ECG and QTc are normal, but exercise testing produces bidirectional ventricular tachycardia. What is the most likely diagnosis?",
+  "options": {
+   "A": "Catecholaminergic polymorphic VT (RYR2 mutation)",
+   "B": "Long QT syndrome type 1",
+   "C": "Hypertrophic cardiomyopathy",
+   "D": "Brugada syndrome"
+  },
+  "correct": "A",
+  "explanation": "CPVT shows exercise- or adrenergic-triggered bidirectional VT with a structurally normal heart and normal QT, treated with beta-blockers."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Sarcoidosis & Cardiac Amyloidosis (ATTR & AL)",
+  "q": "A 40-year-old man with hilar lymphadenopathy develops new high-grade AV block. Which test best supports a diagnosis of cardiac sarcoidosis?",
+  "options": {
+   "A": "Cardiac MRI showing patchy late gadolinium enhancement",
+   "B": "Endomyocardial biopsy as the initial test",
+   "C": "Coronary angiography",
+   "D": "Dobutamine stress echocardiography"
+  },
+  "correct": "A",
+  "explanation": "Cardiac MRI with LGE (or FDG-PET) is the key noninvasive test. Biopsy is low-yield because granulomas are patchy."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Sarcoidosis & Cardiac Amyloidosis (ATTR & AL)",
+  "q": "A 78-year-old man has HFpEF, carpal tunnel syndrome, low-voltage ECG, and thick LV walls. No monoclonal protein is found, and Tc-99m pyrophosphate scan shows grade 3 uptake. Which therapy improves outcomes?",
+  "options": {
+   "A": "Digoxin",
+   "B": "Verapamil",
+   "C": "Tafamidis",
+   "D": "High-dose beta-blocker"
+  },
+  "correct": "C",
+  "explanation": "This is wild-type ATTR cardiac amyloidosis, and tafamidis stabilizes transthyretin and reduces mortality. Digoxin and CCBs bind fibrils or are poorly tolerated."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Sarcoidosis & Cardiac Amyloidosis (ATTR & AL)",
+  "q": "A 62-year-old man has heart failure, thick LV walls with low-voltage ECG, nephrotic-range proteinuria, and macroglossia. Which is the best first test to determine the amyloid type?",
+  "options": {
+   "A": "Serum free light chains with serum and urine immunofixation",
+   "B": "Tc-99m pyrophosphate scan alone",
+   "C": "TTR genetic testing",
+   "D": "Endomyocardial biopsy before any other test"
+  },
+  "correct": "A",
+  "explanation": "Screening for monoclonal protein is first because AL amyloidosis is urgent; PYP scanning alone can misclassify AL as ATTR."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiovascular Risk Assessment: Pooled Cohort Equations",
+  "q": "A 55-year-old nondiabetic man has a 10-year ASCVD risk of 12% by the pooled cohort equations and is uncertain about taking a statin. What is the next best step?",
+  "options": {
+   "A": "Coronary artery calcium score",
+   "B": "Coronary angiography",
+   "C": "Exercise stress test",
+   "D": "Carotid duplex ultrasonography"
+  },
+  "correct": "A",
+  "explanation": "For intermediate risk (7.5% to under 20%) with uncertainty, CAC scoring helps guide statin decisions; a score of 0 may defer therapy."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiovascular Risk Assessment: Pooled Cohort Equations",
+  "q": "Which variable is a direct input to the pooled cohort equations?",
+  "options": {
+   "A": "Smoking status",
+   "B": "Family history of premature CAD",
+   "C": "LDL cholesterol",
+   "D": "Body mass index"
+  },
+  "correct": "A",
+  "explanation": "PCE inputs: age, sex, race, total cholesterol, HDL, systolic BP, BP treatment, diabetes, and smoking. Family history is a risk enhancer, not an input."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiovascular Risk Assessment: Pooled Cohort Equations",
+  "q": "A 52-year-old woman has a 6.2% 10-year ASCVD risk and stage 3 chronic kidney disease. What is the most appropriate recommendation?",
+  "options": {
+   "A": "Lifestyle modification only",
+   "B": "Moderate-intensity statin after clinician-patient discussion",
+   "C": "Aspirin 81 mg daily",
+   "D": "Niacin"
+  },
+  "correct": "B",
+  "explanation": "Borderline risk (5% to under 7.5%) with a risk enhancer such as CKD favors a moderate-intensity statin."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Echocardiography: TTE vs TEE, Valvular & Function Assessment",
+  "q": "A patient with atrial fibrillation of unknown duration needs cardioversion and has not been anticoagulated. Which test best excludes left atrial appendage thrombus?",
+  "options": {
+   "A": "Transesophageal echocardiography",
+   "B": "Transthoracic echocardiography",
+   "C": "Dobutamine stress echocardiography",
+   "D": "Chest CT without contrast"
+  },
+  "correct": "A",
+  "explanation": "TEE visualizes the LA appendage with high sensitivity; TTE cannot reliably exclude appendage thrombus."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Echocardiography: TTE vs TEE, Valvular & Function Assessment",
+  "q": "Which echocardiographic finding is consistent with severe aortic stenosis?",
+  "options": {
+   "A": "Aortic valve area 0.8 cm2",
+   "B": "Aortic valve area 1.6 cm2",
+   "C": "Peak aortic velocity 2.5 m/s",
+   "D": "Mean gradient 15 mmHg"
+  },
+  "correct": "A",
+  "explanation": "Severe AS: AVA of 1.0 cm2 or less, peak velocity 4 m/s or more, mean gradient 40 mmHg or more."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Echocardiography: TTE vs TEE, Valvular & Function Assessment",
+  "q": "A patient with hypotension, tachycardia, and muffled heart sounds has a large pericardial effusion on echo. Which finding best indicates tamponade physiology?",
+  "options": {
+   "A": "Right ventricular diastolic collapse",
+   "B": "Concentric LV hypertrophy",
+   "C": "Systolic anterior motion of the mitral valve",
+   "D": "Bileaflet mitral prolapse"
+  },
+  "correct": "A",
+  "explanation": "Chamber collapse of the RA or RV in diastole indicates elevated intrapericardial pressure. The other options reflect other conditions."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac MRI: Viability, Cardiomyopathy & Pericardium",
+  "q": "A patient with ischemic cardiomyopathy has cardiac MRI before revascularization. Which finding predicts poor functional recovery?",
+  "options": {
+   "A": "Transmural late gadolinium enhancement exceeding 50% of wall thickness",
+   "B": "Subendocardial enhancement under 25% of wall thickness",
+   "C": "Normal T2 signal in a hypokinetic segment",
+   "D": "No late gadolinium enhancement"
+  },
+  "correct": "A",
+  "explanation": "Greater LGE transmurality reflects scar and nonviable myocardium; less than 25% predicts recovery."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac MRI: Viability, Cardiomyopathy & Pericardium",
+  "q": "A 25-year-old with beta-thalassemia major on chronic transfusions is evaluated for myocardial iron overload. Which test is best?",
+  "options": {
+   "A": "Cardiac MRI T2* imaging",
+   "B": "Serum ferritin",
+   "C": "Transthoracic echocardiography ejection fraction",
+   "D": "ECG"
+  },
+  "correct": "A",
+  "explanation": "Cardiac T2* MRI directly quantifies myocardial iron. Ferritin correlates poorly with cardiac iron, and echo detects dysfunction late."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac MRI: Viability, Cardiomyopathy & Pericardium",
+  "q": "Cardiac MRI is requested to support a diagnosis of constrictive pericarditis. Which finding is most supportive?",
+  "options": {
+   "A": "Pericardial thickening above 4 mm with diastolic septal flattening",
+   "B": "Subendocardial late gadolinium enhancement in a coronary territory",
+   "C": "Midwall septal enhancement",
+   "D": "Isolated RV dilation with a normal pericardium"
+  },
+  "correct": "A",
+  "explanation": "MRI shows thickened pericardium with septal bounce on cine imaging in constriction. The other findings suggest infarct, cardiomyopathy, or RV disease."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Coronary Angiography & PCI: Drug-Eluting Stents & Restenosis",
+  "q": "A 60-year-old man with NSTEMI is treated with a drug-eluting stent. What is the recommended minimum duration of dual antiplatelet therapy?",
+  "options": {
+   "A": "12 months",
+   "B": "1 month",
+   "C": "3 weeks",
+   "D": "Lifelong DAPT"
+  },
+  "correct": "A",
+  "explanation": "After ACS treated with a stent, DAPT is recommended for at least 12 months unless bleeding risk dictates otherwise."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Coronary Angiography & PCI: Drug-Eluting Stents & Restenosis",
+  "q": "Eight months after receiving a bare-metal stent, a patient has gradually recurrent exertional angina. What is the most likely mechanism?",
+  "options": {
+   "A": "Neointimal hyperplasia from smooth muscle proliferation",
+   "B": "Acute stent thrombosis",
+   "C": "Coronary vasospasm",
+   "D": "Aortic dissection extending to the ostium"
+  },
+  "correct": "A",
+  "explanation": "In-stent restenosis typically develops over 3 to 12 months from neointimal smooth muscle proliferation. Acute thrombosis presents as sudden MI."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Coronary Angiography & PCI: Drug-Eluting Stents & Restenosis",
+  "q": "A 62-year-old man presents with an anterior STEMI 10 days after DES placement; he stopped clopidogrel on his own. What is the most likely cause?",
+  "options": {
+   "A": "Stent thrombosis",
+   "B": "Neointimal hyperplasia",
+   "C": "Stent fracture",
+   "D": "Coronary vasospasm"
+  },
+  "correct": "A",
+  "explanation": "Premature P2Y12 inhibitor discontinuation is the strongest predictor of stent thrombosis, which presents abruptly as STEMI."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "TAVR & Transcatheter Structural Interventions",
+  "q": "An 84-year-old woman with severe symptomatic aortic stenosis is considered high risk for surgery. What is the best treatment?",
+  "options": {
+   "A": "Transcatheter aortic valve replacement",
+   "B": "Balloon aortic valvuloplasty as definitive therapy",
+   "C": "Medical therapy alone",
+   "D": "Surgical valve replacement"
+  },
+  "correct": "A",
+  "explanation": "TAVR is recommended for symptomatic severe AS in patients who are high surgical risk or of advanced age."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "TAVR & Transcatheter Structural Interventions",
+  "q": "Which conduction abnormality is most common after TAVR?",
+  "options": {
+   "A": "New left bundle branch block",
+   "B": "Right bundle branch block",
+   "C": "Mobitz type I AV block with no progression",
+   "D": "Sinus arrest"
+  },
+  "correct": "A",
+  "explanation": "The conduction system lies adjacent to the aortic annulus, so new LBBB is the most common conduction abnormality; high-grade block may need pacing."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "TAVR & Transcatheter Structural Interventions",
+  "q": "A 78-year-old man has atrial fibrillation with CHA2DS2-VASc of 5 and recurrent major GI bleeding on anticoagulation. What is the best stroke prevention option?",
+  "options": {
+   "A": "Percutaneous left atrial appendage occlusion",
+   "B": "Aspirin alone with no other therapy",
+   "C": "Cardioversion alone",
+   "D": "AV node ablation"
+  },
+  "correct": "A",
+  "explanation": "LAA occlusion is an option for patients with contraindications to long-term anticoagulation."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Resynchronization Therapy & ICD",
+  "q": "A 62-year-old woman with nonischemic cardiomyopathy, EF 30%, NYHA III on optimal therapy, sinus rhythm, and LBBB with QRS 165 ms. What is the best device?",
+  "options": {
+   "A": "CRT with defibrillator",
+   "B": "Single-chamber ICD",
+   "C": "Dual-chamber pacemaker",
+   "D": "No device"
+  },
+  "correct": "A",
+  "explanation": "EF of 35% or less, LBBB with QRS 150 ms or more, sinus rhythm, and NYHA II to IV on GDMT is a class I CRT indication; EF 30% also qualifies for an ICD."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Resynchronization Therapy & ICD",
+  "q": "A 58-year-old man had an MI 3 weeks ago, has EF 28% on GDMT, and is asymptomatic. What is the best approach?",
+  "options": {
+   "A": "Repeat echocardiography at least 40 days after MI before deciding on ICD",
+   "B": "Implant ICD now",
+   "C": "Implant CRT now",
+   "D": "Start amiodarone prophylaxis"
+  },
+  "correct": "A",
+  "explanation": "Primary-prevention ICDs require at least 40 days after MI because EF may recover from stunning."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Resynchronization Therapy & ICD",
+  "q": "A 55-year-old man survived an out-of-hospital VF arrest not due to a reversible cause. EF is 40%. What is the best management?",
+  "options": {
+   "A": "Implantable cardioverter-defibrillator",
+   "B": "Amiodarone alone",
+   "C": "Beta-blocker alone",
+   "D": "Catheter ablation alone"
+  },
+  "correct": "A",
+  "explanation": "Survivors of VF or hemodynamically unstable VT without reversible cause should receive an ICD for secondary prevention."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Heart Transplantation & Mechanical Circulatory Support (LVAD)",
+  "q": "A 72-year-old man with end-stage ischemic cardiomyopathy and inotrope dependence is ineligible for transplantation. What is the best option?",
+  "options": {
+   "A": "LVAD as destination therapy",
+   "B": "Cardiac resynchronization therapy",
+   "C": "Heart transplantation",
+   "D": "LVAD as bridge to recovery only"
+  },
+  "correct": "A",
+  "explanation": "LVAD destination therapy improves survival in advanced HF patients who are not transplant candidates."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Heart Transplantation & Mechanical Circulatory Support (LVAD)",
+  "q": "A patient with an LVAD has recurrent GI bleeding from arteriovenous malformations. Which mechanism contributes?",
+  "options": {
+   "A": "Acquired von Willebrand syndrome from shear-induced loss of high-molecular-weight multimers",
+   "B": "Heparin-induced thrombocytopenia",
+   "C": "Vitamin K deficiency",
+   "D": "Hemophilia A"
+  },
+  "correct": "A",
+  "explanation": "Continuous-flow shear degrades large vWF multimers, causing bleeding from angiodysplasia."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Heart Transplantation & Mechanical Circulatory Support (LVAD)",
+  "q": "A heart transplant recipient 5 years later has declining EF without chest pain. Angiography shows diffuse concentric coronary narrowing. What is the diagnosis?",
+  "options": {
+   "A": "Cardiac allograft vasculopathy",
+   "B": "Acute cellular rejection",
+   "C": "Focal atherosclerotic CAD",
+   "D": "Coronary vasospasm"
+  },
+  "correct": "A",
+  "explanation": "Allograft vasculopathy is diffuse and concentric and often painless because the graft is denervated; it is a leading cause of late death."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Rehabilitation & Secondary Prevention",
+  "q": "A 65-year-old man post-MI on atorvastatin 80 mg has LDL-C of 82 mg/dL. What is the best next step?",
+  "options": {
+   "A": "Add ezetimibe",
+   "B": "Switch to niacin",
+   "C": "No change",
+   "D": "Stop statin and start fenofibrate"
+  },
+  "correct": "A",
+  "explanation": "Very high-risk ASCVD with LDL-C of 70 mg/dL or above on maximal statin warrants adding ezetimibe."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Rehabilitation & Secondary Prevention",
+  "q": "Which single lifestyle intervention provides the greatest mortality reduction for a smoker after MI?",
+  "options": {
+   "A": "Smoking cessation",
+   "B": "Mediterranean diet",
+   "C": "Moderate alcohol intake",
+   "D": "Weight loss of 5%"
+  },
+  "correct": "A",
+  "explanation": "Quitting smoking reduces recurrent MI and death by roughly a third, the largest effect of lifestyle measures."
+ },
+ {
+  "specialty": "Cardiology",
+  "topic": "Cardiac Rehabilitation & Secondary Prevention",
+  "q": "Which condition is an absolute contraindication to starting an exercise-based cardiac rehabilitation program?",
+  "options": {
+   "A": "Unstable angina",
+   "B": "Stable HFrEF",
+   "C": "Recent CABG",
+   "D": "Stable angina after stenting"
+  },
+  "correct": "A",
+  "explanation": "Unstable angina must be stabilized first. Stable HF, post-CABG, and stable CAD are indications for cardiac rehabilitation."
+ }
+]

@@ -1,0 +1,95 @@
+{
+"specialty": "Pediatrics",
+"topics": [
+{
+"topic": "Congenital Hypothyroidism Screening",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Galactosemia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Maple Syrup Urine Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Measles (Rubeola): Koplik Spots & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mumps: Parotitis & Orchitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rubella & Congenital Rubella Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Varicella (Chickenpox) & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pertussis (Whooping Cough): Paroxysmal Cough",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Scarlet Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Roseola Infantum (HHV-6)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fifth Disease (Erythema Infectiosum, Parvovirus B19)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hand, Foot & Mouth Disease (Coxsackievirus A16)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric HIV: Vertical Transmission & Prophylaxis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Child Abuse & Neglect: Recognition & Mandatory Reporting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sudden Infant Death Syndrome (SIDS): Risk Reduction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Failure to Thrive: Organic vs Non-organic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Obesity & Metabolic Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Enuresis (Bedwetting) & Encopresis",
+"have": 0,
+"need": 3
+}
+]
+}

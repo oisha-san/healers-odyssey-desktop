@@ -1,0 +1,805 @@
+{
+ "specialty": "Orthopedics",
+ "questions": [
+  {
+   "id": "q_4c2f9609",
+   "topics": [
+    "Avascular Necrosis (Osteonecrosis): Risk Factors, Ficat Staging"
+   ],
+   "q": "A 72-year-old woman with osteoporosis falls and cannot weight bear. X-ray shows a fracture just below the femoral head. She is otherwise medically fit. What is the most appropriate treatment?",
+   "options": {
+    "A": "Conservative management in bed",
+    "B": "Dynamic hip screw",
+    "C": "Hemiarthroplasty or total hip replacement",
+    "D": "Intramedullary nail"
+   },
+   "correct": "C",
+   "explanation": "Intracapsular neck of femur fracture in the elderly: blood supply to the femoral head is disrupted → avascular necrosis risk. Arthroplasty (hemi or total) is preferred over fixation in older patients. Dynamic hip screw is used for extracapsular (inter/subtrochanteric) fractures.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_7fa14b04",
+   "topics": [],
+   "q": "A 22-year-old male rugby player twists his knee during a tackle. He hears a 'pop' and the knee swells immediately. McMurray test is negative. Anterior draw test: 2+ with a soft endpoint. Lachman test is positive. What structure is most likely injured?",
+   "options": {
+    "A": "Medial meniscus",
+    "B": "Posterior cruciate ligament",
+    "C": "Anterior cruciate ligament",
+    "D": "Lateral collateral ligament"
+   },
+   "correct": "C",
+   "explanation": "ACL injury: acute haemarthrosis (immediate swelling after pop), positive Lachman (most sensitive, 85%) and anterior draw test with soft endpoint. McMurray tests the meniscus (positive = click/pain on rotation). ACL rupture is common in pivoting sports. MRI confirms diagnosis. Treatment: physio ± surgical reconstruction depending on activity level."
+  },
+  {
+   "id": "q_937fb206",
+   "topics": [
+    "Shoulder Dislocation: Anterior (Most Common), Reduction & Bankart Lesion"
+   ],
+   "q": "A 60-year-old woman falls on her outstretched hand. X-ray shows dorsal displacement and angulation of the distal radius with comminution. Diagnosis?",
+   "options": {
+    "A": "Scaphoid fracture",
+    "B": "Colles' fracture (extra-articular distal radius fracture with dorsal displacement)",
+    "C": "Barton's fracture",
+    "D": "Bennett's fracture"
+   },
+   "correct": "B",
+   "explanation": "Colles' fracture: most common wrist fracture, falls on outstretched hand, typical in postmenopausal women (osteoporosis). Dinner-fork deformity. Undisplaced: plaster cast. Displaced: manipulation under anaesthesia (MUA) ± surgical fixation (K-wires or ORIF).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_d23b237e",
+   "topics": [],
+   "q": "A 30-year-old man has acute knee injury after a tackle. He has an immediate haemarthrosis, positive Lachman test, and positive anterior drawer sign. Diagnosis?",
+   "options": {
+    "A": "Medial collateral ligament tear",
+    "B": "Anterior cruciate ligament (ACL) rupture",
+    "C": "Meniscal tear",
+    "D": "Posterior cruciate ligament tear"
+   },
+   "correct": "B",
+   "explanation": "ACL rupture: immediate haemarthrosis, Lachman test (most sensitive), anterior drawer, pivot shift test. MRI confirms. Treatment: physiotherapy for non-athletes; ACL reconstruction (hamstring or BPTB graft) for athletes or persistent instability. Associated medial meniscus tear (O'Donoghue terrible triad)."
+  },
+  {
+   "id": "q_a7b6ac8f",
+   "topics": [
+    "Femoral Neck Fracture: Garden Classification & Hip Arthroplasty",
+    "Fracture Healing: Stages, Complications (Non-union, Malunion, AVN)"
+   ],
+   "q": "An 80-year-old woman falls and has right hip pain, unable to weight bear. X-ray shows a displaced intracapsular (subcapital) femoral neck fracture. Best surgical management?",
+   "options": {
+    "A": "Non-surgical management with bed rest",
+    "B": "Dynamic hip screw (DHS) only",
+    "C": "Hemi-arthroplasty (uncemented or cemented based on mobility) or total hip replacement if fit and active",
+    "D": "Total knee replacement"
+   },
+   "correct": "C",
+   "explanation": "Displaced intracapsular femoral neck fracture (Garden III/IV): hemi-arthroplasty (cemented Austin-Moore or Thompson, or cemented bipolar) is gold standard — avoids AVN risk of reduction/fixation. THR for physiologically young, active patients. DHS is for extracapsular (trochanteric) fractures. Mobilise next day.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_835f224e",
+   "topics": [
+    "Shoulder Dislocation: Anterior (Most Common), Reduction & Bankart Lesion"
+   ],
+   "q": "A 45-year-old man has a painful right shoulder for 3 months, worse at night and with overhead activities. Ultrasound shows a full-thickness rotator cuff tear (supraspinatus). Diagnosis and initial management?",
+   "options": {
+    "A": "Septic arthritis — IV antibiotics",
+    "B": "Full-thickness supraspinatus tear — physiotherapy (rotator cuff strengthening + scapular stabilisation) ± subacromial corticosteroid injection",
+    "C": "Frozen shoulder — aggressive manipulation under anaesthesia",
+    "D": "ACJ disruption — figure-of-eight bandage"
+   },
+   "correct": "B",
+   "explanation": "Full-thickness rotator cuff tear: most common cause of shoulder pain in middle-age+. Initial conservative management: physiotherapy (cuff and scapular stabiliser strengthening) + subacromial injection for pain. Surgical repair (arthroscopic) for younger patients, failed conservative treatment, or acute traumatic tear.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_3459fb0c",
+   "topics": [],
+   "q": "A 12-year-old boy has knee pain and a visible lump below the tibial tuberosity, worsening with sport and kneeling. X-ray: irregularity/fragmentation of tibial tuberosity. Diagnosis?",
+   "options": {
+    "A": "Ewing sarcoma",
+    "B": "Osgood-Schlatter disease",
+    "C": "Patellar fracture",
+    "D": "Septic arthritis"
+   },
+   "correct": "B",
+   "explanation": "Osgood-Schlatter disease: traction apophysitis of the tibial tuberosity from repetitive quadriceps pull. Active adolescents during growth spurts. Treatment: activity modification, physiotherapy, ice, NSAIDs. Usually self-limiting with skeletal maturity."
+  },
+  {
+   "id": "q_bc1d560e",
+   "topics": [
+    "Lumbar Stenosis & Disc Herniation: Cauda Equina Syndrome Emergency"
+   ],
+   "q": "A 70-year-old man has sudden severe back pain radiating to both legs after lifting. MRI shows L4/5 disc herniation with central cord compression, urinary retention, saddle anaesthesia, and bilateral leg weakness. Most urgent action?",
+   "options": {
+    "A": "Conservative management with analgesia",
+    "B": "Emergency neurosurgical referral for MRI-confirmed cauda equina syndrome — urgent decompression within 24-48h",
+    "C": "Steroid injections",
+    "D": "Physiotherapy and review in 2 weeks"
+   },
+   "correct": "B",
+   "explanation": "Cauda equina syndrome (CES): bilateral leg pain/weakness + bladder/bowel dysfunction + saddle anaesthesia. SURGICAL EMERGENCY — irreversible paralysis and incontinence if not decompressed urgently. Emergency MRI (if not done) + neurosurgical referral immediately. Bladder care (catheterisation).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_e0010a39",
+   "topics": [
+    "Fracture Healing: Stages, Complications (Non-union, Malunion, AVN)"
+   ],
+   "q": "A 65-year-old woman fractures her right neck of femur (Garden III displaced intracapsular). She walks independently with one stick. What is the operation of choice?",
+   "options": {
+    "A": "Internal fixation with dynamic hip screw",
+    "B": "Cemented hemiarthroplasty (Austin Moore or Thompson) — provides immediate weight bearing; total hip replacement if patient was independently mobile pre-fracture with no cognitive impairment",
+    "C": "Total knee replacement",
+    "D": "Non-operative management"
+   },
+   "correct": "B",
+   "explanation": "Displaced intracapsular NOF fracture (Garden III/IV): high risk of AVN with fixation alone. For the elderly: hemiarthroplasty (cemented — better than uncemented for pain and function). For young, active patients: THR (NHFD recommendation: mobile, mentally competent, no significant hip OA pre-fracture → THR). Immediate weight-bearing post-cemented arthroplasty.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_b5f9cdad",
+   "topics": [],
+   "q": "A 55-year-old woman has thumb base pain and stiffness, worse with pinch grip and jar opening. X-ray shows joint space narrowing, osteophytes, and subchondral sclerosis at the first carpometacarpal (CMC) joint. Diagnosis?",
+   "options": {
+    "A": "De Quervain's tenosynovitis",
+    "B": "First CMC (trapeziometacarpal) joint osteoarthritis — most common hand OA; treat with thumb spica splint, NSAIDs, corticosteroid injection; trapeziectomy ± ligament reconstruction and tendon interposition (LRTI) for severe refractory pain",
+    "C": "Trigger thumb",
+    "D": "Carpal tunnel syndrome"
+   },
+   "correct": "B",
+   "explanation": "First CMC OA (trapeziometacarpal OA): most prevalent in postmenopausal women. Classic: pain at the base of the thumb, 'Z-deformity' of the thumb ray, painful grind test. Conservative: thumb spica splint, topical NSAIDs, corticosteroid injection. Surgical (failed conservative): trapeziectomy ± LRTI (ligament reconstruction and tendon interposition — ligament reconstruction using flexor carpi radialis). 90% patient satisfaction."
+  },
+  {
+   "id": "q_2b6de4db",
+   "topics": [],
+   "q": "A 17-year-old male sprinter has gradually worsening right anterior knee pain, particularly during running and going down stairs. He has no swelling. Examination shows tenderness over the inferior pole of the patella. Diagnosis and management?",
+   "options": {
+    "A": "Patellar fracture — immobilisation",
+    "B": "Patella tendinopathy (jumper's knee) — eccentric quadriceps strengthening exercises (load management programme), patellar tendon strapping, NSAIDs; GTN patches/ESWT for refractory cases",
+    "C": "Patellofemoral pain syndrome — VMO strengthening",
+    "D": "Osgood-Schlatter disease (older adolescent, tibial tuberosity)"
+   },
+   "correct": "B",
+   "explanation": "Patellar tendinopathy: overuse injury, common in jumping athletes. Point tenderness at inferior patellar pole. Ultrasound: tendon thickening and increased vascularity. Treatment: eccentric strengthening programme (Alfredson-type decline squat protocol) — addresses tendon load deficiency. ESWT: evidence-based for refractory cases. Return to sport: 3-6 months. Surgery: rarely needed."
+  },
+  {
+   "id": "q_9f05895f",
+   "topics": [],
+   "q": "A 40-year-old man has an acute traumatic full-thickness Achilles tendon rupture confirmed on MRI. He is healthy and physically active. Management?",
+   "options": {
+    "A": "Conservative management in all Achilles ruptures",
+    "B": "Operative repair (end-to-end tenorrhaphy) versus functional rehabilitation with early weight-bearing in an Achilles boot — equivalent re-rupture rates in RCTs; operative repair has slightly faster recovery; non-operative preferred in older/sedentary patients",
+    "C": "Cast immobilisation in equinus for 3 months",
+    "D": "Immediate return to sport"
+   },
+   "correct": "B",
+   "explanation": "Achilles tendon rupture management (NICE NG47): both operative (open or percutaneous repair) and early functional rehabilitation (functional brace with progressive loading) are acceptable. NICE recommends early functional rehabilitation for most patients. RCTs (UKSTAR trial): equivalent re-rupture rates (~3%) but surgical group had slightly faster functional recovery. Operative preferred: younger, active, high-level athletes. Thompson's test: squeeze calf — absent plantar flexion confirms rupture."
+  },
+  {
+   "id": "q_49dfbbc1",
+   "topics": [],
+   "q": "A 70-year-old man with knee OA has severe medial compartment disease (confirmed on weight-bearing X-ray) but preserved lateral and patellofemoral compartments. He is otherwise well. Surgical options?",
+   "options": {
+    "A": "Total knee replacement only",
+    "B": "Unicompartmental knee replacement (UKR) — appropriate for isolated medial compartment OA with intact ACL and preserved lateral and patellofemoral compartments; advantages: bone-preserving, faster recovery, more normal kinematics; 10-year survival ~90%",
+    "C": "High tibial osteotomy (HTO) — for younger patients with varus deformity",
+    "D": "Arthroscopic debridement"
+   },
+   "correct": "B",
+   "explanation": "UKR (unicompartmental knee replacement): for isolated medial or lateral OA with intact ACL, correctable deformity, and preserved other compartments. Advantages over TKR: bone-preserving, faster recovery, more normal kinematics, lower morbidity. Disadvantages: 10-year revision rate slightly higher than TKR (10-15% vs 5-8%). HTO: for younger, more active patients with isolated medial OA and varus deformity — delays need for arthroplasty."
+  },
+  {
+   "id": "q_c75543f5",
+   "topics": [
+    "Shoulder Dislocation: Anterior (Most Common), Reduction & Bankart Lesion"
+   ],
+   "q": "A 25-year-old rugby player has a traumatic posterior shoulder dislocation after a tackle. On examination, his shoulder is internally rotated and cannot be externally rotated. What X-ray view is essential to confirm this diagnosis?",
+   "options": {
+    "A": "AP view alone is sufficient",
+    "B": "Axillary lateral view (or Y view) — posterior dislocation can be missed on AP (lightbulb sign, bilateral symmetry), only the axillary lateral clearly shows posterior displacement of humeral head",
+    "C": "MRI only",
+    "D": "CT always required"
+   },
+   "correct": "B",
+   "explanation": "Posterior shoulder dislocation (2% of shoulder dislocations): caused by seizures, electrocution, fall with forced internal rotation. AP X-ray: 'lightbulb' (internal rotation of humeral head), vacant glenoid, rim sign. Axillary lateral view is essential — clearly shows posterior displacement. Commonly missed. Complications: reverse Bankart lesion, Hill-Sachs lesion on the anterolateral humeral head (reversed). Reduction: traction-countertraction with internal rotation then external rotation.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_db5b87d0",
+   "topics": [],
+   "q": "A 65-year-old woman has a painful, swollen, hot first metatarsophalangeal (MTP) joint. Serum urate is 620 μmol/L. Joint aspirate: negatively birefringent needle crystals. She has CKD stage 3b (eGFR 38). Which urate-lowering agent requires dose adjustment in CKD?",
+   "options": {
+    "A": "Febuxostat requires dose adjustment in CKD",
+    "B": "Allopurinol requires dose reduction based on eGFR (starting dose 50-100 mg/day with eGFR <30-60); febuxostat does NOT require dose adjustment in mild-moderate CKD and is preferred in significant renal impairment",
+    "C": "Neither requires adjustment",
+    "D": "Both are contraindicated in CKD"
+   },
+   "correct": "B",
+   "explanation": "Allopurinol in CKD: starting dose should be adjusted based on creatinine clearance (50-100 mg/day for eGFR <30 ml/min). Dose is then titrated slowly upwards while monitoring for hypersensitivity (allopurinol hypersensitivity syndrome — rare but severe, associated with HLA-B*58:01 in Asian populations). Febuxostat (xanthine oxidase inhibitor): no dose adjustment for mild-moderate CKD; preferred if allopurinol intolerance or significant renal impairment."
+  },
+  {
+   "id": "q_e0de8e31",
+   "topics": [],
+   "q": "A 50-year-old woman has shoulder pain for 6 months. Neer's and Hawkins' impingement tests are positive. MRI shows partial thickness rotator cuff tear (supraspinatus, <50% thickness). She has had physiotherapy for 3 months with no improvement. Next management step?",
+   "options": {
+    "A": "Open shoulder surgery immediately",
+    "B": "Subacromial corticosteroid injection (guided by USS or fluoroscopy) — provides short-term pain relief and facilitates physiotherapy; if still failing, consider arthroscopic subacromial decompression (acromioplasty)",
+    "C": "Total shoulder replacement",
+    "D": "Prescribe strong opioids long-term"
+   },
+   "correct": "B",
+   "explanation": "Subacromial impingement / partial RC tear: initial treatment is 3-6 months conservative (physiotherapy — RC strengthening, scapular stabilisation). If failing: subacromial corticosteroid injection (short-term pain relief, allows physiotherapy). If still failing after 2 injections: arthroscopic subacromial decompression (acromioplasty). Partial tears <50% thickness: usually managed conservatively. >50% or full thickness: consider arthroscopic repair."
+  },
+  {
+   "id": "q_161ff52c",
+   "topics": [],
+   "q": "A 35-year-old woman has bilateral knee pain, crepitus, and joint-line tenderness for 3 years. She is a runner. X-ray shows narrowing of the medial compartment bilaterally with osteophytes. She is overweight (BMI 32). Non-pharmacological first-line management?",
+   "options": {
+    "A": "Opioid analgesics and bed rest",
+    "B": "Weight loss (1 kg lost = 4 kg reduced force across knee), physiotherapy (quadriceps and hip strengthening), graduated exercise programme, appropriate footwear — NICE NG226: non-pharmacological treatment is first-line for knee OA",
+    "C": "Immediate total knee replacement",
+    "D": "Corticosteroid injection as first-line"
+   },
+   "correct": "B",
+   "explanation": "Knee OA non-pharmacological management (NICE NG226): core treatment — exercise (strengthening + aerobic, all patients regardless of severity), weight management, walking aids if needed. Topical NSAIDs (first pharmacological choice), then oral NSAIDs (with PPI). Intra-articular corticosteroid for flares. TKR: for end-stage OA with failed conservative treatment. Weight loss: 10% body weight loss reduces knee pain and improves function significantly in obese patients with knee OA."
+  },
+  {
+   "id": "q_5ecb4225",
+   "topics": [],
+   "q": "A 7-year-old boy has a 3-day history of fever and left lower leg pain. He is not weight-bearing. X-ray is normal. MRI shows bone marrow oedema in the distal tibia metaphysis with periosteal reaction. WBC 18, CRP 85. Diagnosis and management?",
+   "options": {
+    "A": "Ewing's sarcoma — chemotherapy",
+    "B": "Acute haematogenous osteomyelitis (AHO) — most common in long-bone metaphyses in children (rich blood supply, slow flow). S. aureus most common pathogen; treat with IV flucloxacillin (+ gentamicin if very unwell) transitioning to oral after clinical improvement; surgical drainage if subperiosteal abscess or failure to respond in 48h",
+    "C": "Stress fracture — rest and immobilisation",
+    "D": "Transient bone marrow oedema"
+   },
+   "correct": "B",
+   "explanation": "Paediatric AHO: haematogenous seeding to metaphysis (where terminal capillaries form loops and phagocytic activity is impaired). MRI: first-choice imaging (detects early disease, identifies subperiosteal abscess). S. aureus (50-60%), Streptococcus pyogenes, Kingella kingae (young children). Treatment: IV flucloxacillin, transition to oral when CRP falling and afebrile (DEBATE over duration: 3-4 weeks total). Surgery: subperiosteal abscess, intra-medullary pus, failure of antibiotics at 48h."
+  },
+  {
+   "id": "q_f8554ffc",
+   "topics": [
+    "Scaphoid Fracture: AVN Risk & Immobilization vs Surgery",
+    "Fracture Healing: Stages, Complications (Non-union, Malunion, AVN)"
+   ],
+   "q": "A 25-year-old female gymnast has left wrist pain and swelling after a fall on an outstretched hand. X-ray is reported as normal. On examination, there is marked tenderness in the anatomical snuffbox. Management?",
+   "options": {
+    "A": "No further investigation needed — normal X-ray rules out fracture",
+    "B": "Scaphoid fracture — clinical diagnosis when anatomical snuffbox tenderness is present even with normal X-ray; immobilise in scaphoid plaster or thumb spica and arrange MRI (most sensitive) or CT at 48-72h to confirm or exclude; treat as scaphoid fracture until proven otherwise",
+    "C": "Discard and manage as soft tissue injury",
+    "D": "Repeat plain X-ray in 2 weeks only"
+   },
+   "correct": "B",
+   "explanation": "Scaphoid fracture: most common carpal bone fracture. X-ray: normal in up to 20% initially (fracture line becomes visible after 2 weeks as resorption occurs). Anatomical snuffbox tenderness = treat as scaphoid fracture. MRI: gold standard, immediately diagnostic, detects all fractures. CT: excellent for surgery planning. Management: undisplaced waist fractures → cast ± screw fixation. Proximal pole fractures → internal fixation (high AVN risk from blood supply entering distal pole).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_4ef22ada",
+   "topics": [
+    "Tibial Plateau Fracture: Schatzker Classification",
+    "Compartment Syndrome: Pressure Thresholds & Emergency Fasciotomy"
+   ],
+   "q": "A 55-year-old man has a tibial plateau fracture (Schatzker VI — bicondylar with metaphyseal-diaphyseal dissociation) after a road traffic accident. The leg is swollen and tense. Pulses are present but he has pain on passive stretch of the toes. Diagnosis and most urgent action?",
+   "options": {
+    "A": "Immediate ORIF of the plateau fracture",
+    "B": "Acute compartment syndrome — emergency fasciotomy of all 4 leg compartments (anterior, lateral, superficial posterior, deep posterior) before fracture fixation; compartment pressure measurement if in doubt (>30 mmHg or within 30 mmHg of diastolic = fasciotomy)",
+    "C": "CT scan before any intervention",
+    "D": "Elevation and observation"
+   },
+   "correct": "B",
+   "explanation": "Compartment syndrome: after tibial plateau fractures (especially high-energy bicondylar fractures), the tight fascial compartments of the leg accumulate blood/oedema → increased compartment pressure → ischaemia. Classic signs: pain out of proportion, pain with passive stretch (most sensitive early sign), paraesthesia, pallor, pulselessness (late). Emergency: immediate 4-compartment fasciotomy. Do NOT delay for imaging. Fracture ORIF is performed after fasciotomy (48-72h when swelling decreases).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_c6c6c91e",
+   "topics": [
+    "Fracture Classification: AO/OTA System & Open Fracture Gustilo Grade"
+   ],
+   "q": "A 30-year-old man has an open tibial shaft fracture after a motorcycle crash. The wound is 6 cm long with extensive soft tissue damage and a segmental fracture pattern, but adequate soft tissue coverage remains and there is no vascular injury. What is the Gustilo-Anderson grade?",
+   "options": {
+    "A": "Type II",
+    "B": "Type I",
+    "C": "Type IIIA",
+    "D": "Type IIIB"
+   },
+   "correct": "C",
+   "explanation": "Gustilo type III includes high-energy injuries, segmental fractures, or extensive soft tissue damage; IIIA still has adequate soft tissue coverage. IIIB requires flap coverage because of periosteal stripping, and IIIC has arterial injury requiring repair."
+  },
+  {
+   "id": "q_95a91c85",
+   "topics": [
+    "Intertrochanteric & Subtrochanteric Fractures: IM Nail vs Plate"
+   ],
+   "q": "A 78-year-old woman falls and has a reverse-obliquity intertrochanteric fracture, with the fracture line running from proximal medial to distal lateral. Which fixation is preferred?",
+   "options": {
+    "A": "Sliding hip screw (dynamic hip screw)",
+    "B": "Cannulated screws",
+    "C": "Cephalomedullary intramedullary nail",
+    "D": "Hemiarthroplasty"
+   },
+   "correct": "C",
+   "explanation": "Reverse-obliquity and subtrochanteric fractures are unstable because a sliding hip screw would allow medialization of the shaft; a cephalomedullary nail is preferred. Cannulated screws are for undisplaced femoral neck fractures, and hemiarthroplasty for displaced femoral neck fractures."
+  },
+  {
+   "id": "q_cbcaa0fb",
+   "topics": [
+    "Distal Radius Fracture: Colles', Smith's & Barton's"
+   ],
+   "q": "A 25-year-old man falls on an outstretched dorsiflexed wrist. Radiographs show a distal radius fracture with volar displacement of the fracture fragment along with the carpus. Which fracture is this?",
+   "options": {
+    "A": "Smith fracture",
+    "B": "Chauffeur fracture",
+    "C": "Colles fracture",
+    "D": "Volar Barton fracture"
+   },
+   "correct": "D",
+   "explanation": "Volar Barton fracture is an intra-articular shear fracture of the volar rim with the carpus displaced volarly with the fragment, and it usually needs plate fixation. Colles has dorsal angulation of an extra-articular fracture, and Smith has volar angulation of an extra-articular fracture."
+  },
+  {
+   "id": "q_e15d9bab",
+   "topics": [
+    "Clavicle & Proximal Humerus Fractures"
+   ],
+   "q": "A 70-year-old woman falls onto her shoulder and has a surgical neck humerus fracture. Which structure is most at risk of injury?",
+   "options": {
+    "A": "Radial nerve",
+    "B": "Musculocutaneous nerve",
+    "C": "Suprascapular nerve",
+    "D": "Axillary nerve"
+   },
+   "correct": "D",
+   "explanation": "The axillary nerve wraps around the surgical neck of the humerus, so deltoid weakness and lateral shoulder sensory loss can occur. The radial nerve is injured in mid-shaft fractures, which involve the spiral groove."
+  },
+  {
+   "id": "q_0bcbe93f",
+   "topics": [
+    "Pilon & Ankle Fractures: Weber Classification"
+   ],
+   "q": "A 35-year-old woman has a fibular fracture at the level of the syndesmosis, oblique from anteroinferior to posterosuperior, with a widened medial clear space. Which Weber type is this?",
+   "options": {
+    "A": "Weber C",
+    "B": "Weber A",
+    "C": "Weber B",
+    "D": "Weber D"
+   },
+   "correct": "C",
+   "explanation": "Weber B is a fibular fracture at the level of the syndesmosis; syndesmotic injury may be present and it is often unstable if the medial structures are disrupted. Weber A is below the syndesmosis and Weber C is above it with syndesmotic disruption."
+  },
+  {
+   "id": "q_a360e642",
+   "topics": [
+    "Vertebral Compression Fractures: Osteoporotic vs Malignant"
+   ],
+   "q": "A 72-year-old man with prostate cancer has progressive back pain at night. MRI shows a T9 vertebral compression fracture with convex posterior cortex bulging and pedicle involvement with an epidural soft tissue mass. Which feature best suggests malignancy over osteoporotic fracture?",
+   "options": {
+    "A": "Pedicle involvement with epidural mass",
+    "B": "Anterior wedge deformity",
+    "C": "Multiple lower thoracic levels with fatty marrow preserved",
+    "D": "Fluid sign alone"
+   },
+   "correct": "A",
+   "explanation": "Pedicle or posterior element involvement, convex posterior cortex, and an epidural or paraspinal soft tissue mass point to a malignant fracture. Osteoporotic fractures show anterior wedging and preserved fatty marrow."
+  },
+  {
+   "id": "q_949944b1",
+   "topics": [
+    "Traumatic Spinal Injury: ASIA Impairment Scale & Stabilization"
+   ],
+   "q": "A 24-year-old man dives into shallow water. He has no motor function below C6 but has preserved sensation in the sacral segments and the S4-S5 dermatome. How is this classified by the ASIA scale?",
+   "options": {
+    "A": "ASIA C",
+    "B": "ASIA A",
+    "C": "ASIA B",
+    "D": "ASIA E"
+   },
+   "correct": "C",
+   "explanation": "ASIA B is sensory incomplete: sensory but not motor function is preserved below the neurologic level, including the sacral segments S4-S5. ASIA A has no sacral sparing, and ASIA E is normal."
+  },
+  {
+   "id": "q_fa7d20b3",
+   "topics": [
+    "Hip Dislocation: Posterior (Dashboard Injury) & Reduction Technique"
+   ],
+   "q": "A 28-year-old man is a restrained front passenger in a head-on collision. His right leg is shortened, flexed, adducted and internally rotated. What is the most appropriate next step?",
+   "options": {
+    "A": "Skeletal traction for 2 weeks",
+    "B": "Total hip arthroplasty",
+    "C": "Delay reduction until CT is obtained electively",
+    "D": "Closed reduction under sedation as soon as possible, within 6 hours"
+   },
+   "correct": "D",
+   "explanation": "Posterior hip dislocation is an orthopedic emergency; urgent closed reduction (ideally within 6 hours) lowers the risk of avascular necrosis. Post-reduction CT is obtained to look for fragments, but reduction should not be delayed for it."
+  },
+  {
+   "id": "q_b4986879",
+   "topics": [
+    "Knee Dislocation: Vascular & Nerve Injury Screening"
+   ],
+   "q": "A 22-year-old man has a spontaneously reduced knee dislocation after a football injury. The knee is grossly unstable, and the foot is warm with palpable pulses. ABI is 0.8. What is the next best step?",
+   "options": {
+    "A": "MRI only",
+    "B": "CT angiography",
+    "C": "Observation without further vascular testing",
+    "D": "Discharge with a brace"
+   },
+   "correct": "B",
+   "explanation": "Knee dislocations carry a high risk of popliteal artery injury, and an ABI below 0.9 requires CT angiography. Palpable pulses do not exclude an intimal tear."
+  },
+  {
+   "id": "q_045ae2ae",
+   "topics": [
+    "Acromioclavicular Joint Injury: Rockwood Classification"
+   ],
+   "q": "A 19-year-old hockey player falls onto the point of his shoulder. Examination shows the distal clavicle displaced posteriorly into the trapezius, and it is button-holed. Which Rockwood type is this?",
+   "options": {
+    "A": "Type VI",
+    "B": "Type III",
+    "C": "Type IV",
+    "D": "Type II"
+   },
+   "correct": "C",
+   "explanation": "Rockwood type IV is posterior displacement of the clavicle into or through the trapezius and generally needs surgery. Type III has superior displacement with coracoclavicular disruption, and type VI is inferior displacement."
+  },
+  {
+   "id": "q_cb49293c",
+   "topics": [
+    "Rotator Cuff Tears: Supraspinatus, MRI & Surgical Repair Indications"
+   ],
+   "q": "A 28-year-old laborer falls onto his shoulder and now cannot abduct his arm. MRI shows a full-thickness acute supraspinatus tear. What is the most appropriate management?",
+   "options": {
+    "A": "Early surgical repair",
+    "B": "Corticosteroid injection only",
+    "C": "Reassurance only",
+    "D": "Immobilization for 6 months"
+   },
+   "correct": "A",
+   "explanation": "Acute traumatic full-thickness tears in young active patients with functional loss should be repaired early. Degenerative tears in older patients are generally managed with physical therapy first."
+  },
+  {
+   "id": "q_ad7bf7ee",
+   "topics": [
+    "Frozen Shoulder (Adhesive Capsulitis): Stages & Physical Therapy"
+   ],
+   "q": "A 52-year-old woman with diabetes has had 8 months of shoulder stiffness, with severe loss of both active and passive external rotation, but pain has improved. Radiographs are normal. Which stage is she in?",
+   "options": {
+    "A": "Acute inflammatory stage",
+    "B": "Frozen stage",
+    "C": "Thawing stage",
+    "D": "Freezing stage"
+   },
+   "correct": "B",
+   "explanation": "The frozen stage (stage 2) has marked stiffness with less pain, and the first-line treatment is stretching and physical therapy. The freezing stage is characterized by pain, and the thawing stage by gradual recovery of motion."
+  },
+  {
+   "id": "q_5101c2a4",
+   "topics": [
+    "SLAP Tear & Biceps Tendon Pathology"
+   ],
+   "q": "A 24-year-old baseball pitcher has deep shoulder pain during the late cocking phase of throwing. O'Brien test is positive, with pain on resisted forward flexion with the thumb down that is relieved with palm up. What is the most likely diagnosis?",
+   "options": {
+    "A": "Subacromial bursitis",
+    "B": "Acromioclavicular arthritis",
+    "C": "Anterior shoulder dislocation",
+    "D": "SLAP tear"
+   },
+   "correct": "D",
+   "explanation": "A positive O'Brien test suggests a superior labrum anterior-to-posterior (SLAP) tear. Pain at the top of the shoulder rather than deep would suggest AC joint pathology."
+  },
+  {
+   "id": "q_844e4480",
+   "topics": [
+    "ACL Tear: Lachman Test, Pivot Shift & Reconstruction"
+   ],
+   "q": "A 20-year-old soccer player feels a pop when he plants and twists his knee, and the knee swells within 2 hours. Which finding is the most sensitive test for ACL tear?",
+   "options": {
+    "A": "Lachman test",
+    "B": "Posterior drawer test",
+    "C": "McMurray test",
+    "D": "Valgus stress test at 30 degrees"
+   },
+   "correct": "A",
+   "explanation": "The Lachman test, with anterior tibial translation at 20-30 degrees of flexion, is the most sensitive test for ACL rupture. Rapid hemarthrosis after a pop is typical."
+  },
+  {
+   "id": "q_575a7765",
+   "topics": [
+    "PCL, MCL & LCL Injuries"
+   ],
+   "q": "A 26-year-old man falls onto the proximal anterior tibia with his knee flexed (dashboard-type injury). The tibia sags posteriorly at 90 degrees of flexion. Which ligament is injured?",
+   "options": {
+    "A": "Lateral collateral ligament",
+    "B": "Medial collateral ligament",
+    "C": "Posterior cruciate ligament",
+    "D": "Anterior cruciate ligament"
+   },
+   "correct": "C",
+   "explanation": "A posterior sag sign and positive posterior drawer after a posteriorly directed force on the flexed tibia indicate PCL injury. ACL injury would show anterior translation."
+  },
+  {
+   "id": "q_d68210a4",
+   "topics": [
+    "Meniscal Tears: McMurray Test, Types & Partial Meniscectomy vs Repair"
+   ],
+   "q": "A 22-year-old athlete has a longitudinal tear of the medial meniscus in the peripheral red-red zone. Which treatment is preferred?",
+   "options": {
+    "A": "Meniscal repair",
+    "B": "Observation only",
+    "C": "Partial meniscectomy",
+    "D": "Total meniscectomy"
+   },
+   "correct": "A",
+   "explanation": "Peripheral tears in the vascular red-red zone have the best healing potential and should be repaired to preserve meniscal function. Total meniscectomy accelerates osteoarthritis."
+  },
+  {
+   "id": "q_a644c712",
+   "topics": [
+    "Patellar Dislocation & Patellofemoral Pain Syndrome"
+   ],
+   "q": "A 16-year-old girl has a first-time lateral patellar dislocation that has been reduced. Radiographs show no fracture or loose body. What is the best initial management?",
+   "options": {
+    "A": "Prolonged cast for 3 months",
+    "B": "Immediate MPFL reconstruction",
+    "C": "Short immobilization then physical therapy with quadriceps strengthening",
+    "D": "Total patellectomy"
+   },
+   "correct": "C",
+   "explanation": "First-time uncomplicated patellar dislocations are treated nonoperatively with brief protection and rehabilitation. Surgery is reserved for osteochondral fragments or recurrent instability."
+  },
+  {
+   "id": "q_9f14155f",
+   "topics": [
+    "Osteoarthritis: THA & TKA Indications & Complications"
+   ],
+   "q": "A 68-year-old man had total hip arthroplasty 5 days ago and now has acute calf swelling and pain. Which prophylaxis best reduces this complication?",
+   "options": {
+    "A": "Compression stockings alone",
+    "B": "Pharmacologic anticoagulation and early mobilization",
+    "C": "No prophylaxis",
+    "D": "Aspirin only"
+   },
+   "correct": "B",
+   "explanation": "Deep venous thrombosis is a major complication after THA, and pharmacologic prophylaxis (such as LMWH or a DOAC) plus early mobilization is recommended. Stockings alone are inadequate in this high-risk group."
+  },
+  {
+   "id": "q_29aaf5f8",
+   "topics": [
+    "Osteomyelitis: Cierny-Mader Classification & Debridement"
+   ],
+   "q": "A 55-year-old diabetic man has chronic tibial osteomyelitis with both cortical and medullary infection, with circumferential involvement and unstable bone. Which Cierny-Mader anatomic type is this?",
+   "options": {
+    "A": "Type II superficial",
+    "B": "Type IV diffuse",
+    "C": "Type III localized",
+    "D": "Type I medullary"
+   },
+   "correct": "B",
+   "explanation": "Type IV (diffuse) osteomyelitis involves the full thickness of bone with instability, requiring radical debridement and stabilization. Type I is medullary, type II superficial, and type III localized."
+  },
+  {
+   "id": "q_e710c182",
+   "topics": [
+    "Septic Arthritis: Kocher Criteria & Emergent Washout"
+   ],
+   "q": "A 4-year-old boy has fever, refuses to bear weight, and has an ESR of 50 mm/h and WBC 8,000 per microliter. Which Kocher criteria are met?",
+   "options": {
+    "A": "None",
+    "B": "Only elevated WBC",
+    "C": "Non-weight bearing, fever, ESR above 40",
+    "D": "Only fever"
+   },
+   "correct": "C",
+   "explanation": "Kocher criteria are fever above 38.5, non-weight bearing, ESR above 40, and WBC above 12,000; this child meets three. A high predicted probability warrants joint aspiration and emergent washout."
+  },
+  {
+   "id": "q_cb88da5e",
+   "topics": [
+    "Rheumatoid Arthritis: Surgical Complications & Joint Reconstruction"
+   ],
+   "q": "A 55-year-old woman with long-standing rheumatoid arthritis needs elective surgery. Before general anesthesia with intubation, which imaging is most important?",
+   "options": {
+    "A": "Knee MRI",
+    "B": "Chest CT",
+    "C": "Cervical spine flexion-extension films",
+    "D": "Wrist radiographs"
+   },
+   "correct": "C",
+   "explanation": "Rheumatoid arthritis can cause atlantoaxial instability, so cervical spine assessment is needed before intubation to prevent spinal cord injury."
+  },
+  {
+   "id": "q_394c6e9c",
+   "topics": [
+    "Pediatric Fractures: Salter-Harris Classification & Physeal Injuries"
+   ],
+   "q": "A 10-year-old boy has a distal radius fracture that runs through the physis and exits through the metaphysis, producing a triangular metaphyseal fragment. Which Salter-Harris type is this?",
+   "options": {
+    "A": "Type I",
+    "B": "Type IV",
+    "C": "Type III",
+    "D": "Type II"
+   },
+   "correct": "D",
+   "explanation": "Salter-Harris II is a fracture through the physis and metaphysis and is the most common type. Type III goes through the physis and epiphysis, and type IV through all three."
+  },
+  {
+   "id": "q_95ac344c",
+   "topics": [
+    "Scoliosis: Cobb Angle, Bracing vs Surgical Fusion"
+   ],
+   "q": "A 12-year-old skeletally immature girl (Risser 1) has adolescent idiopathic scoliosis with a Cobb angle of 30 degrees. What is the most appropriate management?",
+   "options": {
+    "A": "Posterior spinal fusion",
+    "B": "Physical therapy alone",
+    "C": "Observation only",
+    "D": "Bracing"
+   },
+   "correct": "D",
+   "explanation": "Bracing is indicated for curves of about 25-40 degrees in skeletally immature patients to prevent progression. Fusion is generally indicated for curves above 45-50 degrees."
+  },
+  {
+   "id": "q_4f31d0e6",
+   "topics": [
+    "Spondylolysis & Spondylolisthesis: Meyerding Grade"
+   ],
+   "q": "A 14-year-old gymnast has low back pain worse with extension, and radiographs show L5 slipped forward on S1 by 30% of the vertebral body width. What is the Meyerding grade?",
+   "options": {
+    "A": "Grade IV",
+    "B": "Grade I",
+    "C": "Grade III",
+    "D": "Grade II"
+   },
+   "correct": "D",
+   "explanation": "Meyerding grades are I 0-25%, II 25-50%, III 50-75%, and IV 75-100% slippage. 30% is grade II."
+  },
+  {
+   "id": "q_a89c2605",
+   "topics": [
+    "Cervical Spondylosis & Myelopathy: Surgical Indications"
+   ],
+   "q": "A 65-year-old man has gait imbalance, clumsy hands, hyperreflexia and a positive Hoffmann sign. MRI shows multilevel cord compression with T2 signal change. What is the best management?",
+   "options": {
+    "A": "Epidural steroid injections",
+    "B": "Surgical decompression",
+    "C": "Observation until pain develops",
+    "D": "Long-term cervical collar"
+   },
+   "correct": "B",
+   "explanation": "Progressive cervical spondylotic myelopathy with signs of cord compression and T2 signal change warrants surgical decompression. Nonoperative care does not reverse cord compression."
+  },
+  {
+   "id": "q_9eb347d7",
+   "topics": [
+    "Tennis Elbow (Lateral Epicondylitis) & Golfer's Elbow"
+   ],
+   "q": "A 45-year-old carpenter has lateral elbow pain that is reproduced by resisted wrist extension with the elbow extended. Which tendon is most commonly involved?",
+   "options": {
+    "A": "Extensor carpi radialis brevis",
+    "B": "Flexor carpi radialis",
+    "C": "Biceps tendon",
+    "D": "Pronator teres"
+   },
+   "correct": "A",
+   "explanation": "Lateral epicondylitis most commonly involves the ECRB origin. Golfer's elbow involves the flexor-pronator origin at the medial epicondyle."
+  },
+  {
+   "id": "q_427ccd1d",
+   "topics": [
+    "de Quervain Tenosynovitis: Finkelstein Test & Steroid Injection"
+   ],
+   "q": "A 32-year-old new mother has radial-sided wrist pain, and Finkelstein test is positive. Which tendons are involved?",
+   "options": {
+    "A": "Extensor pollicis longus and extensor indicis",
+    "B": "Abductor pollicis longus and extensor pollicis brevis",
+    "C": "Flexor pollicis longus and flexor carpi radialis",
+    "D": "Extensor carpi ulnaris only"
+   },
+   "correct": "B",
+   "explanation": "de Quervain tenosynovitis involves the first dorsal compartment containing the APL and EPB. Treatment includes thumb spica splint, NSAIDs, and corticosteroid injection."
+  },
+  {
+   "id": "q_d3e055f9",
+   "topics": [
+    "Dupuytren's Contracture: Collagenase Injection vs Fasciectomy"
+   ],
+   "q": "A 60-year-old man of Northern European descent has a palpable cord and a 40-degree fixed metacarpophalangeal flexion contracture of the ring finger that interferes with function. Which treatment is appropriate?",
+   "options": {
+    "A": "Collagenase Clostridium histolyticum injection or fasciectomy",
+    "B": "Splinting alone",
+    "C": "Tendon transfer",
+    "D": "Carpal tunnel release"
+   },
+   "correct": "A",
+   "explanation": "Dupuytren contracture with MCP contracture of 30 degrees or more with functional impact is treated by collagenase injection, needle aponeurotomy, or fasciectomy. Splinting alone does not correct the cord."
+  },
+  {
+   "id": "q_d30bf609",
+   "topics": [
+    "Bone Tumors: Osteosarcoma, Giant Cell Tumor, Enchondroma, Metastases"
+   ],
+   "q": "A 15-year-old boy has knee pain and a distal femoral metaphyseal lesion with a sunburst pattern and Codman triangle on radiograph. What is the most likely diagnosis?",
+   "options": {
+    "A": "Ewing sarcoma",
+    "B": "Osteosarcoma",
+    "C": "Giant cell tumor",
+    "D": "Enchondroma"
+   },
+   "correct": "B",
+   "explanation": "Osteosarcoma is the most common primary malignant bone tumor in adolescents, typically in the distal femoral metaphysis with a sunburst pattern and Codman triangle. Giant cell tumor occurs in the epiphysis of skeletally mature patients."
+  },
+  {
+   "id": "q_9af04206",
+   "topics": [
+    "Soft Tissue Sarcomas: MRI Staging & Wide Excision"
+   ],
+   "q": "A 55-year-old man has an enlarging, painless 8 cm deep thigh mass. What is the best next step in evaluation?",
+   "options": {
+    "A": "MRI of the thigh, followed by biopsy planned by the surgical team",
+    "B": "Ultrasound only and observe",
+    "C": "Fine-needle aspiration without imaging",
+    "D": "Immediate excision in the clinic"
+   },
+   "correct": "A",
+   "explanation": "A deep, growing mass larger than 5 cm should be imaged with MRI before a biopsy that is planned along the line of future incision. Unplanned excision can contaminate tissue planes."
+  },
+  {
+   "id": "q_6b4fe9b7",
+   "topics": [
+    "Paget's Disease of Bone: Mosaic Pattern & Bisphosphonates"
+   ],
+   "q": "A 70-year-old man has bone pain, an increasing hat size and hearing loss. Alkaline phosphatase is markedly elevated with normal calcium and normal GGT. What is the best treatment?",
+   "options": {
+    "A": "Teriparatide",
+    "B": "Estrogen replacement",
+    "C": "Calcium supplementation alone",
+    "D": "Zoledronic acid"
+   },
+   "correct": "D",
+   "explanation": "Symptomatic Paget disease is treated with bisphosphonates such as zoledronic acid, which suppress osteoclast-driven turnover. Teriparatide is anabolic and not used."
+  },
+  {
+   "id": "q_92d852bc",
+   "topics": [
+    "Stress Fractures: Navicular, Tibial Shaft & Femoral Neck"
+   ],
+   "q": "A 22-year-old sprinter has vague dorsal midfoot pain and tenderness over the navicular 'N spot.' Radiographs are normal. What is the most appropriate management?",
+   "options": {
+    "A": "Elastic wrap only",
+    "B": "Corticosteroid injection",
+    "C": "Return to sprinting as tolerated",
+    "D": "Non-weight-bearing cast immobilization after MRI or CT confirmation"
+   },
+   "correct": "D",
+   "explanation": "Navicular stress fractures are high risk for nonunion because of watershed blood supply, and are treated with strict non-weight-bearing immobilization. Normal radiographs do not exclude the diagnosis."
+  },
+  {
+   "id": "q_6e9a1149",
+   "topics": [
+    "Periprosthetic Joint Infection: Synovial WBC Criteria & Two-Stage Revision"
+   ],
+   "q": "A 66-year-old man with a chronic knee prosthesis infection of 8 months has a draining sinus. Which is the preferred surgical treatment?",
+   "options": {
+    "A": "Debridement and implant retention (DAIR)",
+    "B": "Oral antibiotics alone",
+    "C": "Two-stage exchange arthroplasty",
+    "D": "Arthrodesis for all patients"
+   },
+   "correct": "C",
+   "explanation": "Chronic periprosthetic infection with a sinus tract usually requires implant removal, antibiotic spacer, and delayed reimplantation (two-stage exchange). DAIR is reserved for early postoperative or acute hematogenous infection."
+  },
+  {
+   "id": "q_0028687f",
+   "topics": [
+    "Amputation Levels & Prosthetic Rehabilitation"
+   ],
+   "q": "A 60-year-old man with peripheral arterial disease needs a below-knee amputation. What is the most important advantage of preserving the knee joint compared with an above-knee amputation?",
+   "options": {
+    "A": "Lower energy expenditure during gait",
+    "B": "Higher chance of phantom pain",
+    "C": "Fewer prosthetic fitting options",
+    "D": "Poorer functional outcome"
+   },
+   "correct": "A",
+   "explanation": "Preserving the knee lowers the energy cost of ambulation and improves prosthetic function. Energy expenditure rises as amputation level moves more proximal."
+  }
+ ]
+}

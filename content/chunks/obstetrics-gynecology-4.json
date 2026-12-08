@@ -1,0 +1,80 @@
+{
+"specialty": "Obstetrics & Gynecology",
+"topics": [
+{
+"topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, Herpes, HPV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cervical Cancer Screening: Pap Smear, HPV Testing & Colposcopy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cervical Dysplasia (CIN): Bethesda Classification & LEEP",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cervical Cancer: FIGO Staging & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Endometrial Cancer: Type I & II, Diagnosis & Management",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Ovarian Cancer: BRCA Mutations, CA-125 & Debulking Surgery",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vulvar Cancer & Lichen Sclerosus",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Vaginal Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Infertility: Female & Male Factors, IVF Indications",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Menopause: Symptoms, HRT Risks & Benefits",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pelvic Organ Prolapse: Cystocele, Rectocele & Uterovaginal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinary Incontinence: Stress vs Urge & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Contraception: Combined OCP, Progestin-Only, IUD, Implant & Sterilization",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Emergency Contraception: Levonorgestrel & Cu-IUD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Female Sexual Dysfunction",
+"have": 0,
+"need": 3
+}
+]
+}

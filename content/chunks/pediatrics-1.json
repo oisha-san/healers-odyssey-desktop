@@ -1,0 +1,105 @@
+{
+"specialty": "Pediatrics",
+"topics": [
+{
+"topic": "Newborn Assessment & APGAR Scoring",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neonatal Resuscitation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Well-Child Visits: Schedule, Growth Charts & Developmental Milestones",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Vaccination Schedule (EPI)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neonatal Jaundice: Physiologic vs Pathologic, Phototherapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neonatal Sepsis: Early-Onset vs Late-Onset",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neonatal Respiratory Distress Syndrome (NRDS) & Surfactant Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Transient Tachypnea of the Newborn (TTN)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Meconium Aspiration Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Necrotizing Enterocolitis (NEC)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Patent Ductus Arteriosus (PDA)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Retinopathy of Prematurity (ROP)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intraventricular Hemorrhage in Premature Infants",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoxic-Ischemic Encephalopathy (HIE)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Congenital Heart Disease: ASD, VSD, TOF, TGA, PDA",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coarctation of the Aorta",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoplastic Left Heart Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bronchiolitis: RSV & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Croup (Laryngotracheobronchitis): Stridor & Dexamethasone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epiglottitis: H. influenzae & Airway Emergency",
+"have": 0,
+"need": 3
+}
+]
+}

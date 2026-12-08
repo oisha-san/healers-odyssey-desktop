@@ -1,0 +1,100 @@
+{
+"specialty": "Gastroenterology",
+"topics": [
+{
+"topic": "Small Intestinal Bacterial Overgrowth (SIBO): Breath Test & Rifaximin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lactose Intolerance & Fructose Malabsorption",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Short Bowel Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Upper GI Bleeding: Rockford & Glasgow-Blatchford Scores",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Variceal Hemorrhage: Terlipressin, Octreotide & TIPS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lower GI Bleeding: Diverticular, Angiodysplasia & AVM",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obscure GI Bleeding: Capsule Endoscopy & DBE",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colorectal Cancer: Lynch Syndrome, FAP, Staging & Surgical Resection",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Colorectal Polyps: Adenoma-Carcinoma Sequence & Serrated Pathway",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colon Cancer Screening: Colonoscopy, FIT & Cologuard",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diverticulosis & Diverticulitis: Complicated vs Uncomplicated",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Mesenteric Ischemia: Embolus, Thrombosis & NOMI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ischemic Colitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastrointestinal Infections: C. diff, Salmonella, Shigella, Campylobacter",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridium difficile: CDI Severity Classification & Fidaxomicin/FMT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Pancreatitis: Etiology, Severity (Revised Atlanta) & Nutrition",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Pancreatitis: TIGAR-O Classification, Pain & Pancreatic Enzyme Replacement",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pancreatic Cystic Lesions: IPMN, MCN & Serous Cystadenoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Liver Failure: Etiology, King's College Criteria & Transplant",
+"have": 0,
+"need": 3
+}
+]
+}

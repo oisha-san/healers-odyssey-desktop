@@ -1,0 +1,2147 @@
+{
+ "specialty": "Nephrology",
+ "questions": [
+  {
+   "id": "q_9c1f9d5b",
+   "topics": [
+    "Lupus Nephritis: ISN/RPS Class I–VI & Hydroxychloroquine"
+   ],
+   "q": "A 45-year-old woman with lupus presents with haematuria, proteinuria of 4 g/day, and creatinine of 2.8 mg/dL. Renal biopsy shows diffuse proliferative changes with subendothelial deposits on EM and 'wire-loop' lesions. What is the Class of lupus nephritis and treatment?",
+   "options": {
+    "A": "Class II — hydroxychloroquine only",
+    "B": "Class III — pulse steroids only",
+    "C": "Class IV — cyclophosphamide or mycophenolate + steroids",
+    "D": "Class V — angiotensin blockade only"
+   },
+   "correct": "C",
+   "explanation": "Class IV (diffuse proliferative): most common severe class. Subendothelial deposits, wire-loop lesions, creatinine elevation. Induction: high-dose steroids + cyclophosphamide or mycophenolate mofetil. Maintenance: MMF or azathioprine. Without treatment, rapid progression to ESRD.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_775cb86b",
+   "topics": [],
+   "q": "A 70-year-old man with CKD stage 4 has serum K 6.2 mEq/L. ECG shows peaked T waves and widening QRS. What is the first intervention?",
+   "options": {
+    "A": "Sodium polystyrene sulfonate",
+    "B": "Haemodialysis",
+    "C": "IV calcium gluconate",
+    "D": "IV insulin + dextrose"
+   },
+   "correct": "C",
+   "explanation": "Hyperkalaemia with ECG changes = life-threatening. First step: IV calcium gluconate to STABILISE the myocardial membrane (does not lower K+, effect in minutes). Then lower K: insulin + dextrose (shifts K into cells), salbutamol, kayexalate, or dialysis for refractory cases."
+  },
+  {
+   "id": "q_676074cd",
+   "topics": [
+    "Diabetic Nephropathy: Microalbuminuria, GFR Decline & SGLT2 Inhibitors"
+   ],
+   "q": "A 60-year-old with CKD4 (eGFR 22) has K 5.8 and pH 7.30, bicarbonate 18 on ABG. Cause of his acidosis?",
+   "options": {
+    "A": "Lactic acidosis",
+    "B": "Type 4 RTA from hyporeninism",
+    "C": "Metabolic alkalosis with respiratory compensation",
+    "D": "Respiratory acidosis"
+   },
+   "correct": "B",
+   "explanation": "CKD + hyperkalemia + normal anion gap metabolic acidosis = Type 4 RTA (hyperkalemic distal RTA). Caused by hyporeninism-hypoaldosteronism (common in diabetic nephropathy). Reduced aldosterone → impaired H+ and K+ secretion. Treatment: dietary K restriction, loop diuretics, fludrocortisone, correct acidosis with bicarb.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_11ff3455",
+   "topics": [
+    "Nephrotic Syndrome: Edema, Hypoalbuminemia, Proteinuria & Hyperlipidemia",
+    "Minimal Change Disease: Steroid Response & Relapse"
+   ],
+   "q": "A 35-year-old woman has nephrotic syndrome: proteinuria 7g/day, albumin 18 g/L. Renal biopsy: foot process effacement on EM, no immune deposits on IF. Diagnosis?",
+   "options": {
+    "A": "IgA nephropathy",
+    "B": "Minimal change disease",
+    "C": "Membranous nephropathy",
+    "D": "FSGS"
+   },
+   "correct": "B",
+   "explanation": "Minimal change disease: normal light microscopy, no immune deposits on IF, diffuse foot process effacement on EM. First-line: prednisolone 1 mg/kg/day × 4-8 weeks. 90%+ remission rate. Relapsing: cyclophosphamide or ciclosporin.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a2ec4dab",
+   "topics": [],
+   "q": "A 60-year-old man develops oliguria and rising creatinine on day 3 of gentamicin. Urine shows granular casts and epithelial cells. Diagnosis?",
+   "options": {
+    "A": "Pre-renal AKI",
+    "B": "Acute tubular necrosis from aminoglycoside nephrotoxicity",
+    "C": "Contrast nephropathy",
+    "D": "Allergic interstitial nephritis"
+   },
+   "correct": "B",
+   "explanation": "Aminoglycoside nephrotoxicity: concentrates in proximal tubular cells → necrosis. Classic: non-oliguric or oliguric AKI days 5-10. Urine: RTE cells, granular casts. FENa >2%. Monitor trough levels (target <2 mg/L)."
+  },
+  {
+   "id": "q_3256a3d4",
+   "topics": [
+    "IgA Nephropathy: Macroscopic Hematuria after URI & Oxford Classification"
+   ],
+   "q": "A 25-year-old man has recurrent macroscopic haematuria during URTIs (synpharyngitic). Biopsy: mesangial IgA deposits. Diagnosis?",
+   "options": {
+    "A": "Post-streptococcal GN (2-3 weeks after URTI)",
+    "B": "IgA nephropathy (Berger's disease — haematuria DURING URTI)",
+    "C": "Alport syndrome",
+    "D": "Thin basement membrane disease"
+   },
+   "correct": "B",
+   "explanation": "IgA nephropathy: most common primary GN worldwide. Synpharyngitic haematuria (during URTI, not 2-3 weeks later like post-strep GN). Mesangial IgA on IF. 30-40% progress to ESRD. Treatment: RAS blockade, SGLT2i, sparsentan for proteinuria >1g/day.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_981fdb4d",
+   "topics": [],
+   "q": "A 45-year-old man with CKD stage 5 asks about RRT options. Which has the best long-term outcomes?",
+   "options": {
+    "A": "HD is always superior to PD",
+    "B": "Pre-emptive renal transplant (before dialysis initiation) has the best outcomes",
+    "C": "PD is contraindicated with hypertension",
+    "D": "Start dialysis only at eGFR 5"
+   },
+   "correct": "B",
+   "explanation": "Pre-emptive transplant has the best outcomes — avoids dialysis-related complications. Living donor transplant: ~90% graft survival at 10 years. RRT timing: based on symptoms (uraemia, fluid overload, hyperkalaemia), not a fixed eGFR."
+  },
+  {
+   "id": "q_8b16233b",
+   "topics": [
+    "Lupus Nephritis: ISN/RPS Class I–VI & Hydroxychloroquine"
+   ],
+   "q": "A 55-year-old woman with lupus nephritis class IV has creatinine 180 and proteinuria 4g/day. Recommended induction treatment?",
+   "options": {
+    "A": "Hydroxychloroquine alone",
+    "B": "High-dose prednisolone + MMF or cyclophosphamide (Euro-Lupus regimen)",
+    "C": "Azathioprine alone",
+    "D": "Plasmapheresis"
+   },
+   "correct": "B",
+   "explanation": "LN class III/IV: IV methylprednisolone pulses + steroids + MMF or low-dose IV cyclophosphamide (Euro-Lupus). Maintenance: MMF or azathioprine + hydroxychloroquine for all LN. Belimumab or voclosporin can be added for higher-risk patients.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_74063e6e",
+   "topics": [],
+   "q": "A 70-year-old man with CKD 4 is on ACEi + ARB + diuretic. Why is this combination dangerous?",
+   "options": {
+    "A": "Causes hypoglycaemia",
+    "B": "'Triple whammy': ACEi + ARB + diuretic dramatically reduce GFR, especially in dehydration or sepsis",
+    "C": "Causes hypertension",
+    "D": "No significant risk"
+   },
+   "correct": "B",
+   "explanation": "Triple whammy: ACEi (dilates efferent arteriole) + ARB (same) + diuretic (reduces circulating volume) → dramatic GFR fall. Particularly dangerous in dehydration, sepsis, or pre-existing CKD. Dual RAAS blockade also increases hyperkalaemia risk."
+  },
+  {
+   "id": "q_fea7fa0e",
+   "topics": [],
+   "q": "A 60-year-old man has CKD stage 3b (eGFR 38) and haemoglobin 92 g/L. Iron studies: ferritin 380 μg/L, TSAT 28%. His anaemia is attributed to CKD. What causes anaemia in CKD and what is the treatment principle?",
+   "options": {
+    "A": "Iron deficiency alone — oral iron only",
+    "B": "Reduced erythropoietin (EPO) production from damaged renal tubular cells → normocytic normochromic anaemia. Treatment: erythropoiesis-stimulating agent (ESA) + ensure adequate iron; SGLT2i may improve anaemia independently",
+    "C": "Haemolysis — stop all medications",
+    "D": "B12 deficiency — replace B12"
+   },
+   "correct": "B",
+   "explanation": "CKD anaemia: primarily EPO deficiency (cortical interstitial cells normally produce EPO in response to hypoxia). Also: reduced RBC survival, iron deficiency, hepcidin-mediated iron restriction (functional iron deficiency), uraemic toxins inhibiting erythropoiesis. Treatment: ESA (darbepoetin, erythropoietin) targeting Hb 100-120 g/L — ensure TSAT ≥20% and ferritin ≥200 before starting. Novel: HIF-PHI (hypoxia-inducible factor prolyl hydroxylase inhibitors — roxadustat, daprodustat) stimulate endogenous EPO."
+  },
+  {
+   "id": "q_64c99696",
+   "topics": [],
+   "q": "A 45-year-old man develops acute kidney injury (AKI stage 3) after cardiac surgery. He is oliguric (50 mL/h). Urine sodium is 55 mmol/L, urine osmolality 290 mosm/kg, creatinine rising 200 μmol/L/day. FENa is 3.5%. Diagnosis?",
+   "options": {
+    "A": "Pre-renal AKI from hypovolaemia — IV fluid challenge",
+    "B": "Acute tubular necrosis (ATN) — supportive, avoid nephrotoxins, optimise haemodynamics",
+    "C": "Urinary tract obstruction — catheterise",
+    "D": "Contrast nephropathy — N-acetylcysteine"
+   },
+   "correct": "B",
+   "explanation": "ATN diagnosis: FENa >2% (tubular dysfunction, cannot reabsorb sodium), urine osmolality close to plasma (<450 mosm/kg), granular/muddy brown casts, urine sodium >40 mmol/L. Management: KDIGO AKI guidelines — optimise haemodynamics, avoid nephrotoxins (NSAIDs, aminoglycosides, contrast), treat underlying cause, early RRT if indicated (refractory hyperkalaemia, acidosis, fluid overload, uraemic symptoms). Pre-renal AKI: FENa <1%, concentrated urine, responds to fluids."
+  },
+  {
+   "id": "q_c524343e",
+   "topics": [
+    "IgA Nephropathy: Macroscopic Hematuria after URI & Oxford Classification"
+   ],
+   "q": "A 30-year-old woman has episodes of macroscopic haematuria during URTIs. Renal biopsy: mesangial IgA deposits + C3 on IF, mesangial hypercellularity on LM. Creatinine 120 (baseline 80), proteinuria 1.8g/24h. OXALOFORD score. Which finding on biopsy most strongly predicts progression to ESRD?",
+   "options": {
+    "A": "Mesangial hypercellularity alone",
+    "B": "Crescents (C1/C2 score — >25% of glomeruli with cellular/fibrocellular crescents) in Oxford classification (MEST-C)",
+    "C": "Mild mesangial IgA deposits",
+    "D": "Tubular atrophy <25%"
+   },
+   "correct": "B",
+   "explanation": "IgA nephropathy Oxford classification (MEST-C): Mesangial hypercellularity (M0/M1), Endocapillary hypercellularity (E0/E1), Segmental sclerosis (S0/S1), Tubular atrophy/interstitial fibrosis (T0-T2), Crescents (C0-C2). Independent predictors of progression: T (tubular atrophy) > S (segmental sclerosis) > C (crescents). Crescents >25% (C2) indicate aggressive disease requiring immunosuppression (prednisolone + cyclophosphamide or mycophenolate). Supportive: RAS blockade + SGLT2i to target proteinuria <0.5g/day.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_c5140170",
+   "topics": [],
+   "q": "A 40-year-old man develops AKI (creatinine rises from 90 to 380 μmol/L) after starting ramipril for hypertension 2 weeks ago. His blood pressure was previously difficult to control. Renal USS shows a small right kidney. Renal Doppler reveals >3.5 m/s peak systolic velocity in the right renal artery. Diagnosis?",
+   "options": {
+    "A": "ACE inhibitor nephrotoxicity — switch to calcium channel blocker",
+    "B": "Bilateral renal artery stenosis (or stenosis to a solitary functioning kidney) — ACE inhibitors precipitate AKI by dilating the efferent arteriole and reducing GFR in kidneys dependent on angiotensin II for perfusion; stop ACE inhibitor, investigate with MRA or CTA renal arteries",
+    "C": "IgA nephropathy",
+    "D": "Hypertensive nephrosclerosis"
+   },
+   "correct": "B",
+   "explanation": "Renal artery stenosis (RAS) + ACE inhibitor: bilateral RAS or unilateral RAS to a solitary kidney — the stenosed kidney(s) depend on angiotensin II-mediated efferent arteriole constriction to maintain GFR. ACE inhibitor blocks this → GFR falls precipitously → AKI. Stop ACE inhibitor immediately. Investigate: MRA (first-line), CT renal angiogram, or Doppler USS. Treat: angioplasty ± stenting if significant stenosis and clinical consequences."
+  },
+  {
+   "id": "q_759817ae",
+   "topics": [],
+   "q": "A 70-year-old man has CKD stage 4 and is found to have haemoglobin 84 g/L. Iron stores are adequate (ferritin 380, TSAT 32%). He is started on darbepoetin alfa. What is the haemoglobin target and what complication must be avoided?",
+   "options": {
+    "A": "Target Hb 140-160 g/L (normal range)",
+    "B": "Target Hb 100-120 g/L in CKD; avoid Hb >130 — CREATE and CHOIR trials showed increased cardiovascular events with higher Hb targets; also monitor BP (EPO increases haemoglobin → increased blood viscosity → hypertension, risk of polycythaemia, seizures if too rapid rise)",
+    "C": "No specific target — titrate until symptoms resolve",
+    "D": "Hb 80-90 g/L is the optimal target"
+   },
+   "correct": "B",
+   "explanation": "ESA therapy targets in CKD (KDIGO 2012): target Hb 100-120 g/L (general) — individualize for quality of life. Hb >130 g/L: avoid (CREATE, CHOIR, TREAT trials: higher targets → increased stroke, hypertension, access thrombosis, mortality). ESA resistance: check iron, inflammation, infection, aluminium toxicity, hyperparathyroidism, pure red cell aplasia (anti-EPO antibodies). Monitor BP throughout ESA therapy."
+  },
+  {
+   "id": "q_223b1008",
+   "topics": [
+    "Diabetic Nephropathy: Microalbuminuria, GFR Decline & SGLT2 Inhibitors"
+   ],
+   "q": "A 55-year-old diabetic man has microalbuminuria (ACR 45 mg/mmol) progressing to macroalbuminuria (ACR 180 mg/mmol) over 3 years. His eGFR is now 55 and declining. Blood pressure is 142/88. He is on metformin and gliclazide. Which combination of agents has the strongest evidence for renoprotection in diabetic nephropathy?",
+   "options": {
+    "A": "Calcium channel blocker alone",
+    "B": "ACE inhibitor (or ARB) + SGLT2 inhibitor (empagliflozin/dapagliflozin) — RENAAL, IDNT trials for ARBs; CREDENCE, DAPA-CKD trials for SGLT2 inhibitors in diabetic and non-diabetic CKD — both independently reduce progression of CKD and ESKD",
+    "C": "Loop diuretic alone",
+    "D": "Beta-blocker alone"
+   },
+   "correct": "B",
+   "explanation": "Diabetic nephropathy renoprotection: ACEi/ARB (reduces intraglomerular pressure + angiotensin II-mediated fibrosis) + SGLT2 inhibitor (reduces hyperfiltration via tubuloglomerular feedback, reduces proteinuria, anti-fibrotic and anti-inflammatory effects). CREDENCE: canagliflozin reduced ESKD by 30% in CKD with T2DM. DAPA-CKD: dapagliflozin reduced CKD progression in both diabetic and non-diabetic CKD. Finerenone (non-steroidal MRA): FIDELIO-DKD trial — additional cardiorenal protection.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_763abaf6",
+   "topics": [],
+   "q": "A 55-year-old diabetic woman has CKD stage 3b (eGFR 38). Her serum potassium is 5.8 mmol/L on two occasions. She is on ramipril 10 mg and spironolactone 25 mg. She has no ECG changes. Management?",
+   "options": {
+    "A": "Continue current medications unchanged",
+    "B": "Hyperkalaemia in CKD: review and reduce potassium-raising medications (consider stopping or reducing spironolactone or ramipril — weigh cardiorenal benefit vs hyperkalaemia risk); dietary potassium restriction; potassium binders (patiromer or sodium zirconium cyclosilicate — ZS-9) if K+ >5.5 despite medication review and dietary restriction",
+    "C": "Start fludrocortisone",
+    "D": "Only treat if K+ >6.5"
+   },
+   "correct": "B",
+   "explanation": "Hyperkalaemia management in CKD (KDIGO 2022): address all contributors — RAAS inhibitors, MRAs, NSAIDs, potassium-rich diet. If RAAS inhibitors are providing meaningful cardiorenal protection, novel potassium binders (patiromer, ZS-9) allow RAAS continuation despite hyperkalaemia. Patiromer (DIAMOND trial) and ZS-9 (HARMONIZE trial): allow continuation of optimum heart failure/CKD therapy. Dietary K+ restriction: avoid high-potassium foods (bananas, oranges, potatoes, tomatoes)."
+  },
+  {
+   "id": "q_de46f6f3",
+   "topics": [],
+   "q": "A 40-year-old man has cola-coloured urine, mild haematuria, and flank pain 24 hours after vigorous marathon running. Urine dipstick: blood +++, protein +. Microscopy: no red cell casts. Serum CK is 18,000 U/L. Creatinine is 140 (baseline 90). Diagnosis and treatment?",
+   "options": {
+    "A": "Glomerulonephritis — renal biopsy",
+    "B": "Rhabdomyolysis-induced AKI (myoglobinuria) — muscle breakdown releases myoglobin → tubular obstruction + direct tubular toxicity. Treatment: aggressive IV fluid replacement (target urine output 200-300 mL/h until myoglobinuria clears), urinary alkalinisation with IV sodium bicarbonate if CK >5000 (controversial but may prevent myoglobin precipitation)",
+    "C": "Haematuria from urological source — cystoscopy",
+    "D": "Exercise-induced proteinuria — reassure"
+   },
+   "correct": "B",
+   "explanation": "Rhabdomyolysis: CK >1000 U/L, myoglobinuria (dipstick blood without RBCs on microscopy — myoglobin cross-reacts with dipstick). Risk of AKI at CK >5000 U/L. Treatment: IV crystalloids aggressively (goal urine output 200-300 mL/h). Monitor: electrolytes (hyperkalaemia, hyperphosphataemia, hypocalcaemia), CK, renal function. Bicarbonate alkalinisation: prevents myoglobin precipitation in acidic urine (controversial). RRT if AKI severe."
+  },
+  {
+   "id": "q_8b5570bc",
+   "topics": [],
+   "q": "A 65-year-old man has CKD stage 3a and is found to have serum phosphate of 1.98 mmol/L (elevated), calcium 2.25 (low-normal), and PTH 110 pg/mL (elevated). He has no symptoms. What does this indicate and first-line management?",
+   "options": {
+    "A": "Primary hyperparathyroidism — parathyroidectomy",
+    "B": "CKD-mineral bone disorder (CKD-MBD) — secondary hyperparathyroidism from phosphate retention and low calcitriol; first-line: dietary phosphate restriction and calcium carbonate or sevelamer as phosphate binders; add active vitamin D (alfacalcidol) if PTH remains elevated despite phosphate control",
+    "C": "No treatment needed in asymptomatic patients",
+    "D": "Calcium supplements only"
+   },
+   "correct": "B",
+   "explanation": "CKD-MBD begins from CKD stage 3: FGF-23 rises (phosphate retention) → reduces 1α-hydroxylase → low calcitriol → low Ca2+ → stimulates PTH. Treatment: dietary phosphate restriction (<800 mg/day), phosphate binders (calcium carbonate — cheap but risk of hypercalcaemia with high doses; sevelamer — non-calcium, protects vessels). Active vitamin D (alfacalcidol/calcitriol): suppresses PTH, improves mineral metabolism."
+  },
+  {
+   "id": "q_5bae2c30",
+   "topics": [],
+   "q": "A 28-year-old pregnant woman at 34 weeks has platelet count 42 × 10⁹/L, creatinine 180 μmol/L, LDH 850 U/L, haemolysis on film (schistocytes), and severe hypertension (175/112). She has no HELLP criteria previously. Diagnosis and immediate management?",
+   "options": {
+    "A": "ITP — IVIG and monitor",
+    "B": "HELLP syndrome (severe variant of pre-eclampsia) — IV MgSO4, antihypertensives (IV labetalol or hydralazine), corticosteroids (betamethasone 12 mg IM × 2 doses for fetal lung maturity), urgent multi-disciplinary delivery planning at 34 weeks",
+    "C": "TTP — plasma exchange",
+    "D": "Acute fatty liver of pregnancy — liver biopsy"
+   },
+   "correct": "B",
+   "explanation": "HELLP at 34 weeks: delivery is the definitive treatment. Maternal risk: hepatic rupture, DIC, abruption. Fetal risk: IUGR, prematurity. Corticosteroids (betamethasone) improve fetal lung maturity if <34 weeks and delivery can be safely deferred 24-48h. Platelet threshold for delivery: <50 × 10⁹/L for caesarean section (platelet transfusion before). Regional anaesthesia: safe if platelets >80-100 × 10⁹/L. Postpartum: HELLP may worsen in first 24-48h after delivery before improving."
+  },
+  {
+   "id": "q_29122f34",
+   "topics": [],
+   "q": "A 50-year-old man has haematuria and a 4 cm right renal mass on CT. He also has a family history of renal cancer. Genetic testing confirms a MET proto-oncogene mutation. Diagnosis?",
+   "options": {
+    "A": "Clear cell RCC associated with VHL",
+    "B": "Type 1 papillary RCC (PRCC type 1) associated with hereditary papillary renal carcinoma (HPRC) syndrome — germline MET gain-of-function mutations; autosomal dominant; multiple bilateral papillary RCC; treatment: active surveillance for small tumours, nephron-sparing surgery when tumours grow to 3 cm threshold",
+    "C": "Chromophobe RCC — Birt-Hogg-Dubé syndrome",
+    "D": "Collecting duct carcinoma"
+   },
+   "correct": "B",
+   "explanation": "Hereditary papillary renal carcinoma (HPRC): germline MET mutations (chromosome 7q31) → bilateral, multifocal type 1 papillary RCC. Treatment: watch-and-wait until largest tumour reaches 3 cm threshold for nephron-sparing surgery (excise largest tumour, leave smaller ones). MET inhibitors (cabozantinib, crizotinib) are being studied. All patients with papillary RCC should be offered germline genetic testing if bilateral, multifocal, young age, or family history."
+  },
+  {
+   "id": "q_a9791a39",
+   "topics": [
+    "GFR Calculation: CKD-EPI & MDRD Formulas"
+   ],
+   "q": "A laboratory updates its eGFR reporting from the 2009 to the 2021 CKD-EPI creatinine equation. Which change was made?",
+   "options": {
+    "A": "Removal of the race coefficient",
+    "B": "Addition of 24-hour urine creatinine as a variable",
+    "C": "Replacement of serum creatinine with BUN",
+    "D": "Addition of body weight as a variable"
+   },
+   "correct": "A",
+   "explanation": "The 2021 CKD-EPI creatinine equation uses serum creatinine, age, and sex only and no longer includes a race coefficient. It does not use weight; body weight is a Cockcroft-Gault variable."
+  },
+  {
+   "id": "q_7527cd45",
+   "topics": [
+    "GFR Calculation: CKD-EPI & MDRD Formulas"
+   ],
+   "q": "A 24-year-old muscular bodybuilder who takes creatine supplements has serum creatinine 1.4 mg/dL and creatinine-based eGFR 58 mL/min/1.73 m2. Urinalysis is normal and there is no albuminuria. Which is the best next step to confirm kidney function?",
+   "options": {
+    "A": "Renal biopsy",
+    "B": "Repeat creatinine-based eGFR using the MDRD equation",
+    "C": "Measure serum cystatin C and calculate eGFR",
+    "D": "Start an ACE inhibitor"
+   },
+   "correct": "C",
+   "explanation": "Creatinine-based eGFR is unreliable with high muscle mass or creatine intake; cystatin C is independent of muscle mass and is used to confirm eGFR. MDRD also relies on creatinine and would be equally misleading."
+  },
+  {
+   "id": "q_625703a7",
+   "topics": [
+    "GFR Calculation: CKD-EPI & MDRD Formulas"
+   ],
+   "q": "Which variable is used in the Cockcroft-Gault equation for estimating renal function but is NOT part of the CKD-EPI creatinine equation?",
+   "options": {
+    "A": "Age",
+    "B": "Serum creatinine",
+    "C": "Sex",
+    "D": "Body weight"
+   },
+   "correct": "D",
+   "explanation": "Cockcroft-Gault uses age, weight, sex, and serum creatinine, giving creatinine clearance in mL/min. CKD-EPI uses creatinine, age, and sex and is normalized to body surface area."
+  },
+  {
+   "id": "q_63778c2c",
+   "topics": [
+    "Urinalysis Interpretation: Casts, Protein, Hematuria & Microscopy"
+   ],
+   "q": "A 22-year-old man has dark urine and hypertension 2 weeks after a sore throat. Urine microscopy shows dysmorphic RBCs and red cell casts. These casts most strongly indicate bleeding from which site?",
+   "options": {
+    "A": "The bladder",
+    "B": "The glomerulus",
+    "C": "The renal pelvis",
+    "D": "The urethra"
+   },
+   "correct": "B",
+   "explanation": "RBC casts form when red cells pass through damaged glomerular capillaries and are molded in the tubule; they are diagnostic of glomerulonephritis. Lower urinary tract bleeding produces non-dysmorphic RBCs without casts."
+  },
+  {
+   "id": "q_4034c867",
+   "topics": [
+    "Urinalysis Interpretation: Casts, Protein, Hematuria & Microscopy"
+   ],
+   "q": "A 35-year-old woman has periorbital edema. Urinalysis shows 4+ protein, and microscopy reveals oval fat bodies with Maltese cross appearance under polarized light plus fatty casts. Which condition is most likely?",
+   "options": {
+    "A": "Acute pyelonephritis",
+    "B": "Acute tubular necrosis",
+    "C": "Nephrotic syndrome",
+    "D": "Prerenal azotemia"
+   },
+   "correct": "C",
+   "explanation": "Oval fat bodies and fatty casts reflect heavy lipiduria and are typical of nephrotic-range proteinuria. Pyelonephritis shows WBC casts, and ATN shows muddy brown granular casts."
+  },
+  {
+   "id": "q_e76defba",
+   "topics": [
+    "Urinalysis Interpretation: Casts, Protein, Hematuria & Microscopy"
+   ],
+   "q": "A 62-year-old man with anemia and back pain has 3+ protein on sulfosalicylic acid testing but a negative urine dipstick for protein. What is the most likely explanation?",
+   "options": {
+    "A": "Urinary excretion of free light chains",
+    "B": "Gross hematuria",
+    "C": "Myoglobinuria",
+    "D": "Heavy albuminuria"
+   },
+   "correct": "A",
+   "explanation": "The dipstick detects mainly albumin, whereas sulfosalicylic acid precipitates all proteins including Bence Jones light chains. This pattern suggests multiple myeloma."
+  },
+  {
+   "id": "q_d6634684",
+   "topics": [
+    "AKI: KDIGO Classification & Pre-renal, Intrinsic, Post-renal"
+   ],
+   "q": "A 70-year-old man has a baseline creatinine of 0.9 mg/dL. After septic shock his creatinine is 2.8 mg/dL. According to KDIGO criteria, what is the AKI stage?",
+   "options": {
+    "A": "Stage 3",
+    "B": "Stage 1",
+    "C": "No AKI by KDIGO criteria",
+    "D": "Stage 2"
+   },
+   "correct": "A",
+   "explanation": "A creatinine rise to 3.0 times baseline or more defines KDIGO stage 3 (2.8 is 3.1 times 0.9), as does creatinine 4.0 mg/dL or more or initiation of renal replacement therapy. Stage 2 is 2.0 to 2.9 times baseline."
+  },
+  {
+   "id": "q_b591d4a8",
+   "topics": [
+    "AKI: KDIGO Classification & Pre-renal, Intrinsic, Post-renal"
+   ],
+   "q": "A 45-year-old woman with 3 days of vomiting and diarrhea has BP 90/55 mmHg, dry mucous membranes, and creatinine 2.4 mg/dL (baseline 0.8). Which urine findings are most likely?",
+   "options": {
+    "A": "Urine osmolality near 300 mOsm/kg with FeNa above 2%",
+    "B": "FeNa above 2% with muddy brown casts",
+    "C": "Urine sodium below 20 mEq/L, FeNa below 1%, and bland sediment",
+    "D": "RBC casts with dysmorphic RBCs"
+   },
+   "correct": "C",
+   "explanation": "Prerenal AKI from volume depletion causes avid sodium and water retention, giving low urinary sodium, FeNa below 1%, concentrated urine, and bland sediment. Muddy brown casts and FeNa above 2% indicate ATN."
+  },
+  {
+   "id": "q_814a024a",
+   "topics": [
+    "AKI: KDIGO Classification & Pre-renal, Intrinsic, Post-renal"
+   ],
+   "q": "A 74-year-old man with benign prostatic hyperplasia has had no urine output for 12 hours with lower abdominal discomfort. Creatinine is 3.1 mg/dL (baseline 1.0). Bedside ultrasound shows a markedly distended bladder. What is the best next step?",
+   "options": {
+    "A": "Administer a 2 L normal saline bolus",
+    "B": "Start hemodialysis",
+    "C": "Perform renal biopsy",
+    "D": "Place a urinary catheter"
+   },
+   "correct": "D",
+   "explanation": "This is postrenal AKI from bladder outlet obstruction, and bladder decompression via catheter is the immediate treatment. A fluid bolus will not relieve obstruction, and dialysis is not indicated at this point."
+  },
+  {
+   "id": "q_d856287a",
+   "topics": [
+    "AKI: ATN Pathophysiology, Muddy Brown Casts & Recovery"
+   ],
+   "q": "A 66-year-old man develops oliguria and creatinine rise from 1.0 to 3.4 mg/dL after a prolonged hypotensive episode during aortic surgery. Creatinine does not improve with IV fluids. Urine shows muddy brown granular casts and FeNa of 3%. What is the most likely diagnosis?",
+   "options": {
+    "A": "Postrenal obstruction",
+    "B": "Acute interstitial nephritis",
+    "C": "Acute tubular necrosis",
+    "D": "Prerenal azotemia"
+   },
+   "correct": "C",
+   "explanation": "Ischemic ATN follows prolonged hypoperfusion and is characterized by muddy brown granular casts of sloughed tubular cells, FeNa above 2%, and failure to respond to volume. Prerenal azotemia would reverse with fluids and have FeNa below 1%."
+  },
+  {
+   "id": "q_05b05779",
+   "topics": [
+    "AKI: ATN Pathophysiology, Muddy Brown Casts & Recovery"
+   ],
+   "q": "Which nephron segments are most susceptible to ischemic acute tubular necrosis?",
+   "options": {
+    "A": "Glomerular capillary tuft and podocytes",
+    "B": "Cortical collecting duct and papilla",
+    "C": "Proximal tubule (S3 segment) and medullary thick ascending limb",
+    "D": "Distal convoluted tubule and macula densa"
+   },
+   "correct": "C",
+   "explanation": "These segments have high metabolic demand for active transport and operate in a relatively hypoxic medullary environment, so they are injured first by ischemia. The glomerulus is not the primary site in ATN."
+  },
+  {
+   "id": "q_c4575601",
+   "topics": [
+    "AKI: ATN Pathophysiology, Muddy Brown Casts & Recovery"
+   ],
+   "q": "A patient recovering from ATN enters a polyuric phase with urine output of 4 L/day. Which complication is most likely if fluids are not replaced?",
+   "options": {
+    "A": "Hypernatremia from sodium retention",
+    "B": "Hyperkalemia with volume overload",
+    "C": "Metabolic alkalosis with hypocalcemia only",
+    "D": "Hypovolemia with hypokalemia and hypomagnesemia"
+   },
+   "correct": "D",
+   "explanation": "During recovery, regenerating tubules cannot yet reabsorb sodium, water, and electrolytes normally, so large urinary losses cause volume depletion and hypokalemia or hypomagnesemia. Hyperkalemia is typical of the oliguric phase."
+  },
+  {
+   "id": "q_671df51f",
+   "topics": [
+    "AKI: Contrast-Induced Nephropathy Prevention"
+   ],
+   "q": "A 68-year-old man with CKD stage 3 (eGFR 40) will undergo contrast CT with IV contrast. Which is the best measure to reduce the risk of contrast-induced nephropathy?",
+   "options": {
+    "A": "Furosemide to induce forced diuresis",
+    "B": "Intravenous isotonic saline volume expansion",
+    "C": "Mannitol infusion",
+    "D": "Prophylactic hemodialysis after the scan"
+   },
+   "correct": "B",
+   "explanation": "Isotonic volume expansion is the best-supported preventive measure, along with minimizing contrast volume and holding nephrotoxins. Forced diuresis and prophylactic dialysis do not prevent injury and may worsen it."
+  },
+  {
+   "id": "q_3130415f",
+   "topics": [
+    "AKI: Contrast-Induced Nephropathy Prevention"
+   ],
+   "q": "A 64-year-old diabetic man undergoes coronary angiography. Which describes the typical course of contrast-induced nephropathy?",
+   "options": {
+    "A": "Creatinine rises at 3 weeks with eosinophiluria and rash",
+    "B": "Creatinine peaks at 6 hours and normalizes within 12 hours",
+    "C": "Creatinine rises within 24-48 hours, peaks at 3-5 days, and returns toward baseline within 7-10 days",
+    "D": "Creatinine rises only after 4-6 weeks and is permanent"
+   },
+   "correct": "C",
+   "explanation": "Contrast nephropathy is a form of ATN that typically follows this time course and usually resolves. Delayed rash and eosinophiluria suggest interstitial nephritis."
+  },
+  {
+   "id": "q_2add154d",
+   "topics": [
+    "AKI: Contrast-Induced Nephropathy Prevention"
+   ],
+   "q": "Which mechanism best explains contrast-induced nephropathy?",
+   "options": {
+    "A": "Allergic T-cell mediated interstitial inflammation",
+    "B": "Intratubular crystal obstruction by uric acid",
+    "C": "Immune complex deposition in the glomerular basement membrane",
+    "D": "Renal medullary vasoconstriction with direct tubular cell toxicity"
+   },
+   "correct": "D",
+   "explanation": "Contrast causes medullary ischemia through vasoconstriction plus direct oxidative injury to tubular epithelium, producing ATN. It is not an immune-complex or hypersensitivity process."
+  },
+  {
+   "id": "q_5f07a7ac",
+   "topics": [
+    "CKD: KDIGO Staging (GFR & Albuminuria), Complications & Management"
+   ],
+   "q": "A 62-year-old man with type 2 diabetes has eGFR 38 mL/min/1.73 m2 and urine albumin-to-creatinine ratio 450 mg/g, persistent for over 3 months. What is his KDIGO CKD category?",
+   "options": {
+    "A": "G4 A2",
+    "B": "G3b A3",
+    "C": "G3b A2",
+    "D": "G3a A2"
+   },
+   "correct": "B",
+   "explanation": "eGFR 30-44 is G3b, and albuminuria above 300 mg/g is A3. G3a is eGFR 45-59 and A2 is 30-300 mg/g."
+  },
+  {
+   "id": "q_5831b3ec",
+   "topics": [
+    "CKD: KDIGO Staging (GFR & Albuminuria), Complications & Management"
+   ],
+   "q": "A 58-year-old woman with CKD has eGFR 22 mL/min/1.73 m2 and hemoglobin 9.2 g/dL with normocytic indices. Ferritin is 60 ng/mL and transferrin saturation is 12%. What is the best next step?",
+   "options": {
+    "A": "Start an erythropoiesis-stimulating agent alone",
+    "B": "Bone marrow biopsy",
+    "C": "Iron supplementation",
+    "D": "Red blood cell transfusion"
+   },
+   "correct": "C",
+   "explanation": "Iron deficiency must be corrected before or alongside ESA therapy, as ESAs are less effective without adequate iron stores. Transfusion is avoided in CKD unless necessary, as it risks sensitization."
+  },
+  {
+   "id": "q_422c3ca4",
+   "topics": [
+    "CKD: KDIGO Staging (GFR & Albuminuria), Complications & Management"
+   ],
+   "q": "A 55-year-old man with CKD stage 4 has serum bicarbonate 17 mEq/L, normal potassium, and no volume overload. What is the most appropriate treatment?",
+   "options": {
+    "A": "Calcium acetate",
+    "B": "Oral sodium bicarbonate",
+    "C": "Sodium polystyrene sulfonate",
+    "D": "Intravenous 0.9% saline infusion"
+   },
+   "correct": "B",
+   "explanation": "KDIGO suggests oral alkali when serum bicarbonate falls below 22 mEq/L to slow CKD progression and protect bone. Calcium acetate is a phosphate binder, not an alkali therapy."
+  },
+  {
+   "id": "q_10c73061",
+   "topics": [
+    "CKD-MBD: Calcium, Phosphorus, PTH Dysregulation & Renal Osteodystrophy"
+   ],
+   "q": "A 60-year-old man with eGFR 32 has Ca 8.2 mg/dL, phosphate 5.6 mg/dL, and elevated PTH. Which mechanism best explains his PTH elevation?",
+   "options": {
+    "A": "Autonomous parathyroid adenoma causing hypercalcemia",
+    "B": "Excess renal 1-alpha hydroxylase activity",
+    "C": "Increased intestinal calcium absorption",
+    "D": "Phosphate retention and decreased calcitriol synthesis leading to hypocalcemia"
+   },
+   "correct": "D",
+   "explanation": "In CKD, reduced phosphate excretion and loss of renal 1-alpha hydroxylase lower calcitriol and calcium, stimulating secondary hyperparathyroidism. A primary adenoma would cause hypercalcemia."
+  },
+  {
+   "id": "q_acdde90d",
+   "topics": [
+    "CKD-MBD: Calcium, Phosphorus, PTH Dysregulation & Renal Osteodystrophy"
+   ],
+   "q": "A 50-year-old long-term hemodialysis patient has bone pain. Radiographs show subperiosteal resorption of the phalanges and a salt-and-pepper skull; PTH is markedly elevated. What is the diagnosis?",
+   "options": {
+    "A": "Osteopetrosis",
+    "B": "Osteomalacia",
+    "C": "Osteitis fibrosa cystica",
+    "D": "Adynamic bone disease"
+   },
+   "correct": "C",
+   "explanation": "High PTH drives increased osteoclastic resorption with fibrosis, giving osteitis fibrosa cystica, the high-turnover renal osteodystrophy. Adynamic bone disease has low PTH and low turnover."
+  },
+  {
+   "id": "q_b7e45d7f",
+   "topics": [
+    "CKD-MBD: Calcium, Phosphorus, PTH Dysregulation & Renal Osteodystrophy"
+   ],
+   "q": "A 48-year-old hemodialysis patient has phosphate 7.2 mg/dL, calcium 9.0 mg/dL, and PTH 600 pg/mL. What is the best initial management?",
+   "options": {
+    "A": "Calcitriol alone",
+    "B": "Urgent parathyroidectomy",
+    "C": "Dietary phosphate restriction and a phosphate binder with meals",
+    "D": "Calcium supplements between meals"
+   },
+   "correct": "C",
+   "explanation": "Hyperphosphatemia should be controlled first with diet and meal-time binders, since it drives PTH secretion. Vitamin D analogs raise phosphate and calcium and are less appropriate before control."
+  },
+  {
+   "id": "q_0b0470f2",
+   "topics": [
+    "Hypertension in CKD: RAAS Blockade & Blood Pressure Targets"
+   ],
+   "q": "A 55-year-old man with diabetic CKD and proteinuria starts lisinopril. One week later creatinine rises from 1.6 to 1.9 mg/dL and potassium is 4.8 mEq/L. What is the best next step?",
+   "options": {
+    "A": "Stop lisinopril permanently",
+    "B": "Switch to an ARB",
+    "C": "Continue lisinopril and monitor creatinine and potassium",
+    "D": "Add spironolactone immediately"
+   },
+   "correct": "C",
+   "explanation": "A creatinine rise of up to 30% after starting RAAS blockade is expected from lowered intraglomerular pressure and should not prompt discontinuation. Switching to an ARB would cause the same hemodynamic effect."
+  },
+  {
+   "id": "q_fecf2355",
+   "topics": [
+    "Hypertension in CKD: RAAS Blockade & Blood Pressure Targets"
+   ],
+   "q": "According to the 2021 KDIGO guideline, what is the suggested systolic blood pressure target for adults with CKD not on dialysis, when tolerated?",
+   "options": {
+    "A": "Below 160 mmHg",
+    "B": "Below 150 mmHg",
+    "C": "Below 120 mmHg using standardized office measurement",
+    "D": "Below 140 mmHg"
+   },
+   "correct": "C",
+   "explanation": "KDIGO 2021 suggests targeting systolic BP below 120 mmHg with standardized office measurement when tolerated, with caution for frailty or limited life expectancy. Higher targets were used in older guidelines."
+  },
+  {
+   "id": "q_81aa4874",
+   "topics": [
+    "Hypertension in CKD: RAAS Blockade & Blood Pressure Targets"
+   ],
+   "q": "A 69-year-old smoker with diffuse atherosclerosis starts an ACE inhibitor, and within one week creatinine rises from 1.4 to 2.5 mg/dL. Which is the most likely cause?",
+   "options": {
+    "A": "Contrast nephropathy",
+    "B": "Post-streptococcal glomerulonephritis",
+    "C": "Allergic interstitial nephritis",
+    "D": "Bilateral renal artery stenosis with loss of efferent arteriolar tone"
+   },
+   "correct": "D",
+   "explanation": "In bilateral renal artery stenosis, GFR depends on angiotensin II constriction of the efferent arteriole, and ACE inhibition abolishes it causing AKI. Interstitial nephritis would typically follow days to weeks with rash and eosinophilia."
+  },
+  {
+   "id": "q_d59ff438",
+   "topics": [
+    "Diabetic Nephropathy: Microalbuminuria, GFR Decline & SGLT2 Inhibitors"
+   ],
+   "q": "A 60-year-old man with type 2 diabetes has eGFR 40 and urine ACR 500 mg/g despite maximally tolerated lisinopril. Which agent should be added to slow CKD progression?",
+   "options": {
+    "A": "Empagliflozin",
+    "B": "Saxagliptin",
+    "C": "Pioglitazone",
+    "D": "Glyburide"
+   },
+   "correct": "A",
+   "explanation": "SGLT2 inhibitors reduce albuminuria, GFR decline, and cardiovascular events in diabetic kidney disease, even with reduced eGFR. Pioglitazone, sulfonylureas, and DPP-4 inhibitors lack proven renal protection."
+  },
+  {
+   "id": "q_4f8f379e",
+   "topics": [
+    "Nephrotic Syndrome: Edema, Hypoalbuminemia, Proteinuria & Hyperlipidemia"
+   ],
+   "q": "A 30-year-old woman with nephrotic syndrome develops acute left flank pain and gross hematuria. Doppler shows a thrombus in the left renal vein. Which mechanism most directly predisposed to this?",
+   "options": {
+    "A": "Urinary loss of immunoglobulin G",
+    "B": "Urinary loss of antithrombin III",
+    "C": "Urinary loss of transferrin",
+    "D": "Increased hepatic albumin synthesis"
+   },
+   "correct": "B",
+   "explanation": "Loss of antithrombin III in urine creates a hypercoagulable state, especially in membranous nephropathy, predisposing to renal vein thrombosis. IgG loss predisposes to infection."
+  },
+  {
+   "id": "q_305f3141",
+   "topics": [
+    "Nephrotic Syndrome: Edema, Hypoalbuminemia, Proteinuria & Hyperlipidemia"
+   ],
+   "q": "A 6-year-old boy with nephrotic syndrome presents with fever, abdominal pain, and ascites. Peritoneal fluid has 800 neutrophils/mm3. Which organism is the most likely cause?",
+   "options": {
+    "A": "Escherichia coli only",
+    "B": "Mycobacterium tuberculosis",
+    "C": "Candida albicans",
+    "D": "Streptococcus pneumoniae"
+   },
+   "correct": "D",
+   "explanation": "Urinary loss of IgG and complement factors predisposes nephrotic patients to infection with encapsulated organisms, particularly S. pneumoniae peritonitis in children."
+  },
+  {
+   "id": "q_d9743368",
+   "topics": [
+    "Minimal Change Disease: Steroid Response & Relapse"
+   ],
+   "q": "A 28-year-old man with painless cervical lymphadenopathy develops nephrotic syndrome. Which glomerular lesion is most likely?",
+   "options": {
+    "A": "Post-infectious glomerulonephritis",
+    "B": "Minimal change disease",
+    "C": "Anti-GBM disease",
+    "D": "Membranous nephropathy"
+   },
+   "correct": "B",
+   "explanation": "Hodgkin lymphoma is a classic secondary cause of minimal change disease, with normal light microscopy and effacement of podocyte foot processes on electron microscopy."
+  },
+  {
+   "id": "q_45682089",
+   "topics": [
+    "Minimal Change Disease: Steroid Response & Relapse"
+   ],
+   "q": "A 5-year-old with minimal change disease achieved remission on prednisone and now has her first relapse, with 3+ proteinuria and edema, 4 months later. What is the most appropriate management?",
+   "options": {
+    "A": "Switch to long-term ACE inhibitor alone",
+    "B": "Immediate cyclophosphamide",
+    "C": "Renal biopsy before any therapy",
+    "D": "Repeat a course of prednisone"
+   },
+   "correct": "D",
+   "explanation": "Relapses in steroid-sensitive disease are treated with another steroid course; steroid-sparing agents are reserved for frequent relapsers or steroid-dependent patients."
+  },
+  {
+   "id": "q_34d8666d",
+   "topics": [
+    "Focal Segmental Glomerulosclerosis (FSGS): Primary vs Secondary"
+   ],
+   "q": "A 40-year-old man with BMI 42 has proteinuria of 3 g/day, albumin 3.8 g/dL, and no edema. Biopsy shows FSGS with segmental foot process effacement. What is the best management?",
+   "options": {
+    "A": "ACE inhibitor and weight loss",
+    "B": "Cyclophosphamide",
+    "C": "High-dose prednisone for 16 weeks",
+    "D": "Rituximab"
+   },
+   "correct": "A",
+   "explanation": "This is secondary (adaptive) FSGS caused by hyperfiltration, with sub-nephrotic features and segmental effacement; treatment targets the cause and uses RAAS blockade, not immunosuppression."
+  },
+  {
+   "id": "q_dba43863",
+   "topics": [
+    "Focal Segmental Glomerulosclerosis (FSGS): Primary vs Secondary"
+   ],
+   "q": "A 28-year-old Black man has nephrotic syndrome with FSGS on biopsy. Which genetic variant most increases his risk of this disease?",
+   "options": {
+    "A": "PLA2R1 mutation",
+    "B": "CFTR mutation",
+    "C": "APOL1 risk alleles (G1/G2)",
+    "D": "COL4A5 mutation"
+   },
+   "correct": "C",
+   "explanation": "APOL1 G1 and G2 variants, common in people of African ancestry, markedly increase the risk of FSGS and collapsing glomerulopathy. COL4A5 mutations cause Alport syndrome."
+  },
+  {
+   "id": "q_878d7b26",
+   "topics": [
+    "Focal Segmental Glomerulosclerosis (FSGS): Primary vs Secondary"
+   ],
+   "q": "A 35-year-old man with untreated HIV has nephrotic-range proteinuria and large echogenic kidneys. What is the likely biopsy finding?",
+   "options": {
+    "A": "IgA nephropathy",
+    "B": "Minimal change disease",
+    "C": "Membranous nephropathy",
+    "D": "Collapsing variant of FSGS"
+   },
+   "correct": "D",
+   "explanation": "HIV-associated nephropathy classically shows collapsing FSGS with tubular microcysts. Antiretroviral therapy is central to treatment."
+  },
+  {
+   "id": "q_d6a078b2",
+   "topics": [
+    "Membranous Nephropathy: PLA2R Antibody & Rituximab"
+   ],
+   "q": "A 55-year-old man has nephrotic syndrome. Biopsy shows diffuse capillary wall thickening with subepithelial deposits. Which serologic test is most specific for the likely diagnosis?",
+   "options": {
+    "A": "Anti-GBM antibody",
+    "B": "Anti-PLA2R antibody",
+    "C": "Anti-dsDNA antibody",
+    "D": "c-ANCA"
+   },
+   "correct": "B",
+   "explanation": "Anti-phospholipase A2 receptor antibodies are found in about 70% of primary membranous nephropathy and are highly specific. Anti-dsDNA suggests lupus nephritis."
+  },
+  {
+   "id": "q_4119b827",
+   "topics": [
+    "Membranous Nephropathy: PLA2R Antibody & Rituximab"
+   ],
+   "q": "A 68-year-old smoker has biopsy-proven membranous nephropathy with negative anti-PLA2R antibodies. What is the best next step?",
+   "options": {
+    "A": "High-dose prednisone monotherapy",
+    "B": "Repeat renal biopsy",
+    "C": "Age-appropriate malignancy screening",
+    "D": "Immediate rituximab"
+   },
+   "correct": "C",
+   "explanation": "Anti-PLA2R-negative membranous nephropathy in older adults suggests a secondary cause, particularly malignancy, so screening is warranted before immunosuppression."
+  },
+  {
+   "id": "q_968f193e",
+   "topics": [
+    "Membranous Nephropathy: PLA2R Antibody & Rituximab"
+   ],
+   "q": "A 52-year-old man with anti-PLA2R-positive membranous nephropathy has proteinuria of 9 g/day and a declining eGFR despite 6 months of RAAS blockade. Which is the best treatment?",
+   "options": {
+    "A": "Rituximab",
+    "B": "Glucocorticoid monotherapy",
+    "C": "Plasmapheresis",
+    "D": "Continue ACE inhibitor alone"
+   },
+   "correct": "A",
+   "explanation": "Rituximab is a first-line option for high-risk disease: it depletes CD20 B cells and reduces anti-PLA2R antibodies. Glucocorticoid monotherapy is ineffective."
+  },
+  {
+   "id": "q_ccbb7c54",
+   "topics": [
+    "Membranoproliferative GN: Type I, II & III"
+   ],
+   "q": "A 45-year-old man with chronic hepatitis C has hematuria, proteinuria, low C3 and C4, and positive cryoglobulins. Biopsy shows tram-track basement membranes. What is the most likely diagnosis?",
+   "options": {
+    "A": "Dense deposit disease",
+    "B": "IgA nephropathy",
+    "C": "Membranoproliferative glomerulonephritis type I",
+    "D": "Minimal change disease"
+   },
+   "correct": "C",
+   "explanation": "Type I MPGN shows subendothelial deposits with tram-tracking and is associated with HCV-related cryoglobulinemia. Dense deposit disease shows intramembranous deposits and low C3 only."
+  },
+  {
+   "id": "q_44bdcd36",
+   "topics": [
+    "Membranoproliferative GN: Type I, II & III"
+   ],
+   "q": "A 14-year-old girl has proteinuria and hematuria with low C3 and normal C4. Electron microscopy shows dense intramembranous deposits. Which mechanism underlies her disease?",
+   "options": {
+    "A": "Immune complexes activating the classical pathway",
+    "B": "C3 nephritic factor stabilizing the alternative pathway C3 convertase",
+    "C": "Anti-PLA2R antibodies",
+    "D": "Antibodies against the glomerular basement membrane"
+   },
+   "correct": "B",
+   "explanation": "Dense deposit disease (C3 glomerulopathy) results from alternative pathway dysregulation, with C3 nephritic factor stabilizing C3 convertase and causing persistent low C3 with normal C4."
+  },
+  {
+   "id": "q_06fc18e2",
+   "topics": [
+    "Membranoproliferative GN: Type I, II & III"
+   ],
+   "q": "A 10-year-old developed post-pharyngitis nephritis. Three months later he still has proteinuria, hematuria, and low C3. Which diagnosis is most likely?",
+   "options": {
+    "A": "Post-streptococcal glomerulonephritis",
+    "B": "IgA nephropathy",
+    "C": "Membranoproliferative glomerulonephritis",
+    "D": "Alport syndrome"
+   },
+   "correct": "C",
+   "explanation": "Hypocomplementemia in PSGN normalizes within 6-8 weeks; persistence beyond 8-12 weeks suggests MPGN or C3 glomerulopathy. IgA nephropathy has normal complement."
+  },
+  {
+   "id": "q_b199dddb",
+   "topics": [
+    "IgA Nephropathy: Macroscopic Hematuria after URI & Oxford Classification"
+   ],
+   "q": "Which histologic feature is included in the Oxford MEST-C classification of IgA nephropathy?",
+   "options": {
+    "A": "Wire-loop lesions",
+    "B": "Tram-track basement membranes",
+    "C": "Subepithelial humps",
+    "D": "Tubular atrophy/interstitial fibrosis"
+   },
+   "correct": "D",
+   "explanation": "MEST-C scores mesangial hypercellularity, endocapillary hypercellularity, segmental sclerosis, tubular atrophy/interstitial fibrosis, and crescents. The other lesions describe MPGN, PSGN, and lupus nephritis."
+  },
+  {
+   "id": "q_c55fa4e5",
+   "topics": [
+    "Henoch-Schönlein Purpura Nephritis"
+   ],
+   "q": "A 6-year-old boy presents with colicky abdominal pain, a palpable purpuric rash on the buttocks and legs, and knee swelling 2 weeks after an upper respiratory infection. Urinalysis shows hematuria and mild proteinuria. Platelet count is normal. Which finding is expected on renal biopsy immunofluorescence?",
+   "options": {
+    "A": "Mesangial IgA-dominant deposits",
+    "B": "Linear IgG deposition along the GBM",
+    "C": "Negative immunofluorescence (pauci-immune)",
+    "D": "Granular subepithelial IgG and C3 'humps'"
+   },
+   "correct": "A",
+   "explanation": "This is IgA vasculitis (HSP); nephritis shows mesangial IgA-dominant deposits identical to IgA nephropathy. Linear IgG indicates anti-GBM disease and pauci-immune staining indicates ANCA vasculitis."
+  },
+  {
+   "id": "q_15c200f4",
+   "topics": [
+    "Henoch-Schönlein Purpura Nephritis"
+   ],
+   "q": "A 8-year-old girl with IgA vasculitis has had palpable purpura, arthralgia, and abdominal pain for 5 days. Urinalysis shows microscopic hematuria with trace proteinuria and blood pressure is normal. What is the most appropriate management of her renal involvement?",
+   "options": {
+    "A": "Supportive care with outpatient monitoring of urine and blood pressure",
+    "B": "Immediate renal biopsy and rituximab",
+    "C": "Pulse methylprednisolone and cyclophosphamide",
+    "D": "Plasmapheresis"
+   },
+   "correct": "A",
+   "explanation": "Mild renal involvement in HSP is usually self-limited and managed supportively with follow-up of urinalysis and BP. Immunosuppression is reserved for severe nephritis (nephrotic-range proteinuria or crescents)."
+  },
+  {
+   "id": "q_fdd93617",
+   "topics": [
+    "Henoch-Schönlein Purpura Nephritis"
+   ],
+   "q": "Which of the following features of a child with Henoch-Schönlein purpura best predicts a worse long-term renal outcome?",
+   "options": {
+    "A": "Purpura confined to the lower extremities",
+    "B": "Nephrotic-range proteinuria with nephritic syndrome at presentation",
+    "C": "Low-grade fever at presentation",
+    "D": "Presence of arthralgia"
+   },
+   "correct": "B",
+   "explanation": "Persistent heavy proteinuria and a combined nephritic-nephrotic presentation predict progression to chronic kidney disease. Arthralgia, fever, and the rash distribution carry no prognostic weight for renal outcome."
+  },
+  {
+   "id": "q_ca7d73ff",
+   "topics": [
+    "Post-Streptococcal GN: Hump-Shaped Deposits & Full-House IF in Lupus Nephritis"
+   ],
+   "q": "A 7-year-old boy develops cola-colored urine, periorbital edema, and hypertension 2 weeks after a skin infection. Serum C3 is low and C4 is normal. Electron microscopy of a renal biopsy would most likely show which finding?",
+   "options": {
+    "A": "Splitting of the GBM with basket-weave appearance",
+    "B": "Subendothelial deposits with tram-track appearance",
+    "C": "Subepithelial 'hump-shaped' immune deposits",
+    "D": "Diffuse effacement of podocyte foot processes without deposits"
+   },
+   "correct": "C",
+   "explanation": "Post-streptococcal GN shows subepithelial humps with granular IF for IgG and C3. Foot process effacement alone is minimal change disease; basket-weave is Alport syndrome."
+  },
+  {
+   "id": "q_eaa3b850",
+   "topics": [
+    "Post-Streptococcal GN: Hump-Shaped Deposits & Full-House IF in Lupus Nephritis"
+   ],
+   "q": "A 24-year-old woman with fever, malar rash, arthritis, and proteinuria undergoes renal biopsy. Immunofluorescence shows deposits of IgG, IgA, IgM, C3, and C1q. This 'full-house' pattern is most characteristic of which condition?",
+   "options": {
+    "A": "IgA nephropathy",
+    "B": "Lupus nephritis",
+    "C": "Membranoproliferative GN type II (dense deposit disease)",
+    "D": "Post-infectious GN"
+   },
+   "correct": "B",
+   "explanation": "Full-house IF (all of IgG, IgA, IgM, C3, C1q) is characteristic of lupus nephritis, reflecting immune complex deposition. IgA nephropathy is IgA-dominant, and C3 GN lacks immunoglobulin."
+  },
+  {
+   "id": "q_4a52b806",
+   "topics": [
+    "Post-Streptococcal GN: Hump-Shaped Deposits & Full-House IF in Lupus Nephritis"
+   ],
+   "q": "A 9-year-old with post-streptococcal glomerulonephritis presents with edema, BP 140/90 mm Hg, and gross hematuria. What is the most appropriate management?",
+   "options": {
+    "A": "Supportive care with salt restriction and diuretics for edema and hypertension",
+    "B": "High-dose corticosteroids",
+    "C": "Cyclophosphamide",
+    "D": "Plasmapheresis"
+   },
+   "correct": "A",
+   "explanation": "PSGN is self-limited in most children and is treated supportively with sodium restriction, loop diuretics, and antihypertensives. Immunosuppression is not indicated unless crescentic disease develops."
+  },
+  {
+   "id": "q_c7301b50",
+   "topics": [
+    "Lupus Nephritis: ISN/RPS Class I–VI & Hydroxychloroquine"
+   ],
+   "q": "A 28-year-old woman with SLE and newly diagnosed lupus nephritis has had her disease controlled on mycophenolate. Which statement about hydroxychloroquine in this patient is correct?",
+   "options": {
+    "A": "It is contraindicated because it causes nephrotoxicity",
+    "B": "It should be avoided because it worsens proteinuria",
+    "C": "It is recommended for all SLE patients, including lupus nephritis, as it reduces flares and improves renal outcomes",
+    "D": "It is only useful for class VI disease"
+   },
+   "correct": "C",
+   "explanation": "Hydroxychloroquine is recommended for essentially all SLE patients unless contraindicated; it reduces flares and improves renal response. Retinal screening is needed for toxicity, not renal toxicity concerns."
+  },
+  {
+   "id": "q_2deb0b81",
+   "topics": [
+    "ANCA-Associated Vasculitis: GPA, MPA & EGPA — Pauci-Immune GN"
+   ],
+   "q": "A 58-year-old man has sinusitis, hemoptysis, and rapidly rising creatinine. Chest CT shows cavitary nodules. Urinalysis shows RBC casts. Serology is most likely positive for which antibody?",
+   "options": {
+    "A": "Anti-dsDNA",
+    "B": "p-ANCA (anti-myeloperoxidase)",
+    "C": "Anti-GBM antibody",
+    "D": "c-ANCA (anti-proteinase 3)"
+   },
+   "correct": "D",
+   "explanation": "Upper airway disease, lung cavities, and GN define granulomatosis with polyangiitis, usually PR3 (c-ANCA) positive. MPO ANCA is typical of MPA, and anti-GBM would not cause cavitary nodules."
+  },
+  {
+   "id": "q_4c57a65a",
+   "topics": [
+    "ANCA-Associated Vasculitis: GPA, MPA & EGPA — Pauci-Immune GN"
+   ],
+   "q": "A 45-year-old woman with long-standing asthma and nasal polyps develops peripheral eosinophilia, mononeuritis multiplex, and transient pulmonary infiltrates. Which diagnosis is most likely?",
+   "options": {
+    "A": "Polyarteritis nodosa",
+    "B": "Granulomatosis with polyangiitis",
+    "C": "Microscopic polyangiitis",
+    "D": "Eosinophilic granulomatosis with polyangiitis"
+   },
+   "correct": "D",
+   "explanation": "Asthma, eosinophilia, and neuropathy suggest EGPA (Churg-Strauss). GPA features granulomatous upper airway/cavitary disease without prominent asthma and eosinophilia."
+  },
+  {
+   "id": "q_b133e8b5",
+   "topics": [
+    "ANCA-Associated Vasculitis: GPA, MPA & EGPA — Pauci-Immune GN"
+   ],
+   "q": "A 62-year-old man with rapidly progressive glomerulonephritis and alveolar hemorrhage has a positive p-ANCA (MPO) test. Biopsy shows pauci-immune crescentic GN. Which induction regimen is most appropriate?",
+   "options": {
+    "A": "Mycophenolate monotherapy",
+    "B": "Hydroxychloroquine",
+    "C": "Oral prednisone alone",
+    "D": "Glucocorticoids plus rituximab or cyclophosphamide"
+   },
+   "correct": "D",
+   "explanation": "Severe ANCA-associated vasculitis requires high-dose glucocorticoids plus rituximab or cyclophosphamide for induction (plasma exchange may be added in severe disease). Steroids alone are inadequate."
+  },
+  {
+   "id": "q_e15e9f41",
+   "topics": [
+    "Anti-GBM Disease (Goodpasture): Linear IgG & Pulmonary Hemorrhage"
+   ],
+   "q": "A 22-year-old male smoker presents with hemoptysis, dyspnea, and a creatinine of 4.2 mg/dL. Urinalysis shows RBC casts. Which finding is expected on renal immunofluorescence?",
+   "options": {
+    "A": "Linear IgG deposition along the GBM",
+    "B": "Full-house granular deposits",
+    "C": "Granular mesangial IgA",
+    "D": "No immunoglobulin staining"
+   },
+   "correct": "A",
+   "explanation": "Pulmonary-renal syndrome with linear IgG along the GBM indicates anti-GBM (Goodpasture) disease. Pauci-immune pattern suggests ANCA vasculitis."
+  },
+  {
+   "id": "q_7866d2e7",
+   "topics": [
+    "Anti-GBM Disease (Goodpasture): Linear IgG & Pulmonary Hemorrhage"
+   ],
+   "q": "Anti-GBM antibodies in Goodpasture disease are directed against which structure?",
+   "options": {
+    "A": "Proteinase 3",
+    "B": "Phospholipase A2 receptor",
+    "C": "Double-stranded DNA",
+    "D": "Noncollagenous domain of the alpha-3 chain of type IV collagen"
+   },
+   "correct": "D",
+   "explanation": "The target is the NC1 domain of the alpha-3 chain of type IV collagen in glomerular and alveolar basement membranes. PLA2R is the antigen in primary membranous nephropathy, and PR3 is the ANCA antigen in GPA."
+  },
+  {
+   "id": "q_31781eee",
+   "topics": [
+    "Anti-GBM Disease (Goodpasture): Linear IgG & Pulmonary Hemorrhage"
+   ],
+   "q": "A 25-year-old man is diagnosed with anti-GBM disease with pulmonary hemorrhage and rapidly declining renal function. Which treatment combination is standard?",
+   "options": {
+    "A": "Rituximab alone",
+    "B": "Mycophenolate and hydroxychloroquine",
+    "C": "Glucocorticoids alone",
+    "D": "Plasmapheresis, glucocorticoids, and cyclophosphamide"
+   },
+   "correct": "D",
+   "explanation": "Plasma exchange removes circulating anti-GBM antibody, while steroids and cyclophosphamide stop its production. Immunosuppression alone is inadequate."
+  },
+  {
+   "id": "q_b58052b1",
+   "topics": [
+    "Rapidly Progressive GN (RPGN): Crescentic GN Pattern"
+   ],
+   "q": "A renal biopsy in a patient with rapidly progressive glomerulonephritis shows glomeruli with extensive crescents. Crescents are composed primarily of which cells?",
+   "options": {
+    "A": "Neutrophils and platelets",
+    "B": "Podocytes only",
+    "C": "Parietal epithelial cells, macrophages, and fibrin",
+    "D": "Mesangial cells and matrix"
+   },
+   "correct": "C",
+   "explanation": "Crescents consist of proliferating parietal epithelial cells, infiltrating monocytes/macrophages, and fibrin in Bowman space, following rupture of the GBM and fibrin leakage."
+  },
+  {
+   "id": "q_e32e436d",
+   "topics": [
+    "Rapidly Progressive GN (RPGN): Crescentic GN Pattern"
+   ],
+   "q": "A 60-year-old man has creatinine rising from 1.1 to 4.5 mg/dL over 3 weeks, hematuria with dysmorphic RBCs, and RBC casts. Biopsy shows crescentic GN with negative immunofluorescence. This pattern is classified as which type of RPGN?",
+   "options": {
+    "A": "Type II (immune complex)",
+    "B": "Type IV (membranous)",
+    "C": "Type III (pauci-immune)",
+    "D": "Type I (anti-GBM)"
+   },
+   "correct": "C",
+   "explanation": "Crescentic GN with little or no immune deposits is type III (pauci-immune), usually ANCA-associated. Type I shows linear IgG and type II shows granular deposits."
+  },
+  {
+   "id": "q_6269df73",
+   "topics": [
+    "Rapidly Progressive GN (RPGN): Crescentic GN Pattern"
+   ],
+   "q": "A patient with suspected RPGN has creatinine of 5 mg/dL and active urinary sediment. What is the best next step while awaiting serologies?",
+   "options": {
+    "A": "Start tolvaptan",
+    "B": "Start pulse methylprednisolone promptly after urgent evaluation, including biopsy",
+    "C": "Renal biopsy only after the serologies return in 2 weeks",
+    "D": "Observe with supportive care"
+   },
+   "correct": "B",
+   "explanation": "RPGN is a nephrologic emergency; delay causes irreversible loss of nephrons, so pulse steroids are started early alongside urgent biopsy and serologies. Observation risks permanent renal failure."
+  },
+  {
+   "id": "q_ea5c9065",
+   "topics": [
+    "Tubulointerstitial Nephritis: Drug-Induced & Sarcoid"
+   ],
+   "q": "A 55-year-old man treated with ciprofloxacin for a urinary tract infection develops fever, rash, and rising creatinine. Urinalysis shows sterile pyuria and white blood cell casts. Which finding is most likely on urine microscopy or staining?",
+   "options": {
+    "A": "Eosinophils or WBC casts",
+    "B": "RBC casts",
+    "C": "Fatty casts with oval fat bodies",
+    "D": "Muddy brown granular casts"
+   },
+   "correct": "A",
+   "explanation": "Drug-induced acute interstitial nephritis presents with fever, rash, and pyuria with WBC casts (eosinophiluria is supportive but insensitive). RBC casts point to GN and muddy brown casts to ATN."
+  },
+  {
+   "id": "q_e645cf01",
+   "topics": [
+    "Tubulointerstitial Nephritis: Drug-Induced & Sarcoid"
+   ],
+   "q": "A 38-year-old man with acute interstitial nephritis from omeprazole has creatinine 3.4 mg/dL. What is the most important first step in management?",
+   "options": {
+    "A": "Start hemodialysis",
+    "B": "Discontinue the offending drug",
+    "C": "Begin cyclophosphamide",
+    "D": "Start fluid restriction"
+   },
+   "correct": "B",
+   "explanation": "The key step in drug-induced AIN is stopping the offending agent; steroids are considered if no improvement. Cytotoxic therapy is not used."
+  },
+  {
+   "id": "q_05acc098",
+   "topics": [
+    "Tubulointerstitial Nephritis: Drug-Induced & Sarcoid"
+   ],
+   "q": "A 40-year-old woman with bilateral hilar lymphadenopathy, hypercalcemia, and elevated creatinine has a biopsy showing noncaseating granulomas in the interstitium. What is the most appropriate treatment?",
+   "options": {
+    "A": "Corticosteroids",
+    "B": "Rituximab",
+    "C": "Antibiotics",
+    "D": "Loop diuretics"
+   },
+   "correct": "A",
+   "explanation": "Sarcoid granulomatous interstitial nephritis responds to glucocorticoids, which also lower 1,25-dihydroxyvitamin D-driven hypercalcemia. Antibiotics are used for infectious causes."
+  },
+  {
+   "id": "q_f53a6a0c",
+   "topics": [
+    "Polycystic Kidney Disease: ADPKD (PKD1/PKD2) & Tolvaptan"
+   ],
+   "q": "A 38-year-old man with hypertension has bilateral enlarged kidneys with multiple cysts on ultrasound. His mother required dialysis at age 55. A mutation in which gene is the most common cause?",
+   "options": {
+    "A": "COL4A5 on the X chromosome",
+    "B": "PKHD1 on chromosome 6",
+    "C": "PKD1 on chromosome 16",
+    "D": "TSC2"
+   },
+   "correct": "C",
+   "explanation": "PKD1 (polycystin-1) on chromosome 16 accounts for about 85% of ADPKD and causes earlier ESRD than PKD2. PKHD1 causes autosomal recessive PKD."
+  },
+  {
+   "id": "q_07fa4d96",
+   "topics": [
+    "Polycystic Kidney Disease: ADPKD (PKD1/PKD2) & Tolvaptan"
+   ],
+   "q": "Which extrarenal complication is most closely associated with ADPKD?",
+   "options": {
+    "A": "Retinal hemangioblastoma",
+    "B": "Sensorineural hearing loss",
+    "C": "Cataracts",
+    "D": "Intracranial berry aneurysm"
+   },
+   "correct": "D",
+   "explanation": "ADPKD is associated with berry aneurysms, hepatic cysts, and mitral valve prolapse. Hearing loss and cataracts suggest Alport syndrome, and hemangioblastomas suggest von Hippel-Lindau."
+  },
+  {
+   "id": "q_47c95930",
+   "topics": [
+    "Polycystic Kidney Disease: ADPKD (PKD1/PKD2) & Tolvaptan"
+   ],
+   "q": "A 35-year-old woman with ADPKD and rapidly progressive disease is considered for tolvaptan. What is its mechanism and key adverse effect?",
+   "options": {
+    "A": "ADH agonist; hyponatremia",
+    "B": "SGLT2 inhibitor; genital infections",
+    "C": "V2 receptor antagonist; hepatotoxicity",
+    "D": "Aldosterone antagonist; hyperkalemia"
+   },
+   "correct": "C",
+   "explanation": "Tolvaptan blocks V2 receptors, reducing cAMP-driven cyst growth and slowing eGFR decline; monitoring for liver injury and polyuria is required. It causes aquaresis, not hyponatremia."
+  },
+  {
+   "id": "q_f53686da",
+   "topics": [
+    "Renovascular Hypertension: Renal Artery Stenosis & Fibromuscular Dysplasia"
+   ],
+   "q": "A 65-year-old man with diffuse atherosclerosis develops a creatinine rise from 1.4 to 2.6 mg/dL after starting lisinopril. He has resistant hypertension and an abdominal bruit. Which is the most likely cause?",
+   "options": {
+    "A": "Minimal change disease",
+    "B": "Polycystic kidney disease",
+    "C": "Bilateral renal artery stenosis",
+    "D": "Acute interstitial nephritis"
+   },
+   "correct": "C",
+   "explanation": "ACE inhibitors abolish efferent arteriolar constriction, dropping GFR in bilateral RAS. An abdominal bruit and atherosclerotic disease support the diagnosis."
+  },
+  {
+   "id": "q_0fd8694a",
+   "topics": [
+    "Renovascular Hypertension: Renal Artery Stenosis & Fibromuscular Dysplasia"
+   ],
+   "q": "A 28-year-old woman has severe hypertension, and CT angiography shows a 'string of beads' appearance of the mid-to-distal renal artery. What is the most appropriate treatment?",
+   "options": {
+    "A": "Spironolactone alone",
+    "B": "Nephrectomy",
+    "C": "Renal artery stent placement",
+    "D": "Percutaneous transluminal angioplasty"
+   },
+   "correct": "D",
+   "explanation": "Fibromuscular dysplasia is treated with angioplasty, typically without stenting. Atherosclerotic ostial stenosis is the setting where stents are considered."
+  },
+  {
+   "id": "q_c100f34b",
+   "topics": [
+    "Renovascular Hypertension: Renal Artery Stenosis & Fibromuscular Dysplasia"
+   ],
+   "q": "Which laboratory pattern is expected in renovascular hypertension caused by unilateral renal artery stenosis?",
+   "options": {
+    "A": "Elevated renin with low aldosterone",
+    "B": "Elevated renin and aldosterone with hypokalemia",
+    "C": "Low renin and low aldosterone",
+    "D": "Low renin and elevated aldosterone"
+   },
+   "correct": "B",
+   "explanation": "Reduced perfusion activates RAAS, raising renin and aldosterone and causing hypokalemia and metabolic alkalosis. Low renin with high aldosterone suggests primary hyperaldosteronism."
+  },
+  {
+   "id": "q_dbef16f6",
+   "topics": [
+    "Thrombotic Microangiopathy: TTP, HUS & aHUS"
+   ],
+   "q": "A 30-year-old woman presents with fever, confusion, thrombocytopenia, schistocytes, and mild renal impairment. ADAMTS13 activity is 3%. What is the first-line therapy?",
+   "options": {
+    "A": "Plasma exchange with glucocorticoids",
+    "B": "Platelet transfusion",
+    "C": "Eculizumab alone",
+    "D": "Antibiotics"
+   },
+   "correct": "A",
+   "explanation": "Severe ADAMTS13 deficiency defines TTP, and urgent plasma exchange plus steroids is needed. Platelet transfusion may precipitate thrombosis."
+  },
+  {
+   "id": "q_77e988a2",
+   "topics": [
+    "Thrombotic Microangiopathy: TTP, HUS & aHUS"
+   ],
+   "q": "A 4-year-old child develops bloody diarrhea, followed 5 days later by pallor, oliguria, thrombocytopenia, and schistocytes. Which organism toxin is responsible?",
+   "options": {
+    "A": "Cholera toxin",
+    "B": "Toxin A of C. difficile",
+    "C": "Heat-labile enterotoxin",
+    "D": "Shiga toxin"
+   },
+   "correct": "D",
+   "explanation": "Shiga-toxin producing E. coli O157:H7 causes typical HUS by endothelial injury. Antibiotics are avoided as they may increase toxin release."
+  },
+  {
+   "id": "q_94cd7ef5",
+   "topics": [
+    "Thrombotic Microangiopathy: TTP, HUS & aHUS"
+   ],
+   "q": "A 25-year-old woman has atypical HUS without diarrhea and normal ADAMTS13 activity. Which mutation or process underlies most cases, and what is the targeted therapy?",
+   "options": {
+    "A": "Platelet GPIIb/IIIa defect; platelet transfusion",
+    "B": "ADAMTS13 autoantibodies; rituximab",
+    "C": "Complement dysregulation; eculizumab",
+    "D": "Shiga toxin; antibiotics"
+   },
+   "correct": "C",
+   "explanation": "aHUS results from dysregulated alternative complement pathway activity (e.g., factor H mutations), treated with the C5 inhibitor eculizumab. Autoantibodies to ADAMTS13 cause TTP."
+  },
+  {
+   "id": "q_7792f628",
+   "topics": [
+    "Rhabdomyolysis: Pigmented Casts & Aggressive Hydration"
+   ],
+   "q": "A 24-year-old marathon runner presents with muscle pain and dark urine. Urine dipstick is positive for blood, but microscopy shows no RBCs. Which substance explains this finding?",
+   "options": {
+    "A": "Hemosiderin",
+    "B": "Porphobilinogen",
+    "C": "Myoglobin",
+    "D": "Bilirubin"
+   },
+   "correct": "C",
+   "explanation": "Myoglobin reacts with the dipstick heme pad producing a false-positive blood result without RBCs. CK is markedly elevated."
+  },
+  {
+   "id": "q_63224eb6",
+   "topics": [
+    "Rhabdomyolysis: Pigmented Casts & Aggressive Hydration"
+   ],
+   "q": "A patient with rhabdomyolysis after a crush injury has a CK of 60,000 U/L. What is the most important initial management?",
+   "options": {
+    "A": "Allopurinol",
+    "B": "Fluid restriction",
+    "C": "Furosemide alone",
+    "D": "Aggressive isotonic saline hydration"
+   },
+   "correct": "D",
+   "explanation": "Early large-volume isotonic fluids maintain urine flow and reduce pigment nephropathy. Fluid restriction would worsen tubular injury."
+  },
+  {
+   "id": "q_baea49d9",
+   "topics": [
+    "Rhabdomyolysis: Pigmented Casts & Aggressive Hydration"
+   ],
+   "q": "Which laboratory abnormality is most characteristic early in rhabdomyolysis-induced acute kidney injury?",
+   "options": {
+    "A": "Hypernatremia",
+    "B": "Hypokalemia with hypercalcemia",
+    "C": "Hypermagnesemia only",
+    "D": "Hyperkalemia with hyperphosphatemia and hypocalcemia"
+   },
+   "correct": "D",
+   "explanation": "Muscle cell breakdown releases potassium and phosphate; calcium deposits in damaged muscle producing early hypocalcemia. Hypercalcemia may occur later in recovery."
+  },
+  {
+   "id": "q_e2b072dd",
+   "topics": [
+    "Hyponatremia: Hypovolemic, Euvolemic (SIADH) & Hypervolemic Causes"
+   ],
+   "q": "A 68-year-old woman with small cell lung cancer has serum sodium 122 mEq/L, plasma osmolality 255 mOsm/kg, urine osmolality 450 mOsm/kg, and urine sodium 50 mEq/L. She appears euvolemic. What is the most likely diagnosis?",
+   "options": {
+    "A": "SIADH",
+    "B": "Hypovolemia from vomiting",
+    "C": "Primary polydipsia",
+    "D": "Heart failure"
+   },
+   "correct": "A",
+   "explanation": "Euvolemic hypotonic hyponatremia with inappropriately concentrated urine and high urine sodium defines SIADH. Primary polydipsia would show dilute urine."
+  },
+  {
+   "id": "q_3ac36657",
+   "topics": [
+    "Hyponatremia: Hypovolemic, Euvolemic (SIADH) & Hypervolemic Causes"
+   ],
+   "q": "A 72-year-old man on hydrochlorothiazide has sodium 118 mEq/L, dry mucous membranes, and orthostatic hypotension. Urine sodium is 40 mEq/L. What is the best treatment?",
+   "options": {
+    "A": "Tolvaptan",
+    "B": "Fluid restriction",
+    "C": "Isotonic saline and stopping the thiazide",
+    "D": "Furosemide"
+   },
+   "correct": "C",
+   "explanation": "Thiazide-induced hypovolemic hyponatremia with renal sodium loss is treated by stopping the thiazide and giving isotonic saline. Watch for overly rapid correction."
+  },
+  {
+   "id": "q_63c2f0f9",
+   "topics": [
+    "Hyponatremia: Hypovolemic, Euvolemic (SIADH) & Hypervolemic Causes"
+   ],
+   "q": "A 55-year-old man with cirrhosis and ascites has sodium 126 mEq/L. Urine sodium is 8 mEq/L. Which mechanism best explains the hyponatremia?",
+   "options": {
+    "A": "Nonosmotic ADH release due to decreased effective arterial volume",
+    "B": "Appropriate ADH suppression",
+    "C": "Cerebral salt wasting",
+    "D": "Excess aldosterone causing sodium wasting"
+   },
+   "correct": "A",
+   "explanation": "In cirrhosis, effective arterial underfilling triggers nonosmotic ADH release and water retention despite total body sodium excess. Urine sodium is low as the kidney avidly retains sodium."
+  },
+  {
+   "id": "q_a54af7ab",
+   "topics": [
+    "Hypernatremia: Free Water Deficit & Correction Rate"
+   ],
+   "q": "A 70-year-old nursing home resident with dementia has sodium 160 mEq/L. He is hypovolemic with dry mucous membranes. What is the preferred initial step?",
+   "options": {
+    "A": "Furosemide",
+    "B": "Isotonic saline to restore volume, then hypotonic fluids",
+    "C": "Immediate 3% saline",
+    "D": "Desmopressin"
+   },
+   "correct": "B",
+   "explanation": "Hypovolemic hypernatremia with hemodynamic compromise requires initial isotonic saline, then free water replacement. Hypertonic saline would worsen hypernatremia."
+  },
+  {
+   "id": "q_f9187e88",
+   "topics": [
+    "Hypernatremia: Free Water Deficit & Correction Rate"
+   ],
+   "q": "What is the recommended maximum rate of correction of chronic hypernatremia to avoid cerebral edema?",
+   "options": {
+    "A": "24 mEq/L per 24 hours",
+    "B": "About 10 to 12 mEq/L per 24 hours",
+    "C": "No limit",
+    "D": "1 mEq/L per minute"
+   },
+   "correct": "B",
+   "explanation": "Overly rapid correction causes cerebral edema as brain cells have accumulated idiogenic osmoles. A rate of roughly 10 mEq/L per day or less is generally recommended."
+  },
+  {
+   "id": "q_aeaec8fb",
+   "topics": [
+    "Hypernatremia: Free Water Deficit & Correction Rate"
+   ],
+   "q": "A 30-year-old man has polyuria, serum sodium 156 mEq/L, and urine osmolality 90 mOsm/kg. Urine osmolality rises to 600 mOsm/kg after desmopressin. What is the diagnosis?",
+   "options": {
+    "A": "Central diabetes insipidus",
+    "B": "Nephrogenic diabetes insipidus",
+    "C": "SIADH",
+    "D": "Primary polydipsia"
+   },
+   "correct": "A",
+   "explanation": "A marked rise in urine osmolality after desmopressin indicates central DI. In nephrogenic DI the kidney does not respond."
+  },
+  {
+   "id": "q_7766f458",
+   "topics": [
+    "Hypokalemia: ECG Changes & Causes (GI, Renal, Redistribution)"
+   ],
+   "q": "A 50-year-old woman with severe hypokalemia has ECG findings. Which ECG change is most typical?",
+   "options": {
+    "A": "Wide QRS with sine wave",
+    "B": "U waves and flattened T waves",
+    "C": "Peaked T waves",
+    "D": "Delta waves"
+   },
+   "correct": "B",
+   "explanation": "Hypokalemia produces ST depression, flattened T waves, and prominent U waves. Peaked T waves indicate hyperkalemia."
+  },
+  {
+   "id": "q_ab5d5843",
+   "topics": [
+    "Hypokalemia: ECG Changes & Causes (GI, Renal, Redistribution)"
+   ],
+   "q": "A 24-year-old woman with a BMI of 17 and dental erosions has K 2.8 mEq/L, metabolic alkalosis, and urine chloride below 10 mEq/L. What is the most likely cause?",
+   "options": {
+    "A": "Distal RTA",
+    "B": "Bartter syndrome",
+    "C": "Surreptitious vomiting",
+    "D": "Primary hyperaldosteronism"
+   },
+   "correct": "C",
+   "explanation": "Vomiting causes alkalosis with low urine chloride due to volume contraction. Bartter syndrome and diuretic abuse have high urine chloride."
+  },
+  {
+   "id": "q_f53c1f71",
+   "topics": [
+    "Hypokalemia: ECG Changes & Causes (GI, Renal, Redistribution)"
+   ],
+   "q": "A 20-year-old man presents with sudden paralysis after a high-carbohydrate meal, K 2.3 mEq/L, and elevated thyroid hormones. What is the mechanism of hypokalemia?",
+   "options": {
+    "A": "Decreased intake",
+    "B": "GI losses",
+    "C": "Intracellular shift via increased Na-K ATPase activity",
+    "D": "Renal potassium wasting"
+   },
+   "correct": "C",
+   "explanation": "Thyrotoxic periodic paralysis involves insulin and catecholamine-driven intracellular potassium shift, not total body deficit. Treatment is potassium cautiously and nonselective beta blockers."
+  },
+  {
+   "id": "q_60d5da9b",
+   "topics": [
+    "Hyperkalemia: ECG Changes, Kayexalate, Patiromer & Emergency Management"
+   ],
+   "q": "A patient has K 7.2 mEq/L with peaked T waves and widened QRS. What is the first treatment?",
+   "options": {
+    "A": "Furosemide",
+    "B": "IV calcium gluconate",
+    "C": "Insulin and glucose",
+    "D": "Sodium polystyrene sulfonate"
+   },
+   "correct": "B",
+   "explanation": "Calcium stabilizes the cardiac membrane immediately and is first when ECG changes are present. Insulin shifts potassium but does not protect the myocardium."
+  },
+  {
+   "id": "q_b94b3578",
+   "topics": [
+    "Hyperkalemia: ECG Changes, Kayexalate, Patiromer & Emergency Management"
+   ],
+   "q": "Which statement about sodium polystyrene sulfonate (Kayexalate) is correct?",
+   "options": {
+    "A": "It exchanges sodium for potassium in the gut and may cause intestinal necrosis",
+    "B": "It is the treatment of choice for ECG changes",
+    "C": "It exchanges calcium for potassium and is safe in bowel obstruction",
+    "D": "It acts within minutes to shift potassium intracellularly"
+   },
+   "correct": "A",
+   "explanation": "Kayexalate is a slow-acting binder, and rarely causes colonic necrosis. It does not rapidly lower potassium and is not first-line in emergencies."
+  },
+  {
+   "id": "q_0f314f9d",
+   "topics": [
+    "Hyperkalemia: ECG Changes, Kayexalate, Patiromer & Emergency Management"
+   ],
+   "q": "A 62-year-old man with CKD and hyperkalemia on RAAS inhibitors needs long-term potassium control. Which agent is a newer non-absorbed potassium binder that exchanges calcium for potassium?",
+   "options": {
+    "A": "Patiromer",
+    "B": "Sodium zirconium cyclosilicate",
+    "C": "Spironolactone",
+    "D": "Tolvaptan"
+   },
+   "correct": "A",
+   "explanation": "Patiromer is a calcium-exchanging polymer that binds potassium in the colon. Sodium zirconium cyclosilicate exchanges sodium and hydrogen for potassium."
+  },
+  {
+   "id": "q_02fb831e",
+   "topics": [
+    "Hypocalcemia: Hypoparathyroidism, Vitamin D Deficiency & Trousseau Sign"
+   ],
+   "q": "A 45-year-old woman has perioral numbness and carpal spasm 2 days after total thyroidectomy. Inflating a BP cuff above systolic pressure for 3 minutes induces carpal spasm. Calcium is 6.9 mg/dL, phosphate is high, Mg is normal, and PTH is low. What is the most likely cause?",
+   "options": {
+    "A": "Pseudohypoparathyroidism",
+    "B": "Vitamin D deficiency",
+    "C": "Hypoparathyroidism from parathyroid injury",
+    "D": "Hypomagnesemia"
+   },
+   "correct": "C",
+   "explanation": "Low calcium, high phosphate and low PTH after neck surgery indicate hypoparathyroidism; the cuff-induced carpal spasm is Trousseau sign. Vitamin D deficiency and pseudohypoparathyroidism both cause elevated PTH."
+  },
+  {
+   "id": "q_2cab52b8",
+   "topics": [
+    "Hypocalcemia: Hypoparathyroidism, Vitamin D Deficiency & Trousseau Sign"
+   ],
+   "q": "A 70-year-old institutionalized woman with little sun exposure has diffuse bone pain and proximal weakness. Calcium is 7.8 mg/dL and phosphate is low. Which additional findings are expected?",
+   "options": {
+    "A": "High PTH and low 25-OH vitamin D",
+    "B": "High PTH and high phosphate",
+    "C": "Low PTH and high 25-OH vitamin D",
+    "D": "Low PTH and low phosphate"
+   },
+   "correct": "A",
+   "explanation": "Vitamin D deficiency lowers calcium absorption, causing secondary hyperparathyroidism that wastes phosphate in urine (low phosphate). Low PTH with high phosphate would indicate hypoparathyroidism."
+  },
+  {
+   "id": "q_39110eb6",
+   "topics": [
+    "Hypocalcemia: Hypoparathyroidism, Vitamin D Deficiency & Trousseau Sign"
+   ],
+   "q": "A 35-year-old man has carpopedal spasm and a seizure. Calcium is 6.2 mg/dL and ECG shows QT prolongation. What is the best initial treatment?",
+   "options": {
+    "A": "IV calcium gluconate",
+    "B": "Oral calcitriol alone",
+    "C": "Oral calcium carbonate",
+    "D": "IV furosemide"
+   },
+   "correct": "A",
+   "explanation": "Symptomatic severe hypocalcemia with seizure or QT prolongation requires IV calcium gluconate with cardiac monitoring. Oral therapy and calcitriol act too slowly for an acute emergency."
+  },
+  {
+   "id": "q_e1ff6132",
+   "topics": [
+    "Hypercalcemia: Malignancy vs Hyperparathyroidism & Bisphosphonates"
+   ],
+   "q": "A 62-year-old smoker with a cavitating lung mass has confusion and polyuria. Calcium is 14.2 mg/dL, PTH is low, and phosphate is low. Squamous cell carcinoma is found. What is the most likely mechanism?",
+   "options": {
+    "A": "Secretion of PTH-related peptide",
+    "B": "Hypervitaminosis D",
+    "C": "Extrarenal 1-alpha-hydroxylase activity",
+    "D": "Ectopic secretion of PTH"
+   },
+   "correct": "A",
+   "explanation": "Squamous cell cancers commonly secrete PTHrP, causing humoral hypercalcemia of malignancy with suppressed PTH. Extrarenal calcitriol production occurs in lymphoma and granulomatous disease."
+  },
+  {
+   "id": "q_d0b17a42",
+   "topics": [
+    "Hypercalcemia: Malignancy vs Hyperparathyroidism & Bisphosphonates"
+   ],
+   "q": "A 56-year-old woman with asymptomatic primary hyperparathyroidism asks about surgery. Which finding is an indication for parathyroidectomy?",
+   "options": {
+    "A": "Age 62 years",
+    "B": "Serum calcium 0.8 mg/dL above the upper limit of normal",
+    "C": "24-hour urinary calcium of 180 mg",
+    "D": "DXA T-score of -2.8 at the femoral neck"
+   },
+   "correct": "D",
+   "explanation": "Osteoporosis (T-score at or below -2.5) is an indication for surgery in asymptomatic primary hyperparathyroidism. Other triggers: age under 50, calcium more than 1 mg/dL above normal, eGFR under 60, kidney stones, or urinary calcium over 400 mg/day."
+  },
+  {
+   "id": "q_adc24c36",
+   "topics": [
+    "Hypercalcemia: Malignancy vs Hyperparathyroidism & Bisphosphonates"
+   ],
+   "q": "A 66-year-old man with metastatic prostate cancer has calcium of 13.8 mg/dL with low PTH. He has received IV normal saline. What is the most appropriate next treatment to provide sustained calcium reduction?",
+   "options": {
+    "A": "Oral alendronate",
+    "B": "IV zoledronic acid",
+    "C": "Hydrochlorothiazide",
+    "D": "Calcitriol"
+   },
+   "correct": "B",
+   "explanation": "After hydration, IV bisphosphonates such as zoledronic acid inhibit osteoclast resorption and give sustained control in malignancy-associated hypercalcemia. Thiazides raise calcium and calcitriol worsens hypercalcemia."
+  },
+  {
+   "id": "q_7b7395f3",
+   "topics": [
+    "Acid-Base: Anion Gap & Non-Anion Gap Metabolic Acidosis"
+   ],
+   "q": "A 28-year-old man has 3 days of severe watery diarrhea. Labs: Na 138, K 3.1, Cl 114, HCO3 14 mEq/L, with pH 7.28. What is the most likely cause of his acid-base disorder?",
+   "options": {
+    "A": "Bicarbonate loss from diarrhea",
+    "B": "Methanol ingestion",
+    "C": "Diabetic ketoacidosis",
+    "D": "Lactic acidosis"
+   },
+   "correct": "A",
+   "explanation": "The anion gap is 10 (normal), so this is a hyperchloremic non-anion gap metabolic acidosis from stool bicarbonate loss. DKA, lactic acidosis and methanol raise the anion gap."
+  },
+  {
+   "id": "q_290db31d",
+   "topics": [
+    "Acid-Base: Anion Gap & Non-Anion Gap Metabolic Acidosis"
+   ],
+   "q": "An alcoholic man is found confused with tachypnea. pH is 7.15, HCO3 8, anion gap 28, osmolar gap is elevated, and urinalysis shows envelope-shaped crystals. What is the best treatment?",
+   "options": {
+    "A": "Fomepizole",
+    "B": "IV thiamine only",
+    "C": "Oral activated charcoal",
+    "D": "N-acetylcysteine"
+   },
+   "correct": "A",
+   "explanation": "Ethylene glycol causes high anion gap acidosis with calcium oxalate crystals; fomepizole blocks alcohol dehydrogenase, with dialysis for severe cases. Charcoal does not bind alcohols effectively."
+  },
+  {
+   "id": "q_71837651",
+   "topics": [
+    "Acid-Base: Anion Gap & Non-Anion Gap Metabolic Acidosis"
+   ],
+   "q": "A 35-year-old woman with Sjogren syndrome has HCO3 14, Cl 112, K 3.0, anion gap 10, urine pH 6.6, and a positive urine anion gap. What is the diagnosis?",
+   "options": {
+    "A": "Diarrhea",
+    "B": "Type 4 renal tubular acidosis",
+    "C": "Type 2 (proximal) renal tubular acidosis",
+    "D": "Type 1 (distal) renal tubular acidosis"
+   },
+   "correct": "D",
+   "explanation": "Normal-gap acidosis with hypokalemia, urine pH above 5.5 and a positive urine anion gap (impaired NH4+ excretion) indicates distal RTA. Type 4 causes hyperkalemia, and diarrhea gives a negative urine anion gap."
+  },
+  {
+   "id": "q_ed809559",
+   "topics": [
+    "Metabolic Alkalosis: Saline-Responsive vs Saline-Resistant"
+   ],
+   "q": "A 24-year-old man with persistent vomiting for 4 days has pH 7.52, HCO3 36, K 2.9. Which urinary chloride and treatment fit best?",
+   "options": {
+    "A": "Urine Cl over 20 mEq/L; spironolactone",
+    "B": "Urine Cl over 20 mEq/L; isotonic saline",
+    "C": "Urine Cl under 20 mEq/L; isotonic saline with KCl",
+    "D": "Urine Cl under 20 mEq/L; acetazolamide only"
+   },
+   "correct": "C",
+   "explanation": "Vomiting causes chloride-depleted, saline-responsive alkalosis with low urine chloride; volume and potassium repletion correct it. Saline-resistant causes have high urine chloride."
+  },
+  {
+   "id": "q_ffcfdcc0",
+   "topics": [
+    "Metabolic Alkalosis: Saline-Responsive vs Saline-Resistant"
+   ],
+   "q": "A 19-year-old has hypertension, K 2.8, and HCO3 33. Plasma renin and aldosterone are both low, and he does not respond to spironolactone. What is the best treatment?",
+   "options": {
+    "A": "Adrenalectomy",
+    "B": "Amiloride",
+    "C": "Hydrochlorothiazide",
+    "D": "Furosemide"
+   },
+   "correct": "B",
+   "explanation": "This is Liddle syndrome, from gain-of-function of the epithelial sodium channel (ENaC); amiloride or triamterene blocks the channel. Aldosterone antagonists fail because aldosterone is already low."
+  },
+  {
+   "id": "q_24ac3af6",
+   "topics": [
+    "Metabolic Alkalosis: Saline-Responsive vs Saline-Resistant"
+   ],
+   "q": "A 26-year-old has muscle cramps, K 2.7, HCO3 31, normal BP, hypomagnesemia, and low urinary calcium. What is the diagnosis?",
+   "options": {
+    "A": "Surreptitious vomiting",
+    "B": "Bartter syndrome",
+    "C": "Liddle syndrome",
+    "D": "Gitelman syndrome"
+   },
+   "correct": "D",
+   "explanation": "Gitelman syndrome (NCC defect in the distal tubule) mimics thiazide use: hypokalemic alkalosis, hypomagnesemia, hypocalciuria and normal BP. Bartter mimics loop diuretics with hypercalciuria."
+  },
+  {
+   "id": "q_aa09b37b",
+   "topics": [
+    "Respiratory Acidosis & Alkalosis: Primary & Compensatory Changes"
+   ],
+   "q": "A 68-year-old man with chronic COPD has stable PCO2 of 70 mmHg (baseline normal 40) with normal HCO3 of 24 before. Which HCO3 is expected with appropriate chronic compensation?",
+   "options": {
+    "A": "About 45 mEq/L",
+    "B": "About 25 mEq/L",
+    "C": "About 35 mEq/L",
+    "D": "About 27 mEq/L"
+   },
+   "correct": "C",
+   "explanation": "In chronic respiratory acidosis HCO3 rises about 3.5-4 mEq/L per 10 mmHg rise in PCO2, so about 35. A rise of 1 per 10 mmHg (about 27) is the acute response."
+  },
+  {
+   "id": "q_5a1d524b",
+   "topics": [
+    "Respiratory Acidosis & Alkalosis: Primary & Compensatory Changes"
+   ],
+   "q": "A 22-year-old anxious woman hyperventilates and develops perioral tingling and carpal spasm. ABG: pH 7.56, PCO2 22, HCO3 21. What explains her paresthesias?",
+   "options": {
+    "A": "Increased PTH secretion",
+    "B": "Decreased total body calcium",
+    "C": "Hypomagnesemia from renal wasting",
+    "D": "Increased albumin binding of calcium lowering ionized calcium"
+   },
+   "correct": "D",
+   "explanation": "Alkalemia increases calcium binding to albumin, lowering ionized calcium without changing total calcium and causing neuromuscular irritability."
+  },
+  {
+   "id": "q_48c846e2",
+   "topics": [
+    "Respiratory Acidosis & Alkalosis: Primary & Compensatory Changes"
+   ],
+   "q": "An unresponsive man has RR 5 and pinpoint pupils. ABG on room air: pH 7.18, PCO2 80, HCO3 28, PaO2 48, with a normal A-a gradient. What is the mechanism of his hypoxemia?",
+   "options": {
+    "A": "Ventilation-perfusion mismatch",
+    "B": "Diffusion impairment",
+    "C": "Right-to-left shunt",
+    "D": "Alveolar hypoventilation"
+   },
+   "correct": "D",
+   "explanation": "Opioid overdose causes pure hypoventilation: PCO2 rises, PaO2 falls, and the A-a gradient is normal. The other mechanisms widen the A-a gradient."
+  },
+  {
+   "id": "q_a0b2fe68",
+   "topics": [
+    "Renal Calculi: Types (Calcium Oxalate, Uric Acid, Struvite, Cystine), Imaging & Prevention"
+   ],
+   "q": "A 24-year-old man has recurrent stones. Urinalysis shows hexagonal crystals, and a urine nitroprusside test is positive. What is the underlying defect?",
+   "options": {
+    "A": "Excess urinary uric acid",
+    "B": "Impaired proximal tubular reabsorption of dibasic amino acids",
+    "C": "Hyperoxaluria from ileal disease",
+    "D": "Urease-producing bacterial infection"
+   },
+   "correct": "B",
+   "explanation": "Cystinuria is an autosomal recessive defect of the proximal tubule transporter for cystine, ornithine, lysine and arginine. Management is hydration and urinary alkalinization."
+  },
+  {
+   "id": "q_b5509113",
+   "topics": [
+    "Renal Calculi: Types (Calcium Oxalate, Uric Acid, Struvite, Cystine), Imaging & Prevention"
+   ],
+   "q": "A 58-year-old man with gout has recurrent renal colic; stones are not seen on plain radiograph but appear on non-contrast CT. Urine pH is 5.1. Which is the best preventive measure?",
+   "options": {
+    "A": "Hydrochlorothiazide only",
+    "B": "Low-calcium diet",
+    "C": "Potassium citrate to alkalinize urine",
+    "D": "Urinary acidification with ammonium chloride"
+   },
+   "correct": "C",
+   "explanation": "Uric acid stones are radiolucent and form in acidic urine; potassium citrate (target pH about 6-6.5) with hydration dissolves and prevents them. Acidifying urine worsens them."
+  },
+  {
+   "id": "q_6cfb4632",
+   "topics": [
+    "Renal Calculi: Types (Calcium Oxalate, Uric Acid, Struvite, Cystine), Imaging & Prevention"
+   ],
+   "q": "A 42-year-old woman with recurrent Proteus UTIs has flank pain and a staghorn calculus. Urine pH is 8. What is the best management?",
+   "options": {
+    "A": "Percutaneous nephrolithotomy with antibiotics",
+    "B": "Potassium citrate",
+    "C": "Extracorporeal shock wave lithotripsy alone",
+    "D": "Hydrochlorothiazide"
+   },
+   "correct": "A",
+   "explanation": "Struvite stones form in alkaline urine due to urease-producing bacteria and are managed by complete surgical removal (PCNL) plus antibiotics. Residual fragments perpetuate infection, so ESWL alone is inadequate."
+  },
+  {
+   "id": "q_d3c5461d",
+   "topics": [
+    "Renal Cell Carcinoma: Clear Cell, VHL Mutation & Targeted Therapy"
+   ],
+   "q": "A 58-year-old man has flank pain, hematuria, and a palpable flank mass. Hemoglobin is 18.5 g/dL. What explains the erythrocytosis?",
+   "options": {
+    "A": "Ectopic erythropoietin production",
+    "B": "Renin overproduction",
+    "C": "PTHrP secretion",
+    "D": "Hypoxia from lung metastases"
+   },
+   "correct": "A",
+   "explanation": "Renal cell carcinoma can secrete erythropoietin as a paraneoplastic effect. Renin and PTHrP cause hypertension and hypercalcemia instead."
+  },
+  {
+   "id": "q_d2c3d3aa",
+   "topics": [
+    "Renal Cell Carcinoma: Clear Cell, VHL Mutation & Targeted Therapy"
+   ],
+   "q": "A 30-year-old woman has retinal and cerebellar hemangioblastomas and bilateral renal masses. A VHL mutation is found. What is the downstream effect?",
+   "options": {
+    "A": "Constitutive RET activation",
+    "B": "Loss of p53 function",
+    "C": "Stabilization of HIF with increased VEGF production",
+    "D": "Increased TSC1 activity"
+   },
+   "correct": "C",
+   "explanation": "VHL normally degrades HIF-1alpha; its loss lets HIF accumulate and upregulate VEGF and PDGF, driving clear cell RCC and hemangioblastomas."
+  },
+  {
+   "id": "q_12da907c",
+   "topics": [
+    "Renal Cell Carcinoma: Clear Cell, VHL Mutation & Targeted Therapy"
+   ],
+   "q": "A 64-year-old man has metastatic clear cell renal carcinoma. Which targeted therapy is most appropriate?",
+   "options": {
+    "A": "BCR-ABL inhibitor",
+    "B": "EGFR inhibitor",
+    "C": "VEGF receptor tyrosine kinase inhibitor",
+    "D": "BRAF inhibitor"
+   },
+   "correct": "C",
+   "explanation": "Because VHL loss drives VEGF signalling, VEGFR tyrosine kinase inhibitors such as sunitinib or axitinib are effective in clear cell RCC. The others target unrelated pathways."
+  },
+  {
+   "id": "q_cb43f928",
+   "topics": [
+    "Bladder Cancer: Transitional Cell, Grading & TURBT"
+   ],
+   "q": "A 66-year-old smoker has painless gross hematuria. Urinalysis shows no infection. What is the best next step?",
+   "options": {
+    "A": "Urine culture and antibiotics",
+    "B": "Cystoscopy and CT urography",
+    "C": "Observation",
+    "D": "PSA measurement alone"
+   },
+   "correct": "B",
+   "explanation": "Painless hematuria in a smoker suggests urothelial carcinoma and needs cystoscopy with upper tract imaging. Treating empirically delays diagnosis."
+  },
+  {
+   "id": "q_488ae1d4",
+   "topics": [
+    "Bladder Cancer: Transitional Cell, Grading & TURBT"
+   ],
+   "q": "A 50-year-old Egyptian farmer with chronic Schistosoma haematobium infection develops hematuria. Which tumor is most likely?",
+   "options": {
+    "A": "Urothelial carcinoma",
+    "B": "Small cell carcinoma",
+    "C": "Adenocarcinoma of the urachus",
+    "D": "Squamous cell carcinoma"
+   },
+   "correct": "D",
+   "explanation": "Chronic S. haematobium infection causes squamous metaplasia and squamous cell carcinoma of the bladder. In the US, urothelial carcinoma predominates."
+  },
+  {
+   "id": "q_0346a66c",
+   "topics": [
+    "Bladder Cancer: Transitional Cell, Grading & TURBT"
+   ],
+   "q": "TURBT of a bladder tumor in a 70-year-old shows high-grade T1 urothelial carcinoma with muscularis propria uninvolved. What is the best adjuvant therapy?",
+   "options": {
+    "A": "Systemic cisplatin only",
+    "B": "Radical cystectomy immediately for all patients",
+    "C": "Observation without therapy",
+    "D": "Intravesical BCG"
+   },
+   "correct": "D",
+   "explanation": "High-grade non-muscle-invasive disease is treated with TURBT followed by intravesical BCG to reduce recurrence and progression. Cystectomy is for muscle-invasive disease or BCG failure."
+  },
+  {
+   "id": "q_b0476ee9",
+   "topics": [
+    "Hemodialysis: Adequacy (Kt/V), Vascular Access & Complications"
+   ],
+   "q": "What is the minimum recommended single-pool Kt/V per session for thrice-weekly hemodialysis?",
+   "options": {
+    "A": "0.8",
+    "B": "2.5",
+    "C": "3.0",
+    "D": "1.2"
+   },
+   "correct": "D",
+   "explanation": "Guidelines recommend a minimum delivered spKt/V of 1.2 per session (target about 1.4). Values near 0.8 are inadequate."
+  },
+  {
+   "id": "q_912df66f",
+   "topics": [
+    "Hemodialysis: Adequacy (Kt/V), Vascular Access & Complications"
+   ],
+   "q": "A 55-year-old man with stage 5 CKD will begin long-term hemodialysis. Which vascular access is preferred?",
+   "options": {
+    "A": "Tunneled internal jugular catheter",
+    "B": "Autogenous arteriovenous fistula",
+    "C": "Non-tunneled catheter",
+    "D": "Synthetic AV graft"
+   },
+   "correct": "B",
+   "explanation": "Native AV fistulas have the best long-term patency and the lowest infection and thrombosis rates. Catheters carry the highest infection risk."
+  },
+  {
+   "id": "q_1c846cad",
+   "topics": [
+    "Hemodialysis: Adequacy (Kt/V), Vascular Access & Complications"
+   ],
+   "q": "A 62-year-old man on hemodialysis for 12 years has carpal tunnel syndrome, arthralgias, and cystic bone lesions. What is the likely cause?",
+   "options": {
+    "A": "AL amyloidosis",
+    "B": "Beta-2 microglobulin amyloidosis",
+    "C": "Aluminum toxicity",
+    "D": "Secondary hyperparathyroidism alone"
+   },
+   "correct": "B",
+   "explanation": "Dialysis-related amyloidosis from beta-2 microglobulin deposition occurs after long-term dialysis. Beta-2 microglobulin is poorly cleared by dialysis."
+  },
+  {
+   "id": "q_0f987aa0",
+   "topics": [
+    "Peritoneal Dialysis: CAPD vs APD, Peritonitis Management"
+   ],
+   "q": "A patient on CAPD has abdominal pain and cloudy effluent. Which effluent finding confirms peritonitis?",
+   "options": {
+    "A": "WBC over 5/uL",
+    "B": "WBC over 100/uL with more than 50% neutrophils",
+    "C": "Protein over 10 g/dL",
+    "D": "Positive effluent glucose"
+   },
+   "correct": "B",
+   "explanation": "Peritonitis is diagnosed by effluent WBC over 100/uL (after dwell of at least 2 hours) with over 50% neutrophils."
+  },
+  {
+   "id": "q_8b66aa0d",
+   "topics": [
+    "Peritoneal Dialysis: CAPD vs APD, Peritonitis Management"
+   ],
+   "q": "A PD patient has cloudy effluent and abdominal tenderness. Effluent cell count confirms peritonitis. What is the best empiric treatment?",
+   "options": {
+    "A": "Immediate catheter removal",
+    "B": "Oral amoxicillin",
+    "C": "Intraperitoneal antibiotics covering gram-positive and gram-negative organisms",
+    "D": "Intravenous antifungals"
+   },
+   "correct": "C",
+   "explanation": "Empiric intraperitoneal antibiotics (such as vancomycin plus a gram-negative agent) are standard, since staphylococci and gram-negatives are common. Catheter removal is for refractory or fungal cases."
+  },
+  {
+   "id": "q_b952530b",
+   "topics": [
+    "Peritoneal Dialysis: CAPD vs APD, Peritonitis Management"
+   ],
+   "q": "A 34-year-old teacher on peritoneal dialysis wants to avoid exchanges during work hours. Which modality fits best?",
+   "options": {
+    "A": "CAPD with 4 daytime exchanges",
+    "B": "In-center hemodialysis only",
+    "C": "Automated PD with an overnight cycler",
+    "D": "Nocturnal hemofiltration"
+   },
+   "correct": "C",
+   "explanation": "APD uses a machine to perform nightly cycles, freeing the daytime. CAPD requires manual exchanges throughout the day."
+  },
+  {
+   "id": "q_170b9564",
+   "topics": [
+    "Continuous Renal Replacement Therapy (CRRT): CVVHD vs CVVHDF"
+   ],
+   "q": "Which describes CVVHDF?",
+   "options": {
+    "A": "Ultrafiltration only",
+    "B": "Solute removal by convection only",
+    "C": "Solute removal by diffusion only",
+    "D": "Both diffusion and convection"
+   },
+   "correct": "D",
+   "explanation": "CVVHDF combines dialysate (diffusion) with ultrafiltrate and replacement fluid (convection). CVVHD uses diffusion only, and CVVH convection only."
+  },
+  {
+   "id": "q_a53735b3",
+   "topics": [
+    "Continuous Renal Replacement Therapy (CRRT): CVVHD vs CVVHDF"
+   ],
+   "q": "A 60-year-old ICU patient with septic shock, oliguric AKI, and fluid overload is on high-dose vasopressors. Why is CRRT preferred over intermittent HD?",
+   "options": {
+    "A": "Eliminates need for vascular access",
+    "B": "Faster clearance of toxins",
+    "C": "No need for anticoagulation",
+    "D": "Better hemodynamic tolerance from slow continuous fluid removal"
+   },
+   "correct": "D",
+   "explanation": "CRRT removes solutes and fluid gradually, reducing hypotension in unstable patients. Intermittent HD is faster but poorly tolerated."
+  },
+  {
+   "id": "q_bccf554e",
+   "topics": [
+    "Continuous Renal Replacement Therapy (CRRT): CVVHD vs CVVHDF"
+   ],
+   "q": "A patient with liver failure on CRRT with regional citrate has rising total calcium, falling ionized calcium, and an anion gap metabolic acidosis. What is the cause?",
+   "options": {
+    "A": "Citrate accumulation",
+    "B": "Dialysis disequilibrium",
+    "C": "Hypermagnesemia",
+    "D": "Heparin-induced thrombocytopenia"
+   },
+   "correct": "A",
+   "explanation": "Citrate chelates calcium; with impaired hepatic metabolism it accumulates, producing low ionized calcium and anion gap acidosis. Total/ionized calcium ratio rises."
+  },
+  {
+   "id": "q_1a40030c",
+   "topics": [
+    "Kidney Transplantation: UNOS Criteria, HLA Matching & Rejection Types"
+   ],
+   "q": "At what eGFR may an adult with CKD be listed and begin accruing waiting time for a deceased donor kidney?",
+   "options": {
+    "A": "10 mL/min or less",
+    "B": "20 mL/min or less",
+    "C": "30 mL/min or less",
+    "D": "Only after starting dialysis"
+   },
+   "correct": "B",
+   "explanation": "UNOS allows listing and waiting time accrual at eGFR of 20 mL/min or less, or from dialysis start. Preemptive listing improves outcomes."
+  },
+  {
+   "id": "q_c153d1c8",
+   "topics": [
+    "Kidney Transplantation: UNOS Criteria, HLA Matching & Rejection Types"
+   ],
+   "q": "Which HLA locus matching has the greatest effect on graft survival?",
+   "options": {
+    "A": "HLA-A",
+    "B": "HLA-C",
+    "C": "HLA-DP",
+    "D": "HLA-DR"
+   },
+   "correct": "D",
+   "explanation": "Matching at HLA-DR carries the greatest weight, then HLA-B and A. ABO compatibility and a negative crossmatch are also required."
+  },
+  {
+   "id": "q_f975eecd",
+   "topics": [
+    "Kidney Transplantation: UNOS Criteria, HLA Matching & Rejection Types"
+   ],
+   "q": "Three months after kidney transplant, a patient has rising creatinine. Biopsy shows interstitial lymphocytic infiltrate with tubulitis and no C4d staining. What is the best treatment?",
+   "options": {
+    "A": "High-dose IV methylprednisolone",
+    "B": "Reduce all immunosuppression",
+    "C": "Transplant nephrectomy",
+    "D": "Plasmapheresis alone"
+   },
+   "correct": "A",
+   "explanation": "This is acute cellular (T-cell mediated) rejection, treated with pulse corticosteroids. Plasmapheresis is for antibody-mediated rejection with C4d."
+  },
+  {
+   "id": "q_ddcb217d",
+   "topics": [
+    "Immunosuppression Post-Transplant: Calcineurin Inhibitors & Complications"
+   ],
+   "q": "A transplant patient on immunosuppression has gingival hyperplasia and hirsutism. Which drug is responsible?",
+   "options": {
+    "A": "Cyclosporine",
+    "B": "Mycophenolate",
+    "C": "Tacrolimus",
+    "D": "Sirolimus"
+   },
+   "correct": "A",
+   "explanation": "Cyclosporine causes gingival hyperplasia and hirsutism. Tacrolimus causes more tremor and new-onset diabetes."
+  },
+  {
+   "id": "q_97fb3766",
+   "topics": [
+    "Immunosuppression Post-Transplant: Calcineurin Inhibitors & Complications"
+   ],
+   "q": "A patient on tacrolimus has rising creatinine, K 5.8, and a high trough level. What is the main mechanism of acute nephrotoxicity?",
+   "options": {
+    "A": "Efferent arteriolar dilation",
+    "B": "Interstitial nephritis",
+    "C": "Tubular crystal obstruction",
+    "D": "Afferent arteriolar vasoconstriction"
+   },
+   "correct": "D",
+   "explanation": "Calcineurin inhibitors constrict the afferent arteriole, lowering GFR; this is dose-dependent and reversible. They also cause hyperkalemia and hypomagnesemia."
+  },
+  {
+   "id": "q_0a3c0604",
+   "topics": [
+    "Immunosuppression Post-Transplant: Calcineurin Inhibitors & Complications"
+   ],
+   "q": "A transplant recipient on tacrolimus develops tremor and rising creatinine after an antibiotic course. Which antibiotic most likely raised tacrolimus levels?",
+   "options": {
+    "A": "Amoxicillin",
+    "B": "Clarithromycin",
+    "C": "Nafcillin",
+    "D": "Rifampin"
+   },
+   "correct": "B",
+   "explanation": "Clarithromycin inhibits CYP3A4, increasing tacrolimus levels. Rifampin and nafcillin induce CYP3A4 and lower levels."
+  },
+  {
+   "id": "q_0eb41ce3",
+   "topics": [
+    "Drug Dosing Adjustments in Renal Impairment"
+   ],
+   "q": "A 68-year-old woman with type 2 diabetes has eGFR 25 mL/min. Which medication should be stopped?",
+   "options": {
+    "A": "Atorvastatin",
+    "B": "Linagliptin",
+    "C": "Metformin",
+    "D": "Insulin"
+   },
+   "correct": "C",
+   "explanation": "Metformin is contraindicated at eGFR below 30 due to lactic acidosis risk. Linagliptin needs no renal dose adjustment."
+  },
+  {
+   "id": "q_e0b33836",
+   "topics": [
+    "Drug Dosing Adjustments in Renal Impairment"
+   ],
+   "q": "A patient with CKD stage 5 needs postoperative analgesia. Which opioid should be avoided?",
+   "options": {
+    "A": "Hydromorphone",
+    "B": "Fentanyl",
+    "C": "Meperidine",
+    "D": "Methadone"
+   },
+   "correct": "C",
+   "explanation": "Meperidine's metabolite normeperidine accumulates in renal failure and causes seizures. Fentanyl is preferred in renal impairment."
+  },
+  {
+   "id": "q_224e3ff7",
+   "topics": [
+    "Drug Dosing Adjustments in Renal Impairment"
+   ],
+   "q": "A 55-year-old with eGFR 18 mL/min had a gadolinium MRI; 3 weeks later he has skin thickening, woody induration, and joint contractures. What is the diagnosis?",
+   "options": {
+    "A": "Cellulitis",
+    "B": "Scleroderma renal crisis",
+    "C": "Eosinophilic fasciitis",
+    "D": "Nephrogenic systemic fibrosis"
+   },
+   "correct": "D",
+   "explanation": "Nephrogenic systemic fibrosis follows gadolinium exposure in advanced kidney disease (eGFR under 30), particularly with older linear agents."
+  }
+ ]
+}

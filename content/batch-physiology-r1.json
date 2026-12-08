@@ -1,0 +1,379 @@
+[
+ {
+  "specialty": "Physiology",
+  "topic": "Cell Membrane: Transport Mechanisms & Ion Channels",
+  "q": "A 6-month-old boy has watery, acidic diarrhea and failure to thrive that begins with any feeding containing glucose or galactose and resolves when fructose-based formula is used. Defective absorption of glucose and galactose across the apical enterocyte membrane is due to a defect in which transport mechanism?",
+  "options": {
+   "A": "Facilitated diffusion via GLUT5",
+   "B": "Secondary active transport via SGLT1 coupled to Na+",
+   "C": "Primary active transport via Na+/K+-ATPase",
+   "D": "Simple diffusion through the lipid bilayer"
+  },
+  "correct": "B",
+  "explanation": "Glucose and galactose enter enterocytes by SGLT1, a secondary active symporter driven by the Na+ gradient maintained by the basolateral Na+/K+-ATPase. GLUT5 transports fructose by facilitated diffusion, and the ATPase itself is not the glucose carrier."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Resting Membrane Potential & Action Potentials",
+  "q": "During the rapid upstroke (phase 0) of a nerve action potential, which change in membrane conductance is primarily responsible?",
+  "options": {
+   "A": "Increased Na+ conductance through voltage-gated channels",
+   "B": "Increased K+ conductance through voltage-gated channels",
+   "C": "Decreased Cl- conductance",
+   "D": "Increased Ca2+ conductance through L-type channels"
+  },
+  "correct": "A",
+  "explanation": "Depolarization in neuronal and skeletal muscle action potentials results from opening of voltage-gated Na+ channels, driving the membrane toward ENa. K+ conductance increases later and causes repolarization; L-type Ca2+ channels underlie the plateau in cardiac myocytes."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Homeostasis & Negative/Positive Feedback Loops",
+  "q": "Which of the following physiologic processes is an example of positive feedback?",
+  "options": {
+   "A": "Increased baroreceptor firing lowering heart rate after a rise in blood pressure",
+   "B": "Insulin release falling as plasma glucose decreases",
+   "C": "Rising oxytocin release as uterine cervical stretch increases during labor",
+   "D": "Increased ADH secretion in response to elevated plasma osmolality"
+  },
+  "correct": "C",
+  "explanation": "Cervical stretch stimulates oxytocin release, which increases uterine contractions and further stretch, amplifying the response until delivery. The other options are negative feedback loops that restore a set point."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Cardiac Cycle: Systole, Diastole & Heart Sounds",
+  "q": "A 24-year-old woman has a faint low-pitched sound heard best at the apex in early diastole, approximately 0.12-0.18 s after S2. Which event is responsible for this sound in a young healthy adult?",
+  "options": {
+   "A": "Closure of the aortic valve",
+   "B": "Atrial contraction against a stiff ventricle",
+   "C": "Closure of the mitral valve",
+   "D": "Rapid passive ventricular filling"
+  },
+  "correct": "D",
+  "explanation": "A physiologic S3 in young people reflects rapid early diastolic ventricular filling. S4 is caused by atrial contraction into a stiff ventricle, and S1 and S2 are caused by AV and semilunar valve closure respectively."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Blood Pressure Regulation: Baroreceptors & RAAS",
+  "q": "A 45-year-old man standing up quickly from a supine position feels lightheaded. Which immediate compensatory response occurs?",
+  "options": {
+   "A": "Decreased carotid sinus firing, increased sympathetic outflow and decreased vagal tone",
+   "B": "Increased carotid sinus firing, increased sympathetic outflow",
+   "C": "Increased carotid sinus firing, decreased vagal tone",
+   "D": "Decreased carotid sinus firing, increased vagal tone"
+  },
+  "correct": "A",
+  "explanation": "Standing lowers arterial pressure at the carotid sinus, reducing afferent firing via CN IX; the medullary response raises sympathetic outflow and withdraws parasympathetic tone, increasing heart rate and vascular resistance. Options with increased baroreceptor firing describe the response to hypertension."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Starling's Law of the Heart",
+  "q": "In an isolated heart preparation, end-diastolic volume is increased while afterload and contractility remain constant. Which change would be expected?",
+  "options": {
+   "A": "Decreased stroke volume due to reduced sarcomere overlap",
+   "B": "Increased stroke volume due to greater sarcomere length and Ca2+ sensitivity",
+   "C": "Unchanged stroke volume because contractility is unchanged",
+   "D": "Decreased stroke volume due to increased afterload"
+  },
+  "correct": "B",
+  "explanation": "By the Frank-Starling mechanism, greater preload stretches sarcomeres toward optimal length, increasing Ca2+ sensitivity of troponin C and force of contraction, thus raising stroke volume. Contractility is a separate property that shifts the whole curve."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Microcirculation & Capillary Exchange",
+  "q": "A 7-year-old boy with nephrotic syndrome has periorbital and leg edema. Which change in Starling forces best explains the edema?",
+  "options": {
+   "A": "Increased capillary hydrostatic pressure",
+   "B": "Decreased plasma oncotic pressure",
+   "C": "Increased interstitial oncotic pressure due to lymphatic obstruction",
+   "D": "Decreased capillary permeability"
+  },
+  "correct": "B",
+  "explanation": "Urinary albumin loss lowers plasma oncotic pressure, reducing the force that retains fluid in capillaries, so net filtration increases and edema forms. Increased hydrostatic pressure is typical of heart failure or venous obstruction."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Respiratory Mechanics: Compliance, Resistance & Lung Volumes",
+  "q": "A 68-year-old man with emphysema has increased total lung capacity and a barrel chest. Which change in lung mechanics explains the increased compliance in this disease?",
+  "options": {
+   "A": "Increased surfactant production",
+   "B": "Fibrosis of alveolar septa",
+   "C": "Loss of elastic recoil from destruction of elastin",
+   "D": "Increased surface tension in alveoli"
+  },
+  "correct": "C",
+  "explanation": "Emphysema destroys alveolar walls and elastin, reducing elastic recoil, so lung compliance rises and airways collapse on expiration. Fibrosis and increased surface tension decrease compliance."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Pulmonary Gas Exchange: V/Q Ratio & Diffusion",
+  "q": "A 30-year-old woman develops sudden dyspnea after a long flight. CT angiography shows a large pulmonary embolus occluding the right lower lobe artery. Which V/Q state exists in the affected region?",
+  "options": {
+   "A": "V/Q approaches zero",
+   "B": "V/Q approaches 1",
+   "C": "V/Q approaches infinity",
+   "D": "V/Q is unchanged at about 0.8"
+  },
+  "correct": "C",
+  "explanation": "Occlusion of perfusion with preserved ventilation produces dead space, with V/Q approaching infinity and alveolar gas approaching inspired air composition. Airway obstruction would cause shunt (V/Q approaching zero)."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Oxygen & Carbon Dioxide Transport in Blood",
+  "q": "A patient with severe carbon monoxide poisoning has a normal PaO2. Which finding is expected?",
+  "options": {
+   "A": "Decreased O2 content and rightward shift of the oxyhemoglobin dissociation curve",
+   "B": "Normal O2 content and leftward shift of the curve",
+   "C": "Decreased O2 content and leftward shift of the curve",
+   "D": "Normal O2 content and rightward shift of the curve"
+  },
+  "correct": "C",
+  "explanation": "CO binds hemoglobin with about 200-fold the affinity of O2, lowering O2 saturation and content while PaO2 stays normal, and it shifts the curve left, impairing O2 unloading to tissues."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Acid-Base Balance: Buffer Systems & Compensation",
+  "q": "A 22-year-old woman with type 1 diabetes has pH 7.20, HCO3- 10 mEq/L and a serum anion gap of 24. What is the expected respiratory compensation?",
+  "options": {
+   "A": "Hypoventilation raising PaCO2",
+   "B": "Hyperventilation lowering PaCO2",
+   "C": "Unchanged ventilation",
+   "D": "Renal excretion of bicarbonate"
+  },
+  "correct": "B",
+  "explanation": "In metabolic acidosis, peripheral and central chemoreceptors stimulate hyperventilation (Kussmaul breathing), lowering PaCO2 to partially restore pH. Hypoventilation would be seen in metabolic alkalosis."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Renal Filtration: GFR, Tubular Reabsorption & Secretion",
+  "q": "Constriction of the efferent arteriole by angiotensin II will have which effect on renal hemodynamics?",
+  "options": {
+   "A": "Increased GFR and increased filtration fraction",
+   "B": "Decreased GFR and decreased filtration fraction",
+   "C": "Increased GFR and decreased filtration fraction",
+   "D": "Decreased GFR and increased renal plasma flow"
+  },
+  "correct": "A",
+  "explanation": "Efferent constriction raises glomerular capillary hydrostatic pressure, increasing GFR, while reducing renal plasma flow; filtration fraction (GFR/RPF) therefore rises. Afferent constriction would lower both GFR and RPF."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Renal Concentration & Dilution of Urine",
+  "q": "A 28-year-old man after head trauma has urine output of 10 L/day, urine osmolality 90 mOsm/kg and serum sodium 150 mEq/L. Urine osmolality rises after desmopressin. Which mechanism explains the response?",
+  "options": {
+   "A": "ADH inserts aquaporin-2 channels into collecting duct principal cells",
+   "B": "ADH inhibits Na+-K+-2Cl- cotransporter in the thick ascending limb",
+   "C": "ADH increases GFR",
+   "D": "ADH increases aldosterone secretion"
+  },
+  "correct": "A",
+  "explanation": "This is central diabetes insipidus; ADH acts on V2 receptors to increase cAMP and insert aquaporin-2 into the apical membrane, permitting water reabsorption. Loop diuretics, not ADH, inhibit NKCC2."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Fluid & Electrolyte Balance: Sodium, Potassium, Calcium",
+  "q": "A 60-year-old woman on a thiazide diuretic has a serum calcium of 11.0 mg/dL. Which renal mechanism explains this effect?",
+  "options": {
+   "A": "Decreased calcium reabsorption in the proximal tubule",
+   "B": "Increased calcium reabsorption in the distal convoluted tubule",
+   "C": "Decreased calcium reabsorption in the thick ascending limb",
+   "D": "Increased calcium secretion in the collecting duct"
+  },
+  "correct": "B",
+  "explanation": "Thiazides block the Na+-Cl- cotransporter, lowering intracellular Na+ and enhancing Ca2+ reabsorption via the basolateral Na+/Ca2+ exchanger in the DCT. Loop diuretics reduce Ca2+ reabsorption in the thick ascending limb."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Gastrointestinal Motility: Peristalsis & Segmentation",
+  "q": "Between meals, a repeating cycle of strong contractions sweeps undigested material from the stomach to the colon. Which hormone initiates this activity?",
+  "options": {
+   "A": "Gastrin",
+   "B": "Secretin",
+   "C": "Cholecystokinin",
+   "D": "Motilin"
+  },
+  "correct": "D",
+  "explanation": "Motilin triggers the migrating motor complex during fasting, which clears the stomach and small intestine of residue. Gastrin, secretin and CCK function postprandially, and CCK slows gastric emptying."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "GI Secretion: Saliva, Gastric Acid, Bile, Pancreatic Enzymes",
+  "q": "A patient taking an H2 receptor blocker would have decreased gastric acid secretion primarily by inhibiting which pathway?",
+  "options": {
+   "A": "Vagal ACh stimulation of M3 receptors on parietal cells",
+   "B": "Histamine stimulation of parietal cell cAMP production",
+   "C": "Gastrin stimulation of CCK-B receptors on parietal cells",
+   "D": "Somatostatin inhibition of G cells"
+  },
+  "correct": "B",
+  "explanation": "Histamine from ECL cells binds H2 receptors on parietal cells, raising cAMP and activating the H+/K+-ATPase; H2 blockers prevent this. ACh and gastrin act through separate Ca2+-dependent pathways."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Digestion & Absorption: Carbohydrates, Proteins, Fats",
+  "q": "A 35-year-old woman with chronic pancreatitis has steatorrhea and low vitamin levels. Which vitamin deficiency is expected as a result of fat malabsorption?",
+  "options": {
+   "A": "Vitamin C",
+   "B": "Folate",
+   "C": "Vitamin K",
+   "D": "Thiamine"
+  },
+  "correct": "C",
+  "explanation": "Fat malabsorption impairs absorption of fat-soluble vitamins A, D, E and K, so vitamin K deficiency may cause coagulopathy. Vitamin C, folate and thiamine are water-soluble."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Synaptic Transmission & Neurotransmitters",
+  "q": "At the neuromuscular junction, which event directly triggers vesicle fusion and acetylcholine release from the presynaptic terminal?",
+  "options": {
+   "A": "Na+ influx through ligand-gated channels",
+   "B": "K+ efflux through voltage-gated channels",
+   "C": "Cl- influx through GABA-A receptors",
+   "D": "Ca2+ influx through voltage-gated channels"
+  },
+  "correct": "D",
+  "explanation": "Depolarization opens presynaptic voltage-gated Ca2+ channels, and Ca2+ entry triggers SNARE-mediated vesicle fusion. Botulinum toxin cleaves SNARE proteins, blocking release."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Somatosensory System: Mechanoreception, Pain, Temperature",
+  "q": "A 50-year-old man has loss of pain and temperature sensation in the left arm and shoulder in a cape distribution with preserved vibration sense. Which tract carries pain and temperature, and where does it decussate?",
+  "options": {
+   "A": "Dorsal columns, decussating in the medulla",
+   "B": "Spinothalamic tract, decussating in the anterior white commissure near the level of entry",
+   "C": "Spinocerebellar tract, remaining ipsilateral",
+   "D": "Corticospinal tract, decussating in the pyramids"
+  },
+  "correct": "B",
+  "explanation": "Pain and temperature fibers synapse in the dorsal horn and cross via the anterior white commissure to ascend in the contralateral spinothalamic tract; bilateral cape loss with spared dorsal columns suggests syringomyelia. Dorsal columns carry vibration and cross in the medulla."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Motor System: Upper & Lower Motor Neurons, Reflexes",
+  "q": "A 65-year-old man has weakness with hyperreflexia, spasticity and an extensor plantar response after a stroke. Which finding indicates this is an upper motor neuron lesion rather than lower?",
+  "options": {
+   "A": "Fasciculations",
+   "B": "Marked muscle atrophy",
+   "C": "Positive Babinski sign",
+   "D": "Hypotonia"
+  },
+  "correct": "C",
+  "explanation": "A Babinski sign with spasticity and hyperreflexia indicates corticospinal tract damage. Fasciculations, early marked atrophy and hypotonia are lower motor neuron findings."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Skeletal Muscle Contraction: Cross-Bridge Cycle",
+  "q": "After death, skeletal muscle becomes rigid (rigor mortis). Which cross-bridge cycle step is impaired?",
+  "options": {
+   "A": "Ca2+ binding to troponin C",
+   "B": "ATP binding to myosin to release it from actin",
+   "C": "Power stroke after phosphate release",
+   "D": "Tropomyosin movement off the myosin-binding site"
+  },
+  "correct": "B",
+  "explanation": "Without ATP, myosin heads cannot detach from actin, so cross-bridges stay locked in the rigor state. ATP is needed for detachment, whereas the power stroke occurs after Pi release."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Smooth Muscle Contraction & Regulation",
+  "q": "Which mechanism triggers contraction in vascular smooth muscle?",
+  "options": {
+   "A": "Ca2+ binding to troponin C",
+   "B": "Ca2+ binding to calmodulin and activation of myosin light-chain kinase",
+   "C": "Dephosphorylation of myosin light chain by phosphatase",
+   "D": "Ca2+ binding to tropomyosin directly"
+  },
+  "correct": "B",
+  "explanation": "In smooth muscle, Ca2+-calmodulin activates myosin light-chain kinase, which phosphorylates myosin light chain and permits cross-bridge cycling. Smooth muscle lacks troponin."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Endocrine System: Hormone Classes & Signaling Mechanisms",
+  "q": "Which hormone acts through an intracellular nuclear receptor rather than a cell surface receptor?",
+  "options": {
+   "A": "Glucagon",
+   "B": "Insulin",
+   "C": "Cortisol",
+   "D": "ACTH"
+  },
+  "correct": "C",
+  "explanation": "Steroid hormones like cortisol are lipophilic and bind intracellular receptors that alter gene transcription. Glucagon and ACTH signal via GPCRs, and insulin signals via a receptor tyrosine kinase."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Hypothalamic-Pituitary Axis",
+  "q": "A 32-year-old woman has galactorrhea and amenorrhea. Which hypothalamic factor normally inhibits prolactin secretion?",
+  "options": {
+   "A": "Somatostatin",
+   "B": "Thyrotropin-releasing hormone",
+   "C": "Dopamine",
+   "D": "GnRH"
+  },
+  "correct": "C",
+  "explanation": "Prolactin is under tonic inhibition by hypothalamic dopamine, so pituitary stalk disruption or dopamine antagonists increase prolactin. TRH stimulates prolactin, and somatostatin inhibits GH and TSH."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Thyroid Hormone Synthesis & Action",
+  "q": "Which enzyme catalyzes both iodide oxidation and coupling of iodotyrosines in thyroid hormone synthesis, and is inhibited by propylthiouracil?",
+  "options": {
+   "A": "Thyroid peroxidase",
+   "B": "Thyroglobulin protease",
+   "C": "Sodium-iodide symporter",
+   "D": "5'-deiodinase only"
+  },
+  "correct": "A",
+  "explanation": "Thyroid peroxidase oxidizes iodide, iodinates tyrosine residues on thyroglobulin and couples MIT and DIT; propylthiouracil and methimazole inhibit it. The NIS transports iodide into the cell."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Adrenal Cortex & Medulla Hormones",
+  "q": "A 40-year-old man has episodic headaches, palpitations and hypertension; a tumor of the adrenal medulla is found. Which enzyme converts norepinephrine to epinephrine in the medulla and depends on cortisol?",
+  "options": {
+   "A": "Tyrosine hydroxylase",
+   "B": "Dopamine beta-hydroxylase",
+   "C": "Phenylethanolamine N-methyltransferase",
+   "D": "Catechol-O-methyltransferase"
+  },
+  "correct": "C",
+  "explanation": "PNMT converts norepinephrine to epinephrine and is induced by high local cortisol from the adrenal cortex. Tyrosine hydroxylase is rate-limiting, and COMT degrades catecholamines."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Glucose Regulation: Insulin & Glucagon",
+  "q": "A healthy man fasts overnight. Which hormonal change maintains his plasma glucose?",
+  "options": {
+   "A": "Increased insulin and decreased glucagon",
+   "B": "Decreased insulin and increased glucagon stimulating hepatic glycogenolysis",
+   "C": "Increased insulin stimulating hepatic glycogenolysis",
+   "D": "Decreased glucagon and increased gluconeogenesis"
+  },
+  "correct": "B",
+  "explanation": "During fasting, low insulin and high glucagon promote hepatic glycogenolysis and gluconeogenesis, raising glucose output. Insulin promotes glucose uptake and storage."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Innate Immunity: Phagocytes, Complement, Natural Killer Cells",
+  "q": "A 5-year-old boy has recurrent Neisseria meningitidis infections. Which complement component deficiency is most likely?",
+  "options": {
+   "A": "C3",
+   "B": "C1 esterase inhibitor",
+   "C": "C5-C9 (membrane attack complex)",
+   "D": "C2 only"
+  },
+  "correct": "C",
+  "explanation": "Deficiency of terminal components C5-C9 impairs formation of the membrane attack complex and predisposes to recurrent Neisseria infections. C3 deficiency causes severe recurrent pyogenic infections, and C1 inhibitor deficiency causes hereditary angioedema."
+ },
+ {
+  "specialty": "Physiology",
+  "topic": "Adaptive Immunity: B Cells, T Cells & Antibodies",
+  "q": "Which immunoglobulin is the first produced in a primary immune response and is a potent activator of the classical complement pathway?",
+  "options": {
+   "A": "IgG",
+   "B": "IgA",
+   "C": "IgE",
+   "D": "IgM"
+  },
+  "correct": "D",
+  "explanation": "IgM is a pentamer produced first in primary responses, and it efficiently fixes complement. IgG predominates in secondary responses and crosses the placenta."
+ }
+]

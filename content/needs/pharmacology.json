@@ -1,0 +1,335 @@
+{
+"specialty": "Pharmacology",
+"topics": [
+{
+"topic": "Pharmacokinetics: Absorption, Distribution, Metabolism & Excretion (ADME)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bioavailability & First-Pass Effect",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Half-Life, Volume of Distribution & Clearance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Loading Dose & Maintenance Dose Calculations",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Therapeutic Index & Therapeutic Drug Monitoring",
+"have": 2,
+"need": 1
+},
+{
+"topic": "CYP450 Drug Interactions: Inducers & Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adverse Drug Reactions: Types A–F",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pharmacogenomics: Slow vs Fast Metabolizers",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cholinergic Agonists: Direct (ACh, Pilocarpine) & Indirect (Neostigmine)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anticholinergics: Atropine, Scopolamine, Ipratropium & Toxicity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenergic Agonists: Alpha & Beta Receptor Pharmacology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alpha Blockers: Prazosin & Tamsulosin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Beta Blockers: Cardioselective vs Non-selective, Indications & Contraindications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ACE Inhibitors & ARBs: Mechanism, Indications & Side Effects",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Calcium Channel Blockers: Dihydropyridines vs Non-dihydropyridines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diuretics: Loop, Thiazide, Potassium-Sparing & Carbonic Anhydrase Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiarrhythmics: Vaughan-Williams Classification (Class I–IV)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Digoxin: Mechanism, Toxicity & Monitoring",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Nitrates: Mechanism of Action & Tolerance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Statins: HMG-CoA Reductase Inhibition & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiplatelets: Aspirin, Clopidogrel, Ticagrelor & Mechanism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anticoagulants: Heparin, LMWH, Warfarin & DOACs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thrombolytics: tPA, Streptokinase & Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bronchodilators: SABA, LABA, SAMA, LAMA Mechanism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Inhaled Corticosteroids: Mechanism & Use in Asthma/COPD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Leukotriene Modifiers: Montelukast & Zafirlukast",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Proton Pump Inhibitors & H2 Blockers: Mechanism & Comparison",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiemetics: Ondansetron, Metoclopramide, Promethazine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laxatives & Antidiarrheals",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aminosalicylates, Corticosteroids & Biologics for IBD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Insulin Types: Rapid, Short, Intermediate & Long-Acting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Oral Antidiabetics: Metformin, Sulfonylureas, GLP-1 Agonists, SGLT2 Inhibitors, DPP-4 Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Drugs: Levothyroxine, Methimazole & PTU",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Corticosteroids: Systemic Pharmacology, Steroid Equivalents & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Oral Contraceptives: Estrogen-Progestin & Progestin-Only",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bisphosphonates: Alendronate, Mechanism & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benzodiazepines: Mechanism, Uses, Tolerance & Dependence",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Non-Benzodiazepine Hypnotics (Z-drugs): Zolpidem & Eszopiclone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiepileptics: Valproate, Carbamazepine, Phenytoin, Levetiracetam",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Newer Antiepileptics: Lamotrigine, Lacosamide, Topiramate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Parkinson's Drugs: Levodopa/Carbidopa, DA Agonists, MAO-B Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antipsychotics: Typical (Haloperidol) vs Atypical (Clozapine, Olanzapine)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antipsychotic Side Effects: EPS, Tardive Dyskinesia, NMS, Metabolic Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "SSRIs & SNRIs: Mechanism, Indications & Sexual Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "TCAs & MAOIs: Uses, Overdose & Drug Interactions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mood Stabilizers: Lithium Toxicity & Monitoring",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Opioid Analgesics: Morphine, Fentanyl, Methadone & Naloxone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "NSAIDs: COX Inhibition, GI Side Effects & Renal Toxicity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Local Anesthetics: Esters vs Amides & Toxicity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "General Anesthetics: Inhalational (MAC) & Intravenous Agents",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuromuscular Blocking Agents: Depolarizing vs Non-depolarizing",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Beta-Lactam Antibiotics: Penicillins, Cephalosporins & Carbapenems",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vancomycin: MRSA Coverage, Infusion Reactions & Monitoring",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Macrolides, Tetracyclines & Aminoglycosides",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fluoroquinolones, Metronidazole & Clindamycin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Trimethoprim-Sulfamethoxazole (TMP-SMX)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antitubercular Drugs: RIPE Regimen & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antifungals: Azoles, Polyenes & Echinocandins",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antivirals: Acyclovir, Oseltamivir, Antiretrovirals (HAART Classes)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiparasitics: Chloroquine, Metronidazole, Albendazole & Ivermectin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cancer Chemotherapy: Alkylating Agents, Antimetabolites & Toxicities",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Targeted Cancer Therapy: Imatinib, Trastuzumab, Bevacizumab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunosuppressants: Cyclosporine, Tacrolimus, Azathioprine, mTOR Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Biologics: TNF-alpha Inhibitors, IL Inhibitors & Mechanism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunoglobulins: IVIG Uses & Rh Immune Globulin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Toxicology: Acetaminophen, Salicylate, Digoxin & TCA Overdose",
+"have": 0,
+"need": 3
+}
+]
+}

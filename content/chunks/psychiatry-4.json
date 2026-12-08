@@ -1,0 +1,90 @@
+{
+"specialty": "Psychiatry",
+"topics": [
+{
+"topic": "Neuroleptic Malignant Syndrome (NMS): Fever, Rigidity & CK",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Serotonin Syndrome: Hunter Criteria & Cyproheptadine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antidepressant Discontinuation Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lithium Toxicity: Monitoring & Management",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Tardive Dyskinesia: Valbenazine & VMAT2 Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Suicidal Ideation & Risk Assessment: Columbia Protocol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Homicidal Ideation & Violence Risk: Tarasoff Duty to Warn",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Electroconvulsive Therapy (ECT): Indications & Procedure",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Transcranial Magnetic Stimulation (TMS)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ketamine & Esketamine for Treatment-Resistant Depression",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Psychotherapy Modalities: CBT, DBT, Psychodynamic, ACT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Psychiatric Emergencies: Agitation Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Involuntary Holds & Competency Assessment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Forensic Psychiatry: Insanity Defense & Criminal Responsibility",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Consultation-Liaison Psychiatry",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Geriatric Psychiatry: Depression, Delirium & Dementia in Elderly",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Child & Adolescent Psychiatry Overview",
+"have": 0,
+"need": 3
+}
+]
+}

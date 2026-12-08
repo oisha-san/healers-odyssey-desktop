@@ -1,0 +1,95 @@
+{
+"specialty": "General Surgery",
+"topics": [
+{
+"topic": "Large Bowel Obstruction: Volvulus & Colorectal Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Volvulus: Sigmoid vs Cecal & Endoscopic/Surgical Detorsion",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Intussusception: Adults vs Pediatric Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diverticulitis: Hinchey Classification & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colorectal Cancer: Staging, Resection & Adjuvant Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colon Polyps: Adenomatous vs Hyperplastic & Colonoscopy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Inflammatory Bowel Disease Surgical Management: Crohn's & UC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemorrhoids: Classification & Treatment Options",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anal Fissure: Conservative & Surgical Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anorectal Abscess & Fistula-in-Ano",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pilonidal Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Femoral Hernia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Umbilical & Ventral Hernia Repair",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Incisional Hernia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hiatal Hernia & Anti-reflux Surgery (Nissen Fundoplication)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Breast Cancer: Lumpectomy, Mastectomy & Sentinel Node Biopsy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Breast Disease: Fibroadenoma, Cyst & Abscess",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gynecomastia: Evaluation & Surgical Management",
+"have": 0,
+"need": 3
+}
+]
+}

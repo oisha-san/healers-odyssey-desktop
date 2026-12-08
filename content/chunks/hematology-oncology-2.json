@@ -1,0 +1,95 @@
+{
+"specialty": "Hematology & Oncology",
+"topics": [
+{
+"topic": "Chronic Lymphocytic Leukemia (CLL): Rai Staging, BTK Inhibitors (Ibrutinib)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Hairy Cell Leukemia: BRAF V600E & Cladribine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hodgkin Lymphoma: Reed-Sternberg Cells, ABVD & PET-Guided Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Non-Hodgkin Lymphoma: B-Cell vs T-Cell, Aggressive vs Indolent",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diffuse Large B-Cell Lymphoma (DLBCL): R-CHOP & CNS Prophylaxis",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Follicular Lymphoma: Grade I–III, Watchful Waiting & Rituximab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mantle Cell Lymphoma: CD5+, Cyclin D1 & BTK Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Burkitt Lymphoma: MYC, Starry Sky Pattern & Intensive Chemo",
+"have": 0,
+"need": 3
+},
+{
+"topic": "T-Cell Lymphomas: Anaplastic Large Cell, Angioimmunoblastic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary CNS Lymphoma: HIV Association, MRI & Methotrexate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Multiple Myeloma: CRAB Criteria, MGUS vs SMM vs MM, Proteasome Inhibitors",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Waldenström Macroglobulinemia: IgM Spike, Hyperviscosity & Ibrutinib",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immune Thrombocytopenic Purpura (ITP): Antiplatelet Antibodies & Eltrombopag",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thrombotic Thrombocytopenic Purpura (TTP): ADAMTS13 Deficiency & Plasmapheresis",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Hemolytic Uremic Syndrome (HUS): STEC & Eculizumab for aHUS",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Heparin-Induced Thrombocytopenia (HIT): 4T Score & Argatroban",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Disseminated Intravascular Coagulation (DIC): Consumptive Coagulopathy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemophilia A (FVIII) & B (FIX): Factor Replacement & Emicizumab",
+"have": 0,
+"need": 3
+}
+]
+}

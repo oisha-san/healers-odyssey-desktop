@@ -1,0 +1,265 @@
+{
+"specialty": "Hematology & Oncology",
+"topics": [
+{
+"topic": "Complete Blood Count Interpretation: Anemia, Leukocytosis & Thrombocytopenia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Iron Deficiency Anemia: Ferritin, TIBC & IV Iron Infusion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anemia of Chronic Disease: Hepcidin & EPO Levels",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Megaloblastic Anemia: B12 vs Folate, Schilling Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemolytic Anemia: Direct Coombs, LDH & Haptoglobin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hereditary Spherocytosis: MCHC Elevated & Splenectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency: Heinz Bodies",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sickle Cell Disease: HbSS Complications & Hydroxyurea",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Thalassemia: Alpha vs Beta, MCV & Hemoglobin Electrophoresis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aplastic Anemia: Hypocellular Marrow, Stem Cell Transplant & ATG",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polycythemia Vera: JAK2 V617F, Phlebotomy & Hydroxyurea",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Essential Thrombocythemia: JAK2, Calreticulin & Thrombotic Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Myelofibrosis: Teardrop Cells & Ruxolitinib",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Myelodysplastic Syndrome (MDS): Dysplasia, Ringed Sideroblasts & IPSS-R",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Myeloid Leukemia (AML): FAB Classification, Auer Rods & Induction Chemo",
+"have": 0,
+"need": 3
+},
+{
+"topic": "AML with Favorable Genetics: APL (PML-RARA) & ATRA/Arsenic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Lymphoblastic Leukemia (ALL): Philadelphia Chromosome & Rituximab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Myeloid Leukemia (CML): BCR-ABL, TKIs & Treatment-Free Remission",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chronic Lymphocytic Leukemia (CLL): Rai Staging, BTK Inhibitors (Ibrutinib)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Hairy Cell Leukemia: BRAF V600E & Cladribine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hodgkin Lymphoma: Reed-Sternberg Cells, ABVD & PET-Guided Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Non-Hodgkin Lymphoma: B-Cell vs T-Cell, Aggressive vs Indolent",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diffuse Large B-Cell Lymphoma (DLBCL): R-CHOP & CNS Prophylaxis",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Follicular Lymphoma: Grade I–III, Watchful Waiting & Rituximab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mantle Cell Lymphoma: CD5+, Cyclin D1 & BTK Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Burkitt Lymphoma: MYC, Starry Sky Pattern & Intensive Chemo",
+"have": 0,
+"need": 3
+},
+{
+"topic": "T-Cell Lymphomas: Anaplastic Large Cell, Angioimmunoblastic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary CNS Lymphoma: HIV Association, MRI & Methotrexate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Multiple Myeloma: CRAB Criteria, MGUS vs SMM vs MM, Proteasome Inhibitors",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Waldenström Macroglobulinemia: IgM Spike, Hyperviscosity & Ibrutinib",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immune Thrombocytopenic Purpura (ITP): Antiplatelet Antibodies & Eltrombopag",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thrombotic Thrombocytopenic Purpura (TTP): ADAMTS13 Deficiency & Plasmapheresis",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Hemolytic Uremic Syndrome (HUS): STEC & Eculizumab for aHUS",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Heparin-Induced Thrombocytopenia (HIT): 4T Score & Argatroban",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Disseminated Intravascular Coagulation (DIC): Consumptive Coagulopathy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemophilia A (FVIII) & B (FIX): Factor Replacement & Emicizumab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "von Willebrand Disease: Types I–III & DDAVP",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypercoagulable States: Factor V Leiden, Protein C/S Deficiency, Antithrombin III",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anticoagulation Management: Bridging, Reversal & Peri-procedural Holding",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Blood Transfusion: Compatibility, Reactions & Maximum Surgical Blood Order",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hematopoietic Stem Cell Transplantation: Autologous vs Allogeneic, Conditioning",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Graft-vs-Host Disease (GVHD): Acute vs Chronic, Prophylaxis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Oncologic Emergencies: Febrile Neutropenia, SVC Syndrome, Hypercalcemia, SVCS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tumor Lysis Syndrome: Rasburicase & Allopurinol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spinal Cord Compression: Dexamethasone & Radiation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cancer Screening: Breast, Cervical, Colorectal, Prostate & Lung",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tumor Markers: CEA, CA-19-9, CA-125, AFP, PSA, Beta-hCG",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chemotherapy Toxicities: Bone Marrow Suppression, Cardiotoxicity, Neurotoxicity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunotherapy: Checkpoint Inhibitors (PD-1, PD-L1, CTLA-4) & irAEs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Targeted Therapy: Kinase Inhibitors, Monoclonal Antibodies & Resistance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CAR-T Cell Therapy: CRS & Neurotoxicity Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Palliative Care in Oncology: Symptom Management & Goals of Care",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,255 @@
+{
+"specialty": "Internal Medicine",
+"topics": [
+{
+"topic": "Hypertension: Classification, Diagnosis & Management",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Type 2 Diabetes Mellitus: Diagnosis & Initial Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperlipidemia & Dyslipidemia Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coronary Artery Disease: Risk Factors & Pathophysiology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stable Angina: Diagnosis & Medical Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Heart Failure: Basic CHF Diagnosis & Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COPD: Diagnosis, Staging & Exacerbation Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Asthma: Diagnosis, Severity Classification & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Community-Acquired Pneumonia: Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinary Tract Infection: Uncomplicated & Complicated",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pyelonephritis: Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Iron Deficiency Anemia: Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vitamin B12 & Folate Deficiency Anemia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypothyroidism: Diagnosis & Levothyroxine Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperthyroidism: Graves' Disease & Toxic Nodular Goiter",
+"have": 0,
+"need": 3
+},
+{
+"topic": "GERD: Diagnosis, Lifestyle Modifications & PPIs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peptic Ulcer Disease: H. pylori & NSAID-Induced",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Gastroenteritis: Viral & Bacterial",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Irritable Bowel Syndrome: Diagnosis & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Bronchitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Sinusitis: Viral vs Bacterial",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Pharyngitis: Strep vs Viral",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Influenza: Diagnosis, Treatment & Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Common Cold: Rhinovirus & Supportive Care",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mononucleosis: EBV, Monospot & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cellulitis: Diagnosis & Antibiotic Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Erysipelas",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin Abscess: Incision & Drainage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Migraine: Diagnosis, Acute & Preventive Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tension-Type Headache",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Paroxysmal Positional Vertigo (BPPV)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Low Back Pain: Mechanical vs Radicular",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoarthritis: Diagnosis & Conservative Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoporosis: Screening, Prevention & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gout: Acute Attacks & Urate-Lowering Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obesity: BMI Classification & Management Approach",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Metabolic Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Depression: PHQ-9 Screening & Antidepressant Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Generalized Anxiety Disorder: GAD-7 & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Insomnia: Evaluation & Cognitive Behavioral Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Atopic Dermatitis: Diagnosis & Topical Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Seasonal Allergic Rhinitis: Antihistamines & Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Conjunctivitis: Bacterial, Viral & Allergic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Prostatic Hyperplasia: Diagnosis & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Erectile Dysfunction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Kidney Disease: Staging & Risk Factors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Smoking Cessation: NRT, Varenicline & Counseling",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Adult Immunization Schedule",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Preventive Care & Cancer Screening Guidelines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alcohol Use Disorder: AUDIT Screening & Brief Intervention",
+"have": 0,
+"need": 3
+}
+]
+}

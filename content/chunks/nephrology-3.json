@@ -1,0 +1,75 @@
+{
+"specialty": "Nephrology",
+"topics": [
+{
+"topic": "Hypocalcemia: Hypoparathyroidism, Vitamin D Deficiency & Trousseau Sign",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypercalcemia: Malignancy vs Hyperparathyroidism & Bisphosphonates",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acid-Base: Anion Gap & Non-Anion Gap Metabolic Acidosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Metabolic Alkalosis: Saline-Responsive vs Saline-Resistant",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Respiratory Acidosis & Alkalosis: Primary & Compensatory Changes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Calculi: Types (Calcium Oxalate, Uric Acid, Struvite, Cystine), Imaging & Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Cell Carcinoma: Clear Cell, VHL Mutation & Targeted Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bladder Cancer: Transitional Cell, Grading & TURBT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemodialysis: Adequacy (Kt/V), Vascular Access & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peritoneal Dialysis: CAPD vs APD, Peritonitis Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Continuous Renal Replacement Therapy (CRRT): CVVHD vs CVVHDF",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Kidney Transplantation: UNOS Criteria, HLA Matching & Rejection Types",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunosuppression Post-Transplant: Calcineurin Inhibitors & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Dosing Adjustments in Renal Impairment",
+"have": 0,
+"need": 3
+}
+]
+}

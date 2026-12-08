@@ -1,0 +1,95 @@
+{
+"specialty": "Microbiology",
+"topics": [
+{
+"topic": "Norovirus: Cruise Ship Outbreaks & Vomiting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rotavirus: Leading Cause of Pediatric Diarrhea",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Human Papillomavirus (HPV): Warts, Cervical Cancer & Vaccines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rabies Virus: Transmission, Negri Bodies & Post-Exposure Prophylaxis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Arboviruses: Dengue, Zika, West Nile, Chikungunya, Yellow Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ebola Virus Disease: Filovirus, Hemorrhagic Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Candida species: Thrush, Vaginitis & Invasive Candidiasis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aspergillus species: Allergic, Invasive & Aspergilloma Forms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Histoplasma capsulatum: Ohio/Mississippi Valley Endemic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Blastomyces dermatitidis: Broad-Based Budding Yeast",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coccidioides immitis: Spherules in Soil, San Joaquin Valley Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pneumocystis jirovecii: PCP in HIV (CD4 <200)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dermatophytes: Tinea Infections (Corporis, Pedis, Capitis, Unguium)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Plasmodium species: Malaria Life Cycle, Species Differences & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Toxoplasma gondii: Brain Abscess in HIV & Congenital Infection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Giardia lamblia: Foul-Smelling Diarrhea & Cyst Form",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cryptosporidium parvum: Acid-Fast Oocysts & Watery Diarrhea",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Entamoeba histolytica: Amebic Dysentery & Liver Abscess",
+"have": 0,
+"need": 3
+}
+]
+}

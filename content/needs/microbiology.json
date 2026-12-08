@@ -1,0 +1,520 @@
+{
+"specialty": "Microbiology",
+"topics": [
+{
+"topic": "Bacterial Structure & Gram Staining Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacterial Growth, Metabolism & Culture Media",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacterial Genetics: Transformation, Transduction & Conjugation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacterial Virulence Factors: Toxins, Adhesins & Capsules",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antibiotic Mechanisms of Action",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antibiotic Resistance Mechanisms (MRSA, ESBL, VRE, CRE)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sterilization, Disinfection & Antisepsis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Staphylococcus aureus & MRSA: Toxin-Mediated Diseases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coagulase-Negative Staphylococci: S. epidermidis, S. saprophyticus",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Streptococcus pyogenes (Group A Strep): Pharyngitis, Impetigo, Rheumatic Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Streptococcus pneumoniae: Pneumonia, Meningitis, Otitis Media",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Streptococcus agalactiae (Group B Strep): Neonatal Sepsis & Meningitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Enterococcus faecalis & faecium: VRE",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridium perfringens: Gas Gangrene & Food Poisoning",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridium tetani: Tetanus & Toxoid Immunization",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridium botulinum: Botulism Toxin Mechanism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridioides difficile: Pseudomembranous Colitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacillus anthracis: Cutaneous, Inhalation & GI Anthrax",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Corynebacterium diphtheriae: Diphtheritic Membrane & Toxin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Listeria monocytogenes: Neonatal Meningitis & Immunocompromised Host",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mycobacterium tuberculosis: Primary & Reactivation TB",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mycobacterium leprae: Tuberculoid vs Lepromatous Leprosy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nontuberculous Mycobacteria (NTM): MAC, M. marinum, M. kansasii",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neisseria meningitidis: Bacterial Meningitis & Waterhouse-Friderichsen",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neisseria gonorrhoeae: Urethritis, Cervicitis & Disseminated Infection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Escherichia coli: ETEC, EPEC, EHEC (O157:H7), EIEC Pathotypes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Shigella species: Dysentery & Invasive Colitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Salmonella typhi: Typhoid Fever & Rose Spots",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Salmonella non-typhi: Gastroenteritis & Bacteremia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vibrio cholerae: Rice-Water Stools & Cholera Toxin",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Campylobacter jejuni: Diarrhea & Guillain-Barré Association",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Helicobacter pylori: Peptic Ulcer Disease & MALT Lymphoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pseudomonas aeruginosa: Hospital-Acquired Infections & Cystic Fibrosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Klebsiella pneumoniae: Currant Jelly Sputum & ESBL/CRE Strains",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Enterobacter, Serratia & Proteus: Nosocomial Pathogens",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bacteroides fragilis: Polymicrobial Abscesses",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Legionella pneumophila: Legionnaires' Disease via Contaminated Water",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bordetella pertussis: Whooping Cough Stages & Toxins",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Haemophilus influenzae: Type B (Meningitis, Epiglottitis) & NTHi",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Francisella tularensis: Tularemia Transmission Routes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Yersinia pestis: Bubonic, Septicemic & Pneumonic Plague",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Brucella species: Brucellosis & Undulant Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rickettsia rickettsii: Rocky Mountain Spotted Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rickettsia typhi: Murine Typhus",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coxiella burnetii: Q Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chlamydia trachomatis: STI, Neonatal Conjunctivitis & Trachoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chlamydophila pneumoniae: Atypical Pneumonia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mycoplasma pneumoniae: Walking Pneumonia & Cold Agglutinins",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Treponema pallidum: Syphilis Stages & Treatment",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Borrelia burgdorferi: Lyme Disease Stages & Treatment",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Leptospira interrogans: Weil Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Simplex Virus (HSV-1 & HSV-2): Oral, Genital & Encephalitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Varicella-Zoster Virus (VZV): Chickenpox & Shingles",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cytomegalovirus (CMV): Congenital CMV & Immunocompromised Host",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epstein-Barr Virus (EBV): Mononucleosis & Associated Malignancies",
+"have": 2,
+"need": 1
+},
+{
+"topic": "HHV-6 & HHV-7: Roseola Infantum",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HHV-8: Kaposi's Sarcoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Influenza A & B: Antigenic Drift, Shift & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Respiratory Syncytial Virus (RSV): Bronchiolitis in Infants",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Parainfluenza Virus: Croup",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adenovirus: Pharyngoconjunctival Fever & Pneumonia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rhinovirus: Most Common Cause of Common Cold",
+"have": 0,
+"need": 3
+},
+{
+"topic": "SARS-CoV-2 (COVID-19): Variants, Pathogenesis & Vaccines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Measles Virus: Koplik Spots, Rash & SSPE Complication",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mumps Virus: Parotitis & Orchitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rubella Virus: Congenital Rubella Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Poliovirus: Paralytic Polio & Eradication Efforts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coxsackievirus A: Hand-Foot-Mouth Disease & Herpangina",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatitis A Virus (HAV): Fecal-Oral, Self-Limited",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatitis B Virus (HBV): Serologic Markers & Chronic Disease",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Hepatitis C Virus (HCV): Genotypes & DAA Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatitis D (HDV) & Hepatitis E (HEV)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Norovirus: Cruise Ship Outbreaks & Vomiting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rotavirus: Leading Cause of Pediatric Diarrhea",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Human Papillomavirus (HPV): Warts, Cervical Cancer & Vaccines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rabies Virus: Transmission, Negri Bodies & Post-Exposure Prophylaxis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Arboviruses: Dengue, Zika, West Nile, Chikungunya, Yellow Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ebola Virus Disease: Filovirus, Hemorrhagic Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Candida species: Thrush, Vaginitis & Invasive Candidiasis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aspergillus species: Allergic, Invasive & Aspergilloma Forms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Histoplasma capsulatum: Ohio/Mississippi Valley Endemic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Blastomyces dermatitidis: Broad-Based Budding Yeast",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coccidioides immitis: Spherules in Soil, San Joaquin Valley Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pneumocystis jirovecii: PCP in HIV (CD4 <200)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dermatophytes: Tinea Infections (Corporis, Pedis, Capitis, Unguium)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Plasmodium species: Malaria Life Cycle, Species Differences & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Toxoplasma gondii: Brain Abscess in HIV & Congenital Infection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Giardia lamblia: Foul-Smelling Diarrhea & Cyst Form",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cryptosporidium parvum: Acid-Fast Oocysts & Watery Diarrhea",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Entamoeba histolytica: Amebic Dysentery & Liver Abscess",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Trichomonas vaginalis: Frothy Discharge & Strawberry Cervix",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Trypanosoma brucei: African Sleeping Sickness",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Trypanosoma cruzi: Chagas Disease & Megaesophagus/Megacolon",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Leishmania species: Cutaneous, Visceral & Mucocutaneous Forms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Schistosoma species: Liver Fibrosis & Bladder Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Taenia solium & saginata: Tapeworms & Neurocysticercosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Echinococcus granulosus: Hydatid Cysts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ascaris lumbricoides: Most Common Helminth Worldwide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hookworms (Necator & Ancylostoma): Iron-Deficiency Anemia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Enterobius vermicularis (Pinworm): Perianal Pruritus & Scotch Tape Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Strongyloides stercoralis: Hyperinfection in Immunocompromised",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wuchereria bancrofti: Lymphatic Filariasis & Elephantiasis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prions: CJD, Variant CJD, Kuru & Gerstmann-Sträussler-Scheinker",
+"have": 0,
+"need": 3
+}
+]
+}

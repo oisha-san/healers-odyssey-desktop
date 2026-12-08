@@ -1,0 +1,170 @@
+{
+"specialty": "Urology",
+"topics": [
+{
+"topic": "Urological History & Physical Exam: LUTS, Hematuria & Renal Colic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Calculi: NCCT Diagnosis, Stone Types & Medical Expulsive Therapy",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Urolithiasis: ESWL, Ureteroscopy & PCNL Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinary Tract Infection: Uncomplicated, Complicated & Catheter-Associated",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pyelonephritis: Severe & Emphysematous Pyelonephritis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Radical Prostatectomy vs Radiotherapy: Oncologic Equivalence & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hormone-Sensitive vs Castration-Resistant Prostate Cancer (CRPC)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Prostatic Hyperplasia: AUA Symptom Score, Alpha-Blockers & TURP",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Acute Urinary Retention: Catheterization & Surgical Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bladder Cancer: Non-Muscle Invasive (TURBT + BCG) vs Muscle-Invasive (Radical Cystectomy)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Bladder Cancer Staging & Surveillance Protocols",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Cell Carcinoma: Histologic Types, VHL Mutation, Partial vs Radical Nephrectomy",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Transitional Cell Carcinoma of Upper Tract",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Testicular Cancer: Seminoma vs Non-seminoma, AFP/beta-hCG/LDH & RPLND",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Testicular Torsion: Bell-Clapper Deformity & Orchiopexy",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Epididymo-orchitis: Chlamydia vs E. coli Depending on Age",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Undescended Testis (Cryptorchidism): Orchiopexy Timing",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hydrocele & Varicocele: Surgical Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Penile Cancer: Squamous Cell, HPV Association & Sentinel Node",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Erectile Dysfunction: PDE5 Inhibitors, Vacuum Device & Penile Implant",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Peyronie's Disease: Collagenase Injection & Surgical Correction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stress Urinary Incontinence: Pelvic Floor Exercises & Midurethral Sling",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Urge Urinary Incontinence: Overactive Bladder & Anticholinergics/Beta-3 Agonists",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Overflow Incontinence: Atonic Bladder & Neurogenic Bladder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vesicoureteral Reflux: VCUG Grade & Prophylaxis vs Surgery",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypospadias: Chordee, Repair Timing & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Posterior Urethral Valves: Most Common Cause of Severe Obstructive Uropathy in Boys",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urethral Stricture: Causes, Urethrography & Repair",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neurogenic Bladder: Spinal Cord Injury, Demyelinating Disease & CIC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenal Lesions: Pheochromocytoma, Conn's Adenoma & Laparoscopic Adrenalectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laparoscopic & Robotic Urologic Surgery",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Extracorporeal Shock Wave Lithotripsy (ESWL): Contraindications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cystoscopy: Rigid vs Flexible, Indications & Complications",
+"have": 2,
+"need": 1
+}
+]
+}

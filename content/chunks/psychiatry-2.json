@@ -1,0 +1,95 @@
+{
+"specialty": "Psychiatry",
+"topics": [
+{
+"topic": "Generalized Anxiety Disorder: GAD-7 & CBT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "PTSD: DSM-5 Criteria, EMDR & Prazosin for Nightmares",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Stress Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adjustment Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Somatic Symptom Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Illness Anxiety Disorder (Hypochondriasis)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Functional Neurological Symptom Disorder (Conversion Disorder)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Factitious Disorder & Malingering",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dissociative Identity Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dissociative Amnesia & Fugue",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Depersonalization-Derealization Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anorexia Nervosa: Restricting vs Binge-Purge Subtypes",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Bulimia Nervosa: DSM-5 Criteria & CBT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Binge Eating Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Avoidant/Restrictive Food Intake Disorder (ARFID)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Insomnia Disorder: CBT-I & Sleep Hygiene",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obstructive Sleep Apnea: Psychiatric Implications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Narcolepsy: Cataplexy & Orexin Deficiency",
+"have": 0,
+"need": 3
+}
+]
+}

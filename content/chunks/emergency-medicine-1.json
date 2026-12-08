@@ -1,0 +1,100 @@
+{
+"specialty": "Emergency Medicine",
+"topics": [
+{
+"topic": "Primary Survey (ABCDE) & Trauma Resuscitation (ATLS)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Secondary Survey & AMPLE History",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Airway Management: BVM, LMA, RSI & Cricothyrotomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mechanical Ventilation: Initiation & Ventilator Settings in ER",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiac Arrest: BLS & ACLS Algorithms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Post-Cardiac Arrest Care & Targeted Temperature Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Coronary Syndrome in the ER: STEMI & NSTEMI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Heart Failure & Pulmonary Edema",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypertensive Emergency vs Urgency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aortic Dissection: Stanford Classification & Emergency Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Ischemic Stroke: tPA Criteria & Thrombectomy Window",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemorrhagic Stroke: SAH (Thunderclap Headache) & ICH",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Transient Ischemic Attack (TIA): ABCD2 Score & Work-Up",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Status Epilepticus: Benzodiazepine & Escalation Protocol",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Sepsis & Septic Shock: Bundles & Vasopressors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anaphylaxis: Epinephrine & Biphasic Reaction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Asthma Exacerbation: Severity & Magnesium Sulfate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COPD Exacerbation: NIV & Steroid Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tension Pneumothorax: Needle Decompression",
+"have": 0,
+"need": 3
+}
+]
+}

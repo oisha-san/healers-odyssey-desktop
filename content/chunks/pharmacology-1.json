@@ -1,0 +1,90 @@
+{
+"specialty": "Pharmacology",
+"topics": [
+{
+"topic": "Pharmacokinetics: Absorption, Distribution, Metabolism & Excretion (ADME)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bioavailability & First-Pass Effect",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Half-Life, Volume of Distribution & Clearance",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Loading Dose & Maintenance Dose Calculations",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Therapeutic Index & Therapeutic Drug Monitoring",
+"have": 2,
+"need": 1
+},
+{
+"topic": "CYP450 Drug Interactions: Inducers & Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adverse Drug Reactions: Types A–F",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pharmacogenomics: Slow vs Fast Metabolizers",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cholinergic Agonists: Direct (ACh, Pilocarpine) & Indirect (Neostigmine)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anticholinergics: Atropine, Scopolamine, Ipratropium & Toxicity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenergic Agonists: Alpha & Beta Receptor Pharmacology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alpha Blockers: Prazosin & Tamsulosin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Beta Blockers: Cardioselective vs Non-selective, Indications & Contraindications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ACE Inhibitors & ARBs: Mechanism, Indications & Side Effects",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Calcium Channel Blockers: Dihydropyridines vs Non-dihydropyridines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diuretics: Loop, Thiazide, Potassium-Sparing & Carbonic Anhydrase Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiarrhythmics: Vaughan-Williams Classification (Class I–IV)",
+"have": 0,
+"need": 3
+}
+]
+}

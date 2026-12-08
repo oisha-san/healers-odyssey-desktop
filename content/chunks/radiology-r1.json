@@ -1,0 +1,70 @@
+{
+"specialty": "Radiology",
+"topics": [
+{
+"topic": "Testicular Ultrasound: Torsion vs Epididymoorchitis",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Nuclear Medicine: Technetium-99m & PET Tracers",
+"have": 0,
+"need": 1
+},
+{
+"topic": "PET/CT in Oncology: Staging, Response & Recurrence",
+"have": 0,
+"need": 1
+},
+{
+"topic": "V/Q Scan for Pulmonary Embolism: PIOPED Criteria",
+"have": 0,
+"need": 1
+},
+{
+"topic": "DEXA Scan: Osteoporosis T-score & Z-score Interpretation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Fluoroscopy: Upper GI Series, Barium Enema & VCUG",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Interventional Radiology: CT/US-Guided Biopsy & Drainage",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Interventional Radiology: TIPS, Embolization & Ablation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Interventional Radiology: Vascular Stenting & IVC Filter",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Pediatric Radiology: Developmental Considerations & Dose Reduction",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Neuroradiology: Aneurysm Coiling vs Clipping, AVM",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Cross-Sectional Anatomy: CT & MRI Correlation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "AI & Machine Learning Applications in Radiology",
+"have": 0,
+"need": 1
+}
+]
+}

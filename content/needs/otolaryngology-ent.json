@@ -1,0 +1,190 @@
+{
+"specialty": "Otolaryngology (ENT)",
+"topics": [
+{
+"topic": "Presbycusis: Age-Related SNHL & Hearing Aids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Noise-Induced Hearing Loss: 4 kHz Notch & Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sudden Sensorineural Hearing Loss: Steroid Treatment Window",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Otosclerosis: Conductive SNHL, Schwartz Sign & Stapedectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Suppurative Otitis Media & Cholesteatoma: Mastoidectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Otitis Media with Effusion: Grommets (Tympanostomy Tubes)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mastoiditis: Post-Auricular Swelling & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Paroxysmal Positional Vertigo (BPPV): Epley Maneuver",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vestibular Neuritis & Labyrinthitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acoustic Neuroma (Vestibular Schwannoma): Unilateral SNHL & MRI",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Tinnitus: Pulsatile vs Non-pulsatile Evaluation",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Acute Rhinosinusitis: Viral vs Bacterial — ABRS Criteria & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Rhinosinusitis: CRS with & without Polyps",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nasal Polyps: Samter's Triad (Aspirin, Polyps, Asthma) & Biologics",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Septal Deviation: Obstruction & Septoplasty",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Allergic Rhinitis: Immunotherapy & Intranasal Steroid Technique",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Choanal Atresia: Neonatal Nasal Obstruction Emergency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Tonsillitis & Peritonsillar Abscess: Needle Aspiration vs I&D",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Obstructive Sleep Apnea: Tonsil Grading, Uvulopalatopharyngoplasty",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ludwig's Angina: Submandibular Space Infection & Airway Emergency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Deep Neck Space Infections: Retropharyngeal & Parapharyngeal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epiglottitis: Adult Presentation & Airway Security",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Croup vs Epiglottitis: Steeple Sign vs Thumbprint Sign",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pharyngitis: CENTOR Score, Rapid Antigen Test & Penicillin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laryngitis & Dysphonia: Benign Causes vs Malignancy Red Flags",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vocal Cord Nodules, Polyps & Granulomas",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laryngomalacia: Inspiratory Stridor in Infants",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Subglottic Stenosis: Congenital & Acquired",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laryngeal Cancer: Glottic, Supraglottic & Subglottic — SCC & TNM",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Oral Cancer: Risk Factors, Leukoplakia vs Erythroplakia & SCC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Salivary Gland Tumors: Pleomorphic Adenoma, Warthin & Mucoepidermoid",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sialadenitis & Sialolithiasis: Parotid & Submandibular",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Nodule: Ultrasound & FNA",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Head & Neck Cancer: HPV-Positive Oropharyngeal Cancer & Immunotherapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Temporal Bone Fractures: Longitudinal vs Transverse & CN7 Injury",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Foreign Bodies: Nasal, Ear & Airway",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tracheoesophageal Fistula: TEF Presentation in Neonates",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,626 @@
+[
+ {
+  "specialty": "Pharmacology",
+  "topic": "Pharmacokinetics: Absorption, Distribution, Metabolism & Excretion (ADME)",
+  "q": "A 24-year-old woman is brought in after ingesting a large number of aspirin tablets. She has tinnitus, tachypnea, and a mixed respiratory alkalosis with anion gap metabolic acidosis. Which intervention most directly enhances renal elimination of salicylate by ion trapping?",
+  "options": {
+   "A": "Urinary alkalinization with sodium bicarbonate",
+   "B": "Urinary acidification with ammonium chloride",
+   "C": "Reduction of urine flow with a vasopressin analog",
+   "D": "Administration of probenecid"
+  },
+  "correct": "A",
+  "explanation": "Salicylate is a weak acid; alkalinizing the urine ionizes it, preventing tubular reabsorption and trapping it in the urine. Acidifying the urine would increase reabsorption."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Pharmacokinetics: Absorption, Distribution, Metabolism & Excretion (ADME)",
+  "q": "A 45-year-old man with nephrotic syndrome (serum albumin 1.8 g/dL) is on a stable dose of phenytoin. His total phenytoin level is within the therapeutic range, but he has nystagmus and ataxia. Which best explains his toxicity?",
+  "options": {
+   "A": "Induction of hepatic CYP enzymes",
+   "B": "Increased free (unbound) fraction of drug",
+   "C": "Enhanced hepatic first-pass metabolism",
+   "D": "Increased glomerular filtration of the drug"
+  },
+  "correct": "B",
+  "explanation": "Hypoalbuminemia reduces protein binding of highly bound drugs such as phenytoin, raising the active free fraction even when total levels appear normal. Enzyme induction or increased filtration would lower, not raise, drug effect."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Pharmacokinetics: Absorption, Distribution, Metabolism & Excretion (ADME)",
+  "q": "A 78-year-old man with alcoholic cirrhosis is admitted with alcohol withdrawal and needs a benzodiazepine. Which agent is preferred because it is cleared by direct glucuronidation (phase II) and has no active metabolites?",
+  "options": {
+   "A": "Diazepam",
+   "B": "Chlordiazepoxide",
+   "C": "Flurazepam",
+   "D": "Lorazepam"
+  },
+  "correct": "D",
+  "explanation": "Lorazepam, oxazepam, and temazepam undergo glucuronidation, which is relatively preserved in liver disease and aging. Diazepam, chlordiazepoxide, and flurazepam undergo phase I oxidation and form long-acting active metabolites that accumulate."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bioavailability & First-Pass Effect",
+  "q": "A 60-year-old man with exertional chest pain is prescribed nitroglycerin as a sublingual tablet rather than a swallowed tablet. What is the main reason for this route?",
+  "options": {
+   "A": "Sublingual absorption bypasses extensive hepatic first-pass metabolism",
+   "B": "Nitroglycerin is destroyed by gastric acid",
+   "C": "Nitroglycerin is poorly lipid soluble",
+   "D": "Sublingual dosing prolongs the duration of action"
+  },
+  "correct": "A",
+  "explanation": "Nitroglycerin undergoes extensive first-pass hepatic metabolism, so oral bioavailability is very low. Sublingual absorption drains into the systemic venous circulation and gives rapid onset."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bioavailability & First-Pass Effect",
+  "q": "In a pharmacokinetic study, a 100 mg IV dose of a drug gives an AUC of 50 mg·h/L, and a 200 mg oral dose gives an AUC of 40 mg·h/L. What is the oral bioavailability?",
+  "options": {
+   "A": "20%",
+   "B": "80%",
+   "C": "40%",
+   "D": "100%"
+  },
+  "correct": "C",
+  "explanation": "F = (AUC oral/Dose oral) / (AUC IV/Dose IV) = (40/200)/(50/100) = 0.2/0.5 = 40%. Failing to correct for the different doses gives the incorrect 80%."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Bioavailability & First-Pass Effect",
+  "q": "A patient with cirrhosis and portosystemic shunting is given oral propranolol, a high-extraction drug. Compared with a healthy person, what is expected?",
+  "options": {
+   "A": "Decreased oral bioavailability due to impaired absorption",
+   "B": "Increased oral bioavailability because first-pass metabolism is reduced",
+   "C": "No change, since propranolol is cleared renally",
+   "D": "Decreased bioavailability due to increased protein binding"
+  },
+  "correct": "B",
+  "explanation": "Shunting and reduced hepatocyte function decrease first-pass extraction, so more drug reaches the systemic circulation and oral doses must be lowered. Propranolol is cleared mainly by the liver, not the kidney."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Drug Half-Life, Volume of Distribution & Clearance",
+  "q": "A drug has a volume of distribution of 70 L and a clearance of 7 L/h. What is its approximate elimination half-life?",
+  "options": {
+   "A": "1 hour",
+   "B": "7 hours",
+   "C": "3.5 hours",
+   "D": "14 hours"
+  },
+  "correct": "B",
+  "explanation": "t1/2 = 0.693 x Vd / CL = 0.693 x 70 / 7 = about 7 hours. Half-life increases with Vd and decreases with clearance."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Drug Half-Life, Volume of Distribution & Clearance",
+  "q": "A drug with a half-life of 8 hours is started by constant IV infusion without a loading dose. Approximately how long until steady-state concentrations are reached?",
+  "options": {
+   "A": "8 hours",
+   "B": "16 hours",
+   "C": "80 hours",
+   "D": "36 hours"
+  },
+  "correct": "D",
+  "explanation": "Steady state is reached after about 4 to 5 half-lives (32 to 40 hours), independent of infusion rate. The infusion rate determines the steady-state concentration, not the time to reach it."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Drug Half-Life, Volume of Distribution & Clearance",
+  "q": "A drug has an apparent volume of distribution of about 4 L in a 70-kg adult. Which property best explains this?",
+  "options": {
+   "A": "High lipophilicity with sequestration in adipose tissue",
+   "B": "Large molecular size and extensive plasma protein binding",
+   "C": "Low protein binding and high water solubility",
+   "D": "Extensive intracellular binding"
+  },
+  "correct": "B",
+  "explanation": "A Vd near plasma volume (about 3 to 4 L) means the drug stays in the vascular compartment, as with large or highly protein-bound drugs such as heparin. Lipophilic or tissue-bound drugs have very large Vd."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Loading Dose & Maintenance Dose Calculations",
+  "q": "A drug has a Vd of 50 L and 100% bioavailability (IV). The target plasma concentration is 10 mg/L. What loading dose is needed?",
+  "options": {
+   "A": "100 mg",
+   "B": "250 mg",
+   "C": "1000 mg",
+   "D": "500 mg"
+  },
+  "correct": "D",
+  "explanation": "Loading dose = (Vd x target concentration)/F = 50 x 10 / 1 = 500 mg. The loading dose depends on Vd, not clearance."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Loading Dose & Maintenance Dose Calculations",
+  "q": "A drug with a clearance of 5 L/h is given IV every 12 hours. Target average steady-state concentration is 4 mg/L. What maintenance dose should be given each interval?",
+  "options": {
+   "A": "240 mg",
+   "B": "120 mg",
+   "C": "20 mg",
+   "D": "480 mg"
+  },
+  "correct": "A",
+  "explanation": "Maintenance dose = CL x Css x dosing interval / F = 5 x 4 x 12 / 1 = 240 mg every 12 hours. Maintenance dosing depends on clearance."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Loading Dose & Maintenance Dose Calculations",
+  "q": "A patient with advanced CKD requires a renally eliminated antibiotic. Which dosing adjustment is appropriate?",
+  "options": {
+   "A": "Reduce the loading dose and keep the maintenance dose",
+   "B": "Reduce both loading and maintenance doses equally",
+   "C": "Keep the loading dose and reduce the maintenance dose or lengthen the interval",
+   "D": "Increase the loading dose and increase the maintenance dose"
+  },
+  "correct": "C",
+  "explanation": "Loading dose depends on Vd, which is usually unchanged in renal failure, while maintenance dose depends on clearance, which is reduced. Reducing the loading dose would delay therapeutic levels."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Therapeutic Index & Therapeutic Drug Monitoring",
+  "q": "A drug has a median effective dose (ED50) of 20 mg and a median toxic dose (TD50) of 100 mg. What is its therapeutic index?",
+  "options": {
+   "A": "0.2",
+   "B": "20",
+   "C": "5",
+   "D": "80"
+  },
+  "correct": "C",
+  "explanation": "Therapeutic index = TD50/ED50 = 100/20 = 5. A narrow index like this typically warrants therapeutic drug monitoring."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "CYP450 Drug Interactions: Inducers & Inhibitors",
+  "q": "A 24-year-old woman on a combined oral contraceptive starts rifampin for latent tuberculosis and develops breakthrough bleeding. What is the most likely mechanism?",
+  "options": {
+   "A": "Induction of CYP3A4 increasing estrogen metabolism",
+   "B": "Inhibition of CYP3A4 decreasing estrogen clearance",
+   "C": "Displacement of estrogen from albumin",
+   "D": "Reduced intestinal absorption of progestin"
+  },
+  "correct": "A",
+  "explanation": "Rifampin is a potent CYP inducer, accelerating hepatic metabolism of contraceptive steroids and risking contraceptive failure. Inhibition would raise hormone levels."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "CYP450 Drug Interactions: Inducers & Inhibitors",
+  "q": "A 62-year-old man on simvastatin is given clarithromycin for pneumonia. A week later he has diffuse myalgias, dark urine, and CK of 18,000 U/L. Which mechanism is responsible?",
+  "options": {
+   "A": "Induction of CYP2D6",
+   "B": "Inhibition of CYP3A4 raising simvastatin levels",
+   "C": "Competition for renal tubular secretion",
+   "D": "Induction of glucuronidation"
+  },
+  "correct": "B",
+  "explanation": "Clarithromycin inhibits CYP3A4, markedly increasing simvastatin exposure and the risk of rhabdomyolysis. Induction would lower statin levels."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "CYP450 Drug Interactions: Inducers & Inhibitors",
+  "q": "A man stable on warfarin starts fluconazole for candidiasis, and his INR rises from 2.5 to 6.0. Which enzyme inhibition is most responsible?",
+  "options": {
+   "A": "CYP3A4",
+   "B": "CYP2D6",
+   "C": "CYP1A2",
+   "D": "CYP2C9"
+  },
+  "correct": "D",
+  "explanation": "S-warfarin, the more potent enantiomer, is metabolized by CYP2C9, which fluconazole inhibits, so warfarin accumulates and INR rises. CYP2D6 and CYP1A2 are not principal warfarin pathways."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Adverse Drug Reactions: Types A–F",
+  "q": "A 55-year-old man with hypertension stops his propranolol abruptly and develops tachycardia and rebound hypertension 2 days later. How is this adverse reaction classified?",
+  "options": {
+   "A": "Type A (augmented)",
+   "B": "Type B (bizarre)",
+   "C": "Type D (delayed)",
+   "D": "Type E (end of use)"
+  },
+  "correct": "D",
+  "explanation": "Withdrawal or rebound phenomena after stopping a drug (beta blockers, clonidine, benzodiazepines) are type E reactions. Type A is an exaggerated dose-related pharmacologic effect."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Adverse Drug Reactions: Types A–F",
+  "q": "A 30-year-old woman develops urticaria, stridor, and hypotension 10 minutes after her first dose of penicillin. How is this reaction classified?",
+  "options": {
+   "A": "Type A (augmented)",
+   "B": "Type B (bizarre)",
+   "C": "Type C (chronic)",
+   "D": "Type F (failure)"
+  },
+  "correct": "B",
+  "explanation": "Immune-mediated hypersensitivity is unpredictable and not related to the drug's known pharmacology or dose, making it type B. Type A reactions are dose-dependent and predictable."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Adverse Drug Reactions: Types A–F",
+  "q": "A 55-year-old man on prednisone for 2 years develops cushingoid features and HPA axis suppression. How is this adverse reaction classified?",
+  "options": {
+   "A": "Type A (augmented)",
+   "B": "Type B (bizarre)",
+   "C": "Type F (failure)",
+   "D": "Type C (chronic)"
+  },
+  "correct": "D",
+  "explanation": "Reactions related to cumulative dose and prolonged duration, such as HPA suppression from glucocorticoids, are type C. Type B reactions are idiosyncratic or immunologic."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Pharmacogenomics: Slow vs Fast Metabolizers",
+  "q": "A 50-year-old man treated with hydralazine for hypertension develops arthralgias, fever, and positive antihistone antibodies. Which genetic trait predisposes to this reaction?",
+  "options": {
+   "A": "CYP2D6 ultrarapid metabolism",
+   "B": "CYP2C19 poor metabolism",
+   "C": "TPMT deficiency",
+   "D": "Slow NAT2 acetylation"
+  },
+  "correct": "D",
+  "explanation": "Hydralazine, procainamide, and isoniazid are acetylated by NAT2; slow acetylators accumulate drug and are prone to drug-induced lupus."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Pharmacogenomics: Slow vs Fast Metabolizers",
+  "q": "A 4-year-old receives codeine after tonsillectomy and becomes drowsy with a respiratory rate of 6/min and pinpoint pupils. Which genetic variant most likely explains this?",
+  "options": {
+   "A": "CYP2D6 ultrarapid metabolizer",
+   "B": "Slow NAT2 acetylator",
+   "C": "TPMT deficiency",
+   "D": "CYP2C9 poor metabolizer"
+  },
+  "correct": "A",
+  "explanation": "Codeine is a prodrug converted by CYP2D6 to morphine; ultrarapid metabolizers form excess morphine and can have fatal respiratory depression, so codeine is avoided in children after tonsillectomy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Pharmacogenomics: Slow vs Fast Metabolizers",
+  "q": "A 65-year-old man has stent thrombosis despite adherence to clopidogrel after a drug-eluting stent. Which genetic variant is the most likely cause?",
+  "options": {
+   "A": "CYP2D6 ultrarapid metabolism",
+   "B": "DPYD deficiency",
+   "C": "CYP2C19 loss-of-function allele",
+   "D": "G6PD deficiency"
+  },
+  "correct": "C",
+  "explanation": "Clopidogrel is a prodrug activated by CYP2C19; poor metabolizers form less active metabolite and have higher rates of stent thrombosis."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Cholinergic Agonists: Direct (ACh, Pilocarpine) & Indirect (Neostigmine)",
+  "q": "A 52-year-old woman with Sjogren syndrome has severe xerostomia. Which drug relieves symptoms by directly stimulating muscarinic receptors?",
+  "options": {
+   "A": "Neostigmine",
+   "B": "Pilocarpine",
+   "C": "Atropine",
+   "D": "Tiotropium"
+  },
+  "correct": "B",
+  "explanation": "Pilocarpine is a direct muscarinic agonist that increases salivary secretion. Neostigmine acts indirectly, while atropine and tiotropium block muscarinic receptors."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Cholinergic Agonists: Direct (ACh, Pilocarpine) & Indirect (Neostigmine)",
+  "q": "Neostigmine is used to reverse rocuronium after surgery. Unlike physostigmine, it does not cause confusion or seizures. What explains this?",
+  "options": {
+   "A": "It is a quaternary amine that poorly crosses the blood-brain barrier",
+   "B": "It directly activates nicotinic receptors only",
+   "C": "It is destroyed by plasma cholinesterase before reaching the brain",
+   "D": "It is a lipophilic tertiary amine"
+  },
+  "correct": "A",
+  "explanation": "Neostigmine is a charged quaternary ammonium compound with minimal CNS penetration, whereas physostigmine is a tertiary amine that enters the CNS. Neostigmine inhibits acetylcholinesterase rather than directly agonizing receptors."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Cholinergic Agonists: Direct (ACh, Pilocarpine) & Indirect (Neostigmine)",
+  "q": "A farmer sprayed with insecticide has miosis, drooling, bronchorrhea, bradycardia, and fasciculations. Which drug regenerates the inhibited acetylcholinesterase?",
+  "options": {
+   "A": "Atropine",
+   "B": "Physostigmine",
+   "C": "Bethanechol",
+   "D": "Pralidoxime"
+  },
+  "correct": "D",
+  "explanation": "Organophosphates phosphorylate acetylcholinesterase; pralidoxime reactivates the enzyme if given before aging occurs. Atropine only blocks muscarinic effects and does not regenerate the enzyme."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Anticholinergics: Atropine, Scopolamine, Ipratropium & Toxicity",
+  "q": "A 72-year-old man given diphenhydramine for sleep after hip surgery develops agitation, hallucinations, temperature 38.6 C, dry flushed skin, dilated pupils, HR 120/min, and bladder distension. What is the best treatment?",
+  "options": {
+   "A": "Neostigmine",
+   "B": "Haloperidol",
+   "C": "Physostigmine",
+   "D": "Flumazenil"
+  },
+  "correct": "C",
+  "explanation": "This is anticholinergic toxicity; physostigmine crosses the blood-brain barrier and reverses central and peripheral effects. Neostigmine does not enter the CNS, and haloperidol has anticholinergic activity."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Anticholinergics: Atropine, Scopolamine, Ipratropium & Toxicity",
+  "q": "A 68-year-old man with COPD is started on once-daily tiotropium. What is its mechanism of bronchodilation?",
+  "options": {
+   "A": "Stimulation of beta-2 receptors",
+   "B": "Phosphodiesterase inhibition",
+   "C": "Blockade of M3 muscarinic receptors on airway smooth muscle",
+   "D": "Leukotriene receptor antagonism"
+  },
+  "correct": "C",
+  "explanation": "Tiotropium and ipratropium are muscarinic antagonists that block vagally mediated bronchoconstriction through M3 receptors."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Anticholinergics: Atropine, Scopolamine, Ipratropium & Toxicity",
+  "q": "A 30-year-old woman preparing for a cruise wants a transdermal patch to prevent motion sickness. Which drug is most appropriate?",
+  "options": {
+   "A": "Ondansetron",
+   "B": "Metoclopramide",
+   "C": "Scopolamine",
+   "D": "Bethanechol"
+  },
+  "correct": "C",
+  "explanation": "Scopolamine, a centrally acting muscarinic antagonist, is available as a transdermal patch for motion sickness. Bethanechol is a muscarinic agonist and would worsen nausea."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Adrenergic Agonists: Alpha & Beta Receptor Pharmacology",
+  "q": "A 28-year-old man develops urticaria, wheezing, stridor, and BP 70/40 mmHg minutes after a bee sting. What is the next best step?",
+  "options": {
+   "A": "IV diphenhydramine",
+   "B": "IV methylprednisolone",
+   "C": "Nebulized albuterol",
+   "D": "IM epinephrine"
+  },
+  "correct": "D",
+  "explanation": "IM epinephrine in the anterolateral thigh is first-line for anaphylaxis; it provides alpha-1 vasoconstriction, beta-1 inotropy, and beta-2 bronchodilation. Antihistamines and steroids are adjuncts only."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Adrenergic Agonists: Alpha & Beta Receptor Pharmacology",
+  "q": "During spinal anesthesia a patient becomes hypotensive and is given phenylephrine. Blood pressure rises and heart rate falls. What explains the bradycardia?",
+  "options": {
+   "A": "Direct beta-1 blockade",
+   "B": "Direct M2 receptor activation",
+   "C": "Reflex vagal activation from baroreceptors",
+   "D": "Decreased sympathetic outflow from central action"
+  },
+  "correct": "C",
+  "explanation": "Phenylephrine is a pure alpha-1 agonist; the rise in BP triggers baroreceptor-mediated vagal activation and reflex bradycardia. It has no beta activity."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Adrenergic Agonists: Alpha & Beta Receptor Pharmacology",
+  "q": "A patient unable to exercise needs a pharmacologic stress echocardiogram. Which agent and primary receptor action produces increased contractility and heart rate?",
+  "options": {
+   "A": "Phenylephrine, alpha-1",
+   "B": "Clonidine, alpha-2",
+   "C": "Albuterol, beta-2",
+   "D": "Dobutamine, beta-1"
+  },
+  "correct": "D",
+  "explanation": "Dobutamine is a predominantly beta-1 agonist that increases contractility and heart rate, mimicking exercise stress. Phenylephrine raises afterload without inotropy."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Alpha Blockers: Prazosin & Tamsulosin",
+  "q": "A 70-year-old man with BPH is scheduled for cataract surgery. The surgeon is concerned about intraoperative floppy iris syndrome. Which medication is most likely responsible?",
+  "options": {
+   "A": "Finasteride",
+   "B": "Tamsulosin",
+   "C": "Oxybutynin",
+   "D": "Tadalafil"
+  },
+  "correct": "B",
+  "explanation": "Tamsulosin, an alpha-1A blocker, is associated with intraoperative floppy iris syndrome due to iris dilator muscle effects. Finasteride, a 5-alpha-reductase inhibitor, is not."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Alpha Blockers: Prazosin & Tamsulosin",
+  "q": "A 62-year-old man faints within hours of his first dose of prazosin. What mechanism explains this?",
+  "options": {
+   "A": "Alpha-1 blockade causing arteriolar and venous dilation with orthostatic hypotension",
+   "B": "Beta-1 blockade causing bradycardia",
+   "C": "Direct vasodilation through nitric oxide",
+   "D": "Alpha-2 agonism reducing sympathetic outflow"
+  },
+  "correct": "A",
+  "explanation": "Prazosin's first-dose phenomenon results from alpha-1 blockade in vascular smooth muscle, leading to orthostatic hypotension; start low and dose at bedtime."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Alpha Blockers: Prazosin & Tamsulosin",
+  "q": "Tamsulosin causes less orthostatic hypotension than prazosin in men with BPH. Which property best explains this?",
+  "options": {
+   "A": "Selective blockade of alpha-2 receptors",
+   "B": "Beta-2 agonist activity",
+   "C": "Selectivity for alpha-1A receptors in prostate over alpha-1B vascular receptors",
+   "D": "A longer duration of action"
+  },
+  "correct": "C",
+  "explanation": "Tamsulosin preferentially blocks alpha-1A receptors in the prostate and bladder neck with less effect on vascular alpha-1B receptors, reducing hypotension."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Beta Blockers: Cardioselective vs Non-selective, Indications & Contraindications",
+  "q": "A 66-year-old man with COPD has hypertension and a recent MI and needs a beta blocker. Which is most appropriate?",
+  "options": {
+   "A": "Propranolol",
+   "B": "Metoprolol",
+   "C": "Nadolol",
+   "D": "Timolol"
+  },
+  "correct": "B",
+  "explanation": "Beta-1 selective agents like metoprolol limit beta-2 blockade in the airways and are preferred in obstructive lung disease. Nonselective agents can precipitate bronchospasm."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Beta Blockers: Cardioselective vs Non-selective, Indications & Contraindications",
+  "q": "A 25-year-old man with type 1 diabetes on insulin is started on propranolol for performance anxiety. Which adverse effect is of special concern?",
+  "options": {
+   "A": "Masking of adrenergic warning symptoms of hypoglycemia",
+   "B": "Increased risk of diabetic ketoacidosis",
+   "C": "Impaired renal clearance of insulin",
+   "D": "Hyperkalemia from increased insulin sensitivity"
+  },
+  "correct": "A",
+  "explanation": "Nonselective beta blockers blunt tachycardia and tremor of hypoglycemia, causing hypoglycemia unawareness (sweating is preserved) and may delay recovery."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Beta Blockers: Cardioselective vs Non-selective, Indications & Contraindications",
+  "q": "A patient in thyroid storm is given a beta blocker that also decreases peripheral conversion of T4 to T3. Which drug is it?",
+  "options": {
+   "A": "Verapamil",
+   "B": "Hydralazine",
+   "C": "Furosemide",
+   "D": "Propranolol"
+  },
+  "correct": "D",
+  "explanation": "Propranolol controls adrenergic symptoms and inhibits peripheral deiodination of T4 to T3. The other agents do not have this effect."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "ACE Inhibitors & ARBs: Mechanism, Indications & Side Effects",
+  "q": "A 58-year-old man with hypertension on lisinopril develops a persistent dry cough, and BP remains controlled. What is the best next step?",
+  "options": {
+   "A": "Add an inhaled corticosteroid",
+   "B": "Switch to losartan",
+   "C": "Add an antihistamine",
+   "D": "Switch to enalapril"
+  },
+  "correct": "B",
+  "explanation": "ACE inhibitor cough results from bradykinin accumulation; ARBs do not inhibit bradykinin breakdown and are the standard alternative. Another ACE inhibitor would cause the same cough."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "ACE Inhibitors & ARBs: Mechanism, Indications & Side Effects",
+  "q": "A 68-year-old man with bilateral renal artery stenosis starts enalapril, and his creatinine doubles within a week. What is the mechanism?",
+  "options": {
+   "A": "Direct tubular toxicity",
+   "B": "Loss of angiotensin II-mediated efferent arteriolar constriction lowering GFR",
+   "C": "Afferent arteriolar vasoconstriction",
+   "D": "Hyperkalemia-induced nephritis"
+  },
+  "correct": "B",
+  "explanation": "In renal artery stenosis, GFR is maintained by angiotensin II constricting the efferent arteriole; ACE inhibition removes this and GFR falls, causing AKI."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Calcium Channel Blockers: Dihydropyridines vs Non-dihydropyridines",
+  "q": "A 60-year-old woman on amlodipine develops bilateral ankle edema without proteinuria or heart failure. What is the mechanism?",
+  "options": {
+   "A": "Sodium retention via aldosterone",
+   "B": "Hypoalbuminemia",
+   "C": "Left ventricular systolic dysfunction",
+   "D": "Preferential arteriolar dilation increasing capillary hydrostatic pressure"
+  },
+  "correct": "D",
+  "explanation": "Dihydropyridines dilate precapillary arterioles more than venules, raising capillary hydrostatic pressure and causing peripheral edema that does not respond well to diuretics."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Calcium Channel Blockers: Dihydropyridines vs Non-dihydropyridines",
+  "q": "A 70-year-old man on metoprolol is started on verapamil for angina. He becomes lightheaded with a heart rate of 38/min and a high-grade AV block. What explains this?",
+  "options": {
+   "A": "Additive AV nodal suppression",
+   "B": "Verapamil-induced hyperkalemia",
+   "C": "Verapamil activation of beta-1 receptors",
+   "D": "Digoxin toxicity"
+  },
+  "correct": "A",
+  "explanation": "Verapamil and diltiazem depress SA and AV node conduction, and combined with beta blockers can cause severe bradycardia or heart block."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Calcium Channel Blockers: Dihydropyridines vs Non-dihydropyridines",
+  "q": "A 50-year-old woman with aneurysmal subarachnoid hemorrhage is started on a drug to reduce delayed cerebral ischemia from vasospasm. Which drug?",
+  "options": {
+   "A": "Dexamethasone",
+   "B": "Phenytoin",
+   "C": "Prophylactic heparin",
+   "D": "Nimodipine"
+  },
+  "correct": "D",
+  "explanation": "Nimodipine, a CNS-selective calcium channel blocker, improves neurologic outcomes after SAH. Steroids and heparin are not indicated."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Diuretics: Loop, Thiazide, Potassium-Sparing & Carbonic Anhydrase Inhibitors",
+  "q": "A 45-year-old man with recurrent calcium oxalate stones and hypercalciuria needs a drug to reduce stone formation. Which is best?",
+  "options": {
+   "A": "Hydrochlorothiazide",
+   "B": "Furosemide",
+   "C": "Acetazolamide",
+   "D": "Spironolactone"
+  },
+  "correct": "A",
+  "explanation": "Thiazides enhance distal calcium reabsorption and lower urinary calcium. Loop diuretics increase calciuria and promote stones."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Diuretics: Loop, Thiazide, Potassium-Sparing & Carbonic Anhydrase Inhibitors",
+  "q": "A 70-year-old man with acute pulmonary edema is given IV furosemide. Which transporter does it inhibit?",
+  "options": {
+   "A": "Na-Cl cotransporter in the distal tubule",
+   "B": "ENaC in the collecting duct",
+   "C": "Carbonic anhydrase in the proximal tubule",
+   "D": "Na-K-2Cl cotransporter in the thick ascending limb"
+  },
+  "correct": "D",
+  "explanation": "Loop diuretics block the NKCC2 transporter in the thick ascending limb, producing brisk diuresis and venodilation."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Diuretics: Loop, Thiazide, Potassium-Sparing & Carbonic Anhydrase Inhibitors",
+  "q": "A climber takes acetazolamide for altitude sickness and has a plasma pH of 7.32, low bicarbonate, and a normal anion gap. What explains this?",
+  "options": {
+   "A": "Carbonic anhydrase inhibition causing bicarbonate loss in urine",
+   "B": "Aldosterone antagonism causing hyperkalemia",
+   "C": "Increased lactate production",
+   "D": "Excess ketone production"
+  },
+  "correct": "A",
+  "explanation": "Acetazolamide inhibits proximal carbonic anhydrase, causing bicarbonate wasting and a hyperchloremic non-anion gap metabolic acidosis, which also stimulates ventilation at altitude."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiarrhythmics: Vaughan-Williams Classification (Class I–IV)",
+  "q": "A 62-year-old man on long-term antiarrhythmic therapy for ventricular tachycardia has progressive dyspnea, dry cough, restrictive PFTs, and reduced DLCO. Which drug is the most likely cause?",
+  "options": {
+   "A": "Lidocaine",
+   "B": "Esmolol",
+   "C": "Amiodarone",
+   "D": "Adenosine"
+  },
+  "correct": "C",
+  "explanation": "Amiodarone causes pulmonary fibrosis, as well as thyroid dysfunction, hepatotoxicity, and corneal deposits. The other drugs are not associated with pulmonary fibrosis."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiarrhythmics: Vaughan-Williams Classification (Class I–IV)",
+  "q": "In the CAST trial, which class of antiarrhythmics increased mortality in post-MI patients?",
+  "options": {
+   "A": "Class IA",
+   "B": "Class IB",
+   "C": "Class II",
+   "D": "Class IC"
+  },
+  "correct": "D",
+  "explanation": "Class IC agents (flecainide, propafenone) increased mortality in patients with prior MI and are contraindicated in structural heart disease. Class IB agents are used for post-MI ventricular arrhythmias."
+ },
+ {
+  "specialty": "Pharmacology",
+  "topic": "Antiarrhythmics: Vaughan-Williams Classification (Class I–IV)",
+  "q": "A 65-year-old woman on sotalol has QT of 520 ms and develops polymorphic VT with twisting QRS morphology but is hemodynamically stable. What is the next best step?",
+  "options": {
+   "A": "IV amiodarone",
+   "B": "IV procainamide",
+   "C": "IV verapamil",
+   "D": "IV magnesium sulfate"
+  },
+  "correct": "D",
+  "explanation": "This is torsades de pointes; IV magnesium is first-line and the QT-prolonging drug should be stopped. Amiodarone and procainamide prolong QT and may worsen it."
+ }
+]

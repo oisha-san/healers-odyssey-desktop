@@ -1,0 +1,275 @@
+{
+"specialty": "General Surgery",
+"topics": [
+{
+"topic": "Preoperative Assessment & Risk Stratification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Surgical Asepsis & Sterile Technique",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Suturing Techniques & Wound Closure",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wound Healing: Primary, Secondary & Tertiary Intention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Surgical Site Infections: Prevention, Classification & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Postoperative Complications: Fever, DVT, Ileus, Anastomotic Leak",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Postoperative Pain Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fluid & Electrolyte Management in Surgical Patients",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nutritional Support: Enteral vs Parenteral Nutrition",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Blood Transfusion: Indications, Types & Reactions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Appendicitis: Diagnosis, Alvarado Score & Laparoscopic Appendectomy",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Cholecystitis & Cholelithiasis: Diagnosis & Laparoscopic Cholecystectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Choledocholithiasis & Cholangitis: ERCP Indications",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Acute Pancreatitis: Ranson & Revised Atlanta Classification",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chronic Pancreatitis: Alcohol, Pain Management & Exocrine Insufficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pancreatic Cancer: Whipple Procedure (Pancreaticoduodenectomy)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peptic Ulcer Disease: Perforation & Surgical Repair",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Small Bowel Obstruction: Adhesions, Hernia & Conservative vs Surgical",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Large Bowel Obstruction: Volvulus & Colorectal Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Volvulus: Sigmoid vs Cecal & Endoscopic/Surgical Detorsion",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Intussusception: Adults vs Pediatric Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diverticulitis: Hinchey Classification & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colorectal Cancer: Staging, Resection & Adjuvant Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colon Polyps: Adenomatous vs Hyperplastic & Colonoscopy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Inflammatory Bowel Disease Surgical Management: Crohn's & UC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemorrhoids: Classification & Treatment Options",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anal Fissure: Conservative & Surgical Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anorectal Abscess & Fistula-in-Ano",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pilonidal Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Femoral Hernia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Umbilical & Ventral Hernia Repair",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Incisional Hernia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hiatal Hernia & Anti-reflux Surgery (Nissen Fundoplication)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Breast Cancer: Lumpectomy, Mastectomy & Sentinel Node Biopsy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Breast Disease: Fibroadenoma, Cyst & Abscess",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gynecomastia: Evaluation & Surgical Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroidectomy: Total vs Hemithyroidectomy & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Parathyroidectomy: Primary Hyperparathyroidism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenalectomy: Indications (Pheochromocytoma, Conn's, Cushing's)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Splenectomy: Trauma, Hematologic & Vaccination Requirements",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Liver Resection: Hepatocellular Carcinoma & Metastases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Liver Transplantation: Indications & MELD Score",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Esophagectomy: Esophageal Cancer & Technique",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastrectomy: Gastric Cancer, Billroth I & II",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bariatric Surgery: RYGB, Sleeve Gastrectomy & Band",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Abdominal Trauma: FAST Exam, Damage Control Surgery",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thoracic Trauma: Rib Fractures, Pneumothorax & Hemothorax",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vascular Surgery: AAA Repair, Carotid Endarterectomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peripheral Vascular Disease: Bypass Surgery & Amputation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin & Soft Tissue: Cysts, Lipomas, Melanoma Excision",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Necrotizing Fasciitis: Surgical Debridement Emergency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drain & Ostomy Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laparoscopic Principles & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Robotic Surgery: Da Vinci System & Applications",
+"have": 0,
+"need": 3
+}
+]
+}

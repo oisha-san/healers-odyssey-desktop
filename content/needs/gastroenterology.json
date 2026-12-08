@@ -1,0 +1,280 @@
+{
+"specialty": "Gastroenterology",
+"topics": [
+{
+"topic": "Esophageal Motility: Achalasia, Diffuse Spasm & Ineffective Motility",
+"have": 0,
+"need": 3
+},
+{
+"topic": "GERD: Los Angeles Classification & Refractory Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Barrett's Esophagus: Surveillance Protocol & Ablation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Esophageal Cancer: SCC vs Adenocarcinoma, Staging & Endoscopic Resection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Eosinophilic Esophagitis: Rings, Furrows & Steroid Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mallory-Weiss Tear & Boerhaave Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Esophageal Varices: Prophylactic Beta-Blockers & Band Ligation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peptic Ulcer Disease: H. pylori Testing & Eradication Regimens",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Zollinger-Ellison Syndrome: Gastrinoma & Multiple PUD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastritis: H. pylori, Autoimmune (Pernicious Anemia) & NSAID",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastroparesis: Diabetic Cause, Scintigraphy & Metoclopramide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Celiac Disease: Anti-TTG IgA, Duodenal Biopsy & Gluten-Free Diet",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Crohn's Disease: Transmural, Skip Lesions, Cobblestone & Fistulas",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ulcerative Colitis: Mucosal, Continuous from Rectum & Toxic Megacolon",
+"have": 1,
+"need": 2
+},
+{
+"topic": "IBD Extraintestinal Manifestations: Eye, Skin, Joint & Liver",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Microscopic Colitis: Collagenous & Lymphocytic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Irritable Bowel Syndrome: ROME IV Criteria & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Functional Dyspepsia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Small Bowel Malabsorption: Celiac, Tropical Sprue, Whipple Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Small Intestinal Bacterial Overgrowth (SIBO): Breath Test & Rifaximin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lactose Intolerance & Fructose Malabsorption",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Short Bowel Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Upper GI Bleeding: Rockford & Glasgow-Blatchford Scores",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Variceal Hemorrhage: Terlipressin, Octreotide & TIPS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lower GI Bleeding: Diverticular, Angiodysplasia & AVM",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obscure GI Bleeding: Capsule Endoscopy & DBE",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colorectal Cancer: Lynch Syndrome, FAP, Staging & Surgical Resection",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Colorectal Polyps: Adenoma-Carcinoma Sequence & Serrated Pathway",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colon Cancer Screening: Colonoscopy, FIT & Cologuard",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diverticulosis & Diverticulitis: Complicated vs Uncomplicated",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Mesenteric Ischemia: Embolus, Thrombosis & NOMI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ischemic Colitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastrointestinal Infections: C. diff, Salmonella, Shigella, Campylobacter",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridium difficile: CDI Severity Classification & Fidaxomicin/FMT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Pancreatitis: Etiology, Severity (Revised Atlanta) & Nutrition",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Pancreatitis: TIGAR-O Classification, Pain & Pancreatic Enzyme Replacement",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pancreatic Cystic Lesions: IPMN, MCN & Serous Cystadenoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Liver Failure: Etiology, King's College Criteria & Transplant",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Hepatitis B: Phases, HBeAg & Antiviral Therapy Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Hepatitis C: Genotypes, Fibrosis Staging & DAA Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alcoholic Liver Disease: Steatosis, Hepatitis (Maddrey Score) & Cirrhosis",
+"have": 1,
+"need": 2
+},
+{
+"topic": "NAFLD/NASH: Scoring Systems (FIB-4, NFS) & Emerging Therapies",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Autoimmune Hepatitis: Type I vs II, ANA/ASMA & Steroid Response",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Biliary Cholangitis (PBC): AMA, Itching & Ursodeoxycholic Acid",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Sclerosing Cholangitis (PSC): MRCP, Dominant Stricture & Cholangiocarcinoma",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Wilson's Disease: Kayser-Fleischer Rings & D-Penicillamine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hereditary Hemochromatosis: HFE Mutation, Ferritin & Phlebotomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alpha-1 Antitrypsin Deficiency: PiZZ & Liver/Lung Manifestations",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cirrhosis Complications: Ascites, SBP, HRS, HE & Portal Hypertension",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatocellular Carcinoma: Surveillance, BCLC Staging & Locoregional Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cholangiocarcinoma: Intrahepatic, Perihilar (Klatskin) & Distal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ERCP: Indications, Technique & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "EUS: Pancreatobiliary Staging & FNA",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colonoscopy: Quality Indicators, Polypectomy & Complications",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Paracentesis: Diagnostic & Therapeutic, Cell Count Interpretation",
+"have": 0,
+"need": 3
+}
+]
+}

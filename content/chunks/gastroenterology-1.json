@@ -1,0 +1,100 @@
+{
+"specialty": "Gastroenterology",
+"topics": [
+{
+"topic": "Esophageal Motility: Achalasia, Diffuse Spasm & Ineffective Motility",
+"have": 0,
+"need": 3
+},
+{
+"topic": "GERD: Los Angeles Classification & Refractory Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Barrett's Esophagus: Surveillance Protocol & Ablation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Esophageal Cancer: SCC vs Adenocarcinoma, Staging & Endoscopic Resection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Eosinophilic Esophagitis: Rings, Furrows & Steroid Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mallory-Weiss Tear & Boerhaave Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Esophageal Varices: Prophylactic Beta-Blockers & Band Ligation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peptic Ulcer Disease: H. pylori Testing & Eradication Regimens",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Zollinger-Ellison Syndrome: Gastrinoma & Multiple PUD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastritis: H. pylori, Autoimmune (Pernicious Anemia) & NSAID",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gastroparesis: Diabetic Cause, Scintigraphy & Metoclopramide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Celiac Disease: Anti-TTG IgA, Duodenal Biopsy & Gluten-Free Diet",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Crohn's Disease: Transmural, Skip Lesions, Cobblestone & Fistulas",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ulcerative Colitis: Mucosal, Continuous from Rectum & Toxic Megacolon",
+"have": 1,
+"need": 2
+},
+{
+"topic": "IBD Extraintestinal Manifestations: Eye, Skin, Joint & Liver",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Microscopic Colitis: Collagenous & Lymphocytic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Irritable Bowel Syndrome: ROME IV Criteria & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Functional Dyspepsia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Small Bowel Malabsorption: Celiac, Tropical Sprue, Whipple Disease",
+"have": 0,
+"need": 3
+}
+]
+}

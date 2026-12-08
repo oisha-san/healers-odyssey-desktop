@@ -1,0 +1,353 @@
+[
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Levels of Prevention: Primordial, Primary, Secondary & Tertiary",
+  "q": "A city council passes zoning policies that require safe parks, sidewalks, and bike lanes in all new housing developments to prevent obesogenic environments from developing. Which level of prevention does this represent?",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Tertiary prevention"
+  },
+  "correct": "A",
+  "explanation": "Primordial prevention targets the underlying social and environmental conditions to prevent risk factors from emerging at all. Primary prevention instead acts on individuals who already have risk exposure or susceptibility (e.g., vaccination)."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Epidemiology Basics: Incidence, Prevalence, Sensitivity & Specificity",
+  "q": "A new drug prolongs survival in patients with chronic myeloid leukemia without curing it. Assuming no change in the rate of new diagnoses, which change in disease frequency is expected?",
+  "options": {
+   "A": "Incidence increases and prevalence is unchanged",
+   "B": "Prevalence increases and incidence is unchanged",
+   "C": "Both incidence and prevalence decrease",
+   "D": "Prevalence decreases and incidence is unchanged"
+  },
+  "correct": "B",
+  "explanation": "Prevalence is approximately incidence multiplied by average disease duration, so longer survival raises prevalence. Incidence counts only new cases and is unchanged."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Screening Test Evaluation: PPV, NPV, ROC Curves & Likelihood Ratios",
+  "q": "A troponin assay validated in an emergency department with a high prevalence of myocardial infarction is now used in a primary care clinic where prevalence is far lower. Which test characteristic is most likely to decrease?",
+  "options": {
+   "A": "Sensitivity",
+   "B": "Specificity",
+   "C": "Positive predictive value",
+   "D": "Likelihood ratio positive"
+  },
+  "correct": "C",
+  "explanation": "PPV and NPV depend on disease prevalence; lowering prevalence lowers PPV and raises NPV. Sensitivity, specificity, and likelihood ratios are intrinsic test properties and do not change with prevalence."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Lung Cancer Screening: LDCT Eligibility (USPSTF Criteria)",
+  "q": "A 62-year-old man has smoked 1 pack per day for 25 years and quit 8 years ago. He is asymptomatic. According to USPSTF criteria, which is the most appropriate screening step?",
+  "options": {
+   "A": "Annual chest radiograph",
+   "B": "Sputum cytology every year",
+   "C": "No screening because he quit smoking",
+   "D": "Annual low-dose CT of the chest"
+  },
+  "correct": "D",
+  "explanation": "USPSTF recommends annual LDCT for adults aged 50-80 with a 20 pack-year history who currently smoke or quit within the past 15 years. He has 25 pack-years and quit 8 years ago. Chest radiography is not effective for screening."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Prostate Cancer Screening: PSA Shared Decision Making",
+  "q": "A healthy 60-year-old man with no urinary symptoms asks about prostate cancer screening. His father had no prostate cancer. According to USPSTF, which is the best approach?",
+  "options": {
+   "A": "Discuss benefits and harms and let him decide about PSA testing",
+   "B": "Order PSA and digital rectal exam annually without discussion",
+   "C": "Recommend against any discussion of PSA",
+   "D": "Order prostate MRI as first screening test"
+  },
+  "correct": "A",
+  "explanation": "For men aged 55-69, USPSTF gives a grade C recommendation for individualized, shared decision making about PSA screening, weighing a small mortality benefit against overdiagnosis and treatment harms. Routine screening without discussion is not endorsed."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Cardiovascular Risk Reduction: Statin Therapy, Aspirin & Blood Pressure Control",
+  "q": "A 52-year-old man with type 2 diabetes has LDL 110 mg/dL, no history of ASCVD, and BP 128/78 mm Hg. He is not on any medications other than metformin. Which intervention is most appropriate for primary cardiovascular prevention?",
+  "options": {
+   "A": "Daily low-dose aspirin as the sole intervention",
+   "B": "Moderate-intensity statin",
+   "C": "Fibrate monotherapy",
+   "D": "Omega-3 supplements only"
+  },
+  "correct": "B",
+  "explanation": "ACC/AHA recommends at least a moderate-intensity statin for diabetic adults aged 40-75. Aspirin for primary prevention has modest benefit offset by bleeding risk, and fibrates and omega-3 supplements lack outcome benefit as primary prevention in this setting."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Tobacco Control: Cessation Strategies, NRT & Policy",
+  "q": "A 45-year-old man smokes 15 cigarettes daily and says he enjoys smoking and has no plans to quit. Which is the most appropriate counseling approach?",
+  "options": {
+   "A": "Prescribe varenicline immediately",
+   "B": "Refuse further care until he quits",
+   "C": "Use the 5 R's (relevance, risks, rewards, roadblocks, repetition) at each visit",
+   "D": "Document and avoid raising the subject again"
+  },
+  "correct": "C",
+  "explanation": "For patients unwilling to quit, a motivational intervention using the 5 R's is recommended, while the 5 A's are used for those ready to quit. Starting pharmacotherapy requires a patient who is willing to make a quit attempt."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Alcohol Screening: AUDIT-C & Brief Intervention (5 A's)",
+  "q": "A 38-year-old man scores 5 on the AUDIT-C. He has no withdrawal history or alcohol-related organ damage. Which is the most appropriate next step?",
+  "options": {
+   "A": "Inpatient detoxification",
+   "B": "Start disulfiram without counseling",
+   "C": "Reassure and rescreen in 5 years",
+   "D": "Brief intervention with advice and follow-up"
+  },
+  "correct": "D",
+  "explanation": "An AUDIT-C of 4 or more in men indicates unhealthy use and warrants brief counseling (5 A's: ask, advise, assess, assist, arrange). Inpatient detoxification is for dependence with withdrawal risk, which is not described."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Obesity Prevention: Diet, Physical Activity & Bariatric Surgical Criteria",
+  "q": "Which patient who has failed supervised lifestyle modification is a candidate for bariatric surgery under traditional NIH criteria?",
+  "options": {
+   "A": "Woman with BMI 36 kg/m2, type 2 diabetes, and obstructive sleep apnea",
+   "B": "Man with BMI 32 kg/m2 and no comorbidities",
+   "C": "Woman with BMI 29 kg/m2 and type 2 diabetes",
+   "D": "Man with BMI 27 kg/m2 and hypertension"
+  },
+  "correct": "A",
+  "explanation": "Bariatric surgery is indicated for BMI of at least 40, or at least 35 with serious obesity-related comorbidities such as diabetes or OSA. The other options have lower BMIs without qualifying features."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Childhood Vaccination Programs: EPI Schedule & Cold Chain",
+  "q": "A district health officer is reviewing vaccine storage in a rural clinic refrigerator that occasionally drops below 0 C. Which vaccine is most likely to lose potency due to freezing?",
+  "options": {
+   "A": "Oral polio vaccine",
+   "B": "Hepatitis B vaccine",
+   "C": "Measles vaccine (lyophilized)",
+   "D": "BCG vaccine (lyophilized)"
+  },
+  "correct": "B",
+  "explanation": "Adsorbed vaccines containing aluminum adjuvant (hepatitis B, DTP, tetanus toxoid) are freeze-sensitive, as freezing causes irreversible loss of potency. OPV and lyophilized measles and BCG vaccines tolerate freezing and are damaged more by heat and light."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Adult Immunization Schedule: Influenza, Pneumococcal, Tdap, Zoster, HPV",
+  "q": "A healthy 55-year-old woman had chickenpox as a child and has never had herpes zoster. She is unsure which vaccine to receive. Which is the most appropriate recommendation?",
+  "options": {
+   "A": "Single-dose varicella vaccine only",
+   "B": "Zoster immune globulin",
+   "C": "Two-dose recombinant zoster vaccine",
+   "D": "No vaccine because she has no history of zoster"
+  },
+  "correct": "C",
+  "explanation": "The recombinant zoster vaccine (2 doses, 2-6 months apart) is recommended for adults aged 50 and older, including those with prior varicella or zoster. Zoster immune globulin is for post-exposure prophylaxis of susceptible high-risk patients."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Travel Medicine: Pre-travel Consultation, Vaccines & Malaria Prophylaxis",
+  "q": "A 34-year-old man with HIV (CD4 count 120/mm3) plans to travel to an area of Brazil with yellow fever transmission. Which statement about vaccination is correct?",
+  "options": {
+   "A": "Yellow fever vaccine is safe because it is inactivated",
+   "B": "Hepatitis A vaccine is contraindicated",
+   "C": "Inactivated typhoid Vi vaccine is contraindicated",
+   "D": "Yellow fever vaccine is contraindicated because it is a live vaccine"
+  },
+  "correct": "D",
+  "explanation": "Yellow fever vaccine is live attenuated and contraindicated in severe immunosuppression such as CD4 below 200/mm3; a waiver letter and mosquito precautions are advised. Hepatitis A and Vi typhoid vaccines are non-live and safe."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Occupational Health: Workplace Hazards, OSHA Standards & Workers' Comp",
+  "q": "A sandblasting company uses silica sand to clean metal surfaces, and workers have developed silicosis. According to the hierarchy of controls, which intervention is the most effective?",
+  "options": {
+   "A": "Substituting a non-silica abrasive",
+   "B": "Providing N95 respirators",
+   "C": "Rotating workers to shorten exposure",
+   "D": "Posting warning signs"
+  },
+  "correct": "A",
+  "explanation": "The hierarchy of controls ranks elimination and substitution above engineering controls, administrative controls, and PPE. Replacing silica with a safer abrasive removes the hazard, whereas respirators and signage depend on worker compliance."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Reproductive Health: Contraceptive Counseling & Preconception Care",
+  "q": "A 28-year-old woman plans to conceive. Her first child was born with a neural tube defect (spina bifida). Which is the most appropriate preconception recommendation?",
+  "options": {
+   "A": "Folic acid 400 mcg daily only after confirming pregnancy",
+   "B": "Folic acid 4 mg daily starting at least 1 month before conception",
+   "C": "Vitamin A 10,000 IU daily",
+   "D": "No supplementation is needed"
+  },
+  "correct": "B",
+  "explanation": "Women with a prior pregnancy affected by a neural tube defect should take high-dose folic acid (4 mg daily), starting at least 1 month before conception. Routine low-risk women need 400 mcg daily, and excess vitamin A is teratogenic."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Sexual Health Screening: HIV, STI Testing Frequency & PrEP",
+  "q": "A 27-year-old HIV-negative man who has sex with men reports multiple partners and inconsistent condom use. He asks about PrEP. Which evaluation is required before starting tenofovir/emtricitabine?",
+  "options": {
+   "A": "CD4 count and viral load",
+   "B": "HLA-B*5701 testing",
+   "C": "HIV antigen/antibody test and renal function",
+   "D": "Liver biopsy"
+  },
+  "correct": "C",
+  "explanation": "Before PrEP, HIV infection must be excluded (to avoid resistance from partial therapy) and renal function checked, as tenofovir is nephrotoxic. HLA-B*5701 testing relates to abacavir hypersensitivity."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Mental Health Prevention: Depression Screening (PHQ-9) & Suicide Prevention",
+  "q": "A 35-year-old woman scores 16 on the PHQ-9, with a positive response on item 9 (thoughts of being better off dead). Which is the most appropriate next step?",
+  "options": {
+   "A": "Start an SSRI and see her in 3 months",
+   "B": "Repeat the PHQ-9 in 1 year",
+   "C": "Reassure her that this is normal stress",
+   "D": "Perform a direct suicide risk assessment"
+  },
+  "correct": "D",
+  "explanation": "A positive item 9 mandates immediate direct assessment of suicidal ideation, plan, intent, and means before deciding on disposition and treatment. A PHQ-9 of 15-19 indicates moderately severe depression."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Injury Prevention: Seat Belts, Helmets, Fall Prevention in Elderly",
+  "q": "A 78-year-old woman reports one non-injurious fall and has mild gait unsteadiness. Which is the most appropriate intervention to prevent further falls?",
+  "options": {
+   "A": "Exercise program including balance and strength training",
+   "B": "Daily vitamin D supplementation alone",
+   "C": "Bed rest at home",
+   "D": "Routine benzodiazepine at night"
+  },
+  "correct": "A",
+  "explanation": "USPSTF recommends exercise interventions to prevent falls in community-dwelling older adults at increased risk. Vitamin D supplementation alone is not recommended, and sedatives raise fall risk."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Infectious Disease Surveillance: Reportable Diseases & Outbreak Investigation",
+  "q": "Several patients present within 3 days to a hospital with acute diarrhea after attending the same wedding. What is the first step in the outbreak investigation?",
+  "options": {
+   "A": "Implement control measures such as closing the venue",
+   "B": "Verify the diagnosis and confirm that an outbreak exists",
+   "C": "Conduct a case-control study of food items",
+   "D": "Issue a public press release"
+  },
+  "correct": "B",
+  "explanation": "Outbreak investigation starts by verifying the diagnosis and confirming that case numbers exceed the expected baseline, followed by case definition, case finding, descriptive epidemiology, hypothesis testing, and control. Control measures should not wait if risk is imminent, but confirmation comes first."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Global Burden of Disease: DALYs & Leading Causes of Mortality",
+  "q": "In a population, 10 people die of a disease at an average of 20 years before life expectancy. In addition, 50 people live with a disability (weight 0.2) for 10 years. What is the total DALY burden?",
+  "options": {
+   "A": "200",
+   "B": "100",
+   "C": "300",
+   "D": "400"
+  },
+  "correct": "C",
+  "explanation": "DALY equals YLL plus YLD. YLL = 10 x 20 = 200 and YLD = 50 x 0.2 x 10 = 100, for a total of 300."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Social Determinants of Health: Income, Education, Environment & Health Outcomes",
+  "q": "A policy maker wants to reduce chronic disease by addressing an upstream social determinant of health. Which intervention best fits this goal?",
+  "options": {
+   "A": "Distributing free glucometers",
+   "B": "Opening additional cardiology clinics",
+   "C": "Prescribing statins to all adults over 40",
+   "D": "Expanding the earned income tax credit for low-income families"
+  },
+  "correct": "D",
+  "explanation": "Income support targets the socioeconomic conditions that shape health outcomes, making it an upstream intervention. The other options address downstream disease detection or treatment."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Health Disparities: Race, Ethnicity, Gender & Socioeconomic Status",
+  "q": "In the United States, which group has the highest maternal mortality ratio?",
+  "options": {
+   "A": "Non-Hispanic Black women",
+   "B": "Non-Hispanic White women",
+   "C": "Hispanic women",
+   "D": "Non-Hispanic Asian women"
+  },
+  "correct": "A",
+  "explanation": "Non-Hispanic Black women have maternal mortality about 2-3 times that of White women, a disparity linked to structural and healthcare access factors rather than to socioeconomic status alone."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Biostatistics: Study Designs \u2014 RCT, Cohort, Case-Control & Cross-Sectional",
+  "q": "Researchers want to examine whether past exposure to a specific herbicide is associated with a rare cancer, using existing patient records. Which design is most appropriate?",
+  "options": {
+   "A": "Randomized controlled trial",
+   "B": "Case-control study",
+   "C": "Prospective cohort study",
+   "D": "Cross-sectional survey"
+  },
+  "correct": "B",
+  "explanation": "Case-control studies start with outcome status, are efficient for rare diseases, and yield odds ratios for exposures. Cohort studies and RCTs would need very large samples for a rare outcome."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Bias & Confounding: Types & Controlling in Study Design",
+  "q": "A cohort study finds that coffee drinkers have higher pancreatic cancer rates. Smokers are overrepresented among coffee drinkers. Which technique can adjust for this after data collection?",
+  "options": {
+   "A": "Blinding of outcome assessors",
+   "B": "Increasing the sample size",
+   "C": "Multivariable regression adjusting for smoking",
+   "D": "Randomization of exposure"
+  },
+  "correct": "C",
+  "explanation": "Smoking is a confounder, and in the analysis stage it can be controlled by stratification or multivariable regression. Randomization and matching act at the design stage, and larger samples do not remove confounding."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Evidence-Based Medicine: Systematic Review, Meta-analysis & NNT",
+  "q": "In a trial, the event rate is 10% in the control group and 6% in the treatment group. What is the number needed to treat?",
+  "options": {
+   "A": "10",
+   "B": "40",
+   "C": "4",
+   "D": "25"
+  },
+  "correct": "D",
+  "explanation": "ARR = 10% - 6% = 4%, and NNT = 1/ARR = 1/0.04 = 25."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Health Literacy & Communicating Risk to Patients",
+  "q": "A 70-year-old man is started on warfarin. He nods when the physician explains dosing but seems unsure. Which technique best confirms his understanding?",
+  "options": {
+   "A": "Ask him to explain the instructions back in his own words",
+   "B": "Ask whether he has any questions",
+   "C": "Give him a long written pamphlet",
+   "D": "Speak more loudly and quickly"
+  },
+  "correct": "A",
+  "explanation": "The teach-back method asks patients to restate information, confirming comprehension and addressing low health literacy. Yes/no questions and written materials alone often miss misunderstanding."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "Climate Change & Health: Heat-Related Illness, Respiratory & Mental Health Impacts",
+  "q": "During a heat wave, a 76-year-old man is found confused with a core temperature of 41.5 C and hot, dry skin. Which is the most appropriate immediate treatment?",
+  "options": {
+   "A": "Oral acetaminophen",
+   "B": "Rapid cooling with cold-water immersion",
+   "C": "IV dantrolene",
+   "D": "Observation with oral fluids only"
+  },
+  "correct": "B",
+  "explanation": "This is classic heat stroke, a medical emergency requiring immediate aggressive cooling. Antipyretics are ineffective because the cause is failed thermoregulation, not a hypothalamic set-point change."
+ },
+ {
+  "specialty": "Preventive Medicine",
+  "topic": "One Health Approach: Human, Animal & Environmental Health Interface",
+  "q": "Which public health strategy best illustrates a One Health approach to reducing human rabies?",
+  "options": {
+   "A": "Post-exposure prophylaxis for all human bites alone",
+   "B": "Isolating all patients with rabies",
+   "C": "Mass vaccination of domestic dogs",
+   "D": "Vaccinating only humans in urban areas"
+  },
+  "correct": "C",
+  "explanation": "One Health integrates human, animal, and environmental health, and vaccinating dogs, the main reservoir, interrupts transmission to humans. Human prophylaxis alone does not address the source."
+ }
+]

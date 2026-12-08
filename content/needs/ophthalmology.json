@@ -1,0 +1,190 @@
+{
+"specialty": "Ophthalmology",
+"topics": [
+{
+"topic": "Visual Acuity Testing & Refraction: Myopia, Hyperopia, Astigmatism, Presbyopia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Visual Field Testing: Perimetry & Common Defect Patterns",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Slit-Lamp Examination: Anterior Segment Technique",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Red Eye: Conjunctivitis, Keratitis, Uveitis, Glaucoma & Subconjunctival Hemorrhage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Conjunctivitis: Bacterial, Viral (Adenovirus) & Allergic — Differential",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Corneal Abrasion & Ulcer: Fluorescein Staining & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Simplex Keratitis: Dendritic Ulcer & Acyclovir",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Zoster Ophthalmicus: Hutchinson Sign & Topical/Systemic Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anterior Uveitis (Iritis): HLA-B27 Association & Slit-Lamp Findings",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Posterior Uveitis: Toxoplasma, CMV, Sarcoid & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cataract: Age-Related, Diabetes, Steroid-Induced & Phacoemulsification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Open-Angle Glaucoma: IOP, Cup-to-Disc Ratio & Prostaglandin Analogues",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Angle-Closure Glaucoma: Halos, Mid-dilated Pupil & Emergency Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Normal-Tension Glaucoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Age-Related Macular Degeneration: Dry (Drusen) vs Wet (Neovascularization) & Anti-VEGF",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Retinopathy: Non-proliferative vs Proliferative, Macular Edema & Laser",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Hypertensive Retinopathy: AV Nicking, Cotton Wool Spots & Flame Hemorrhages",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Central Retinal Artery Occlusion: Pale Retina with Cherry Red Spot",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Central Retinal Vein Occlusion: Dot & Blot Hemorrhages & Disc Swelling",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Retinal Detachment: Rhegmatogenous, Tractional & Exudative",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Vitreous Hemorrhage: Floaters, Blurred Vision & Ultrasound",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Papilledema: ICP Elevation, Bilateral Disc Swelling & Pulsatile Tinnitus",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Optic Neuritis: MS Association, Color Vision Loss & VEP",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anterior Ischemic Optic Neuropathy: GCA vs Non-arteritic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Third Nerve Palsy: Pupil-Involved (PCA Aneurysm) vs Pupil-Spared (Diabetic)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sixth Nerve Palsy: Lateral Rectus Palsy & ICP Causes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Horner Syndrome: Ptosis, Miosis, Anhidrosis & Localization",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Strabismus: Esotropia, Exotropia & Amblyopia Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Amblyopia: Deprivation, Refractive & Strabismic — Patching Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Retinoblastoma: Leukocoria, RB1 Gene & Enucleation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Retinitis Pigmentosa: Night Blindness & Bone Spicule Pigmentation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chemical Eye Injuries: Alkali vs Acid Burns & Irrigation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Penetrating Eye Injury: Globe Rupture & Seidel Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Orbital Cellulitis: Pre-septal vs Post-septal & IV Antibiotics",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Thyroid Eye Disease: Exophthalmos, Lid Lag & Orbital Decompression",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ocular Hypertension vs Glaucoma Suspect",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intraocular Tumors: Choroidal Melanoma & Metastases",
+"have": 0,
+"need": 3
+}
+]
+}

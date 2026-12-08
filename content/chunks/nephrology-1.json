@@ -1,0 +1,80 @@
+{
+"specialty": "Nephrology",
+"topics": [
+{
+"topic": "GFR Calculation: CKD-EPI & MDRD Formulas",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinalysis Interpretation: Casts, Protein, Hematuria & Microscopy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "AKI: KDIGO Classification & Pre-renal, Intrinsic, Post-renal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "AKI: ATN Pathophysiology, Muddy Brown Casts & Recovery",
+"have": 0,
+"need": 3
+},
+{
+"topic": "AKI: Contrast-Induced Nephropathy Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CKD: KDIGO Staging (GFR & Albuminuria), Complications & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CKD-MBD: Calcium, Phosphorus, PTH Dysregulation & Renal Osteodystrophy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypertension in CKD: RAAS Blockade & Blood Pressure Targets",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Nephropathy: Microalbuminuria, GFR Decline & SGLT2 Inhibitors",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Nephrotic Syndrome: Edema, Hypoalbuminemia, Proteinuria & Hyperlipidemia",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Minimal Change Disease: Steroid Response & Relapse",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Focal Segmental Glomerulosclerosis (FSGS): Primary vs Secondary",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Membranous Nephropathy: PLA2R Antibody & Rituximab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Membranoproliferative GN: Type I, II & III",
+"have": 0,
+"need": 3
+},
+{
+"topic": "IgA Nephropathy: Macroscopic Hematuria after URI & Oxford Classification",
+"have": 2,
+"need": 1
+}
+]
+}

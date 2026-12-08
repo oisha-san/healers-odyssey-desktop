@@ -1,0 +1,70 @@
+{
+"specialty": "Microbiology",
+"topics": [
+{
+"topic": "Trichomonas vaginalis: Frothy Discharge & Strawberry Cervix",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Trypanosoma brucei: African Sleeping Sickness",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Trypanosoma cruzi: Chagas Disease & Megaesophagus/Megacolon",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Leishmania species: Cutaneous, Visceral & Mucocutaneous Forms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Schistosoma species: Liver Fibrosis & Bladder Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Taenia solium & saginata: Tapeworms & Neurocysticercosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Echinococcus granulosus: Hydatid Cysts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ascaris lumbricoides: Most Common Helminth Worldwide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hookworms (Necator & Ancylostoma): Iron-Deficiency Anemia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Enterobius vermicularis (Pinworm): Perianal Pruritus & Scotch Tape Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Strongyloides stercoralis: Hyperinfection in Immunocompromised",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wuchereria bancrofti: Lymphatic Filariasis & Elephantiasis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prions: CJD, Variant CJD, Kuru & Gerstmann-Sträussler-Scheinker",
+"have": 0,
+"need": 3
+}
+]
+}

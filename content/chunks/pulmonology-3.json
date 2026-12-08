@@ -1,0 +1,80 @@
+{
+"specialty": "Pulmonology",
+"topics": [
+{
+"topic": "Pleural Empyema: Drainage Indications & Fibrinolysis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Malignant Pleural Effusion & Mesothelioma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spontaneous Pneumothorax: Primary vs Secondary, PSP Guidelines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obstructive Sleep Apnea: AHI, CPAP Titration & Cardiovascular Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obesity Hypoventilation Syndrome: CPAP vs BiPAP",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Central Sleep Apnea & Cheyne-Stokes Respiration",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lung Cancer: Small Cell vs Non-Small Cell, Staging & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lung Nodule Work-Up: Fleischner Guidelines & PET/CT",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bronchoscopy: Diagnostic & Therapeutic Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "EBUS & Navigational Bronchoscopy for Staging",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thoracentesis: Technique, LDH/Protein Criteria",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chest Tube: Indications, Types & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mechanical Ventilation: Volume vs Pressure Control, Weaning",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Non-Invasive Ventilation: CPAP, BiPAP & HFNC",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Rehabilitation: Exercise Prescription & Outcomes",
+"have": 0,
+"need": 3
+}
+]
+}

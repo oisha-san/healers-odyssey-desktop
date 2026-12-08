@@ -1,0 +1,255 @@
+{
+"specialty": "Infectious Diseases",
+"topics": [
+{
+"topic": "Principles of Antibiotic Stewardship & De-escalation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Blood Culture Interpretation & Bacteremia Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fever of Unknown Origin: Diagnostic Approach",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sepsis: SOFA Score, Source Control & Antibiotic Selection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HIV/AIDS: CD4 Count, Viral Load, WHO Staging & ART Initiation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HIV Opportunistic Infections: CD4 Thresholds & Prophylaxis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "PCP, Toxoplasma, CMV Retinitis, Cryptococcus & MAC in HIV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiretroviral Therapy: Drug Classes, Combinations & Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HIV Drug Resistance & Tropism Testing",
+"have": 0,
+"need": 3
+},
+{
+"topic": "PrEP & PEP: Indications & Regimens",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tuberculosis: RIPE Therapy, Monitoring & DOT",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Latent TB Infection (LTBI): Indications for Treatment (INH, 3HP)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Multidrug-Resistant TB: DST-Guided Regimen",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Healthcare-Associated Infections: CLABSI, CAUTI, VAP, SSI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRSA: Vancomycin, Daptomycin & Linezolid",
+"have": 0,
+"need": 3
+},
+{
+"topic": "VRE: Linezolid & Daptomycin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gram-Negative MDR: ESBL, CRE & Carbapenem-Sparing Strategies",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Clostridioides difficile: Severity Classification, Fidaxomicin & Fecal Microbiota Transplant",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Staphylococcal Bacteremia: Echocardiography Indications & Duration",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Infective Endocarditis: Modified Duke Criteria & Surgical Indications",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Septic Arthritis: Joint Aspiration & Arthrocentesis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteomyelitis: Hematogenous vs Contiguous, Imaging & Bone Biopsy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Community-Acquired Pneumonia: CURB-65, Pathogen Selection & Outpatient vs Inpatient",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Influenza: Oseltamivir Criteria, Resistance & Vaccination",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COVID-19: Remdesivir, Paxlovid, Dexamethasone & Anticoagulation Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Meningitis: LP Interpretation, Empiric Coverage & Dexamethasone",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Encephalitis: HSV (Temporal Lobe) PCR & Acyclovir",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, LGV & PID",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Genitalis: Primary vs Recurrent & Suppressive Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HPV: Genital Warts, Cervical Cancer Prevention & Vaccination",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinary Tract Infections: Uncomplicated, Complicated & Catheter-Associated",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intra-Abdominal Infections: Peritonitis, Liver Abscess & Empiric Coverage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin & Soft Tissue Infections: Cellulitis, Abscess, Necrotizing Fasciitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tick-Borne Diseases: Lyme, RMSF, Ehrlichiosis & Anaplasmosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Malaria: Species Differentiation, Chloroquine vs ACT & Severe Malaria",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Dengue Fever: Warning Signs & Fluid Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Typhoid Fever: Blood/Bone Marrow Culture, Rose Spots & Fluoroquinolones",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Leishmaniasis: Visceral (Kala-Azar) vs Cutaneous",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Trypanosomiasis: African (CNS Stage) vs American (Cardiac/GI)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fungal Infections: Candida, Aspergillus, Cryptococcus, Endemic Fungi",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Viral Hepatitis: Acute vs Chronic Management & Screening",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CMV Disease: Retinitis, GI & Pneumonitis in Transplant/Immunocompromised",
+"have": 0,
+"need": 3
+},
+{
+"topic": "EBV: Mononucleosis, PTLD & Splenic Rupture Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Zoonotic Infections: Brucellosis, Q Fever, Tularemia, Psittacosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bite Wounds: Dog, Cat, Human — Pasteurella, Capnocytophaga & Rabies Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Travel Medicine: Pre-travel Vaccines, Malaria Prophylaxis & Post-travel Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tropical Infections: Schistosomiasis, Filariasis, Onchocerciasis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bioterrorism Agents: Anthrax, Plague, Smallpox & Botulinum Toxin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Infection in Immunocompromised: Solid Organ Transplant, Hematologic Malignancy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antimicrobial Stewardship: PK/PD Targets, TDM & Combination Therapy",
+"have": 0,
+"need": 3
+}
+]
+}

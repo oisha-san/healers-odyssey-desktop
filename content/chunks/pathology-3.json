@@ -1,0 +1,95 @@
+{
+"specialty": "Pathology",
+"topics": [
+{
+"topic": "Lymphoma Pathology: Hodgkin (Reed-Sternberg) vs Non-Hodgkin",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Multiple Myeloma: Plasma Cells, Rouleaux & Monoclonal Spike",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coagulation Disorder Pathology: DIC, TTP & HUS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bone & Soft Tissue Tumors: Osteosarcoma, Ewing Sarcoma, Chondrosarcoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CNS Pathology: Astrocytoma, Glioblastoma (Pseudopalisading), Meningioma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prion Diseases: Spongiform Encephalopathy & Florid Plaques",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuropathology: Alzheimer (Plaques & Tangles), Parkinson (Lewy Bodies)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin Pathology: Melanoma Breslow Thickness, BCC vs SCC Histology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gynecologic Pathology: CIN Grading, Endometrial Hyperplasia & Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Breast Cancer Pathology: DCIS, IDC & Molecular Subtypes (ER, PR, HER2)",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Prostate Cancer: Gleason Score & Grading Groups",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Testicular Tumors: Seminoma vs Non-seminoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunohistochemistry Panels: Common Tumor Markers (PSA, CEA, AFP, CA-125)",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Cytopathology: Pap Test Bethesda System & FNA Adequacy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Molecular Pathology: Mutation Analysis, FISH & NGS in Cancer",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Forensic Pathology: Time of Death, Injury Patterns & Cause vs Manner of Death",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Autopsy Technique & Gross Organ Examination",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Laboratory Quality Control & Pre-analytical Variables",
+"have": 0,
+"need": 3
+}
+]
+}

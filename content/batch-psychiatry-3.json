@@ -1,0 +1,691 @@
+[
+ {
+  "specialty": "Psychiatry",
+  "topic": "Restless Legs Syndrome",
+  "q": "A 58-year-old woman reports an irresistible urge to move her legs in the evening, with creeping sensations that worsen at rest and are relieved by walking. Symptoms delay sleep onset. Which laboratory test is most important to obtain first?",
+  "options": {
+   "A": "Serum ferritin",
+   "B": "Vitamin B12 only",
+   "C": "Serum calcium",
+   "D": "TSH"
+  },
+  "correct": "A",
+  "explanation": "Iron deficiency is the most common treatable cause of RLS; ferritin below about 75 ng/mL warrants iron repletion. Thyroid and calcium abnormalities are less commonly causal."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Restless Legs Syndrome",
+  "q": "A 62-year-old man with long-standing RLS treated with pramipexole reports that symptoms now begin in the afternoon, have spread to his arms, and are more intense than before. What is the most likely explanation?",
+  "options": {
+   "A": "Tolerance with rebound insomnia",
+   "B": "Augmentation",
+   "C": "Tardive dyskinesia",
+   "D": "Akathisia"
+  },
+  "correct": "B",
+  "explanation": "Augmentation (earlier onset, spread to other body parts, greater intensity) is a known complication of dopamine agonist therapy for RLS. Management is to switch to an alpha-2-delta ligand such as gabapentin or pregabalin."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Restless Legs Syndrome",
+  "q": "A 30-year-old woman with RLS and a normal ferritin has persistent, bothersome symptoms. Which is the preferred first-line pharmacologic treatment according to current guidelines?",
+  "options": {
+   "A": "Haloperidol",
+   "B": "Zolpidem",
+   "C": "Gabapentin or pregabalin (alpha-2-delta ligand)",
+   "D": "Diphenhydramine"
+  },
+  "correct": "C",
+  "explanation": "Alpha-2-delta ligands are now preferred first-line over dopamine agonists because of lower augmentation risk. Antihistamines and antipsychotics can worsen RLS."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Alcohol Use Disorder: CAGE, AUDIT & Withdrawal (CIWA)",
+  "q": "A 45-year-old man answers yes to feeling the need to cut down on drinking and to feeling annoyed by criticism of his drinking. Which statement about the CAGE questionnaire is correct?",
+  "options": {
+   "A": "It is used to grade the severity of withdrawal",
+   "B": "It measures quantity of alcohol consumed per week",
+   "C": "One positive response is diagnostic of alcohol use disorder",
+   "D": "Two or more positive responses suggest a clinically significant alcohol problem"
+  },
+  "correct": "D",
+  "explanation": "CAGE (Cut down, Annoyed, Guilty, Eye-opener) is positive with 2 or more yes answers. It is a screening tool, not a diagnostic or withdrawal severity measure; CIWA-Ar grades withdrawal."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Alcohol Use Disorder: CAGE, AUDIT & Withdrawal (CIWA)",
+  "q": "A 52-year-old man hospitalized for pneumonia 3 days ago develops agitation, visual hallucinations of insects, fever, tachycardia, and disorientation. He has a history of heavy daily drinking. What is the most appropriate treatment?",
+  "options": {
+   "A": "Lorazepam",
+   "B": "Phenytoin",
+   "C": "Haloperidol alone",
+   "D": "Propranolol"
+  },
+  "correct": "A",
+  "explanation": "This is delirium tremens; benzodiazepines are first-line and reduce mortality and seizure risk. Antipsychotics alone lower the seizure threshold and do not treat the underlying withdrawal."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Alcohol Use Disorder: CAGE, AUDIT & Withdrawal (CIWA)",
+  "q": "A 60-year-old woman with alcohol use disorder and cirrhosis develops alcohol withdrawal. Which benzodiazepine is preferred given her hepatic impairment?",
+  "options": {
+   "A": "Chlordiazepoxide",
+   "B": "Lorazepam",
+   "C": "Clonazepam",
+   "D": "Diazepam"
+  },
+  "correct": "B",
+  "explanation": "Lorazepam is metabolized by glucuronidation, avoiding oxidative hepatic metabolism and active metabolite accumulation. Diazepam and chlordiazepoxide have long-acting active metabolites that accumulate in liver disease."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Opioid Use Disorder: COWS Scale, Methadone & Buprenorphine",
+  "q": "A 28-year-old man who last used heroin 12 hours ago presents with yawning, rhinorrhea, piloerection, dilated pupils, myalgias, and diarrhea. Vital signs show mild tachycardia. Which is the best tool to quantify his condition?",
+  "options": {
+   "A": "CIWA-Ar",
+   "B": "AUDIT",
+   "C": "Clinical Opiate Withdrawal Scale (COWS)",
+   "D": "Epworth Sleepiness Scale"
+  },
+  "correct": "C",
+  "explanation": "COWS grades opioid withdrawal severity and guides timing of buprenorphine initiation. CIWA-Ar is for alcohol withdrawal."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Opioid Use Disorder: COWS Scale, Methadone & Buprenorphine",
+  "q": "A patient with opioid use disorder is to start buprenorphine-naloxone. Which approach best avoids precipitated withdrawal?",
+  "options": {
+   "A": "Start only after complete resolution of all withdrawal symptoms",
+   "B": "Give it together with naltrexone",
+   "C": "Give the first dose immediately after the last heroin use",
+   "D": "Begin when he is in mild to moderate withdrawal (e.g., COWS about 8 to 12 or higher)"
+  },
+  "correct": "D",
+  "explanation": "Buprenorphine is a high-affinity partial agonist that displaces full agonists and can precipitate withdrawal if given too early. Waiting until objective withdrawal is present avoids this."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Opioid Use Disorder: COWS Scale, Methadone & Buprenorphine",
+  "q": "A 35-year-old woman on methadone maintenance is prescribed an additional medication and subsequently has syncope. ECG shows a prolonged QT interval. What is the most likely cause?",
+  "options": {
+   "A": "Methadone-induced QT prolongation",
+   "B": "Naloxone toxicity",
+   "C": "Opioid withdrawal",
+   "D": "Buprenorphine partial agonism"
+  },
+  "correct": "A",
+  "explanation": "Methadone blocks cardiac hERG potassium channels and prolongs QT, with risk of torsades de pointes, especially with interacting drugs; ECG monitoring is recommended. Withdrawal does not cause QT prolongation."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Stimulant Use Disorder: Cocaine, Amphetamines",
+  "q": "A 27-year-old man at a party is agitated, diaphoretic, and paranoid with dilated pupils, BP 180/110 mmHg, and HR 130 bpm. Urine toxicology is positive for cocaine. Which is the best initial pharmacologic treatment for agitation and tachycardia?",
+  "options": {
+   "A": "Propranolol",
+   "B": "Benzodiazepine",
+   "C": "Naloxone",
+   "D": "Haloperidol alone"
+  },
+  "correct": "B",
+  "explanation": "Benzodiazepines treat agitation, hypertension, and tachycardia in sympathomimetic toxicity. Unopposed beta-blockade is avoided because of possible unopposed alpha stimulation."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Stimulant Use Disorder: Cocaine, Amphetamines",
+  "q": "A 34-year-old man stops using methamphetamine after a binge and presents 2 days later with hypersomnia, increased appetite, severe fatigue, and depressed mood. What is the most likely diagnosis?",
+  "options": {
+   "A": "Opioid withdrawal",
+   "B": "Stimulant intoxication",
+   "C": "Stimulant withdrawal",
+   "D": "Major depressive disorder with seasonal pattern"
+  },
+  "correct": "C",
+  "explanation": "The stimulant 'crash' features hypersomnia, hyperphagia, dysphoria, and psychomotor slowing, unlike the hyperarousal of intoxication. Opioid withdrawal presents with autonomic hyperactivity and GI symptoms."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Stimulant Use Disorder: Cocaine, Amphetamines",
+  "q": "A 40-year-old man with chronic stimulant use disorder asks about evidence-based treatment. Which is the most effective approach?",
+  "options": {
+   "A": "Haloperidol",
+   "B": "Disulfiram",
+   "C": "Naloxone",
+   "D": "Contingency management"
+  },
+  "correct": "D",
+  "explanation": "Contingency management has the strongest evidence for stimulant use disorder, as no FDA-approved medication exists. Disulfiram and antipsychotics lack proven efficacy for this indication."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Cannabis Use Disorder",
+  "q": "A 22-year-old college student presents with conjunctival injection, dry mouth, increased appetite, and slowed time perception after smoking marijuana. What is a characteristic feature of acute intoxication?",
+  "options": {
+   "A": "Tachycardia",
+   "B": "Hypersomnia with hypothermia",
+   "C": "Bradycardia",
+   "D": "Pupillary constriction"
+  },
+  "correct": "A",
+  "explanation": "Cannabis intoxication causes tachycardia, conjunctival injection, dry mouth, and increased appetite. Miosis occurs with opioids."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Cannabis Use Disorder",
+  "q": "A 25-year-old man who has smoked cannabis daily for 4 years stops abruptly and develops irritability, anxiety, insomnia, decreased appetite, and restlessness over the first week. Which statement is correct?",
+  "options": {
+   "A": "It is life-threatening and requires benzodiazepine taper",
+   "B": "This is cannabis withdrawal, typically peaking in the first week and managed supportively",
+   "C": "It is treated with naltrexone",
+   "D": "It signals underlying schizophrenia"
+  },
+  "correct": "B",
+  "explanation": "Cannabis withdrawal is uncomfortable but not dangerous and is managed supportively. Seizures and delirium are not features."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Cannabis Use Disorder",
+  "q": "A 30-year-old man with chronic daily cannabis use presents with cyclic episodes of severe nausea and vomiting relieved by hot showers. Which is the most effective definitive management?",
+  "options": {
+   "A": "Long-term ondansetron",
+   "B": "Cholecystectomy",
+   "C": "Cannabis cessation",
+   "D": "Omeprazole"
+  },
+  "correct": "C",
+  "explanation": "Cannabinoid hyperemesis syndrome resolves with sustained cessation; hot bathing is a characteristic compensatory behavior. Antiemetics are only partially effective."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Sedative-Hypnotic Use Disorder: Benzodiazepine Withdrawal",
+  "q": "A 55-year-old woman abruptly stops alprazolam taken for years and 2 days later develops tremor, anxiety, insomnia, and a generalized tonic-clonic seizure. What is the most appropriate management principle?",
+  "options": {
+   "A": "Treat with phenytoin",
+   "B": "Begin a beta-blocker",
+   "C": "Start an SSRI alone",
+   "D": "Restart a benzodiazepine and taper gradually"
+  },
+  "correct": "D",
+  "explanation": "Abrupt benzodiazepine discontinuation can cause life-threatening withdrawal seizures; treatment is reinstating a long-acting benzodiazepine and slow taper. Phenytoin is ineffective for withdrawal seizures."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Sedative-Hypnotic Use Disorder: Benzodiazepine Withdrawal",
+  "q": "Which benzodiazepine characteristic makes alprazolam particularly associated with severe interdose withdrawal and dependence?",
+  "options": {
+   "A": "Short half-life with high potency",
+   "B": "GABA-B agonism",
+   "C": "Long half-life with active metabolites",
+   "D": "Renal elimination of unchanged drug"
+  },
+  "correct": "A",
+  "explanation": "Short-acting high-potency benzodiazepines cause more abrupt falls in plasma level and more severe withdrawal. Long half-life agents like diazepam are used for tapering."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Sedative-Hypnotic Use Disorder: Benzodiazepine Withdrawal",
+  "q": "A patient with benzodiazepine dependence wants to taper off. Which strategy is best supported?",
+  "options": {
+   "A": "Adding haloperidol",
+   "B": "Gradual dose reduction (e.g., 5 to 10 percent every 1 to 2 weeks), possibly switching to a longer-acting agent",
+   "C": "Abrupt discontinuation under observation",
+   "D": "Switching to zolpidem"
+  },
+  "correct": "B",
+  "explanation": "Slow tapering, often with a long-acting agent, minimizes withdrawal and seizure risk. Abrupt cessation is hazardous, and antipsychotics lower the seizure threshold."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Nicotine Dependence & Cessation Pharmacotherapy",
+  "q": "A 45-year-old smoker with a history of seizure disorder wants pharmacotherapy to quit. Which agent should be avoided?",
+  "options": {
+   "A": "Nicotine gum",
+   "B": "Nicotine patch",
+   "C": "Bupropion",
+   "D": "Varenicline"
+  },
+  "correct": "C",
+  "explanation": "Bupropion lowers the seizure threshold and is contraindicated in seizure disorders (and in eating disorders). Varenicline and NRT are safe options."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Nicotine Dependence & Cessation Pharmacotherapy",
+  "q": "Which is the mechanism of action of varenicline?",
+  "options": {
+   "A": "Inhibitor of MAO-B",
+   "B": "Full agonist at alpha-7 receptors",
+   "C": "Nicotinic antagonist at muscle end plate",
+   "D": "Partial agonist at alpha-4 beta-2 nicotinic receptors"
+  },
+  "correct": "D",
+  "explanation": "Varenicline is a partial agonist at alpha-4 beta-2 nicotinic receptors, reducing craving and blunting reward from smoking. It is among the most effective monotherapies."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Nicotine Dependence & Cessation Pharmacotherapy",
+  "q": "A heavy smoker who smokes within 30 minutes of waking asks for the most effective NRT approach. Which is best?",
+  "options": {
+   "A": "Combination of nicotine patch plus short-acting form (gum or lozenge)",
+   "B": "Bupropion alone at half dose",
+   "C": "Gum alone at low dose",
+   "D": "Patch alone at lowest dose"
+  },
+  "correct": "A",
+  "explanation": "Combination NRT (long-acting patch plus short-acting form for breakthrough cravings) is more effective than a single form. "
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster A (Paranoid, Schizoid, Schizotypal)",
+  "q": "A 40-year-old man is distrustful of coworkers, believes they are secretly exploiting him, and refuses to confide in others. There are no hallucinations or delusions. What is the most likely diagnosis?",
+  "options": {
+   "A": "Delusional disorder",
+   "B": "Paranoid personality disorder",
+   "C": "Schizoid personality disorder",
+   "D": "Schizotypal personality disorder"
+  },
+  "correct": "B",
+  "explanation": "Pervasive distrust and suspiciousness of others' motives without psychosis characterizes paranoid PD. Delusional disorder involves fixed delusions."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster A (Paranoid, Schizoid, Schizotypal)",
+  "q": "A 35-year-old man lives alone, has no close friends, shows no desire for relationships, is indifferent to praise or criticism, and has a restricted range of emotion. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Schizotypal personality disorder",
+   "B": "Avoidant personality disorder",
+   "C": "Schizoid personality disorder",
+   "D": "Autism spectrum disorder"
+  },
+  "correct": "C",
+  "explanation": "Schizoid PD features detachment and emotional coldness without desire for intimacy. Avoidant individuals desire relationships but fear rejection."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster A (Paranoid, Schizoid, Schizotypal)",
+  "q": "A 28-year-old woman wears odd clothing, believes she can sense others' thoughts, speaks in vague, circumstantial language, and has social anxiety that persists with familiarity. What is the most likely diagnosis?",
+  "options": {
+   "A": "Paranoid personality disorder",
+   "B": "Histrionic personality disorder",
+   "C": "Schizophreniform disorder",
+   "D": "Schizotypal personality disorder"
+  },
+  "correct": "D",
+  "explanation": "Schizotypal PD includes eccentric behavior, magical thinking, and odd speech with social anxiety. It lacks sustained frank psychosis, and is genetically related to schizophrenia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster B (Antisocial, Borderline, Histrionic, Narcissistic)",
+  "q": "A 24-year-old man with a history of truancy, fights, animal cruelty at age 12, repeated arrests, and no remorse presents for evaluation. Which diagnosis fits?",
+  "options": {
+   "A": "Antisocial personality disorder",
+   "B": "Narcissistic personality disorder",
+   "C": "Conduct disorder only",
+   "D": "Bipolar I disorder"
+  },
+  "correct": "A",
+  "explanation": "Antisocial PD requires age 18 or older and evidence of conduct disorder before age 15, with pervasive disregard for others' rights. Conduct disorder is the childhood precursor."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster B (Antisocial, Borderline, Histrionic, Narcissistic)",
+  "q": "A 26-year-old woman has unstable relationships alternating between idealizing and devaluing partners, chronic emptiness, impulsive spending, and recurrent self-cutting. Which defense mechanism is most characteristic?",
+  "options": {
+   "A": "Intellectualization",
+   "B": "Splitting",
+   "C": "Isolation of affect",
+   "D": "Reaction formation"
+  },
+  "correct": "B",
+  "explanation": "Splitting (viewing people as all good or all bad) is the hallmark defense in borderline PD. Isolation of affect is typical of obsessive-compulsive traits."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster B (Antisocial, Borderline, Histrionic, Narcissistic)",
+  "q": "A 38-year-old executive demands special treatment, exaggerates achievements, lacks empathy, and reacts with rage to mild criticism. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Histrionic personality disorder",
+   "B": "Hypomania",
+   "C": "Narcissistic personality disorder",
+   "D": "Antisocial personality disorder"
+  },
+  "correct": "C",
+  "explanation": "Narcissistic PD involves grandiosity, need for admiration, and lack of empathy, with fragile self-esteem. Histrionic PD is marked by attention-seeking and theatrical emotionality."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster C (Avoidant, Dependent, OC PD)",
+  "q": "A 30-year-old man desires relationships but avoids social situations and job promotions because of fear of criticism and feelings of inadequacy. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Schizoid personality disorder",
+   "B": "Dependent personality disorder",
+   "C": "Social anxiety disorder, generalized only",
+   "D": "Avoidant personality disorder"
+  },
+  "correct": "D",
+  "explanation": "Avoidant PD features social inhibition, inadequacy, and hypersensitivity to negative evaluation with a desire for connection. Schizoid individuals lack the desire."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster C (Avoidant, Dependent, OC PD)",
+  "q": "A 50-year-old woman cannot make everyday decisions without excessive advice, fears being alone, and urgently seeks a new relationship when one ends. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Dependent personality disorder",
+   "B": "Avoidant personality disorder",
+   "C": "Borderline personality disorder",
+   "D": "Histrionic personality disorder"
+  },
+  "correct": "A",
+  "explanation": "Dependent PD involves excessive need to be taken care of, submissive behavior, and fear of separation. Borderline PD involves anger, impulsivity, and self-harm."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Personality Disorders: Cluster C (Avoidant, Dependent, OC PD)",
+  "q": "A 45-year-old accountant is perfectionistic, rigid about rules and schedules, and hoards money. He sees no problem with his behavior and has no true obsessions or compulsions. How does this differ from OCD?",
+  "options": {
+   "A": "The behavior is ego-dystonic",
+   "B": "The traits are ego-syntonic",
+   "C": "It responds only to SSRIs",
+   "D": "It requires intrusive images"
+  },
+  "correct": "B",
+  "explanation": "Obsessive-compulsive PD is ego-syntonic, whereas OCD obsessions and compulsions are ego-dystonic and distressing. OCPD lacks true obsessions and compulsions."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Borderline Personality Disorder: DBT Framework",
+  "q": "A 25-year-old woman with borderline PD and recurrent self-harm is referred for psychotherapy with the best evidence. Which is the first-line treatment?",
+  "options": {
+   "A": "Interpersonal therapy for depression only",
+   "B": "Exposure and response prevention",
+   "C": "Dialectical behavior therapy",
+   "D": "Psychoanalysis alone"
+  },
+  "correct": "C",
+  "explanation": "DBT, developed by Marsha Linehan, has the strongest evidence for reducing self-harm in borderline PD. ERP is for OCD."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Borderline Personality Disorder: DBT Framework",
+  "q": "Which is a core component of dialectical behavior therapy?",
+  "options": {
+   "A": "Systematic desensitization",
+   "B": "Free association",
+   "C": "Aversion therapy",
+   "D": "Balancing acceptance and change, including mindfulness skills"
+  },
+  "correct": "D",
+  "explanation": "DBT combines acceptance and change strategies and teaches mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness. Free association is psychoanalytic."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Borderline Personality Disorder: DBT Framework",
+  "q": "In standard DBT, which pairing of treatment modes is correct?",
+  "options": {
+   "A": "Weekly individual therapy and group skills training",
+   "B": "Family therapy only",
+   "C": "Daily ECT and group therapy",
+   "D": "Monthly medication visits only"
+  },
+  "correct": "A",
+  "explanation": "Standard DBT includes individual therapy, group skills training, phone coaching, and therapist consultation. Medications are adjunctive for specific symptoms."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Delirium: Hyperactive vs Hypoactive, ICU & Elderly",
+  "q": "A 78-year-old man on postoperative day 2 is lethargic, withdrawn, and inattentive with fluctuating alertness. He is not agitated, and his family reports he is acting differently. What subtype is this, and why is it commonly missed?",
+  "options": {
+   "A": "Hyperactive delirium, mistaken for mania",
+   "B": "Hypoactive delirium, mistaken for depression or fatigue",
+   "C": "Catatonia, because of mutism",
+   "D": "Dementia, because of acute onset"
+  },
+  "correct": "B",
+  "explanation": "Hypoactive delirium is the most common subtype in older patients and is frequently overlooked. Acute onset with fluctuating attention distinguishes it from dementia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Delirium: Hyperactive vs Hypoactive, ICU & Elderly",
+  "q": "A 70-year-old woman in the ICU is agitated, pulling at lines, and seeing animals in the room. Nonpharmacologic measures have failed and she endangers herself. Which medication is most appropriate?",
+  "options": {
+   "A": "Diphenhydramine",
+   "B": "Lorazepam",
+   "C": "Low-dose haloperidol",
+   "D": "Zolpidem"
+  },
+  "correct": "C",
+  "explanation": "Low-dose antipsychotics can be used for severe agitation endangering safety. Benzodiazepines and anticholinergics typically worsen delirium, except in alcohol or sedative withdrawal."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Delirium: Hyperactive vs Hypoactive, ICU & Elderly",
+  "q": "Which is the most important first step in managing delirium in an elderly patient?",
+  "options": {
+   "A": "Start an antipsychotic",
+   "B": "Begin a cholinesterase inhibitor",
+   "C": "Physical restraints",
+   "D": "Identify and treat the underlying cause"
+  },
+  "correct": "D",
+  "explanation": "Treatment targets precipitants such as infection, medications, and metabolic derangements. Nonpharmacologic measures are the mainstay."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Dementia: Alzheimer's, Vascular, Lewy Body, Frontotemporal",
+  "q": "A 72-year-old man has well-formed visual hallucinations, fluctuating cognition, parkinsonism, and REM sleep behavior disorder. He becomes severely rigid after haloperidol. Which diagnosis is most likely?",
+  "options": {
+   "A": "Lewy body dementia",
+   "B": "Vascular dementia",
+   "C": "Alzheimer's disease",
+   "D": "Frontotemporal dementia"
+  },
+  "correct": "A",
+  "explanation": "Core features of Lewy body dementia include fluctuating cognition, visual hallucinations, REM sleep behavior disorder, and parkinsonism, with severe neuroleptic sensitivity. Alzheimer's has prominent early memory loss."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Dementia: Alzheimer's, Vascular, Lewy Body, Frontotemporal",
+  "q": "A 62-year-old man develops disinhibition, hyperorality, apathy, and loss of empathy over 2 years with relatively preserved memory. MRI shows frontal and anterior temporal atrophy. What is the most likely diagnosis?",
+  "options": {
+   "A": "Normal pressure hydrocephalus",
+   "B": "Behavioral variant frontotemporal dementia",
+   "C": "Alzheimer's disease",
+   "D": "Vascular dementia"
+  },
+  "correct": "B",
+  "explanation": "Early personality and behavioral changes with frontotemporal atrophy indicate bvFTD. Pick bodies may be seen on pathology."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Mild Cognitive Impairment",
+  "q": "A 68-year-old woman notes memory lapses. Testing shows an MoCA of 23 and a deficit in delayed recall, but she independently manages finances and daily activities. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Alzheimer dementia",
+   "B": "Delirium",
+   "C": "Mild cognitive impairment",
+   "D": "Normal aging"
+  },
+  "correct": "C",
+  "explanation": "MCI features objective cognitive decline with preserved independence in daily function; dementia requires functional impairment."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Mild Cognitive Impairment",
+  "q": "A patient with amnestic MCI asks about preventing progression. Which intervention has the best evidence?",
+  "options": {
+   "A": "Vitamin E",
+   "B": "Ginkgo biloba",
+   "C": "Cholinesterase inhibitors",
+   "D": "Regular aerobic exercise and vascular risk control"
+  },
+  "correct": "D",
+  "explanation": "Exercise and management of vascular risk factors are recommended; cholinesterase inhibitors have not shown benefit in preventing conversion of MCI to dementia."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Mild Cognitive Impairment",
+  "q": "What is the approximate annual rate of progression from amnestic MCI to dementia?",
+  "options": {
+   "A": "10 to 15 percent per year",
+   "B": "50 percent per year",
+   "C": "Less than 1 percent per year",
+   "D": "Nearly 0 percent"
+  },
+  "correct": "A",
+  "explanation": "Roughly 10 to 15 percent of patients with amnestic MCI progress to dementia annually, compared with about 1 to 2 percent in the general elderly population."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Intellectual Disability",
+  "q": "A 7-year-old boy has an IQ of 55 on standardized testing and deficits in adaptive functioning requiring support in school and self-care. Onset was in early childhood. What is the diagnosis and its severity?",
+  "options": {
+   "A": "Autism spectrum disorder",
+   "B": "Intellectual disability, mild",
+   "C": "Learning disorder",
+   "D": "Intellectual disability, severe"
+  },
+  "correct": "B",
+  "explanation": "Mild intellectual disability corresponds to an IQ of about 50 to 70. Diagnosis requires deficits in both intellectual and adaptive functioning with onset during the developmental period."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Intellectual Disability",
+  "q": "Which is the most common inherited cause of intellectual disability?",
+  "options": {
+   "A": "Turner syndrome",
+   "B": "Prader-Willi syndrome",
+   "C": "Fragile X syndrome",
+   "D": "Down syndrome"
+  },
+  "correct": "C",
+  "explanation": "Fragile X (CGG trinucleotide repeat in FMR1) is the most common inherited cause; Down syndrome is the most common genetic cause overall."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Intellectual Disability",
+  "q": "In DSM-5, intellectual disability severity (mild, moderate, severe, profound) is primarily determined by which factor?",
+  "options": {
+   "A": "Age at onset",
+   "B": "Family history",
+   "C": "IQ score alone",
+   "D": "Adaptive functioning"
+  },
+  "correct": "D",
+  "explanation": "DSM-5 specifiers are based on adaptive functioning in conceptual, social, and practical domains rather than IQ alone."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Autism Spectrum Disorder: Adult Presentation & Support",
+  "q": "A 28-year-old man struggles with social reciprocity, interprets language literally, has intense interest in train schedules, and needs rigid routines. He has stable employment. What is the best diagnosis?",
+  "options": {
+   "A": "Autism spectrum disorder",
+   "B": "OCD",
+   "C": "Social anxiety disorder",
+   "D": "Schizoid personality disorder"
+  },
+  "correct": "A",
+  "explanation": "ASD in adults involves deficits in social communication and restricted, repetitive behaviors and interests, present since early development."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Autism Spectrum Disorder: Adult Presentation & Support",
+  "q": "Which is the most appropriate intervention for supporting an adult with ASD in the workplace?",
+  "options": {
+   "A": "Psychoanalysis",
+   "B": "Structured routines and clear communication with workplace accommodations",
+   "C": "Antipsychotic therapy for core symptoms",
+   "D": "Immediate dismissal from work"
+  },
+  "correct": "B",
+  "explanation": "Behavioral and environmental supports improve functioning. No medication treats core symptoms of ASD."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Autism Spectrum Disorder: Adult Presentation & Support",
+  "q": "An adult with ASD develops severe irritability and aggression. Which medication has FDA approval for irritability associated with autism?",
+  "options": {
+   "A": "Fluoxetine",
+   "B": "Lithium",
+   "C": "Risperidone",
+   "D": "Methylphenidate"
+  },
+  "correct": "C",
+  "explanation": "Risperidone and aripiprazole are FDA approved for irritability in autism, although they do not treat core features."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "ADHD in Adults: Stimulant & Non-stimulant Treatment",
+  "q": "A 30-year-old man with adult ADHD wants first-line medication. Which is most appropriate?",
+  "options": {
+   "A": "Sertraline",
+   "B": "Clonidine only",
+   "C": "Atomoxetine only",
+   "D": "Methylphenidate or amphetamine"
+  },
+  "correct": "D",
+  "explanation": "Stimulants are first-line for ADHD in adults, with the largest effect size. Atomoxetine is non-stimulant second line."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "ADHD in Adults: Stimulant & Non-stimulant Treatment",
+  "q": "A 35-year-old man with ADHD and active substance use disorder wants non-stimulant treatment. Which is a non-stimulant option that works as a norepinephrine reuptake inhibitor?",
+  "options": {
+   "A": "Atomoxetine",
+   "B": "Methylphenidate",
+   "C": "Dextroamphetamine",
+   "D": "Modafinil"
+  },
+  "correct": "A",
+  "explanation": "Atomoxetine is a selective norepinephrine reuptake inhibitor with low abuse potential. Stimulants carry misuse risk."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "ADHD in Adults: Stimulant & Non-stimulant Treatment",
+  "q": "A 40-year-old woman with ADHD on amphetamine reports decreased appetite and insomnia. What should be checked before and during therapy?",
+  "options": {
+   "A": "Thyroglobulin",
+   "B": "Blood pressure and heart rate",
+   "C": "Serum lithium level",
+   "D": "Serum prolactin"
+  },
+  "correct": "B",
+  "explanation": "Stimulants can raise blood pressure and heart rate, so cardiovascular monitoring is advised. Appetite suppression and insomnia are common effects."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Tourette's Disorder & Tic Disorders",
+  "q": "A 9-year-old boy has had multiple motor tics and a vocal tic for 2 years, starting at age 6. What is the diagnosis?",
+  "options": {
+   "A": "Huntington disease",
+   "B": "Persistent motor tic disorder",
+   "C": "Tourette's disorder",
+   "D": "Provisional tic disorder"
+  },
+  "correct": "C",
+  "explanation": "Tourette's requires multiple motor tics and at least one vocal tic present for more than 1 year, with onset before age 18."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Tourette's Disorder & Tic Disorders",
+  "q": "A child with Tourette's disorder has tics that interfere with school and cause distress. Which is the first-line behavioral treatment?",
+  "options": {
+   "A": "Psychoanalysis",
+   "B": "Electroconvulsive therapy",
+   "C": "Social skills training only",
+   "D": "Comprehensive behavioral intervention for tics (CBIT)"
+  },
+  "correct": "D",
+  "explanation": "CBIT with habit reversal is first-line for bothersome tics. Medications such as alpha-agonists or antipsychotics are second line."
+ },
+ {
+  "specialty": "Psychiatry",
+  "topic": "Tourette's Disorder & Tic Disorders",
+  "q": "Which pharmacologic agent is commonly used first for tics in a child with Tourette's and comorbid ADHD?",
+  "options": {
+   "A": "Guanfacine or clonidine",
+   "B": "Valproate",
+   "C": "Fluoxetine",
+   "D": "Haloperidol"
+  },
+  "correct": "A",
+  "explanation": "Alpha-2 agonists help both tics and ADHD with a favorable side-effect profile. Antipsychotics are reserved for severe tics."
+ }
+]

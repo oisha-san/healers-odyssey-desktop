@@ -1,0 +1,85 @@
+{
+"specialty": "Radiology",
+"topics": [
+{
+"topic": "MRI Spine: Disc Herniation & Nerve Root Compression Levels",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Spine: Spinal Stenosis, Cord Compression & Myelopathy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Spine: Vertebral Fractures, Spondylolisthesis & Tumors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Spine: Spinal Cord Lesions — MS, Transverse Myelitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Musculoskeletal: Ligament & Tendon Tears (ACL, Rotator Cuff)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Musculoskeletal: Cartilage Injury & Bone Marrow Edema",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Pelvis: Prostate, Endometrial & Cervical Cancer Staging",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ultrasound Physics: B-mode, Doppler & Artifacts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Abdominal Ultrasound: Gallstones, Cholecystitis & CBD Dilation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Abdominal Ultrasound: Liver, Spleen & Kidney Pathology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renal Ultrasound: Hydronephrosis & Renal Cysts",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pelvic Ultrasound: Uterine, Ovarian & First Trimester OB",
+"have": 0,
+"need": 3
+},
+{
+"topic": "FAST Exam (Point-of-Care): Free Fluid in Trauma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid & Neck Ultrasound: TIRADS Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Breast Ultrasound: ACR BI-RADS Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vascular Doppler: DVT, Carotid Stenosis & Renal Artery Stenosis",
+"have": 0,
+"need": 3
+}
+]
+}

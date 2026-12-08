@@ -1,0 +1,626 @@
+[
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Hemorrhage: TONE Causes & Uterotonic Agents",
+  "q": "A 30-year-old G2P1 has a vaginal delivery of a 4.2 kg infant. The placenta is delivered intact. Thirty minutes later she has brisk vaginal bleeding and the uterus is soft and boggy above the umbilicus. After fundal massage, which medication should be given first?",
+  "options": {
+   "A": "Intravenous oxytocin",
+   "B": "Intramuscular carboprost",
+   "C": "Rectal misoprostol",
+   "D": "Intramuscular methylergonovine"
+  },
+  "correct": "A",
+  "explanation": "Oxytocin is the first-line uterotonic for atony (tone is the most common cause of PPH). Carboprost, methylergonovine and misoprostol are second-line agents used if oxytocin fails."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Hemorrhage: TONE Causes & Uterotonic Agents",
+  "q": "A 33-year-old woman with severe preeclampsia (BP 168/112 mmHg) delivers vaginally and has postpartum hemorrhage from uterine atony that persists despite oxytocin. Which uterotonic should be avoided?",
+  "options": {
+   "A": "Misoprostol",
+   "B": "Methylergonovine",
+   "C": "Carboprost",
+   "D": "Oxytocin"
+  },
+  "correct": "B",
+  "explanation": "Methylergonovine is an ergot alkaloid causing vasoconstriction and is contraindicated in hypertension and preeclampsia. Misoprostol and carboprost are acceptable here (carboprost is avoided in asthma)."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Hemorrhage: TONE Causes & Uterotonic Agents",
+  "q": "A 26-year-old woman has continuous bright red vaginal bleeding after a forceps-assisted vaginal delivery. The uterus is firm and well contracted at the level of the umbilicus and the placenta was delivered intact. What is the most likely cause of bleeding?",
+  "options": {
+   "A": "Uterine atony",
+   "B": "Retained placental fragments",
+   "C": "Genital tract laceration",
+   "D": "Coagulopathy"
+  },
+  "correct": "C",
+  "explanation": "Persistent bleeding with a firm contracted uterus after operative delivery suggests trauma (cervical or vaginal laceration). Atony would give a boggy uterus; retained tissue usually also prevents firm contraction."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Uterine Atony: Risk Factors & Bimanual Massage",
+  "q": "A 29-year-old woman has a boggy uterus and heavy bleeding after delivery. Which of the following in her history most likely predisposed her to uterine atony?",
+  "options": {
+   "A": "Oligohydramnios",
+   "B": "Polyhydramnios",
+   "C": "Fetal growth restriction",
+   "D": "Cervical insufficiency"
+  },
+  "correct": "B",
+  "explanation": "Uterine overdistension (polyhydramnios, multiple gestation, macrosomia) is a classic risk factor for atony. Oligohydramnios and growth restriction involve smaller uterine volume."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Uterine Atony: Risk Factors & Bimanual Massage",
+  "q": "A 31-year-old woman has heavy bleeding and a soft, enlarged uterus 20 minutes after delivery of the placenta. Which is the most appropriate immediate management?",
+  "options": {
+   "A": "Emergency hysterectomy",
+   "B": "Uterine balloon tamponade",
+   "C": "B-Lynch compression suture",
+   "D": "Bimanual uterine massage with IV oxytocin"
+  },
+  "correct": "D",
+  "explanation": "Initial management of atony is mechanical and medical: bimanual massage plus uterotonics. Balloon tamponade, compression sutures and hysterectomy are escalations if these fail."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Uterine Atony: Risk Factors & Bimanual Massage",
+  "q": "Which mechanism is primarily responsible for physiologic hemostasis at the placental site after delivery?",
+  "options": {
+   "A": "Contraction of interlacing myometrial fibers compressing spiral arteries",
+   "B": "Activation of the extrinsic coagulation cascade within the decidua",
+   "C": "Prostaglandin-induced platelet aggregation in the endometrium",
+   "D": "Spasm of the uterine veins by circulating estrogen"
+  },
+  "correct": "A",
+  "explanation": "Myometrial contraction acts as 'living ligatures' that compress the spiral arteries at the placental bed. Clotting contributes but is secondary, which is why atony causes massive bleeding."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Infections: Endometritis, Wound Infection, Mastitis",
+  "q": "A 28-year-old woman has a temperature of 38.9 C, uterine tenderness and foul-smelling lochia on postoperative day 3 after a cesarean delivery following prolonged labor with ruptured membranes. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Oral amoxicillin",
+   "B": "Intravenous clindamycin plus gentamicin",
+   "C": "Intravenous vancomycin alone",
+   "D": "Oral fluconazole"
+  },
+  "correct": "B",
+  "explanation": "Postpartum endometritis is polymicrobial and is treated with IV clindamycin plus gentamicin until afebrile for 24-48 hours. Single narrow agents or oral therapy are inadequate."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Infections: Endometritis, Wound Infection, Mastitis",
+  "q": "A 35-year-old woman, 6 days after cesarean, has erythema, induration and purulent drainage at the incision. She is afebrile and hemodynamically stable. What is the most appropriate next step?",
+  "options": {
+   "A": "Open the incision, drain and debride",
+   "B": "Oral fluconazole",
+   "C": "Observation without intervention",
+   "D": "Repeat cesarean for wound revision in the operating room under general anesthesia"
+  },
+  "correct": "A",
+  "explanation": "Superficial surgical site infection with purulent collection requires opening and drainage of the wound; antibiotics are added if there is significant cellulitis or systemic signs."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Infections: Endometritis, Wound Infection, Mastitis",
+  "q": "A 27-year-old breastfeeding woman 3 weeks postpartum has a painful, wedge-shaped erythematous area of the right breast with fever, without a fluctuant mass. What is the best management?",
+  "options": {
+   "A": "Stop breastfeeding and bind the breasts",
+   "B": "Continue breastfeeding and start dicloxacillin or cephalexin",
+   "C": "Immediate incision and drainage",
+   "D": "Start fluconazole"
+  },
+  "correct": "B",
+  "explanation": "Lactational mastitis is most often caused by Staphylococcus aureus; continue frequent milk removal and give anti-staphylococcal antibiotics. Drainage is for abscess, and stopping breastfeeding is not required."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Depression & Psychosis",
+  "q": "A 24-year-old primiparous woman, 4 days postpartum, is tearful, anxious and irritable but is eating, caring for her baby and denies suicidal thoughts. What is the most appropriate management?",
+  "options": {
+   "A": "Start sertraline",
+   "B": "Admit for antipsychotic therapy",
+   "C": "Reassurance and support",
+   "D": "Start lithium"
+  },
+  "correct": "C",
+  "explanation": "Postpartum blues affect up to 80% of mothers, peak at days 3-5 and resolve within 2 weeks without drug therapy. Persistent symptoms beyond 2 weeks suggest postpartum depression."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Depression & Psychosis",
+  "q": "A 29-year-old woman 6 weeks postpartum reports low mood, anhedonia, insomnia and poor concentration for the past month. She has no psychotic features or suicidal ideation. She is breastfeeding. What is the best first-line pharmacotherapy?",
+  "options": {
+   "A": "Haloperidol",
+   "B": "Lorazepam",
+   "C": "Sertraline",
+   "D": "Lithium"
+  },
+  "correct": "C",
+  "explanation": "Postpartum depression is treated with psychotherapy and/or SSRIs; sertraline has low infant exposure and is compatible with breastfeeding. Antipsychotics are for psychosis and lithium is not first-line."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Postpartum Depression & Psychosis",
+  "q": "A 26-year-old woman with a history of bipolar disorder, 10 days postpartum, is agitated, sleepless and believes her baby is possessed by the devil. What is the most appropriate management?",
+  "options": {
+   "A": "Outpatient cognitive behavioral therapy",
+   "B": "Hospitalization with antipsychotic therapy",
+   "C": "Reassurance and follow-up in 2 weeks",
+   "D": "Sertraline monotherapy"
+  },
+  "correct": "B",
+  "explanation": "Postpartum psychosis is a psychiatric emergency with risk of infanticide and suicide, requiring hospitalization and antipsychotic (with or without mood stabilizer) treatment. SSRI monotherapy may worsen mania."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Breastfeeding: Benefits, Technique & Common Problems",
+  "q": "Which of the following is a recognized maternal benefit of breastfeeding?",
+  "options": {
+   "A": "Increased risk of postmenopausal osteoporosis",
+   "B": "Increased risk of endometrial cancer",
+   "C": "Reduced risk of ovarian cancer",
+   "D": "Increased risk of type 2 diabetes"
+  },
+  "correct": "C",
+  "explanation": "Breastfeeding lowers maternal risk of ovarian and breast cancer, and of type 2 diabetes. It does not increase long-term osteoporosis or endometrial cancer risk."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Breastfeeding: Benefits, Technique & Common Problems",
+  "q": "A 5-day-old breastfed newborn has vomiting, jaundice, hepatomegaly and E. coli sepsis. Urine tests positive for reducing substances but negative for glucose oxidase. What is the most appropriate feeding recommendation?",
+  "options": {
+   "A": "Continue exclusive breastfeeding",
+   "B": "Stop breastfeeding and use a lactose-free formula",
+   "C": "Supplement breast milk with cow-milk formula",
+   "D": "Switch to a protein hydrolysate only with continued breastfeeding"
+  },
+  "correct": "B",
+  "explanation": "This is classic galactosemia (GALT deficiency), an absolute contraindication to breastfeeding because of lactose (galactose). A lactose-free (soy-based) formula is required."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Breastfeeding: Benefits, Technique & Common Problems",
+  "q": "A 25-year-old primiparous woman has severe pain and cracked nipples 4 days after delivery. Which is the most likely cause?",
+  "options": {
+   "A": "Poor infant latch",
+   "B": "Candida infection of the ductal system",
+   "C": "Galactocele",
+   "D": "Breast engorgement from pituitary dysfunction"
+  },
+  "correct": "A",
+  "explanation": "Nipple pain and trauma in the first days are most commonly due to improper latch and positioning. Management is observation of a feed and correcting technique."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menstrual Cycle: Follicular, Ovulation & Luteal Phases",
+  "q": "Which event directly triggers the LH surge that precipitates ovulation?",
+  "options": {
+   "A": "A rise in progesterone from the corpus luteum",
+   "B": "Positive feedback from sustained high estradiol",
+   "C": "Decline in inhibin B",
+   "D": "Negative feedback from FSH"
+  },
+  "correct": "B",
+  "explanation": "Sustained high estradiol from the dominant follicle switches to positive feedback at the pituitary, producing the LH surge; ovulation follows about 34-36 hours later."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menstrual Cycle: Follicular, Ovulation & Luteal Phases",
+  "q": "A woman charts her basal body temperature across a normal 28-day cycle. Which hormone is responsible for the sustained temperature rise after ovulation?",
+  "options": {
+   "A": "Estradiol",
+   "B": "FSH",
+   "C": "hCG",
+   "D": "Progesterone"
+  },
+  "correct": "D",
+  "explanation": "Progesterone secreted by the corpus luteum raises the hypothalamic thermoregulatory set point, causing a 0.3-0.6 C rise in the luteal phase."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menstrual Cycle: Follicular, Ovulation & Luteal Phases",
+  "q": "During the follicular phase, FSH stimulates which cells to convert androgens to estradiol via aromatase?",
+  "options": {
+   "A": "Theca interna cells",
+   "B": "Granulosa cells",
+   "C": "Stromal cells of the ovarian medulla",
+   "D": "Corpus luteum cells"
+  },
+  "correct": "B",
+  "explanation": "In the two-cell model, LH stimulates theca cells to make androgens, which diffuse to granulosa cells where FSH induces aromatase to produce estradiol."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Dysmenorrhea: Primary vs Secondary (Endometriosis)",
+  "q": "A 16-year-old girl has lower abdominal cramping beginning just before menses and lasting 2 days, missing school each month. Pelvic examination is normal. What is the best initial treatment?",
+  "options": {
+   "A": "Laparoscopy",
+   "B": "NSAIDs",
+   "C": "GnRH agonist",
+   "D": "Hysterectomy"
+  },
+  "correct": "B",
+  "explanation": "Primary dysmenorrhea is prostaglandin-mediated and NSAIDs are first-line. Hormonal contraception is the next option if NSAIDs fail."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Dysmenorrhea: Primary vs Secondary (Endometriosis)",
+  "q": "Primary dysmenorrhea typically begins 6-12 months after menarche rather than at the first period. What is the best explanation?",
+  "options": {
+   "A": "Ovulatory cycles are needed so that progesterone withdrawal triggers prostaglandin release",
+   "B": "Endometrial hyperplasia develops only after ovulatory estrogen exposure",
+   "C": "Uterine fibroids enlarge in adolescence",
+   "D": "Anovulatory cycles raise prostaglandin F2-alpha"
+  },
+  "correct": "A",
+  "explanation": "Pain follows ovulatory cycles, where progesterone withdrawal increases endometrial prostaglandin F2-alpha and uterine contractions. Early anovulatory cycles are usually painless."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Dysmenorrhea: Primary vs Secondary (Endometriosis)",
+  "q": "A 29-year-old woman has progressively worsening pelvic pain beginning before and lasting throughout menses, dyspareunia and infertility for 2 years. Exam shows a fixed retroverted uterus and tender uterosacral nodularity. What is the most likely diagnosis?",
+  "options": {
+   "A": "Primary dysmenorrhea",
+   "B": "Pelvic inflammatory disease",
+   "C": "Endometriosis",
+   "D": "Adenomyosis"
+  },
+  "correct": "C",
+  "explanation": "Progressive pain, dyspareunia, infertility and uterosacral nodularity with a fixed uterus point to endometriosis. Adenomyosis gives a globular, tender, uniformly enlarged uterus in older parous women."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Abnormal Uterine Bleeding: PALM-COEIN Classification",
+  "q": "A 44-year-old multiparous woman has heavy, painful menses. Exam shows a uniformly enlarged, globular, tender uterus. Hemoglobin is low and hCG is negative. Which PALM-COEIN category is most likely?",
+  "options": {
+   "A": "Polyp",
+   "B": "Adenomyosis",
+   "C": "Malignancy and hyperplasia",
+   "D": "Coagulopathy"
+  },
+  "correct": "B",
+  "explanation": "A diffusely enlarged boggy tender uterus with menorrhagia and dysmenorrhea indicates adenomyosis (A). Polyps cause intermenstrual bleeding with a normal-sized uterus."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Abnormal Uterine Bleeding: PALM-COEIN Classification",
+  "q": "A 24-year-old woman with BMI 34 has menses every 2-3 months with unpredictable heavy bleeding, hirsutism and acne. Pregnancy test is negative. Which PALM-COEIN category best explains her bleeding?",
+  "options": {
+   "A": "Ovulatory dysfunction",
+   "B": "Leiomyoma",
+   "C": "Endometrial",
+   "D": "Iatrogenic"
+  },
+  "correct": "A",
+  "explanation": "Chronic anovulation as in PCOS (O) causes unopposed estrogen and irregular heavy bleeding. Leiomyoma would show an enlarged irregular uterus."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Abnormal Uterine Bleeding: PALM-COEIN Classification",
+  "q": "A 14-year-old girl has heavy menses since menarche, frequent epistaxis and easy bruising. Her mother has similar problems. Which is the most likely underlying cause?",
+  "options": {
+   "A": "Polycystic ovary syndrome",
+   "B": "von Willebrand disease",
+   "C": "Endometrial hyperplasia",
+   "D": "Adenomyosis"
+  },
+  "correct": "B",
+  "explanation": "Heavy menses from menarche with mucocutaneous bleeding suggests an inherited bleeding disorder (coagulopathy, C), most commonly von Willebrand disease."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menorrhagia: Evaluation & Treatment",
+  "q": "A 32-year-old woman has 6 months of heavy menses soaking a pad hourly. Pelvic exam is normal. What is the most appropriate first step in evaluation?",
+  "options": {
+   "A": "Hysterectomy",
+   "B": "Urine or serum hCG",
+   "C": "Endometrial ablation",
+   "D": "Laparoscopy"
+  },
+  "correct": "B",
+  "explanation": "Pregnancy must be excluded first in any reproductive-age woman with abnormal bleeding, followed by CBC and other targeted testing."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menorrhagia: Evaluation & Treatment",
+  "q": "A 38-year-old woman with heavy menstrual bleeding and a normal pelvic ultrasound requests effective contraception. Which is the best treatment?",
+  "options": {
+   "A": "Tranexamic acid alone",
+   "B": "Endometrial ablation",
+   "C": "Levonorgestrel intrauterine system",
+   "D": "Mefenamic acid alone"
+  },
+  "correct": "C",
+  "explanation": "The LNG-IUD reduces menstrual blood loss substantially and provides contraception. Tranexamic acid and NSAIDs are non-contraceptive and ablation is not a contraceptive."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Menorrhagia: Evaluation & Treatment",
+  "q": "A 47-year-old obese woman has 8 months of irregular heavy menses. Pregnancy test is negative and pelvic ultrasound is normal. What is the next best step?",
+  "options": {
+   "A": "Endometrial biopsy",
+   "B": "Oral contraceptive trial without evaluation",
+   "C": "Hysterectomy",
+   "D": "Repeat ultrasound in 1 year"
+  },
+  "correct": "A",
+  "explanation": "Women aged 45 or older, or younger with risk factors such as obesity and unopposed estrogen, need endometrial sampling to exclude hyperplasia or cancer before empiric medical treatment."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Polycystic Ovary Syndrome (PCOS): Rotterdam Criteria & Management",
+  "q": "A 23-year-old woman has oligomenorrhea, hirsutism and acne. Ovarian ultrasound is normal. TSH, prolactin and 17-hydroxyprogesterone are normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Congenital adrenal hyperplasia",
+   "B": "Hypothyroidism",
+   "C": "PCOS",
+   "D": "Cushing syndrome"
+  },
+  "correct": "C",
+  "explanation": "Rotterdam criteria require two of three: oligo/anovulation, clinical or biochemical hyperandrogenism, polycystic ovaries on ultrasound, after exclusion of mimics. She meets two."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Polycystic Ovary Syndrome (PCOS): Rotterdam Criteria & Management",
+  "q": "A 27-year-old woman with PCOS and BMI 32 wants to conceive. Which is the preferred first-line drug for ovulation induction?",
+  "options": {
+   "A": "Clomiphene citrate",
+   "B": "Letrozole",
+   "C": "Metformin alone",
+   "D": "Combined oral contraceptive"
+  },
+  "correct": "B",
+  "explanation": "Letrozole, an aromatase inhibitor, has higher live-birth rates than clomiphene in PCOS and is now first-line. Combined OCPs prevent ovulation."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Polycystic Ovary Syndrome (PCOS): Rotterdam Criteria & Management",
+  "q": "A 25-year-old woman with PCOS has had amenorrhea for 5 months and does not desire pregnancy. What is the most important long-term complication that menstrual regulation aims to prevent?",
+  "options": {
+   "A": "Endometrial cancer",
+   "B": "Cervical cancer",
+   "C": "Vulvar cancer",
+   "D": "Breast cancer"
+  },
+  "correct": "A",
+  "explanation": "Chronic anovulation exposes the endometrium to unopposed estrogen, raising the risk of hyperplasia and endometrial cancer. Combined OCPs or progestins provide protection."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Endometriosis: Diagnosis by Laparoscopy & Treatment",
+  "q": "A 31-year-old woman has chronic pelvic pain, dysmenorrhea and infertility. Which test provides definitive diagnosis of endometriosis?",
+  "options": {
+   "A": "Serum CA-125",
+   "B": "Pelvic ultrasound",
+   "C": "Laparoscopy with histologic confirmation",
+   "D": "Hysterosalpingography"
+  },
+  "correct": "C",
+  "explanation": "Direct visualization of lesions at laparoscopy with biopsy showing endometrial glands and stroma is the gold standard. CA-125 is nonspecific."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Endometriosis: Diagnosis by Laparoscopy & Treatment",
+  "q": "A 26-year-old woman with suspected endometriosis has moderate cyclic pelvic pain and does not desire pregnancy now. What is the most appropriate initial therapy?",
+  "options": {
+   "A": "Total abdominal hysterectomy",
+   "B": "NSAIDs plus continuous combined hormonal contraceptive",
+   "C": "Long-term GnRH agonist without add-back",
+   "D": "Danazol as first-line"
+  },
+  "correct": "B",
+  "explanation": "NSAIDs plus hormonal suppression (combined OCP or progestin) are first-line. GnRH agonists are second-line, and surgery is reserved for refractory cases."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Endometriosis: Diagnosis by Laparoscopy & Treatment",
+  "q": "A 30-year-old woman with endometriosis is treated with leuprolide. Which adverse effect is she at risk of with prolonged therapy, and what mitigates it?",
+  "options": {
+   "A": "Bone loss, mitigated by add-back norethindrone",
+   "B": "Hirsutism, mitigated by spironolactone",
+   "C": "Venous thrombosis, mitigated by aspirin",
+   "D": "Hyperglycemia, mitigated by metformin"
+  },
+  "correct": "A",
+  "explanation": "GnRH agonists produce hypoestrogenism causing hot flashes and bone loss; add-back low-dose progestin or estrogen-progestin reduces these effects."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Uterine Fibroids: Symptoms, Imaging & Management Options",
+  "q": "A 42-year-old Black woman has heavy menses and pelvic pressure. Examination shows an enlarged irregular uterus and hCG is negative. Which is the best initial imaging study?",
+  "options": {
+   "A": "Pelvic ultrasound",
+   "B": "CT of the abdomen and pelvis",
+   "C": "Hysterosalpingography",
+   "D": "PET scan"
+  },
+  "correct": "A",
+  "explanation": "Ultrasound is the first-line imaging for suspected leiomyomas. MRI is used for surgical planning in complex cases."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Uterine Fibroids: Symptoms, Imaging & Management Options",
+  "q": "A 33-year-old woman desiring future pregnancy has heavy menses from a 3 cm submucosal fibroid distorting the endometrial cavity. Which is the best treatment?",
+  "options": {
+   "A": "Hysteroscopic myomectomy",
+   "B": "Total hysterectomy",
+   "C": "Uterine artery embolization",
+   "D": "Observation only"
+  },
+  "correct": "A",
+  "explanation": "Hysteroscopic myomectomy treats submucosal fibroids and preserves fertility. Hysterectomy ends fertility, and embolization is generally not preferred when pregnancy is desired."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Uterine Fibroids: Symptoms, Imaging & Management Options",
+  "q": "A 30-year-old woman at 18 weeks gestation with known fibroids has acute focal uterine pain, low-grade fever and mild leukocytosis. Ultrasound shows a 7 cm fibroid with heterogeneous echogenicity. What is the most appropriate management?",
+  "options": {
+   "A": "Emergency myomectomy",
+   "B": "Conservative management with analgesia",
+   "C": "Immediate hysterectomy",
+   "D": "Termination of pregnancy"
+  },
+  "correct": "B",
+  "explanation": "Red (carneous) degeneration from ischemic infarction is self-limited and treated with rest, hydration and analgesia. Surgery is rarely needed."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Cysts: Functional vs Pathologic, ADNEX Model",
+  "q": "A 22-year-old woman has an incidental 4 cm simple unilocular ovarian cyst on ultrasound. She is asymptomatic and premenopausal. What is the best management?",
+  "options": {
+   "A": "No follow-up needed",
+   "B": "Laparoscopic cystectomy",
+   "C": "CA-125 and repeat ultrasound in 1 week",
+   "D": "Oophorectomy"
+  },
+  "correct": "A",
+  "explanation": "Simple cysts under 5 cm in premenopausal women are nearly always functional and benign and require no follow-up."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Cysts: Functional vs Pathologic, ADNEX Model",
+  "q": "What does the IOTA ADNEX model estimate?",
+  "options": {
+   "A": "The probability that an adnexal mass is benign or of a specific malignant subtype",
+   "B": "The probability of torsion in an adnexal mass",
+   "C": "The risk of future ovarian cyst recurrence",
+   "D": "The probability of ovarian reserve decline"
+  },
+  "correct": "A",
+  "explanation": "ADNEX combines clinical data (age, CA-125) and ultrasound features to estimate the risk of benign, borderline, stage I, stage II-IV and metastatic tumors."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Cysts: Functional vs Pathologic, ADNEX Model",
+  "q": "A 21-year-old woman with a molar pregnancy (hCG 180,000 mIU/mL) has bilateral enlarged multilocular ovaries on ultrasound. What is the most likely nature of these cysts?",
+  "options": {
+   "A": "Dermoid cysts",
+   "B": "Theca lutein cysts",
+   "C": "Serous cystadenomas",
+   "D": "Endometriomas"
+  },
+  "correct": "B",
+  "explanation": "High hCG overstimulates the ovaries and produces bilateral theca lutein cysts, which regress after treatment of the molar pregnancy."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Torsion: Diagnosis & Surgical Management",
+  "q": "A 24-year-old woman presents with sudden-onset severe right lower quadrant pain with nausea and vomiting. Ultrasound shows a 6 cm right ovarian mass. Which is the best next step?",
+  "options": {
+   "A": "Pelvic ultrasound with Doppler",
+   "B": "Oral analgesics and discharge",
+   "C": "Methotrexate",
+   "D": "Culdocentesis"
+  },
+  "correct": "A",
+  "explanation": "Suspected torsion needs urgent evaluation; ultrasound with Doppler assesses ovarian enlargement and flow, though normal flow does not exclude torsion, and laparoscopy remains definitive."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Torsion: Diagnosis & Surgical Management",
+  "q": "At laparoscopy for ovarian torsion, the twisted ovary appears blue-black and dusky. Which is the most appropriate surgical management in a 20-year-old woman?",
+  "options": {
+   "A": "Detorsion with ovarian conservation",
+   "B": "Salpingo-oophorectomy",
+   "C": "Ovarian cystectomy followed by hysterectomy",
+   "D": "Oophoropexy only without detorsion"
+  },
+  "correct": "A",
+  "explanation": "Even a dusky-appearing ovary often recovers after detorsion, so preservation is recommended especially in young women."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Ovarian Torsion: Diagnosis & Surgical Management",
+  "q": "Which adnexal lesion is most commonly associated with ovarian torsion?",
+  "options": {
+   "A": "Mature cystic teratoma",
+   "B": "Serous cystadenocarcinoma",
+   "C": "Fibroma",
+   "D": "Brenner tumor"
+  },
+  "correct": "A",
+  "explanation": "Mobile, mid-sized (5-10 cm) benign masses such as mature cystic teratomas are the usual lead points. Malignant tumors are often fixed by adhesions."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Pelvic Inflammatory Disease (PID): Criteria & Antibiotic Regimens",
+  "q": "A 20-year-old sexually active woman has lower abdominal pain. She has cervical motion tenderness on bimanual exam and negative hCG. Which statement is correct?",
+  "options": {
+   "A": "Empiric PID treatment is indicated based on these findings",
+   "B": "Laparoscopy is required before treatment",
+   "C": "Fever above 38.3 C is mandatory for diagnosis",
+   "D": "Culture results must be awaited"
+  },
+  "correct": "A",
+  "explanation": "CDC minimum criteria are pelvic or lower abdominal pain plus cervical motion, uterine or adnexal tenderness with no other cause; treat empirically."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Pelvic Inflammatory Disease (PID): Criteria & Antibiotic Regimens",
+  "q": "A 22-year-old woman with mild PID is treated as an outpatient. Which regimen is recommended?",
+  "options": {
+   "A": "Azithromycin 1 g single dose",
+   "B": "Ceftriaxone IM plus doxycycline plus metronidazole",
+   "C": "Ciprofloxacin alone",
+   "D": "Amoxicillin plus clavulanate"
+  },
+  "correct": "B",
+  "explanation": "CDC outpatient regimen: ceftriaxone 500 mg IM once plus doxycycline 100 mg BID and metronidazole 500 mg BID for 14 days, covering gonorrhea, chlamydia and anaerobes."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Pelvic Inflammatory Disease (PID): Criteria & Antibiotic Regimens",
+  "q": "A 24-year-old woman recently treated for PID has right upper quadrant pleuritic pain, normal liver enzymes and no gallstones. Laparoscopy would likely show which finding?",
+  "options": {
+   "A": "Violin-string adhesions between the liver capsule and diaphragm",
+   "B": "Biliary obstruction",
+   "C": "Hepatic abscess",
+   "D": "Pancreatic necrosis"
+  },
+  "correct": "A",
+  "explanation": "Fitz-Hugh-Curtis syndrome is perihepatitis from PID, producing RUQ pain and violin-string adhesions."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Vaginitis: Bacterial Vaginosis, Candidiasis & Trichomoniasis",
+  "q": "A 26-year-old woman has thin gray-white malodorous discharge. Vaginal pH is 5.2 and wet mount shows clue cells with a positive whiff test. What is the treatment?",
+  "options": {
+   "A": "Oral fluconazole",
+   "B": "Oral metronidazole",
+   "C": "Topical nystatin",
+   "D": "Oral azithromycin"
+  },
+  "correct": "B",
+  "explanation": "This is bacterial vaginosis, treated with metronidazole (oral 7 days or vaginal gel) or clindamycin. Fluconazole treats candidiasis."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Vaginitis: Bacterial Vaginosis, Candidiasis & Trichomoniasis",
+  "q": "A 28-year-old woman has vulvar itching and thick white cottage-cheese discharge. Vaginal pH is 4.2 and KOH prep shows pseudohyphae. Which is the best treatment?",
+  "options": {
+   "A": "Metronidazole",
+   "B": "Single-dose oral fluconazole",
+   "C": "Ceftriaxone",
+   "D": "Clindamycin cream"
+  },
+  "correct": "B",
+  "explanation": "Uncomplicated vulvovaginal candidiasis is treated with topical azoles or single-dose oral fluconazole 150 mg."
+ },
+ {
+  "specialty": "Obstetrics & Gynecology",
+  "topic": "Vaginitis: Bacterial Vaginosis, Candidiasis & Trichomoniasis",
+  "q": "A 30-year-old woman has frothy yellow-green discharge, dysuria and punctate cervical hemorrhages. Wet mount shows motile flagellated organisms. In addition to treating her, what else is recommended?",
+  "options": {
+   "A": "Treat her sexual partner",
+   "B": "Hysteroscopy",
+   "C": "Vaginal douching",
+   "D": "Antifungal prophylaxis"
+  },
+  "correct": "A",
+  "explanation": "Trichomoniasis is an STI; partners should be treated simultaneously to prevent reinfection, and the patient should abstain until therapy is complete."
+ }
+]

@@ -1,0 +1,285 @@
+{
+"specialty": "Emergency Medicine",
+"topics": [
+{
+"topic": "Primary Survey (ABCDE) & Trauma Resuscitation (ATLS)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Secondary Survey & AMPLE History",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Airway Management: BVM, LMA, RSI & Cricothyrotomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mechanical Ventilation: Initiation & Ventilator Settings in ER",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cardiac Arrest: BLS & ACLS Algorithms",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Post-Cardiac Arrest Care & Targeted Temperature Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Coronary Syndrome in the ER: STEMI & NSTEMI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Heart Failure & Pulmonary Edema",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypertensive Emergency vs Urgency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aortic Dissection: Stanford Classification & Emergency Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Ischemic Stroke: tPA Criteria & Thrombectomy Window",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemorrhagic Stroke: SAH (Thunderclap Headache) & ICH",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Transient Ischemic Attack (TIA): ABCD2 Score & Work-Up",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Status Epilepticus: Benzodiazepine & Escalation Protocol",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Sepsis & Septic Shock: Bundles & Vasopressors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anaphylaxis: Epinephrine & Biphasic Reaction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Asthma Exacerbation: Severity & Magnesium Sulfate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COPD Exacerbation: NIV & Steroid Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tension Pneumothorax: Needle Decompression",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hemothorax: Chest Tube Insertion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Embolism: WELLS Score, CTA & Thrombolysis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Abdomen: Differential Diagnosis & Surgical Triage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Appendicitis: Alvarado Score & Imaging",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Ketoacidosis (DKA): Fluid, Insulin & Electrolytes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperosmolar Hyperglycemic State (HHS)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoglycemia: Recognition & Dextrose/Glucagon",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Adrenal Crisis: Hydrocortisone Emergency Dosing",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Altered Mental Status: AEIOU-TIPS Approach",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Head Injury: GCS, Concussion to Severe TBI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Increased Intracranial Pressure: Herniation Signs & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spinal Cord Injury: NEXUS Criteria & Immobilization",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fractures & Dislocations: Reduction & Splinting Techniques",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wound Care & Laceration Repair",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Burns: Rule of Nines, Fluid Resuscitation (Parkland Formula)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Crush Injury & Rhabdomyolysis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Overdose & Toxicology: Common Agents & Antidotes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acetaminophen Overdose: NAC Protocol & Rumack-Matthew Nomogram",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Opioid Overdose: Naloxone Dosing",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Tricyclic Antidepressant Overdose: Sodium Bicarbonate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Organophosphate Poisoning: SLUDGE & Atropine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Carbon Monoxide Poisoning: Cherry-Red Skin & Hyperbaric O2",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Electrolyte Emergencies: Severe Hyperkalemia, Hyponatremia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Kidney Injury: ER Evaluation & Indications for Dialysis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Heatstroke: Exertional vs Classic & Rapid Cooling",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypothermia & Frostbite Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drowning & Near-Drowning",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Electric Injury & Lightning Strike",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Testicular Torsion: Doppler US & Surgical Emergency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acute Urinary Retention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Ectopic Pregnancy: B-hCG & Transvaginal Ultrasound",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pediatric Emergencies: Fever Without Source, Dehydration, Stridor",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Epistaxis Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Foreign Body Aspiration & Ingestion",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Procedural Sedation & Analgesia in the ER",
+"have": 0,
+"need": 3
+},
+{
+"topic": "FAST Exam & Point-of-Care Ultrasound",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mass Casualty Triage: START & JumpSTART",
+"have": 0,
+"need": 3
+}
+]
+}

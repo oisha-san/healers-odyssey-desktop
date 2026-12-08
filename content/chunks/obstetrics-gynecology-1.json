@@ -1,0 +1,85 @@
+{
+"specialty": "Obstetrics & Gynecology",
+"topics": [
+{
+"topic": "Normal Pregnancy: Physiologic Changes by Trimester",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prenatal Care: Schedule, Labs & Ultrasound Timing",
+"have": 0,
+"need": 3
+},
+{
+"topic": "First Trimester Screening: NIPT, Nuchal Translucency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Second Trimester Anomaly Scan & Quad Screen",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nausea & Vomiting of Pregnancy vs Hyperemesis Gravidarum",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Gestational Diabetes: Screening (GCT), OGTT & Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Preeclampsia: Diagnostic Criteria & Antihypertensive Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Severe Preeclampsia & Eclampsia: Magnesium Sulfate Protocol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HELLP Syndrome: Lab Criteria & Delivery Indications",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chronic Hypertension in Pregnancy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Preterm Labor: Definition, Risk Factors & Tocolytics",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Premature Rupture of Membranes (PROM) & Preterm PROM",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intrauterine Growth Restriction (IUGR) & Doppler Assessment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Post-Term Pregnancy: Complications & Induction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Placenta Previa: Types & Antepartum Bleeding",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Placental Abruption: Concealed vs Revealed Hemorrhage",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,95 @@
+{
+"specialty": "Microbiology",
+"topics": [
+{
+"topic": "Legionella pneumophila: Legionnaires' Disease via Contaminated Water",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bordetella pertussis: Whooping Cough Stages & Toxins",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Haemophilus influenzae: Type B (Meningitis, Epiglottitis) & NTHi",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Francisella tularensis: Tularemia Transmission Routes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Yersinia pestis: Bubonic, Septicemic & Pneumonic Plague",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Brucella species: Brucellosis & Undulant Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rickettsia rickettsii: Rocky Mountain Spotted Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rickettsia typhi: Murine Typhus",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Coxiella burnetii: Q Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chlamydia trachomatis: STI, Neonatal Conjunctivitis & Trachoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chlamydophila pneumoniae: Atypical Pneumonia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mycoplasma pneumoniae: Walking Pneumonia & Cold Agglutinins",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Treponema pallidum: Syphilis Stages & Treatment",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Borrelia burgdorferi: Lyme Disease Stages & Treatment",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Leptospira interrogans: Weil Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Simplex Virus (HSV-1 & HSV-2): Oral, Genital & Encephalitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Varicella-Zoster Virus (VZV): Chickenpox & Shingles",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cytomegalovirus (CMV): Congenital CMV & Immunocompromised Host",
+"have": 0,
+"need": 3
+}
+]
+}

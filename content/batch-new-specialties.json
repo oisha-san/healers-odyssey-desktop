@@ -1,0 +1,782 @@
+[
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Measures of Disease Frequency: Incidence, Prevalence & Their Relationship",
+  "q": "A new therapy for a chronic, incurable disease reduces mortality without curing it. What is the expected effect on incidence and prevalence?",
+  "options": {
+   "A": "Prevalence rises; incidence is unchanged",
+   "B": "Both incidence and prevalence rise",
+   "C": "Prevalence falls; incidence is unchanged",
+   "D": "Incidence rises; prevalence is unchanged"
+  },
+  "correct": "A",
+  "explanation": "Patients live longer with the disease (longer duration), so prevalence ≈ incidence × duration increases; the rate of new cases is unaffected."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Measures of Disease Frequency: Incidence, Prevalence & Their Relationship",
+  "q": "A town has 10,000 people; 200 already have a chronic disease on 1 January. Over the year 100 new cases occur among the 9,800 initially disease-free. What is the cumulative incidence for the year?",
+  "options": {
+   "A": "About 1.0%",
+   "B": "About 3.0%",
+   "C": "About 2.0%",
+   "D": "About 0.5%"
+  },
+  "correct": "A",
+  "explanation": "Cumulative incidence = new cases ÷ population at risk at the start = 100/9,800 ≈ 1.0%. Prevalent cases are not at risk and are excluded."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Measures of Association: Relative Risk, Odds Ratio & Hazard Ratio",
+  "q": "Which measure of association can be calculated directly from a case-control study?",
+  "options": {
+   "A": "Odds ratio",
+   "B": "Relative risk",
+   "C": "Incidence rate ratio",
+   "D": "Attributable risk"
+  },
+  "correct": "A",
+  "explanation": "Case-control studies sample by outcome, so incidence cannot be calculated; the odds ratio is the valid measure and approximates RR for rare disease."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Measures of Association: Relative Risk, Odds Ratio & Hazard Ratio",
+  "q": "A cohort study follows 1,000 smokers and 1,000 non-smokers. Lung cancer develops in 30 smokers and 10 non-smokers. What is the relative risk?",
+  "options": {
+   "A": "3.0",
+   "B": "2.0",
+   "C": "20",
+   "D": "0.33"
+  },
+  "correct": "A",
+  "explanation": "RR = (30/1,000) ÷ (10/1,000) = 3.0; smokers have three times the risk."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Measures of Impact: ARR, RRR, NNT & Attributable Risk",
+  "q": "In a trial the event rate is 20% in controls and 15% in the treatment group. What is the number needed to treat?",
+  "options": {
+   "A": "20",
+   "B": "5",
+   "C": "4",
+   "D": "25"
+  },
+  "correct": "A",
+  "explanation": "ARR = 20% − 15% = 5% = 0.05; NNT = 1/ARR = 20."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Measures of Impact: ARR, RRR, NNT & Attributable Risk",
+  "q": "A drug reduces stroke risk with a relative risk reduction of 25%. Which additional information is needed to calculate the NNT?",
+  "options": {
+   "A": "The baseline (control group) event rate",
+   "B": "The p-value",
+   "C": "The sample size",
+   "D": "The width of the confidence interval"
+  },
+  "correct": "A",
+  "explanation": "ARR = RRR × baseline risk, and NNT = 1/ARR; the same RRR gives a very different NNT at different baseline risks."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Study Designs: RCT, Cohort, Case-Control & Cross-Sectional",
+  "q": "Researchers want to study several prior exposures in patients with a rare disease as efficiently as possible. Which design is best?",
+  "options": {
+   "A": "Case-control study",
+   "B": "Prospective cohort study",
+   "C": "Cross-sectional survey",
+   "D": "Randomised controlled trial"
+  },
+  "correct": "A",
+  "explanation": "Case-control studies start with cases and matched controls, making them efficient for rare outcomes and multiple exposures."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Study Designs: RCT, Cohort, Case-Control & Cross-Sectional",
+  "q": "Which design can measure incidence and establish temporal sequence but is inefficient for rare outcomes and vulnerable to loss to follow-up?",
+  "options": {
+   "A": "Prospective cohort study",
+   "B": "Case-control study",
+   "C": "Cross-sectional study",
+   "D": "Case series"
+  },
+  "correct": "A",
+  "explanation": "Following exposed and unexposed groups forward in time gives incidence and temporality but needs large numbers and long follow-up for rare outcomes."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Sensitivity, Specificity & Predictive Values",
+  "q": "A screening test is meant to rule out a serious disease while missing as few cases as possible. Which property is most important?",
+  "options": {
+   "A": "High sensitivity",
+   "B": "High specificity",
+   "C": "High positive predictive value",
+   "D": "High prevalence"
+  },
+  "correct": "A",
+  "explanation": "A highly sensitive test has few false negatives, so a negative result rules disease out (SnNout)."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Sensitivity, Specificity & Predictive Values",
+  "q": "A test has sensitivity 90% and specificity 80%. In 1,000 people with 10% prevalence, how many false-positive results are expected?",
+  "options": {
+   "A": "180",
+   "B": "90",
+   "C": "10",
+   "D": "720"
+  },
+  "correct": "A",
+  "explanation": "900 people are disease-free; 20% (1 − specificity) test positive = 180 false positives."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Likelihood Ratios, ROC Curves & Choosing a Cut-off",
+  "q": "On an ROC curve, which test discriminates best overall?",
+  "options": {
+   "A": "The one with the largest area under the curve",
+   "B": "The one closest to the diagonal line",
+   "C": "The one with an area under the curve of 0.5",
+   "D": "The one with the lowest sensitivity"
+  },
+  "correct": "A",
+  "explanation": "The area under the curve summarises discrimination: 1.0 is perfect and 0.5 (the diagonal) is no better than chance."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Likelihood Ratios, ROC Curves & Choosing a Cut-off",
+  "q": "The positive likelihood ratio is calculated as:",
+  "options": {
+   "A": "Sensitivity ÷ (1 − specificity)",
+   "B": "Sensitivity ÷ specificity",
+   "C": "(1 − sensitivity) ÷ specificity",
+   "D": "Specificity ÷ (1 − sensitivity)"
+  },
+  "correct": "A",
+  "explanation": "LR+ = sensitivity/(1 − specificity); it shows how much a positive result raises the odds of disease."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Hypothesis Testing: Type I & II Errors and Statistical Power",
+  "q": "A trial concludes that a drug works, but in reality there is no true difference from placebo. Which error occurred?",
+  "options": {
+   "A": "Type I error (false positive)",
+   "B": "Type II error (false negative)",
+   "C": "Confounding",
+   "D": "Lead-time bias"
+  },
+  "correct": "A",
+  "explanation": "Rejecting a true null hypothesis is a type I (alpha) error."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Hypothesis Testing: Type I & II Errors and Statistical Power",
+  "q": "Which change would increase a study's statistical power?",
+  "options": {
+   "A": "Increasing the sample size",
+   "B": "Lowering alpha from 0.05 to 0.01",
+   "C": "Aiming to detect a smaller effect size",
+   "D": "Increasing variability in the outcome measure"
+  },
+  "correct": "A",
+  "explanation": "Power = 1 − beta rises with larger samples, larger effect sizes, higher alpha and lower variability."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "P-values & Confidence Intervals: Interpretation",
+  "q": "A study reports a relative risk of 0.85 with a 95% CI of 0.70–1.04. What is the appropriate conclusion?",
+  "options": {
+   "A": "The result is not statistically significant at the 0.05 level",
+   "B": "The treatment significantly reduces risk",
+   "C": "The treatment significantly increases risk",
+   "D": "The study proves there is no effect"
+  },
+  "correct": "A",
+  "explanation": "A 95% CI for a ratio that includes 1 corresponds to p > 0.05; absence of significance is not proof of no effect."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "P-values & Confidence Intervals: Interpretation",
+  "q": "Which statement best describes p = 0.03?",
+  "options": {
+   "A": "If the null hypothesis were true, data this extreme would occur about 3% of the time",
+   "B": "There is a 3% chance the null hypothesis is true",
+   "C": "There is a 97% chance the treatment works",
+   "D": "The effect size is 3%"
+  },
+  "correct": "A",
+  "explanation": "A p-value is the probability of data at least as extreme as observed assuming the null hypothesis is true; it is not the probability the hypothesis is true."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Choosing a Statistical Test: t-test, ANOVA, Chi-square & Correlation",
+  "q": "Which test compares mean blood pressure across three independent treatment groups?",
+  "options": {
+   "A": "ANOVA",
+   "B": "Paired t-test",
+   "C": "Chi-square test",
+   "D": "Pearson correlation"
+  },
+  "correct": "A",
+  "explanation": "ANOVA compares means of three or more groups; a t-test handles two."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Choosing a Statistical Test: t-test, ANOVA, Chi-square & Correlation",
+  "q": "Which test compares the proportion of patients having an MI between a treatment and placebo group?",
+  "options": {
+   "A": "Chi-square test",
+   "B": "Unpaired t-test",
+   "C": "ANOVA",
+   "D": "Pearson correlation"
+  },
+  "correct": "A",
+  "explanation": "Categorical outcomes in independent groups are compared with chi-square (or Fisher exact for small counts)."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Distributions: Normal Curve, Standard Deviation vs Standard Error",
+  "q": "In a normal distribution, about what percentage of values lie within 2 standard deviations of the mean?",
+  "options": {
+   "A": "95%",
+   "B": "68%",
+   "C": "99.7%",
+   "D": "50%"
+  },
+  "correct": "A",
+  "explanation": "The empirical rule: ±1 SD ≈ 68%, ±2 SD ≈ 95%, ±3 SD ≈ 99.7%."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Distributions: Normal Curve, Standard Deviation vs Standard Error",
+  "q": "How does the standard error of the mean differ from the standard deviation?",
+  "options": {
+   "A": "It equals SD/√n and shrinks as sample size grows",
+   "B": "It describes the spread of individual values",
+   "C": "It does not change with sample size",
+   "D": "It is always larger than the SD"
+  },
+  "correct": "A",
+  "explanation": "SEM measures the precision of the sample mean and falls with larger n, while SD describes variability among individuals."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Bias: Selection, Recall, Lead-time & Length-time",
+  "q": "Screening detects a cancer earlier so patients seem to survive longer from diagnosis, but the date of death is unchanged. Which bias is this?",
+  "options": {
+   "A": "Lead-time bias",
+   "B": "Length-time bias",
+   "C": "Recall bias",
+   "D": "Selection bias"
+  },
+  "correct": "A",
+  "explanation": "Earlier detection lengthens apparent survival without altering the outcome: lead-time bias."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Bias: Selection, Recall, Lead-time & Length-time",
+  "q": "In a case-control study of birth defects, mothers of affected infants recall medication use more completely than control mothers. Which bias is this?",
+  "options": {
+   "A": "Recall bias",
+   "B": "Lead-time bias",
+   "C": "Berkson bias",
+   "D": "Observer expectancy bias"
+  },
+  "correct": "A",
+  "explanation": "Differential recall between cases and controls is recall bias, a type of information bias."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Confounding, Effect Modification & Randomisation",
+  "q": "Coffee drinking is associated with lung cancer, but the association disappears after stratifying by smoking. Smoking is a:",
+  "options": {
+   "A": "Confounder",
+   "B": "Effect modifier",
+   "C": "Mediator",
+   "D": "Source of random error"
+  },
+  "correct": "A",
+  "explanation": "A confounder is associated with both exposure and outcome and distorts their apparent relationship."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Confounding, Effect Modification & Randomisation",
+  "q": "Which design feature best controls for both known and unknown confounders?",
+  "options": {
+   "A": "Randomisation",
+   "B": "Matching",
+   "C": "Stratified analysis",
+   "D": "Multivariate regression"
+  },
+  "correct": "A",
+  "explanation": "Randomisation balances known and unknown confounders between groups; the other methods address only measured variables."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Survival Analysis: Kaplan-Meier Curves & Censoring",
+  "q": "In a Kaplan–Meier analysis, how are patients still alive at study end or lost to follow-up handled?",
+  "options": {
+   "A": "They are censored",
+   "B": "They are excluded entirely",
+   "C": "They are counted as deaths",
+   "D": "They are counted as survivors indefinitely"
+  },
+  "correct": "A",
+  "explanation": "Censored patients contribute person-time until their last observation and are then removed from the risk set."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Survival Analysis: Kaplan-Meier Curves & Censoring",
+  "q": "Which test is commonly used to compare survival curves of two treatment groups?",
+  "options": {
+   "A": "Log-rank test",
+   "B": "Student t-test",
+   "C": "Pearson correlation",
+   "D": "McNemar test"
+  },
+  "correct": "A",
+  "explanation": "The log-rank test compares Kaplan–Meier curves over the whole follow-up period."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Systematic Reviews, Meta-analysis & Heterogeneity",
+  "q": "A meta-analysis forest plot reports I² = 85%. What does this indicate?",
+  "options": {
+   "A": "Substantial heterogeneity between studies",
+   "B": "Low heterogeneity",
+   "C": "Publication bias",
+   "D": "No heterogeneity"
+  },
+  "correct": "A",
+  "explanation": "I² estimates the percentage of variability due to heterogeneity rather than chance; above about 75% is considered high."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Systematic Reviews, Meta-analysis & Heterogeneity",
+  "q": "An asymmetric funnel plot suggests:",
+  "options": {
+   "A": "Publication bias or small-study effects",
+   "B": "Perfectly homogeneous studies",
+   "C": "Confounding in each study",
+   "D": "A type II error"
+  },
+  "correct": "A",
+  "explanation": "Missing small negative studies produce an asymmetric funnel plot."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Trial Conduct: Intention-to-Treat, Blinding & Allocation Concealment",
+  "q": "Analysing patients in the groups to which they were originally randomised, regardless of adherence, is called:",
+  "options": {
+   "A": "Intention-to-treat analysis",
+   "B": "Per-protocol analysis",
+   "C": "As-treated analysis",
+   "D": "Subgroup analysis"
+  },
+  "correct": "A",
+  "explanation": "ITT preserves randomisation and avoids bias from non-compliance and crossover."
+ },
+ {
+  "specialty": "Biostatistics & Epidemiology",
+  "topic": "Trial Conduct: Intention-to-Treat, Blinding & Allocation Concealment",
+  "q": "Which trial feature prevents selection bias at enrolment by hiding the upcoming assignment from recruiters?",
+  "options": {
+   "A": "Allocation concealment",
+   "B": "Blinding of outcome assessors",
+   "C": "Stratification",
+   "D": "Crossover design"
+  },
+  "correct": "A",
+  "explanation": "Allocation concealment keeps recruiters from knowing or influencing the next assignment; blinding occurs after allocation."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Continuity of Care & the Patient-Centred Medical Home",
+  "q": "Which core principle of family medicine is the long-term relationship with one clinician or team across illnesses and life stages?",
+  "options": {
+   "A": "Continuity of care",
+   "B": "Gatekeeping",
+   "C": "Episodic care",
+   "D": "Specialisation"
+  },
+  "correct": "A",
+  "explanation": "Continuity underpins trust and improves outcomes in primary care."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Continuity of Care & the Patient-Centred Medical Home",
+  "q": "A patient with several chronic conditions sees five specialists who each give separate advice. Who should coordinate overall care?",
+  "options": {
+   "A": "The family physician or primary care team",
+   "B": "The most recent specialist",
+   "C": "The pharmacist alone",
+   "D": "The patient alone"
+  },
+  "correct": "A",
+  "explanation": "Care coordination across providers is a core role of the primary care team."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Well-Child Visits: Growth, Milestones & Developmental Screening",
+  "q": "A child walks independently, says 2–3 words with meaning, and tries to use a spoon. Which age is most consistent?",
+  "options": {
+   "A": "About 15 months",
+   "B": "About 6 months",
+   "C": "About 9 months",
+   "D": "About 30 months"
+  },
+  "correct": "A",
+  "explanation": "Independent walking, a few words and spoon use fit about 12–18 months."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Well-Child Visits: Growth, Milestones & Developmental Screening",
+  "q": "At which age is routine screening for autism spectrum disorder with a standardised tool such as M-CHAT first recommended?",
+  "options": {
+   "A": "18 months",
+   "B": "6 months",
+   "C": "9 months",
+   "D": "5 years"
+  },
+  "correct": "A",
+  "explanation": "The AAP recommends autism-specific screening at 18 and 24 months, plus general developmental screening at 9, 18 and 30 months."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Adolescent Health: HEADSS Assessment & Confidentiality",
+  "q": "What does the HEADSS adolescent assessment cover?",
+  "options": {
+   "A": "Home, education, activities, drugs, sexuality, suicide/depression",
+   "B": "Height, eating, allergies, diabetes, sleep, stress",
+   "C": "History, examination, assessment, diagnosis, support, safety",
+   "D": "Headache, energy, appetite, digestion, skin, sleep"
+  },
+  "correct": "A",
+  "explanation": "HEADSS is a structured psychosocial interview for teenagers."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Adolescent Health: HEADSS Assessment & Confidentiality",
+  "q": "A 16-year-old who is sexually active asks that her parents not be told. What is most appropriate?",
+  "options": {
+   "A": "Offer confidential care and explain the limits, such as risk of serious harm",
+   "B": "Refuse care without parental consent",
+   "C": "Tell the parents first",
+   "D": "Decline to discuss sexual health"
+  },
+  "correct": "A",
+  "explanation": "Confidentiality encourages adolescents to seek care; it is limited only by serious safety concerns and local law."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Adult Health Maintenance: Screening & Immunisations",
+  "q": "If a normal average-risk screening colonoscopy is done, what is the usual repeat interval?",
+  "options": {
+   "A": "10 years",
+   "B": "1 year",
+   "C": "3 years",
+   "D": "5 years"
+  },
+  "correct": "A",
+  "explanation": "Average-risk adults with a normal colonoscopy repeat it at 10 years."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Adult Health Maintenance: Screening & Immunisations",
+  "q": "Which vaccine is recommended for adults aged 50 and older as a two-dose series?",
+  "options": {
+   "A": "Recombinant zoster vaccine",
+   "B": "Live varicella vaccine",
+   "C": "BCG",
+   "D": "Yellow fever vaccine"
+  },
+  "correct": "A",
+  "explanation": "Recombinant zoster vaccine (2 doses) is recommended from age 50 and is non-live."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Hypertension in Primary Care: Diagnosis & Stepwise Treatment",
+  "q": "A 45-year-old with type 2 diabetes and albuminuria has BP 150/95. Which first-line agent is preferred?",
+  "options": {
+   "A": "ACE inhibitor or ARB",
+   "B": "Beta-blocker",
+   "C": "Alpha-blocker",
+   "D": "Loop diuretic"
+  },
+  "correct": "A",
+  "explanation": "ACE inhibitors and ARBs reduce albuminuria and progression of diabetic kidney disease."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Hypertension in Primary Care: Diagnosis & Stepwise Treatment",
+  "q": "A single clinic reading is 150/92 mmHg in an asymptomatic adult. What is the best next step?",
+  "options": {
+   "A": "Confirm with ambulatory or home BP monitoring",
+   "B": "Start two drugs immediately",
+   "C": "Diagnose hypertension from this one reading",
+   "D": "Order echocardiography"
+  },
+  "correct": "A",
+  "explanation": "Hypertension should be confirmed with out-of-office measurement to avoid white-coat misdiagnosis."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Type 2 Diabetes in Primary Care: Targets, Monitoring & Complication Screening",
+  "q": "Which test should be done at least annually in type 2 diabetes to screen for nephropathy?",
+  "options": {
+   "A": "Urine albumin-to-creatinine ratio and eGFR",
+   "B": "Serum sodium",
+   "C": "Urine pregnancy test",
+   "D": "Plasma ammonia"
+  },
+  "correct": "A",
+  "explanation": "Annual UACR and eGFR detect early diabetic kidney disease."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Type 2 Diabetes in Primary Care: Targets, Monitoring & Complication Screening",
+  "q": "What is the general HbA1c target for most non-pregnant adults with type 2 diabetes?",
+  "options": {
+   "A": "About 7%",
+   "B": "Below 5.5%",
+   "C": "About 9%",
+   "D": "About 11%"
+  },
+  "correct": "A",
+  "explanation": "Around 7% balances complication prevention with hypoglycaemia risk; targets are relaxed in frail patients."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Dyslipidaemia & Cardiovascular Risk Assessment",
+  "q": "A 58-year-old man without cardiovascular disease has LDL 135 mg/dL and an intermediate 10-year ASCVD risk. What is a reasonable next step?",
+  "options": {
+   "A": "Discuss and start a moderate-intensity statin",
+   "B": "No treatment",
+   "C": "Start a fibrate",
+   "D": "Start niacin"
+  },
+  "correct": "A",
+  "explanation": "Statins are recommended for intermediate-risk adults after a risk discussion."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Dyslipidaemia & Cardiovascular Risk Assessment",
+  "q": "Which patient should receive a high-intensity statin regardless of baseline LDL?",
+  "options": {
+   "A": "A 62-year-old after a myocardial infarction",
+   "B": "A healthy 30-year-old with BMI 31",
+   "C": "A 40-year-old with isolated low HDL",
+   "D": "A 50-year-old with LDL 110 and no risk factors"
+  },
+  "correct": "A",
+  "explanation": "Secondary prevention in established ASCVD calls for high-intensity statin therapy."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Acute Cough & Sore Throat: Antibiotic Stewardship",
+  "q": "A 22-year-old has sore throat, fever, tonsillar exudate and tender anterior cervical nodes, with no cough. What is the best next step?",
+  "options": {
+   "A": "Rapid streptococcal antigen test",
+   "B": "Start azithromycin",
+   "C": "Chest X-ray",
+   "D": "Oral corticosteroids"
+  },
+  "correct": "A",
+  "explanation": "With high Centor scores, test for group A streptococcus before treating."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Acute Cough & Sore Throat: Antibiotic Stewardship",
+  "q": "A 30-year-old has 5 days of cough with clear sputum, normal vital signs and a normal chest exam. What is best?",
+  "options": {
+   "A": "Symptomatic care without antibiotics",
+   "B": "Azithromycin",
+   "C": "Amoxicillin",
+   "D": "Oral prednisolone"
+  },
+  "correct": "A",
+  "explanation": "Uncomplicated acute bronchitis is usually viral; antibiotics do not help and add harm."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Low Back Pain: Red Flags & Conservative Management",
+  "q": "Which finding is a red flag for low back pain needing urgent assessment?",
+  "options": {
+   "A": "Saddle anaesthesia with urinary retention",
+   "B": "Pain worse after prolonged sitting",
+   "C": "Pain beginning after lifting 3 days ago",
+   "D": "Paraspinal muscle spasm"
+  },
+  "correct": "A",
+  "explanation": "This suggests cauda equina syndrome, a surgical emergency."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Low Back Pain: Red Flags & Conservative Management",
+  "q": "A 35-year-old has 5 days of mechanical low back pain with no red flags. What is best?",
+  "options": {
+   "A": "Reassure, advise staying active and use NSAIDs; no imaging",
+   "B": "Immediate MRI",
+   "C": "Bed rest for 2 weeks",
+   "D": "Opioids long term"
+  },
+  "correct": "A",
+  "explanation": "Non-specific back pain without red flags improves with activity and simple analgesia; early imaging is not helpful."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Undifferentiated Symptoms: Dizziness, Fatigue & Unintentional Weight Loss",
+  "q": "Brief spinning episodes lasting under a minute are triggered by turning in bed. Which diagnosis is most likely?",
+  "options": {
+   "A": "Benign paroxysmal positional vertigo",
+   "B": "Meniere disease",
+   "C": "Vestibular neuritis",
+   "D": "Posterior circulation stroke"
+  },
+  "correct": "A",
+  "explanation": "BPPV causes brief positional vertigo, confirmed by the Dix–Hallpike manoeuvre."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Undifferentiated Symptoms: Dizziness, Fatigue & Unintentional Weight Loss",
+  "q": "An older adult has unintentional loss of more than 5% body weight over 6 months. What is the best initial approach?",
+  "options": {
+   "A": "Stepwise history, examination and basic investigations",
+   "B": "Reassurance only",
+   "C": "Start appetite stimulants",
+   "D": "Supplement drinks alone"
+  },
+  "correct": "A",
+  "explanation": "Unintentional weight loss needs evaluation for malignancy, depression, endocrine and other causes before symptomatic treatment."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Depression & Anxiety: Screening and Stepped Care",
+  "q": "Which tool is commonly used to screen for depression in primary care?",
+  "options": {
+   "A": "PHQ-9",
+   "B": "GAD-7",
+   "C": "AUDIT-C",
+   "D": "MMSE"
+  },
+  "correct": "A",
+  "explanation": "The PHQ-2 and PHQ-9 are standard depression screens."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Depression & Anxiety: Screening and Stepped Care",
+  "q": "What is first-line pharmacological treatment for generalised anxiety disorder?",
+  "options": {
+   "A": "An SSRI or SNRI",
+   "B": "Long-term benzodiazepine",
+   "C": "Typical antipsychotic",
+   "D": "Beta-blocker only"
+  },
+  "correct": "A",
+  "explanation": "SSRIs/SNRIs, often with CBT, are first line; benzodiazepines are for short-term use only."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Smoking Cessation: Stages of Change & Pharmacotherapy",
+  "q": "A smoker says he plans to quit within the next 6 months but not now. Which stage of change is this?",
+  "options": {
+   "A": "Contemplation",
+   "B": "Pre-contemplation",
+   "C": "Preparation",
+   "D": "Action"
+  },
+  "correct": "A",
+  "explanation": "Contemplation means being aware of the problem and considering change without a firm commitment."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Smoking Cessation: Stages of Change & Pharmacotherapy",
+  "q": "Which medication is among the most effective single options for smoking cessation?",
+  "options": {
+   "A": "Varenicline",
+   "B": "Naltrexone",
+   "C": "Clonidine",
+   "D": "Buspirone"
+  },
+  "correct": "A",
+  "explanation": "Varenicline, a partial nicotine receptor agonist, outperforms single nicotine replacement and bupropion in trials."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Preconception, Antenatal & Postnatal Primary Care",
+  "q": "Which supplement should be advised for all women planning pregnancy to reduce neural tube defects?",
+  "options": {
+   "A": "Folic acid",
+   "B": "Vitamin K",
+   "C": "Vitamin A in high dose",
+   "D": "Iron alone"
+  },
+  "correct": "A",
+  "explanation": "Folic acid before conception and in early pregnancy lowers neural tube defect risk."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Preconception, Antenatal & Postnatal Primary Care",
+  "q": "Which contraceptive is generally avoided in the first weeks postpartum in a breastfeeding woman?",
+  "options": {
+   "A": "Combined oral contraceptive pill",
+   "B": "Progestogen-only pill",
+   "C": "Etonogestrel implant",
+   "D": "Levonorgestrel IUD"
+  },
+  "correct": "A",
+  "explanation": "Oestrogen raises venous thrombosis risk postpartum and may reduce milk supply."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Older Adults: Polypharmacy, Deprescribing & Falls",
+  "q": "Which tool helps identify potentially inappropriate medications in older adults?",
+  "options": {
+   "A": "Beers criteria",
+   "B": "CHA2DS2-VASc",
+   "C": "Wells score",
+   "D": "CURB-65"
+  },
+  "correct": "A",
+  "explanation": "The Beers criteria list drugs to avoid or use with caution in the elderly."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Older Adults: Polypharmacy, Deprescribing & Falls",
+  "q": "Which drug class should be reviewed first in an elderly patient with recurrent falls?",
+  "options": {
+   "A": "Benzodiazepines and other sedatives",
+   "B": "Statins",
+   "C": "Stable-dose levothyroxine",
+   "D": "Metformin"
+  },
+  "correct": "A",
+  "explanation": "Sedative-hypnotics impair balance and cognition and are a leading modifiable fall risk."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Shared Decision-Making & Knowing When to Refer",
+  "q": "What is the key feature of shared decision-making?",
+  "options": {
+   "A": "The clinician presents options with benefits and harms and elicits patient values to decide together",
+   "B": "The clinician decides alone",
+   "C": "The patient is given no options",
+   "D": "The family decides without the patient"
+  },
+  "correct": "A",
+  "explanation": "SDM combines clinical evidence with the patient's preferences."
+ },
+ {
+  "specialty": "Family Medicine",
+  "topic": "Shared Decision-Making & Knowing When to Refer",
+  "q": "Which patient needs urgent specialist referral rather than routine primary care follow-up?",
+  "options": {
+   "A": "A 60-year-old with new painless visible haematuria",
+   "B": "A 30-year-old with monthly tension headaches",
+   "C": "A 45-year-old with stable mild eczema",
+   "D": "A 50-year-old with controlled hypertension"
+  },
+  "correct": "A",
+  "explanation": "Painless visible haematuria in an older adult may indicate urological cancer and needs urgent evaluation."
+ }
+]

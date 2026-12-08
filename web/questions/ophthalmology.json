@@ -1,0 +1,769 @@
+{
+ "specialty": "Ophthalmology",
+ "questions": [
+  {
+   "id": "q_589c3357",
+   "topics": [
+    "Retinal Detachment: Rhegmatogenous, Tractional & Exudative",
+    "Diabetic Retinopathy: Non-proliferative vs Proliferative, Macular Edema & Laser"
+   ],
+   "q": "A 68-year-old diabetic presents with painless progressive visual loss over 6 months in both eyes. Fundoscopy shows hard exudates, microaneurysms, and new vessel formation at the disc. Visual acuity is 6/18. What is the most appropriate treatment?",
+   "options": {
+    "A": "Topical beta-blocker",
+    "B": "Vitreoretinal surgery",
+    "C": "Anti-VEGF injection and/or panretinal photocoagulation",
+    "D": "Urgent systemic steroids"
+   },
+   "correct": "C",
+   "explanation": "Proliferative diabetic retinopathy: neovascularisation at disc (NVD) or elsewhere (NVE) — high risk of vitreous haemorrhage and traction retinal detachment. Treatment: panretinal photocoagulation (PRP) to ablate ischaemic retina, or intravitreal anti-VEGF injections. Optimise glucose and BP control.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_e7577a18",
+   "topics": [
+    "Fundoscopy: Optic Disc, Macula & Vessels"
+   ],
+   "q": "A 70-year-old man wakes with painless complete visual loss in right eye. Fundoscopy: pale swollen disc, cherry-red spot at macula, attenuated arteries. Diagnosis?",
+   "options": {
+    "A": "Central retinal vein occlusion",
+    "B": "Central retinal artery occlusion (CRAO)",
+    "C": "Acute angle-closure glaucoma",
+    "D": "Vitreous haemorrhage"
+   },
+   "correct": "B",
+   "explanation": "CRAO: acute painless profound visual loss, pale retina, cherry-red spot (foveal choroidal circulation intact). Emergency management: ocular massage, acetazolamide, anterior chamber paracentesis. Outcome generally poor. CRVO: blood and thunder fundus.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_8acbe6b3",
+   "topics": [
+    "Fundoscopy: Optic Disc, Macula & Vessels"
+   ],
+   "q": "A 60-year-old diabetic woman has CSMO (macular oedema) on fundoscopy with hard exudates at macula. VA 6/18. Best treatment?",
+   "options": {
+    "A": "Panretinal photocoagulation",
+    "B": "Intravitreal anti-VEGF injection (e.g. ranibizumab)",
+    "C": "Background DR — annual review",
+    "D": "Vitrectomy"
+   },
+   "correct": "B",
+   "explanation": "Clinically significant macular oedema: intravitreal anti-VEGF (ranibizumab, aflibercept) is first-line, superior to laser. Panretinal photocoagulation is for proliferative DR.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_b333425f",
+   "topics": [
+    "Anterior Uveitis (Iritis): HLA-B27 Association & Slit-Lamp Findings"
+   ],
+   "q": "A 40-year-old man has acute painful red eye, ciliary flush, cells and flare in AC, keratic precipitates, and history of back pain and morning stiffness. Diagnosis?",
+   "options": {
+    "A": "Conjunctivitis",
+    "B": "Angle-closure glaucoma",
+    "C": "Anterior uveitis (iritis) — associated with HLA-B27 and ankylosing spondylitis",
+    "D": "Scleritis"
+   },
+   "correct": "C",
+   "explanation": "Anterior uveitis: unilateral painful red eye, ciliary flush, AC cells/flare, KPs. HLA-B27 associations: AS, reactive arthritis, psoriatic arthritis, IBD. Treatment: cycloplegics + topical steroids.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_88e29dfe",
+   "topics": [],
+   "q": "A 75-year-old has metamorphopsia (straight lines appear wavy) and progressive central vision loss. OCT shows subretinal fluid and choroidal neovascular membrane. Diagnosis?",
+   "options": {
+    "A": "Primary open-angle glaucoma",
+    "B": "Wet (neovascular) AMD",
+    "C": "Dry AMD",
+    "D": "Central serous chorioretinopathy"
+   },
+   "correct": "B",
+   "explanation": "Wet AMD: CNV → fluid leakage → rapid central vision loss, metamorphopsia. OCT diagnostic. Treatment: intravitreal anti-VEGF (ranibizumab, aflibercept, brolucizumab) — regular injections until stable."
+  },
+  {
+   "id": "q_0bc6ddca",
+   "topics": [],
+   "q": "A 50-year-old man has painless peripheral visual field loss ('tunnel vision'), IOP 26 mmHg, CDR 0.8 with superior notching, and arcuate scotoma. Diagnosis?",
+   "options": {
+    "A": "Retinal detachment",
+    "B": "Primary open-angle glaucoma (POAG)",
+    "C": "Cataract",
+    "D": "Optic neuritis"
+   },
+   "correct": "B",
+   "explanation": "POAG: chronic, insidious peripheral VF loss, raised IOP, increased CDR with notching, arcuate scotoma. First-line: topical prostaglandin analogues (latanoprost). Trabeculectomy for refractory disease."
+  },
+  {
+   "id": "q_0e66230c",
+   "topics": [],
+   "q": "A 6-year-old has unilateral leukocoria (white pupillary reflex) noted in photographs. Most serious diagnosis to exclude?",
+   "options": {
+    "A": "Cataract",
+    "B": "Retinoblastoma",
+    "C": "Coloboma",
+    "D": "Strabismus"
+   },
+   "correct": "B",
+   "explanation": "Leukocoria in a child: most serious cause is retinoblastoma (most common intraocular malignancy of childhood). URGENT ophthalmology referral mandatory. RB1 gene, bilateral in 40%. Average age: 18 months unilateral."
+  },
+  {
+   "id": "q_0b9edddf",
+   "topics": [],
+   "q": "A 35-year-old man has episodic monocular visual loss lasting 5-10 minutes, described as a 'curtain coming down over his vision'. Ophthalmoscopy is normal during the episode. Carotid Doppler shows 80% stenosis of the right ICA. Diagnosis?",
+   "options": {
+    "A": "Migraine visual aura",
+    "B": "Amaurosis fugax (transient monocular blindness) from emboli from the right ICA stenosis — urgent carotid endarterectomy",
+    "C": "Anterior uveitis",
+    "D": "Retinal detachment"
+   },
+   "correct": "B",
+   "explanation": "Amaurosis fugax: transient ischaemia of the retina from emboli or ICA stenosis. 'Curtain' appearance is pathognomonic. Considered an ocular TIA — high short-term stroke risk. Management: urgent duplex carotid USS, aspirin immediately, statin, BP control. Carotid endarterectomy (CEA) within 2 weeks if 50-99% ICA stenosis (NASCET criteria) — reduces ipsilateral stroke risk by ~50%."
+  },
+  {
+   "id": "q_ba57e1a8",
+   "topics": [],
+   "q": "A 30-year-old contact lens wearer presents with a painful red eye, photophobia, and a white corneal ulcer (infiltrate). He admits sleeping in his lenses. Gram stain shows Gram-negative rods. Organism?",
+   "options": {
+    "A": "Staphylococcus aureus",
+    "B": "Pseudomonas aeruginosa — most common cause of contact lens-related bacterial keratitis",
+    "C": "Streptococcus pneumoniae",
+    "D": "Acanthamoeba (only in poorly treated water exposure)"
+   },
+   "correct": "B",
+   "explanation": "Contact lens keratitis: Pseudomonas aeruginosa is the most common pathogen (overnight wear, extended-wear lenses). Rapidly progressive, can perforate. Treatment: intensive topical fluoroquinolone (ciprofloxacin or ofloxacin hourly initially). Acanthamoeba keratitis: hot tub/river water exposure, extremely treatment-resistant, propamidine + PHMB. Culture/scrape of corneal ulcer before starting antibiotics. Never use topical steroids before organism identified."
+  },
+  {
+   "id": "q_843d49e1",
+   "topics": [
+    "Orbital Cellulitis: Pre-septal vs Post-septal & IV Antibiotics"
+   ],
+   "q": "A 45-year-old man has a painful orbit, proptosis, chemosis, and ophthalmoplegia. His temperature is 38.8°C. CT shows a subperiosteal abscess adjacent to the ethmoid sinuses. Diagnosis and treatment?",
+   "options": {
+    "A": "Orbital cellulitis — oral antibiotics",
+    "B": "Orbital cellulitis with subperiosteal abscess — IV antibiotics (co-amoxiclav ± metronidazole) ± urgent surgical drainage; ophthalmology + ENT input essential",
+    "C": "Orbital tumour — biopsy",
+    "D": "Thyroid eye disease — selenium"
+   },
+   "correct": "B",
+   "explanation": "Orbital cellulitis: post-septal infection (behind orbital septum), most commonly spreading from ethmoid sinusitis. Proptosis + ophthalmoplegia + pain on eye movement + chemosis. Subperiosteal abscess on CT = surgical drainage often required (especially if no improvement on IV antibiotics within 24-48h, visual compromise, or large abscess). Risks: blindness (from optic nerve ischaemia), cavernous sinus thrombosis, meningitis. Pre-septal (periorbital) cellulitis: in front of septum, oral antibiotics.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_fd6fb7e1",
+   "topics": [
+    "Fundoscopy: Optic Disc, Macula & Vessels"
+   ],
+   "q": "A 65-year-old diabetic man has a sudden, painless loss of vision in his left eye. Fundoscopy shows: flame-shaped and dot-blot haemorrhages in all four quadrants, dilated tortuous veins, disc swelling, and macular oedema ('blood and thunder fundus'). Diagnosis?",
+   "options": {
+    "A": "Central retinal artery occlusion",
+    "B": "Central retinal vein occlusion (CRVO)",
+    "C": "Proliferative diabetic retinopathy",
+    "D": "Vitreous haemorrhage"
+   },
+   "correct": "B",
+   "explanation": "CRVO: fundoscopy — extensive haemorrhages in all 4 quadrants following the distribution of the retinal veins, dilated tortuous veins, optic disc oedema — 'blood and thunder' fundus. Risk factors: HTN, diabetes, hyperviscosity, glaucoma. Complications: neovascular glaucoma (rubeosis iridis), macular oedema. Treatment: anti-VEGF injections for macular oedema. Distinguish from CRAO (pale retina, cherry-red spot, attenuated arteries).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a4b25916",
+   "topics": [
+    "Slit-Lamp Examination: Anterior Segment Technique",
+    "Fundoscopy: Optic Disc, Macula & Vessels"
+   ],
+   "q": "A 7-year-old child is referred for urgent ophthalmology review. Her parents noticed a white reflex in her right eye in photographs. Slit-lamp examination confirms leukocoria. Fundoscopy shows a calcified intraocular mass. Most serious diagnosis to act on immediately?",
+   "options": {
+    "A": "Refractive error — prescribe glasses",
+    "B": "Retinoblastoma — urgent MRI orbits and brain; refer to specialist ocular oncology centre; management: intra-arterial chemotherapy (IAC), systemic chemotherapy, brachytherapy, or enucleation depending on staging",
+    "C": "Cataract — elective surgery",
+    "D": "Vitreous haemorrhage"
+   },
+   "correct": "B",
+   "explanation": "Retinoblastoma: most common intraocular malignancy in children (<5 years, bilateral in 40%). Leukocoria (white pupillary reflex) in photographs is the classic presentation. Urgent MRI to assess extent; systemic staging. Management: systemic chemotherapy (vincristine/etoposide/carboplatin) to shrink tumour then focal consolidation. Intra-arterial chemotherapy (IAC) for localised tumours. Enucleation for advanced unilateral tumours. RB1 gene: germline mutation in bilateral cases.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_a6bf97cb",
+   "topics": [],
+   "q": "A 60-year-old woman has progressively worsening bilateral blurred vision over 10 years, worse in bright light (glare). She sees haloes around lights at night. Visual acuity is 6/18 bilaterally with pinhole improvement to 6/9. Slit-lamp: posterior subcapsular opacity bilaterally. Diagnosis and treatment?",
+   "options": {
+    "A": "Age-related macular degeneration",
+    "B": "Cataract — surgical extraction with intraocular lens (IOL) implantation when vision impairs daily activities; posterior subcapsular cataract: common with steroids, diabetes, myopia",
+    "C": "Glaucoma",
+    "D": "Corneal dystrophy"
+   },
+   "correct": "B",
+   "explanation": "Cataract: most common cause of reversible visual impairment worldwide. Types: nuclear sclerosis (most common age-related), cortical, posterior subcapsular (PSC — corticosteroids, diabetes, high myopia, radiation; produces glare and near vision problems). Surgery: phacoemulsification + IOL — same-day, excellent outcomes. Indications: visually significant (VA 6/18 or worse, or affecting daily life). Pinhole improvement confirms refractive problem (not retinal/optic nerve)."
+  },
+  {
+   "id": "q_f83fea77",
+   "topics": [],
+   "q": "A 45-year-old man has an acute red, painful eye with corneal haziness, mid-dilated fixed pupil, IOP 52 mmHg, and rainbow haloes around lights. He feels nauseated. Diagnosis and management?",
+   "options": {
+    "A": "Anterior uveitis — topical steroids",
+    "B": "Acute angle-closure glaucoma (AACG) — emergency! IV acetazolamide 500 mg, pilocarpine 2% drops (miotic to pull iris from angle), topical beta-blocker and alpha-2 agonist; urgent laser peripheral iridotomy (LPI) after IOP controlled",
+    "C": "Bacterial keratitis — topical ciprofloxacin",
+    "D": "Scleritis — oral NSAIDs"
+   },
+   "correct": "B",
+   "explanation": "AACG: sudden IOP rise (often >50 mmHg) from iris blocking the drainage angle. Classic: painful red eye, fixed mid-dilated pupil, corneal oedema (steamy/hazy), decreased vision, nausea/vomiting. EMERGENCY — treatment must reduce IOP urgently to prevent optic nerve damage. IV acetazolamide + topical pressure-lowering drops + topical pilocarpine. Definitive: bilateral laser peripheral iridotomy (prophylactic on fellow eye)."
+  },
+  {
+   "id": "q_6fe5ed85",
+   "topics": [
+    "Visual Field Testing: Perimetry & Common Defect Patterns",
+    "Fundoscopy: Optic Disc, Macula & Vessels"
+   ],
+   "q": "A 70-year-old man has gradual bilateral visual loss. Fundoscopy shows disc oedema bilaterally with a 'champagne cork' appearance of the optic discs. His weight is 140 kg, BMI 46. Visual field testing shows enlarged blind spots and arcuate defects. MRI is normal. LP opening pressure is 32 cmH2O. CSF is normal. Diagnosis?",
+   "options": {
+    "A": "Primary open-angle glaucoma",
+    "B": "Idiopathic intracranial hypertension (IIH) — raised ICP without identifiable cause; treat with acetazolamide (reduces CSF production), weight loss (10% body weight reduces ICP significantly), topiramate; optic nerve sheath fenestration or CSF shunting for visual loss refractory to medical management",
+    "C": "Optic neuritis from MS",
+    "D": "Arteritic AION"
+   },
+   "correct": "B",
+   "explanation": "IIH (pseudotumour cerebri): young obese women most commonly. Features: papilloedema, enlarged blind spot, headache, pulsatile tinnitus, diplopia (CN VI palsy — false localising sign from raised ICP). Normal brain on MRI, elevated LP opening pressure >25 cmH2O, normal CSF. Risk: permanent visual loss if untreated. Acetazolamide 250 mg-1g BD. Weight loss 10% body weight reduces ICP as effectively as medications. Monitoring: formal visual fields and OCT regularly.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_4cb45a04",
+   "topics": [
+    "Fundoscopy: Optic Disc, Macula & Vessels"
+   ],
+   "q": "A 45-year-old woman has sudden monocular visual loss. Fundoscopy shows flame haemorrhages and disc oedema in all 4 quadrants with dilated tortuous veins ('blood and thunder' fundus). Diagnosis?",
+   "options": {
+    "A": "Central retinal artery occlusion — pale retina, cherry-red spot",
+    "B": "Central retinal vein occlusion (CRVO) — thrombosis of the central retinal vein; flame-shaped haemorrhages in all 4 quadrants, dilated tortuous veins, disc oedema, cotton wool spots. Investigate for underlying causes (hypertension, thrombophilia, haematological disorders)",
+    "C": "Vitreous haemorrhage — no red reflex",
+    "D": "Choroidal melanoma"
+   },
+   "correct": "B",
+   "explanation": "CRVO: 'blood and thunder' fundus — diffuse flame haemorrhages in all 4 quadrants (vs BRVO: sector-shaped haemorrhages in one quadrant). Disc oedema and dilated veins throughout the fundus. Causes: hypertension (most common), diabetes, thrombophilia, hyperviscosity, glaucoma. Complications: macular oedema (treat with intravitreal anti-VEGF), neovascular glaucoma (rubeosis iridis — from retinal ischaemia). Investigations: FBC, coagulation, lipids, glucose, BP.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_f6a4a5e2",
+   "topics": [
+    "Slit-Lamp Examination: Anterior Segment Technique"
+   ],
+   "q": "A 65-year-old woman on long-term prednisolone for RA develops reduced vision. Slit-lamp examination shows a posterior subcapsular opacity in both lenses. Visual acuity is 6/24 bilaterally. Diagnosis?",
+   "options": {
+    "A": "Corneal ulcer from immunosuppression",
+    "B": "Steroid-induced posterior subcapsular cataract (PSC) — characteristic of corticosteroid use; also caused by diabetes, myopia, radiation. Treatment: phacoemulsification and IOL implantation when vision impacts daily activities",
+    "C": "Steroid-induced glaucoma only",
+    "D": "CMV retinitis from immunosuppression"
+   },
+   "correct": "B",
+   "explanation": "Steroid-induced PSC: corticosteroids (systemic > topical) cause posterior subcapsular cataracts. PSC features: rapid visual deterioration, particularly with near vision and in bright light (pupil constricts — PSC lies on the visual axis). Dose and duration dependent. Occurs with as little as 10 mg prednisolone/day over 1+ year. Treatment: phacoemulsification. Cannot be prevented — minimise steroid dose where possible. Steroids also cause ocular hypertension/steroid-induced glaucoma (monitor IOP).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_ee373f2f",
+   "topics": [
+    "Anterior Uveitis (Iritis): HLA-B27 Association & Slit-Lamp Findings"
+   ],
+   "q": "A 28-year-old man has a 1-week history of right eye pain, photophobia, and decreased vision. He had a similar episode in the left eye 1 year ago. Slit-lamp shows keratic precipitates, posterior synechiae, and vitreous cells. He was recently diagnosed with ankylosing spondylitis. Diagnosis?",
+   "options": {
+    "A": "Bacterial endophthalmitis",
+    "B": "Recurrent anterior uveitis (iritis) associated with HLA-B27/ankylosing spondylitis — posterior synechiae (iris adhesions to lens from chronic inflammation); treat with topical steroid (prednisolone acetate 1% hourly initially) + cycloplegic (cyclopentolate 1% BD to dilate pupil, prevent synechiae)",
+    "C": "Acute angle-closure glaucoma",
+    "D": "Corneal abrasion"
+   },
+   "correct": "B",
+   "explanation": "Recurrent anterior uveitis in AS: unilateral, acute attacks. Posterior synechiae: iris adheres to lens due to inflammation — can lead to secondary glaucoma (pupil block) and cataract. Treatment: aggressive topical steroid + cycloplegic (dilates pupil, prevents/breaks synechiae, relieves ciliary spasm and pain). Systemic: treat underlying AS. Complications: glaucoma (irregular pupil + raised IOP from trabecular inflammation), cataract (from inflammation + steroid).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_e189719b",
+   "topics": [],
+   "q": "A 55-year-old woman has bilateral gradual visual field loss. Automated perimetry shows bilateral inferior arcuate field defects with superior altitudinal defect in the right eye. She has no IOP elevation. Optic disc photos show progressive superior rim thinning and superior notching. OCT shows superior retinal nerve fibre layer (RNFL) thinning. Diagnosis?",
+   "options": {
+    "A": "Retinitis pigmentosa",
+    "B": "Normal tension glaucoma (NTG) — glaucomatous optic nerve and field loss at consistently normal IOP (≤21 mmHg); associated with migraine, Raynaud's, systemic hypotension, sleep apnoea; treat with IOP-lowering drops (target IOP reduction ≥30%)",
+    "C": "Anterior ischaemic optic neuropathy",
+    "D": "Compressive optic neuropathy"
+   },
+   "correct": "B",
+   "explanation": "NTG: structural glaucoma at normal IOP — optic nerve susceptibility from vascular dysregulation, abnormal CSF pressure (low lumbar CSF pressure may create a 'translaminar pressure gradient'), or mechanical factors. Management: IOP reduction remains the only proven treatment — target ≥30% IOP reduction from baseline. Prostaglandin analogues (latanoprost): first-line. Address vascular risk factors (nocturnal hypotension, sleep apnoea)."
+  },
+  {
+   "id": "q_bae9870e",
+   "topics": [
+    "Fundoscopy: Optic Disc, Macula & Vessels"
+   ],
+   "q": "A 40-year-old HIV-positive man (CD4 25) has progressive floaters and visual loss in the right eye. Fundoscopy shows a 'pizza pie' or 'scrambled eggs and ketchup' appearance — yellow-white granular retinal necrosis with haemorrhages along the vascular arcades. Diagnosis?",
+   "options": {
+    "A": "Toxoplasma retinochoroiditis",
+    "B": "CMV retinitis — the most common intraocular opportunistic infection in AIDS; characteristic 'pizza pie' appearance (granular yellow-white necrosis + haemorrhages); treat with IV or intravitreal ganciclovir/valganciclovir; start ART urgently",
+    "C": "Acute retinal necrosis (VZV)",
+    "D": "Endophthalmitis"
+   },
+   "correct": "B",
+   "explanation": "CMV retinitis: occurs at CD4 <50 cells/microlitre. Full-thickness retinal necrosis spreads from the vascular arcades outwards. Features: painless visual loss, floaters. Diagnosis: clinical (fundoscopic appearance) ± PCR of vitreous. Treatment: IV ganciclovir or oral valganciclovir (IV induction → oral maintenance). Intravitreal ganciclovir/foscarnet implants for immediate sight-threatening lesions. ART: critical to restore CD4 and prevent progression.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_01b47ae8",
+   "topics": [
+    "Visual Acuity Testing & Refraction: Myopia, Hyperopia, Astigmatism, Presbyopia"
+   ],
+   "q": "A 47-year-old woman with lifelong normal distance vision reports needing to hold her phone farther away to read. Distance acuity is 20/20 in both eyes. What is the most likely cause?",
+   "options": {
+    "A": "Early nuclear cataract formation",
+    "B": "Decreased lens elasticity with reduced accommodation",
+    "C": "Irregular corneal curvature",
+    "D": "Axial elongation of the globe"
+   },
+   "correct": "B",
+   "explanation": "Presbyopia results from age-related loss of lens elasticity and ciliary muscle accommodative efficiency, treated with convex reading lenses. Axial elongation causes myopia, which affects distance vision."
+  },
+  {
+   "id": "q_93ae5512",
+   "topics": [
+    "Red Eye: Conjunctivitis, Keratitis, Uveitis, Glaucoma & Subconjunctival Hemorrhage"
+   ],
+   "q": "A 35-year-old man has a painless, sharply demarcated bright red patch on the sclera of one eye noticed after a violent coughing fit. Visual acuity is normal and the cornea is clear. What is the best management?",
+   "options": {
+    "A": "Reassurance only",
+    "B": "Urgent intraocular pressure lowering",
+    "C": "Topical fluoroquinolone drops",
+    "D": "Topical corticosteroid drops"
+   },
+   "correct": "A",
+   "explanation": "Subconjunctival hemorrhage is benign and self-resolves in 1-2 weeks; no treatment is needed. Antibiotics, steroids or IOP-lowering therapy are not indicated."
+  },
+  {
+   "id": "q_66697a6e",
+   "topics": [
+    "Conjunctivitis: Bacterial, Viral (Adenovirus) & Allergic — Differential"
+   ],
+   "q": "A 24-year-old man has watery discharge, follicles on the inferior palpebral conjunctiva, and a tender preauricular lymph node after a recent upper respiratory infection. His roommate had similar symptoms. What is the most likely cause?",
+   "options": {
+    "A": "Type I hypersensitivity",
+    "B": "Chlamydia trachomatis",
+    "C": "Staphylococcus aureus",
+    "D": "Adenovirus"
+   },
+   "correct": "D",
+   "explanation": "Watery discharge, follicles, and tender preauricular adenopathy after a URI indicate adenoviral conjunctivitis, which is highly contagious. Allergic conjunctivitis causes itching without lymphadenopathy, and bacterial causes give purulent discharge."
+  },
+  {
+   "id": "q_78b42d6e",
+   "topics": [
+    "Corneal Abrasion & Ulcer: Fluorescein Staining & Treatment"
+   ],
+   "q": "A 28-year-old woman wakes with severe pain, tearing and photophobia after sleeping in her contact lenses. Fluorescein shows a corneal defect with a white infiltrate. What is the most appropriate treatment?",
+   "options": {
+    "A": "Topical fluoroquinolone and discontinuing contact lens use",
+    "B": "Topical corticosteroid drops",
+    "C": "Oral acetazolamide",
+    "D": "Eye patching"
+   },
+   "correct": "A",
+   "explanation": "A contact lens-associated corneal ulcer is treated urgently with intensive topical broad-spectrum antibiotics covering Pseudomonas, such as a fluoroquinolone. Steroids may worsen infection and patching promotes bacterial growth."
+  },
+  {
+   "id": "q_00a86557",
+   "topics": [
+    "Herpes Simplex Keratitis: Dendritic Ulcer & Acyclovir"
+   ],
+   "q": "A 30-year-old man has a unilateral red, painful eye with photophobia and decreased corneal sensation. Fluorescein staining shows a branching linear ulcer with terminal bulbs. What is the most appropriate initial treatment?",
+   "options": {
+    "A": "Topical corticosteroid alone",
+    "B": "Topical ganciclovir or trifluridine, or oral acyclovir",
+    "C": "Topical fluoroquinolone",
+    "D": "Topical cromolyn"
+   },
+   "correct": "B",
+   "explanation": "A dendritic ulcer indicates HSV keratitis, treated with topical antivirals (trifluridine, ganciclovir) or oral acyclovir. Steroids alone worsen epithelial disease."
+  },
+  {
+   "id": "q_c3c0e332",
+   "topics": [
+    "Herpes Zoster Ophthalmicus: Hutchinson Sign & Topical/Systemic Treatment"
+   ],
+   "q": "A 68-year-old man has a vesicular rash on the forehead and the tip of the nose with a painful red eye. What is the most appropriate treatment?",
+   "options": {
+    "A": "Oral prednisone alone",
+    "B": "Observation",
+    "C": "Topical antibiotic ointment only",
+    "D": "Oral valacyclovir with ophthalmology referral"
+   },
+   "correct": "D",
+   "explanation": "Nasociliary involvement (Hutchinson sign) predicts ocular involvement in herpes zoster ophthalmicus and requires systemic antivirals started within 72 hours plus ophthalmology evaluation. Steroids alone are inappropriate without antiviral coverage."
+  },
+  {
+   "id": "q_faac06c1",
+   "topics": [
+    "Posterior Uveitis: Toxoplasma, CMV, Sarcoid & Treatment"
+   ],
+   "q": "A 26-year-old woman has floaters and blurred vision in one eye. Fundoscopy shows a focal yellow-white necrotizing retinochoroiditis adjacent to an old pigmented scar. What is the most appropriate treatment?",
+   "options": {
+    "A": "Pyrimethamine, sulfadiazine and folinic acid",
+    "B": "Oral fluconazole",
+    "C": "Intravenous ganciclovir",
+    "D": "Intravitreal anti-VEGF"
+   },
+   "correct": "A",
+   "explanation": "A focal necrotizing retinochoroiditis next to an old scar is classic for ocular toxoplasmosis, treated with pyrimethamine-sulfadiazine plus folinic acid. Ganciclovir treats CMV retinitis in immunocompromised patients."
+  },
+  {
+   "id": "q_7ad5b697",
+   "topics": [
+    "Cataract: Age-Related, Diabetes, Steroid-Induced & Phacoemulsification"
+   ],
+   "q": "A 55-year-old woman with asthma on long-term oral prednisone reports glare and difficulty reading. Slit-lamp examination shows an opacity at the posterior pole of the lens. What is the most likely type?",
+   "options": {
+    "A": "Congenital cataract",
+    "B": "Nuclear sclerosis",
+    "C": "Cortical spoking",
+    "D": "Posterior subcapsular cataract"
+   },
+   "correct": "D",
+   "explanation": "Chronic corticosteroid use classically causes posterior subcapsular cataracts, which produce glare and near-vision difficulty. Nuclear sclerosis is the typical age-related type causing myopic shift."
+  },
+  {
+   "id": "q_34a61529",
+   "topics": [
+    "Primary Open-Angle Glaucoma: IOP, Cup-to-Disc Ratio & Prostaglandin Analogues"
+   ],
+   "q": "A 62-year-old African American man has an IOP of 28 mmHg bilaterally, an increased cup-to-disc ratio and an open anterior chamber angle on gonioscopy. Which first-line medication lowers IOP by increasing uveoscleral outflow?",
+   "options": {
+    "A": "Brimonidine",
+    "B": "Latanoprost",
+    "C": "Timolol",
+    "D": "Acetazolamide"
+   },
+   "correct": "B",
+   "explanation": "Prostaglandin analogues such as latanoprost are first-line and increase uveoscleral outflow. Timolol and acetazolamide decrease aqueous production."
+  },
+  {
+   "id": "q_0631bed8",
+   "topics": [
+    "Acute Angle-Closure Glaucoma: Halos, Mid-dilated Pupil & Emergency Treatment"
+   ],
+   "q": "A 66-year-old hyperopic woman develops severe eye pain, headache, vomiting and halos around lights after dim-light exposure. The eye is red with a fixed mid-dilated pupil and a hazy cornea. Which is the definitive treatment after IOP is medically lowered?",
+   "options": {
+    "A": "Laser trabeculoplasty",
+    "B": "Topical atropine",
+    "C": "Trabeculectomy as first step",
+    "D": "Laser peripheral iridotomy"
+   },
+   "correct": "D",
+   "explanation": "Acute angle closure is treated by lowering IOP medically then performing laser peripheral iridotomy to create an aqueous bypass. Atropine would dilate the pupil and worsen the angle closure."
+  },
+  {
+   "id": "q_5d049fbb",
+   "topics": [
+    "Normal-Tension Glaucoma"
+   ],
+   "q": "A 70-year-old woman with Raynaud phenomenon and migraines has glaucomatous cupping and visual field loss, but repeated IOP measurements are consistently 14 mmHg with open angles. What is the most likely diagnosis?",
+   "options": {
+    "A": "Acute angle-closure glaucoma",
+    "B": "Ocular hypertension",
+    "C": "Pigmentary glaucoma",
+    "D": "Normal-tension glaucoma"
+   },
+   "correct": "D",
+   "explanation": "Normal-tension glaucoma shows optic nerve damage and field loss despite IOP in the normal range, associated with vascular dysregulation such as migraine and Raynaud. Ocular hypertension has high IOP without damage."
+  },
+  {
+   "id": "q_9a7b5e97",
+   "topics": [
+    "Age-Related Macular Degeneration: Dry (Drusen) vs Wet (Neovascularization) & Anti-VEGF"
+   ],
+   "q": "A 74-year-old man reports sudden distortion of straight lines in one eye. Fundoscopy shows subretinal hemorrhage and fluid at the macula. What is the best treatment?",
+   "options": {
+    "A": "Antioxidant vitamins alone",
+    "B": "Pars plana vitrectomy for cataract",
+    "C": "Intravitreal anti-VEGF injection",
+    "D": "Topical timolol"
+   },
+   "correct": "C",
+   "explanation": "Sudden metamorphopsia with subretinal fluid or hemorrhage indicates wet AMD with choroidal neovascularization, treated with intravitreal anti-VEGF agents. AREDS vitamins slow progression of intermediate dry AMD only."
+  },
+  {
+   "id": "q_c0014864",
+   "topics": [
+    "Hypertensive Retinopathy: AV Nicking, Cotton Wool Spots & Flame Hemorrhages"
+   ],
+   "q": "A 45-year-old man has headache, BP 230/130 mmHg and blurred vision. Fundoscopy shows flame hemorrhages, cotton wool spots and bilateral optic disc swelling. What is the most appropriate management?",
+   "options": {
+    "A": "Rapid normalization of BP within minutes",
+    "B": "Controlled reduction of blood pressure in a monitored setting",
+    "C": "Laser photocoagulation alone",
+    "D": "Intravitreal anti-VEGF"
+   },
+   "correct": "B",
+   "explanation": "Disc swelling with retinopathy defines malignant hypertension, a hypertensive emergency requiring gradual IV BP reduction in an ICU. Overly rapid lowering risks ischemic injury."
+  },
+  {
+   "id": "q_4e09d741",
+   "topics": [
+    "Central Retinal Artery Occlusion: Pale Retina with Cherry Red Spot"
+   ],
+   "q": "A 72-year-old man with atrial fibrillation has sudden painless monocular vision loss. Fundoscopy shows a pale retina with a cherry-red macula. What is the most likely underlying mechanism?",
+   "options": {
+    "A": "Optic nerve demyelination",
+    "B": "Retinal detachment",
+    "C": "Embolic occlusion of the central retinal artery",
+    "D": "Vitreous hemorrhage"
+   },
+   "correct": "C",
+   "explanation": "Sudden painless monocular blindness with a pale retina and cherry-red spot indicates central retinal artery occlusion, usually embolic from the heart or carotid. Optic neuritis would be painful with a normal fundus."
+  },
+  {
+   "id": "q_e245e6f9",
+   "topics": [
+    "Central Retinal Vein Occlusion: Dot & Blot Hemorrhages & Disc Swelling"
+   ],
+   "q": "A 66-year-old man with hypertension has painless blurred vision in one eye. Fundoscopy shows diffuse dot-and-blot and flame hemorrhages in all quadrants, dilated tortuous veins and optic disc swelling. What is the most likely diagnosis?",
+   "options": {
+    "A": "Wet macular degeneration",
+    "B": "Retinal detachment",
+    "C": "Central retinal artery occlusion",
+    "D": "Central retinal vein occlusion"
+   },
+   "correct": "D",
+   "explanation": "A blood-and-thunder fundus with dilated veins and disc swelling is central retinal vein occlusion. Arterial occlusion shows a pale retina with a cherry-red spot."
+  },
+  {
+   "id": "q_ee0f5a97",
+   "topics": [
+    "Vitreous Hemorrhage: Floaters, Blurred Vision & Ultrasound"
+   ],
+   "q": "A 38-year-old man with poorly controlled type 1 diabetes has sudden painless onset of floaters and reddish haze in one eye. The fundus cannot be visualized. Which test is most appropriate to evaluate for retinal detachment?",
+   "options": {
+    "A": "Visual evoked potentials",
+    "B": "Tonometry",
+    "C": "Fluorescein angiography",
+    "D": "B-scan ocular ultrasound"
+   },
+   "correct": "D",
+   "explanation": "When vitreous hemorrhage obscures the retina, B-scan ultrasound assesses for retinal tear or detachment. Fluorescein angiography requires a clear view."
+  },
+  {
+   "id": "q_84008892",
+   "topics": [
+    "Papilledema: ICP Elevation, Bilateral Disc Swelling & Pulsatile Tinnitus"
+   ],
+   "q": "A 27-year-old obese woman has daily headaches, pulsatile tinnitus and transient visual obscurations. Fundoscopy shows bilateral optic disc swelling, and MRI and CSF composition are normal, with an elevated opening pressure. What is the first-line medication?",
+   "options": {
+    "A": "Sumatriptan",
+    "B": "Topical timolol",
+    "C": "Prednisone",
+    "D": "Acetazolamide"
+   },
+   "correct": "D",
+   "explanation": "Idiopathic intracranial hypertension is treated with weight loss and acetazolamide to decrease CSF production, with surgery reserved for vision-threatening cases."
+  },
+  {
+   "id": "q_2db4f6b4",
+   "topics": [
+    "Optic Neuritis: MS Association, Color Vision Loss & VEP"
+   ],
+   "q": "A 29-year-old woman has subacute unilateral vision loss with pain on eye movement, desaturated colors and a relative afferent pupillary defect. Fundoscopy is normal. What is the most appropriate treatment?",
+   "options": {
+    "A": "Oral prednisone at low dose",
+    "B": "Intravitreal anti-VEGF",
+    "C": "High-dose intravenous methylprednisolone",
+    "D": "Acetazolamide"
+   },
+   "correct": "C",
+   "explanation": "Optic neuritis is treated with IV methylprednisolone, which speeds recovery but does not change final acuity; MRI is obtained to assess MS risk. Low-dose oral prednisone increased recurrence in the ONTT."
+  },
+  {
+   "id": "q_8fe657be",
+   "topics": [
+    "Anterior Ischemic Optic Neuropathy: GCA vs Non-arteritic"
+   ],
+   "q": "A 74-year-old woman has new temporal headache, jaw claudication and sudden painless vision loss in one eye with a pale swollen optic disc. ESR is markedly elevated. What is the most appropriate next step?",
+   "options": {
+    "A": "Wait for temporal artery biopsy before treatment",
+    "B": "Immediate high-dose corticosteroids",
+    "C": "Aspirin alone",
+    "D": "Topical corticosteroids"
+   },
+   "correct": "B",
+   "explanation": "Arteritic AION from giant cell arteritis is an emergency; high-dose steroids must start immediately to protect the other eye, without waiting for biopsy."
+  },
+  {
+   "id": "q_d1752f8e",
+   "topics": [
+    "Third Nerve Palsy: Pupil-Involved (PCA Aneurysm) vs Pupil-Spared (Diabetic)"
+   ],
+   "q": "A 55-year-old woman has sudden severe headache and a drooping eyelid with the eye deviated down and out. The ipsilateral pupil is dilated and nonreactive. What is the most likely cause?",
+   "options": {
+    "A": "Diabetic microvascular infarct",
+    "B": "Cavernous sinus thrombosis with pupil sparing",
+    "C": "Myasthenia gravis",
+    "D": "Posterior communicating artery aneurysm"
+   },
+   "correct": "D",
+   "explanation": "A pupil-involving CN III palsy with headache indicates compressive PCA aneurysm until proven otherwise, requiring urgent vascular imaging. Diabetic ischemia typically spares the pupil."
+  },
+  {
+   "id": "q_d50ccc07",
+   "topics": [
+    "Sixth Nerve Palsy: Lateral Rectus Palsy & ICP Causes"
+   ],
+   "q": "A 30-year-old obese woman has horizontal diplopia worse on looking to the right, with the right eye unable to abduct. Bilateral optic disc swelling is seen. What does the sixth nerve palsy represent in this patient?",
+   "options": {
+    "A": "Myasthenia gravis",
+    "B": "Oculomotor nerve compression",
+    "C": "A false localizing sign of raised intracranial pressure",
+    "D": "A brainstem infarct"
+   },
+   "correct": "C",
+   "explanation": "The long course of the abducens nerve makes it vulnerable to raised ICP, producing a false localizing palsy, as in idiopathic intracranial hypertension."
+  },
+  {
+   "id": "q_86aaf6c9",
+   "topics": [
+    "Horner Syndrome: Ptosis, Miosis, Anhidrosis & Localization"
+   ],
+   "q": "A 62-year-old smoker has right ptosis, miosis, and shoulder and arm pain with weakness of the hand intrinsics. Which is the most likely cause?",
+   "options": {
+    "A": "Cluster headache",
+    "B": "Lateral medullary infarct",
+    "C": "Pancoast tumor",
+    "D": "Carotid dissection"
+   },
+   "correct": "C",
+   "explanation": "Horner syndrome with arm pain and hand weakness suggests a Pancoast tumor compressing the sympathetic chain and lower brachial plexus. Carotid dissection typically causes neck or face pain."
+  },
+  {
+   "id": "q_2b3e1c0f",
+   "topics": [
+    "Strabismus: Esotropia, Exotropia & Amblyopia Treatment"
+   ],
+   "q": "A 3-year-old child has an inward-deviating left eye. Cover testing shows the left eye shifts outward to refix when the right is covered. What is the most important complication to prevent?",
+   "options": {
+    "A": "Cataract",
+    "B": "Retinal detachment",
+    "C": "Glaucoma",
+    "D": "Amblyopia"
+   },
+   "correct": "D",
+   "explanation": "Constant esotropia leads the brain to suppress the deviating eye, causing amblyopia, which must be treated during the critical period of visual development."
+  },
+  {
+   "id": "q_bd08bc03",
+   "topics": [
+    "Amblyopia: Deprivation, Refractive & Strabismic — Patching Therapy"
+   ],
+   "q": "A 4-year-old child has visual acuity of 20/20 in the right eye and 20/80 in the left, with a normal fundus and an esotropia of the left eye. What is the best next treatment?",
+   "options": {
+    "A": "Patching the left eye",
+    "B": "Surgery for strabismus only after age 12",
+    "C": "Patching the right eye",
+    "D": "Observation until school age"
+   },
+   "correct": "C",
+   "explanation": "Strabismic amblyopia is treated by patching the better-seeing eye to force use of the amblyopic eye during the sensitive period. Patching the amblyopic eye would worsen it."
+  },
+  {
+   "id": "q_50b562eb",
+   "topics": [
+    "Retinoblastoma: Leukocoria, RB1 Gene & Enucleation"
+   ],
+   "q": "A 2-year-old boy has absent red reflex and a white pupillary reflex in the left eye. His father had enucleation of an eye in childhood. Which gene is most likely mutated?",
+   "options": {
+    "A": "RB1",
+    "B": "TP53",
+    "C": "NF2",
+    "D": "APC"
+   },
+   "correct": "A",
+   "explanation": "Leukocoria in a young child with a family history suggests retinoblastoma from RB1 inactivation (tumor suppressor on chromosome 13q14); survivors of heritable disease are at risk of osteosarcoma."
+  },
+  {
+   "id": "q_5946312d",
+   "topics": [
+    "Retinitis Pigmentosa: Night Blindness & Bone Spicule Pigmentation"
+   ],
+   "q": "A 22-year-old man reports difficulty seeing at night and progressive loss of peripheral vision. Fundoscopy shows bone-spicule pigmentation in the midperiphery, and ERG is markedly reduced. Which cells are primarily affected initially?",
+   "options": {
+    "A": "Rod photoreceptors",
+    "B": "Cone photoreceptors",
+    "C": "Retinal ganglion cells",
+    "D": "Bipolar cells"
+   },
+   "correct": "A",
+   "explanation": "Retinitis pigmentosa begins with rod degeneration, causing night blindness and constricted peripheral fields (tunnel vision); central vision is lost later."
+  },
+  {
+   "id": "q_e34ee719",
+   "topics": [
+    "Chemical Eye Injuries: Alkali vs Acid Burns & Irrigation"
+   ],
+   "q": "A 30-year-old man splashes drain cleaner (sodium hydroxide) into his eye. What is the most important immediate step?",
+   "options": {
+    "A": "Visual acuity testing before any treatment",
+    "B": "Neutralizing the agent with acid",
+    "C": "Copious irrigation with water or saline immediately",
+    "D": "Patching the eye and urgent referral"
+   },
+   "correct": "C",
+   "explanation": "Alkali burns penetrate deeply by liquefactive necrosis and require immediate, prolonged irrigation until pH is neutral; irrigation should not be delayed for other assessment. Neutralizing agents can cause further injury."
+  },
+  {
+   "id": "q_b01d7231",
+   "topics": [
+    "Penetrating Eye Injury: Globe Rupture & Seidel Test"
+   ],
+   "q": "A 40-year-old man hammering metal feels a sudden sharp pain in his eye. The pupil is teardrop-shaped, and fluorescein shows a stream of clear fluid diluting the dye. What is the most appropriate management?",
+   "options": {
+    "A": "Rigid eye shield and urgent surgical repair",
+    "B": "Pressure patching",
+    "C": "Topical steroids and discharge",
+    "D": "Intraocular pressure measurement by tonometry"
+   },
+   "correct": "A",
+   "explanation": "A positive Seidel test and teardrop pupil indicate an open globe; protect with a rigid shield without pressure, avoid tonometry, and arrange emergency surgery."
+  },
+  {
+   "id": "q_0bce391a",
+   "topics": [
+    "Thyroid Eye Disease: Exophthalmos, Lid Lag & Orbital Decompression"
+   ],
+   "q": "A 40-year-old smoker with Graves disease develops proptosis, lid retraction and sudden decreased visual acuity with impaired color vision and an afferent pupillary defect. What is the most appropriate next step?",
+   "options": {
+    "A": "Artificial tears only",
+    "B": "High-dose IV corticosteroids, with orbital decompression if no response",
+    "C": "Radioactive iodine as sole therapy",
+    "D": "Observation"
+   },
+   "correct": "B",
+   "explanation": "Dysthyroid optic neuropathy is sight-threatening and treated with high-dose steroids, with urgent orbital decompression if refractory."
+  },
+  {
+   "id": "q_3dc5cafe",
+   "topics": [
+    "Ocular Hypertension vs Glaucoma Suspect"
+   ],
+   "q": "A 50-year-old man has IOP of 25 mmHg bilaterally, open angles, normal optic discs and normal visual fields. What is the best diagnosis?",
+   "options": {
+    "A": "Normal-tension glaucoma",
+    "B": "Ocular hypertension",
+    "C": "Angle-closure glaucoma",
+    "D": "Primary open-angle glaucoma"
+   },
+   "correct": "B",
+   "explanation": "Elevated IOP without optic nerve damage or field loss defines ocular hypertension; these patients are monitored and treated depending on risk factors."
+  },
+  {
+   "id": "q_337b5462",
+   "topics": [
+    "Intraocular Tumors: Choroidal Melanoma & Metastases"
+   ],
+   "q": "A 58-year-old woman has photopsia and a dome-shaped pigmented subretinal mass on fundoscopy. After diagnosis of choroidal melanoma, which organ is the most common site of metastasis?",
+   "options": {
+    "A": "Brain",
+    "B": "Regional lymph nodes",
+    "C": "Liver",
+    "D": "Lung"
+   },
+   "correct": "C",
+   "explanation": "Uveal melanoma spreads hematogenously, most commonly to the liver, so staging includes liver imaging. Lymphatic spread is rare because the eye lacks lymphatic drainage."
+  }
+ ]
+}

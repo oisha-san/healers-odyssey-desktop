@@ -1,0 +1,150 @@
+{
+"specialty": "Geriatrics",
+"topics": [
+{
+"topic": "Geriatric Assessment: Functional Status, Cognition, Mood & Social Support",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Frailty: Fried Phenotype (5 Criteria) & Clinical Frailty Scale",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Falls: Timed Up-and-Go, Multifactorial Risk Assessment & Prevention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polypharmacy: Beers Criteria, STOPP/START & Deprescribing",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Delirium: Hyper vs Hypoactive, CAM & Non-Pharmacologic Management",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Alzheimer's Disease: MMSE, MoCA, Cholinesterase Inhibitors & Memantine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vascular Dementia: Prevention & BP Control",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lewy Body Dementia: Visual Hallucinations, DLB Criteria & Neuroleptic Sensitivity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Frontotemporal Dementia: Behavioral Variant & Language Variants",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mild Cognitive Impairment (MCI): Conversion Risk & Aducanumab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoporosis in Elderly: Fracture Risk & DEXA Frequency",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Sarcopenia: SARC-F Questionnaire & Resistance Training",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinary Incontinence: Types, Evaluation & Bladder Training",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benign Prostatic Hyperplasia in Older Men",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypertension in Elderly: Target BP & Orthostatic Hypotension",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Heart Failure in Elderly: Atypical Presentation & Polypharmacy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Atrial Fibrillation: CHA2DS2-VASc in Elderly & Anticoagulation Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetes in Elderly: Individualized HbA1c Targets & Hypoglycemia Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Depression in Elderly: GDS Screening & Antidepressant Selection",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dysphagia in Elderly: FOIS Scale, Thickened Fluids & Gastrostomy Decision",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pressure Ulcers: NPUAP Classification, Prevention & Wound Care",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Elder Abuse & Neglect: Recognition & Reporting",
+"have": 0,
+"need": 3
+},
+{
+"topic": "End-of-Life Care: Advance Directives, POLST & Comfort Measures",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Palliative Care vs Hospice: Eligibility, Goals & Family Communication",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nutrition in Elderly: Malnutrition (MNA) & Supplementation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Immunizations in Elderly: Influenza, Pneumococcal (PCV15/PCV20) & Shingrix",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pain Management in Elderly: WHO Ladder & Non-opioid Preference",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Driving Safety Assessment in Older Adults",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hospital-at-Home & Transitional Care Programs",
+"have": 0,
+"need": 3
+}
+]
+}

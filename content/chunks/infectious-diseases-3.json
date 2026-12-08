@@ -1,0 +1,85 @@
+{
+"specialty": "Infectious Diseases",
+"topics": [
+{
+"topic": "Malaria: Species Differentiation, Chloroquine vs ACT & Severe Malaria",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Dengue Fever: Warning Signs & Fluid Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Typhoid Fever: Blood/Bone Marrow Culture, Rose Spots & Fluoroquinolones",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Leishmaniasis: Visceral (Kala-Azar) vs Cutaneous",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Trypanosomiasis: African (CNS Stage) vs American (Cardiac/GI)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fungal Infections: Candida, Aspergillus, Cryptococcus, Endemic Fungi",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Viral Hepatitis: Acute vs Chronic Management & Screening",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CMV Disease: Retinitis, GI & Pneumonitis in Transplant/Immunocompromised",
+"have": 0,
+"need": 3
+},
+{
+"topic": "EBV: Mononucleosis, PTLD & Splenic Rupture Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Zoonotic Infections: Brucellosis, Q Fever, Tularemia, Psittacosis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bite Wounds: Dog, Cat, Human — Pasteurella, Capnocytophaga & Rabies Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Travel Medicine: Pre-travel Vaccines, Malaria Prophylaxis & Post-travel Fever",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tropical Infections: Schistosomiasis, Filariasis, Onchocerciasis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bioterrorism Agents: Anthrax, Plague, Smallpox & Botulinum Toxin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Infection in Immunocompromised: Solid Organ Transplant, Hematologic Malignancy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antimicrobial Stewardship: PK/PD Targets, TDM & Combination Therapy",
+"have": 0,
+"need": 3
+}
+]
+}

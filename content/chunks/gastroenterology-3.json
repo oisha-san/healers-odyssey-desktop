@@ -1,0 +1,90 @@
+{
+"specialty": "Gastroenterology",
+"topics": [
+{
+"topic": "Chronic Hepatitis B: Phases, HBeAg & Antiviral Therapy Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Chronic Hepatitis C: Genotypes, Fibrosis Staging & DAA Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alcoholic Liver Disease: Steatosis, Hepatitis (Maddrey Score) & Cirrhosis",
+"have": 1,
+"need": 2
+},
+{
+"topic": "NAFLD/NASH: Scoring Systems (FIB-4, NFS) & Emerging Therapies",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Autoimmune Hepatitis: Type I vs II, ANA/ASMA & Steroid Response",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Biliary Cholangitis (PBC): AMA, Itching & Ursodeoxycholic Acid",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Sclerosing Cholangitis (PSC): MRCP, Dominant Stricture & Cholangiocarcinoma",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Wilson's Disease: Kayser-Fleischer Rings & D-Penicillamine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hereditary Hemochromatosis: HFE Mutation, Ferritin & Phlebotomy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alpha-1 Antitrypsin Deficiency: PiZZ & Liver/Lung Manifestations",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cirrhosis Complications: Ascites, SBP, HRS, HE & Portal Hypertension",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hepatocellular Carcinoma: Surveillance, BCLC Staging & Locoregional Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cholangiocarcinoma: Intrahepatic, Perihilar (Klatskin) & Distal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ERCP: Indications, Technique & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "EUS: Pancreatobiliary Staging & FNA",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Colonoscopy: Quality Indicators, Polypectomy & Complications",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Paracentesis: Diagnostic & Therapeutic, Cell Count Interpretation",
+"have": 0,
+"need": 3
+}
+]
+}

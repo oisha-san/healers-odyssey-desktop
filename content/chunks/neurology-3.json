@@ -1,0 +1,95 @@
+{
+"specialty": "Neurology",
+"topics": [
+{
+"topic": "Carpal Tunnel Syndrome: Median Nerve Entrapment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bell's Palsy: LMN Facial Palsy & Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Trigeminal Neuralgia: Lancinating Pain & Carbamazepine",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Brachial Plexus Injuries: Erb's & Klumpke's Palsy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cervical & Lumbar Radiculopathy: Nerve Root Levels & MRI",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CNS Infections: Bacterial Meningitis, Viral Encephalitis, Brain Abscess",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Encephalitis: Temporal Lobe, PCR & Acyclovir",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cryptococcal Meningitis: India Ink, Cryptococcal Antigen & Amphotericin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuro-syphilis & Neuro-HIV Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CNS Tumors: Glioblastoma (Temozolomide), Meningioma, Metastases",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Spinal Cord Tumors: Intramedullary vs Extramedullary",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Syringomyelia: Cape-Like Sensory Loss & Chiari Association",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Normal Pressure Hydrocephalus: Wet, Wobbly & Wacky Triad",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Neurocutaneous Syndromes: NF1, NF2, Tuberous Sclerosis, VHL",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Narcolepsy: Cataplexy, Sleep Paralysis & Orexin Deficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "EEG Interpretation: Normal, Epileptiform & Encephalopathy Patterns",
+"have": 0,
+"need": 3
+},
+{
+"topic": "EMG/NCS: Radiculopathy vs Neuropathy vs Myopathy Pattern",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lumbar Puncture: Indications, Technique & CSF Analysis",
+"have": 2,
+"need": 1
+}
+]
+}

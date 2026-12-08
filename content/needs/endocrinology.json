@@ -1,0 +1,205 @@
+{
+"specialty": "Endocrinology",
+"topics": [
+{
+"topic": "Hypothalamic-Pituitary Axis: Hormone Loops & Feedback",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pituitary MRI: Microadenoma vs Macroadenoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Prolactinoma: Dopamine Agonists (Cabergoline) & Fertility",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Acromegaly: IGF-1, GH Suppression Test & Somatostatin Analogues",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Panhypopituitarism: Causes & Hormone Replacement Priority",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetes Insipidus: Central vs Nephrogenic, Water Deprivation Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "SIADH: Euvolemic Hyponatremia, Causes & Tolvaptan vs Fluid Restriction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Type 1 Diabetes Mellitus: Autoimmune, GAD Antibodies & Insulin Types",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Type 2 Diabetes Mellitus: Advanced Pathophysiology & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Ketoacidosis: Anion Gap Acidosis, Potassium Management & Insulin Drip",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperosmolar Hyperglycemic State: No Ketones, Profound Dehydration",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoglycemia: Insulinoma, Factitious & Reactive",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Microvascular Complications: Retinopathy, Nephropathy & Neuropathy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Macrovascular Complications: CAD, PAD & Stroke Risk",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Foot: Neuropathic vs Ischemic Ulcer, Charcot Foot",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypothyroidism: Primary (TSH↑), Secondary & Myxedema Coma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperthyroidism: Graves' Disease, Toxic Adenoma & Jod-Basedow Phenomenon",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Storm: Burch-Wartofsky Score & PTU/Beta-Blocker/Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Nodule Evaluation: ACE TI-RADS, FNA Indications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thyroid Cancer: Papillary (Most Common), Follicular, Medullary & Anaplastic",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Radioactive Iodine (RAI) Therapy: Indications & Precautions",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Primary Adrenal Insufficiency (Addison's Disease): Low Cortisol & ACTH Stimulation Test",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Secondary & Tertiary Adrenal Insufficiency",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Adrenal Crisis: Stress Dosing & IV Hydrocortisone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cushing's Syndrome: Biochemical Testing Algorithm",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Pheochromocytoma: 24-hr Urine Catecholamines, Alpha-Block Before Beta-Block",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Adrenal Incidentaloma: Evaluation Algorithm & Surgical Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MEN1 Syndrome: Parathyroid, Pituitary & Pancreas (3 P's)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MEN2A & MEN2B: RET Mutation, MTC & Pheochromocytoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Primary Hyperparathyroidism: Calcium↑, PTH↑ & Parathyroidectomy Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypoparathyroidism: Post-surgical & Pseudohypoparathyroidism",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Vitamin D Deficiency & Insufficiency: Supplementation Guidelines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteoporosis: FRAX Score, DXA & Bisphosphonate, Denosumab, Teriparatide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Paget's Disease of Bone: ALP↑, Mosaic Pattern & Bisphosphonates",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Male Hypogonadism: Primary vs Secondary, Testosterone Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polycystic Ovary Syndrome: Insulin Resistance & Metformin",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Carcinoid Tumor: 5-HIAA, Flushing & Octreotide",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuroendocrine Tumors (NETs): Grading & Somatostatin Receptor Scintigraphy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Obesity: Pathophysiology, BMI Classification & Bariatric Surgery Criteria",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Lipodystrophy: Congenital vs Acquired",
+"have": 0,
+"need": 3
+}
+]
+}

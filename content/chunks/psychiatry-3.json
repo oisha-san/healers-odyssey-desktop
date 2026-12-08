@@ -1,0 +1,95 @@
+{
+"specialty": "Psychiatry",
+"topics": [
+{
+"topic": "Restless Legs Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Alcohol Use Disorder: CAGE, AUDIT & Withdrawal (CIWA)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Opioid Use Disorder: COWS Scale, Methadone & Buprenorphine",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Stimulant Use Disorder: Cocaine, Amphetamines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Cannabis Use Disorder",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Sedative-Hypnotic Use Disorder: Benzodiazepine Withdrawal",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nicotine Dependence & Cessation Pharmacotherapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Personality Disorders: Cluster A (Paranoid, Schizoid, Schizotypal)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Personality Disorders: Cluster B (Antisocial, Borderline, Histrionic, Narcissistic)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Personality Disorders: Cluster C (Avoidant, Dependent, OC PD)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Borderline Personality Disorder: DBT Framework",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Delirium: Hyperactive vs Hypoactive, ICU & Elderly",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dementia: Alzheimer's, Vascular, Lewy Body, Frontotemporal",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Mild Cognitive Impairment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intellectual Disability",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Autism Spectrum Disorder: Adult Presentation & Support",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ADHD in Adults: Stimulant & Non-stimulant Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tourette's Disorder & Tic Disorders",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,2401 @@
+{
+ "specialty": "Internal Medicine",
+ "questions": [
+  {
+   "id": "q_981539ac",
+   "topics": [
+    "Hypertension: Classification, Diagnosis & Management"
+   ],
+   "q": "A 68-year-old man with diabetes and hypertension presents with sudden onset severe tearing chest pain radiating to the back. BP is 190/110 in the right arm and 150/90 in the left arm. CXR shows widened mediastinum. Next step?",
+   "options": {
+    "A": "ECG and troponin",
+    "B": "CT angiography of chest",
+    "C": "Echocardiogram",
+    "D": "Urgent coronary angiography"
+   },
+   "correct": "B",
+   "explanation": "Aortic dissection: tearing pain + pulse/BP differential between arms + widened mediastinum. CT angiography is the investigation of choice. Type A (ascending) needs emergency surgery; Type B may be managed medically. Do NOT give thrombolytics (they can be fatal).",
+   "autoTagged": true
+  },
+  {
+   "id": "q_977c9af5",
+   "topics": [],
+   "q": "A 52-year-old woman presents with fatigue, constipation, weight gain, cold intolerance, and bradycardia. TSH is 45 mIU/L. What is the most appropriate next investigation before starting treatment?",
+   "options": {
+    "A": "T4 level",
+    "B": "Anti-TPO antibodies",
+    "C": "Thyroid ultrasound",
+    "D": "Radioactive iodine uptake"
+   },
+   "correct": "A",
+   "explanation": "TSH alone confirms hypothyroidism but measuring free T4 quantifies severity. Anti-TPO confirms Hashimoto's aetiology but doesn't change initial management. Free T4 guides levothyroxine dosing."
+  },
+  {
+   "id": "q_d4322b12",
+   "topics": [],
+   "q": "A 44-year-old alcoholic presents with haematemesis. Endoscopy shows non-bleeding oesophageal varices and active bleeding from a gastric ulcer. Initial management priority?",
+   "options": {
+    "A": "Transfuse to Hb >10 g/dL",
+    "B": "IV proton pump inhibitor, restrict transfusion to Hb <7 g/dL",
+    "C": "Emergency portosystemic shunt",
+    "D": "Propranolol for variceal prophylaxis"
+   },
+   "correct": "B",
+   "explanation": "For acute upper GI bleeding: PPI infusion + restrictive transfusion strategy (target Hb 7-8 g/dL) reduces mortality compared to liberal transfusion. Over-transfusion raises portal pressure and worsens variceal bleeding. Terlipressin/octreotide for varices."
+  },
+  {
+   "id": "q_1dfe84a0",
+   "topics": [],
+   "q": "A patient has WBC 85,000/μL with >90% blasts on smear. Flow cytometry shows CD10+, CD19+, TdT+. Which diagnosis is most likely?",
+   "options": {
+    "A": "AML M3 (APL)",
+    "B": "CML blast crisis",
+    "C": "B-cell ALL",
+    "D": "Burkitt lymphoma"
+   },
+   "correct": "C",
+   "explanation": "B-cell ALL: CD10 (CALLA), CD19, CD20, TdT (terminal deoxynucleotidyl transferase) positive. Most common leukaemia in children (peak age 3-7). t(12;21) TEL-AML1 is the most common translocation and confers good prognosis."
+  },
+  {
+   "id": "q_5ab47f5c",
+   "topics": [],
+   "q": "A 72-year-old woman with known COPD presents with worsening dyspnoea, increased sputum, and low-grade fever. ABG: pH 7.30, PaCO2 58, PaO2 52. What is the safest oxygen delivery target?",
+   "options": {
+    "A": "Titrate O2 to SpO2 94-98%",
+    "B": "High flow 100% O2",
+    "C": "Titrate O2 to SpO2 88-92%",
+    "D": "No supplemental O2"
+   },
+   "correct": "C",
+   "explanation": "In COPD acute exacerbation with hypercapnia, target SpO2 88-92%. Higher O2 can worsen hypercapnia by abolishing hypoxic drive, increasing ventilation-perfusion mismatch (Haldane effect), and suppressing hypoxic pulmonary vasoconstriction."
+  },
+  {
+   "id": "q_ff71f11c",
+   "topics": [],
+   "q": "A 60-year-old diabetic woman has 3 days of dysuria, flank pain, and fever 38.9°C. UA shows WBC casts. Blood cultures drawn. What distinguishes this from lower UTI?",
+   "options": {
+    "A": "Presence of nitrites",
+    "B": "WBC casts (renal tubular origin) confirming pyelonephritis",
+    "C": "Positive urine culture",
+    "D": "Dysuria and frequency"
+   },
+   "correct": "B",
+   "explanation": "WBC casts are formed in renal tubules — pathognomonic of upper UTI/pyelonephritis. No casts = lower UTI. Treat with fluoroquinolone or IV ceftriaxone if severe."
+  },
+  {
+   "id": "q_5953523d",
+   "topics": [
+    "Smoking Cessation: NRT, Varenicline & Counseling"
+   ],
+   "q": "A 50-year-old man has a 4 cm infrarenal AAA found incidentally. He smokes 20/day, BP well controlled. Most appropriate management?",
+   "options": {
+    "A": "Urgent surgical repair",
+    "B": "Endovascular repair within 2 weeks",
+    "C": "USS surveillance every 6-12 months, smoking cessation, statin",
+    "D": "CT angiography for planning"
+   },
+   "correct": "C",
+   "explanation": "AAA <5.5 cm: surveillance + risk factor modification. Repair threshold: ≥5.5 cm men, ≥5 cm women, growth >1 cm/year, or symptomatic. Smoking cessation is the single most important modifiable risk factor.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_07a81241",
+   "topics": [],
+   "q": "A 65-year-old man has polycythaemia (Hb 192 g/L, Hct 0.58), thrombosis (portal vein), splenomegaly, and pruritus after bathing. JAK2 V617F mutation is positive. Diagnosis and treatment?",
+   "options": {
+    "A": "Secondary polycythaemia — treat underlying cause",
+    "B": "Polycythaemia vera (PV) — venesection to target Hct <0.45, aspirin 75 mg; cytoreduction (hydroxycarbamide) for high-risk",
+    "C": "Essential thrombocythaemia",
+    "D": "Myelofibrosis"
+   },
+   "correct": "B",
+   "explanation": "PV: clonal myeloproliferative neoplasm, JAK2 V617F in 97%. WHO 2022 criteria: elevated Hb/Hct + JAK2 mutation + bone marrow features. Complications: thrombosis (stroke, MI, portal/splenic vein), haemorrhage, aquagenic pruritus (histamine from mast cells). Treatment: venesection (target Hct <0.45), low-dose aspirin (all patients), hydroxycarbamide (cytoreduction for high-risk: age >60, prior thrombosis). Ruxolitinib (JAK1/2 inhibitor) for refractory."
+  },
+  {
+   "id": "q_85f62cb3",
+   "topics": [],
+   "q": "A 50-year-old woman has painless haematuria. Urine cytology shows malignant cells. Cystoscopy is negative. CT urogram shows a filling defect in the left renal pelvis. Diagnosis?",
+   "options": {
+    "A": "Renal cell carcinoma",
+    "B": "Upper tract urothelial carcinoma (UTUC) — transitional cell carcinoma of the renal pelvis",
+    "C": "Wilms' tumour",
+    "D": "Polycystic kidney disease"
+   },
+   "correct": "B",
+   "explanation": "UTUC: TCC of the renal pelvis/ureter. Associated with Lynch syndrome, aristolochic acid (Balkan nephropathy), cyclophosphamide, phenacetin. Treatment: radical nephroureterectomy with bladder cuff (gold standard) + surveillance cystoscopy (bladder recurrence ~40%). UTUC is multifocal in 10-20%. If contralateral kidney absent/poor function: endoscopic management considered."
+  },
+  {
+   "id": "q_c02b0509",
+   "topics": [],
+   "q": "A 60-year-old woman has fatigue, weight gain, constipation, bradycardia (HR 48), and delayed ankle reflexes. Her TSH is 62 mIU/L, fT4 is undetectable. She also has type 1 diabetes and vitiligo. Likely associated condition?",
+   "options": {
+    "A": "This is isolated primary hypothyroidism only",
+    "B": "Autoimmune polyglandular syndrome type 2 (APS-2 / Schmidt syndrome) — Hashimoto's thyroiditis + type 1 diabetes + adrenal insufficiency (Addison's) or other autoimmune conditions; screen for adrenal insufficiency (morning cortisol/ACTH stimulation test) as it may be masked by hypothyroidism treatment",
+    "C": "Hashimoto's only",
+    "D": "Drug-induced hypothyroidism"
+   },
+   "correct": "B",
+   "explanation": "APS-2 (Schmidt syndrome): combination of Addison's disease + autoimmune thyroid disease (Hashimoto's or Graves') ± type 1 diabetes. Starting levothyroxine in a patient with undiagnosed Addison's → may precipitate adrenal crisis (thyroid hormone increases cortisol clearance). Always screen for adrenal insufficiency before starting levothyroxine replacement."
+  },
+  {
+   "id": "q_12149d65",
+   "topics": [],
+   "q": "A 45-year-old man with known haemochromatosis (HFE C282Y homozygous) has ferritin 1,200 μg/L, TSAT 82%, and a liver biopsy showing Grade 3 siderosis (hepatic iron index >1.9). What is the target of venesection therapy?",
+   "options": {
+    "A": "Stop at any time — there is no specific target",
+    "B": "Venesection (phlebotomy) target: serum ferritin <50 μg/L and TSAT <30-35% — achieve depletion phase (weekly 450-500 mL venesections), then maintenance phase (3-4 venesections/year); prevents and can reverse early fibrosis and cirrhosis",
+    "C": "Target ferritin <500 μg/L is sufficient",
+    "D": "Only treat if symptoms are present"
+   },
+   "correct": "B",
+   "explanation": "Hereditary haemochromatosis: weekly therapeutic venesection (400-500 mL, removing ~200-250 mg iron/session) until ferritin <50 μg/L. Then maintenance: 3-4×/year. Benefits: reduces liver fibrosis (may partially reverse if pre-cirrhotic), reduces cardiomyopathy, reduces hepatocellular carcinoma risk (though risk remains elevated if cirrhosis established). Does not reverse hypogonadism or diabetes. Screen first-degree relatives."
+  },
+  {
+   "id": "q_8a58d325",
+   "topics": [],
+   "q": "A 30-year-old man has haematuria, haemoptysis, and progressive renal failure. Chest CT shows bilateral pulmonary haemorrhage. Serum anti-GBM antibodies are strongly positive. Renal biopsy shows linear IgG deposits along the GBM and 100% crescents. Diagnosis?",
+   "options": {
+    "A": "ANCA-associated vasculitis — pauci-immune",
+    "B": "Goodpasture's syndrome (anti-GBM disease) — linear IgG on immunofluorescence, anti-GBM antibody positive; rapidly progressive GN + pulmonary haemorrhage; treat with plasma exchange daily × 14 days + methylprednisolone + cyclophosphamide",
+    "C": "IgA nephropathy",
+    "D": "SLE nephritis — granular IgG pattern"
+   },
+   "correct": "B",
+   "explanation": "Goodpasture's syndrome: autoantibodies to the alpha-3 chain of type IV collagen in the GBM and alveolar basement membrane. Diagnostic: linear IgG on IF (vs granular in immune complex disease, pauci-immune in ANCA vasculitis). Pulmonary haemorrhage triggered by smoking, infection, fluid overload. Emergency plasma exchange (removes circulating anti-GBM antibodies) + pulse methylprednisolone + cyclophosphamide. Outcome: if dialysis-dependent at presentation, renal recovery unlikely."
+  },
+  {
+   "id": "q_1cabd837",
+   "topics": [
+    "Hypertension: Classification, Diagnosis & Management"
+   ],
+   "q": "A 55-year-old woman has episodic flushing, palpitations, and hypertension (BP 210/125 during attacks). 24-hour urine metanephrines are elevated (3× upper limit). MRI adrenals is normal. MIBG scan shows uptake in the left para-aortic region. Diagnosis?",
+   "options": {
+    "A": "Essential hypertension — increase antihypertensive",
+    "B": "Paraganglioma (extra-adrenal phaeochromocytoma) — MIBG (metaiodobenzylguanidine) scintigraphy positive; para-aortic location; screen for SDHB/SDHC/SDHD mutations (paragangliomas have higher SDH mutation prevalence than adrenal phaeochromocytomas); surgical resection after alpha-blockade",
+    "C": "Carcinoid syndrome — 5-HIAA measurement",
+    "D": "Renal artery stenosis"
+   },
+   "correct": "B",
+   "explanation": "Paraganglioma (extra-adrenal): phaeochromocytoma outside the adrenal gland. Common sites: organ of Zuckerkandl (para-aortic, near IMA origin), sympathetic chain, urinary bladder. MIBG scan: identifies functional paragangliomas (and metastases if malignant). SDH gene mutations: SDHB (highest malignancy risk), SDHC, SDHD. All paragangliomas require genetic testing. Management: alpha-blockade → surgery.",
+   "autoTagged": true
+  },
+  {
+   "id": "q_bb282056",
+   "topics": [],
+   "q": "A 70-year-old man has progressive confusion and asterixis. Blood tests show urea 42 mmol/L, creatinine 680 μmol/L, pH 7.18, bicarbonate 11, potassium 6.8. He is anuric. He has no prior renal disease. USS shows bilateral hydronephrosis. Diagnosis?",
+   "options": {
+    "A": "Chronic kidney disease — start dialysis",
+    "B": "Obstructive uropathy causing acute bilateral hydronephrosis and post-renal AKI — emergency ureteric decompression (bilateral JJ stents or nephrostomies) + catheterisation (if bladder outflow obstruction component); treat underlying cause (prostate, pelvic malignancy, retroperitoneal fibrosis)",
+    "C": "Pre-renal AKI — IV fluids",
+    "D": "Intrinsic renal disease — renal biopsy"
+   },
+   "correct": "B",
+   "explanation": "Post-renal AKI from bilateral obstruction: emergency decompression is paramount — even 2-3 hours delay worsens recovery. Bilateral hydronephrosis on USS + anuric AKI = obstructive uropathy until proven otherwise. Emergency: bilateral JJ ureteric stents (if ureteric obstruction) or nephrostomies (if stenting not possible) + catheter if bladder neck obstruction. Post-obstructive diuresis: may require large-volume IV fluid replacement (excess urea and sodium excretion after relief)."
+  },
+  {
+   "id": "q_08928211",
+   "topics": [
+    "Hypertension: Classification, Diagnosis & Management"
+   ],
+   "q": "A 55-year-old Black man with no other medical conditions has BP of 156/98 mmHg on three separate visits, confirmed by home readings. eGFR is normal and urine albumin is negative. Which is the most appropriate initial antihypertensive agent?",
+   "options": {
+    "A": "Lisinopril",
+    "B": "Atenolol",
+    "C": "Chlorthalidone",
+    "D": "Doxazosin"
+   },
+   "correct": "C",
+   "explanation": "A thiazide-type diuretic (or a calcium channel blocker) is preferred initial therapy in Black patients without CKD or diabetes. ACE inhibitors are less effective as monotherapy in this group, and beta-blockers and alpha-blockers are not first-line."
+  },
+  {
+   "id": "q_314c1240",
+   "topics": [
+    "Type 2 Diabetes Mellitus: Diagnosis & Initial Management"
+   ],
+   "q": "A 46-year-old obese woman is asymptomatic. Fasting plasma glucose is 112 mg/dL and HbA1c is 6.0%, with a similar result on repeat testing. What is the most likely diagnosis?",
+   "options": {
+    "A": "MODY",
+    "B": "Type 2 diabetes mellitus",
+    "C": "Prediabetes",
+    "D": "Normal glucose metabolism"
+   },
+   "correct": "C",
+   "explanation": "Fasting glucose 100-125 mg/dL and HbA1c 5.7-6.4% define prediabetes. Diabetes requires fasting glucose >=126 mg/dL or HbA1c >=6.5% (confirmed)."
+  },
+  {
+   "id": "q_18df6210",
+   "topics": [
+    "Type 2 Diabetes Mellitus: Diagnosis & Initial Management"
+   ],
+   "q": "A 52-year-old man with BMI 33 is newly diagnosed with type 2 diabetes. HbA1c is 8.2%, eGFR is 95 mL/min, and he has no cardiovascular disease or heart failure. Along with lifestyle modification, which drug is the most appropriate initial therapy?",
+   "options": {
+    "A": "Pioglitazone",
+    "B": "Metformin",
+    "C": "Insulin glargine",
+    "D": "Glipizide"
+   },
+   "correct": "B",
+   "explanation": "Metformin is first-line for type 2 diabetes in patients with normal renal function and no compelling indication for another agent. Sulfonylureas cause hypoglycemia and weight gain, and insulin is not needed at this HbA1c without catabolic symptoms."
+  },
+  {
+   "id": "q_063a72dd",
+   "topics": [
+    "Type 2 Diabetes Mellitus: Diagnosis & Initial Management"
+   ],
+   "q": "A 63-year-old man with type 2 diabetes and HFrEF (EF 30%) is taking metformin with HbA1c of 7.9%. Which agent should be added?",
+   "options": {
+    "A": "Glipizide",
+    "B": "Empagliflozin",
+    "C": "Saxagliptin",
+    "D": "Pioglitazone"
+   },
+   "correct": "B",
+   "explanation": "SGLT2 inhibitors lower HbA1c and reduce heart failure hospitalizations and mortality. Thiazolidinediones cause fluid retention and worsen HF, and saxagliptin is associated with increased HF hospitalization."
+  },
+  {
+   "id": "q_ed9031ac",
+   "topics": [
+    "Hyperlipidemia & Dyslipidemia Management"
+   ],
+   "q": "A 56-year-old man had an acute myocardial infarction 3 months ago and takes only aspirin. LDL-C is 160 mg/dL. Which is the most appropriate lipid-lowering therapy?",
+   "options": {
+    "A": "Niacin",
+    "B": "Fenofibrate",
+    "C": "Ezetimibe alone",
+    "D": "Atorvastatin 80 mg"
+   },
+   "correct": "D",
+   "explanation": "High-intensity statin therapy is first-line for clinical ASCVD and reduces mortality. Ezetimibe, fibrates and niacin lack this benefit as initial therapy."
+  },
+  {
+   "id": "q_8d54748f",
+   "topics": [
+    "Hyperlipidemia & Dyslipidemia Management"
+   ],
+   "q": "A 60-year-old man with prior MI has an LDL-C of 90 mg/dL despite maximally tolerated atorvastatin. Ezetimibe is added. What is its mechanism of action?",
+   "options": {
+    "A": "Inhibition of NPC1L1-mediated intestinal cholesterol absorption",
+    "B": "Inhibition of HMG-CoA reductase",
+    "C": "Activation of PPAR-alpha",
+    "D": "Binding of bile acids in the intestine"
+   },
+   "correct": "A",
+   "explanation": "Ezetimibe blocks the NPC1L1 transporter at the intestinal brush border, decreasing cholesterol absorption. HMG-CoA reductase inhibition is the statin mechanism and bile acid binding is that of resins."
+  },
+  {
+   "id": "q_72723d07",
+   "topics": [
+    "Hyperlipidemia & Dyslipidemia Management"
+   ],
+   "q": "A 38-year-old man with poorly controlled diabetes has eruptive xanthomas, lipemia retinalis and triglycerides of 1,350 mg/dL. He has not had abdominal pain. Which complication is he at greatest risk of?",
+   "options": {
+    "A": "Cholelithiasis",
+    "B": "Hepatic cirrhosis",
+    "C": "Aortic stenosis",
+    "D": "Acute pancreatitis"
+   },
+   "correct": "D",
+   "explanation": "Severe hypertriglyceridemia (typically >1,000 mg/dL) is a well-established cause of acute pancreatitis. Cholelithiasis is not the main risk, and cirrhosis and aortic stenosis are unrelated."
+  },
+  {
+   "id": "q_972b8669",
+   "topics": [
+    "Coronary Artery Disease: Risk Factors & Pathophysiology"
+   ],
+   "q": "Which is the earliest event in the pathogenesis of atherosclerosis?",
+   "options": {
+    "A": "Plaque calcification",
+    "B": "Endothelial injury and dysfunction",
+    "C": "Fibrous cap formation",
+    "D": "Plaque rupture with thrombosis"
+   },
+   "correct": "B",
+   "explanation": "Endothelial dysfunction permits LDL entry and oxidation in the intima, initiating inflammation and foam cell formation. Fibrous cap formation, calcification and rupture are later events."
+  },
+  {
+   "id": "q_fa632a7d",
+   "topics": [
+    "Coronary Artery Disease: Risk Factors & Pathophysiology"
+   ],
+   "q": "At angiography of a patient with stable coronary artery disease, which vessel segment is the most common site of atherosclerotic stenosis?",
+   "options": {
+    "A": "Posterior descending artery",
+    "B": "Distal right coronary artery",
+    "C": "Proximal left anterior descending artery",
+    "D": "Left circumflex marginal branch"
+   },
+   "correct": "C",
+   "explanation": "Atherosclerosis most often affects the proximal LAD, followed by the RCA and then the LCx. The other listed segments are less common sites."
+  },
+  {
+   "id": "q_307b2c50",
+   "topics": [
+    "Coronary Artery Disease: Risk Factors & Pathophysiology"
+   ],
+   "q": "Which plaque feature most increases the risk of rupture and acute coronary thrombosis?",
+   "options": {
+    "A": "Extensive dense calcification",
+    "B": "Complete luminal obstruction by fibrous tissue",
+    "C": "Thick fibrous cap with small lipid core",
+    "D": "Thin fibrous cap over a large lipid core"
+   },
+   "correct": "D",
+   "explanation": "Vulnerable plaques have a thin fibrous cap, a large lipid-rich necrotic core and heavy inflammation. Stable, calcified or fibrotic plaques rupture less often."
+  },
+  {
+   "id": "q_15ee928c",
+   "topics": [
+    "Stable Angina: Diagnosis & Medical Management"
+   ],
+   "q": "A 62-year-old man has substernal pressure on climbing stairs that resolves within 5 minutes of rest. Resting ECG is normal and he can walk on a treadmill. What is the most appropriate next test?",
+   "options": {
+    "A": "Exercise treadmill ECG",
+    "B": "CT pulmonary angiography",
+    "C": "Dobutamine stress echocardiography",
+    "D": "Urgent coronary angiography"
+   },
+   "correct": "A",
+   "explanation": "Exercise ECG stress testing is the initial test for patients with an intermediate pretest probability, a normal baseline ECG and the ability to exercise. Pharmacologic stress is reserved for those unable to exercise."
+  },
+  {
+   "id": "q_3ad3c7ae",
+   "topics": [
+    "Stable Angina: Diagnosis & Medical Management"
+   ],
+   "q": "A 64-year-old man with stable angina has a prior MI and EF of 40%. Heart rate is 88/min and BP is 130/80 mmHg. Which is the most appropriate initial antianginal agent?",
+   "options": {
+    "A": "Nifedipine",
+    "B": "Isosorbide mononitrate",
+    "C": "Metoprolol succinate",
+    "D": "Ranolazine"
+   },
+   "correct": "C",
+   "explanation": "Beta-blockers are first-line for angina with prior MI or reduced EF, reducing symptoms and improving outcomes. Short-acting dihydropyridines can cause reflex tachycardia, and nitrates and ranolazine are add-ons."
+  },
+  {
+   "id": "q_4bf6de42",
+   "topics": [
+    "Stable Angina: Diagnosis & Medical Management"
+   ],
+   "q": "A 60-year-old man with stable angina takes isosorbide mononitrate. He asks about using sildenafil for erectile dysfunction. What is the main risk of combining them?",
+   "options": {
+    "A": "QT prolongation",
+    "B": "Bronchospasm",
+    "C": "Hyperkalemia",
+    "D": "Severe hypotension"
+   },
+   "correct": "D",
+   "explanation": "Nitrates and PDE-5 inhibitors both increase cGMP, causing profound vasodilation and life-threatening hypotension. The combination is contraindicated."
+  },
+  {
+   "id": "q_7e2ac4f8",
+   "topics": [
+    "Heart Failure: Basic CHF Diagnosis & Classification"
+   ],
+   "q": "A 68-year-old man has dyspnea, orthopnea, bibasilar crackles, an S3, elevated JVP and leg edema. BNP is markedly elevated. Which test best determines the type of heart failure?",
+   "options": {
+    "A": "V/Q scan",
+    "B": "Coronary angiography",
+    "C": "Chest CT",
+    "D": "Transthoracic echocardiography"
+   },
+   "correct": "D",
+   "explanation": "Echocardiography measures LVEF and distinguishes HFrEF from HFpEF and shows valvular and structural causes. BNP supports the diagnosis but cannot classify it."
+  },
+  {
+   "id": "q_d740344d",
+   "topics": [
+    "Heart Failure: Basic CHF Diagnosis & Classification"
+   ],
+   "q": "A 70-year-old woman with known heart failure is comfortable at rest but gets short of breath walking 50 meters on level ground. What is her NYHA functional class?",
+   "options": {
+    "A": "Class II",
+    "B": "Class III",
+    "C": "Class I",
+    "D": "Class IV"
+   },
+   "correct": "B",
+   "explanation": "NYHA III means comfort at rest with marked limitation, as symptoms occur with less-than-ordinary activity. Class II has slight limitation and class IV has symptoms at rest."
+  },
+  {
+   "id": "q_b6c1cf5a",
+   "topics": [
+    "Heart Failure: Basic CHF Diagnosis & Classification"
+   ],
+   "q": "A 58-year-old man had an anterior MI 6 months ago. He has no symptoms, but echocardiography shows an EF of 30%. What is his ACC/AHA heart failure stage?",
+   "options": {
+    "A": "Stage B",
+    "B": "Stage A",
+    "C": "Stage D",
+    "D": "Stage C"
+   },
+   "correct": "A",
+   "explanation": "Stage B is structural heart disease (such as reduced EF or prior MI) without current or past symptoms. Stage A is risk factors only, and stage C requires symptoms."
+  },
+  {
+   "id": "q_8848d951",
+   "topics": [
+    "COPD: Diagnosis, Staging & Exacerbation Management"
+   ],
+   "q": "A 64-year-old man with a 40-pack-year history has chronic productive cough and exertional dyspnea. Which finding confirms COPD?",
+   "options": {
+    "A": "A 15% rise in FEV1 after bronchodilator",
+    "B": "Flattened diaphragms on chest radiograph",
+    "C": "Decreased FVC with normal FEV1/FVC",
+    "D": "Post-bronchodilator FEV1/FVC of 0.62"
+   },
+   "correct": "D",
+   "explanation": "COPD requires persistent airflow obstruction, defined as post-bronchodilator FEV1/FVC below 0.70. Radiographic changes are supportive but not diagnostic."
+  },
+  {
+   "id": "q_0763cf79",
+   "topics": [
+    "COPD: Diagnosis, Staging & Exacerbation Management"
+   ],
+   "q": "A 70-year-old man with COPD is admitted with an exacerbation, with wheeze, purulent sputum and SpO2 of 84% on room air. Oxygen is started. What is the appropriate target oxygen saturation?",
+   "options": {
+    "A": "98-100%",
+    "B": "80-84%",
+    "C": "88-92%",
+    "D": "93-95%"
+   },
+   "correct": "C",
+   "explanation": "In COPD exacerbation, controlled oxygen to an SpO2 of 88-92% avoids hypoxemia while limiting CO2 retention. Higher targets risk hypercapnia."
+  },
+  {
+   "id": "q_3ce345fd",
+   "topics": [
+    "COPD: Diagnosis, Staging & Exacerbation Management"
+   ],
+   "q": "A 68-year-old man with severe COPD has PaO2 of 52 mmHg at rest on room air, with peripheral edema and cor pulmonale. Which intervention prolongs his survival?",
+   "options": {
+    "A": "Inhaled corticosteroid",
+    "B": "Long-term oxygen therapy for more than 15 hours daily",
+    "C": "Long-acting beta agonist",
+    "D": "Oral theophylline"
+   },
+   "correct": "B",
+   "explanation": "Long-term oxygen improves survival in COPD with resting PaO2 <=55 mmHg or cor pulmonale. Inhaled therapies reduce symptoms and exacerbations but not mortality in this setting."
+  },
+  {
+   "id": "q_914acf24",
+   "topics": [
+    "Asthma: Diagnosis, Severity Classification & Management"
+   ],
+   "q": "A 20-year-old woman has episodic wheeze and nocturnal cough triggered by cold air and exercise. Office spirometry is normal. Which test best supports the diagnosis?",
+   "options": {
+    "A": "High-resolution chest CT",
+    "B": "DLCO",
+    "C": "Alpha-1 antitrypsin level",
+    "D": "Methacholine challenge test"
+   },
+   "correct": "D",
+   "explanation": "When spirometry is normal, bronchial hyperresponsiveness on methacholine challenge supports asthma, and it has high negative predictive value. The others do not test for it."
+  },
+  {
+   "id": "q_0212faab",
+   "topics": [
+    "Asthma: Diagnosis, Severity Classification & Management"
+   ],
+   "q": "A 25-year-old man has cough and wheeze 4 days per week and nighttime awakenings 3 times per month. He uses albuterol 4 days per week with no limitation of activity. How is his asthma classified?",
+   "options": {
+    "A": "Intermittent",
+    "B": "Moderate persistent",
+    "C": "Severe persistent",
+    "D": "Mild persistent"
+   },
+   "correct": "D",
+   "explanation": "Symptoms more than 2 days per week but not daily, with 3-4 nighttime awakenings per month, define mild persistent asthma. Intermittent requires 2 or fewer days and nights."
+  },
+  {
+   "id": "q_cadd1c69",
+   "topics": [
+    "Asthma: Diagnosis, Severity Classification & Management"
+   ],
+   "q": "A 30-year-old woman with asthma presents with severe wheezing and dyspnea, speaking in short phrases. Which is the most appropriate first-line treatment?",
+   "options": {
+    "A": "IV magnesium sulfate",
+    "B": "Inhaled albuterol",
+    "C": "Subcutaneous epinephrine",
+    "D": "IV aminophylline"
+   },
+   "correct": "B",
+   "explanation": "Repeated inhaled short-acting beta agonists are the first-line treatment, with systemic corticosteroids added early. Magnesium is for refractory cases, and theophylline is not recommended."
+  },
+  {
+   "id": "q_46b03b71",
+   "topics": [
+    "Community-Acquired Pneumonia: Diagnosis & Treatment"
+   ],
+   "q": "A healthy 30-year-old man with no comorbidities and no recent antibiotic use has fever, productive cough and lobar consolidation. He is stable and treated as an outpatient. Which is the most appropriate therapy?",
+   "options": {
+    "A": "Vancomycin plus piperacillin-tazobactam",
+    "B": "Amoxicillin",
+    "C": "Ceftriaxone plus azithromycin IV",
+    "D": "Levofloxacin"
+   },
+   "correct": "B",
+   "explanation": "Amoxicillin (or doxycycline) is recommended for healthy outpatients with CAP. Fluoroquinolones are reserved for those with comorbidities, and broad IV regimens are not needed."
+  },
+  {
+   "id": "q_0b76e09e",
+   "topics": [
+    "Community-Acquired Pneumonia: Diagnosis & Treatment"
+   ],
+   "q": "A 58-year-old smoker returns from a hotel stay with fever, watery diarrhea, confusion and a lobar infiltrate. Sodium is 128 mEq/L. Which test is most useful for diagnosis?",
+   "options": {
+    "A": "Urinary Legionella antigen",
+    "B": "Sputum Gram stain",
+    "C": "Cold agglutinin titer",
+    "D": "Blood culture only"
+   },
+   "correct": "A",
+   "explanation": "Hyponatremia, GI symptoms and neurologic findings suggest Legionella, best detected by urinary antigen. Gram stain shows few organisms because Legionella stains poorly."
+  },
+  {
+   "id": "q_ba43132d",
+   "topics": [
+    "Community-Acquired Pneumonia: Diagnosis & Treatment"
+   ],
+   "q": "A 66-year-old man with pneumonia has persistent fever after 4 days of antibiotics. Chest imaging shows a large pleural effusion. Thoracentesis shows pH 7.0, low glucose and elevated LDH. What is the next best step?",
+   "options": {
+    "A": "Continue antibiotics only",
+    "B": "Diuretic therapy",
+    "C": "Repeat thoracentesis in 1 week",
+    "D": "Chest tube drainage"
+   },
+   "correct": "D",
+   "explanation": "Pleural fluid pH below 7.2 indicates a complicated effusion or empyema requiring drainage with a chest tube plus antibiotics. Antibiotics alone do not clear loculated infected fluid."
+  },
+  {
+   "id": "q_ca72700f",
+   "topics": [
+    "Urinary Tract Infection: Uncomplicated & Complicated"
+   ],
+   "q": "A 24-year-old nonpregnant woman has 2 days of dysuria and frequency without fever or flank pain. Urinalysis shows pyuria and nitrites. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Ciprofloxacin for 14 days",
+    "B": "Nitrofurantoin for 5 days",
+    "C": "Amoxicillin-clavulanate for 14 days",
+    "D": "IV ceftriaxone"
+   },
+   "correct": "B",
+   "explanation": "Nitrofurantoin for 5 days is a first-line option for uncomplicated cystitis. Fluoroquinolones should be avoided because of adverse effects and resistance."
+  },
+  {
+   "id": "q_794bff99",
+   "topics": [
+    "Urinary Tract Infection: Uncomplicated & Complicated"
+   ],
+   "q": "A 26-year-old woman at 10 weeks of gestation has a routine urine culture growing more than 100,000 CFU/mL of E. coli. She has no symptoms. What is the most appropriate management?",
+   "options": {
+    "A": "Treat with cephalexin",
+    "B": "Ciprofloxacin for 3 days",
+    "C": "No treatment, repeat culture at 28 weeks",
+    "D": "No treatment or follow-up"
+   },
+   "correct": "A",
+   "explanation": "Asymptomatic bacteriuria in pregnancy should be treated because it can progress to pyelonephritis. Fluoroquinolones are avoided in pregnancy."
+  },
+  {
+   "id": "q_e62d3916",
+   "topics": [
+    "Urinary Tract Infection: Uncomplicated & Complicated"
+   ],
+   "q": "A 78-year-old woman with a chronic indwelling urinary catheter has no fever or urinary symptoms. Routine urine culture grows more than 100,000 CFU/mL of E. coli. What is the best management?",
+   "options": {
+    "A": "IV ceftriaxone",
+    "B": "Ciprofloxacin for 7 days",
+    "C": "No antibiotic treatment",
+    "D": "Daily nitrofurantoin prophylaxis"
+   },
+   "correct": "C",
+   "explanation": "Asymptomatic bacteriuria in catheterized patients should not be treated, because treatment promotes resistance without benefit. Screening is also not recommended."
+  },
+  {
+   "id": "q_468a59e3",
+   "topics": [
+    "Pyelonephritis: Diagnosis & Treatment"
+   ],
+   "q": "A 25-year-old woman has fever, flank pain, vomiting and costovertebral angle tenderness. Which urinalysis finding most strongly indicates upper tract involvement?",
+   "options": {
+    "A": "White blood cell casts",
+    "B": "Nitrite positivity",
+    "C": "Hematuria",
+    "D": "Leukocyte esterase"
+   },
+   "correct": "A",
+   "explanation": "WBC casts form in renal tubules and indicate pyelonephritis. Nitrites, pyuria and hematuria can occur with cystitis."
+  },
+  {
+   "id": "q_f95646e3",
+   "topics": [
+    "Pyelonephritis: Diagnosis & Treatment"
+   ],
+   "q": "A 28-year-old woman at 24 weeks of gestation has fever, flank pain and costovertebral angle tenderness. Which is the most appropriate management?",
+   "options": {
+    "A": "Single-dose fosfomycin",
+    "B": "Oral ciprofloxacin as outpatient",
+    "C": "Hospitalization with IV ceftriaxone",
+    "D": "Oral nitrofurantoin for 7 days"
+   },
+   "correct": "C",
+   "explanation": "Pyelonephritis in pregnancy requires hospitalization and IV antibiotics such as ceftriaxone, because of the risk of sepsis and preterm labor. Nitrofurantoin and fosfomycin do not reach renal tissue adequately."
+  },
+  {
+   "id": "q_5dda8c10",
+   "topics": [
+    "Pyelonephritis: Diagnosis & Treatment"
+   ],
+   "q": "A 55-year-old woman with poorly controlled diabetes has severe pyelonephritis with sepsis. CT shows gas within the renal parenchyma. What is the most likely diagnosis?",
+   "options": {
+    "A": "Perinephric abscess",
+    "B": "Xanthogranulomatous pyelonephritis",
+    "C": "Renal papillary necrosis",
+    "D": "Emphysematous pyelonephritis"
+   },
+   "correct": "D",
+   "explanation": "Gas in the renal parenchyma in a diabetic patient indicates emphysematous pyelonephritis, usually from E. coli. Xanthogranulomatous disease involves staghorn calculi and a destroyed kidney."
+  },
+  {
+   "id": "q_414ec77b",
+   "topics": [
+    "Iron Deficiency Anemia: Diagnosis & Treatment"
+   ],
+   "q": "A 32-year-old woman with heavy menses has fatigue, Hb of 8.9 g/dL and MCV of 70 fL. Which iron study pattern is expected?",
+   "options": {
+    "A": "Low ferritin, low TIBC, high serum iron",
+    "B": "High ferritin, low TIBC, low serum iron",
+    "C": "Low ferritin, high TIBC, low serum iron",
+    "D": "High ferritin, normal TIBC, high serum iron"
+   },
+   "correct": "C",
+   "explanation": "Iron deficiency causes low ferritin, low serum iron, and compensatory high TIBC. High ferritin with low TIBC suggests anemia of chronic disease."
+  },
+  {
+   "id": "q_672d5f8a",
+   "topics": [
+    "Iron Deficiency Anemia: Diagnosis & Treatment"
+   ],
+   "q": "A 62-year-old man has iron deficiency anemia with Hb of 9 g/dL and ferritin of 8 ng/mL. He has no overt bleeding. What is the most appropriate next step?",
+   "options": {
+    "A": "Bone marrow biopsy",
+    "B": "Hemoglobin electrophoresis",
+    "C": "Upper and lower GI endoscopic evaluation",
+    "D": "Repeat CBC in 6 months"
+   },
+   "correct": "C",
+   "explanation": "In adult men and postmenopausal women, iron deficiency requires evaluation for GI blood loss, including colorectal cancer, with endoscopy and colonoscopy. Replacing iron alone misses the underlying cause."
+  },
+  {
+   "id": "q_cdf76313",
+   "topics": [
+    "Iron Deficiency Anemia: Diagnosis & Treatment"
+   ],
+   "q": "A 60-year-old woman with rheumatoid arthritis has a microcytic anemia with ferritin of 350 ng/mL and low TIBC. What is the underlying mechanism?",
+   "options": {
+    "A": "Reduced dietary iron intake",
+    "B": "Chronic gastrointestinal blood loss",
+    "C": "Increased hepcidin blocking iron release",
+    "D": "Impaired heme synthesis from lead"
+   },
+   "correct": "C",
+   "explanation": "Inflammation raises hepcidin, which traps iron in macrophages and limits absorption, producing anemia of chronic disease. Iron deficiency would show low ferritin and high TIBC."
+  },
+  {
+   "id": "q_39669bd8",
+   "topics": [
+    "Vitamin B12 & Folate Deficiency Anemia"
+   ],
+   "q": "A 65-year-old woman has macrocytic anemia, hypersegmented neutrophils, paresthesias and loss of vibration sense. What is the most likely underlying mechanism?",
+   "options": {
+    "A": "Defective iron absorption",
+    "B": "Dietary folate deficiency",
+    "C": "Autoantibodies against intrinsic factor",
+    "D": "Bone marrow aplasia"
+   },
+   "correct": "C",
+   "explanation": "Pernicious anemia results from autoimmune destruction of parietal cells and intrinsic factor, impairing B12 absorption. Folate deficiency does not cause neurologic findings."
+  },
+  {
+   "id": "q_3b85bd27",
+   "topics": [
+    "Vitamin B12 & Folate Deficiency Anemia"
+   ],
+   "q": "A 50-year-old man with alcohol use disorder has macrocytic anemia and a poor diet, without neurologic findings. Which laboratory pattern is expected in folate deficiency?",
+   "options": {
+    "A": "Elevated MMA and elevated homocysteine",
+    "B": "Normal MMA and elevated homocysteine",
+    "C": "Elevated MMA and normal homocysteine",
+    "D": "Normal MMA and normal homocysteine"
+   },
+   "correct": "B",
+   "explanation": "Folate deficiency raises homocysteine but not MMA, whereas B12 deficiency raises both. Normal MMA with elevated homocysteine therefore points to folate."
+  },
+  {
+   "id": "q_b4354289",
+   "topics": [
+    "Vitamin B12 & Folate Deficiency Anemia"
+   ],
+   "q": "A 70-year-old man has B12 deficiency with macrocytic anemia, glossitis and numbness of the feet with impaired proprioception. Which is the most appropriate treatment?",
+   "options": {
+    "A": "Oral folic acid alone",
+    "B": "Oral ferrous sulfate",
+    "C": "Erythropoietin",
+    "D": "Parenteral cyanocobalamin"
+   },
+   "correct": "D",
+   "explanation": "Parenteral cyanocobalamin treats B12 deficiency and prevents neurologic progression. Folic acid alone can correct the anemia while neurologic damage worsens."
+  },
+  {
+   "id": "q_ae20f851",
+   "topics": [
+    "Hypothyroidism: Diagnosis & Levothyroxine Therapy"
+   ],
+   "q": "A 45-year-old woman has fatigue, cold intolerance and constipation. TSH is 18 mIU/L with low free T4. Which test best identifies the most likely cause?",
+   "options": {
+    "A": "Serum thyroglobulin",
+    "B": "Radioactive iodine uptake scan",
+    "C": "Anti-TSH receptor antibodies",
+    "D": "Anti-thyroid peroxidase antibodies"
+   },
+   "correct": "D",
+   "explanation": "Hashimoto thyroiditis is the most common cause of hypothyroidism in iodine-sufficient regions and is indicated by anti-TPO antibodies. TSH receptor antibodies are found in Graves disease."
+  },
+  {
+   "id": "q_98ca8102",
+   "topics": [
+    "Hypothyroidism: Diagnosis & Levothyroxine Therapy"
+   ],
+   "q": "A 50-year-old woman on stable levothyroxine has rising TSH after starting ferrous sulfate and calcium. What is the most likely explanation?",
+   "options": {
+    "A": "Thyroid autoimmunity worsening",
+    "B": "Reduced levothyroxine absorption",
+    "C": "Increased thyroid hormone binding globulin",
+    "D": "Increased hepatic metabolism"
+   },
+   "correct": "B",
+   "explanation": "Iron and calcium bind levothyroxine in the gut, reducing absorption. Levothyroxine should be taken on an empty stomach and separated by about 4 hours."
+  },
+  {
+   "id": "q_ab9c9200",
+   "topics": [
+    "Hypothyroidism: Diagnosis & Levothyroxine Therapy"
+   ],
+   "q": "A 78-year-old woman is brought in during winter with confusion, temperature of 34 C, bradycardia, hypotension and sodium of 120 mEq/L. TSH is markedly elevated. What is the most appropriate treatment?",
+   "options": {
+    "A": "Oral levothyroxine alone",
+    "B": "IV levothyroxine plus IV hydrocortisone",
+    "C": "Passive rewarming only",
+    "D": "Oral methimazole"
+   },
+   "correct": "B",
+   "explanation": "Myxedema coma requires IV levothyroxine, with stress-dose hydrocortisone to cover possible adrenal insufficiency. Oral absorption is unreliable in this state."
+  },
+  {
+   "id": "q_52df1f97",
+   "topics": [
+    "Hyperthyroidism: Graves' Disease & Toxic Nodular Goiter"
+   ],
+   "q": "A 30-year-old woman has weight loss, heat intolerance, diffuse goiter, exophthalmos and pretibial myxedema. What is the underlying mechanism?",
+   "options": {
+    "A": "Antibodies stimulating the TSH receptor",
+    "B": "Antibodies destroying thyroid peroxidase",
+    "C": "Pituitary TSH-secreting adenoma",
+    "D": "Autonomous thyroid nodule"
+   },
+   "correct": "A",
+   "explanation": "Graves disease is caused by TSH receptor-stimulating IgG antibodies. A toxic nodule would not produce ophthalmopathy or dermopathy."
+  },
+  {
+   "id": "q_ba490c8f",
+   "topics": [
+    "Hyperthyroidism: Graves' Disease & Toxic Nodular Goiter"
+   ],
+   "q": "A 65-year-old woman has palpitations, weight loss and a palpable thyroid nodule. TSH is suppressed and free T4 is elevated. Which radioactive iodine uptake pattern is expected?",
+   "options": {
+    "A": "Absent uptake",
+    "B": "Patchy low uptake",
+    "C": "Focal uptake in the nodule with suppression elsewhere",
+    "D": "Diffusely increased uptake"
+   },
+   "correct": "C",
+   "explanation": "A toxic adenoma shows focal uptake in the autonomous nodule while the rest of the gland is suppressed. Diffuse uptake is seen in Graves, and low uptake in thyroiditis."
+  },
+  {
+   "id": "q_49f09a9c",
+   "topics": [
+    "Hyperthyroidism: Graves' Disease & Toxic Nodular Goiter"
+   ],
+   "q": "A 27-year-old woman at 8 weeks of gestation is diagnosed with Graves disease and needs antithyroid therapy. Which is the preferred drug?",
+   "options": {
+    "A": "Total thyroidectomy",
+    "B": "Methimazole",
+    "C": "Propylthiouracil",
+    "D": "Radioactive iodine ablation"
+   },
+   "correct": "C",
+   "explanation": "PTU is preferred in the first trimester because methimazole is associated with teratogenicity. Radioactive iodine is contraindicated in pregnancy."
+  },
+  {
+   "id": "q_5bdc9e65",
+   "topics": [
+    "GERD: Diagnosis, Lifestyle Modifications & PPIs"
+   ],
+   "q": "A 40-year-old man has postprandial heartburn and regurgitation twice weekly relieved by antacids, without alarm features. What is the most appropriate next step?",
+   "options": {
+    "A": "Nissen fundoplication",
+    "B": "Lifestyle modification and an 8-week trial of daily PPI",
+    "C": "H. pylori stool antigen",
+    "D": "Upper endoscopy"
+   },
+   "correct": "B",
+   "explanation": "Typical GERD without alarm features is managed with lifestyle changes and an empiric PPI trial. Endoscopy is for alarm features or treatment failure."
+  },
+  {
+   "id": "q_66233541",
+   "topics": [
+    "GERD: Diagnosis, Lifestyle Modifications & PPIs"
+   ],
+   "q": "A 55-year-old man with long-standing GERD has had 3 months of progressive dysphagia and 5 kg weight loss. What is the next best step?",
+   "options": {
+    "A": "Trial of an H2 blocker",
+    "B": "24-hour pH monitoring",
+    "C": "Increase the PPI dose and observe",
+    "D": "Upper endoscopy"
+   },
+   "correct": "D",
+   "explanation": "Dysphagia and weight loss are alarm features requiring prompt endoscopy to exclude malignancy or stricture. Empiric therapy would delay the diagnosis."
+  },
+  {
+   "id": "q_2c160484",
+   "topics": [
+    "GERD: Diagnosis, Lifestyle Modifications & PPIs"
+   ],
+   "q": "A 58-year-old man with long-standing GERD undergoes endoscopy. Biopsy shows intestinal metaplasia with goblet cells in the distal esophagus. He is at increased risk of which malignancy?",
+   "options": {
+    "A": "Esophageal squamous cell carcinoma",
+    "B": "Gastric lymphoma",
+    "C": "Esophageal adenocarcinoma",
+    "D": "Esophageal leiomyosarcoma"
+   },
+   "correct": "C",
+   "explanation": "Barrett esophagus is intestinal metaplasia from chronic reflux and predisposes to esophageal adenocarcinoma. Squamous cell carcinoma is associated with smoking and alcohol."
+  },
+  {
+   "id": "q_5452b0c6",
+   "topics": [
+    "Peptic Ulcer Disease: H. pylori & NSAID-Induced"
+   ],
+   "q": "A 45-year-old woman with a duodenal ulcer and H. pylori infection has a severe penicillin allergy and previously took a macrolide. Which regimen is most appropriate?",
+   "options": {
+    "A": "PPI, bismuth, tetracycline and metronidazole",
+    "B": "PPI, levofloxacin and amoxicillin",
+    "C": "PPI, clarithromycin and amoxicillin",
+    "D": "PPI monotherapy for 8 weeks"
+   },
+   "correct": "A",
+   "explanation": "Bismuth quadruple therapy avoids both penicillin and macrolides and is a preferred first-line regimen. The others contain amoxicillin, or fail to eradicate H. pylori."
+  },
+  {
+   "id": "q_01618676",
+   "topics": [
+    "Peptic Ulcer Disease: H. pylori & NSAID-Induced"
+   ],
+   "q": "A 60-year-old man taking naproxen for osteoarthritis develops epigastric pain, and endoscopy shows a gastric ulcer. How do NSAIDs cause this injury?",
+   "options": {
+    "A": "Direct infection of gastric mucosa",
+    "B": "Decreased protective prostaglandins through COX-1 inhibition",
+    "C": "Increased gastrin secretion",
+    "D": "Stimulation of parietal cell histamine receptors"
+   },
+   "correct": "B",
+   "explanation": "COX-1 inhibition reduces prostaglandins, which lowers mucus and bicarbonate secretion and mucosal blood flow. Stopping the NSAID and giving a PPI is the treatment."
+  },
+  {
+   "id": "q_a9cad273",
+   "topics": [
+    "Peptic Ulcer Disease: H. pylori & NSAID-Induced"
+   ],
+   "q": "A 62-year-old man with known duodenal ulcer disease has sudden severe epigastric pain. He has a rigid abdomen and BP of 85/50 mmHg, and upright chest radiograph shows free air under the diaphragm. What is the next best step?",
+   "options": {
+    "A": "Oral PPI and observation",
+    "B": "Urgent upper endoscopy with clipping",
+    "C": "HIDA scan",
+    "D": "Fluid resuscitation and emergency surgical repair"
+   },
+   "correct": "D",
+   "explanation": "Free air with peritonitis indicates perforation, requiring resuscitation, IV antibiotics and surgical repair. Endoscopy insufflates air and does not close a perforation."
+  },
+  {
+   "id": "q_9d2abc95",
+   "topics": [
+    "Acute Gastroenteritis: Viral & Bacterial"
+   ],
+   "q": "A 28-year-old man develops abrupt vomiting, watery non-bloody diarrhea, and low-grade fever 30 hours after a cruise ship buffet. Several other passengers are ill. Stool WBCs are absent. Which pathogen is the most likely cause?",
+   "options": {
+    "A": "Rotavirus",
+    "B": "Norovirus",
+    "C": "Clostridioides difficile",
+    "D": "Shigella sonnei"
+   },
+   "correct": "B",
+   "explanation": "Norovirus is the leading cause of outbreaks of acute viral gastroenteritis in closed settings such as cruise ships. Rotavirus mainly affects unvaccinated young children, and Shigella causes inflammatory (bloody) diarrhea."
+  },
+  {
+   "id": "q_48b564c9",
+   "topics": [
+    "Acute Gastroenteritis: Viral & Bacterial"
+   ],
+   "q": "A 24-year-old woman has bloody diarrhea and severe cramping for 2 days after eating an undercooked hamburger. She is afebrile. Stool testing is positive for Shiga toxin. What is the best management?",
+   "options": {
+    "A": "Ciprofloxacin for 5 days",
+    "B": "Trimethoprim-sulfamethoxazole for 3 days",
+    "C": "Loperamide for symptom control",
+    "D": "Supportive care with fluids and avoidance of antibiotics and antimotility agents"
+   },
+   "correct": "D",
+   "explanation": "Shiga toxin-producing E. coli (O157:H7) infection is managed supportively because antibiotics and antimotility drugs may increase the risk of hemolytic uremic syndrome."
+  },
+  {
+   "id": "q_2491ec9b",
+   "topics": [
+    "Acute Gastroenteritis: Viral & Bacterial"
+   ],
+   "q": "A 35-year-old man returns from India with fever, 8 watery stools per day with some blood, and abdominal cramps. He is mildly dehydrated. After rehydration, which is the best antibiotic choice?",
+   "options": {
+    "A": "Ciprofloxacin",
+    "B": "Azithromycin",
+    "C": "Metronidazole",
+    "D": "Amoxicillin"
+   },
+   "correct": "B",
+   "explanation": "For febrile or dysenteric traveler's diarrhea, especially from South or Southeast Asia, azithromycin is preferred because Campylobacter there is widely fluoroquinolone-resistant. Metronidazole targets protozoa such as Giardia and amoeba."
+  },
+  {
+   "id": "q_f29e1ee7",
+   "topics": [
+    "Irritable Bowel Syndrome: Diagnosis & Management"
+   ],
+   "q": "A 32-year-old woman has 8 months of crampy abdominal pain relieved by defecation, with alternating constipation and loose stools. Which additional finding would most strongly argue against a diagnosis of IBS and warrant colonoscopy?",
+   "options": {
+    "A": "Iron deficiency anemia",
+    "B": "Mucus in the stool",
+    "C": "Pain that improves after a bowel movement",
+    "D": "Abdominal bloating"
+   },
+   "correct": "A",
+   "explanation": "Anemia, rectal bleeding, weight loss, nocturnal symptoms, and a family history of colorectal cancer or IBD are alarm features requiring further evaluation. Bloating, mucus, and pain relieved by defecation are compatible with IBS."
+  },
+  {
+   "id": "q_7d7311f4",
+   "topics": [
+    "Irritable Bowel Syndrome: Diagnosis & Management"
+   ],
+   "q": "A 40-year-old woman with IBS with constipation is prescribed linaclotide after failing fiber. What is its mechanism of action?",
+   "options": {
+    "A": "Non-absorbable osmotic laxative effect",
+    "B": "Mu-opioid receptor agonist in the gut",
+    "C": "5-HT3 receptor antagonist",
+    "D": "Guanylate cyclase-C agonist that increases intestinal fluid secretion"
+   },
+   "correct": "D",
+   "explanation": "Linaclotide activates guanylate cyclase-C on enterocytes, raising cGMP and chloride/bicarbonate secretion and accelerating transit, and also reduces visceral pain. 5-HT3 antagonists such as alosetron are used for IBS-D."
+  },
+  {
+   "id": "q_561da26a",
+   "topics": [
+    "Irritable Bowel Syndrome: Diagnosis & Management"
+   ],
+   "q": "A 45-year-old woman with severe, refractory IBS with diarrhea is started on alosetron. Which serious adverse effect requires counseling?",
+   "options": {
+    "A": "Pseudomembranous colitis",
+    "B": "Acute pancreatitis",
+    "C": "Ischemic colitis",
+    "D": "QT prolongation"
+   },
+   "correct": "C",
+   "explanation": "Alosetron, a 5-HT3 antagonist, carries a boxed warning for ischemic colitis and serious complications of constipation, so it is restricted to women with severe IBS-D unresponsive to other therapy."
+  },
+  {
+   "id": "q_2d1b74a2",
+   "topics": [
+    "Acute Bronchitis"
+   ],
+   "q": "A 35-year-old man has had a productive cough for 10 days after a cold. He is afebrile with normal vital signs, and lungs are clear. What is the best management?",
+   "options": {
+    "A": "Amoxicillin-clavulanate for 7 days",
+    "B": "Symptomatic care and reassurance without antibiotics",
+    "C": "Levofloxacin for 5 days",
+    "D": "Azithromycin for 5 days"
+   },
+   "correct": "B",
+   "explanation": "Acute bronchitis is usually viral and self-limited, and antibiotics do not meaningfully shorten it. Purulent sputum does not indicate bacterial infection."
+  },
+  {
+   "id": "q_7bd300e6",
+   "topics": [
+    "Acute Bronchitis"
+   ],
+   "q": "A 52-year-old man has had cough for 5 days with temperature 38.6 C, HR 112/min, RR 26/min, and right basilar crackles. What is the best next step?",
+   "options": {
+    "A": "Chest radiograph",
+    "B": "Spirometry",
+    "C": "Reassurance and dextromethorphan",
+    "D": "Albuterol inhaler"
+   },
+   "correct": "A",
+   "explanation": "Fever, tachycardia, tachypnea, or focal chest findings suggest pneumonia and warrant chest imaging rather than a diagnosis of acute bronchitis."
+  },
+  {
+   "id": "q_bf794eb4",
+   "topics": [
+    "Acute Bronchitis"
+   ],
+   "q": "A 38-year-old woman has had 2 weeks of paroxysmal cough with post-tussive vomiting and an inspiratory whoop. Her child had similar symptoms. What is the best treatment?",
+   "options": {
+    "A": "Prednisone",
+    "B": "Oseltamivir",
+    "C": "Azithromycin",
+    "D": "Amoxicillin"
+   },
+   "correct": "C",
+   "explanation": "This picture suggests pertussis, which is treated with a macrolide such as azithromycin to limit transmission; it is an important cause of prolonged cough in the differential of bronchitis. Amoxicillin is not effective."
+  },
+  {
+   "id": "q_171b77e3",
+   "topics": [
+    "Acute Sinusitis: Viral vs Bacterial"
+   ],
+   "q": "A 26-year-old woman has had 6 days of nasal congestion, purulent nasal discharge, and facial pressure. She has had a temperature of 37.8 C and symptoms are slowly improving. What is the best management?",
+   "options": {
+    "A": "CT of the sinuses",
+    "B": "Amoxicillin-clavulanate",
+    "C": "Supportive care with saline irrigation and analgesics",
+    "D": "Levofloxacin"
+   },
+   "correct": "C",
+   "explanation": "Most acute rhinosinusitis is viral and improves within 7 to 10 days. Purulent discharge alone does not indicate bacterial disease."
+  },
+  {
+   "id": "q_8735a90a",
+   "topics": [
+    "Acute Sinusitis: Viral vs Bacterial"
+   ],
+   "q": "A 30-year-old man had a cold for 5 days that began to improve, then on day 6 developed fever to 38.8 C, worsening unilateral facial pain, and purulent nasal discharge. What is the best treatment?",
+   "options": {
+    "A": "Oral prednisone alone",
+    "B": "Amoxicillin-clavulanate",
+    "C": "Intranasal oxymetazoline for 2 weeks",
+    "D": "Azithromycin"
+   },
+   "correct": "B",
+   "explanation": "Worsening after initial improvement (double sickening) indicates acute bacterial sinusitis. Amoxicillin-clavulanate is first-line; macrolides have high pneumococcal resistance."
+  },
+  {
+   "id": "q_35eaf414",
+   "topics": [
+    "Acute Sinusitis: Viral vs Bacterial"
+   ],
+   "q": "A 17-year-old boy with sinusitis develops eyelid swelling, proptosis, pain on eye movement, and ophthalmoplegia. What is the best next step?",
+   "options": {
+    "A": "Topical antihistamine drops",
+    "B": "Contrast-enhanced CT of the orbits and sinuses and IV antibiotics",
+    "C": "Oral amoxicillin and follow-up in 1 week",
+    "D": "Lumbar puncture"
+   },
+   "correct": "B",
+   "explanation": "Proptosis, ophthalmoplegia, and pain with eye movement indicate orbital (postseptal) cellulitis, a complication of ethmoid sinusitis. It requires urgent imaging and IV antibiotics."
+  },
+  {
+   "id": "q_a59b18ab",
+   "topics": [
+    "Acute Pharyngitis: Strep vs Viral"
+   ],
+   "q": "A 22-year-old man has fever, sore throat, tonsillar exudates, tender anterior cervical lymphadenopathy, and no cough. What is the best next step?",
+   "options": {
+    "A": "Rapid antigen detection test",
+    "B": "Empiric penicillin without testing",
+    "C": "Heterophile antibody test",
+    "D": "Throat CT"
+   },
+   "correct": "A",
+   "explanation": "With a high Centor score, testing for group A streptococcus with a rapid antigen test is recommended before treatment. Antibiotics should be given only to those with a positive test."
+  },
+  {
+   "id": "q_c09bfc07",
+   "topics": [
+    "Acute Pharyngitis: Strep vs Viral"
+   ],
+   "q": "An 8-year-old girl has culture-confirmed group A streptococcal pharyngitis. She had anaphylaxis to penicillin previously. Which is the best antibiotic?",
+   "options": {
+    "A": "Azithromycin",
+    "B": "Amoxicillin",
+    "C": "Cephalexin",
+    "D": "Ciprofloxacin"
+   },
+   "correct": "A",
+   "explanation": "For immediate-type penicillin hypersensitivity, avoid beta-lactams including cephalosporins; clindamycin or a macrolide such as azithromycin is appropriate. Fluoroquinolones are not recommended for GAS."
+  },
+  {
+   "id": "q_e215ed70",
+   "topics": [
+    "Acute Pharyngitis: Strep vs Viral"
+   ],
+   "q": "Antibiotic treatment of group A streptococcal pharyngitis within 9 days of onset primarily prevents which complication?",
+   "options": {
+    "A": "Poststreptococcal glomerulonephritis",
+    "B": "Acute rheumatic fever",
+    "C": "Reactive arthritis",
+    "D": "Kawasaki disease"
+   },
+   "correct": "B",
+   "explanation": "Timely antibiotics prevent acute rheumatic fever by eradicating the organism. They have not been shown to prevent poststreptococcal glomerulonephritis."
+  },
+  {
+   "id": "q_724b97cb",
+   "topics": [
+    "Influenza: Diagnosis, Treatment & Prevention"
+   ],
+   "q": "A 72-year-old woman is hospitalized with influenza confirmed by PCR, with symptoms for 4 days and hypoxemia. What is the best treatment?",
+   "options": {
+    "A": "Amoxicillin-clavulanate alone",
+    "B": "Rimantadine",
+    "C": "Oseltamivir",
+    "D": "Supportive care only because symptoms exceeded 48 hours"
+   },
+   "correct": "C",
+   "explanation": "Antiviral treatment is recommended for hospitalized or high-risk patients with influenza regardless of symptom duration. Adamantanes are not used because of widespread resistance."
+  },
+  {
+   "id": "q_a91e50c1",
+   "topics": [
+    "Influenza: Diagnosis, Treatment & Prevention"
+   ],
+   "q": "What is the mechanism of action of oseltamivir?",
+   "options": {
+    "A": "Inhibition of viral neuraminidase, preventing release of new virions",
+    "B": "Inhibition of viral hemagglutinin binding to sialic acid",
+    "C": "Inhibition of M2 ion channel uncoating",
+    "D": "Inhibition of viral RNA-dependent RNA polymerase as a nucleoside analog"
+   },
+   "correct": "A",
+   "explanation": "Oseltamivir blocks neuraminidase, which cleaves sialic acid so progeny virions can leave infected cells. M2 inhibitors (amantadine) act on uncoating."
+  },
+  {
+   "id": "q_b2d4bcaa",
+   "topics": [
+    "Influenza: Diagnosis, Treatment & Prevention"
+   ],
+   "q": "A healthy 29-year-old woman at 20 weeks of gestation asks about influenza vaccination in the fall. Which is the most appropriate?",
+   "options": {
+    "A": "Oseltamivir prophylaxis instead of vaccine",
+    "B": "Live attenuated intranasal vaccine",
+    "C": "Defer vaccination until postpartum",
+    "D": "Inactivated influenza vaccine"
+   },
+   "correct": "D",
+   "explanation": "Pregnant women are at high risk of complications and should receive the inactivated vaccine during any trimester. Live attenuated vaccine is contraindicated in pregnancy."
+  },
+  {
+   "id": "q_1b61fc2b",
+   "topics": [
+    "Common Cold: Rhinovirus & Supportive Care"
+   ],
+   "q": "A 25-year-old woman has 2 days of sneezing, clear rhinorrhea, sore throat, and low-grade fever. Which pathogen most commonly causes this illness?",
+   "options": {
+    "A": "Respiratory syncytial virus",
+    "B": "Adenovirus type 4",
+    "C": "Rhinovirus",
+    "D": "Streptococcus pyogenes"
+   },
+   "correct": "C",
+   "explanation": "Rhinovirus is the most common cause of the common cold. RSV and others are less frequent in adults."
+  },
+  {
+   "id": "q_c59d005e",
+   "topics": [
+    "Common Cold: Rhinovirus & Supportive Care"
+   ],
+   "q": "A 28-year-old otherwise healthy man has had 4 days of nasal congestion with green nasal discharge, sore throat, and mild cough. He is afebrile. What is the best management?",
+   "options": {
+    "A": "Nasal swab culture",
+    "B": "Symptomatic care without antibiotics",
+    "C": "Azithromycin",
+    "D": "Amoxicillin"
+   },
+   "correct": "B",
+   "explanation": "Discolored nasal secretions occur with ordinary viral colds because of neutrophil enzymes and do not indicate bacterial infection. Antibiotics offer no benefit."
+  },
+  {
+   "id": "q_992f2a71",
+   "topics": [
+    "Common Cold: Rhinovirus & Supportive Care"
+   ],
+   "q": "Rhinovirus attaches to respiratory epithelium primarily through which receptor?",
+   "options": {
+    "A": "Sialic acid",
+    "B": "ICAM-1",
+    "C": "CD4",
+    "D": "CD21"
+   },
+   "correct": "B",
+   "explanation": "Most rhinoviruses (major group) use ICAM-1. CD21 is the EBV receptor and sialic acid binds influenza hemagglutinin."
+  },
+  {
+   "id": "q_0ae8259f",
+   "topics": [
+    "Mononucleosis: EBV, Monospot & Management"
+   ],
+   "q": "A 19-year-old woman has fatigue, fever, pharyngitis, posterior cervical lymphadenopathy, and splenomegaly. Which laboratory finding best supports the diagnosis?",
+   "options": {
+    "A": "Pancytopenia",
+    "B": "Neutrophilia with left shift",
+    "C": "Lymphocytosis with more than 10% atypical lymphocytes",
+    "D": "Eosinophilia"
+   },
+   "correct": "C",
+   "explanation": "Infectious mononucleosis due to EBV causes lymphocytosis with atypical lymphocytes (reactive CD8 T cells), and the heterophile antibody test is usually positive."
+  },
+  {
+   "id": "q_9de6f966",
+   "topics": [
+    "Mononucleosis: EBV, Monospot & Management"
+   ],
+   "q": "A 20-year-old college football player is diagnosed with infectious mononucleosis with palpable splenomegaly. What is the best advice?",
+   "options": {
+    "A": "Undergo prophylactic splenectomy",
+    "B": "Return to sports once fever resolves",
+    "C": "Avoid contact sports for at least 3 to 4 weeks",
+    "D": "Take acyclovir for 10 days, then resume sports"
+   },
+   "correct": "C",
+   "explanation": "Splenic rupture is a rare but serious complication, so contact sports are avoided for about 3 to 4 weeks. Acyclovir does not alter the course."
+  },
+  {
+   "id": "q_1efdc0b1",
+   "topics": [
+    "Mononucleosis: EBV, Monospot & Management"
+   ],
+   "q": "A 17-year-old girl treated with amoxicillin for presumed streptococcal pharyngitis develops a diffuse maculopapular rash. She has splenomegaly and posterior cervical nodes. What is the most likely explanation?",
+   "options": {
+    "A": "Infectious mononucleosis, with the rash not representing true penicillin allergy",
+    "B": "Scarlet fever",
+    "C": "Stevens-Johnson syndrome",
+    "D": "IgE-mediated penicillin anaphylaxis"
+   },
+   "correct": "A",
+   "explanation": "Aminopenicillins commonly cause a non-allergic rash in patients with EBV infection. It does not predict true penicillin allergy."
+  },
+  {
+   "id": "q_1ed6a29b",
+   "topics": [
+    "Cellulitis: Diagnosis & Antibiotic Treatment"
+   ],
+   "q": "A 55-year-old diabetic man has a warm, erythematous, tender left lower leg without drainage or abscess. He is afebrile. Which is the best oral antibiotic?",
+   "options": {
+    "A": "Cephalexin",
+    "B": "Metronidazole",
+    "C": "Trimethoprim-sulfamethoxazole alone",
+    "D": "Ciprofloxacin"
+   },
+   "correct": "A",
+   "explanation": "Nonpurulent cellulitis is typically caused by streptococci and MSSA, so a beta-lactam such as cephalexin is appropriate. TMP-SMX alone has unreliable streptococcal activity."
+  },
+  {
+   "id": "q_b170dced",
+   "topics": [
+    "Cellulitis: Diagnosis & Antibiotic Treatment"
+   ],
+   "q": "A 60-year-old man with leg erythema develops severe pain out of proportion to findings, dusky skin with bullae, crepitus, and hypotension. What is the best next step?",
+   "options": {
+    "A": "Elevation and warm compresses",
+    "B": "Oral cephalexin and reassessment in 48 hours",
+    "C": "Urgent surgical exploration with broad-spectrum IV antibiotics",
+    "D": "Duplex ultrasound only"
+   },
+   "correct": "C",
+   "explanation": "These findings indicate necrotizing fasciitis, a surgical emergency requiring prompt debridement and broad antibiotics. Delay increases mortality."
+  },
+  {
+   "id": "q_1d41147e",
+   "topics": [
+    "Cellulitis: Diagnosis & Antibiotic Treatment"
+   ],
+   "q": "A 45-year-old man who injects drugs has spreading cellulitis with SIRS, HR 120/min, and prior MRSA colonization. What is the best empiric antibiotic?",
+   "options": {
+    "A": "Intravenous cefazolin",
+    "B": "Oral cephalexin",
+    "C": "Intravenous ampicillin",
+    "D": "Intravenous vancomycin"
+   },
+   "correct": "D",
+   "explanation": "Systemic toxicity with MRSA risk factors calls for IV anti-MRSA therapy such as vancomycin. Cefazolin does not cover MRSA."
+  },
+  {
+   "id": "q_2eb682d3",
+   "topics": [
+    "Erysipelas"
+   ],
+   "q": "A 70-year-old woman has fever and a bright red, raised, sharply demarcated, painful plaque on her cheek. Which organism is the most likely cause?",
+   "options": {
+    "A": "Pseudomonas aeruginosa",
+    "B": "Pasteurella multocida",
+    "C": "Streptococcus pyogenes",
+    "D": "Staphylococcus aureus (MRSA)"
+   },
+   "correct": "C",
+   "explanation": "Erysipelas involves the upper dermis and lymphatics and is classically caused by group A streptococci, producing a raised, sharply demarcated border."
+  },
+  {
+   "id": "q_c705fe5b",
+   "topics": [
+    "Erysipelas"
+   ],
+   "q": "A 68-year-old woman has a sharply demarcated, raised red plaque on the lower leg with temperature 38.5 C. She is hemodynamically stable. What is the best treatment?",
+   "options": {
+    "A": "Incision and drainage",
+    "B": "Penicillin or amoxicillin",
+    "C": "Vancomycin",
+    "D": "Topical mupirocin"
+   },
+   "correct": "B",
+   "explanation": "Erysipelas is a streptococcal infection treated with penicillin. Mupirocin and drainage do not apply because there is no abscess or impetigo."
+  },
+  {
+   "id": "q_7773c57c",
+   "topics": [
+    "Erysipelas"
+   ],
+   "q": "A 65-year-old woman with lymphedema has had three episodes of erysipelas of the same leg in a year. Which intervention best reduces recurrence?",
+   "options": {
+    "A": "Topical corticosteroids",
+    "B": "Long-term penicillin prophylaxis",
+    "C": "Long-term oral doxycycline for MRSA",
+    "D": "Leg amputation"
+   },
+   "correct": "B",
+   "explanation": "Recurrent erysipelas is reduced by prophylactic penicillin (such as benzathine penicillin) along with lymphedema care. Recurrences are streptococcal rather than MRSA."
+  },
+  {
+   "id": "q_9d7049c0",
+   "topics": [
+    "Skin Abscess: Incision & Drainage"
+   ],
+   "q": "A 30-year-old man has a 3-cm tender, fluctuant buttock mass with surrounding erythema. He is afebrile with normal vitals. What is the best next step?",
+   "options": {
+    "A": "Incision and drainage",
+    "B": "IV vancomycin alone",
+    "C": "Oral cephalexin alone",
+    "D": "Warm compresses alone for 2 weeks"
+   },
+   "correct": "A",
+   "explanation": "Drainage is the primary treatment for a cutaneous abscess. Antibiotics alone are insufficient and are not needed for simple cases."
+  },
+  {
+   "id": "q_8c3e3425",
+   "topics": [
+    "Skin Abscess: Incision & Drainage"
+   ],
+   "q": "A 40-year-old man has a drained thigh abscess in a community where MRSA is prevalent. He has temperature 38.9 C, HR 112/min, and WBC 16,000/mm3. Which adjunctive oral antibiotic is most appropriate?",
+   "options": {
+    "A": "Ciprofloxacin",
+    "B": "Trimethoprim-sulfamethoxazole",
+    "C": "Amoxicillin",
+    "D": "Cephalexin"
+   },
+   "correct": "B",
+   "explanation": "Systemic signs after drainage warrant adjunctive antibiotics with MRSA activity such as TMP-SMX or doxycycline. Cephalexin and amoxicillin do not cover MRSA."
+  },
+  {
+   "id": "q_6354765e",
+   "topics": [
+    "Skin Abscess: Incision & Drainage"
+   ],
+   "q": "Which organism is the most common cause of a purulent skin abscess?",
+   "options": {
+    "A": "Staphylococcus aureus",
+    "B": "Streptococcus pyogenes",
+    "C": "Pseudomonas aeruginosa",
+    "D": "Clostridium perfringens"
+   },
+   "correct": "A",
+   "explanation": "S. aureus, often community-acquired MRSA, causes most abscesses. Group A strep more typically causes nonpurulent infections such as erysipelas."
+  },
+  {
+   "id": "q_aa08e9db",
+   "topics": [
+    "Migraine: Diagnosis, Acute & Preventive Treatment"
+   ],
+   "q": "A 30-year-old woman has recurrent unilateral throbbing headaches lasting 8 hours with nausea and photophobia, worse with activity. Which is the best acute therapy for a moderate attack not relieved by ibuprofen?",
+   "options": {
+    "A": "Amitriptyline",
+    "B": "Propranolol",
+    "C": "Sumatriptan",
+    "D": "Butalbital-acetaminophen-caffeine"
+   },
+   "correct": "C",
+   "explanation": "Triptans (5-HT1B/1D agonists) are first-line for moderate to severe migraine. Propranolol and amitriptyline are preventives, and butalbital combinations risk medication overuse."
+  },
+  {
+   "id": "q_82f8c613",
+   "topics": [
+    "Migraine: Diagnosis, Acute & Preventive Treatment"
+   ],
+   "q": "A 40-year-old man with hypertension has 6 migraine days per month despite acute treatment. Which preventive is most appropriate?",
+   "options": {
+    "A": "Oral ergotamine daily",
+    "B": "Propranolol",
+    "C": "Daily sumatriptan",
+    "D": "Daily ibuprofen"
+   },
+   "correct": "B",
+   "explanation": "Beta-blockers such as propranolol are first-line preventives and also treat hypertension. Daily analgesics or triptans cause medication overuse headache."
+  },
+  {
+   "id": "q_02fff779",
+   "topics": [
+    "Migraine: Diagnosis, Acute & Preventive Treatment"
+   ],
+   "q": "A 27-year-old woman with migraine with aura uses a combined estrogen-progestin oral contraceptive. What is the best recommendation?",
+   "options": {
+    "A": "Increase the estrogen dose",
+    "B": "Continue and add daily aspirin",
+    "C": "Switch to a non-estrogen contraceptive method",
+    "D": "Add sumatriptan daily"
+   },
+   "correct": "C",
+   "explanation": "Migraine with aura plus estrogen-containing contraception increases ischemic stroke risk, so estrogen-free methods are recommended."
+  },
+  {
+   "id": "q_5235ca35",
+   "topics": [
+    "Tension-Type Headache"
+   ],
+   "q": "A 35-year-old woman has daily-pressing bilateral headaches described as a tight band, mild to moderate, without nausea, photophobia, or worsening with activity. What is the most likely diagnosis?",
+   "options": {
+    "A": "Migraine without aura",
+    "B": "Tension-type headache",
+    "C": "Cluster headache",
+    "D": "Giant cell arteritis"
+   },
+   "correct": "B",
+   "explanation": "Bilateral, pressing, non-pulsatile, mild to moderate headache not worsened by activity and without nausea is typical of tension-type headache."
+  },
+  {
+   "id": "q_69c74f50",
+   "topics": [
+    "Tension-Type Headache"
+   ],
+   "q": "A 42-year-old man has chronic tension-type headache on more than 15 days per month. Which preventive drug is most appropriate?",
+   "options": {
+    "A": "Amitriptyline",
+    "B": "Sumatriptan",
+    "C": "Oxycodone",
+    "D": "Oral ergotamine"
+   },
+   "correct": "A",
+   "explanation": "Tricyclic antidepressants such as amitriptyline are first-line prevention for chronic tension-type headache. Triptans are not effective and opioids are discouraged."
+  },
+  {
+   "id": "q_ac0395f5",
+   "topics": [
+    "Tension-Type Headache"
+   ],
+   "q": "A 45-year-old woman has daily headaches and takes combination analgesics on 20 days per month. Examination is normal. What is the best management?",
+   "options": {
+    "A": "Increase the analgesic dose",
+    "B": "Daily opioid therapy",
+    "C": "Brain MRI with gadolinium as first step",
+    "D": "Withdraw the overused analgesic and start a preventive agent"
+   },
+   "correct": "D",
+   "explanation": "This is medication-overuse headache, treated by withdrawing the offending drug and starting preventive therapy."
+  },
+  {
+   "id": "q_a5b6d3cc",
+   "topics": [
+    "Benign Paroxysmal Positional Vertigo (BPPV)"
+   ],
+   "q": "A 62-year-old woman has brief episodes of spinning vertigo on rolling over in bed. Dix-Hallpike produces upbeat torsional nystagmus after a few seconds that fatigues. What is the underlying mechanism?",
+   "options": {
+    "A": "Otolith debris displaced into the posterior semicircular canal",
+    "B": "Vestibular nerve inflammation",
+    "C": "Endolymphatic hydrops",
+    "D": "Vertebrobasilar ischemia"
+   },
+   "correct": "A",
+   "explanation": "BPPV results from canalithiasis, typically of the posterior canal. Endolymphatic hydrops causes Meniere disease."
+  },
+  {
+   "id": "q_f2920809",
+   "topics": [
+    "Benign Paroxysmal Positional Vertigo (BPPV)"
+   ],
+   "q": "What is the most appropriate treatment for posterior canal BPPV?",
+   "options": {
+    "A": "Epley canalith repositioning maneuver",
+    "B": "Vestibular nerve section",
+    "C": "Meclizine as definitive therapy",
+    "D": "High-dose oral prednisone"
+   },
+   "correct": "A",
+   "explanation": "The Epley maneuver relocates the otoliths and is effective. Vestibular suppressants do not treat the cause."
+  },
+  {
+   "id": "q_e189d2fb",
+   "topics": [
+    "Benign Paroxysmal Positional Vertigo (BPPV)"
+   ],
+   "q": "A patient has positional vertigo. Which finding suggests a central cause rather than BPPV?",
+   "options": {
+    "A": "Resolution with repositioning maneuvers",
+    "B": "Brief vertigo with a positive Dix-Hallpike test",
+    "C": "Upbeat torsional nystagmus with 5-second latency that fatigues",
+    "D": "Purely downbeating nystagmus without latency or fatigability"
+   },
+   "correct": "D",
+   "explanation": "Pure vertical nystagmus lacking latency and fatigability suggests a central lesion such as cerebellar disease and needs MRI."
+  },
+  {
+   "id": "q_58783c4f",
+   "topics": [
+    "Low Back Pain: Mechanical vs Radicular"
+   ],
+   "q": "A 45-year-old man has low back pain radiating to the lateral foot, weakness of plantarflexion, and a diminished ankle reflex. Which nerve root is most likely compressed?",
+   "options": {
+    "A": "L4",
+    "B": "S1",
+    "C": "L5",
+    "D": "L3"
+   },
+   "correct": "B",
+   "explanation": "The S1 root supplies plantarflexion and the Achilles reflex with lateral foot sensation. L5 involvement causes foot dorsiflexion weakness and an intact ankle reflex."
+  },
+  {
+   "id": "q_15b6b661",
+   "topics": [
+    "Low Back Pain: Mechanical vs Radicular"
+   ],
+   "q": "A 50-year-old man has low back pain, urinary retention, saddle anesthesia, and bilateral leg weakness. What is the best next step?",
+   "options": {
+    "A": "Plain lumbar radiographs and follow-up",
+    "B": "Emergent MRI of the lumbosacral spine",
+    "C": "Epidural steroid injection as outpatient",
+    "D": "NSAIDs and physical therapy"
+   },
+   "correct": "B",
+   "explanation": "This is cauda equina syndrome, which requires emergent MRI and surgical decompression to prevent permanent deficits."
+  },
+  {
+   "id": "q_55ba909a",
+   "topics": [
+    "Low Back Pain: Mechanical vs Radicular"
+   ],
+   "q": "A 30-year-old man has back pain after lifting, with paraspinal spasm, no radiation, no neurologic deficits, and no red flags. What is the best management?",
+   "options": {
+    "A": "Opioids as first-line therapy",
+    "B": "Lumbar MRI",
+    "C": "NSAIDs and staying active",
+    "D": "Bed rest for 1 week"
+   },
+   "correct": "C",
+   "explanation": "Acute mechanical low back pain improves with time; NSAIDs and activity are advised, and imaging is unnecessary without red flags."
+  },
+  {
+   "id": "q_14243eb0",
+   "topics": [
+    "Osteoarthritis: Diagnosis & Conservative Management"
+   ],
+   "q": "A 66-year-old woman has chronic knee pain worse with activity and brief morning stiffness. Which radiographic findings are expected?",
+   "options": {
+    "A": "Punched-out lesions with overhanging edges",
+    "B": "Symmetric joint-space narrowing with chondrocalcinosis only",
+    "C": "Osteophytes, subchondral sclerosis, and asymmetric joint-space narrowing",
+    "D": "Periarticular osteopenia with marginal erosions"
+   },
+   "correct": "C",
+   "explanation": "These are the classic radiographic features of OA. Periarticular osteopenia and marginal erosions are seen in RA, and overhanging edges in gout."
+  },
+  {
+   "id": "q_052ee856",
+   "topics": [
+    "Osteoarthritis: Diagnosis & Conservative Management"
+   ],
+   "q": "A 58-year-old woman with obesity has knee osteoarthritis. What is the best initial nonpharmacologic management?",
+   "options": {
+    "A": "Intra-articular hyaluronic acid",
+    "B": "Glucosamine supplements",
+    "C": "Arthroscopic debridement",
+    "D": "Weight loss and exercise"
+   },
+   "correct": "D",
+   "explanation": "Weight loss and exercise are core recommended treatments for knee OA. Arthroscopic debridement is not recommended."
+  },
+  {
+   "id": "q_c0f78780",
+   "topics": [
+    "Osteoarthritis: Diagnosis & Conservative Management"
+   ],
+   "q": "A 75-year-old man with a history of peptic ulcer disease has knee osteoarthritis. Which analgesic is the best choice?",
+   "options": {
+    "A": "Oral ibuprofen",
+    "B": "Oral naproxen",
+    "C": "Topical diclofenac",
+    "D": "Oral oxycodone"
+   },
+   "correct": "C",
+   "explanation": "Topical NSAIDs offer pain relief with minimal systemic exposure, making them preferred when GI or other risks make oral NSAIDs unsafe."
+  },
+  {
+   "id": "q_9a8f4ffc",
+   "topics": [
+    "Osteoporosis: Screening, Prevention & Treatment"
+   ],
+   "q": "A healthy 66-year-old postmenopausal woman has never been screened for osteoporosis. What is the best test?",
+   "options": {
+    "A": "Bone scintigraphy",
+    "B": "Plain radiograph of the spine",
+    "C": "Serum 25-hydroxyvitamin D",
+    "D": "DXA of the hip and lumbar spine"
+   },
+   "correct": "D",
+   "explanation": "Screening with DXA is recommended for women aged 65 years and older."
+  },
+  {
+   "id": "q_f78dda38",
+   "topics": [
+    "Osteoporosis: Screening, Prevention & Treatment"
+   ],
+   "q": "A 70-year-old woman has a hip T-score of -2.8 without prior fracture. Which is the best initial therapy?",
+   "options": {
+    "A": "Calcitonin",
+    "B": "Estrogen therapy",
+    "C": "Alendronate",
+    "D": "Teriparatide"
+   },
+   "correct": "C",
+   "explanation": "Oral bisphosphonates are first-line for postmenopausal osteoporosis. Teriparatide is reserved for very high-risk patients."
+  },
+  {
+   "id": "q_418a917d",
+   "topics": [
+    "Osteoporosis: Screening, Prevention & Treatment"
+   ],
+   "q": "A 74-year-old woman on alendronate for 8 years has thigh pain, and radiograph shows lateral cortical thickening with a transverse fracture. Which complication is this?",
+   "options": {
+    "A": "Osteomalacia",
+    "B": "Atypical femoral fracture",
+    "C": "Paget disease of bone",
+    "D": "Osteonecrosis of the jaw"
+   },
+   "correct": "B",
+   "explanation": "Long-term bisphosphonate therapy is associated with atypical subtrochanteric or femoral shaft fractures."
+  },
+  {
+   "id": "q_4752533b",
+   "topics": [
+    "Gout: Acute Attacks & Urate-Lowering Therapy"
+   ],
+   "q": "A 55-year-old man has sudden severe pain, swelling, and redness of the first MTP joint after a night of heavy beer drinking. Joint aspiration is performed. Which finding is most characteristic of this condition?",
+   "options": {
+    "A": "Cholesterol crystals with no birefringence",
+    "B": "Rhomboid, positively birefringent crystals",
+    "C": "Needle-shaped, negatively birefringent crystals",
+    "D": "Gram-positive cocci in clusters"
+   },
+   "correct": "C",
+   "explanation": "Gout shows needle-shaped monosodium urate crystals that are negatively birefringent under polarized light. Rhomboid positively birefringent crystals indicate pseudogout (CPPD)."
+  },
+  {
+   "id": "q_bb3c62c4",
+   "topics": [
+    "Gout: Acute Attacks & Urate-Lowering Therapy"
+   ],
+   "q": "A 62-year-old man with CKD stage 4 (eGFR 22) and a history of peptic ulcer bleeding presents with an acute gout flare in the knee. Which is the most appropriate initial therapy?",
+   "options": {
+    "A": "Intra-articular or oral glucocorticoid",
+    "B": "Allopurinol 300 mg daily started now",
+    "C": "Naproxen",
+    "D": "Indomethacin"
+   },
+   "correct": "A",
+   "explanation": "Glucocorticoids avoid the renal and GI toxicity of NSAIDs, making them the best choice in CKD with prior ulcer bleeding. Starting allopurinol during an acute flare does not treat it and may prolong it."
+  },
+  {
+   "id": "q_69c7f653",
+   "topics": [
+    "Gout: Acute Attacks & Urate-Lowering Therapy"
+   ],
+   "q": "A 48-year-old man has had three gout flares in the past year, and serum uric acid is 9.5 mg/dL. He is currently flare-free. Which is the most appropriate long-term therapy, given with flare prophylaxis at initiation?",
+   "options": {
+    "A": "Probenecid at a dose to treat acute attacks",
+    "B": "Colchicine alone indefinitely as urate-lowering therapy",
+    "C": "Allopurinol",
+    "D": "Aspirin daily"
+   },
+   "correct": "C",
+   "explanation": "Xanthine oxidase inhibitors such as allopurinol are first-line urate-lowering therapy, started low with colchicine or NSAID prophylaxis because initiation can trigger flares. Colchicine prevents flares but does not lower urate."
+  },
+  {
+   "id": "q_d92cc4e2",
+   "topics": [
+    "Obesity: BMI Classification & Management Approach"
+   ],
+   "q": "A 40-year-old woman is 1.65 m tall and weighs 85 kg. What is her BMI category?",
+   "options": {
+    "A": "Obesity class III",
+    "B": "Obesity class II",
+    "C": "Overweight",
+    "D": "Obesity class I"
+   },
+   "correct": "D",
+   "explanation": "BMI = 85 / (1.65^2) = about 31.2 kg/m2, which falls in class I obesity (30 to 34.9). Overweight is 25 to 29.9."
+  },
+  {
+   "id": "q_f5b3c16e",
+   "topics": [
+    "Obesity: BMI Classification & Management Approach"
+   ],
+   "q": "A 45-year-old man has a BMI of 33 kg/m2, hypertension, and prediabetes. He has not lost weight after 6 months of supervised lifestyle modification. Which is the most appropriate next step?",
+   "options": {
+    "A": "Continue lifestyle changes alone for 5 more years",
+    "B": "Prescribe phentermine as monotherapy for life",
+    "C": "Add pharmacotherapy such as a GLP-1 receptor agonist",
+    "D": "Refer immediately for sleeve gastrectomy"
+   },
+   "correct": "C",
+   "explanation": "Adults with BMI of 30 or more (or 27 or more with comorbidity) who fail lifestyle modification are candidates for anti-obesity medication, such as semaglutide. Bariatric surgery is generally reserved for BMI of 40 or more, or 35 or more with comorbidities."
+  },
+  {
+   "id": "q_b8c9a840",
+   "topics": [
+    "Obesity: BMI Classification & Management Approach"
+   ],
+   "q": "Which patient most clearly meets standard criteria for bariatric surgery referral?",
+   "options": {
+    "A": "BMI 36 with type 2 diabetes and OSA",
+    "B": "BMI 29 with hypertension",
+    "C": "BMI 32 with no comorbidities",
+    "D": "BMI 27 with no comorbidities"
+   },
+   "correct": "A",
+   "explanation": "Bariatric surgery is indicated for BMI of 40 or more, or 35 or more with obesity-related comorbidities such as diabetes or OSA. The other patients fall below these thresholds."
+  },
+  {
+   "id": "q_53a4711e",
+   "topics": [
+    "Metabolic Syndrome"
+   ],
+   "q": "Which combination meets the criteria for metabolic syndrome (any three of five)?",
+   "options": {
+    "A": "Triglycerides 180 mg/dL, HDL 35 mg/dL in a man, fasting glucose 110 mg/dL",
+    "B": "LDL 190, BMI 24, glucose 95",
+    "C": "Waist 90 cm in a man, LDL 150, BP 118/76",
+    "D": "HDL 55 mg/dL, glucose 90, BP 125/78"
+   },
+   "correct": "A",
+   "explanation": "Triglycerides of 150 or more, low HDL (under 40 in men), and fasting glucose of 100 or more are three criteria. LDL cholesterol is not a component of the definition."
+  },
+  {
+   "id": "q_bc802f57",
+   "topics": [
+    "Metabolic Syndrome"
+   ],
+   "q": "A 50-year-old man has a waist circumference of 112 cm, BP 142/90 mmHg, fasting glucose 108 mg/dL, and TG 220 mg/dL. What is the underlying pathophysiologic abnormality thought to unify his condition?",
+   "options": {
+    "A": "Growth hormone deficiency",
+    "B": "Insulin resistance",
+    "C": "Primary hypothyroidism",
+    "D": "Cortisol excess from an adrenal adenoma"
+   },
+   "correct": "B",
+   "explanation": "Insulin resistance with central adiposity is the central mechanism of metabolic syndrome. Cushing syndrome can mimic features but is not the typical cause."
+  },
+  {
+   "id": "q_7c63269c",
+   "topics": [
+    "Metabolic Syndrome"
+   ],
+   "q": "A 52-year-old woman with metabolic syndrome asks about the best initial management. Which is most appropriate?",
+   "options": {
+    "A": "Start a fibrate for all patients",
+    "B": "Start metformin in all patients regardless of glucose",
+    "C": "Lifestyle modification with weight loss and exercise",
+    "D": "Start low-dose aspirin for primary prevention in all"
+   },
+   "correct": "C",
+   "explanation": "Weight loss, diet, and physical activity are first-line treatment and address the underlying insulin resistance. Drug therapy targets individual components when indicated."
+  },
+  {
+   "id": "q_c71c70cc",
+   "topics": [
+    "Depression: PHQ-9 Screening & Antidepressant Therapy"
+   ],
+   "q": "A 34-year-old woman reports 4 weeks of low mood, anhedonia, poor sleep, and fatigue. Her PHQ-9 score is 17. How is this score classified?",
+   "options": {
+    "A": "Severe depression",
+    "B": "Moderately severe depression",
+    "C": "Minimal depression",
+    "D": "Mild depression"
+   },
+   "correct": "B",
+   "explanation": "PHQ-9 scores: 0-4 minimal, 5-9 mild, 10-14 moderate, 15-19 moderately severe, 20-27 severe. A score of 17 is moderately severe."
+  },
+  {
+   "id": "q_d86977d9",
+   "topics": [
+    "Depression: PHQ-9 Screening & Antidepressant Therapy"
+   ],
+   "q": "A 29-year-old man with moderate major depression is started on an SSRI. His mood is unchanged after 1 week. What is the best counseling statement?",
+   "options": {
+    "A": "Therapeutic response typically takes 2 to 6 weeks",
+    "B": "The drug has failed and should be stopped now",
+    "C": "Switch to a benzodiazepine",
+    "D": "Double the dose immediately to the maximum"
+   },
+   "correct": "A",
+   "explanation": "Antidepressants generally take 2 to 6 weeks for effect, so early lack of response does not indicate failure. Benzodiazepines do not treat depression."
+  },
+  {
+   "id": "q_fcd03cc8",
+   "topics": [
+    "Depression: PHQ-9 Screening & Antidepressant Therapy"
+   ],
+   "q": "A 45-year-old woman on sertraline for depression is started on tramadol for back pain and develops agitation, tremor, diaphoresis, hyperreflexia, and clonus. What is the most likely diagnosis?",
+   "options": {
+    "A": "Malignant hyperthermia",
+    "B": "Serotonin syndrome",
+    "C": "Neuroleptic malignant syndrome",
+    "D": "Anticholinergic toxicity"
+   },
+   "correct": "B",
+   "explanation": "Combining serotonergic drugs (SSRI plus tramadol) causes serotonin syndrome with clonus, hyperreflexia, and autonomic instability. NMS involves lead-pipe rigidity with hyporeflexia after dopamine antagonists."
+  },
+  {
+   "id": "q_522ff6fd",
+   "topics": [
+    "Generalized Anxiety Disorder: GAD-7 & Management"
+   ],
+   "q": "A 31-year-old woman has 8 months of excessive worry about multiple everyday matters, muscle tension, irritability, and poor sleep. Her GAD-7 score is 14. What is the most likely diagnosis?",
+   "options": {
+    "A": "Generalized anxiety disorder",
+    "B": "Social anxiety disorder",
+    "C": "Panic disorder",
+    "D": "Adjustment disorder"
+   },
+   "correct": "A",
+   "explanation": "Excessive worry about many topics lasting 6 months or more with somatic symptoms defines GAD; GAD-7 of 10 or more suggests it. Panic disorder involves discrete attacks."
+  },
+  {
+   "id": "q_a361485c",
+   "topics": [
+    "Generalized Anxiety Disorder: GAD-7 & Management"
+   ],
+   "q": "Which is first-line pharmacotherapy for long-term treatment of generalized anxiety disorder?",
+   "options": {
+    "A": "An SSRI or SNRI",
+    "B": "Propranolol",
+    "C": "Haloperidol",
+    "D": "Alprazolam"
+   },
+   "correct": "A",
+   "explanation": "SSRIs and SNRIs, along with CBT, are first-line for GAD. Benzodiazepines are reserved for short-term use due to dependence risk."
+  },
+  {
+   "id": "q_c90124c4",
+   "topics": [
+    "Generalized Anxiety Disorder: GAD-7 & Management"
+   ],
+   "q": "A 38-year-old woman with GAD is started on sertraline. Which medication might be used for short-term bridging until it takes effect, with its main risk being what?",
+   "options": {
+    "A": "Zolpidem, with risk of serotonin syndrome",
+    "B": "Lithium, with risk of hyperthyroidism",
+    "C": "A short course of a benzodiazepine, with risk of dependence",
+    "D": "Buspirone is never useful"
+   },
+   "correct": "C",
+   "explanation": "A brief benzodiazepine course can bridge SSRI onset but carries dependence, sedation, and withdrawal risks. The other options are not standard for this purpose."
+  },
+  {
+   "id": "q_05c118bd",
+   "topics": [
+    "Insomnia: Evaluation & Cognitive Behavioral Therapy"
+   ],
+   "q": "A 42-year-old man has trouble falling asleep 4 nights per week for 5 months, causing daytime fatigue. Which is the most appropriate first-line treatment?",
+   "options": {
+    "A": "Zolpidem nightly",
+    "B": "Diphenhydramine nightly",
+    "C": "Cognitive behavioral therapy for insomnia",
+    "D": "Alprazolam nightly"
+   },
+   "correct": "C",
+   "explanation": "CBT-I is first-line for chronic insomnia and has durable benefit. Hypnotics are second-line and short term."
+  },
+  {
+   "id": "q_301d27e3",
+   "topics": [
+    "Insomnia: Evaluation & Cognitive Behavioral Therapy"
+   ],
+   "q": "Which component is part of CBT for insomnia?",
+   "options": {
+    "A": "Late evening alcohol as a sleep aid",
+    "B": "Using the bed for reading and television",
+    "C": "Stimulus control and sleep restriction",
+    "D": "Daytime napping to compensate"
+   },
+   "correct": "C",
+   "explanation": "CBT-I includes stimulus control, sleep restriction, relaxation, and cognitive restructuring. Naps, in-bed activities, and alcohol worsen insomnia."
+  },
+  {
+   "id": "q_4b8b2cb9",
+   "topics": [
+    "Insomnia: Evaluation & Cognitive Behavioral Therapy"
+   ],
+   "q": "A 60-year-old obese man reports loud snoring, witnessed apneas, and non-restorative sleep with daytime sleepiness. What is the best next step in evaluation?",
+   "options": {
+    "A": "Trial of melatonin only",
+    "B": "Polysomnography",
+    "C": "Reassurance",
+    "D": "Start zolpidem"
+   },
+   "correct": "B",
+   "explanation": "Suspected obstructive sleep apnea requires sleep study confirmation. Sedative hypnotics may worsen OSA."
+  },
+  {
+   "id": "q_02cb14f8",
+   "topics": [
+    "Atopic Dermatitis: Diagnosis & Topical Management"
+   ],
+   "q": "A 6-month-old infant has an itchy, erythematous, weepy rash on the cheeks and extensor surfaces. Which is the most likely diagnosis?",
+   "options": {
+    "A": "Atopic dermatitis",
+    "B": "Seborrheic dermatitis",
+    "C": "Scabies",
+    "D": "Psoriasis"
+   },
+   "correct": "A",
+   "explanation": "Infantile atopic dermatitis affects the cheeks and extensor surfaces with intense pruritus. Scabies typically involves web spaces."
+  },
+  {
+   "id": "q_849e3270",
+   "topics": [
+    "Atopic Dermatitis: Diagnosis & Topical Management"
+   ],
+   "q": "A 20-year-old with atopic dermatitis has a mild flare on the flexural areas. Besides emollients and trigger avoidance, which is the best topical therapy?",
+   "options": {
+    "A": "Topical antifungal",
+    "B": "Topical benzoyl peroxide",
+    "C": "Topical corticosteroid of appropriate potency",
+    "D": "Oral isotretinoin"
+   },
+   "correct": "C",
+   "explanation": "Topical corticosteroids are the mainstay for flares, with emollients as baseline. Calcineurin inhibitors are alternatives in sensitive sites."
+  },
+  {
+   "id": "q_a465c283",
+   "topics": [
+    "Atopic Dermatitis: Diagnosis & Topical Management"
+   ],
+   "q": "A patient with atopic dermatitis suddenly develops grouped punched-out vesicles and fever over the affected skin. What is the most likely complication?",
+   "options": {
+    "A": "Eczema herpeticum",
+    "B": "Impetigo",
+    "C": "Contact dermatitis",
+    "D": "Urticaria"
+   },
+   "correct": "A",
+   "explanation": "Eczema herpeticum is disseminated HSV infection in atopic skin and needs prompt acyclovir. Impetigo causes honey-colored crusts."
+  },
+  {
+   "id": "q_7ce39bca",
+   "topics": [
+    "Seasonal Allergic Rhinitis: Antihistamines & Steroids"
+   ],
+   "q": "A 25-year-old woman has sneezing, watery rhinorrhea, and itchy eyes each spring. Which is the most effective single agent for persistent moderate to severe symptoms?",
+   "options": {
+    "A": "Intranasal oxymetazoline",
+    "B": "Oral first-generation antihistamine",
+    "C": "Oral pseudoephedrine",
+    "D": "Intranasal corticosteroid"
+   },
+   "correct": "D",
+   "explanation": "Intranasal corticosteroids are the most effective monotherapy for allergic rhinitis. Oxymetazoline causes rhinitis medicamentosa with prolonged use."
+  },
+  {
+   "id": "q_7d95c30d",
+   "topics": [
+    "Seasonal Allergic Rhinitis: Antihistamines & Steroids"
+   ],
+   "q": "Why are second-generation antihistamines such as loratadine preferred over diphenhydramine for allergic rhinitis?",
+   "options": {
+    "A": "Less sedation and anticholinergic effects",
+    "B": "Greater anti-inflammatory potency",
+    "C": "Longer-lasting vasoconstriction",
+    "D": "They treat nasal congestion better"
+   },
+   "correct": "A",
+   "explanation": "Second-generation agents are less lipophilic and cause less sedation and anticholinergic effects. Their effect on congestion is modest."
+  },
+  {
+   "id": "q_09eeff8a",
+   "topics": [
+    "Seasonal Allergic Rhinitis: Antihistamines & Steroids"
+   ],
+   "q": "A 30-year-old man using oxymetazoline daily for 3 weeks has worsening nasal congestion. What is the diagnosis and management?",
+   "options": {
+    "A": "Viral URI; antibiotics",
+    "B": "Rhinitis medicamentosa; stop the decongestant and start a nasal steroid",
+    "C": "Sinus tumor; CT then biopsy",
+    "D": "Allergic rhinitis; increase oxymetazoline"
+   },
+   "correct": "B",
+   "explanation": "Prolonged topical decongestant use causes rebound congestion. Stopping it and using an intranasal steroid is appropriate."
+  },
+  {
+   "id": "q_10086070",
+   "topics": [
+    "Conjunctivitis: Bacterial, Viral & Allergic"
+   ],
+   "q": "A 24-year-old has bilateral watery discharge, follicles on the palpebral conjunctiva, and preauricular lymphadenopathy after a cold. What is the most likely cause?",
+   "options": {
+    "A": "Chlamydia trachomatis",
+    "B": "Staphylococcus aureus",
+    "C": "Pollen allergy",
+    "D": "Adenovirus"
+   },
+   "correct": "D",
+   "explanation": "Adenoviral conjunctivitis causes watery discharge, follicles, and tender preauricular nodes, and is highly contagious. Allergic type lacks nodes."
+  },
+  {
+   "id": "q_d2501a79",
+   "topics": [
+    "Conjunctivitis: Bacterial, Viral & Allergic"
+   ],
+   "q": "A 9-year-old with seasonal allergies has bilateral intensely itchy eyes with stringy discharge and cobblestone papillae. Which is the best treatment?",
+   "options": {
+    "A": "Topical antihistamine/mast cell stabilizer drops",
+    "B": "Oral antivirals",
+    "C": "Topical fluoroquinolone",
+    "D": "Topical corticosteroid by primary care"
+   },
+   "correct": "A",
+   "explanation": "Allergic conjunctivitis responds to dual-action antihistamine/mast cell stabilizers. Antibiotics are not indicated."
+  },
+  {
+   "id": "q_643cf7ce",
+   "topics": [
+    "Conjunctivitis: Bacterial, Viral & Allergic"
+   ],
+   "q": "A newborn develops purulent conjunctival discharge on day 2 of life. Which organism is most likely?",
+   "options": {
+    "A": "Herpes simplex virus",
+    "B": "Chlamydia trachomatis",
+    "C": "Neisseria gonorrhoeae",
+    "D": "Adenovirus"
+   },
+   "correct": "C",
+   "explanation": "Onset in the first 2 to 5 days with copious purulent discharge suggests gonococcal ophthalmia neonatorum. Chlamydia typically appears at 5 to 14 days."
+  },
+  {
+   "id": "q_555a91c2",
+   "topics": [
+    "Benign Prostatic Hyperplasia: Diagnosis & Management"
+   ],
+   "q": "A 68-year-old man has weak stream, nocturia, and hesitancy. Digital rectal exam shows a smooth, symmetric, enlarged prostate. What is the most likely diagnosis?",
+   "options": {
+    "A": "Benign prostatic hyperplasia",
+    "B": "Urethral stricture",
+    "C": "Acute prostatitis",
+    "D": "Prostate cancer"
+   },
+   "correct": "A",
+   "explanation": "A smooth, symmetric, nontender enlarged prostate with obstructive symptoms points to BPH. Cancer is typically hard and nodular."
+  },
+  {
+   "id": "q_64cc1e5f",
+   "topics": [
+    "Benign Prostatic Hyperplasia: Diagnosis & Management"
+   ],
+   "q": "A 65-year-old man with bothersome BPH symptoms and a very large prostate (over 50 g) is started on finasteride. What is its mechanism?",
+   "options": {
+    "A": "Antagonism of muscarinic receptors",
+    "B": "Inhibition of 5-alpha-reductase",
+    "C": "Blockade of alpha-1 receptors",
+    "D": "Inhibition of PDE-5"
+   },
+   "correct": "B",
+   "explanation": "Finasteride inhibits 5-alpha-reductase, decreasing DHT and shrinking prostate size. Alpha blockers relax smooth muscle."
+  },
+  {
+   "id": "q_dd70b39f",
+   "topics": [
+    "Benign Prostatic Hyperplasia: Diagnosis & Management"
+   ],
+   "q": "A 70-year-old man with BPH starts tamsulosin. Which adverse effect should he be warned about before cataract surgery?",
+   "options": {
+    "A": "Angle-closure glaucoma",
+    "B": "Retinal detachment",
+    "C": "Corneal ulceration",
+    "D": "Intraoperative floppy iris syndrome"
+   },
+   "correct": "D",
+   "explanation": "Alpha-1 blockers can cause intraoperative floppy iris syndrome. Ophthalmologists should be informed."
+  },
+  {
+   "id": "q_45d56249",
+   "topics": [
+    "Erectile Dysfunction"
+   ],
+   "q": "A 58-year-old diabetic man has gradual erectile dysfunction, but still has normal morning erections. Which is the first-line treatment?",
+   "options": {
+    "A": "Intracavernosal alprostadil first",
+    "B": "Penile prosthesis",
+    "C": "PDE-5 inhibitor such as sildenafil",
+    "D": "Testosterone injection for all"
+   },
+   "correct": "C",
+   "explanation": "PDE-5 inhibitors are first-line for ED. Testosterone is given only when hypogonadism is documented."
+  },
+  {
+   "id": "q_a2a92684",
+   "topics": [
+    "Erectile Dysfunction"
+   ],
+   "q": "A man with angina using sublingual nitroglycerin asks about sildenafil. What is the main concern?",
+   "options": {
+    "A": "Hyperkalemia",
+    "B": "Profound hypotension with nitrates",
+    "C": "Priapism with nitrates",
+    "D": "Bradycardia only"
+   },
+   "correct": "B",
+   "explanation": "PDE-5 inhibitors are contraindicated with nitrates because of life-threatening hypotension from cGMP potentiation."
+  },
+  {
+   "id": "q_892d06a0",
+   "topics": [
+    "Erectile Dysfunction"
+   ],
+   "q": "A 28-year-old man has sudden loss of erections only with intercourse but has normal nocturnal and morning erections. What is the most likely cause?",
+   "options": {
+    "A": "Hypogonadism",
+    "B": "Psychogenic",
+    "C": "Diabetic neuropathy",
+    "D": "Peripheral vascular disease"
+   },
+   "correct": "B",
+   "explanation": "Preserved nocturnal erections suggest a psychogenic cause. Organic causes impair all erections."
+  },
+  {
+   "id": "q_6aaca979",
+   "topics": [
+    "Chronic Kidney Disease: Staging & Risk Factors"
+   ],
+   "q": "Which GFR value defines CKD stage 3b?",
+   "options": {
+    "A": "15 to 29 mL/min/1.73 m2",
+    "B": "30 to 44 mL/min/1.73 m2",
+    "C": "60 to 89 mL/min/1.73 m2",
+    "D": "45 to 59 mL/min/1.73 m2"
+   },
+   "correct": "B",
+   "explanation": "Stage 3b CKD is GFR of 30 to 44. Stage 3a is 45 to 59, stage 4 is 15 to 29."
+  },
+  {
+   "id": "q_26839649",
+   "topics": [
+    "Chronic Kidney Disease: Staging & Risk Factors"
+   ],
+   "q": "What is the leading cause of CKD in the United States?",
+   "options": {
+    "A": "Glomerulonephritis",
+    "B": "Diabetes mellitus",
+    "C": "Obstructive uropathy",
+    "D": "Polycystic kidney disease"
+   },
+   "correct": "B",
+   "explanation": "Diabetic kidney disease is the most common cause of CKD and ESRD, followed by hypertension."
+  },
+  {
+   "id": "q_6adaa74b",
+   "topics": [
+    "Chronic Kidney Disease: Staging & Risk Factors"
+   ],
+   "q": "A 55-year-old man with type 2 diabetes and CKD has albuminuria and an eGFR of 48. Which drug class slows CKD progression?",
+   "options": {
+    "A": "Sulfonylureas",
+    "B": "SGLT2 inhibitors",
+    "C": "Loop diuretics",
+    "D": "Thiazolidinediones"
+   },
+   "correct": "B",
+   "explanation": "SGLT2 inhibitors reduce CKD progression and cardiovascular events; ACE inhibitors or ARBs are also used for albuminuria."
+  },
+  {
+   "id": "q_07754e7c",
+   "topics": [
+    "Smoking Cessation: NRT, Varenicline & Counseling"
+   ],
+   "q": "A smoker who has tried quitting several times wants the most effective single pharmacotherapy. Which agent has the highest efficacy?",
+   "options": {
+    "A": "Bupropion only",
+    "B": "Varenicline",
+    "C": "Nicotine gum alone",
+    "D": "Placebo"
+   },
+   "correct": "B",
+   "explanation": "Varenicline, a partial alpha4beta2 nicotinic agonist, is the most effective single agent for cessation."
+  },
+  {
+   "id": "q_c378ea8a",
+   "topics": [
+    "Smoking Cessation: NRT, Varenicline & Counseling"
+   ],
+   "q": "A smoker who has quit asks about nicotine patch use. Which is true about combination NRT?",
+   "options": {
+    "A": "Patch alone is preferred over combination",
+    "B": "NRT must be avoided after MI",
+    "C": "Patch plus short-acting NRT is more effective than either alone",
+    "D": "Combination NRT is contraindicated"
+   },
+   "correct": "C",
+   "explanation": "Combining long-acting patch with short-acting gum or lozenge improves quit rates."
+  },
+  {
+   "id": "q_843c15a7",
+   "topics": [
+    "Adult Immunization Schedule"
+   ],
+   "q": "An otherwise healthy 66-year-old woman asks which vaccines she needs. Which is recommended for all adults 65 and older?",
+   "options": {
+    "A": "Yellow fever",
+    "B": "Oral polio",
+    "C": "Pneumococcal conjugate vaccine",
+    "D": "BCG"
+   },
+   "correct": "C",
+   "explanation": "Pneumococcal vaccination is recommended for older adults, along with annual influenza, Td/Tdap boosters, and recombinant zoster."
+  },
+  {
+   "id": "q_d42677fa",
+   "topics": [
+    "Adult Immunization Schedule"
+   ],
+   "q": "Which vaccine is a live attenuated vaccine and is contraindicated in pregnancy?",
+   "options": {
+    "A": "MMR",
+    "B": "Inactivated influenza",
+    "C": "Recombinant zoster",
+    "D": "Tdap"
+   },
+   "correct": "A",
+   "explanation": "MMR is live attenuated and contraindicated in pregnancy and severe immunosuppression. Tdap is given in each pregnancy."
+  },
+  {
+   "id": "q_0718ef27",
+   "topics": [
+    "Adult Immunization Schedule"
+   ],
+   "q": "A 52-year-old man asks about herpes zoster prevention. What is the recommended vaccine?",
+   "options": {
+    "A": "Single-dose varicella for all",
+    "B": "Recombinant zoster vaccine, 2 doses, for adults 50 and older",
+    "C": "No vaccine exists",
+    "D": "Live zoster vaccine only"
+   },
+   "correct": "B",
+   "explanation": "Recombinant zoster vaccine (Shingrix) is recommended as two doses for adults 50 and older, including immunocompromised adults 19 and older."
+  },
+  {
+   "id": "q_f09bda26",
+   "topics": [
+    "Preventive Care & Cancer Screening Guidelines"
+   ],
+   "q": "At what age does the USPSTF recommend starting average-risk colorectal cancer screening?",
+   "options": {
+    "A": "65",
+    "B": "45",
+    "C": "55",
+    "D": "35"
+   },
+   "correct": "B",
+   "explanation": "The USPSTF recommends screening from age 45 to 75 in average-risk adults."
+  },
+  {
+   "id": "q_fe372e85",
+   "topics": [
+    "Preventive Care & Cancer Screening Guidelines"
+   ],
+   "q": "A 55-year-old woman asks about breast cancer screening. What does the USPSTF recommend?",
+   "options": {
+    "A": "Annual MRI",
+    "B": "Biennial mammography from age 40 to 74",
+    "C": "No screening until 70",
+    "D": "Breast self-exam only"
+   },
+   "correct": "B",
+   "explanation": "The USPSTF recommends biennial mammography for women aged 40 to 74."
+  },
+  {
+   "id": "q_67249564",
+   "topics": [
+    "Preventive Care & Cancer Screening Guidelines"
+   ],
+   "q": "A 62-year-old man with a 40 pack-year smoking history who quit 5 years ago asks about lung cancer screening. What is recommended?",
+   "options": {
+    "A": "No screening",
+    "B": "Sputum cytology",
+    "C": "Chest radiograph annually",
+    "D": "Annual low-dose CT"
+   },
+   "correct": "D",
+   "explanation": "Annual LDCT is recommended for ages 50 to 80 with 20 or more pack-years who currently smoke or quit within 15 years."
+  },
+  {
+   "id": "q_a4a56b7a",
+   "topics": [
+    "Alcohol Use Disorder: AUDIT Screening & Brief Intervention"
+   ],
+   "q": "Which tool is a 10-item screening questionnaire designed to identify hazardous alcohol use?",
+   "options": {
+    "A": "CAGE-AID only",
+    "B": "CIWA-Ar",
+    "C": "AUDIT",
+    "D": "PHQ-9"
+   },
+   "correct": "C",
+   "explanation": "AUDIT is a 10-item WHO screening tool for hazardous and harmful alcohol use. CIWA-Ar assesses withdrawal severity."
+  },
+  {
+   "id": "q_a962d8fd",
+   "topics": [
+    "Alcohol Use Disorder: AUDIT Screening & Brief Intervention"
+   ],
+   "q": "A patient with moderate alcohol use disorder has completed detoxification and wants to stay abstinent. He has no liver disease and takes no opioids. Which medication is appropriate?",
+   "options": {
+    "A": "Disulfiram only if he is opioid dependent",
+    "B": "Buprenorphine",
+    "C": "Naltrexone",
+    "D": "Lorazepam long-term"
+   },
+   "correct": "C",
+   "explanation": "Naltrexone reduces cravings and is first-line; it is contraindicated with opioid use. Benzodiazepines are not for maintenance."
+  },
+  {
+   "id": "q_96d425d3",
+   "topics": [
+    "Alcohol Use Disorder: AUDIT Screening & Brief Intervention"
+   ],
+   "q": "A 40-year-old man screens positive for risky drinking but has no dependence. What is the best intervention?",
+   "options": {
+    "A": "Inpatient detox",
+    "B": "No action",
+    "C": "Brief intervention with counseling",
+    "D": "Immediate disulfiram"
+   },
+   "correct": "C",
+   "explanation": "SBIRT-style brief intervention is effective for risky drinking without dependence."
+  }
+ ]
+}

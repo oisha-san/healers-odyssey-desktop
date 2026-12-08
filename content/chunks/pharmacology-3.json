@@ -1,0 +1,90 @@
+{
+"specialty": "Pharmacology",
+"topics": [
+{
+"topic": "Oral Contraceptives: Estrogen-Progestin & Progestin-Only",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bisphosphonates: Alendronate, Mechanism & Complications",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Benzodiazepines: Mechanism, Uses, Tolerance & Dependence",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Non-Benzodiazepine Hypnotics (Z-drugs): Zolpidem & Eszopiclone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antiepileptics: Valproate, Carbamazepine, Phenytoin, Levetiracetam",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Newer Antiepileptics: Lamotrigine, Lacosamide, Topiramate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Parkinson's Drugs: Levodopa/Carbidopa, DA Agonists, MAO-B Inhibitors",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antipsychotics: Typical (Haloperidol) vs Atypical (Clozapine, Olanzapine)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Antipsychotic Side Effects: EPS, Tardive Dyskinesia, NMS, Metabolic Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "SSRIs & SNRIs: Mechanism, Indications & Sexual Side Effects",
+"have": 0,
+"need": 3
+},
+{
+"topic": "TCAs & MAOIs: Uses, Overdose & Drug Interactions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Mood Stabilizers: Lithium Toxicity & Monitoring",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Opioid Analgesics: Morphine, Fentanyl, Methadone & Naloxone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "NSAIDs: COX Inhibition, GI Side Effects & Renal Toxicity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Local Anesthetics: Esters vs Amides & Toxicity",
+"have": 0,
+"need": 3
+},
+{
+"topic": "General Anesthetics: Inhalational (MAC) & Intravenous Agents",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuromuscular Blocking Agents: Depolarizing vs Non-depolarizing",
+"have": 0,
+"need": 3
+}
+]
+}

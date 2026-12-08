@@ -1,0 +1,145 @@
+{
+"specialty": "Allergy & Immunology",
+"topics": [
+{
+"topic": "Immune System Overview: Innate vs Adaptive, Humoral vs Cell-Mediated",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypersensitivity Reactions: Type I (IgE), II (Cytotoxic), III (Immune Complex), IV (Delayed)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Allergic Rhinitis: Sensitization, Allergen Testing & Immunotherapy",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Asthma: Atopic Mechanisms, Allergen Avoidance & Biologic Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Food Allergy: IgE-Mediated vs Non-IgE-Mediated, OFC Protocol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peanut Allergy: Oral Immunotherapy (Palforzia) & Epicutaneous Patch",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Nut, Shellfish & Fish Allergy Management",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Allergy: Penicillin Allergy Testing & De-labeling",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Drug Hypersensitivity Syndrome (DRESS) & Serum Sickness",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Latex Allergy: Fruit-Latex Syndrome",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Insect Sting Allergy: Venom Immunotherapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hereditary Angioedema (C1-INH Deficiency): Types I, II & III",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Chronic Urticaria: H1 Antihistamine & Omalizumab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Atopic Dermatitis: Epicutaneous Sensitization & Dupilumab",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Allergic Bronchopulmonary Aspergillosis (ABPA): IgE, Bronchiectasis & Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Eosinophilic Esophagitis: Trigger Foods & Swallowed Fluticasone",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Eosinophilia: Causes, Work-Up & Hypereosinophilic Syndrome",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Primary Immunodeficiency Diseases Overview",
+"have": 0,
+"need": 3
+},
+{
+"topic": "X-Linked Agammaglobulinemia (Bruton's): No B Cells, IVIG",
+"have": 0,
+"need": 3
+},
+{
+"topic": "IgA Deficiency: Most Common Primary ID & Anaphylaxis Risk with Blood Products",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Severe Combined Immunodeficiency (SCID): T & B Cell Defects, BMT",
+"have": 2,
+"need": 1
+},
+{
+"topic": "DiGeorge Syndrome: 22q11.2 Deletion, T Cell Deficiency & Hypocalcemia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Wiskott-Aldrich Syndrome: Thrombocytopenia, Eczema, Immune Deficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Complement Deficiencies: C5–C9 Deficiency & Neisseria Susceptibility",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Phagocyte Disorders: Chronic Granulomatous Disease (DHR Test)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hereditary Periodic Fever Syndromes: FMF, TRAPS, CAPS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Secondary Immunodeficiencies: HIV, Chemotherapy, Steroids",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Biological Agents in Allergy: Anti-IgE, Anti-IL-4/13, Anti-IL-5",
+"have": 0,
+"need": 3
+}
+]
+}

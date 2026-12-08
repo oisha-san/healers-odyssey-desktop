@@ -1,0 +1,85 @@
+{
+"specialty": "Pulmonology",
+"topics": [
+{
+"topic": "Pulmonary Function Tests: Spirometry, DLCO & Interpretation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ABG Interpretation: Acid-Base Disorders & Oxygenation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COPD: GOLD Staging, Phenotypes & Escalating Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COPD Exacerbation: Antibiotic Criteria & NIV",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Asthma: Step Therapy, Severe Asthma & Biologic Agents",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Exercise-Induced Bronchoconstriction",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Bronchiectasis: CF vs Non-CF, Imaging & Airway Clearance",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Cystic Fibrosis: CFTR Modulators (Ivacaftor, Elexacaftor-Tezacaftor)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Embolism: Risk Stratification, Catheter-Directed Therapy",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Chronic Thromboembolic Pulmonary Hypertension (CTEPH)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pulmonary Arterial Hypertension: ERA, PDE5 Inhibitors & Prostacyclins",
+"have": 0,
+"need": 3
+},
+{
+"topic": "ARDS: Berlin Definition, Ventilator Strategy & Prone Positioning",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Community-Acquired Pneumonia: PSI/PORT Score & CURB-65",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hospital-Acquired & Ventilator-Associated Pneumonia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Aspiration Pneumonia & Pneumonitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Pneumocystis Pneumonia (PCP): BAL Diagnosis & TMP-SMX",
+"have": 0,
+"need": 3
+}
+]
+}

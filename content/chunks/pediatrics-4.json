@@ -1,0 +1,105 @@
+{
+"specialty": "Pediatrics",
+"topics": [
+{
+"topic": "Ewing Sarcoma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Type 1 Diabetes Mellitus in Children: Diagnosis & Insulin Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Congenital Hypothyroidism: Newborn Screening",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Growth Hormone Deficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Precocious Puberty & Delayed Puberty",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rickets: Vitamin D Deficiency",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Developmental Dysplasia of the Hip (DDH)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Legg-Calvé-Perthes Disease",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Slipped Capital Femoral Epiphysis (SCFE)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteomyelitis in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Septic Arthritis in Children",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Scoliosis: Adolescent Idiopathic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Attention Deficit Hyperactivity Disorder (ADHD): Diagnosis & Treatment",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Autism Spectrum Disorder: Screening & Early Intervention",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intellectual Disability: Etiology & Support",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Down Syndrome (Trisomy 21): Associated Conditions",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Turner Syndrome: 45,X & Complications",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Klinefelter Syndrome: 47,XXY",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Fragile X Syndrome",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Phenylketonuria (PKU): Newborn Screening & Diet",
+"have": 0,
+"need": 3
+}
+]
+}

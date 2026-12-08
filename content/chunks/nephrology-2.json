@@ -1,0 +1,80 @@
+{
+"specialty": "Nephrology",
+"topics": [
+{
+"topic": "Henoch-Schönlein Purpura Nephritis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Post-Streptococcal GN: Hump-Shaped Deposits & Full-House IF in Lupus Nephritis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lupus Nephritis: ISN/RPS Class I–VI & Hydroxychloroquine",
+"have": 2,
+"need": 1
+},
+{
+"topic": "ANCA-Associated Vasculitis: GPA, MPA & EGPA — Pauci-Immune GN",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Anti-GBM Disease (Goodpasture): Linear IgG & Pulmonary Hemorrhage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rapidly Progressive GN (RPGN): Crescentic GN Pattern",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tubulointerstitial Nephritis: Drug-Induced & Sarcoid",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Polycystic Kidney Disease: ADPKD (PKD1/PKD2) & Tolvaptan",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Renovascular Hypertension: Renal Artery Stenosis & Fibromuscular Dysplasia",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Thrombotic Microangiopathy: TTP, HUS & aHUS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Rhabdomyolysis: Pigmented Casts & Aggressive Hydration",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyponatremia: Hypovolemic, Euvolemic (SIADH) & Hypervolemic Causes",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypernatremia: Free Water Deficit & Correction Rate",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hypokalemia: ECG Changes & Causes (GI, Renal, Redistribution)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Hyperkalemia: ECG Changes, Kayexalate, Patiromer & Emergency Management",
+"have": 0,
+"need": 3
+}
+]
+}

@@ -1,0 +1,704 @@
+[
+ {
+  "specialty": "General Surgery",
+  "topic": "Thyroidectomy: Total vs Hemithyroidectomy & Complications",
+  "q": "A 38-year-old woman has a 1.5 cm papillary thyroid carcinoma confined to one lobe on ultrasound, with no lymphadenopathy, no radiation history, and no extrathyroidal extension. Which is the most appropriate surgical option?",
+  "options": {
+   "A": "Subtotal thyroidectomy",
+   "B": "Lobectomy (hemithyroidectomy) alone",
+   "C": "Total thyroidectomy with modified radical neck dissection",
+   "D": "Total thyroidectomy with prophylactic central neck dissection"
+  },
+  "correct": "B",
+  "explanation": "Low-risk unifocal papillary carcinoma 1-4 cm without adverse features can be treated with lobectomy per ATA guidelines. Total thyroidectomy with neck dissection is reserved for larger, multifocal, or node-positive disease."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Thyroidectomy: Total vs Hemithyroidectomy & Complications",
+  "q": "On postoperative day 2 after total thyroidectomy, a 45-year-old woman reports perioral numbness and tingling in the fingers. Tapping anterior to the ear produces facial twitching. What is the most appropriate immediate treatment?",
+  "options": {
+   "A": "Oral calcium and calcitriol, with IV calcium gluconate if symptoms are severe",
+   "B": "Levothyroxine dose increase",
+   "C": "Oral phosphate supplementation",
+   "D": "IV furosemide"
+  },
+  "correct": "A",
+  "explanation": "Symptomatic hypocalcemia from transient hypoparathyroidism (positive Chvostek sign) is treated with calcium, with IV calcium gluconate for significant symptoms, plus calcitriol. Phosphate would worsen hypocalcemia and levothyroxine is unrelated."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Thyroidectomy: Total vs Hemithyroidectomy & Complications",
+  "q": "After thyroidectomy, a patient has a hoarse, breathy voice but no stridor. Laryngoscopy shows a paralyzed left vocal cord in the paramedian position. Which structure was most likely injured?",
+  "options": {
+   "A": "External branch of the superior laryngeal nerve",
+   "B": "Hypoglossal nerve",
+   "C": "Left vagus nerve at the carotid sheath",
+   "D": "Left recurrent laryngeal nerve"
+  },
+  "correct": "D",
+  "explanation": "Unilateral recurrent laryngeal nerve injury causes hoarseness with an immobile cord. External superior laryngeal nerve injury causes voice fatigue and loss of high pitch with a normally mobile cord."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Parathyroidectomy: Primary Hyperparathyroidism",
+  "q": "A 58-year-old woman has a serum calcium of 11.4 mg/dL with elevated PTH, a 24-hour urine calcium of 380 mg, and a T-score of -2.8 at the distal radius. She is asymptomatic. What is the best next step?",
+  "options": {
+   "A": "Start a thiazide diuretic",
+   "B": "Parathyroidectomy",
+   "C": "Observation with annual calcium only",
+   "D": "Calcium and vitamin D restriction"
+  },
+  "correct": "B",
+  "explanation": "Osteoporosis and other end-organ involvement are indications for surgery in asymptomatic primary hyperparathyroidism, which is the only definitive cure. Thiazides raise calcium and are not appropriate."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Parathyroidectomy: Primary Hyperparathyroidism",
+  "q": "A patient undergoes focused parathyroidectomy for a single adenoma. Which intraoperative finding best confirms cure?",
+  "options": {
+   "A": "A greater than 50% drop in intact PTH 10 minutes after excision, falling into the normal range",
+   "B": "Absence of hypertension on the table",
+   "C": "Frozen section showing chief cells",
+   "D": "Normalized serum phosphate in the operating room"
+  },
+  "correct": "A",
+  "explanation": "Intraoperative PTH, with a short half-life, should fall by more than 50% from the highest baseline to confirm removal of all hyperfunctioning tissue. Frozen section cannot distinguish adenoma from normal gland."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Parathyroidectomy: Primary Hyperparathyroidism",
+  "q": "Three days after parathyroidectomy for severe long-standing hyperparathyroidism with bone disease, a patient develops profound hypocalcemia, hypophosphatemia, and hypomagnesemia despite normal PTH. What is the diagnosis?",
+  "options": {
+   "A": "Vitamin D intoxication",
+   "B": "Hungry bone syndrome",
+   "C": "Permanent hypoparathyroidism",
+   "D": "Pseudohypoparathyroidism"
+  },
+  "correct": "B",
+  "explanation": "Hungry bone syndrome follows rapid remineralization of bone after PTH excess is removed, causing low calcium, phosphate, and magnesium with a preserved PTH. Hypoparathyroidism would show low PTH and high phosphate."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Adrenalectomy: Indications (Pheochromocytoma, Conn's, Cushing's)",
+  "q": "A 40-year-old man with episodic headache, sweating, and palpitations has a 4 cm adrenal mass and elevated plasma free metanephrines. Which preoperative step is most important before adrenalectomy?",
+  "options": {
+   "A": "Glucocorticoid replacement",
+   "B": "Alpha-adrenergic blockade, then beta-blockade",
+   "C": "Diuretic therapy",
+   "D": "Beta-blocker alone"
+  },
+  "correct": "B",
+  "explanation": "Alpha-blockade (phenoxybenzamine or doxazosin) must precede beta-blockade to avoid unopposed alpha stimulation and hypertensive crisis. Volume expansion is also given."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Adrenalectomy: Indications (Pheochromocytoma, Conn's, Cushing's)",
+  "q": "A 45-year-old woman has resistant hypertension, hypokalemia, an elevated aldosterone-to-renin ratio, and a unilateral 1.5 cm adrenal adenoma confirmed by adrenal venous sampling. What is the best treatment?",
+  "options": {
+   "A": "Lifelong spironolactone only",
+   "B": "Laparoscopic unilateral adrenalectomy",
+   "C": "Bilateral adrenalectomy",
+   "D": "ACE inhibitor therapy"
+  },
+  "correct": "B",
+  "explanation": "Unilateral aldosterone-producing adenoma lateralized by venous sampling is cured or improved by adrenalectomy. Spironolactone is for bilateral hyperplasia or non-surgical patients."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Adrenalectomy: Indications (Pheochromocytoma, Conn's, Cushing's)",
+  "q": "A patient undergoes unilateral adrenalectomy for a cortisol-secreting adenoma. Postoperatively she becomes hypotensive and lethargic with hyponatremia. What is the most likely cause?",
+  "options": {
+   "A": "Pheochromocytoma crisis",
+   "B": "Hyperaldosteronism",
+   "C": "Thyroid storm",
+   "D": "Adrenal insufficiency from suppression of the contralateral gland"
+  },
+  "correct": "D",
+  "explanation": "Chronic hypercortisolism suppresses the remaining adrenal via ACTH, so perioperative and postoperative glucocorticoid replacement is required. Hypotension with hyponatremia points to adrenal insufficiency."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Splenectomy: Trauma, Hematologic & Vaccination Requirements",
+  "q": "A 25-year-old man is hypotensive after a motor vehicle collision. FAST shows free fluid in the left upper quadrant, and he remains unstable despite resuscitation. What is the next step?",
+  "options": {
+   "A": "Observation with serial hemoglobin",
+   "B": "CT scan of the abdomen",
+   "C": "Emergency laparotomy with splenectomy or repair",
+   "D": "Splenic artery angioembolization"
+  },
+  "correct": "C",
+  "explanation": "Hemodynamic instability with a positive FAST mandates laparotomy. CT and angioembolization are for stable patients."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Splenectomy: Trauma, Hematologic & Vaccination Requirements",
+  "q": "A 30-year-old woman with immune thrombocytopenia fails corticosteroids and rituximab and has persistent platelets below 20,000/uL. Which procedure offers the highest chance of durable remission?",
+  "options": {
+   "A": "Splenectomy",
+   "B": "Plasma exchange",
+   "C": "Repeated IVIG infusions",
+   "D": "Platelet transfusion"
+  },
+  "correct": "A",
+  "explanation": "Splenectomy removes the main site of platelet destruction and produces sustained remission in about 60-70% of refractory ITP. IVIG is only temporary."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Splenectomy: Trauma, Hematologic & Vaccination Requirements",
+  "q": "A patient is scheduled for elective splenectomy. Which vaccines should be given at least 2 weeks before surgery?",
+  "options": {
+   "A": "Pneumococcal, meningococcal, and Haemophilus influenzae type b",
+   "B": "Rabies and typhoid",
+   "C": "Hepatitis A and varicella",
+   "D": "Oral polio and yellow fever"
+  },
+  "correct": "A",
+  "explanation": "Asplenic patients are at risk of overwhelming post-splenectomy infection from encapsulated organisms: Streptococcus pneumoniae, N. meningitidis, and H. influenzae. Vaccination is ideally completed 2 weeks before surgery."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Liver Resection: Hepatocellular Carcinoma & Metastases",
+  "q": "A 60-year-old man with hepatitis B cirrhosis, Child-Pugh A, normal portal pressures, and bilirubin has a single 4 cm HCC. What is the best treatment?",
+  "options": {
+   "A": "Palliative care only",
+   "B": "Hepatic resection",
+   "C": "Whole-liver radiation",
+   "D": "Systemic chemotherapy"
+  },
+  "correct": "B",
+  "explanation": "A solitary HCC in well-compensated cirrhosis without portal hypertension is treated with resection. Transplant is considered if function is poor or Milan criteria are met with decompensation."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Liver Resection: Hepatocellular Carcinoma & Metastases",
+  "q": "A 55-year-old man had a sigmoid colectomy for adenocarcinoma 1 year ago. CT now shows two resectable metastases in the right hepatic lobe and no extrahepatic disease. What is the best approach?",
+  "options": {
+   "A": "Observation",
+   "B": "Hospice referral",
+   "C": "Liver transplantation",
+   "D": "Hepatic resection of the metastases with adequate liver remnant"
+  },
+  "correct": "D",
+  "explanation": "Resectable colorectal liver metastases with preserved remnant function are treated with resection, offering long-term survival in a substantial proportion. Transplant is not standard."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Liver Resection: Hepatocellular Carcinoma & Metastases",
+  "q": "Before extended right hepatectomy, which measure best helps reduce the risk of postoperative liver failure when the predicted future liver remnant is too small?",
+  "options": {
+   "A": "Portal vein embolization",
+   "B": "TIPS placement",
+   "C": "Increased protein intake",
+   "D": "Hepatic artery ligation"
+  },
+  "correct": "A",
+  "explanation": "Portal vein embolization induces hypertrophy of the future liver remnant before major resection. TIPS lowers portal pressure and does not induce growth."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Liver Transplantation: Indications & MELD Score",
+  "q": "Which laboratory values are used to calculate the MELD score?",
+  "options": {
+   "A": "Bilirubin, INR, creatinine, and sodium",
+   "B": "Platelets, INR, creatinine, and albumin",
+   "C": "Albumin, bilirubin, INR, and ascites",
+   "D": "AST, ALT, bilirubin, and albumin"
+  },
+  "correct": "A",
+  "explanation": "MELD-Na incorporates serum bilirubin, INR, creatinine, and sodium to predict 3-month mortality and prioritize transplant allocation. Albumin and ascites are components of Child-Pugh."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Liver Transplantation: Indications & MELD Score",
+  "q": "A 50-year-old man with cirrhosis has a single 3 cm hepatocellular carcinoma and decompensated liver disease unsuitable for resection. Which criteria define eligibility for transplant?",
+  "options": {
+   "A": "Milan criteria",
+   "B": "Ranson criteria",
+   "C": "Glasgow criteria",
+   "D": "Rome criteria"
+  },
+  "correct": "A",
+  "explanation": "The Milan criteria (single tumor up to 5 cm, or up to 3 tumors each up to 3 cm, without vascular invasion or extrahepatic spread) identify HCC patients with excellent post-transplant outcomes."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Liver Transplantation: Indications & MELD Score",
+  "q": "A 35-year-old woman presents with fulminant liver failure after acetaminophen overdose, with grade III encephalopathy and INR of 6.5 despite N-acetylcysteine. What is the best management?",
+  "options": {
+   "A": "Observation for spontaneous recovery",
+   "B": "Urgent listing for liver transplantation",
+   "C": "Corticosteroid therapy",
+   "D": "Lactulose and discharge"
+  },
+  "correct": "B",
+  "explanation": "Acute liver failure with severe encephalopathy and coagulopathy not responding to NAC is an indication for emergent transplant evaluation. Prognosis criteria such as King's College guide listing."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Esophagectomy: Esophageal Cancer & Technique",
+  "q": "A 62-year-old man with a history of long-standing GERD and Barrett esophagus has dysphagia. Biopsy shows adenocarcinoma of the distal esophagus. Staging shows T2N0M0. What is the preferred treatment?",
+  "options": {
+   "A": "Esophageal stent only",
+   "B": "Esophagectomy, with neoadjuvant therapy considered",
+   "C": "Radiation therapy alone",
+   "D": "Proton pump inhibitor only"
+  },
+  "correct": "B",
+  "explanation": "Resectable distal esophageal adenocarcinoma is treated with esophagectomy, often with neoadjuvant chemoradiation per CROSS trial. Stents are palliative."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Esophagectomy: Esophageal Cancer & Technique",
+  "q": "A patient undergoes Ivor Lewis esophagectomy. Which describes the approach?",
+  "options": {
+   "A": "Cervical and abdominal incisions without thoracotomy",
+   "B": "Abdominal and right thoracic incisions with intrathoracic anastomosis",
+   "C": "Laparoscopic transhiatal approach with no chest entry",
+   "D": "Left thoracoabdominal incision only"
+  },
+  "correct": "B",
+  "explanation": "Ivor Lewis uses laparotomy and right thoracotomy with an intrathoracic anastomosis. The transhiatal approach uses abdominal and cervical incisions without thoracotomy."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Esophagectomy: Esophageal Cancer & Technique",
+  "q": "On postoperative day 5 after esophagectomy, a patient develops fever, tachycardia, and leukocytosis. Contrast esophagram shows extravasation at the anastomosis. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Anastomotic leak",
+   "B": "Gastric outlet obstruction",
+   "C": "Pulmonary embolism",
+   "D": "Chylothorax"
+  },
+  "correct": "A",
+  "explanation": "Anastomotic leak is a feared complication occurring in the first week with sepsis and extravasation of contrast. Chylothorax presents with milky pleural fluid with high triglycerides."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Gastrectomy: Gastric Cancer, Billroth I & II",
+  "q": "A patient has a Billroth II gastrectomy. Which describes the reconstruction?",
+  "options": {
+   "A": "Gastroduodenostomy",
+   "B": "Vagotomy with pyloroplasty",
+   "C": "Gastrojejunostomy with closure of the duodenal stump",
+   "D": "Roux-en-Y esophagojejunostomy only"
+  },
+  "correct": "C",
+  "explanation": "Billroth II connects the remnant stomach to the jejunum (loop gastrojejunostomy) and closes the duodenal stump. Billroth I is gastroduodenostomy."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Gastrectomy: Gastric Cancer, Billroth I & II",
+  "q": "Six weeks after Billroth II gastrectomy, a patient has bilious vomiting, epigastric pain, and postprandial fullness without relief from vomiting. Which is the most likely diagnosis?",
+  "options": {
+   "A": "Alkaline reflux gastritis",
+   "B": "Dumping syndrome",
+   "C": "Gastroparesis",
+   "D": "Peptic ulcer perforation"
+  },
+  "correct": "A",
+  "explanation": "Bile reflux into the remnant stomach causes pain and bilious vomiting unrelieved by emesis. Dumping presents with early vasomotor symptoms and diarrhea after meals."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Gastrectomy: Gastric Cancer, Billroth I & II",
+  "q": "A 65-year-old man has gastric adenocarcinoma of the distal antrum with no metastases. What is the standard surgical procedure?",
+  "options": {
+   "A": "Truncal vagotomy alone",
+   "B": "Endoscopic mucosal resection",
+   "C": "Wedge resection",
+   "D": "Subtotal gastrectomy with D2 lymphadenectomy and negative margins"
+  },
+  "correct": "D",
+  "explanation": "Curative resection requires adequate margins and regional lymphadenectomy; subtotal gastrectomy is appropriate for distal tumors. Endoscopic resection is for early mucosal lesions only."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Bariatric Surgery: RYGB, Sleeve Gastrectomy & Band",
+  "q": "A 40-year-old woman with BMI 42 and severe GERD requests bariatric surgery. Which operation is generally preferred?",
+  "options": {
+   "A": "Sleeve gastrectomy",
+   "B": "Adjustable gastric banding",
+   "C": "Roux-en-Y gastric bypass",
+   "D": "Intragastric balloon"
+  },
+  "correct": "C",
+  "explanation": "RYGB is preferred in obese patients with significant GERD because sleeve gastrectomy can worsen reflux. It also yields strong weight loss and diabetes remission."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Bariatric Surgery: RYGB, Sleeve Gastrectomy & Band",
+  "q": "After Roux-en-Y gastric bypass, a patient develops sweating, palpitations, and diarrhea 20 minutes after meals. What is the best initial management?",
+  "options": {
+   "A": "Dietary modification with small frequent low-carbohydrate meals",
+   "B": "Parenteral nutrition",
+   "C": "Reoperation with reversal",
+   "D": "Octreotide infusion"
+  },
+  "correct": "A",
+  "explanation": "Early dumping is managed first with dietary changes; octreotide is used in refractory cases."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Bariatric Surgery: RYGB, Sleeve Gastrectomy & Band",
+  "q": "Which micronutrient deficiency is classically associated with Roux-en-Y gastric bypass, due to loss of intrinsic factor interaction and acid?",
+  "options": {
+   "A": "Vitamin C",
+   "B": "Vitamin K",
+   "C": "Sodium",
+   "D": "Vitamin B12"
+  },
+  "correct": "D",
+  "explanation": "Bypass of the stomach reduces acid and intrinsic factor availability, causing B12 deficiency along with iron and calcium malabsorption."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Abdominal Trauma: FAST Exam, Damage Control Surgery",
+  "q": "A 30-year-old man hit by a car is hypotensive with HR 130 and abdominal distension. FAST shows free fluid in Morison pouch. What is the next step?",
+  "options": {
+   "A": "Immediate exploratory laparotomy",
+   "B": "CT scan with contrast",
+   "C": "Diagnostic peritoneal lavage",
+   "D": "Admit for observation"
+  },
+  "correct": "A",
+  "explanation": "Hemodynamic instability with positive FAST requires laparotomy without delay. CT is for stable patients."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Abdominal Trauma: FAST Exam, Damage Control Surgery",
+  "q": "Which triad of conditions defines the lethal triad that prompts damage control surgery?",
+  "options": {
+   "A": "Hypotension, hypoxia, and hyperglycemia",
+   "B": "Hypothermia, acidosis, and coagulopathy",
+   "C": "Fever, tachycardia, and leukocytosis",
+   "D": "Hypokalemia, hypocalcemia, and hypomagnesemia"
+  },
+  "correct": "B",
+  "explanation": "Hypothermia, acidosis, and coagulopathy create a vicious cycle; damage control limits surgery to hemorrhage and contamination control with delayed definitive repair."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Abdominal Trauma: FAST Exam, Damage Control Surgery",
+  "q": "A stable patient with blunt abdominal trauma has a CT showing a grade III splenic laceration without active extravasation. What is the best management?",
+  "options": {
+   "A": "Emergent laparotomy",
+   "B": "Discharge home",
+   "C": "Immediate splenectomy",
+   "D": "Nonoperative management with serial exams and monitoring"
+  },
+  "correct": "D",
+  "explanation": "Hemodynamically stable patients with splenic injury are managed nonoperatively with monitoring, with angioembolization for blush."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Thoracic Trauma: Rib Fractures, Pneumothorax & Hemothorax",
+  "q": "A 28-year-old man with a stab wound to the chest is dyspneic with absent breath sounds on the right, hypotension, distended neck veins, and tracheal deviation to the left. What is the immediate next step?",
+  "options": {
+   "A": "Chest radiograph",
+   "B": "CT chest",
+   "C": "Intubation only",
+   "D": "Needle decompression followed by chest tube"
+  },
+  "correct": "D",
+  "explanation": "Tension pneumothorax is a clinical diagnosis requiring immediate decompression. Imaging delays life-saving treatment."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Thoracic Trauma: Rib Fractures, Pneumothorax & Hemothorax",
+  "q": "A trauma patient has a chest tube placed for hemothorax with 1,500 mL of blood returned immediately. What is the indication for thoracotomy?",
+  "options": {
+   "A": "Initial output of 1,500 mL or ongoing output above 200 mL per hour",
+   "B": "Presence of any blood on chest radiograph",
+   "C": "Pleural effusion on ultrasound",
+   "D": "Output of 100 mL in the first hour"
+  },
+  "correct": "A",
+  "explanation": "Massive hemothorax (1,500 mL initial or more than 200 mL/h for 2-4 hours) requires operative exploration."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Thoracic Trauma: Rib Fractures, Pneumothorax & Hemothorax",
+  "q": "A 70-year-old woman has multiple right rib fractures (ribs 4 to 8) and pain-limited breathing with SpO2 of 90%. What is the best intervention to prevent pneumonia?",
+  "options": {
+   "A": "Rib binding with a tight wrap",
+   "B": "Prophylactic intubation",
+   "C": "Multimodal analgesia including regional block or epidural",
+   "D": "Bed rest and sedation"
+  },
+  "correct": "C",
+  "explanation": "Adequate analgesia allows deep breathing and coughing and reduces pulmonary complications, especially in the elderly. Binding restricts ventilation."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Vascular Surgery: AAA Repair, Carotid Endarterectomy",
+  "q": "A 68-year-old man has an asymptomatic 5.8 cm infrarenal abdominal aortic aneurysm. What is the best management?",
+  "options": {
+   "A": "Elective repair",
+   "B": "Repeat in 5 years",
+   "C": "Annual ultrasound",
+   "D": "Beta-blocker only"
+  },
+  "correct": "A",
+  "explanation": "Repair is indicated for AAA 5.5 cm or larger in men, or if growing more than 1 cm per year or symptomatic."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Vascular Surgery: AAA Repair, Carotid Endarterectomy",
+  "q": "A 66-year-old man has a transient episode of left monocular blindness. Duplex shows 80% stenosis of the ipsilateral internal carotid artery. What is the best treatment?",
+  "options": {
+   "A": "Carotid endarterectomy with medical therapy",
+   "B": "Warfarin",
+   "C": "Observation",
+   "D": "Aspirin alone"
+  },
+  "correct": "A",
+  "explanation": "Symptomatic carotid stenosis of 70-99% benefits from endarterectomy within 2 weeks of the event."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Vascular Surgery: AAA Repair, Carotid Endarterectomy",
+  "q": "A man with a known AAA presents with sudden severe abdominal and back pain, hypotension, and a pulsatile abdominal mass. What is the next step?",
+  "options": {
+   "A": "Immediate operative repair",
+   "B": "CT angiography",
+   "C": "Observation",
+   "D": "Blood pressure lowering with esmolol"
+  },
+  "correct": "A",
+  "explanation": "A ruptured AAA in an unstable patient requires immediate repair. Permissive hypotension is used; imaging delays care."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Peripheral Vascular Disease: Bypass Surgery & Amputation",
+  "q": "A 65-year-old smoker has calf claudication at 100 meters, which does not improve despite 3 months of supervised exercise, smoking cessation, and cilostazol. ABI is 0.6. What is the next step?",
+  "options": {
+   "A": "Continued observation without change",
+   "B": "Immediate amputation",
+   "C": "Warfarin",
+   "D": "Imaging and consideration of revascularization"
+  },
+  "correct": "D",
+  "explanation": "Lifestyle-limiting claudication refractory to optimal medical therapy may warrant revascularization after imaging."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Peripheral Vascular Disease: Bypass Surgery & Amputation",
+  "q": "A diabetic patient has rest pain, a non-healing heel ulcer, and absent pedal pulses with ABI of 0.3. What is the diagnosis?",
+  "options": {
+   "A": "Intermittent claudication",
+   "B": "Chronic limb-threatening ischemia",
+   "C": "Venous insufficiency",
+   "D": "Diabetic neuropathy alone"
+  },
+  "correct": "B",
+  "explanation": "Rest pain or tissue loss with severely reduced ABI defines chronic limb-threatening ischemia requiring revascularization."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Peripheral Vascular Disease: Bypass Surgery & Amputation",
+  "q": "A patient with acute limb ischemia has a cold, pulseless, paralyzed leg with anesthesia of the foot. What is the best next step?",
+  "options": {
+   "A": "Immediate heparin and urgent revascularization or amputation",
+   "B": "Compression stockings",
+   "C": "Observation",
+   "D": "Oral aspirin"
+  },
+  "correct": "A",
+  "explanation": "Class III ischemia indicates irreversible damage; urgent revascularization or amputation with heparin is required."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Skin & Soft Tissue: Cysts, Lipomas, Melanoma Excision",
+  "q": "A 45-year-old has a 1.2 mm thick melanoma on the back. What is the recommended wide excision margin?",
+  "options": {
+   "A": "1 to 2 cm",
+   "B": "5 mm",
+   "C": "5 cm",
+   "D": "3 cm"
+  },
+  "correct": "A",
+  "explanation": "Breslow thickness 1.01-2 mm warrants 1-2 cm margins; more than 2 mm requires 2 cm."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Skin & Soft Tissue: Cysts, Lipomas, Melanoma Excision",
+  "q": "A 30-year-old has a mobile, soft, painless, rubbery mass in the subcutaneous tissue of the shoulder that has grown slowly. What is the most likely diagnosis?",
+  "options": {
+   "A": "Lymphoma",
+   "B": "Epidermoid cyst",
+   "C": "Liposarcoma",
+   "D": "Lipoma"
+  },
+  "correct": "D",
+  "explanation": "Lipomas are soft, mobile, painless subcutaneous fatty tumors. Liposarcomas are usually deep and larger."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Skin & Soft Tissue: Cysts, Lipomas, Melanoma Excision",
+  "q": "A patient has a painless dome-shaped nodule with a central punctum that occasionally discharges cheesy material. What is the best definitive treatment?",
+  "options": {
+   "A": "Oral antibiotics",
+   "B": "Cryotherapy",
+   "C": "Incision and drainage only",
+   "D": "Complete excision of the cyst wall"
+  },
+  "correct": "D",
+  "explanation": "Epidermoid cysts recur unless the entire cyst wall is excised."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Necrotizing Fasciitis: Surgical Debridement Emergency",
+  "q": "A diabetic man has rapidly spreading erythema of the thigh, pain out of proportion to the exam, bullae, and hypotension. What is the most important step?",
+  "options": {
+   "A": "Topical therapy",
+   "B": "Oral antibiotics and observation",
+   "C": "MRI before any intervention",
+   "D": "Emergent surgical debridement with broad-spectrum antibiotics"
+  },
+  "correct": "D",
+  "explanation": "Necrotizing fasciitis requires immediate surgical exploration and debridement; delay increases mortality."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Necrotizing Fasciitis: Surgical Debridement Emergency",
+  "q": "Which empiric antibiotic regimen is appropriate for necrotizing soft tissue infection?",
+  "options": {
+   "A": "Vancomycin plus piperacillin-tazobactam plus clindamycin",
+   "B": "Oral ciprofloxacin",
+   "C": "Cephalexin alone",
+   "D": "Fluconazole"
+  },
+  "correct": "A",
+  "explanation": "Broad coverage for MRSA, gram-negatives, and anaerobes is needed; clindamycin suppresses toxin production."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Necrotizing Fasciitis: Surgical Debridement Emergency",
+  "q": "Intraoperatively, the surgeon finds gray, necrotic fascia with thin foul-smelling dishwater fluid and no resistance to blunt finger dissection. What does this indicate?",
+  "options": {
+   "A": "Positive finger test confirming necrotizing fasciitis",
+   "B": "Normal fascia",
+   "C": "Abscess only",
+   "D": "Simple cellulitis"
+  },
+  "correct": "A",
+  "explanation": "Lack of resistance to finger dissection along the fascial plane is a classic intraoperative sign."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Drain & Ostomy Management",
+  "q": "A patient with a new ileostomy has high output of 2 L per day with dizziness and elevated creatinine. What is the best initial management?",
+  "options": {
+   "A": "Immediate reversal",
+   "B": "Stoma revision only",
+   "C": "Increase oral fiber",
+   "D": "Fluid and electrolyte replacement with antimotility agents"
+  },
+  "correct": "D",
+  "explanation": "High-output stoma causes dehydration; replace fluids and use loperamide."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Drain & Ostomy Management",
+  "q": "A closed suction drain is placed after pancreatic resection. Elevated drain amylase is most consistent with which complication?",
+  "options": {
+   "A": "Hematoma",
+   "B": "Chylous leak",
+   "C": "Bile leak",
+   "D": "Pancreatic fistula"
+  },
+  "correct": "D",
+  "explanation": "High amylase drain fluid indicates a pancreatic fistula."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Drain & Ostomy Management",
+  "q": "On the first postoperative day, a colostomy stoma appears dusky and dark. What is the next step?",
+  "options": {
+   "A": "Test tube assessment to determine depth of ischemia",
+   "B": "Reassure and discharge",
+   "C": "Immediate reoperation",
+   "D": "Apply warm compresses only"
+  },
+  "correct": "A",
+  "explanation": "Test tube and lubricated light assessment determines whether ischemia is superficial or extends below fascia, which requires revision."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Laparoscopic Principles & Complications",
+  "q": "Which is a known physiologic effect of CO2 pneumoperitoneum?",
+  "options": {
+   "A": "Increased cardiac output always",
+   "B": "Decreased venous return and increased systemic vascular resistance",
+   "C": "Decreased intrathoracic pressure",
+   "D": "Hypocapnia"
+  },
+  "correct": "B",
+  "explanation": "Pneumoperitoneum raises intra-abdominal pressure, decreasing venous return and raising SVR and CO2 absorption."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Laparoscopic Principles & Complications",
+  "q": "During laparoscopy, a patient suddenly develops hypotension, a mill-wheel murmur, and a drop in end-tidal CO2. What is the diagnosis?",
+  "options": {
+   "A": "Gas embolism",
+   "B": "MI",
+   "C": "Pneumothorax",
+   "D": "Anaphylaxis"
+  },
+  "correct": "A",
+  "explanation": "CO2 embolism produces a mill-wheel murmur and sudden hemodynamic collapse; place patient in left lateral decubitus Trendelenburg."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Laparoscopic Principles & Complications",
+  "q": "A patient has pain at a 12 mm trocar site, bulging, and obstruction days after laparoscopic surgery. What is the likely diagnosis?",
+  "options": {
+   "A": "Seroma",
+   "B": "Port-site hernia",
+   "C": "Port-site infection",
+   "D": "Pneumoperitoneum"
+  },
+  "correct": "B",
+  "explanation": "Fascial defects at 10 mm or larger port sites predispose to hernia with bowel incarceration."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Robotic Surgery: Da Vinci System & Applications",
+  "q": "Which is a key advantage of the da Vinci robotic system over conventional laparoscopy?",
+  "options": {
+   "A": "Tactile feedback",
+   "B": "Shorter setup time",
+   "C": "Lower cost",
+   "D": "3D visualization and wristed instruments with improved dexterity"
+  },
+  "correct": "D",
+  "explanation": "The system offers 3D high-definition view, tremor filtering, and articulated instruments, but lacks haptic feedback and costs more."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Robotic Surgery: Da Vinci System & Applications",
+  "q": "Which surgery is among the most common robotic applications?",
+  "options": {
+   "A": "Cardiac transplant",
+   "B": "Radical prostatectomy",
+   "C": "Hip replacement",
+   "D": "Craniotomy"
+  },
+  "correct": "B",
+  "explanation": "Robotic prostatectomy is the most widely adopted robotic procedure in the US."
+ },
+ {
+  "specialty": "General Surgery",
+  "topic": "Robotic Surgery: Da Vinci System & Applications",
+  "q": "What is a recognized limitation of robotic surgery?",
+  "options": {
+   "A": "Inability to scale motion",
+   "B": "Poor visualization",
+   "C": "Lack of haptic feedback",
+   "D": "Limited instrument motion"
+  },
+  "correct": "C",
+  "explanation": "Surgeons cannot feel tissue tension, requiring visual cues."
+ }
+]

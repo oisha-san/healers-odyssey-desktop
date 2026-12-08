@@ -1,0 +1,85 @@
+{
+"specialty": "Radiology",
+"topics": [
+{
+"topic": "CT Chest: Pulmonary Embolism Protocol & Clot Burden",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Chest: Lung Nodule Assessment — Fleischner Society Guidelines",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Chest: Interstitial Lung Disease Patterns (UIP, NSIP, HP)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Chest: Aortic Dissection & Aneurysm",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Abdomen/Pelvis: Appendicitis & Perforation",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Abdomen/Pelvis: Diverticulitis & Hinchey Classification",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Abdomen/Pelvis: Renal & Ureteral Calculi (Non-contrast)",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Abdomen/Pelvis: Liver Masses — HCC, Metastases, Hemangioma",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Abdomen/Pelvis: Pancreatic Pathology",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CT Angiography: Coronary, Pulmonary & Peripheral Vasculature",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Physics: T1, T2, FLAIR, DWI & ADC Maps",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Brain: Stroke DWI/ADC, T2 Hyperintensities & Enhancement",
+"have": 2,
+"need": 1
+},
+{
+"topic": "MRI Brain: Tumor Characterization — Primary vs Metastatic",
+"have": 2,
+"need": 1
+},
+{
+"topic": "MRI Brain: Multiple Sclerosis — McDonald Criteria & Lesion Location",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Brain: Dementia Patterns — Atrophy Distribution",
+"have": 0,
+"need": 3
+},
+{
+"topic": "MRI Brain: Posterior Fossa & Brainstem Lesions",
+"have": 0,
+"need": 3
+}
+]
+}

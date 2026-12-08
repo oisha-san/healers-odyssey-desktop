@@ -1,0 +1,95 @@
+{
+"specialty": "Neurology",
+"topics": [
+{
+"topic": "Vascular Dementia: Stepwise Progression & CV Risk Control",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Lewy Body Dementia: Visual Hallucinations & DaTscan",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Frontotemporal Dementia: Behavioral vs Language Variants",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Parkinson's Disease: Bradykinesia, Rigidity, Tremor, Postural Instability & Levodopa",
+"have": 2,
+"need": 1
+},
+{
+"topic": "Parkinson's Plus Syndromes: PSP, MSA & CBS",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Huntington's Disease: CAG Repeat, Chorea & Psychiatric Features",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Essential Tremor: Intention vs Rest & Propranolol",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Dystonia: Focal (Torticollis), Segmental & Generalized",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Multiple Sclerosis: McDonald Criteria, Relapsing-Remitting & DMTs",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Neuromyelitis Optica (Devic's): AQP4-IgG & MOGAD",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Guillain-Barré Syndrome: Ascending Paralysis, CSF Albumin-Cell Dissociation & IVIG",
+"have": 0,
+"need": 3
+},
+{
+"topic": "CIDP: Steroid vs IVIG vs Plasmapheresis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Myasthenia Gravis: AChR Antibodies, Edrophonium Test & Thymectomy",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Lambert-Eaton Syndrome: VGCC Antibodies & Paraneoplastic",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Amyotrophic Lateral Sclerosis (ALS): UMN + LMN Signs & Riluzole",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Spinal Muscular Atrophy: SMN1 Deletion & Nusinersen",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Peripheral Neuropathy: Axonal vs Demyelinating, Length-Dependent",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Diabetic Peripheral Neuropathy: Painful & Loss of Protective Sensation",
+"have": 0,
+"need": 3
+}
+]
+}

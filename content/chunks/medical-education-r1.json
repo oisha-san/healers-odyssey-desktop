@@ -1,0 +1,150 @@
+{
+"specialty": "Medical Education",
+"topics": [
+{
+"topic": "Medical Curriculum Design: Outcome-Based Education & Competency Frameworks",
+"have": 0,
+"need": 1
+},
+{
+"topic": "USMLE Step 1, 2 & 3: Exam Structure, Content Blueprint & Study Strategies",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Problem-Based Learning (PBL): Process, Tutor Role & Assessment",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Team-Based Learning (TBL): Readiness Assurance & Application Exercise",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Case-Based Learning & Clinical Reasoning Development",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Simulation in Medical Education: High-Fidelity Manikins & OSCE",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Standardized Patients (SP): Development, Training & Scoring",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Clinical Reasoning: Hypothetico-Deductive vs Pattern Recognition",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Diagnostic Errors: Cognitive Bias (Anchoring, Premature Closure, Availability)",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Feedback in Medical Education: Formative vs Summative, Feedback Conversations",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Workplace-Based Assessment: Mini-CEX, DOPS & Multi-Source Feedback",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Entrustable Professional Activities (EPAs): Milestones & Progression",
+"have": 0,
+"need": 1
+},
+{
+"topic": "ACGME Competencies: Medical Knowledge, Patient Care, ICS, SBP, PBLI, Professionalism",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Medical Student Well-being: Burnout Recognition & Prevention",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Physician Burnout: Maslach Inventory, Moral Injury & Systemic Solutions",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Impostor Syndrome in Medical Training",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Teaching at the Bedside: Role Modeling, Questioning & One-Minute Preceptor",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Flipped Classroom & E-learning in Medicine",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Portfolio-Based Assessment in Medical Education",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Journal Club: Critical Appraisal Skills & Evidence Evaluation",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Interprofessional Education (IPE): Team Dynamics & Communication",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Professionalism & Medical Ethics in Training",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Humanism in Medicine: Empathy, Compassion & Narrative Medicine",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Health Literacy & Plain Language Communication",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Teaching Procedural Skills: Cognitive Task Analysis & Deliberate Practice",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Remediation in Medical Education: Identification & Structured Support",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Assessment of Clinical Competence: Boards, Licensing & Re-certification",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Continuing Medical Education (CME): Maintenance of Certification (MOC)",
+"have": 0,
+"need": 1
+},
+{
+"topic": "Future of Medical Education: AI, Virtual Reality & Adaptive Learning",
+"have": 0,
+"need": 1
+}
+]
+}

@@ -1,0 +1,90 @@
+{
+"specialty": "Infectious Diseases",
+"topics": [
+{
+"topic": "Clostridioides difficile: Severity Classification, Fidaxomicin & Fecal Microbiota Transplant",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Staphylococcal Bacteremia: Echocardiography Indications & Duration",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Infective Endocarditis: Modified Duke Criteria & Surgical Indications",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Septic Arthritis: Joint Aspiration & Arthrocentesis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Osteomyelitis: Hematogenous vs Contiguous, Imaging & Bone Biopsy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Community-Acquired Pneumonia: CURB-65, Pathogen Selection & Outpatient vs Inpatient",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Influenza: Oseltamivir Criteria, Resistance & Vaccination",
+"have": 0,
+"need": 3
+},
+{
+"topic": "COVID-19: Remdesivir, Paxlovid, Dexamethasone & Anticoagulation Criteria",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Meningitis: LP Interpretation, Empiric Coverage & Dexamethasone",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Encephalitis: HSV (Temporal Lobe) PCR & Acyclovir",
+"have": 1,
+"need": 2
+},
+{
+"topic": "Sexually Transmitted Infections: Chlamydia, Gonorrhea, Syphilis, LGV & PID",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Herpes Genitalis: Primary vs Recurrent & Suppressive Therapy",
+"have": 0,
+"need": 3
+},
+{
+"topic": "HPV: Genital Warts, Cervical Cancer Prevention & Vaccination",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Urinary Tract Infections: Uncomplicated, Complicated & Catheter-Associated",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Intra-Abdominal Infections: Peritonitis, Liver Abscess & Empiric Coverage",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Skin & Soft Tissue Infections: Cellulitis, Abscess, Necrotizing Fasciitis",
+"have": 0,
+"need": 3
+},
+{
+"topic": "Tick-Borne Diseases: Lyme, RMSF, Ehrlichiosis & Anaplasmosis",
+"have": 0,
+"need": 3
+}
+]
+}

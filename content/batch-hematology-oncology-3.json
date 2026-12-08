@@ -1,0 +1,626 @@
+[
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "von Willebrand Disease: Types I–III & DDAVP",
+  "q": "An 8-year-old boy has recurrent epistaxis and prolonged bleeding after a tonsillectomy. His father has easy bruising. Platelet count is normal, bleeding time is prolonged, aPTT is mildly prolonged, and ristocetin cofactor activity is reduced. Which diagnosis is most likely?",
+  "options": {
+   "A": "Type 1 von Willebrand disease",
+   "B": "Type 3 von Willebrand disease",
+   "C": "Hemophilia A",
+   "D": "Glanzmann thrombasthenia"
+  },
+  "correct": "A",
+  "explanation": "Type 1 vWD is the most common form: autosomal dominant partial quantitative deficiency with mild mucocutaneous bleeding. Type 3 is a near-complete absence with severe bleeding, and hemophilia A has a normal bleeding time and no ristocetin defect."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "von Willebrand Disease: Types I–III & DDAVP",
+  "q": "A 20-year-old woman with type 1 von Willebrand disease needs a dental extraction. Desmopressin is given. What is the mechanism by which it corrects her bleeding tendency?",
+  "options": {
+   "A": "Inhibition of plasmin-mediated fibrinolysis",
+   "B": "Increased hepatic synthesis of factor VIII only",
+   "C": "Release of stored von Willebrand factor from endothelial Weibel-Palade bodies",
+   "D": "Stimulation of megakaryocyte platelet production"
+  },
+  "correct": "C",
+  "explanation": "DDAVP triggers release of stored vWF (and factor VIII) from endothelial cells, which works in type 1 where vWF is made but low. Inhibition of fibrinolysis describes tranexamic acid."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "von Willebrand Disease: Types I–III & DDAVP",
+  "q": "A 6-year-old boy has recurrent hemarthroses and severe mucosal bleeding. vWF antigen is undetectable and factor VIII activity is 5%. He is scheduled for surgery. What is the most appropriate perioperative therapy?",
+  "options": {
+   "A": "vWF-containing plasma-derived factor VIII concentrate",
+   "B": "Intranasal desmopressin",
+   "C": "Platelet transfusion",
+   "D": "Vitamin K"
+  },
+  "correct": "A",
+  "explanation": "Type 3 vWD has no vWF to release, so desmopressin is ineffective and replacement with vWF-containing concentrate is needed. Platelet transfusion does not supply adequate vWF and vitamin K does not help."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hypercoagulable States: Factor V Leiden, Protein C/S Deficiency, Antithrombin III",
+  "q": "A 28-year-old woman taking an oral contraceptive develops a left leg DVT. Her mother had a pulmonary embolism at age 40. The aPTT does not shorten as expected with added activated protein C. What is the underlying defect?",
+  "options": {
+   "A": "Deficiency of antithrombin",
+   "B": "Factor V mutation (R506Q) resistant to cleavage by activated protein C",
+   "C": "Prothrombin G20210A mutation",
+   "D": "Deficiency of protein S"
+  },
+  "correct": "B",
+  "explanation": "Factor V Leiden is the most common inherited thrombophilia and causes APC resistance. Prothrombin G20210A raises prothrombin levels and does not cause APC resistance."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hypercoagulable States: Factor V Leiden, Protein C/S Deficiency, Antithrombin III",
+  "q": "A 45-year-old man starts warfarin for a DVT without a heparin overlap. On day 3 he develops painful, well-demarcated skin lesions on the thighs that progress to necrosis. Which underlying condition is most likely?",
+  "options": {
+   "A": "Antithrombin deficiency",
+   "B": "Prothrombin gene mutation",
+   "C": "Hyperhomocysteinemia",
+   "D": "Protein C deficiency"
+  },
+  "correct": "D",
+  "explanation": "Protein C has a short half-life, so warfarin lowers it before factors II and X, creating a transient hypercoagulable state with dermal microvascular thrombosis. Antithrombin deficiency causes heparin resistance, not warfarin necrosis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hypercoagulable States: Factor V Leiden, Protein C/S Deficiency, Antithrombin III",
+  "q": "A 32-year-old man with recurrent DVTs has a persistently normal aPTT despite escalating doses of unfractionated heparin. Which deficiency best explains this?",
+  "options": {
+   "A": "Protein C",
+   "B": "Antithrombin",
+   "C": "Factor V (Leiden mutation)",
+   "D": "Factor VIII"
+  },
+  "correct": "B",
+  "explanation": "Heparin acts by potentiating antithrombin, so deficiency causes heparin resistance. Protein C deficiency and factor V Leiden do not alter heparin's effect."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Anticoagulation Management: Bridging, Reversal & Peri-procedural Holding",
+  "q": "A 70-year-old man on warfarin for atrial fibrillation has an INR of 12 on routine testing. He has no bleeding. What is the most appropriate management?",
+  "options": {
+   "A": "Continue warfarin at a reduced dose with no other action",
+   "B": "Fresh frozen plasma infusion",
+   "C": "Hold warfarin and give oral vitamin K",
+   "D": "Protamine sulfate"
+  },
+  "correct": "C",
+  "explanation": "For INR above 10 without bleeding, guidelines advise holding warfarin and giving oral vitamin K. FFP is reserved for bleeding when PCC is unavailable and protamine reverses heparin."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Anticoagulation Management: Bridging, Reversal & Peri-procedural Holding",
+  "q": "A 78-year-old woman on warfarin has an acute intracerebral hemorrhage. INR is 4.8. Which is the best reversal strategy?",
+  "options": {
+   "A": "4-factor prothrombin complex concentrate plus IV vitamin K",
+   "B": "Fresh frozen plasma alone",
+   "C": "Oral vitamin K alone",
+   "D": "Protamine sulfate"
+  },
+  "correct": "A",
+  "explanation": "Life-threatening warfarin-related bleeding needs rapid factor replacement with 4-factor PCC plus IV vitamin K for sustained effect. FFP alone is slow and volume-heavy, and oral vitamin K alone is too slow."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Anticoagulation Management: Bridging, Reversal & Peri-procedural Holding",
+  "q": "A 68-year-old man with nonvalvular atrial fibrillation (CHA2DS2-VASc 3, no prior stroke) takes warfarin and is scheduled for colonoscopy with likely polypectomy. What is the best perioperative plan?",
+  "options": {
+   "A": "Stop warfarin and bridge with therapeutic enoxaparin",
+   "B": "Continue warfarin through the procedure with INR 3.5",
+   "C": "Stop warfarin about 5 days before the procedure without heparin bridging",
+   "D": "Replace warfarin with aspirin permanently"
+  },
+  "correct": "C",
+  "explanation": "The BRIDGE trial showed bridging in AF increases bleeding without reducing thromboembolism. Warfarin is held about 5 days and resumed afterward without bridging."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Blood Transfusion: Compatibility, Reactions & Maximum Surgical Blood Order",
+  "q": "A 25-year-old woman with blood type AB, Rh-negative needs an emergent red cell transfusion. Which unit is the most appropriate?",
+  "options": {
+   "A": "O-positive",
+   "B": "A-positive",
+   "C": "B-positive",
+   "D": "O-negative"
+  },
+  "correct": "D",
+  "explanation": "Type AB recipients have no anti-A or anti-B, so any ABO group is compatible, but an Rh-negative woman of childbearing age should receive Rh-negative cells to avoid alloimmunization. Rh-positive units risk anti-D formation."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Blood Transfusion: Compatibility, Reactions & Maximum Surgical Blood Order",
+  "q": "A patient develops a temperature of 38.9 C and chills 90 minutes into a red cell transfusion. There is no hypotension, hemoglobinuria or dyspnea, and the direct Coombs test and repeat crossmatch are negative. What is the cause?",
+  "options": {
+   "A": "ABO-incompatible donor red cells",
+   "B": "Recipient antibodies reacting with donor leukocytes and cytokines in the product",
+   "C": "Donor anti-HLA antibodies against recipient neutrophils",
+   "D": "IgA deficiency in the recipient"
+  },
+  "correct": "B",
+  "explanation": "This is a febrile nonhemolytic reaction, caused by cytokines and recipient antibodies against donor WBCs, and is a diagnosis of exclusion. ABO incompatibility would produce hemolysis and a positive workup."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Blood Transfusion: Compatibility, Reactions & Maximum Surgical Blood Order",
+  "q": "A 40-year-old man with Hb 13.5 g/dL and a negative antibody screen is scheduled for an elective laparoscopic cholecystectomy. According to a maximum surgical blood order schedule, what is the appropriate preoperative blood bank order?",
+  "options": {
+   "A": "Crossmatch 2 units",
+   "B": "Crossmatch 4 units",
+   "C": "Autologous donation of 2 units",
+   "D": "Type and screen only"
+  },
+  "correct": "D",
+  "explanation": "MSBOS recommends type and screen for procedures with low likelihood of transfusion, avoiding unnecessary crossmatching. Units can be crossmatched rapidly if needed."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hematopoietic Stem Cell Transplantation: Autologous vs Allogeneic, Conditioning",
+  "q": "A 42-year-old man with high-risk AML in first remission has an HLA-matched sibling. Allogeneic rather than autologous transplantation is favored mainly because of which feature?",
+  "options": {
+   "A": "Graft-versus-leukemia effect and a tumor-free graft",
+   "B": "Lower risk of graft-versus-host disease",
+   "C": "No need for conditioning",
+   "D": "Faster neutrophil recovery from tumor cells"
+  },
+  "correct": "A",
+  "explanation": "Allogeneic grafts provide donor immune-mediated antileukemic activity and are free of contaminating tumor cells, at the cost of GVHD. Autologous transplant carries no GVHD risk but no graft-versus-tumor effect."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hematopoietic Stem Cell Transplantation: Autologous vs Allogeneic, Conditioning",
+  "q": "A 58-year-old man has relapsed diffuse large B-cell lymphoma that responded to salvage chemotherapy. Which transplant approach is standard?",
+  "options": {
+   "A": "Allogeneic transplant from a matched unrelated donor with no conditioning",
+   "B": "Syngeneic transplant only",
+   "C": "High-dose chemotherapy with autologous stem cell rescue",
+   "D": "Donor lymphocyte infusion alone"
+  },
+  "correct": "C",
+  "explanation": "Chemosensitive relapsed DLBCL is treated with high-dose therapy and autologous stem cell rescue, which avoids GVHD. Allogeneic transplant is reserved for select refractory or post-autologous relapse."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Hematopoietic Stem Cell Transplantation: Autologous vs Allogeneic, Conditioning",
+  "q": "A 68-year-old man with AML in remission and significant cardiac and renal comorbidities is to undergo allogeneic transplantation. Which conditioning is most appropriate?",
+  "options": {
+   "A": "Reduced-intensity conditioning, relying on graft-versus-leukemia effect",
+   "B": "Myeloablative total body irradiation with cyclophosphamide",
+   "C": "No conditioning",
+   "D": "Single-agent rituximab"
+  },
+  "correct": "A",
+  "explanation": "Reduced-intensity conditioning lowers regimen-related toxicity in older or comorbid patients, depending on donor immune effect for disease control. Full myeloablative regimens carry excess nonrelapse mortality in this setting."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Graft-vs-Host Disease (GVHD): Acute vs Chronic, Prophylaxis & Treatment",
+  "q": "A 45-year-old man is 25 days after allogeneic stem cell transplant with new maculopapular rash, watery diarrhea and a rising bilirubin. Which diagnosis is most likely?",
+  "options": {
+   "A": "Hepatic sinusoidal obstruction syndrome",
+   "B": "Acute graft-versus-host disease",
+   "C": "Cytomegalovirus colitis",
+   "D": "Conditioning-related toxicity from busulfan"
+  },
+  "correct": "B",
+  "explanation": "The skin, gut and liver triad within the first 100 days is classic for acute GVHD, caused by donor T cells attacking host tissues. Sinusoidal obstruction syndrome causes painful hepatomegaly, weight gain and jaundice without rash or diarrhea."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Graft-vs-Host Disease (GVHD): Acute vs Chronic, Prophylaxis & Treatment",
+  "q": "A patient with biopsy-proven grade III acute GVHD of the skin and gut after allogeneic transplant needs treatment. What is first-line therapy?",
+  "options": {
+   "A": "Rituximab",
+   "B": "Imatinib",
+   "C": "Rabbit antithymocyte globulin as first choice",
+   "D": "Systemic corticosteroids (methylprednisolone)"
+  },
+  "correct": "D",
+  "explanation": "High-dose systemic corticosteroids are standard first-line treatment for grade II-IV acute GVHD. Rituximab and imatinib are used in steroid-refractory chronic disease."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Graft-vs-Host Disease (GVHD): Acute vs Chronic, Prophylaxis & Treatment",
+  "q": "Which regimen is standard GVHD prophylaxis after matched-sibling allogeneic transplantation?",
+  "options": {
+   "A": "Rituximab with prednisone",
+   "B": "A calcineurin inhibitor (tacrolimus) with short-course methotrexate",
+   "C": "Imatinib alone",
+   "D": "Alemtuzumab alone"
+  },
+  "correct": "B",
+  "explanation": "Calcineurin inhibitor plus short-course methotrexate suppresses donor T-cell activation and is standard prophylaxis. The other options are not standard for prevention."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Oncologic Emergencies: Febrile Neutropenia, SVC Syndrome, Hypercalcemia, SVCS",
+  "q": "A 55-year-old woman receiving chemotherapy for breast cancer has temperature 38.6 C and an absolute neutrophil count of 300/uL. She is hemodynamically stable. What is the most appropriate next step?",
+  "options": {
+   "A": "Wait for blood culture results before antibiotics",
+   "B": "Oral amoxicillin and outpatient follow-up in all cases",
+   "C": "Start empiric IV antipseudomonal beta-lactam (such as cefepime) within 1 hour",
+   "D": "Give G-CSF alone"
+  },
+  "correct": "C",
+  "explanation": "Febrile neutropenia is an emergency: cultures are drawn and broad-spectrum antipseudomonal antibiotics started promptly. Delay raises mortality and G-CSF alone is inadequate."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Oncologic Emergencies: Febrile Neutropenia, SVC Syndrome, Hypercalcemia, SVCS",
+  "q": "A 62-year-old smoker has facial plethora, bilateral arm swelling, distended neck veins and worsening dyspnea. Facial flushing worsens when he raises his arms. What is the most likely cause of this syndrome?",
+  "options": {
+   "A": "Bronchogenic carcinoma",
+   "B": "Thymoma",
+   "C": "Substernal goiter",
+   "D": "Thoracic aortic aneurysm"
+  },
+  "correct": "A",
+  "explanation": "Lung cancer, especially small cell and squamous types, is the most common cause of SVC syndrome via mediastinal compression or invasion. Other masses are less common causes."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Oncologic Emergencies: Febrile Neutropenia, SVC Syndrome, Hypercalcemia, SVCS",
+  "q": "A 60-year-old man with squamous cell lung cancer has confusion and constipation. Calcium is 14.2 mg/dL with suppressed PTH and elevated PTHrP. What is the most appropriate initial management?",
+  "options": {
+   "A": "Immediate hemodialysis",
+   "B": "Oral glucocorticoids alone",
+   "C": "Aggressive IV isotonic saline hydration",
+   "D": "Parathyroidectomy"
+  },
+  "correct": "C",
+  "explanation": "Malignancy-associated hypercalcemia causes volume depletion; saline is first, followed by a bisphosphonate or calcitonin for rapid effect. Parathyroidectomy is for PTH-driven disease."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Tumor Lysis Syndrome: Rasburicase & Allopurinol",
+  "q": "A 10-year-old with Burkitt lymphoma begins chemotherapy. Within 48 hours he has oliguria. Which laboratory pattern is expected?",
+  "options": {
+   "A": "Hypokalemia, hypophosphatemia, hypercalcemia, hypouricemia",
+   "B": "Hyperkalemia, hypophosphatemia, hypercalcemia, hypouricemia",
+   "C": "Hyponatremia, hyperphosphatemia, hypercalcemia, hypouricemia",
+   "D": "Hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia"
+  },
+  "correct": "D",
+  "explanation": "Tumor lysis releases potassium, phosphate and nucleic acids; phosphate binds calcium, causing hypocalcemia. The uric acid load can cause acute kidney injury."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Tumor Lysis Syndrome: Rasburicase & Allopurinol",
+  "q": "A patient with T-cell ALL and a very high tumor burden has uric acid 14 mg/dL on day 1 of chemotherapy with rising creatinine. How does rasburicase lower uric acid?",
+  "options": {
+   "A": "It inhibits xanthine oxidase",
+   "B": "It converts existing uric acid to the soluble compound allantoin",
+   "C": "It increases urinary urate excretion by blocking URAT1",
+   "D": "It binds phosphate in the gut"
+  },
+  "correct": "B",
+  "explanation": "Rasburicase is recombinant urate oxidase that rapidly degrades existing uric acid to allantoin. Allopurinol inhibits xanthine oxidase and prevents new formation only."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Tumor Lysis Syndrome: Rasburicase & Allopurinol",
+  "q": "A 14-year-old with Burkitt lymphoma has G6PD deficiency. Which TLS prophylaxis should be avoided?",
+  "options": {
+   "A": "Allopurinol",
+   "B": "Intravenous hydration",
+   "C": "Urinary monitoring of output",
+   "D": "Rasburicase"
+  },
+  "correct": "D",
+  "explanation": "Rasburicase produces hydrogen peroxide and can cause hemolysis and methemoglobinemia in G6PD deficiency. Allopurinol with hydration is used instead."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Spinal Cord Compression: Dexamethasone & Radiation",
+  "q": "A 65-year-old man with metastatic prostate cancer has 2 days of thoracic back pain, bilateral leg weakness and urinary retention. What is the best next step?",
+  "options": {
+   "A": "High-dose IV dexamethasone and urgent MRI of the entire spine",
+   "B": "Lumbar puncture",
+   "C": "Plain radiographs and outpatient follow-up",
+   "D": "Chemotherapy initiation"
+  },
+  "correct": "A",
+  "explanation": "Suspected malignant cord compression needs immediate steroids and whole-spine MRI. LP could worsen neurological deficit and delays treatment."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Spinal Cord Compression: Dexamethasone & Radiation",
+  "q": "A 60-year-old woman with breast cancer has an MRI showing a T8 epidural metastasis with cord compression. She is still ambulatory and the spine is stable. What is the definitive treatment?",
+  "options": {
+   "A": "Observation",
+   "B": "Vertebroplasty alone",
+   "C": "Urgent external beam radiation therapy",
+   "D": "Intrathecal chemotherapy"
+  },
+  "correct": "C",
+  "explanation": "Radiotherapy is standard for most radiosensitive metastatic epidural cord compression, often with steroids. Surgery is considered for instability, radioresistant tumors or unknown primary."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Spinal Cord Compression: Dexamethasone & Radiation",
+  "q": "What is the most common initial symptom of malignant epidural spinal cord compression?",
+  "options": {
+   "A": "Back pain",
+   "B": "Motor weakness",
+   "C": "Bladder dysfunction",
+   "D": "Sensory level loss"
+  },
+  "correct": "A",
+  "explanation": "Pain, often worse when lying down, precedes weakness in most patients and presents the opportunity for early intervention. Bladder involvement is a late finding."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Cancer Screening: Breast, Cervical, Colorectal, Prostate & Lung",
+  "q": "A healthy 46-year-old woman with no family history is due for colorectal cancer screening. What is the most appropriate recommendation?",
+  "options": {
+   "A": "Defer screening until age 60",
+   "B": "Begin screening now; colonoscopy every 10 years is an option",
+   "C": "Use serum CEA yearly",
+   "D": "Screen only if symptomatic"
+  },
+  "correct": "B",
+  "explanation": "USPSTF and ACS recommend screening average-risk adults from age 45. CEA is not a screening test."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Cancer Screening: Breast, Cervical, Colorectal, Prostate & Lung",
+  "q": "A 62-year-old man with a 30 pack-year history quit smoking 5 years ago. Which screening is recommended?",
+  "options": {
+   "A": "Annual chest radiograph",
+   "B": "Sputum cytology every year",
+   "C": "No screening because he quit",
+   "D": "Annual low-dose chest CT"
+  },
+  "correct": "D",
+  "explanation": "USPSTF recommends annual LDCT for ages 50-80 with at least 20 pack-years who currently smoke or quit within 15 years. Chest radiograph does not reduce mortality."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Cancer Screening: Breast, Cervical, Colorectal, Prostate & Lung",
+  "q": "A 35-year-old woman has normal cervical cytology and a negative high-risk HPV test on cotesting. When should she be screened next?",
+  "options": {
+   "A": "In 1 year",
+   "B": "In 5 years",
+   "C": "In 3 years with cytology alone",
+   "D": "Immediate colposcopy"
+  },
+  "correct": "B",
+  "explanation": "With negative cotesting, rescreening is recommended at 5 years. Colposcopy is for abnormal results."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Tumor Markers: CEA, CA-19-9, CA-125, AFP, PSA, Beta-hCG",
+  "q": "A 58-year-old postmenopausal woman has a pelvic mass and ascites. Which tumor marker is most helpful for monitoring her response if epithelial ovarian cancer is confirmed?",
+  "options": {
+   "A": "CA 19-9",
+   "B": "PSA",
+   "C": "CA-125",
+   "D": "CEA"
+  },
+  "correct": "C",
+  "explanation": "CA-125 is elevated in epithelial ovarian cancer and used to follow treatment response. It is not specific enough for screening."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Tumor Markers: CEA, CA-19-9, CA-125, AFP, PSA, Beta-hCG",
+  "q": "A 52-year-old man with cirrhosis has a 4-cm liver mass. Which marker is most likely markedly elevated?",
+  "options": {
+   "A": "Alpha-fetoprotein",
+   "B": "CA 19-9",
+   "C": "Beta-hCG",
+   "D": "CA-125"
+  },
+  "correct": "A",
+  "explanation": "AFP is the marker for hepatocellular carcinoma, also elevated in yolk sac tumors. CA 19-9 is for pancreatic and biliary cancers."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Tumor Markers: CEA, CA-19-9, CA-125, AFP, PSA, Beta-hCG",
+  "q": "A 24-year-old woman has hemoptysis and vaginal bleeding 6 months after a molar pregnancy. Chest imaging shows cannonball nodules. Which marker is expected to be markedly elevated?",
+  "options": {
+   "A": "AFP",
+   "B": "CEA",
+   "C": "Beta-hCG",
+   "D": "PSA"
+  },
+  "correct": "C",
+  "explanation": "Gestational choriocarcinoma secretes beta-hCG and metastasizes early to lung. AFP is not typical."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Chemotherapy Toxicities: Bone Marrow Suppression, Cardiotoxicity, Neurotoxicity",
+  "q": "A 50-year-old woman on doxorubicin for breast cancer develops dyspnea, edema and an ejection fraction of 35%. Which agent is the most likely cause?",
+  "options": {
+   "A": "Vincristine",
+   "B": "Bleomycin",
+   "C": "Cisplatin",
+   "D": "Doxorubicin"
+  },
+  "correct": "D",
+  "explanation": "Anthracyclines cause dose-dependent cardiomyopathy through free-radical injury; dexrazoxane can be cardioprotective. Vincristine is neurotoxic and bleomycin causes pulmonary fibrosis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Chemotherapy Toxicities: Bone Marrow Suppression, Cardiotoxicity, Neurotoxicity",
+  "q": "A patient with lymphoma on a chemotherapy regimen develops foot drop, paresthesias and constipation with abdominal distension. Which drug is responsible?",
+  "options": {
+   "A": "Bleomycin",
+   "B": "Vincristine",
+   "C": "Doxorubicin",
+   "D": "Cyclophosphamide"
+  },
+  "correct": "B",
+  "explanation": "Vincristine causes dose-related peripheral and autonomic neuropathy with constipation and ileus. Bleomycin is pulmonary-toxic and cyclophosphamide causes hemorrhagic cystitis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Chemotherapy Toxicities: Bone Marrow Suppression, Cardiotoxicity, Neurotoxicity",
+  "q": "A patient on high-dose methotrexate develops pancytopenia and severe mucositis. Which agent is used as rescue?",
+  "options": {
+   "A": "Mesna",
+   "B": "Dexrazoxane",
+   "C": "Amifostine",
+   "D": "Leucovorin"
+  },
+  "correct": "D",
+  "explanation": "Leucovorin bypasses DHFR inhibition by supplying reduced folate. Mesna is for ifosfamide and cyclophosphamide cystitis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Immunotherapy: Checkpoint Inhibitors (PD-1, PD-L1, CTLA-4) & irAEs",
+  "q": "A 60-year-old man with metastatic melanoma is started on pembrolizumab. What is its mechanism of action?",
+  "options": {
+   "A": "Blocks PD-1 on T cells, preventing inhibition by PD-L1",
+   "B": "Blocks CTLA-4 during T-cell priming",
+   "C": "Binds CD20 on B cells",
+   "D": "Inhibits BRAF kinase"
+  },
+  "correct": "A",
+  "explanation": "Pembrolizumab is an anti-PD-1 antibody that restores T-cell antitumor activity. Ipilimumab targets CTLA-4."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Immunotherapy: Checkpoint Inhibitors (PD-1, PD-L1, CTLA-4) & irAEs",
+  "q": "A 62-year-old on pembrolizumab for 8 weeks has fatigue and cold intolerance. TSH is 28 mIU/L with low free T4. What is the best management?",
+  "options": {
+   "A": "Permanently discontinue and give high-dose prednisone",
+   "B": "Radioactive iodine ablation",
+   "C": "Start levothyroxine and continue immunotherapy",
+   "D": "Urgent total thyroidectomy"
+  },
+  "correct": "C",
+  "explanation": "Checkpoint inhibitor thyroiditis often leads to permanent hypothyroidism that is treated with replacement, and immunotherapy can usually continue. High-dose steroids are not required for endocrinopathies."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Immunotherapy: Checkpoint Inhibitors (PD-1, PD-L1, CTLA-4) & irAEs",
+  "q": "A 58-year-old on ipilimumab and nivolumab has 8 watery stools daily and abdominal pain (grade 3 colitis). What is the best management?",
+  "options": {
+   "A": "Hold immunotherapy and start IV corticosteroids",
+   "B": "Continue immunotherapy with loperamide",
+   "C": "Oral vancomycin",
+   "D": "Immediate colectomy"
+  },
+  "correct": "A",
+  "explanation": "Severe immune-mediated colitis needs withholding the drug and systemic steroids, with infliximab or vedolizumab if refractory. Antimotility agents are inadequate for grade 3."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Targeted Therapy: Kinase Inhibitors, Monoclonal Antibodies & Resistance",
+  "q": "A 55-year-old man with chronic phase CML has t(9;22). Which drug is first-line and what does it inhibit?",
+  "options": {
+   "A": "Rituximab; CD20",
+   "B": "Imatinib; the BCR-ABL tyrosine kinase",
+   "C": "Vemurafenib; BRAF kinase",
+   "D": "Erlotinib; EGFR"
+  },
+  "correct": "B",
+  "explanation": "Imatinib inhibits the BCR-ABL fusion tyrosine kinase and is established first-line therapy. The others target different drivers."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Targeted Therapy: Kinase Inhibitors, Monoclonal Antibodies & Resistance",
+  "q": "A 48-year-old woman with HER2-positive breast cancer begins trastuzumab. Which toxicity should be monitored with serial echocardiography?",
+  "options": {
+   "A": "Pulmonary fibrosis",
+   "B": "Hemorrhagic cystitis",
+   "C": "Peripheral neuropathy",
+   "D": "Left ventricular systolic dysfunction"
+  },
+  "correct": "D",
+  "explanation": "Trastuzumab causes reversible cardiomyopathy, especially when combined with anthracyclines. Pulmonary fibrosis is a bleomycin effect."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Targeted Therapy: Kinase Inhibitors, Monoclonal Antibodies & Resistance",
+  "q": "A patient with EGFR-mutant lung adenocarcinoma progresses after initial response to erlotinib. Biopsy shows the T790M mutation. Which drug is appropriate?",
+  "options": {
+   "A": "Crizotinib",
+   "B": "Osimertinib",
+   "C": "Imatinib",
+   "D": "Trastuzumab"
+  },
+  "correct": "B",
+  "explanation": "T790M is the most common acquired resistance mechanism to first-generation EGFR TKIs, and osimertinib overcomes it. Crizotinib targets ALK."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "CAR-T Cell Therapy: CRS & Neurotoxicity Management",
+  "q": "Three days after CD19 CAR-T infusion, a patient has fever of 39.5 C and hypotension responsive to fluids. Which treatment is best?",
+  "options": {
+   "A": "Rituximab",
+   "B": "Methotrexate",
+   "C": "Tocilizumab",
+   "D": "Platelet transfusion"
+  },
+  "correct": "C",
+  "explanation": "This is cytokine release syndrome driven by IL-6, which is treated with the IL-6 receptor antagonist tocilizumab. Rituximab targets CD20."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "CAR-T Cell Therapy: CRS & Neurotoxicity Management",
+  "q": "A patient develops confusion, aphasia and tremor on day 6 after CAR-T therapy without significant CRS. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Dexamethasone",
+   "B": "Tocilizumab alone",
+   "C": "Acyclovir",
+   "D": "Haloperidol"
+  },
+  "correct": "A",
+  "explanation": "This is ICANS; corticosteroids are the mainstay for it, while tocilizumab is used mainly for concurrent CRS."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "CAR-T Cell Therapy: CRS & Neurotoxicity Management",
+  "q": "Months after successful CD19 CAR-T therapy, which long-term complication is expected?",
+  "options": {
+   "A": "Aplastic anemia",
+   "B": "Chronic GVHD",
+   "C": "B-cell aplasia with hypogammaglobulinemia",
+   "D": "Hemolytic anemia"
+  },
+  "correct": "C",
+  "explanation": "CD19-directed cells also eliminate normal B cells, so patients may need immunoglobulin replacement. GVHD is not seen with autologous cells."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Palliative Care in Oncology: Symptom Management & Goals of Care",
+  "q": "A 66-year-old with metastatic cancer is started on morphine for pain. Which concurrent therapy should be prescribed?",
+  "options": {
+   "A": "Bulk-forming fiber alone",
+   "B": "Observation",
+   "C": "Loperamide",
+   "D": "A stimulant laxative such as senna"
+  },
+  "correct": "D",
+  "explanation": "Opioid-induced constipation does not develop tolerance, so a bowel regimen with a stimulant laxative should be started with opioids."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Palliative Care in Oncology: Symptom Management & Goals of Care",
+  "q": "A patient with metastatic pancreatic cancer asks, 'How long do I have?' What is the best initial response?",
+  "options": {
+   "A": "Give a precise prognosis in months",
+   "B": "Ask what he understands about his illness and how much he wants to know",
+   "C": "Redirect to chemotherapy options",
+   "D": "Say it is too early to know and end the conversation"
+  },
+  "correct": "B",
+  "explanation": "Ask-tell-ask communication elicits understanding and preferences before sharing prognosis."
+ },
+ {
+  "specialty": "Hematology & Oncology",
+  "topic": "Palliative Care in Oncology: Symptom Management & Goals of Care",
+  "q": "To qualify for the Medicare hospice benefit, the expected prognosis if the disease runs its normal course is at most how long?",
+  "options": {
+   "A": "1 month",
+   "B": "12 months",
+   "C": "24 months",
+   "D": "6 months"
+  },
+  "correct": "D",
+  "explanation": "Hospice eligibility requires certification of terminal illness with life expectancy of 6 months or less."
+ }
+]
